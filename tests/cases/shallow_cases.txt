@@ -1,0 +1,5 @@
+# name|max_depth|expect_depth|expect_no_solution_through|scramble
+solved|0|0||
+single_R|1|1||R
+three_move_RUF|3|3||R U F
+three_move_RUF_lower_bound|2||2|R U F
