@@ -1,6 +1,7 @@
 #include <algorithm>
 #include <array>
 #include <cstdio>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <iterator>
@@ -11,7 +12,9 @@
 #include <vector>
 
 #include "fto/alg.h"
+#include "fto/center_bridge.h"
 #include "fto/ida.h"
+#include "fto/pdb.h"
 #include "fto/rank.h"
 
 using namespace fto;
@@ -353,13 +356,20 @@ void test_centers() {
 void test_center_pdb() {
     FtoState solved = FtoState::solved();
     require(center_pdb_distance(solved) == 0, "solved center PDB distance");
+    require(center_pair_pdb_distance(solved) == 0, "solved center pair PDB distance");
     const auto diameters = center_orbit_pdb_diameters();
     require(diameters[0] > 0 && diameters[1] > 0, "center PDB diameters should be nontrivial");
+    const auto pair_diameters = center_pair_pdb_diameters();
+    for (int diameter : pair_diameters) {
+        require(diameter > 0, "center pair PDB diameters should be nontrivial");
+    }
 
     for (int mi = 0; mi < kNumMoves; ++mi) {
         FtoState one = solved;
         apply_move(one, static_cast<Move>(mi));
         require(center_pdb_distance(one) <= 1, "one-move center PDB distance should be at most one");
+        require(center_pair_pdb_distance(one) <= 1,
+                "one-move center pair PDB distance should be at most one");
     }
 
     FtoState scramble = solved;
@@ -369,13 +379,72 @@ void test_center_pdb() {
         ++depth;
         require(center_pdb_distance(scramble) <= depth,
                 "center PDB distance should not exceed generating scramble length");
+        require(center_pair_pdb_distance(scramble) <= depth,
+                "center pair PDB distance should not exceed generating scramble length");
     }
+
+    HeuristicSet with_pair;
+    with_pair.center_pair_pdb = true;
+    HeuristicSet without_pair;
+    without_pair.center_pair_pdb = false;
+    require(admissible_heuristic(scramble, with_pair) >= admissible_heuristic(scramble, without_pair),
+            "center pair PDB should not weaken heuristic");
+}
+
+void test_center_bridge_pdb() {
+    CenterBridgeSpec spec;
+    spec.full_orbit = 0;
+    spec.mask_orbit = 1;
+    spec.mask_color = 0;
+    CenterBridgePdb pdb(spec);
+    const CenterBridgeStats stats = center_bridge_pdb_generate(pdb, 1);
+    require(stats.visited > 1, "center bridge shallow PDB should visit non-solved states");
+    require(center_bridge_pdb_distance(FtoState::solved(), pdb) == 0,
+            "solved center bridge PDB distance");
+
+    for (int mi = 0; mi < kNumMoves; ++mi) {
+        FtoState one = moved(FtoState::solved(), static_cast<Move>(mi));
+        const int distance = center_bridge_pdb_distance(one, pdb);
+        require(distance >= 0 && distance <= 1,
+                "one-move center bridge state should be at most one");
+
+        const uint64_t solved_rank = rank_center_bridge_projection(FtoState::solved(), spec);
+        const uint64_t moved_rank = center_bridge_moved_rank(spec, solved_rank, static_cast<Move>(mi));
+        require(moved_rank == rank_center_bridge_projection(one, spec),
+                "center bridge moved rank should match state move projection");
+    }
+
+    CenterBridgeValidation validation = center_bridge_pdb_validate(pdb, 1);
+    require(validation.ok, "shallow center bridge PDB validation should pass");
+    const CenterBridgeMetadata metadata =
+        center_bridge_pdb_make_metadata(pdb, "data/bridges/test_bridge.pdb", stats, &validation, "test command");
+    const std::string metadata_text = center_bridge_pdb_metadata_text(metadata);
+    require(metadata_text.find("artifact_kind=center_bridge_pdb") != std::string::npos,
+            "center bridge metadata should declare artifact kind");
+    require(metadata_text.find("command=test command") != std::string::npos,
+            "center bridge metadata should record command");
+
+    HeuristicSet without_bridge;
+    without_bridge.center_bridge_pdb = nullptr;
+    HeuristicSet with_bridge;
+    with_bridge.center_bridge_pdb = &pdb;
+    with_bridge.center_bridge_pdbs.push_back(&pdb);
+    FtoState scramble = FtoState::solved();
+    for (Move move : parse_alg("R U F")) apply_move(scramble, move);
+    require(admissible_heuristic(scramble, with_bridge) >=
+                admissible_heuristic(scramble, without_bridge),
+            "center bridge PDB should not weaken heuristic");
 }
 
 void test_pdb_shallow() {
     EdgePdb pdb(PdbFormat::Nibble4);
     const EdgePdbStats stats = edge_pdb_generate(pdb, 2);
     require(stats.visited > 1, "shallow edge PDB should visit more than solved");
+    require(stats.layers.size() == 2, "depth-two edge PDB should record two layer stats");
+    require(stats.layers[0].depth == 1, "first edge PDB layer should be depth one");
+    require(stats.layers[0].expanded_frontier == 1, "first edge PDB layer should expand solved state");
+    require(stats.layers[0].new_states == 16, "first edge PDB layer should discover sixteen moves");
+    require(stats.layers[0].visited == 17, "first edge PDB layer visited total");
     require(pdb.get(rank_edges_even_12(FtoState::solved().edge_perm)) == 0, "solved edge PDB distance");
     const EdgePdbValidation validation = edge_pdb_validate(pdb, 2);
     require(validation.ok, "shallow edge PDB validation should pass");
@@ -430,6 +499,45 @@ void test_pdb_shallow() {
             "edge PDB metadata should record byte format");
     require(meta_text.find("checksum64=0x") != std::string::npos,
             "edge PDB metadata should record checksum");
+    require(meta_text.find("layer_count=1") != std::string::npos,
+            "edge PDB metadata should record layer count");
+    require(meta_text.find("layer depth=1") != std::string::npos,
+            "edge PDB metadata should record layer stats");
+
+    const std::filesystem::path checkpoint_dir = "test_edge_checkpoint";
+    std::filesystem::remove_all(checkpoint_dir);
+    EdgePdbGenerationOptions stop_options;
+    stop_options.max_depth = 3;
+    stop_options.stop_after_depth = 1;
+    stop_options.checkpoint_dir = checkpoint_dir.string();
+    stop_options.checkpoint_every_layer = true;
+    EdgePdb stopped(PdbFormat::Byte);
+    const EdgePdbStats stopped_stats = edge_pdb_generate(stopped, stop_options);
+    require(stopped_stats.max_depth_completed == 1, "checkpoint stop depth should be honored");
+    require(std::filesystem::exists(checkpoint_dir / "checkpoint.meta.txt"),
+            "checkpoint metadata should be written");
+    require(std::filesystem::exists(checkpoint_dir / "edge_table.pdb"),
+            "checkpoint table should be written");
+    require(std::filesystem::exists(checkpoint_dir / "frontier.bin"),
+            "checkpoint frontier should be written");
+
+    EdgePdbGenerationOptions resume_options;
+    resume_options.max_depth = 3;
+    resume_options.checkpoint_dir = checkpoint_dir.string();
+    resume_options.checkpoint_every_layer = true;
+    resume_options.resume = true;
+    EdgePdb resumed(PdbFormat::Byte);
+    const EdgePdbStats resumed_stats = edge_pdb_generate(resumed, resume_options);
+
+    EdgePdb uninterrupted(PdbFormat::Byte);
+    const EdgePdbStats uninterrupted_stats = edge_pdb_generate(uninterrupted, 3);
+    require(resumed_stats.max_depth_completed == uninterrupted_stats.max_depth_completed,
+            "resumed PDB should complete the same depth as uninterrupted generation");
+    require(resumed_stats.visited == uninterrupted_stats.visited,
+            "resumed PDB should visit the same number of states");
+    require(edge_pdb_checksum64(resumed) == edge_pdb_checksum64(uninterrupted),
+            "resumed PDB checksum should match uninterrupted generation");
+    std::filesystem::remove_all(checkpoint_dir);
 }
 
 void test_ida_shallow() {
@@ -464,6 +572,7 @@ void test_ida_shallow() {
     with_centers.center_pdb = true;
     HeuristicSet without_centers;
     without_centers.center_pdb = false;
+    without_centers.center_pair_pdb = false;
     IdaProof proof_with_centers = ida_search(depth_three, 3, with_centers);
     IdaProof proof_without_centers = ida_search(depth_three, 3, without_centers);
     require(proof_with_centers.found && proof_without_centers.found,
@@ -499,6 +608,7 @@ int main() {
         test_vertex_rank();
         test_centers();
         test_center_pdb();
+        test_center_bridge_pdb();
         test_pdb_shallow();
         test_ida_shallow();
     } catch (const std::exception& e) {

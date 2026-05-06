@@ -1,0 +1,4 @@
+{"candidate_report":{"version":1,"samples":2,"scramble_length":3,"keep":2,"seed":1}}
+{"rank":1,"name":"candidate_a","scramble":"R U F","initial_h":3,"lower_bound_case":"candidate_a|2||2|R U F","exact_case":"candidate_a|3|3||R U F"}
+{"rank":2,"name":"candidate_b","scramble":"R","initial_h":1,"lower_bound_case":"candidate_b|0||0|R","exact_case":"candidate_b|1|1||R"}
+{"summary":{"samples":2,"kept":2}}

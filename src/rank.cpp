@@ -332,6 +332,16 @@ uint64_t multinomial_count(const std::array<int, 4>& counts) {
     return kFact[n] / denom;
 }
 
+int choose_int(int n, int k) {
+    if (k < 0 || k > n) return 0;
+    if (k == 0 || k == n) return 1;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) {
+        result = result * (n - k + i) / i;
+    }
+    return result;
+}
+
 } // namespace
 
 int permutation_parity(const uint8_t* values, int n) {
@@ -531,6 +541,36 @@ std::array<uint8_t, 12> unrank_regular_centers_orbit(uint32_t rank) {
         }
     }
     return out;
+}
+
+uint32_t rank_center_mask3(uint16_t mask) {
+    if (mask >= (1u << 12)) throw std::out_of_range("center mask out of range");
+    int remaining = 3;
+    uint32_t rank = 0;
+    for (int pos = 0; pos < 12; ++pos) {
+        if ((mask & (uint16_t{1} << pos)) == 0) continue;
+        if (remaining <= 0) throw std::runtime_error("center mask has too many bits");
+        rank += static_cast<uint32_t>(choose_int(12 - pos - 1, remaining));
+        --remaining;
+    }
+    if (remaining != 0) throw std::runtime_error("center mask must have exactly three bits");
+    return rank;
+}
+
+uint16_t unrank_center_mask3(uint32_t rank) {
+    if (rank >= kCenterMask3Count) throw std::out_of_range("center mask rank out of range");
+    uint16_t mask = 0;
+    int remaining = 3;
+    for (int pos = 0; pos < 12 && remaining > 0; ++pos) {
+        const uint32_t count_without = static_cast<uint32_t>(choose_int(12 - pos - 1, remaining));
+        if (rank >= count_without) {
+            rank -= count_without;
+            mask |= static_cast<uint16_t>(uint16_t{1} << pos);
+            --remaining;
+        }
+    }
+    if (remaining != 0) throw std::runtime_error("could not unrank center mask");
+    return mask;
 }
 
 std::array<uint32_t, 2> rank_regular_centers(const FtoState& state) {

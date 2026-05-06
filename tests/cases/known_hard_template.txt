@@ -1,0 +1,10 @@
+# name|max_depth|expect_depth|expect_no_solution_through|scramble
+# Paste community or generated hard-position cases here after independently
+# checking that the scramble uses the supported move names:
+# R L U D F B BR BL, with optional ' suffix for inverse turns.
+#
+# Exact proof target:
+# known_regular_fto_23_example|23|23||R U F ...
+#
+# Lower-bound-only target:
+# known_regular_fto_no_22_example|22||22|R U F ...

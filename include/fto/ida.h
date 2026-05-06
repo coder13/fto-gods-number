@@ -5,6 +5,7 @@
 #include <optional>
 #include <vector>
 
+#include "fto/center_bridge.h"
 #include "fto/move.h"
 #include "fto/pdb.h"
 #include "fto/state.h"
@@ -15,6 +16,9 @@ struct HeuristicSet {
     const EdgePdb* edge_pdb = nullptr;
     bool vertex_pdb = true;
     bool center_pdb = true;
+    bool center_pair_pdb = true;
+    const CenterBridgePdb* center_bridge_pdb = nullptr;
+    std::vector<const CenterBridgePdb*> center_bridge_pdbs;
 };
 
 struct IdaOptions {
@@ -36,10 +40,30 @@ struct IdaProof {
     bool found = false;
 };
 
+struct IdaSearchPrefix {
+    FtoState state;
+    std::vector<Move> moves;
+    Move last_move = Move::R;
+    bool has_last_move = false;
+};
+
+struct ProjectionPdbSummary {
+    uint64_t entries = 0;
+    uint64_t set_entries = 0;
+    uint64_t unset_entries = 0;
+    uint8_t max_distance = 0;
+    std::array<uint64_t, 256> distance_counts{};
+};
+
 int vertex_pdb_distance(const FtoState& state);
 int vertex_pdb_diameter();
 int center_pdb_distance(const FtoState& state);
 std::array<int, 2> center_orbit_pdb_diameters();
+std::array<ProjectionPdbSummary, 2> center_orbit_pdb_summaries();
+int center_pair_pdb_distance(const FtoState& state);
+std::array<int, 16> center_pair_pdb_diameters();
+std::array<ProjectionPdbSummary, 16> center_pair_pdb_summaries();
+int center_bridge_heuristic_distance(const FtoState& state, const CenterBridgePdb& pdb);
 int admissible_heuristic(const FtoState& state, const HeuristicSet& heuristics);
 IdaProof ida_search(
     const FtoState& start,
@@ -48,6 +72,11 @@ IdaProof ida_search(
 IdaProof ida_search(
     const FtoState& start,
     int max_depth,
+    const HeuristicSet& heuristics,
+    const IdaOptions& options);
+IdaProof ida_search_prefixes_at_depth(
+    const std::vector<IdaSearchPrefix>& prefixes,
+    int total_depth,
     const HeuristicSet& heuristics,
     const IdaOptions& options);
 std::optional<IdaResult> ida_solve_optimal(
