@@ -1,8 +1,13 @@
 #include <chrono>
 #include <algorithm>
 #include <array>
+#include <cctype>
+#include <ctime>
 #include <filesystem>
 #include <fstream>
+#include <functional>
+#include <future>
+#include <iomanip>
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -10,6 +15,7 @@
 #include <sstream>
 #include <stdexcept>
 #include <string>
+#include <utility>
 #include <vector>
 
 #include "fto/alg.h"
@@ -56,6 +62,7 @@ struct GpuIdaDepthStats {
     uint64_t gpu_nodes = 0;
     uint64_t gpu_ms = 0;
     uint64_t batches = 0;
+    uint64_t queue_wait_ms = 0;
     bool fallback = false;
 };
 
@@ -73,9 +80,36 @@ struct GpuPrefixProofStats {
     uint64_t gpu_ida_nodes = 0;
     uint64_t gpu_ida_ms = 0;
     uint64_t gpu_ida_batches = 0;
+    uint64_t gpu_ida_queue_wait_ms = 0;
     uint64_t gpu_ida_fallback_depths = 0;
     std::vector<GpuPrefixDepthStats> depths;
     std::vector<GpuIdaDepthStats> gpu_ida_depths;
+};
+
+struct VerifyCheckpoint {
+    bool reusable = false;
+    int completed_no_solution_through = -1;
+    int active_depth = -1;
+    int active_prefix_depth = -1;
+    uint64_t completed_survivors = 0;
+    uint64_t active_survivor_count = 0;
+    uint64_t active_depth_nodes = 0;
+    std::vector<uint64_t> nodes_by_depth;
+};
+
+struct VerifyMetricsSink {
+    std::string path;
+    std::chrono::steady_clock::time_point start_steady = std::chrono::steady_clock::now();
+    std::chrono::steady_clock::time_point last_steady = start_steady;
+    bool has_last = false;
+    uint64_t last_completed_survivors = 0;
+    uint64_t last_active_depth_nodes = 0;
+    uint64_t last_gpu_nodes = 0;
+    uint64_t last_gpu_batches = 0;
+    uint64_t last_gpu_leaves = 0;
+    uint64_t last_gpu_split_nodes = 0;
+    uint64_t last_gpu_ms = 0;
+    uint64_t last_gpu_queue_wait_ms = 0;
 };
 
 std::string trim(const std::string& value) {
@@ -231,8 +265,12 @@ void print_usage() {
         << "                 [--gpu-prefix-depth N] [--gpu-prefix-batch N]\n"
         << "                 [--gpu-recursive-ida] [--gpu-recursive-depth N]\n"
         << "                 [--gpu-recursive-batch N]\n"
+        << "                 [--start-depth N] [--assume-no-solution-through N]\n"
         << "                 [--no-vertex-pdb] [--no-center-pdb] [--no-center-pair-pdb]\n"
-        << "                 [--no-move-ordering] [--jsonl] [--proof-out path]\n\n"
+        << "                 [--no-move-ordering] [--no-commutation-pruning]\n"
+        << "                 [--jsonl] [--proof-out path]\n"
+        << "                 [--checkpoint-out path] [--no-resume-checkpoint]\n\n"
+        << "                 [--metrics-out path]\n\n"
         << "Case file format:\n"
         << "  name|max_depth|expect_depth|expect_no_solution_through|scramble\n";
 }
@@ -263,6 +301,20 @@ std::string text_quote(const std::string& value) {
     return "\"" + json_escape(value) + "\"";
 }
 
+std::string current_time_iso() {
+    const auto now = std::chrono::system_clock::now();
+    const std::time_t tt = std::chrono::system_clock::to_time_t(now);
+    std::tm tm{};
+#if defined(_WIN32)
+    localtime_s(&tm, &tt);
+#else
+    localtime_r(&tt, &tm);
+#endif
+    std::ostringstream out;
+    out << std::put_time(&tm, "%Y-%m-%dT%H:%M:%S");
+    return out.str();
+}
+
 std::string nodes_by_depth_csv(const std::vector<uint64_t>& nodes_by_depth) {
     std::ostringstream out;
     for (size_t i = 0; i < nodes_by_depth.size(); ++i) {
@@ -270,6 +322,166 @@ std::string nodes_by_depth_csv(const std::vector<uint64_t>& nodes_by_depth) {
         out << nodes_by_depth[i];
     }
     return out.str();
+}
+
+std::vector<uint64_t> parse_nodes_by_depth_csv(const std::string& text) {
+    std::vector<uint64_t> out;
+    if (text.empty()) return out;
+
+    size_t start = 0;
+    while (start <= text.size()) {
+        const size_t pos = text.find(',', start);
+        const std::string part = trim(text.substr(start, pos == std::string::npos
+            ? std::string::npos
+            : pos - start));
+        if (!part.empty()) {
+            out.push_back(static_cast<uint64_t>(std::stoull(part)));
+        }
+        if (pos == std::string::npos) break;
+        start = pos + 1;
+    }
+    return out;
+}
+
+std::optional<std::string> json_string_field(const std::string& line, const std::string& key) {
+    const std::string needle = "\"" + key + "\":\"";
+    const size_t start = line.find(needle);
+    if (start == std::string::npos) return std::nullopt;
+    std::string out;
+    for (size_t i = start + needle.size(); i < line.size(); ++i) {
+        const char ch = line[i];
+        if (ch == '\\' && i + 1 < line.size()) {
+            const char next = line[++i];
+            switch (next) {
+            case 'n': out.push_back('\n'); break;
+            case '"': out.push_back('"'); break;
+            case '\\': out.push_back('\\'); break;
+            default: out.push_back(next); break;
+            }
+            continue;
+        }
+        if (ch == '"') return out;
+        out.push_back(ch);
+    }
+    return std::nullopt;
+}
+
+std::optional<int> json_int_field(const std::string& line, const std::string& key) {
+    const std::string needle = "\"" + key + "\":";
+    const size_t start = line.find(needle);
+    if (start == std::string::npos) return std::nullopt;
+    size_t value_start = start + needle.size();
+    while (value_start < line.size() && line[value_start] == ' ') ++value_start;
+    size_t value_end = value_start;
+    if (value_end < line.size() && line[value_end] == '-') ++value_end;
+    while (value_end < line.size() && std::isdigit(static_cast<unsigned char>(line[value_end]))) {
+        ++value_end;
+    }
+    if (value_end == value_start) return std::nullopt;
+    return std::stoi(line.substr(value_start, value_end - value_start));
+}
+
+std::optional<uint64_t> json_uint64_field(const std::string& line, const std::string& key) {
+    const std::string needle = "\"" + key + "\":";
+    const size_t start = line.find(needle);
+    if (start == std::string::npos) return std::nullopt;
+    size_t value_start = start + needle.size();
+    while (value_start < line.size() && line[value_start] == ' ') ++value_start;
+    size_t value_end = value_start;
+    while (value_end < line.size() && std::isdigit(static_cast<unsigned char>(line[value_end]))) {
+        ++value_end;
+    }
+    if (value_end == value_start) return std::nullopt;
+    return static_cast<uint64_t>(std::stoull(line.substr(value_start, value_end - value_start)));
+}
+
+VerifyCheckpoint load_verify_checkpoint(
+    const std::string& checkpoint_path,
+    const VerificationCase& c) {
+
+    VerifyCheckpoint checkpoint;
+    if (checkpoint_path.empty()) return checkpoint;
+
+    std::ifstream in(checkpoint_path);
+    if (!in) return checkpoint;
+
+    std::string line;
+    while (std::getline(in, line)) {
+        if (line.find("\"verifier_checkpoint\"") == std::string::npos) continue;
+
+        const auto name = json_string_field(line, "name");
+        const auto scramble = json_string_field(line, "scramble");
+        const auto completed = json_int_field(line, "completed_no_solution_through");
+        const auto active_depth = json_int_field(line, "active_depth");
+        const auto active_prefix_depth = json_int_field(line, "active_prefix_depth");
+        const auto completed_survivors = json_uint64_field(line, "completed_survivors");
+        const auto active_survivor_count = json_uint64_field(line, "active_survivor_count");
+        const auto active_depth_nodes = json_uint64_field(line, "active_depth_nodes");
+        const auto nodes_csv = json_string_field(line, "nodes_by_depth");
+        if (!name.has_value() || !scramble.has_value() || !completed.has_value()) continue;
+        if (*name != c.name || *scramble != c.scramble) continue;
+
+        checkpoint.reusable = true;
+        checkpoint.completed_no_solution_through = *completed;
+        checkpoint.active_depth = active_depth.value_or(-1);
+        checkpoint.active_prefix_depth = active_prefix_depth.value_or(-1);
+        checkpoint.completed_survivors = completed_survivors.value_or(0);
+        checkpoint.active_survivor_count = active_survivor_count.value_or(0);
+        checkpoint.active_depth_nodes = active_depth_nodes.value_or(0);
+        checkpoint.nodes_by_depth = nodes_csv.has_value()
+            ? parse_nodes_by_depth_csv(*nodes_csv)
+            : std::vector<uint64_t>{};
+    }
+    return checkpoint;
+}
+
+void write_verify_checkpoint(
+    const std::string& checkpoint_path,
+    const VerificationCase& c,
+    int completed_no_solution_through,
+    int active_depth,
+    int active_prefix_depth,
+    uint64_t completed_survivors,
+    uint64_t active_survivor_count,
+    uint64_t active_depth_nodes,
+    const std::vector<uint64_t>& nodes_by_depth) {
+
+    if (checkpoint_path.empty()) return;
+    const std::filesystem::path path(checkpoint_path);
+    if (path.has_parent_path()) {
+        std::filesystem::create_directories(path.parent_path());
+    }
+
+    const std::filesystem::path tmp = path.string() + ".tmp";
+    {
+        std::ofstream out(tmp, std::ios::binary);
+        if (!out) throw std::runtime_error("could not write verifier checkpoint: " + checkpoint_path);
+        out
+            << "{\"verifier_checkpoint\":{\"version\":1"
+            << ",\"name\":\"" << json_escape(c.name) << "\""
+            << ",\"line\":" << c.line_number
+            << ",\"max_depth\":" << c.max_depth
+            << ",\"completed_no_solution_through\":" << completed_no_solution_through
+            << ",\"active_depth\":" << active_depth
+            << ",\"active_prefix_depth\":" << active_prefix_depth
+            << ",\"completed_survivors\":" << completed_survivors
+            << ",\"active_survivor_count\":" << active_survivor_count
+            << ",\"active_depth_nodes\":" << active_depth_nodes
+            << ",\"nodes_by_depth\":\"" << json_escape(nodes_by_depth_csv(nodes_by_depth)) << "\""
+            << ",\"scramble\":\"" << json_escape(c.scramble) << "\""
+            << "}}\n";
+    }
+
+    std::error_code ec;
+    std::filesystem::rename(tmp, path, ec);
+    if (ec) {
+        std::filesystem::remove(path, ec);
+        ec.clear();
+        std::filesystem::rename(tmp, path, ec);
+        if (ec) {
+            throw std::runtime_error("could not replace verifier checkpoint: " + checkpoint_path);
+        }
+    }
 }
 
 std::string gpu_prefix_depth_stats_csv(const std::vector<GpuPrefixDepthStats>& depths) {
@@ -292,6 +504,7 @@ std::string gpu_ida_depth_stats_csv(const std::vector<GpuIdaDepthStats>& depths)
             << "/gpu_nodes=" << depths[i].gpu_nodes
             << "/gpu_ms=" << depths[i].gpu_ms
             << "/batches=" << depths[i].batches
+            << "/queue_wait_ms=" << depths[i].queue_wait_ms
             << "/fallback=" << (depths[i].fallback ? "yes" : "no");
     }
     return out.str();
@@ -327,16 +540,39 @@ bool expectation_ok(const VerificationCase& c, const IdaProof& proof) {
     return false;
 }
 
-int cpu_projection_heuristic(const FtoState& state, const HeuristicSet& heuristics) {
+bool expectation_ok_with_assumption(
+    const VerificationCase& c,
+    const IdaProof& proof,
+    int start_depth,
+    int assumed_no_solution_through) {
+    if (c.expect_depth.has_value()) {
+        return expectation_ok(c, proof);
+    }
+    if (!c.expect_no_solution_through.has_value()) return false;
+    if (proof.found && proof.depth <= *c.expect_no_solution_through) return false;
+    if (start_depth <= 0) return proof.max_depth_searched >= *c.expect_no_solution_through;
+    return assumed_no_solution_through >= start_depth - 1 &&
+           proof.max_depth_searched >= *c.expect_no_solution_through;
+}
+
+int cpu_projection_heuristic_bounded(
+    const FtoState& state,
+    const HeuristicSet& heuristics,
+    int cutoff) {
     int h = 0;
+    auto raise = [&](int value) {
+        h = std::max(h, value);
+        return h > cutoff;
+    };
+
     if (heuristics.vertex_pdb) {
-        h = std::max(h, vertex_pdb_distance(state));
+        if (raise(vertex_pdb_distance(state))) return h;
     }
     if (heuristics.center_pdb) {
-        h = std::max(h, center_pdb_distance(state));
+        if (raise(center_pdb_distance_bounded(state, cutoff))) return h;
     }
     if (heuristics.center_pair_pdb) {
-        h = std::max(h, center_pair_pdb_distance(state));
+        if (raise(center_pair_pdb_distance_bounded(state, cutoff))) return h;
     }
     return h;
 }
@@ -346,6 +582,7 @@ void generate_gpu_prefixes_rec(
     int remaining,
     Move last,
     bool has_last,
+    const IdaOptions& options,
     std::array<uint8_t, 8>& moves,
     int length,
     std::vector<GpuPrefixNode>& out) {
@@ -362,28 +599,64 @@ void generate_gpu_prefixes_rec(
 
     for (int mi = 0; mi < kNumMoves; ++mi) {
         const Move move = static_cast<Move>(mi);
-        if (has_last && move_face(move) == move_face(last)) {
-            continue;
+        if (has_last) {
+            const int face = move_face(move);
+            const int last_face = move_face(last);
+            if (face == last_face ||
+                (options.commutation_pruning &&
+                 move_faces_commute(face, last_face) &&
+                 face < last_face)) {
+                continue;
+            }
         }
         FtoState child = state;
         apply_move(child, move);
         moves[static_cast<size_t>(length)] = static_cast<uint8_t>(mi);
-        generate_gpu_prefixes_rec(child, remaining - 1, move, true, moves, length + 1, out);
+        generate_gpu_prefixes_rec(child, remaining - 1, move, true, options, moves, length + 1, out);
     }
 }
 
-std::vector<GpuPrefixNode> generate_gpu_prefixes(const FtoState& start, int prefix_depth) {
+uint64_t canonical_prefix_count(int prefix_depth, const IdaOptions& options) {
+    if (prefix_depth <= 0) return 0;
+    std::array<uint64_t, kNumMoves> by_last{};
+    by_last.fill(1);
+    uint64_t total = kNumMoves;
+    for (int depth = 1; depth < prefix_depth; ++depth) {
+        std::array<uint64_t, kNumMoves> next{};
+        total = 0;
+        for (int last_idx = 0; last_idx < kNumMoves; ++last_idx) {
+            const Move last = static_cast<Move>(last_idx);
+            for (int mi = 0; mi < kNumMoves; ++mi) {
+                const Move move = static_cast<Move>(mi);
+                const int face = move_face(move);
+                const int last_face = move_face(last);
+                if (face == last_face ||
+                    (options.commutation_pruning &&
+                     move_faces_commute(face, last_face) &&
+                     face < last_face)) {
+                    continue;
+                }
+                next[mi] += by_last[last_idx];
+            }
+        }
+        for (uint64_t count : next) total += count;
+        by_last = next;
+    }
+    return total;
+}
+
+std::vector<GpuPrefixNode> generate_gpu_prefixes(
+    const FtoState& start,
+    int prefix_depth,
+    const IdaOptions& options) {
     std::vector<GpuPrefixNode> prefixes;
     if (prefix_depth <= 0) return prefixes;
-    uint64_t expected = 1;
-    for (int depth = 0; depth < prefix_depth; ++depth) {
-        expected *= static_cast<uint64_t>(depth == 0 ? kNumMoves : kNumMoves - 2);
-    }
+    const uint64_t expected = canonical_prefix_count(prefix_depth, options);
     if (expected <= static_cast<uint64_t>(std::numeric_limits<size_t>::max())) {
         prefixes.reserve(static_cast<size_t>(expected));
     }
     std::array<uint8_t, 8> moves{};
-    generate_gpu_prefixes_rec(start, prefix_depth, Move::R, false, moves, 0, prefixes);
+    generate_gpu_prefixes_rec(start, prefix_depth, Move::R, false, options, moves, 0, prefixes);
     return prefixes;
 }
 
@@ -393,6 +666,7 @@ void score_gpu_prefixes(
     const std::vector<const CenterBridgePdb*>& center_bridge_pdbs,
     const CandidateGpuScorer& scorer,
     size_t score_batch,
+    int max_remaining_after_prefix,
     GpuPrefixProofStats& stats) {
 
     if (score_batch == 0) score_batch = 262144;
@@ -422,8 +696,17 @@ void score_gpu_prefixes(
             GpuPrefixNode& node = prefixes[base + i];
             node.edge_h = i < scores.edge_h.size() ? scores.edge_h[i] : 0;
             node.bridge_h = i < scores.center_bridge_h.size() ? scores.center_bridge_h[i] : 0;
-            node.cpu_h = cpu_projection_heuristic(node.state, heuristics);
-            node.h = std::max(node.cpu_h, std::max(node.edge_h, node.bridge_h));
+            const int gpu_h = std::max(node.edge_h, node.bridge_h);
+            if (gpu_h > max_remaining_after_prefix) {
+                node.cpu_h = 0;
+                node.h = gpu_h;
+                continue;
+            }
+            node.cpu_h = cpu_projection_heuristic_bounded(
+                node.state,
+                heuristics,
+                max_remaining_after_prefix);
+            node.h = std::max(node.cpu_h, gpu_h);
         }
     }
     const auto end = std::chrono::steady_clock::now();
@@ -443,6 +726,25 @@ IdaSearchPrefix to_ida_prefix(const GpuPrefixNode& node) {
     return prefix;
 }
 
+std::vector<IdaSearchPrefix> to_ida_prefixes(
+    const std::vector<const GpuPrefixNode*>& nodes) {
+
+    std::vector<IdaSearchPrefix> prefixes;
+    prefixes.reserve(nodes.size());
+    for (const GpuPrefixNode* node : nodes) {
+        prefixes.push_back(to_ida_prefix(*node));
+    }
+    return prefixes;
+}
+
+void append_prefix_moves(const GpuPrefixNode& node, std::vector<Move>& path) {
+    path.clear();
+    path.reserve(node.length + kCandidateGpuIdaMaxSuffixDepth);
+    for (int i = 0; i < node.length; ++i) {
+        path.push_back(static_cast<Move>(node.moves[static_cast<size_t>(i)]));
+    }
+}
+
 struct SplitMoveCandidate {
     Move move = Move::R;
     int heuristic = 0;
@@ -451,18 +753,232 @@ struct SplitMoveCandidate {
 
 struct GpuIdaDepthRun {
     IdaProof proof;
+    uint64_t resumed_nodes = 0;
     uint64_t leaves = 0;
     uint64_t split_nodes = 0;
     uint64_t gpu_nodes = 0;
     uint64_t gpu_ms = 0;
     uint64_t batches = 0;
+    uint64_t queue_wait_ms = 0;
+};
+
+uint64_t gpu_ida_run_nodes(const GpuIdaDepthRun& run) {
+    return run.resumed_nodes + run.split_nodes + run.gpu_nodes;
+}
+
+void write_verify_metrics_snapshot(
+    VerifyMetricsSink& sink,
+    const VerificationCase& c,
+    const std::string& event,
+    int active_depth,
+    int active_prefix_depth,
+    uint64_t completed_survivors,
+    uint64_t active_survivor_count,
+    uint64_t active_depth_nodes,
+    const GpuIdaDepthRun* gpu_run) {
+
+    if (sink.path.empty()) return;
+    try {
+    const std::filesystem::path path(sink.path);
+    if (path.has_parent_path()) {
+        std::filesystem::create_directories(path.parent_path());
+    }
+
+    const auto now = std::chrono::steady_clock::now();
+    const uint64_t elapsed_ms = static_cast<uint64_t>(
+        std::chrono::duration_cast<std::chrono::milliseconds>(now - sink.start_steady).count());
+    const uint64_t delta_ms = sink.has_last
+        ? static_cast<uint64_t>(
+            std::chrono::duration_cast<std::chrono::milliseconds>(now - sink.last_steady).count())
+        : 0;
+    const uint64_t gpu_nodes = gpu_run == nullptr ? 0 : gpu_run->gpu_nodes;
+    const uint64_t gpu_batches = gpu_run == nullptr ? 0 : gpu_run->batches;
+    const uint64_t gpu_leaves = gpu_run == nullptr ? 0 : gpu_run->leaves;
+    const uint64_t gpu_split_nodes = gpu_run == nullptr ? 0 : gpu_run->split_nodes;
+    const uint64_t gpu_ms = gpu_run == nullptr ? 0 : gpu_run->gpu_ms;
+    const uint64_t gpu_queue_wait_ms = gpu_run == nullptr ? 0 : gpu_run->queue_wait_ms;
+
+    const uint64_t delta_completed = sink.has_last && completed_survivors >= sink.last_completed_survivors
+        ? completed_survivors - sink.last_completed_survivors
+        : 0;
+    const uint64_t delta_nodes = sink.has_last && active_depth_nodes >= sink.last_active_depth_nodes
+        ? active_depth_nodes - sink.last_active_depth_nodes
+        : 0;
+    const uint64_t delta_gpu_nodes = sink.has_last && gpu_nodes >= sink.last_gpu_nodes
+        ? gpu_nodes - sink.last_gpu_nodes
+        : 0;
+    const uint64_t delta_gpu_batches = sink.has_last && gpu_batches >= sink.last_gpu_batches
+        ? gpu_batches - sink.last_gpu_batches
+        : 0;
+    const uint64_t delta_gpu_leaves = sink.has_last && gpu_leaves >= sink.last_gpu_leaves
+        ? gpu_leaves - sink.last_gpu_leaves
+        : 0;
+    const uint64_t delta_gpu_split_nodes = sink.has_last && gpu_split_nodes >= sink.last_gpu_split_nodes
+        ? gpu_split_nodes - sink.last_gpu_split_nodes
+        : 0;
+    const uint64_t delta_gpu_ms = sink.has_last && gpu_ms >= sink.last_gpu_ms
+        ? gpu_ms - sink.last_gpu_ms
+        : 0;
+    const uint64_t delta_gpu_queue_wait_ms =
+        sink.has_last && gpu_queue_wait_ms >= sink.last_gpu_queue_wait_ms
+        ? gpu_queue_wait_ms - sink.last_gpu_queue_wait_ms
+        : 0;
+    const double delta_seconds = delta_ms == 0 ? 0.0 : static_cast<double>(delta_ms) / 1000.0;
+    const double branches_per_sec = delta_seconds == 0.0
+        ? 0.0
+        : static_cast<double>(delta_completed) / delta_seconds;
+    const double nodes_per_sec = delta_seconds == 0.0
+        ? 0.0
+        : static_cast<double>(delta_nodes) / delta_seconds;
+    const double gpu_nodes_per_sec = delta_seconds == 0.0
+        ? 0.0
+        : static_cast<double>(delta_gpu_nodes) / delta_seconds;
+    const double survivor_percent = active_survivor_count == 0
+        ? 0.0
+        : (100.0 * static_cast<double>(completed_survivors) /
+            static_cast<double>(active_survivor_count));
+    const double gpu_node_percent = active_depth_nodes == 0
+        ? 0.0
+        : (100.0 * static_cast<double>(gpu_nodes) / static_cast<double>(active_depth_nodes));
+    const double delta_gpu_node_percent = delta_nodes == 0
+        ? 0.0
+        : (100.0 * static_cast<double>(delta_gpu_nodes) / static_cast<double>(delta_nodes));
+
+    std::ofstream out(sink.path, std::ios::binary | std::ios::app);
+    if (!out) throw std::runtime_error("could not write verifier metrics: " + sink.path);
+    out
+        << "{\"verifier_metrics\":{\"version\":1"
+        << ",\"timestamp\":\"" << current_time_iso() << "\""
+        << ",\"event\":\"" << json_escape(event) << "\""
+        << ",\"name\":\"" << json_escape(c.name) << "\""
+        << ",\"line\":" << c.line_number
+        << ",\"active_depth\":" << active_depth
+        << ",\"active_prefix_depth\":" << active_prefix_depth
+        << ",\"completed_survivors\":" << completed_survivors
+        << ",\"active_survivor_count\":" << active_survivor_count
+        << ",\"remaining_survivors\":"
+        << (completed_survivors >= active_survivor_count ? 0 : active_survivor_count - completed_survivors)
+        << ",\"survivor_percent\":" << survivor_percent
+        << ",\"active_depth_nodes\":" << active_depth_nodes
+        << ",\"elapsed_ms\":" << elapsed_ms
+        << ",\"delta_ms\":" << delta_ms
+        << ",\"delta_survivors\":" << delta_completed
+        << ",\"delta_nodes\":" << delta_nodes
+        << ",\"branches_per_sec\":" << branches_per_sec
+        << ",\"nodes_per_sec\":" << nodes_per_sec
+        << ",\"avg_nodes_per_completed_survivor\":"
+        << (completed_survivors == 0 ? 0.0 : static_cast<double>(active_depth_nodes) /
+            static_cast<double>(completed_survivors))
+        << ",\"gpu_nodes\":" << gpu_nodes
+        << ",\"gpu_node_percent\":" << gpu_node_percent
+        << ",\"gpu_batches\":" << gpu_batches
+        << ",\"gpu_leaves\":" << gpu_leaves
+        << ",\"gpu_split_nodes\":" << gpu_split_nodes
+        << ",\"gpu_ms\":" << gpu_ms
+        << ",\"gpu_queue_wait_ms\":" << gpu_queue_wait_ms
+        << ",\"delta_gpu_nodes\":" << delta_gpu_nodes
+        << ",\"delta_gpu_batches\":" << delta_gpu_batches
+        << ",\"delta_gpu_leaves\":" << delta_gpu_leaves
+        << ",\"delta_gpu_split_nodes\":" << delta_gpu_split_nodes
+        << ",\"delta_gpu_ms\":" << delta_gpu_ms
+        << ",\"delta_gpu_queue_wait_ms\":" << delta_gpu_queue_wait_ms
+        << ",\"gpu_nodes_per_sec\":" << gpu_nodes_per_sec
+        << ",\"delta_gpu_node_percent\":" << delta_gpu_node_percent
+        << "}}\n";
+
+    sink.has_last = true;
+    sink.last_steady = now;
+    sink.last_completed_survivors = completed_survivors;
+    sink.last_active_depth_nodes = active_depth_nodes;
+    sink.last_gpu_nodes = gpu_nodes;
+    sink.last_gpu_batches = gpu_batches;
+    sink.last_gpu_leaves = gpu_leaves;
+    sink.last_gpu_split_nodes = gpu_split_nodes;
+    sink.last_gpu_ms = gpu_ms;
+    sink.last_gpu_queue_wait_ms = gpu_queue_wait_ms;
+    } catch (const std::exception&) {
+        // Metrics are diagnostic only; never let telemetry interrupt a proof run.
+    }
+}
+
+struct GpuIdaBatchRunResult {
+    CandidateGpuIdaResult result;
+    size_t leaf_count = 0;
+};
+
+GpuIdaBatchRunResult run_gpu_ida_batch(
+    std::vector<CandidateGpuIdaInput> batch,
+    const CandidateGpuScorer& scorer,
+    int suffix_depth) {
+
+    GpuIdaBatchRunResult out;
+    out.leaf_count = batch.size();
+    out.result = scorer.search_ida_suffixes(batch, suffix_depth);
+    return out;
+}
+
+class GpuIdaBatchQueue {
+public:
+    GpuIdaBatchQueue(
+        const CandidateGpuScorer& scorer,
+        int suffix_depth,
+        GpuIdaDepthRun& run)
+        : scorer_(scorer), suffix_depth_(suffix_depth), run_(run) {}
+
+    bool submit(std::vector<CandidateGpuIdaInput>& batch) {
+        if (batch.empty()) return false;
+        if (collect()) return true;
+        std::vector<CandidateGpuIdaInput> submitted;
+        submitted.swap(batch);
+        pending_ = std::async(
+            std::launch::async,
+            run_gpu_ida_batch,
+            std::move(submitted),
+            std::cref(scorer_),
+            suffix_depth_);
+        return false;
+    }
+
+    bool collect() {
+        if (!pending_.valid()) return false;
+        const auto wait_start = std::chrono::steady_clock::now();
+        GpuIdaBatchRunResult batch_result = pending_.get();
+        const auto wait_end = std::chrono::steady_clock::now();
+        run_.queue_wait_ms += static_cast<uint64_t>(
+            std::chrono::duration_cast<std::chrono::milliseconds>(
+                wait_end - wait_start).count());
+
+        const CandidateGpuIdaResult& result = batch_result.result;
+        run_.leaves += static_cast<uint64_t>(batch_result.leaf_count);
+        run_.gpu_nodes += result.nodes;
+        run_.gpu_ms += result.elapsed_ms;
+        ++run_.batches;
+
+        if (result.found) {
+            run_.proof.found = true;
+            run_.proof.solution = result.solution;
+            run_.proof.depth = static_cast<int>(result.solution.size());
+            return true;
+        }
+        if (!result.complete) {
+            throw std::runtime_error("GPU IDA suffix search reported incomplete work");
+        }
+        return false;
+    }
+
+private:
+    const CandidateGpuScorer& scorer_;
+    int suffix_depth_ = 0;
+    GpuIdaDepthRun& run_;
+    std::future<GpuIdaBatchRunResult> pending_;
 };
 
 CandidateGpuIdaInput make_gpu_ida_input(
     const FtoState& state,
     const std::vector<Move>& path,
     Move last,
-    bool has_last) {
+    bool has_last,
+    const IdaOptions& options) {
 
     if (path.size() > kCandidateGpuIdaMaxPrefixMoves) {
         throw std::runtime_error("GPU IDA split path exceeds fixed prefix storage");
@@ -473,6 +989,7 @@ CandidateGpuIdaInput make_gpu_ida_input(
     input.prefix_length = static_cast<uint8_t>(path.size());
     input.last_move = last;
     input.has_last_move = has_last;
+    input.commutation_pruning = options.commutation_pruning;
     for (size_t i = 0; i < path.size(); ++i) {
         input.prefix_moves[i] = static_cast<uint8_t>(move_index(path[i]));
     }
@@ -514,11 +1031,11 @@ bool generate_gpu_ida_leaves_rec(
     std::vector<Move>& path,
     const HeuristicSet& heuristics,
     const IdaOptions& options,
-    const CandidateGpuScorer& scorer,
-    int suffix_depth,
     size_t batch_size,
     std::vector<CandidateGpuIdaInput>& batch,
-    GpuIdaDepthRun& run) {
+    GpuIdaBatchQueue& gpu_queue,
+    GpuIdaDepthRun& run,
+    int known_heuristic = -1) {
 
     if (split_remaining == 0) {
         if (state.is_solved()) {
@@ -528,14 +1045,17 @@ bool generate_gpu_ida_leaves_rec(
             run.proof.depth = static_cast<int>(path.size());
             return true;
         }
-        if (admissible_heuristic(state, heuristics) > total_remaining) {
+        const int h = known_heuristic >= 0
+            ? known_heuristic
+            : admissible_heuristic_bounded(state, heuristics, total_remaining);
+        if (h > total_remaining) {
             ++run.split_nodes;
             return false;
         }
 
-        batch.push_back(make_gpu_ida_input(state, path, last, has_last));
+        batch.push_back(make_gpu_ida_input(state, path, last, has_last, options));
         if (batch.size() >= batch_size) {
-            return flush_gpu_ida_batch(batch, scorer, suffix_depth, run);
+            return gpu_queue.submit(batch);
         }
         return false;
     }
@@ -547,7 +1067,10 @@ bool generate_gpu_ida_leaves_rec(
         run.proof.depth = static_cast<int>(path.size());
         return true;
     }
-    if (admissible_heuristic(state, heuristics) > total_remaining) {
+    const int h = known_heuristic >= 0
+        ? known_heuristic
+        : admissible_heuristic_bounded(state, heuristics, total_remaining);
+    if (h > total_remaining) {
         return false;
     }
 
@@ -555,15 +1078,27 @@ bool generate_gpu_ida_leaves_rec(
     int candidate_count = 0;
     for (int mi = 0; mi < kNumMoves; ++mi) {
         const Move move = static_cast<Move>(mi);
-        if (has_last && move_face(move) == move_face(last)) {
-            continue;
+        if (has_last) {
+            const int face = move_face(move);
+            const int last_face = move_face(last);
+            if (face == last_face ||
+                (options.commutation_pruning &&
+                 move_faces_commute(face, last_face) &&
+                 face < last_face)) {
+                continue;
+            }
         }
 
         int child_h = 0;
         if (options.move_ordering) {
             FtoState child = state;
             apply_move(child, move);
-            child_h = child.is_solved() ? 0 : admissible_heuristic(child, heuristics);
+            child_h = child.is_solved()
+                ? 0
+                : admissible_heuristic_bounded(child, heuristics, total_remaining - 1);
+            if (child_h > total_remaining - 1) {
+                continue;
+            }
         }
         ordered[candidate_count++] = SplitMoveCandidate{move, child_h, mi};
     }
@@ -590,11 +1125,11 @@ bool generate_gpu_ida_leaves_rec(
                 path,
                 heuristics,
                 options,
-                scorer,
-                suffix_depth,
                 batch_size,
                 batch,
-                run)) {
+                gpu_queue,
+                run,
+                options.move_ordering ? ordered[i].heuristic : -1)) {
             return true;
         }
         path.pop_back();
@@ -603,60 +1138,110 @@ bool generate_gpu_ida_leaves_rec(
 }
 
 GpuIdaDepthRun ida_search_gpu_suffix_at_depth(
-    const std::vector<IdaSearchPrefix>& survivors,
+    const std::vector<const GpuPrefixNode*>& survivors,
     int total_depth,
     const HeuristicSet& heuristics,
     const IdaOptions& options,
     const CandidateGpuScorer& scorer,
     int max_suffix_depth,
-    size_t batch_size) {
+    size_t batch_size,
+    uint64_t resume_survivor_count,
+    uint64_t resume_depth_nodes,
+    const std::function<void(uint64_t, uint64_t, const GpuIdaDepthRun&)>&
+        checkpoint_complete_survivors) {
 
     GpuIdaDepthRun run;
     run.proof.max_depth_searched = total_depth;
     if (batch_size == 0) batch_size = 65536;
 
     std::vector<CandidateGpuIdaInput> batch;
-    batch.reserve(std::min<size_t>(batch_size, 65536));
-    int pending_suffix_depth = 0;
-    for (const IdaSearchPrefix& prefix : survivors) {
-        const int prefix_depth = static_cast<int>(prefix.moves.size());
-        if (prefix_depth > total_depth) continue;
+    batch.reserve(batch_size);
+    const int common_prefix_depth = survivors.empty()
+        ? 0
+        : static_cast<int>(survivors.front()->length);
+    const int common_remaining = std::max(0, total_depth - common_prefix_depth);
+    const int suffix_depth = std::min(max_suffix_depth, common_remaining);
+    resume_survivor_count = std::min<uint64_t>(
+        resume_survivor_count,
+        static_cast<uint64_t>(survivors.size()));
+    run.resumed_nodes = resume_survivor_count == 0 ? 0 : resume_depth_nodes;
+    GpuIdaBatchQueue gpu_queue(scorer, suffix_depth, run);
+    std::vector<Move> path;
+    uint64_t survivor_index = 0;
+    uint64_t completed_since_checkpoint = 0;
+    constexpr uint64_t kCheckpointSurvivorInterval = 1024;
+    for (const GpuPrefixNode* prefix : survivors) {
+        if (survivor_index < resume_survivor_count) {
+            ++survivor_index;
+            continue;
+        }
+
+        const int prefix_depth = static_cast<int>(prefix->length);
+        if (prefix_depth > total_depth) {
+            ++survivor_index;
+            continue;
+        }
 
         const int remaining = total_depth - prefix_depth;
-        const int suffix_depth = std::min(max_suffix_depth, remaining);
-        pending_suffix_depth = suffix_depth;
+        if (std::min(max_suffix_depth, remaining) != suffix_depth) {
+            throw std::runtime_error("GPU IDA queue cannot mix suffix depths");
+        }
         const int split_remaining = remaining - suffix_depth;
-        std::vector<Move> path = prefix.moves;
+        append_prefix_moves(*prefix, path);
         if (generate_gpu_ida_leaves_rec(
-                prefix.state,
+                prefix->state,
                 split_remaining,
                 remaining,
-                prefix.last_move,
-                prefix.has_last_move,
+                prefix->last_move,
+                prefix->length > 0,
                 path,
                 heuristics,
                 options,
-                scorer,
-                suffix_depth,
                 batch_size,
                 batch,
+                gpu_queue,
                 run)) {
             batch.clear();
             break;
         }
+
+        ++survivor_index;
+        ++completed_since_checkpoint;
+        if (checkpoint_complete_survivors &&
+            completed_since_checkpoint >= kCheckpointSurvivorInterval) {
+            if (gpu_queue.submit(batch)) {
+                batch.clear();
+                break;
+            }
+            if (!run.proof.found) {
+                gpu_queue.collect();
+            }
+            if (run.proof.found) break;
+            checkpoint_complete_survivors(survivor_index, gpu_ida_run_nodes(run), run);
+            completed_since_checkpoint = 0;
+        }
     }
 
     if (!run.proof.found) {
-        flush_gpu_ida_batch(batch, scorer, pending_suffix_depth, run);
+        if (gpu_queue.submit(batch)) {
+            batch.clear();
+        }
+    }
+    if (!run.proof.found) {
+        gpu_queue.collect();
+    }
+    if (!run.proof.found && checkpoint_complete_survivors) {
+        checkpoint_complete_survivors(survivor_index, gpu_ida_run_nodes(run), run);
     }
 
-    run.proof.nodes = run.split_nodes + run.gpu_nodes;
+    run.proof.nodes = gpu_ida_run_nodes(run);
     run.proof.nodes_by_depth.push_back(run.proof.nodes);
     return run;
 }
 
 IdaProof ida_search_gpu_prefix_filtered(
     const FtoState& start,
+    int start_depth,
     int max_depth,
     const HeuristicSet& heuristics,
     const IdaOptions& options,
@@ -666,16 +1251,31 @@ IdaProof ida_search_gpu_prefix_filtered(
     bool gpu_ida_enabled,
     int gpu_ida_depth,
     size_t gpu_ida_batch,
-    GpuPrefixProofStats& stats) {
+    GpuPrefixProofStats& stats,
+    const std::vector<uint64_t>& resumed_nodes_by_depth,
+    int resume_active_depth,
+    uint64_t resume_completed_survivors,
+    uint64_t resume_active_survivor_count,
+    uint64_t resume_active_depth_nodes,
+    const std::function<void(int, const std::vector<uint64_t>&)>& checkpoint_complete_depth,
+    const std::function<void(int, uint64_t, uint64_t, uint64_t, const std::vector<uint64_t>&, const GpuIdaDepthRun*)>&
+        checkpoint_active_depth) {
 
     IdaProof proof;
+    proof.nodes_by_depth = resumed_nodes_by_depth;
     uint64_t total_nodes = 0;
+    for (const uint64_t nodes : resumed_nodes_by_depth) {
+        total_nodes += nodes;
+    }
+    std::vector<const GpuPrefixNode*> survivors;
+    survivors.reserve(prefixes.size());
 
-    for (int depth = 0; depth <= max_depth; ++depth) {
+    for (int depth = start_depth; depth <= max_depth; ++depth) {
         proof.max_depth_searched = depth;
 
         if (depth < prefix_depth) {
-            const IdaProof depth_proof = ida_search(start, depth, heuristics, options);
+            const IdaProof depth_proof =
+                ida_search_depth_range(start, depth, depth, heuristics, options);
             const uint64_t depth_nodes = depth_proof.nodes_by_depth.empty()
                 ? depth_proof.nodes
                 : depth_proof.nodes_by_depth.back();
@@ -688,11 +1288,13 @@ IdaProof ida_search_gpu_prefix_filtered(
                 proof.nodes = total_nodes;
                 return proof;
             }
+            if (checkpoint_complete_depth) {
+                checkpoint_complete_depth(depth, proof.nodes_by_depth);
+            }
             continue;
         }
 
-        std::vector<IdaSearchPrefix> survivors;
-        survivors.reserve(prefixes.size());
+        survivors.clear();
         const int remaining_after_prefix = depth - prefix_depth;
         uint64_t pruned = 0;
         for (const GpuPrefixNode& prefix : prefixes) {
@@ -700,7 +1302,7 @@ IdaProof ida_search_gpu_prefix_filtered(
                 ++pruned;
                 continue;
             }
-            survivors.push_back(to_ida_prefix(prefix));
+            survivors.push_back(&prefix);
         }
 
         stats.depths.push_back(GpuPrefixDepthStats{
@@ -711,6 +1313,9 @@ IdaProof ida_search_gpu_prefix_filtered(
 
         if (survivors.empty()) {
             proof.nodes_by_depth.push_back(0);
+            if (checkpoint_complete_depth) {
+                checkpoint_complete_depth(depth, proof.nodes_by_depth);
+            }
             continue;
         }
 
@@ -720,6 +1325,27 @@ IdaProof ida_search_gpu_prefix_filtered(
         GpuIdaDepthRun gpu_run;
         if (gpu_ida_enabled && gpu_ida_scorer != nullptr) {
             try {
+                const bool resume_this_depth = resume_active_depth == depth;
+                const uint64_t skip_survivors = resume_this_depth
+                    && resume_active_survivor_count == static_cast<uint64_t>(survivors.size())
+                    ? std::min<uint64_t>(
+                        resume_completed_survivors,
+                        static_cast<uint64_t>(survivors.size()))
+                    : 0;
+                const uint64_t skip_nodes = resume_this_depth ? resume_active_depth_nodes : 0;
+                const auto checkpoint_survivors =
+                    [&](uint64_t completed_survivors,
+                        uint64_t active_depth_nodes,
+                        const GpuIdaDepthRun& active_run) {
+                        if (!checkpoint_active_depth) return;
+                        checkpoint_active_depth(
+                            depth,
+                            completed_survivors,
+                            static_cast<uint64_t>(survivors.size()),
+                            active_depth_nodes,
+                            proof.nodes_by_depth,
+                            &active_run);
+                    };
                 gpu_run = ida_search_gpu_suffix_at_depth(
                     survivors,
                     depth,
@@ -727,16 +1353,27 @@ IdaProof ida_search_gpu_prefix_filtered(
                     options,
                     *gpu_ida_scorer,
                     gpu_ida_depth,
-                    gpu_ida_batch);
+                    gpu_ida_batch,
+                    skip_survivors,
+                    skip_nodes,
+                    checkpoint_survivors);
                 depth_proof = gpu_run.proof;
                 used_gpu_ida = true;
             } catch (const std::exception&) {
                 gpu_ida_fallback = true;
                 ++stats.gpu_ida_fallback_depths;
-                depth_proof = ida_search_prefixes_at_depth(survivors, depth, heuristics, options);
+                depth_proof = ida_search_prefixes_at_depth(
+                    to_ida_prefixes(survivors),
+                    depth,
+                    heuristics,
+                    options);
             }
         } else {
-            depth_proof = ida_search_prefixes_at_depth(survivors, depth, heuristics, options);
+            depth_proof = ida_search_prefixes_at_depth(
+                to_ida_prefixes(survivors),
+                depth,
+                heuristics,
+                options);
         }
         if (used_gpu_ida || gpu_ida_fallback) {
             stats.gpu_ida_depths.push_back(GpuIdaDepthStats{
@@ -746,6 +1383,7 @@ IdaProof ida_search_gpu_prefix_filtered(
                 gpu_run.gpu_nodes,
                 gpu_run.gpu_ms,
                 gpu_run.batches,
+                gpu_run.queue_wait_ms,
                 gpu_ida_fallback,
             });
             stats.gpu_ida_leaves += gpu_run.leaves;
@@ -753,6 +1391,7 @@ IdaProof ida_search_gpu_prefix_filtered(
             stats.gpu_ida_nodes += gpu_run.gpu_nodes;
             stats.gpu_ida_ms += gpu_run.gpu_ms;
             stats.gpu_ida_batches += gpu_run.batches;
+            stats.gpu_ida_queue_wait_ms += gpu_run.queue_wait_ms;
         }
         total_nodes += depth_proof.nodes;
         proof.nodes_by_depth.push_back(depth_proof.nodes);
@@ -762,6 +1401,50 @@ IdaProof ida_search_gpu_prefix_filtered(
             proof.depth = depth_proof.depth;
             proof.nodes = total_nodes;
             return proof;
+        }
+        if (checkpoint_complete_depth) {
+            checkpoint_complete_depth(depth, proof.nodes_by_depth);
+        }
+    }
+
+    proof.nodes = total_nodes;
+    return proof;
+}
+
+IdaProof ida_search_depth_range_checkpointed(
+    const FtoState& start,
+    int start_depth,
+    int max_depth,
+    const HeuristicSet& heuristics,
+    const IdaOptions& options,
+    const std::vector<uint64_t>& resumed_nodes_by_depth,
+    const std::function<void(int, const std::vector<uint64_t>&)>& checkpoint_complete_depth) {
+
+    IdaProof proof;
+    proof.nodes_by_depth = resumed_nodes_by_depth;
+    uint64_t total_nodes = 0;
+    for (const uint64_t nodes : resumed_nodes_by_depth) {
+        total_nodes += nodes;
+    }
+
+    for (int depth = start_depth; depth <= max_depth; ++depth) {
+        proof.max_depth_searched = depth;
+        const IdaProof depth_proof =
+            ida_search_depth_range(start, depth, depth, heuristics, options);
+        const uint64_t depth_nodes = depth_proof.nodes_by_depth.empty()
+            ? depth_proof.nodes
+            : depth_proof.nodes_by_depth.back();
+        total_nodes += depth_nodes;
+        proof.nodes_by_depth.push_back(depth_nodes);
+        if (depth_proof.found) {
+            proof.found = true;
+            proof.solution = depth_proof.solution;
+            proof.depth = depth_proof.depth;
+            proof.nodes = total_nodes;
+            return proof;
+        }
+        if (checkpoint_complete_depth) {
+            checkpoint_complete_depth(depth, proof.nodes_by_depth);
         }
     }
 
@@ -810,6 +1493,14 @@ void print_case_text(
         << " nodes_by_depth=" << text_quote(nodes_by_depth_csv(proof.nodes_by_depth))
         << " scramble=" << text_quote(c.scramble);
     if (gpu_stats != nullptr && gpu_stats->enabled) {
+        const double gpu_node_percent = proof.nodes == 0
+            ? 0.0
+            : (100.0 * static_cast<double>(gpu_stats->gpu_ida_nodes) /
+               static_cast<double>(proof.nodes));
+        const double gpu_split_percent = proof.nodes == 0
+            ? 0.0
+            : (100.0 * static_cast<double>(gpu_stats->gpu_ida_split_nodes) /
+               static_cast<double>(proof.nodes));
         out
             << " gpu_prefix_depth=" << gpu_stats->prefix_depth
             << " gpu_prefixes=" << gpu_stats->prefixes
@@ -823,8 +1514,11 @@ void print_case_text(
             << " gpu_ida_leaves=" << gpu_stats->gpu_ida_leaves
             << " gpu_ida_split_nodes=" << gpu_stats->gpu_ida_split_nodes
             << " gpu_ida_nodes=" << gpu_stats->gpu_ida_nodes
+            << " gpu_ida_node_percent=" << gpu_node_percent
+            << " gpu_ida_split_node_percent=" << gpu_split_percent
             << " gpu_ida_ms=" << gpu_stats->gpu_ida_ms
             << " gpu_ida_batches=" << gpu_stats->gpu_ida_batches
+            << " gpu_ida_queue_wait_ms=" << gpu_stats->gpu_ida_queue_wait_ms
             << " gpu_ida_fallback_depths=" << gpu_stats->gpu_ida_fallback_depths
             << " gpu_ida_depth_stats="
             << text_quote(gpu_ida_depth_stats_csv(gpu_stats->gpu_ida_depths));
@@ -876,6 +1570,14 @@ void print_case_jsonl(
     }
     out << "]";
     if (gpu_stats != nullptr && gpu_stats->enabled) {
+        const double gpu_node_percent = proof.nodes == 0
+            ? 0.0
+            : (100.0 * static_cast<double>(gpu_stats->gpu_ida_nodes) /
+               static_cast<double>(proof.nodes));
+        const double gpu_split_percent = proof.nodes == 0
+            ? 0.0
+            : (100.0 * static_cast<double>(gpu_stats->gpu_ida_split_nodes) /
+               static_cast<double>(proof.nodes));
         out
             << ",\"gpu_prefix_depth\":" << gpu_stats->prefix_depth
             << ",\"gpu_prefixes\":" << gpu_stats->prefixes
@@ -899,8 +1601,11 @@ void print_case_jsonl(
             << ",\"gpu_ida_leaves\":" << gpu_stats->gpu_ida_leaves
             << ",\"gpu_ida_split_nodes\":" << gpu_stats->gpu_ida_split_nodes
             << ",\"gpu_ida_nodes\":" << gpu_stats->gpu_ida_nodes
+            << ",\"gpu_ida_node_percent\":" << gpu_node_percent
+            << ",\"gpu_ida_split_node_percent\":" << gpu_split_percent
             << ",\"gpu_ida_ms\":" << gpu_stats->gpu_ida_ms
             << ",\"gpu_ida_batches\":" << gpu_stats->gpu_ida_batches
+            << ",\"gpu_ida_queue_wait_ms\":" << gpu_stats->gpu_ida_queue_wait_ms
             << ",\"gpu_ida_fallback_depths\":" << gpu_stats->gpu_ida_fallback_depths
             << ",\"gpu_ida_depth_stats\":[";
         for (size_t i = 0; i < gpu_stats->gpu_ida_depths.size(); ++i) {
@@ -913,6 +1618,7 @@ void print_case_jsonl(
                 << ",\"gpu_nodes\":" << depth.gpu_nodes
                 << ",\"gpu_ms\":" << depth.gpu_ms
                 << ",\"batches\":" << depth.batches
+                << ",\"queue_wait_ms\":" << depth.queue_wait_ms
                 << ",\"fallback\":" << (depth.fallback ? "true" : "false")
                 << "}";
         }
@@ -942,13 +1648,30 @@ int main(int argc, char** argv) {
         const std::string cases_path = arg_value(argc, argv, "--cases");
         if (cases_path.empty()) throw std::runtime_error("missing required --cases path");
         const std::string proof_out_path = arg_value(argc, argv, "--proof-out");
+        const std::string checkpoint_path =
+            arg_value(argc, argv, "--checkpoint-out",
+                proof_out_path.empty() ? "" : proof_out_path + ".checkpoint.jsonl");
+        const std::string metrics_path =
+            arg_value(argc, argv, "--metrics-out",
+                proof_out_path.empty() ? "" : proof_out_path + ".metrics.jsonl");
+        const bool no_resume_checkpoint = has_arg(argc, argv, "--no-resume-checkpoint");
         const int gpu_prefix_depth = int_arg(argc, argv, "--gpu-prefix-depth", 0);
         const int gpu_prefix_batch_arg = int_arg(argc, argv, "--gpu-prefix-batch", 262144);
         const bool gpu_recursive_ida = has_arg(argc, argv, "--gpu-recursive-ida");
-        const int gpu_recursive_depth = int_arg(argc, argv, "--gpu-recursive-depth", 6);
-        const int gpu_recursive_batch_arg = int_arg(argc, argv, "--gpu-recursive-batch", 65536);
+        const int gpu_recursive_depth = int_arg(argc, argv, "--gpu-recursive-depth", 10);
+        const int gpu_recursive_batch_arg = int_arg(argc, argv, "--gpu-recursive-batch", 262144);
+        const int start_depth = int_arg(argc, argv, "--start-depth", 0);
+        const int assumed_no_solution_through =
+            int_arg(argc, argv, "--assume-no-solution-through", -1);
         if (gpu_prefix_depth < 0 || gpu_prefix_depth > 6) {
             throw std::runtime_error("--gpu-prefix-depth must be between 0 and 6");
+        }
+        if (start_depth < 0) {
+            throw std::runtime_error("--start-depth must be nonnegative");
+        }
+        if (start_depth > 0 && assumed_no_solution_through < start_depth - 1) {
+            throw std::runtime_error(
+                "--start-depth N requires --assume-no-solution-through at least N-1");
         }
         if (gpu_prefix_batch_arg <= 0) {
             throw std::runtime_error("--gpu-prefix-batch must be positive");
@@ -970,6 +1693,7 @@ int main(int argc, char** argv) {
 
         IdaOptions options;
         options.move_ordering = !has_arg(argc, argv, "--no-move-ordering");
+        options.commutation_pruning = !has_arg(argc, argv, "--no-commutation-pruning");
 
         const bool jsonl = has_arg(argc, argv, "--jsonl");
         std::unique_ptr<EdgePdb> loaded;
@@ -1032,7 +1756,12 @@ int main(int argc, char** argv) {
                 << ",\"gpu_prefix_enabled\":" << (gpu_prefix_depth > 0 ? "true" : "false")
                 << ",\"gpu_recursive_ida\":" << (gpu_recursive_ida ? "true" : "false")
                 << ",\"gpu_recursive_depth\":" << gpu_recursive_depth
-                << ",\"gpu_recursive_batch\":" << gpu_recursive_batch_arg;
+                << ",\"gpu_recursive_batch\":" << gpu_recursive_batch_arg
+                << ",\"search_start_depth\":" << start_depth
+                << ",\"assumed_no_solution_through\":" << assumed_no_solution_through
+                << ",\"checkpoint_path\":\"" << json_escape(checkpoint_path) << "\""
+                << ",\"metrics_path\":\"" << json_escape(metrics_path) << "\""
+                << ",\"resume_checkpoint\":" << (!no_resume_checkpoint ? "true" : "false");
             if (heuristics.center_bridge_pdb != nullptr) {
                 report
                     << ",\"center_bridge_pdb_path\":\"" << json_escape(center_bridge_path) << "\""
@@ -1059,7 +1788,11 @@ int main(int argc, char** argv) {
                     << ",\"edge_pdb_format\":\"" << pdb_format_name(loaded->format()) << "\""
                     << ",\"edge_pdb_checksum64\":\"" << edge_pdb_checksum64_hex(pdb_checksum) << "\"";
             }
-            report << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false") << "}}\n";
+            report
+                << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false")
+                << ",\"commutation_pruning\":"
+                << (options.commutation_pruning ? "true" : "false")
+                << "}}\n";
         } else {
             report
                 << "fto_proof_report_version=1\n"
@@ -1076,7 +1809,12 @@ int main(int argc, char** argv) {
                 << "gpu_prefix_enabled=" << (gpu_prefix_depth > 0 ? "on" : "off") << "\n"
                 << "gpu_recursive_ida=" << (gpu_recursive_ida ? "on" : "off") << "\n"
                 << "gpu_recursive_depth=" << gpu_recursive_depth << "\n"
-                << "gpu_recursive_batch=" << gpu_recursive_batch_arg << "\n";
+                << "gpu_recursive_batch=" << gpu_recursive_batch_arg << "\n"
+                << "search_start_depth=" << start_depth << "\n"
+                << "assumed_no_solution_through=" << assumed_no_solution_through << "\n"
+                << "checkpoint_path=" << text_quote(checkpoint_path) << "\n"
+                << "metrics_path=" << text_quote(metrics_path) << "\n"
+                << "resume_checkpoint=" << (!no_resume_checkpoint ? "on" : "off") << "\n";
             if (heuristics.center_bridge_pdb != nullptr) {
                 report
                     << "center_bridge_pdb_path=" << text_quote(center_bridge_path) << "\n"
@@ -1098,7 +1836,10 @@ int main(int argc, char** argv) {
                     << "edge_pdb_format=" << pdb_format_name(loaded->format()) << "\n"
                     << "edge_pdb_checksum64=" << edge_pdb_checksum64_hex(pdb_checksum) << "\n";
             }
-            report << "move_ordering=" << (options.move_ordering ? "on" : "off") << "\n";
+            report
+                << "move_ordering=" << (options.move_ordering ? "on" : "off") << "\n"
+                << "commutation_pruning="
+                << (options.commutation_pruning ? "on" : "off") << "\n";
         }
 
         int passed = 0;
@@ -1107,17 +1848,97 @@ int main(int argc, char** argv) {
             FtoState state = state_from_scramble(c.scramble);
             const StateSignature sig = signature_for(state);
             const int initial_h = admissible_heuristic(state, heuristics);
+            const VerifyCheckpoint checkpoint = no_resume_checkpoint
+                ? VerifyCheckpoint{}
+                : load_verify_checkpoint(checkpoint_path, c);
+            const int resumed_completed = checkpoint.reusable
+                ? std::min(checkpoint.completed_no_solution_through, c.max_depth)
+                : -1;
+            const int case_start_depth = std::max(start_depth, resumed_completed + 1);
+            const int case_assumed_no_solution_through =
+                std::max(assumed_no_solution_through, resumed_completed);
+            const std::vector<uint64_t> resumed_nodes_by_depth =
+                resumed_completed >= start_depth ? checkpoint.nodes_by_depth : std::vector<uint64_t>{};
+            const int resume_active_depth = checkpoint.reusable ? checkpoint.active_depth : -1;
+            const uint64_t resume_completed_survivors =
+                resume_active_depth == case_start_depth &&
+                    checkpoint.active_prefix_depth == gpu_prefix_depth
+                    ? checkpoint.completed_survivors
+                    : 0;
+            const uint64_t resume_active_survivor_count =
+                resume_active_depth == case_start_depth &&
+                    checkpoint.active_prefix_depth == gpu_prefix_depth
+                    ? checkpoint.active_survivor_count
+                    : 0;
+            const uint64_t resume_active_depth_nodes =
+                resume_active_depth == case_start_depth &&
+                    checkpoint.active_prefix_depth == gpu_prefix_depth
+                    ? checkpoint.active_depth_nodes
+                    : 0;
+            VerifyMetricsSink metrics_sink;
+            metrics_sink.path = metrics_path;
+            metrics_sink.last_completed_survivors = resume_completed_survivors;
+            metrics_sink.last_active_depth_nodes = resume_active_depth_nodes;
+            metrics_sink.has_last = true;
+            const auto checkpoint_complete_depth =
+                [&](int completed_depth, const std::vector<uint64_t>& nodes_by_depth) {
+                    write_verify_checkpoint(
+                        checkpoint_path,
+                        c,
+                        completed_depth,
+                        -1,
+                        -1,
+                        0,
+                        0,
+                        0,
+                        nodes_by_depth);
+                };
+            const auto checkpoint_active_depth =
+                [&](int active_depth,
+                    uint64_t completed_survivors,
+                    uint64_t active_survivor_count,
+                    uint64_t active_depth_nodes,
+                    const std::vector<uint64_t>& nodes_by_depth,
+                    const GpuIdaDepthRun* gpu_run) {
+                    write_verify_checkpoint(
+                        checkpoint_path,
+                        c,
+                        active_depth - 1,
+                        active_depth,
+                        gpu_prefix_depth,
+                        completed_survivors,
+                        active_survivor_count,
+                        active_depth_nodes,
+                        nodes_by_depth);
+                    write_verify_metrics_snapshot(
+                        metrics_sink,
+                        c,
+                        "active_depth_progress",
+                        active_depth,
+                        gpu_prefix_depth,
+                        completed_survivors,
+                        active_survivor_count,
+                        active_depth_nodes,
+                        gpu_run);
+                };
 
             const auto start = std::chrono::steady_clock::now();
             GpuPrefixProofStats gpu_stats;
             IdaProof proof;
-            if (gpu_prefix_depth > 0) {
+            if (c.max_depth < case_start_depth) {
+                proof.max_depth_searched = case_assumed_no_solution_through;
+                proof.nodes_by_depth = resumed_nodes_by_depth;
+                for (const uint64_t nodes : proof.nodes_by_depth) {
+                    proof.nodes += nodes;
+                }
+            } else if (gpu_prefix_depth > 0) {
                 gpu_stats.enabled = true;
                 gpu_stats.prefix_depth = gpu_prefix_depth;
                 gpu_stats.gpu_ida_enabled = gpu_recursive_ida;
                 gpu_stats.gpu_ida_depth = gpu_recursive_depth;
                 gpu_stats.gpu_ida_batch = static_cast<size_t>(gpu_recursive_batch_arg);
-                std::vector<GpuPrefixNode> prefixes = generate_gpu_prefixes(state, gpu_prefix_depth);
+                std::vector<GpuPrefixNode> prefixes =
+                    generate_gpu_prefixes(state, gpu_prefix_depth, options);
                 gpu_stats.prefixes = static_cast<uint64_t>(prefixes.size());
                 score_gpu_prefixes(
                     prefixes,
@@ -1125,9 +1946,11 @@ int main(int argc, char** argv) {
                     gpu_bridge_pdbs,
                     *gpu_prefix_scorer,
                     static_cast<size_t>(gpu_prefix_batch_arg),
+                    c.max_depth - gpu_prefix_depth,
                     gpu_stats);
                 proof = ida_search_gpu_prefix_filtered(
                     state,
+                    case_start_depth,
                     c.max_depth,
                     heuristics,
                     options,
@@ -1137,14 +1960,32 @@ int main(int argc, char** argv) {
                     gpu_recursive_ida,
                     gpu_recursive_depth,
                     static_cast<size_t>(gpu_recursive_batch_arg),
-                    gpu_stats);
+                    gpu_stats,
+                    resumed_nodes_by_depth,
+                    resume_active_depth,
+                    resume_completed_survivors,
+                    resume_active_survivor_count,
+                    resume_active_depth_nodes,
+                    checkpoint_complete_depth,
+                    checkpoint_active_depth);
             } else {
-                proof = ida_search(state, c.max_depth, heuristics, options);
+                proof = ida_search_depth_range_checkpointed(
+                    state,
+                    case_start_depth,
+                    c.max_depth,
+                    heuristics,
+                    options,
+                    resumed_nodes_by_depth,
+                    checkpoint_complete_depth);
             }
             const auto end = std::chrono::steady_clock::now();
             const auto ms = std::chrono::duration_cast<std::chrono::milliseconds>(end - start).count();
 
-            bool ok = expectation_ok(c, proof);
+            bool ok = expectation_ok_with_assumption(
+                c,
+                proof,
+                case_start_depth,
+                case_assumed_no_solution_through);
             if (proof.found && !solution_solves(state, proof.solution)) ok = false;
 
             if (ok) {
@@ -1176,7 +2017,12 @@ int main(int argc, char** argv) {
                 << ",\"gpu_prefix_enabled\":" << (gpu_prefix_depth > 0 ? "true" : "false")
                 << ",\"gpu_recursive_ida\":" << (gpu_recursive_ida ? "true" : "false")
                 << ",\"gpu_recursive_depth\":" << gpu_recursive_depth
-                << ",\"gpu_recursive_batch\":" << gpu_recursive_batch_arg;
+                << ",\"gpu_recursive_batch\":" << gpu_recursive_batch_arg
+                << ",\"search_start_depth\":" << start_depth
+                << ",\"assumed_no_solution_through\":" << assumed_no_solution_through
+                << ",\"checkpoint_path\":\"" << json_escape(checkpoint_path) << "\""
+                << ",\"metrics_path\":\"" << json_escape(metrics_path) << "\""
+                << ",\"resume_checkpoint\":" << (!no_resume_checkpoint ? "true" : "false");
             if (heuristics.center_bridge_pdb != nullptr) {
                 report
                     << ",\"center_bridge_pdb_path\":\"" << json_escape(center_bridge_path) << "\""
@@ -1202,6 +2048,8 @@ int main(int argc, char** argv) {
             }
             report
                 << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false")
+                << ",\"commutation_pruning\":"
+                << (options.commutation_pruning ? "true" : "false")
                 << "}}\n";
         } else {
             report
@@ -1220,6 +2068,11 @@ int main(int argc, char** argv) {
                 << " gpu_recursive_ida=" << (gpu_recursive_ida ? "on" : "off")
                 << " gpu_recursive_depth=" << gpu_recursive_depth
                 << " gpu_recursive_batch=" << gpu_recursive_batch_arg
+                << " search_start_depth=" << start_depth
+                << " assumed_no_solution_through=" << assumed_no_solution_through
+                << " checkpoint_path=" << text_quote(checkpoint_path)
+                << " metrics_path=" << text_quote(metrics_path)
+                << " resume_checkpoint=" << (!no_resume_checkpoint ? "on" : "off")
                 << " center_bridge_pdb_checksum64="
                 << (heuristics.center_bridge_pdb != nullptr
                     ? center_bridge_pdb_checksum64_hex(center_bridge_checksum)
@@ -1227,6 +2080,8 @@ int main(int argc, char** argv) {
                 << " edge_pdb_checksum64="
                 << (heuristics.edge_pdb != nullptr ? edge_pdb_checksum64_hex(pdb_checksum) : "none")
                 << " move_ordering=" << (options.move_ordering ? "on" : "off")
+                << " commutation_pruning="
+                << (options.commutation_pruning ? "on" : "off")
                 << "\n";
         }
 

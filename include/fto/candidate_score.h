@@ -50,6 +50,7 @@ struct CandidateGpuIdaInput {
     uint8_t prefix_length = 0;
     Move last_move = Move::R;
     bool has_last_move = false;
+    bool commutation_pruning = true;
 };
 
 struct CandidateGpuIdaResult {

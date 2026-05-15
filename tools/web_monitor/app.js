@@ -4,6 +4,8 @@ const logSelect = document.querySelector("#logSelect");
 const chunkRunSelect = document.querySelector("#chunkRunSelect");
 const chunkNewerButton = document.querySelector("#chunkNewerButton");
 const chunkOlderButton = document.querySelector("#chunkOlderButton");
+const proofNewerButton = document.querySelector("#proofNewerButton");
+const proofOlderButton = document.querySelector("#proofOlderButton");
 
 let refreshTimer = null;
 let elapsedTimer = null;
@@ -17,7 +19,9 @@ const appState = {
   manifest: null,
   chunkRun: "",
   chunkOffset: 0,
-  chunkLimit: 30,
+  chunkLimit: 8,
+  proofOffset: 0,
+  proofLimit: 20,
 };
 
 const fmtNumber = (value) => {
@@ -45,6 +49,15 @@ const fmtRate = (value, unit = "eval/s") => {
     maximumFractionDigits: digits,
     minimumFractionDigits: 0,
   }).format(value)} ${unit}`;
+};
+
+const fmtPlainRate = (value, unit) => fmtRate(value, unit);
+
+const fmtBool = (value) => {
+  if (value === true) return "yes";
+  if (value === false) return "no";
+  if (value === undefined || value === null || value === "") return "n/a";
+  return value;
 };
 
 const parseStarted = (value) => {
@@ -100,6 +113,153 @@ const escapeHtml = (value) => String(value ?? "")
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
+const STAT_HELP = {
+  "State": "Whether any FTO search, probe, verifier, manifest, or helper process is currently running.",
+  "Campaign": "The long-running lower-bound campaign log the monitor is reading.",
+  "Edge Reach": "How far the edge-only pattern database has proven edge positions are reachable.",
+  "Candidate Best": "The strongest heuristic score seen in recent candidate-search telemetry.",
+  "Proof LB": "The strongest durable lower bound from verifier proof reports.",
+  "Latest Update": "The newest timestamp seen across monitored logs and artifacts.",
+  "Warnings": "Manifest failures and warnings that need attention before trusting artifacts.",
+  "Candidate Search": "The job that generates and scores many states to find promising verifier targets.",
+  "Probing": "The job that periodically takes the best candidates and asks the verifier to prove deeper bounds.",
+  "Verification": "The job that produces durable proof reports. This is what actually raises the lower bound.",
+  "Branch rate": "How many active-prefix verifier branches were completed per second in the latest metrics window.",
+  "Node rate": "How many verifier search nodes were processed per second in the latest metrics window.",
+  "GPU node rate": "How many verifier nodes were handled inside GPU IDA batches per second in the latest metrics window.",
+  "GPU node share": "The percent of active-depth verifier nodes that have been counted as GPU IDA batch work.",
+  "Avg nodes/branch": "Average active-depth nodes consumed per completed active-prefix branch so far.",
+  "Metric window": "Elapsed time covered by the latest verifier metrics delta.",
+  "Throughput": "How quickly candidate search is evaluating states right now.",
+  "Best Candidate": "The best candidate-search state seen in current telemetry.",
+  "Orbit Pressure": "Extra center-orbit pressure signals used to prefer candidates that may be hard for the verifier.",
+  "GPU Work": "Whether candidate search is recently submitting batches to the GPU.",
+  "PDB Progress": "Progress for pattern database generation when candidate search is not the active job.",
+  "Latest Layer": "The most recent pattern-database BFS layer reported by metadata.",
+  "Recent rate": "Evaluations per second over the newest telemetry window.",
+  "Overall": "Average evaluations per second over the visible run telemetry.",
+  "Evaluated": "How many candidate states this job has scored.",
+  "Unique": "How many distinct candidate states survived duplicate filtering.",
+  "Kept": "How many top candidates were retained in the report.",
+  "Active logs": "How many recent progress logs are still updating.",
+  "Best h": "The largest admissible heuristic value seen for a candidate. Higher is more promising.",
+  "Best edge h": "The edge projection distance for the best candidate.",
+  "Best bridge h": "The best center-bridge projection distance seen for the candidate.",
+  "Edge": "The edge projection distance. Higher usually means a harder edge component.",
+  "Bridge": "The center-bridge projection distance. Higher means that bridge projection is farther from solved.",
+  "Center": "The combined regular-center projection distance used by the heuristic stack.",
+  "Center pair": "The best center-pair projection distance for the candidate.",
+  "Center0": "The distance in center orbit 0.",
+  "Center1": "The distance in center orbit 1.",
+  "Vertex": "The vertex projection distance.",
+  "Sample": "The candidate sample index inside the run.",
+  "Conflict score": "A score for how much the two center orbits resist being improved together.",
+  "Best child h": "Best heuristic value found among one-move children while scoring orbit pressure.",
+  "Escape moves": "How many moves quickly reduce the orbit conflict score. Lower can be more interesting.",
+  "Conflict moves": "How many moves keep or increase orbit conflict pressure.",
+  "Macro used": "Whether the candidate came from an edge-neutral macro mutation.",
+  "GPU work": "The newest GPU batch activity reported by candidate search.",
+  "Batch": "The GPU batch size or batch index reported by the latest GPU event.",
+  "Window": "Wall-clock time covered by the latest GPU scoring window.",
+  "Selected rate": "Evaluations per second for the selected log tail, rather than the aggregate total.",
+  "Selected elapsed": "Elapsed time reported by the selected progress log.",
+  "Cadence": "How often the campaign launches verifier probes.",
+  "Probe depth": "The verifier depth range used for periodic top-candidate probes.",
+  "Probe runs": "How many probe batches have started in this campaign log.",
+  "Completed probes": "How many probe batches have completed in this campaign log.",
+  "Gate filters": "Minimum candidate scores required before probing, so verifier time goes to plausible states.",
+  "Skip existing proofs": "Whether probes avoid re-verifying a candidate that already has a matching proof.",
+  "Certified LB": "The proved lower bound. If no solution exists through depth d, the lower bound is d+1.",
+  "Proved through": "The deepest depth for which the verifier proved no solution for a candidate.",
+  "Nodes": "The number of search nodes explored by the verifier for the proof.",
+  "Proof time": "How long the verifier reported spending on proof search.",
+  "Verifier rate": "Verifier search nodes per second for this proof report.",
+  "GPU IDA rate": "GPU recursive IDA search nodes per second for this proof report.",
+  "GPU IDA nodes": "Verifier search nodes handled by the GPU recursive IDA path for this proof report.",
+  "GPU node %": "Percent of verifier search nodes handled by GPU recursive IDA. Higher means verifier work is moving onto the GPU.",
+  "GPU IDA time": "Verifier-reported time spent in GPU recursive IDA for this proof report.",
+  "GPU IDA batches": "Number of GPU recursive IDA batches submitted by the verifier.",
+  "GPU queue wait": "Time the CPU had to wait for an in-flight GPU verifier batch before it could submit more work.",
+  "GPU prefix time": "Time spent scoring verifier prefixes on the GPU before recursive search.",
+  "Probe runtime": "Elapsed wall-clock time for the most recent probe batch.",
+  "Active depth": "The verifier depth currently being searched. For lower-bound work, finishing this depth with no solution raises the bound.",
+  "Branch progress": "Progress through deterministic GPU-prefix survivor branches for the current verifier depth.",
+  "Branches done": "How many survivor-prefix branches have been fully searched and checkpointed for the active depth.",
+  "Branches left": "How many survivor-prefix branches remain for the active verifier depth.",
+  "Branch total": "Total survivor-prefix branches that must be exhausted for the active verifier depth.",
+  "Active depth nodes": "Verifier nodes counted so far inside the current active depth.",
+  "Checkpoint": "Resumable verifier checkpoint sidecar. Rerunning the verifier command can skip completed depths and branches recorded here.",
+  "Case": "The candidate case that produced the best proof milestone.",
+  "Current proof": "The proof report currently being written by an active verifier process.",
+  "Current case": "The verifier case file currently being checked.",
+  "Current depth": "The no-solution-through depth currently being checked.",
+  "Found solutions": "Rows where the verifier found a solution instead of proving a lower-bound milestone.",
+  "Proof": "Repository-relative path to the proof report.",
+  "Found": "Whether this proof report found a solution. For lower-bound proofs, no is the useful outcome.",
+  "Depth": "The search or PDB depth being reported.",
+  "Target": "The requested final depth for this job.",
+  "Passed": "Rows that completed successfully in a proof or test report.",
+  "Failed": "Rows that failed in a proof or test report. This should stay zero.",
+  "Rows": "Data rows found in this JSONL report.",
+  "Samples": "Candidate samples requested or recorded by this run.",
+  "Mode": "The candidate-search mode or verifier mode used by this report.",
+  "Seed": "The random seed used so this chunk can be reproduced.",
+  "Wall time": "Elapsed real-world time from chunk start to chunk finish.",
+  "Candidate search": "Time spent generating and scoring candidates in this chunk.",
+  "Verify/extract/manifest": "Time spent extracting cases, verifying, and checking artifacts after candidate search.",
+  "Eval/s": "Candidate evaluations per second for this chunk.",
+  "Unique states": "Distinct states after duplicate filtering.",
+  "Best conflict": "Best orbit conflict score found in this report or chunk.",
+  "Macro": "Whether a retained candidate used a mined macro mutation.",
+  "Proof passed": "Verifier cases that completed successfully.",
+  "Proof failed": "Verifier cases that failed or errored. This should stay zero.",
+  "Max proved through": "Deepest no-solution-through depth in this proof report.",
+  "Proof nodes": "Verifier search nodes explored for this chunk or report.",
+  "GPU batches": "Number of candidate scoring batches submitted to the GPU.",
+  "GPU target batch": "Requested candidate batch size for GPU scoring.",
+  "GPU candidates": "Candidate mutations scored through the GPU rank path.",
+  "GPU avg batch": "Average number of candidates per GPU rank batch.",
+  "GPU window": "Time covered by GPU rank mutation work.",
+  "GPU wait": "Time candidate search waited for GPU rank mutation results.",
+  "Bridge GPU lookups": "Center-bridge table lookups performed by GPU scoring.",
+  "Bridge CPU lookups": "Center-bridge table lookups performed by CPU scoring.",
+  "Conflict scoring": "Whether orbit conflict scoring was enabled.",
+  "Conflict scored": "How many candidates received orbit conflict scoring.",
+  "Conflict child scores": "How many child states were scored while measuring orbit pressure.",
+  "Macro rate": "Percent chance of applying a loaded macro during mutation.",
+  "Macros loaded": "How many mined macros were loaded by candidate search.",
+  "Macro attempts": "How many times candidate search tried to use a macro.",
+  "Macro candidates": "How many candidate states came from macro mutation attempts.",
+  "Updated": "When this artifact, log, or report was last modified.",
+  "Path": "Repository-relative path to the artifact or report.",
+  "Table": "The PDB table or checkpoint artifact.",
+  "Kind": "Whether this table is edge-only, center-bridge, or a checkpoint.",
+  "Status": "Current job or chunk status.",
+  "Started": "When this job or chunk started.",
+  "Command": "The command line used to launch this active job.",
+  "Visited": "How many states the PDB generator has marked as reached.",
+  "Coverage": "Percent of the projection state space reached by the generated PDB.",
+  "Frontier": "Number of states in the newest BFS frontier.",
+  "New states": "States newly reached in the latest BFS layer.",
+  "Layer time": "Time spent generating the latest BFS layer.",
+};
+
+const helpFor = (label) => STAT_HELP[label] || `${label}: telemetry from the current run log or report.`;
+
+const statLabel = (label, className = "") => {
+  const classAttr = className ? ` class="${escapeHtml(className)}"` : "";
+  return `<span${classAttr} title="${escapeHtml(helpFor(label))}">${escapeHtml(label)}</span>`;
+};
+
+const applyLabelTooltips = () => {
+  document.querySelectorAll(".label").forEach((node) => {
+    const label = node.textContent.trim();
+    if (label && !node.getAttribute("title")) {
+      node.setAttribute("title", helpFor(label));
+    }
+  });
+};
+
 const get = async (path) => {
   const response = await fetch(path, { cache: "no-store" });
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
@@ -107,7 +267,8 @@ const get = async (path) => {
 };
 
 const setText = (selector, value) => {
-  document.querySelector(selector).textContent = value;
+  const node = document.querySelector(selector);
+  if (node) node.textContent = value;
 };
 
 const empty = (message) => `<p class="muted">${escapeHtml(message)}</p>`;
@@ -118,6 +279,15 @@ const setLoading = (selector, message) => {
   document.querySelector(selector).innerHTML = loading(message);
 };
 
+const setLoadingIfEmpty = (selector, message) => {
+  const node = document.querySelector(selector);
+  if (!node) return;
+  const text = node.textContent.trim();
+  if (!node.innerHTML.trim() || node.querySelector(".loading") || text.startsWith("Open ")) {
+    node.innerHTML = loading(message);
+  }
+};
+
 const setError = (selector, error) => {
   const message = error instanceof Error ? error.message : String(error);
   document.querySelector(selector).innerHTML = errorBlock(message);
@@ -125,8 +295,62 @@ const setError = (selector, error) => {
 
 const detailRows = (pairs) => pairs
   .filter(([, value]) => value !== undefined && value !== null && value !== "")
-  .map(([key, value]) => `<div><span>${escapeHtml(key)}</span><strong>${escapeHtml(fmtNumber(value))}</strong></div>`)
+  .map(([key, value]) => `<div>${statLabel(key)}<strong>${escapeHtml(fmtNumber(value))}</strong></div>`)
   .join("");
+
+const hasValue = (value) => value !== undefined && value !== null && value !== "" && value !== "n/a";
+const positiveValue = (value) => typeof value === "number" ? value > 0 : hasValue(value);
+
+const compactRows = (pairs) => pairs
+  .filter(([, value]) => hasValue(value))
+  .map(([key, value]) => `<div>${statLabel(key)}<strong>${escapeHtml(fmtNumber(value))}</strong></div>`)
+  .join("");
+
+const progressPanel = ({ title, value, detail, rows = [], tone = "" }) => {
+  const body = compactRows(rows);
+  return `
+    <article class="progress-panel ${tone ? `progress-panel-${escapeHtml(tone)}` : ""}">
+      ${statLabel(title, "label")}
+      <strong>${escapeHtml(fmtNumber(value))}</strong>
+      ${hasValue(detail) ? `<small>${escapeHtml(detail)}</small>` : ""}
+      ${body ? `<div class="progress-panel-rows">${body}</div>` : ""}
+    </article>
+  `;
+};
+
+const dataTable = (columns, rows, emptyText) => {
+  if (!rows.length) return empty(emptyText);
+  return `
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>${columns.map((column) => `<th>${statLabel(column.label)}</th>`).join("")}</tr>
+        </thead>
+        <tbody>
+          ${rows.map((row) => `
+            <tr>
+              ${columns.map((column) => {
+                const value = column.value(row);
+                return `<td>${escapeHtml(fmtNumber(value))}</td>`;
+              }).join("")}
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    </div>
+  `;
+};
+
+const fileName = (path) => {
+  if (!path) return path;
+  return String(path).split(/[\\/]/).filter(Boolean).pop() || path;
+};
+
+const proofName = (path) => {
+  const name = fileName(path);
+  const match = String(name).match(/(top\d+_lower\d+\.jsonl)$/);
+  return match ? match[1] : name;
+};
 
 const detailItem = (title, pairs) => `
   <article class="detail-item">
@@ -211,9 +435,16 @@ const parseCandidateProgress = (text = "") => {
       "best_edge_h",
       "best_vertex_h",
       "best_center_h",
+      "best_center0_h",
+      "best_center1_h",
       "best_center_pair_h",
       "best_center_bridge_h",
       "best_bridge_h",
+      "best_orbit_conflict_score",
+      "best_orbit_best_child_h",
+      "best_orbit_escape_moves",
+      "best_orbit_conflict_moves",
+      "best_macro_applied",
       "best_sample",
     ].forEach((key) => {
       if (fields[key] === undefined && latestProgressFields[key] !== undefined) {
@@ -234,15 +465,146 @@ const layerRate = (meta = {}) => {
   return deltaMs > 0 ? latest.new_states / (deltaMs / 1000) : undefined;
 };
 
-const renderOverview = (overview, candidateProgress = null, totalProgress = null) => {
-  setText("#rootPath", overview.root || "");
+const activeGateText = (campaign = {}) => [
+  ["h", campaign.probe_min_h],
+  ["edge", campaign.probe_min_edge],
+  ["bridge", campaign.probe_min_bridge],
+  ["pressure", campaign.probe_min_bridge_pressure],
+  ["center", campaign.probe_min_center],
+  ["pair", campaign.probe_min_center_pair],
+  ["conflict", campaign.probe_min_orbit_conflict],
+  ["escape max", campaign.probe_max_orbit_escape_moves],
+]
+  .filter(([, value]) => typeof value === "number" && value >= 0)
+  .map(([label, value]) => `${label} ${fmtNumber(value)}`)
+  .join(", ");
 
+const epochMs = (value) => {
+  if (!value) return null;
+  const parsed = new Date(value);
+  return Number.isNaN(parsed.getTime()) ? null : parsed.getTime();
+};
+
+const renderProgressStory = (overview, candidateProgress = null, totalProgress = null) => {
+  const campaign = overview.campaign || {};
+  const proofSummary = overview.proof_summary || {};
+  const proof = proofSummary.best || {};
+  const checkpoint = proofSummary.active_checkpoint || overview.latest_verifier_checkpoint || {};
+  const metrics = proofSummary.active_metrics || overview.latest_verifier_metrics || {};
+  const bestH = totalProgress?.best_h ?? candidateProgress?.best_h;
+  const searchRate = totalProgress?.evaluations_per_second_recent ?? candidateProgress?.evaluations_per_second_recent;
+  const candidateState = (totalProgress?.active_logs || candidateProgress) ? "Active" : "Waiting";
+
+  const probeStartMs = epochMs(campaign.latest_probe_start);
+  const probeDoneMs = epochMs(campaign.latest_probe_done);
+  const probeRuns = Number(campaign.probe_runs || 0);
+  const probeDone = Number(campaign.probe_done || 0);
+  const gates = activeGateText(campaign);
+  let probeState = "No campaign";
+  const hasCampaign = Boolean(campaign.run_name);
+  if (hasCampaign) {
+    if (campaign.probes_enabled === false) {
+      probeState = "Off";
+    } else if (probeStartMs && (!probeDoneMs || probeStartMs > probeDoneMs)) {
+      probeState = "Running";
+    } else if (campaign.status === "stale") {
+      probeState = "Stale";
+    } else {
+      probeState = "Armed";
+    }
+  }
+
+  const certified = proofSummary.certified_lower_bound ?? proof.certified_lower_bound;
+  const checkpointCertified = checkpoint.certified_lower_bound;
+  const activeDepth = checkpoint.active_depth;
+  const branchProgress = checkpoint.survivor_progress_percent;
+  const verificationState = activeDepth != null
+    ? `Depth ${fmtNumber(activeDepth)}`
+    : certified == null ? "No proof yet" : `LB ${fmtNumber(certified)}`;
+  const verificationDetail = activeDepth != null
+    ? `${fmtPercent(branchProgress)} branches, proved through ${fmtNumber(checkpoint.completed_no_solution_through)}`
+    : certified == null
+      ? "Waiting for verifier proof rows"
+      : `proved no solution through ${fmtNumber(proof.proved_no_solution_through)}`;
+
+  document.querySelector("#jobStories").innerHTML = [
+    progressPanel({
+      title: "Candidate Search",
+      value: candidateState,
+      detail: bestH == null
+        ? "Finding candidates to hand to probes"
+        : `best h ${fmtNumber(bestH)}, ${fmtRate(searchRate)}`,
+      rows: [
+        ["Recent rate", fmtRate(searchRate)],
+        ["Evaluated", totalProgress?.evaluated ?? candidateProgress?.evaluated],
+        ["Unique", totalProgress?.unique_states ?? candidateProgress?.unique_states],
+        ["Best bridge h", totalProgress?.best_bridge_h ?? candidateProgress?.best_bridge_h],
+      ],
+      tone: candidateState === "Active" ? "accent" : "",
+    }),
+    progressPanel({
+      title: "Probing",
+      value: probeState,
+      detail: campaign.run_name
+        ? `top ${fmtNumber(campaign.probe_top)} candidates, depth ${campaign.probe_depth || "n/a"}`
+        : "No campaign probe policy found",
+      rows: [
+        ["Cadence", hasCampaign && hasValue(campaign.probe_every_chunks) ? `every ${fmtNumber(campaign.probe_every_chunks)} chunks` : undefined],
+        ["Probe depth", hasCampaign ? campaign.probe_depth : undefined],
+        ["Probe runs", hasCampaign ? probeRuns : undefined],
+        ["Completed probes", hasCampaign ? probeDone : undefined],
+        ["Probe runtime", hasValue(campaign.latest_probe_seconds) ? fmtDuration(campaign.latest_probe_seconds) : undefined],
+        ["Gate filters", hasCampaign ? gates : undefined],
+        ["Skip existing proofs", hasCampaign ? fmtBool(campaign.probe_skip_existing_proofs) : undefined],
+      ],
+      tone: probeState === "Running" ? "accent" : "",
+    }),
+    progressPanel({
+      title: "Verification",
+      value: verificationState,
+      detail: verificationDetail,
+      rows: [
+        ["Certified LB", checkpointCertified ?? certified],
+        ["Proved through", proof.proved_no_solution_through],
+        ["Active depth", activeDepth],
+        ["Branch progress", branchProgress == null ? undefined : fmtPercent(branchProgress)],
+        ["Branches done", checkpoint.completed_survivors],
+        ["Branches left", checkpoint.remaining_survivors],
+        ["Branch total", checkpoint.active_survivor_count],
+        ["Branch rate", fmtPlainRate(metrics.branches_per_sec, "branches/s")],
+        ["Node rate", fmtPlainRate(metrics.nodes_per_sec, "nodes/s")],
+        ["GPU node rate", fmtPlainRate(metrics.gpu_nodes_per_sec, "nodes/s")],
+        ["GPU node share", fmtPercent(metrics.delta_gpu_node_percent ?? metrics.gpu_node_percent)],
+        ["Avg nodes/branch", metrics.avg_nodes_per_completed_survivor],
+        ["Metric window", hasValue(metrics.delta_ms) ? fmtDuration(metrics.delta_ms / 1000) : undefined],
+        ["Active depth nodes", checkpoint.active_depth_nodes],
+        ["Nodes", proof.nodes],
+        ["Proof time", hasValue(proof.time_ms) ? fmtDuration(proof.time_ms / 1000) : undefined],
+        ["Case", checkpoint.name ?? proof.case],
+      ],
+      tone: activeDepth != null || certified != null ? "accent" : "",
+    }),
+  ].join("");
+};
+
+const renderOverview = (overview, candidateProgress = null, totalProgress = null) => {
   const state = document.querySelector("#runState");
   state.textContent = overview.active ? "Active" : "Idle";
   state.className = `run-state ${overview.active ? "active" : "idle"}`;
   setText("#runReason", overview.active_reason || "");
-  setText("#latestUpdate", fmtTime(overview.latest_update));
-  setText("#generatedAt", `Refreshed ${fmtTime(overview.generated_at)}`);
+  setText("#topbarUpdate", `Latest ${fmtTime(overview.latest_update)} - refreshed ${fmtTime(overview.generated_at)}`);
+
+  const campaign = overview.campaign || {};
+  const campaignName = campaign.run_name || "";
+  const finishedOrDone = Number(campaign.chunks_finished_estimate ?? (Number(campaign.chunks_done || 0) + Number(campaign.chunks_skipped || 0)));
+  const campaignTotal = campaign.chunks;
+  setText("#campaignStatus", campaignName ? String(campaign.status || "active") : "n/a");
+  setText(
+    "#campaignDetail",
+    campaignName
+      ? `chunks ${fmtNumber(finishedOrDone)} / ${fmtNumber(campaignTotal)} (${fmtPercent(campaign.chunk_completion_percent)}) - probes ${fmtBool(campaign.probes_enabled)} - alerts ${campaign.ntfy_proof_thresholds || "off"}`
+      : "No campaign log found"
+  );
 
   const edge = latestProgress(overview)?.metadata || {};
   const lowerBound = edge.edge_lower_bound;
@@ -267,56 +629,109 @@ const renderOverview = (overview, candidateProgress = null, totalProgress = null
   );
 
   const proof = overview.proof_summary?.best || null;
-  setText("#proofBest", proof?.certified_lower_bound == null ? "n/a" : `LB ${fmtNumber(proof.certified_lower_bound)}`);
+  const activeProofCheckpoint = overview.proof_summary?.active_checkpoint || overview.latest_verifier_checkpoint || null;
+  setText(
+    "#proofBest",
+    activeProofCheckpoint?.active_depth == null
+      ? proof?.certified_lower_bound == null ? "n/a" : `LB ${fmtNumber(proof.certified_lower_bound)}`
+      : `D${fmtNumber(activeProofCheckpoint.active_depth)} ${fmtPercent(activeProofCheckpoint.survivor_progress_percent)}`
+  );
   setText(
     "#proofBestDetail",
-    proof?.proved_no_solution_through == null
+    activeProofCheckpoint?.active_depth != null
+      ? `proved through ${fmtNumber(activeProofCheckpoint.completed_no_solution_through)}, ${fmtNumber(activeProofCheckpoint.remaining_survivors)} branches left`
+      : proof?.proved_no_solution_through == null
       ? "No proof milestone found"
-      : `no solution through ${fmtNumber(proof.proved_no_solution_through)}, ${proof.case || "unnamed case"}`
+      : `proved no solution through ${fmtNumber(proof.proved_no_solution_through)}`
   );
 
   const manifest = overview.manifest || {};
   const warningCount = Number(manifest.warnings || 0) + Number(manifest.failed || 0);
   setText("#warningCount", warningCount);
   setText("#warningSource", manifest.path ? `${manifest.failed || 0} failed, ${manifest.warnings || 0} warnings` : "No manifest");
+  renderProgressStory(overview, candidateProgress, totalProgress);
 
   const counts = overview.counts || {};
   setText("#jobCount", counts.processes || 0);
   setText("#artifactCount", (counts.checkpoints || 0) + (counts.pdbs || 0));
-  setText("#reportCount", (counts.candidate_reports || 0) + (counts.proof_reports || 0));
+  setText("#reportCount", counts.candidate_reports || 0);
+  setText("#proofCount", counts.proof_reports || 0);
   setText("#chunkCount", counts.chunks || 0);
+  applyLabelTooltips();
 };
 
 const renderCurrentProgress = (overview, candidateProgress = null, totalProgress = null) => {
   if (candidateProgress || totalProgress) {
     setText("#progressSource", totalProgress ? "candidate search total" : "candidate search");
+    const recentRate = totalProgress?.evaluations_per_second_recent ?? candidateProgress?.evaluations_per_second_recent;
+    const overallRate = totalProgress?.evaluations_per_second_overall ?? candidateProgress?.evaluations_per_second_overall;
+    const bestH = totalProgress?.best_h ?? candidateProgress?.best_h;
+    const bestEdge = totalProgress?.best_edge_h ?? candidateProgress?.best_edge_h;
+    const bestBridge = totalProgress?.best_bridge_h ?? candidateProgress?.best_bridge_h;
+    const bestCenter = totalProgress?.best_center_h ?? candidateProgress?.best_center_h;
+    const bestCenterPair = totalProgress?.best_center_pair_h ?? candidateProgress?.best_center_pair_h;
+    const conflict = totalProgress?.best_orbit_conflict_score ?? candidateProgress?.best_orbit_conflict_score;
+    const bestChild = totalProgress?.best_orbit_best_child_h ?? candidateProgress?.best_orbit_best_child_h;
+    const escapeMoves = totalProgress?.best_orbit_escape_moves ?? candidateProgress?.best_orbit_escape_moves;
+    const conflictMoves = totalProgress?.best_orbit_conflict_moves ?? candidateProgress?.best_orbit_conflict_moves;
+    const gpuEvent = candidateProgress?.gpu_event ?? totalProgress?.latest_gpu_event;
+    const gpuBatch = candidateProgress?.gpu_batch ?? totalProgress?.latest_gpu_batch;
+    const gpuWindowMs = candidateProgress?.gpu_window_ms ?? totalProgress?.latest_gpu_window_ms;
+    const macroApplied = candidateProgress?.best_macro_applied;
+
     document.querySelector("#currentProgress").innerHTML = [
-      ["Total recent rate", fmtRate(totalProgress?.evaluations_per_second_recent)],
-      ["Total overall rate", fmtRate(totalProgress?.evaluations_per_second_overall)],
-      ["Active logs", totalProgress?.active_logs],
-      ["Total evaluated", totalProgress?.evaluated],
-      ["Total unique states", totalProgress?.unique_states],
-      ["Best h", totalProgress?.best_h ?? candidateProgress?.best_h],
-      ["Selected log rate", fmtRate(candidateProgress?.evaluations_per_second_recent)],
-      ["Selected evaluated", candidateProgress?.evaluated],
-      ["Chunk total", candidateProgress?.total],
-      ["Unique states", candidateProgress?.unique_states],
-      ["Kept", candidateProgress?.kept],
-      ["Best edge h", totalProgress?.best_edge_h ?? candidateProgress?.best_edge_h],
-      ["Best center h", candidateProgress?.best_center_h],
-      ["Best bridge h", totalProgress?.best_bridge_h ?? candidateProgress?.best_bridge_h],
-      ["Selected overall rate", fmtRate(candidateProgress?.evaluations_per_second_overall)],
-      ["GPU event", candidateProgress?.gpu_event],
-      ["GPU batch", candidateProgress?.gpu_batch],
-      ["GPU window", candidateProgress?.gpu_window_ms === undefined ? undefined : `${fmtNumber(candidateProgress.gpu_window_ms)} ms`],
-      ["Rate window", candidateProgress?.rate_window_ms === undefined ? undefined : `${fmtNumber(candidateProgress.rate_window_evaluations)} eval / ${fmtNumber(candidateProgress.rate_window_ms)} ms`],
-      ["Elapsed", candidateProgress?.elapsed_ms === undefined ? undefined : `${fmtNumber(candidateProgress.elapsed_ms)} ms`],
-    ].map(([label, value]) => `
-      <div>
-        <span>${escapeHtml(label)}</span>
-        <strong>${escapeHtml(fmtNumber(value))}</strong>
-      </div>
-    `).join("");
+      progressPanel({
+        title: "Throughput",
+        value: fmtRate(recentRate),
+        detail: totalProgress
+          ? `${fmtNumber(totalProgress.active_logs)} active logs`
+          : hasValue(candidateProgress?.rate_window_ms)
+            ? `${fmtNumber(candidateProgress.rate_window_evaluations)} eval in ${fmtNumber(candidateProgress.rate_window_ms)} ms`
+            : "",
+        rows: [
+          ["Overall", fmtRate(overallRate)],
+          ["Evaluated", totalProgress?.evaluated ?? candidateProgress?.evaluated],
+          ["Unique", totalProgress?.unique_states ?? candidateProgress?.unique_states],
+          ["Kept", candidateProgress?.kept],
+        ],
+        tone: "accent",
+      }),
+      progressPanel({
+        title: "Best Candidate",
+        value: bestH == null ? "waiting" : `h ${fmtNumber(bestH)}`,
+        detail: hasValue(bestEdge) || hasValue(bestBridge)
+          ? `edge ${fmtNumber(bestEdge)}, bridge ${fmtNumber(bestBridge)}`
+          : "",
+        rows: [
+          ["Center", bestCenter],
+          ["Center pair", bestCenterPair],
+          ["Center0", totalProgress?.best_center0_h ?? candidateProgress?.best_center0_h],
+          ["Center1", totalProgress?.best_center1_h ?? candidateProgress?.best_center1_h],
+          ["Vertex", totalProgress?.best_vertex_h ?? candidateProgress?.best_vertex_h],
+          ["Sample", candidateProgress?.best_sample],
+        ],
+      }),
+      progressPanel({
+        title: "Orbit Pressure",
+        value: hasValue(conflict) ? conflict : "not scored",
+        detail: hasValue(bestChild) ? `best child h ${fmtNumber(bestChild)}` : "",
+        rows: [
+          ["Escape moves", escapeMoves],
+          ["Conflict moves", conflictMoves],
+          ["Macro used", macroApplied === undefined ? undefined : fmtBool(macroApplied)],
+        ],
+      }),
+      progressPanel({
+        title: "GPU Work",
+        value: hasValue(gpuEvent) ? gpuEvent : "quiet",
+        detail: hasValue(gpuBatch) ? `batch ${fmtNumber(gpuBatch)}` : "",
+        rows: [
+          ["Window", hasValue(gpuWindowMs) ? `${fmtNumber(gpuWindowMs)} ms` : undefined],
+          ["Selected rate", fmtRate(candidateProgress?.evaluations_per_second_recent)],
+          ["Selected elapsed", hasValue(candidateProgress?.elapsed_ms) ? `${fmtNumber(candidateProgress.elapsed_ms)} ms` : undefined],
+        ],
+      }),
+    ].join("");
     return;
   }
 
@@ -331,24 +746,32 @@ const renderCurrentProgress = (overview, candidateProgress = null, totalProgress
   const layer = meta.latest_layer || {};
   const statesPerSecond = layerRate(meta);
   const title = progress.name || progress.checkpoint_dir || progress.table_path || progress.path;
-  setText("#progressSource", title || "");
+  setText("#progressSource", "");
 
   document.querySelector("#currentProgress").innerHTML = [
-    ["Completed depth", meta.completed_depth ?? meta.max_depth_completed],
-    ["Target depth", meta.target_max_depth],
-    ["Visited", meta.visited],
-    ["Coverage", fmtPercent(meta.edge_coverage_percent)],
-    ["Frontier", meta.frontier_size],
-    ["Latest new states", layer.new_states],
-    ["Layer rate", fmtRate(statesPerSecond, "states/s")],
-    ["Layer time", layer.elapsed_ms === undefined ? undefined : `${fmtNumber(layer.elapsed_ms)} ms`],
-    ["GPU", meta.cuda_device_name],
-  ].map(([label, value]) => `
-    <div>
-      <span>${escapeHtml(label)}</span>
-      <strong>${escapeHtml(fmtNumber(value))}</strong>
-    </div>
-  `).join("");
+    progressPanel({
+      title: "PDB Progress",
+      value: meta.completed_depth ?? meta.max_depth_completed,
+      detail: hasValue(meta.target_max_depth) ? `target ${fmtNumber(meta.target_max_depth)}` : "",
+      rows: [
+        ["Visited", meta.visited],
+        ["Coverage", fmtPercent(meta.edge_coverage_percent)],
+        ["Frontier", meta.frontier_size],
+      ],
+      tone: "accent",
+    }),
+    progressPanel({
+      title: "Latest Layer",
+      value: fmtRate(statesPerSecond, "states/s"),
+      detail: hasValue(layer.depth) ? `depth ${fmtNumber(layer.depth)}` : "",
+      rows: [
+        ["New states", layer.new_states],
+        ["Layer time", layer.elapsed_ms === undefined ? undefined : `${fmtNumber(layer.elapsed_ms)} ms`],
+        ["Updated", fmtTime(progress.mtime)],
+        ["Path", title],
+      ],
+    }),
+  ].join("");
 };
 
 const renderProcesses = (data) => {
@@ -357,17 +780,36 @@ const renderProcesses = (data) => {
     ? processes.map((process) => {
         const started = parseStarted(process.started);
         const elapsedAttr = started ? ` data-started-epoch="${started.getTime()}"` : "";
+        const command = process.command || process.name || "";
+        const proof = process.proof_activity || {};
+        const checkpoint = proof.checkpoint || {};
+        const metrics = proof.metrics || {};
         return `
-          <article class="detail-item">
+          <article class="detail-item job-item">
             <h4>${escapeHtml(commandName(process.command || process.name))}</h4>
             <div class="elapsed"${elapsedAttr}>${escapeHtml(fmtElapsed(started))}</div>
             <div class="detail-rows">
               ${detailRows([
-                ["PID", process.pid],
+                ["Current proof", proof.proof_name],
+                ["Current case", proof.case_name],
+                ["Current depth", proof.depth],
+                ["Active depth", checkpoint.active_depth],
+                ["Branch progress", checkpoint.survivor_progress_percent == null ? undefined : fmtPercent(checkpoint.survivor_progress_percent)],
+                ["Branches done", checkpoint.completed_survivors],
+                ["Branches left", checkpoint.remaining_survivors],
+                ["Branch total", checkpoint.active_survivor_count],
+                ["Branch rate", fmtPlainRate(metrics.branches_per_sec, "branches/s")],
+                ["Node rate", fmtPlainRate(metrics.nodes_per_sec, "nodes/s")],
+                ["GPU node rate", fmtPlainRate(metrics.gpu_nodes_per_sec, "nodes/s")],
+                ["GPU node share", fmtPercent(metrics.delta_gpu_node_percent ?? metrics.gpu_node_percent)],
+                ["Metric window", hasValue(metrics.delta_ms) ? fmtDuration(metrics.delta_ms / 1000) : undefined],
+                ["Proved through", checkpoint.completed_no_solution_through],
+                ["Active depth nodes", checkpoint.active_depth_nodes],
+                ["Checkpoint", checkpoint.path],
                 ["Started at", started ? fmtTime(started) : undefined],
-                ["Command", process.command],
               ])}
             </div>
+            ${command ? `<div class="command-block">${statLabel("Command")}<pre>${escapeHtml(command)}</pre></div>` : ""}
           </article>
         `;
       }).join("")
@@ -376,53 +818,31 @@ const renderProcesses = (data) => {
 };
 
 const renderCheckpoints = (data) => {
-  const checkpoints = (data.checkpoints || []).slice(0, 10);
-  document.querySelector("#checkpoints").innerHTML = checkpoints.length
-    ? checkpoints.map((checkpoint) => {
-        const meta = checkpoint.metadata || {};
-        const layer = meta.latest_layer || {};
-        return detailItem(checkpoint.name, [
-          ["Depth", meta.completed_depth],
-          ["Target", meta.target_max_depth],
-          ["Visited", meta.visited],
-          ["Coverage", fmtPercent(meta.edge_coverage_percent)],
-          ["Frontier", meta.frontier_size],
-          ["Latest new states", layer.new_states],
-          ["Layer rate", fmtRate(layerRate(meta), "states/s")],
-          ["Engine", meta.engine],
-          ["GPU", meta.cuda_device_name],
-          ["Updated", fmtTime(checkpoint.mtime)],
-          ["Path", checkpoint.checkpoint_dir],
-          ["Table checksum", meta.table_checksum64],
-          ["Frontier checksum", meta.frontier_checksum64],
-        ]);
-      }).join("")
-    : empty("No checkpoint metadata found.");
+  const checkpoints = (data.checkpoints || []).slice(0, 50);
+  document.querySelector("#checkpoints").innerHTML = dataTable([
+    { label: "Table", value: (item) => item.name },
+    { label: "Depth", value: (item) => item.metadata?.completed_depth ?? item.metadata?.max_depth_completed },
+    { label: "Target", value: (item) => item.metadata?.target_max_depth },
+    { label: "Visited", value: (item) => item.metadata?.visited },
+    { label: "Coverage", value: (item) => fmtPercent(item.metadata?.edge_coverage_percent) },
+    { label: "Frontier", value: (item) => item.metadata?.frontier_size },
+    { label: "Updated", value: (item) => fmtTime(item.mtime) },
+    { label: "Path", value: (item) => item.checkpoint_dir },
+  ], checkpoints, "No checkpoint metadata found.");
 };
 
 const renderPdbs = (data) => {
-  const pdbs = (data.pdbs || []).slice(0, 10);
-  document.querySelector("#pdbs").innerHTML = pdbs.length
-    ? pdbs.map((pdb) => {
-        const meta = pdb.metadata || {};
-        return detailItem(pdb.name, [
-          ["Type", pdb.pdb_kind === "center_bridge" ? "center bridge" : "edge"],
-          ["Depth", meta.max_depth_completed],
-          ["Visited", meta.visited],
-          ["Coverage", fmtPercent(meta.bridge_coverage_percent ?? meta.edge_coverage_percent)],
-          ["Layer rate", fmtRate(layerRate(meta), "states/s")],
-          ["Bridge full orbit", meta.full_orbit],
-          ["Bridge mask orbit", meta.mask_orbit],
-          ["Bridge mask color", meta.mask_color],
-          ["Validation", meta.validation_ok === true ? "ok" : meta.validation_run === false ? "not run" : meta.validation_ok],
-          ["Checksum", meta.checksum64],
-          ["Engine", meta.engine],
-          ["GPU", meta.cuda_device_name],
-          ["Updated", fmtTime(pdb.mtime)],
-          ["Path", pdb.table_path],
-        ]);
-      }).join("")
-    : empty("No PDB sidecar metadata found.");
+  const pdbs = (data.pdbs || []).slice(0, 80);
+  document.querySelector("#pdbs").innerHTML = dataTable([
+    { label: "Table", value: (item) => item.name },
+    { label: "Kind", value: (item) => item.pdb_kind === "center_bridge" ? "center bridge" : "edge" },
+    { label: "Depth", value: (item) => item.metadata?.max_depth_completed },
+    { label: "Visited", value: (item) => item.metadata?.visited },
+    { label: "Coverage", value: (item) => fmtPercent(item.metadata?.bridge_coverage_percent ?? item.metadata?.edge_coverage_percent) },
+    { label: "Validation", value: (item) => item.metadata?.validation_ok === true ? "ok" : item.metadata?.validation_run === false ? "not run" : item.metadata?.validation_ok },
+    { label: "Updated", value: (item) => fmtTime(item.mtime) },
+    { label: "Path", value: (item) => item.table_path },
+  ], pdbs, "No PDB sidecar metadata found.");
 };
 
 const renderReports = (data) => {
@@ -437,6 +857,10 @@ const renderReports = (data) => {
           ["Best h", best.initial_h],
           ["Best edge h", best.edge_h],
           ["Best bridge h", best.center_bridge_h ?? best.bridge_h],
+          ["Best conflict", best.orbit_conflict_score],
+          ["Best child h", best.orbit_best_child_h],
+          ["Escape moves", best.orbit_escape_moves],
+          ["Macro", best.macro_applied ? best.macro_length ?? "yes" : "no"],
           ["Best center h", best.center_h],
           ["Best sample", best.sample],
           ["Best source", run.best_path],
@@ -446,7 +870,7 @@ const renderReports = (data) => {
       }).join("")
     : empty("No candidate runs found.");
 
-  const renderGroup = (reports, emptyText) => reports.length
+  const renderCandidateGroup = (reports, emptyText) => reports.length
     ? reports.slice(0, 10).map((report) => {
         const summary = report.summary || {};
         const header = report.header || {};
@@ -458,18 +882,71 @@ const renderReports = (data) => {
           ["Failed", summary.failed],
           ["Max proved through", report.max_proved_no_solution_through],
           ["Certified LB", report.certified_lower_bound],
+          ["Proof nodes", report.total_nodes],
+          ["Proof time", positiveValue(report.total_time_ms) ? fmtDuration(report.total_time_ms / 1000) : undefined],
+          ["Verifier rate", positiveValue(report.nodes_per_second) ? fmtPlainRate(report.nodes_per_second, "nodes/s") : undefined],
+          ["GPU prefix time", positiveValue(report.gpu_prefix_score_ms) ? fmtDuration(report.gpu_prefix_score_ms / 1000) : undefined],
+          ["GPU IDA nodes", positiveValue(report.gpu_ida_nodes) ? report.gpu_ida_nodes : undefined],
+          ["GPU node %", positiveValue(report.gpu_ida_node_percent) ? fmtPercent(report.gpu_ida_node_percent) : undefined],
+          ["GPU IDA time", positiveValue(report.gpu_ida_ms) ? fmtDuration(report.gpu_ida_ms / 1000) : undefined],
+          ["GPU IDA rate", positiveValue(report.gpu_ida_nodes_per_second) ? fmtPlainRate(report.gpu_ida_nodes_per_second, "nodes/s") : undefined],
+          ["GPU IDA batches", positiveValue(report.gpu_ida_batches) ? report.gpu_ida_batches : undefined],
+          ["GPU queue wait", positiveValue(report.gpu_ida_queue_wait_ms) ? fmtDuration(report.gpu_ida_queue_wait_ms / 1000) : undefined],
           ["GPU prefix", summary.gpu_prefix_enabled ?? header.gpu_prefix_enabled],
           ["GPU prefix depth", summary.gpu_prefix_depth ?? header.gpu_prefix_depth],
           ["GPU IDA", summary.gpu_recursive_ida ?? header.gpu_recursive_ida],
           ["GPU IDA depth", summary.gpu_recursive_depth ?? header.gpu_recursive_depth],
+          ["Orbit conflict scoring", summary.orbit_conflict_scoring ?? header.orbit_conflict_scoring],
+          ["Macro rate", summary.macro_mutation_rate ?? header.macro_mutation_rate],
+          ["Macros loaded", summary.macro_count ?? header.macro_count],
           ["Mode", summary.mode ?? header.mode],
           ["Updated", fmtTime(report.mtime)],
           ["Errors", report.errors?.length || 0],
         ]);
       }).join("")
     : empty(emptyText);
-  document.querySelector("#candidateReports").innerHTML = renderGroup(data.candidates || [], "No candidate JSONL reports found.");
-  document.querySelector("#proofReports").innerHTML = renderGroup(data.proofs || [], "No proof JSONL reports found.");
+
+  document.querySelector("#candidateReports").innerHTML = renderCandidateGroup(data.candidates || [], "No candidate JSONL reports found.");
+};
+
+const proofColumns = [
+  { label: "Proof", value: (report) => proofName(report.path) },
+  { label: "Rows", value: (report) => report.rows },
+  { label: "Passed", value: (report) => report.summary?.passed },
+  { label: "Failed", value: (report) => report.summary?.failed },
+  { label: "Found", value: (report) => positiveValue(report.found_count) ? report.found_count : "no" },
+  { label: "Proved through", value: (report) => report.max_proved_no_solution_through },
+  { label: "Certified LB", value: (report) => report.certified_lower_bound },
+  { label: "Proof nodes", value: (report) => report.total_nodes },
+  { label: "Proof time", value: (report) => positiveValue(report.total_time_ms) ? fmtDuration(report.total_time_ms / 1000) : undefined },
+  { label: "Verifier rate", value: (report) => positiveValue(report.nodes_per_second) ? fmtPlainRate(report.nodes_per_second, "nodes/s") : undefined },
+  { label: "GPU prefix time", value: (report) => positiveValue(report.gpu_prefix_score_ms) ? fmtDuration(report.gpu_prefix_score_ms / 1000) : undefined },
+  { label: "GPU IDA nodes", value: (report) => positiveValue(report.gpu_ida_nodes) ? report.gpu_ida_nodes : undefined },
+  { label: "GPU node %", value: (report) => positiveValue(report.gpu_ida_node_percent) ? fmtPercent(report.gpu_ida_node_percent) : undefined },
+  { label: "GPU IDA time", value: (report) => positiveValue(report.gpu_ida_ms) ? fmtDuration(report.gpu_ida_ms / 1000) : undefined },
+  { label: "GPU IDA rate", value: (report) => positiveValue(report.gpu_ida_nodes_per_second) ? fmtPlainRate(report.gpu_ida_nodes_per_second, "nodes/s") : undefined },
+  { label: "GPU IDA batches", value: (report) => positiveValue(report.gpu_ida_batches) ? report.gpu_ida_batches : undefined },
+  { label: "GPU queue wait", value: (report) => positiveValue(report.gpu_ida_queue_wait_ms) ? fmtDuration(report.gpu_ida_queue_wait_ms / 1000) : undefined },
+  { label: "Updated", value: (report) => fmtTime(report.mtime) },
+];
+
+const renderProofs = (data) => {
+  const proofReports = data.proofs || [];
+  const total = data.total || 0;
+  const offset = data.offset || 0;
+  const limit = data.limit || appState.proofLimit;
+  appState.proofOffset = offset;
+  setText("#proofCount", total);
+
+  const first = total === 0 ? 0 : offset + 1;
+  const last = Math.min(total, offset + proofReports.length);
+  setText("#proofPageInfo", total === 0 ? "No proofs" : `${fmtNumber(first)}-${fmtNumber(last)} of ${fmtNumber(total)}`);
+  proofNewerButton.disabled = offset <= 0;
+  proofOlderButton.disabled = offset + limit >= total;
+
+  document.querySelector("#proofReports").innerHTML = dataTable([
+    ...proofColumns,
+  ], proofReports, "No proof JSONL reports found.");
 };
 
 const renderChunks = (data) => {
@@ -504,58 +981,30 @@ const renderChunks = (data) => {
   chunkNewerButton.disabled = offset <= 0;
   chunkOlderButton.disabled = offset + limit >= total;
 
-  const path = (chunk, key) => chunk.paths?.[key]?.path;
   const proofTime = (proof = {}) => (
     typeof proof.total_time_ms === "number" ? fmtDuration(proof.total_time_ms / 1000) : undefined
   );
-  const msValue = (value) => (typeof value === "number" ? `${fmtNumber(value)} ms` : undefined);
 
-  document.querySelector("#chunks").innerHTML = chunks.length
-    ? chunks.map((chunk) => {
-        const best = chunk.best || {};
-        const summary = chunk.candidate_summary || {};
-        const proof = chunk.proof || {};
-        return detailItem(`${chunk.run_name} chunk ${String(chunk.chunk).padStart(4, "0")}`, [
-          ["Status", chunk.skip_reason ? `${chunk.status}: ${chunk.skip_reason}` : chunk.status],
-          ["Started", fmtTime(chunk.started)],
-          ["Finished", fmtTime(chunk.finished)],
-          ["Wall time", fmtDuration(chunk.wall_seconds)],
-          ["Candidate search", fmtDuration(chunk.search_seconds)],
-          ["Verify/extract/manifest", fmtDuration(chunk.verify_seconds)],
-          ["Mode", summary.mode],
-          ["Seed", chunk.seed],
-          ["Evaluated", chunk.evaluated],
-          ["Eval/s", fmtRate(chunk.evaluations_per_second)],
-          ["Unique states", chunk.unique_states],
-          ["Kept", chunk.kept],
-          ["Best h", best.h],
-          ["Best edge h", best.edge_h],
-          ["Best bridge h", best.bridge_h],
-          ["Best center h", best.center_h],
-          ["Best center-pair h", best.center_pair_h],
-          ["Best sample", best.sample],
-          ["Proof passed", proof.passed],
-          ["Proof failed", proof.failed],
-          ["Max proved through", proof.max_proved_no_solution_through],
-          ["Certified LB", proof.certified_lower_bound],
-          ["Proof nodes", proof.total_nodes],
-          ["Proof time", proofTime(proof)],
-          ["GPU batches", summary.gpu_batches],
-          ["GPU target batch", summary.gpu_target_batch],
-          ["GPU candidates", summary.gpu_rank_mutation_candidates],
-          ["GPU avg batch", summary.gpu_rank_mutation_avg_batch],
-          ["GPU window", msValue(summary.gpu_rank_mutation_window_ms)],
-          ["GPU wait", msValue(summary.gpu_rank_mutation_wait_ms)],
-          ["Bridge GPU lookups", summary.bridge_lookups_gpu],
-          ["Bridge CPU lookups", summary.bridge_lookups_cpu],
-          ["Candidate report", path(chunk, "candidates")],
-          ["Proof report", path(chunk, "proofs")],
-          ["Progress log", path(chunk, "progress_log")],
-          ["Updated", fmtTime(chunk.latest_update)],
-          ["Errors", chunk.errors?.length || 0],
-        ]);
-      }).join("")
-    : empty("No chunk logs found for this selection.");
+  document.querySelector("#chunks").innerHTML = dataTable([
+    { label: "Chunk", value: (chunk) => `${chunk.run_name} #${String(chunk.chunk).padStart(4, "0")}` },
+    { label: "Status", value: (chunk) => chunk.skip_reason ? `${chunk.status}: ${chunk.skip_reason}` : chunk.status },
+    { label: "Wall time", value: (chunk) => fmtDuration(chunk.wall_seconds) },
+    { label: "Candidate search", value: (chunk) => fmtDuration(chunk.search_seconds) },
+    { label: "Verify/extract/manifest", value: (chunk) => fmtDuration(chunk.verify_seconds) },
+    { label: "Eval/s", value: (chunk) => fmtRate(chunk.evaluations_per_second) },
+    { label: "Best h", value: (chunk) => chunk.best?.h },
+    { label: "Best bridge h", value: (chunk) => chunk.best?.bridge_h },
+    { label: "Proof", value: (chunk) => {
+      const proof = chunk.proof || {};
+      return proof.certified_lower_bound ? `LB ${fmtNumber(proof.certified_lower_bound)}` : proof.max_proved_no_solution_through != null ? `through ${fmtNumber(proof.max_proved_no_solution_through)}` : "";
+    } },
+    { label: "Proof nodes", value: (chunk) => chunk.proof?.total_nodes },
+    { label: "Proof time", value: (chunk) => proofTime(chunk.proof) },
+    { label: "Verifier rate", value: (chunk) => positiveValue(chunk.proof?.nodes_per_second) ? fmtPlainRate(chunk.proof.nodes_per_second, "nodes/s") : undefined },
+    { label: "GPU node %", value: (chunk) => positiveValue(chunk.proof?.gpu_ida_node_percent) ? fmtPercent(chunk.proof.gpu_ida_node_percent) : undefined },
+    { label: "GPU IDA rate", value: (chunk) => positiveValue(chunk.proof?.gpu_ida_nodes_per_second) ? fmtPlainRate(chunk.proof.gpu_ida_nodes_per_second, "nodes/s") : undefined },
+    { label: "Updated", value: (chunk) => fmtTime(chunk.latest_update) },
+  ], chunks, "No chunk logs found for this selection.");
 };
 
 const renderManifest = (overview) => {
@@ -564,7 +1013,6 @@ const renderManifest = (overview) => {
     document.querySelector("#manifest").innerHTML = empty("No handoff manifest found.");
     return;
   }
-  const devices = manifest.cuda_devices || [];
   document.querySelector("#manifest").innerHTML = [
     detailItem("Manifest", [
       ["Artifacts", manifest.artifact_count],
@@ -574,14 +1022,6 @@ const renderManifest = (overview) => {
       ["Updated", fmtTime(manifest.mtime)],
       ["Path", manifest.path],
     ]),
-    ...devices.map((device) => detailItem(device.name || "CUDA device", [
-      ["CC", device.cc],
-      ["SMs", device.sms],
-      ["Memory bytes", device.global_mem_bytes],
-      ["Clock kHz", device.clock_khz],
-      ["Memory clock kHz", device.memory_clock_khz],
-      ["Bus width bits", device.memory_bus_width_bits],
-    ])),
   ].join("");
 };
 
@@ -632,44 +1072,56 @@ const loadProofSummary = async (generation) => {
 };
 
 const loadArtifacts = async (generation) => {
-  setLoading("#checkpoints", "Loading checkpoints...");
-  setLoading("#pdbs", "Loading PDB tables...");
-  get("/api/checkpoints?limit=10")
-    .then((data) => {
-      if (generation === refreshGeneration) renderCheckpoints(data);
-    })
-    .catch((error) => {
-      if (generation === refreshGeneration) setError("#checkpoints", error);
-    });
-  get("/api/pdbs?limit=10")
+  setLoadingIfEmpty("#pdbs", "Loading PDB tables...");
+  setLoadingIfEmpty("#checkpoints", "Loading checkpoints...");
+  get("/api/pdbs?limit=80")
     .then((data) => {
       if (generation === refreshGeneration) renderPdbs(data);
     })
     .catch((error) => {
       if (generation === refreshGeneration) setError("#pdbs", error);
     });
+  get("/api/checkpoints?limit=50")
+    .then((data) => {
+      if (generation === refreshGeneration) renderCheckpoints(data);
+    })
+    .catch((error) => {
+      if (generation === refreshGeneration) setError("#checkpoints", error);
+    });
 };
 
 const loadReports = async (generation) => {
-  setLoading("#candidateRuns", "Loading candidate runs...");
-  setLoading("#candidateReports", "Loading candidate reports...");
-  setLoading("#proofReports", "Loading proof reports...");
+  setLoadingIfEmpty("#candidateRuns", "Loading candidate runs...");
+  setLoadingIfEmpty("#candidateReports", "Loading candidate reports...");
   try {
     const data = await get("/api/reports?limit=20");
     if (generation !== refreshGeneration) return;
-    appState.proofSummary = data.proof_summary || appState.proofSummary;
     renderReports(data);
     renderTopFromState();
   } catch (error) {
     if (generation !== refreshGeneration) return;
     setError("#candidateRuns", error);
     setError("#candidateReports", error);
-    setError("#proofReports", error);
+  }
+};
+
+const loadProofs = async (generation) => {
+  setLoadingIfEmpty("#proofReports", `Loading ${fmtNumber(appState.proofLimit)} proofs...`);
+  const params = new URLSearchParams({
+    limit: String(appState.proofLimit),
+    offset: String(appState.proofOffset),
+  });
+  try {
+    const data = await get(`/api/proofs?${params.toString()}`);
+    if (generation !== refreshGeneration) return;
+    renderProofs(data);
+  } catch (error) {
+    if (generation === refreshGeneration) setError("#proofReports", error);
   }
 };
 
 const loadChunks = async (generation) => {
-  setLoading("#chunks", "Loading chunk history...");
+  setLoadingIfEmpty("#chunks", `Loading ${fmtNumber(appState.chunkLimit)} chunks...`);
   const params = new URLSearchParams({
     limit: String(appState.chunkLimit),
     offset: String(appState.chunkOffset),
@@ -685,7 +1137,7 @@ const loadChunks = async (generation) => {
 };
 
 const loadManifest = async (generation) => {
-  setLoading("#manifest", "Loading manifest...");
+  setLoadingIfEmpty("#manifest", "Loading manifest...");
   try {
     const data = await get("/api/manifest");
     if (generation !== refreshGeneration) return;
@@ -705,6 +1157,10 @@ const loadOpenLazySections = (generation, force = false) => {
   if (isOpen("#reportsDetails") && shouldLoadLazy("reports", force, 30000)) {
     lazyLastLoaded.reports = Date.now();
     loadReports(generation);
+  }
+  if (isOpen("#proofsDetails") && shouldLoadLazy("proofs", force, 30000)) {
+    lazyLastLoaded.proofs = Date.now();
+    loadProofs(generation);
   }
   if (isOpen("#chunksDetails") && shouldLoadLazy("chunks", force, 30000)) {
     lazyLastLoaded.chunks = Date.now();
@@ -786,6 +1242,16 @@ chunkOlderButton.addEventListener("click", () => {
   lazyLastLoaded.chunks = 0;
   loadChunks(refreshGeneration);
 });
+proofNewerButton.addEventListener("click", () => {
+  appState.proofOffset = Math.max(0, appState.proofOffset - appState.proofLimit);
+  lazyLastLoaded.proofs = 0;
+  loadProofs(refreshGeneration);
+});
+proofOlderButton.addEventListener("click", () => {
+  appState.proofOffset += appState.proofLimit;
+  lazyLastLoaded.proofs = 0;
+  loadProofs(refreshGeneration);
+});
 document.querySelectorAll("[data-lazy-section]").forEach((details) => {
   details.addEventListener("toggle", () => {
     if (details.open) loadOpenLazySections(refreshGeneration, true);
@@ -793,15 +1259,16 @@ document.querySelectorAll("[data-lazy-section]").forEach((details) => {
 });
 
 setLoading("#processes", "Loading active jobs...");
+setLoading("#jobStories", "Loading job stories...");
 setLoading("#currentProgress", "Loading current progress...");
 document.querySelector("#logPreview").textContent = "Loading recent log...";
 setLoading("#checkpoints", "Open Artifacts to load checkpoints.");
 setLoading("#pdbs", "Open Artifacts to load PDB tables.");
 setLoading("#candidateRuns", "Open Reports to load candidate runs.");
 setLoading("#candidateReports", "Open Reports to load candidate reports.");
-setLoading("#proofReports", "Open Reports to load proof reports.");
+setLoading("#proofReports", "Open Proofs to load proof reports.");
 setLoading("#chunks", "Open Chunks to browse chunk history.");
-setLoading("#manifest", "Open Manifest / GPU to load manifest details.");
+setLoading("#manifest", "Open Manifest to load manifest details.");
 
 refresh().catch((error) => {
   document.querySelector("#logPreview").textContent = error.message;

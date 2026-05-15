@@ -23,6 +23,7 @@ struct HeuristicSet {
 
 struct IdaOptions {
     bool move_ordering = true;
+    bool commutation_pruning = true;
 };
 
 struct IdaResult {
@@ -57,20 +58,33 @@ struct ProjectionPdbSummary {
 
 int vertex_pdb_distance(const FtoState& state);
 int vertex_pdb_diameter();
+std::array<int, 2> center_orbit_pdb_distances(const FtoState& state);
+int center_pdb_distance_bounded(const FtoState& state, int cutoff);
 int center_pdb_distance(const FtoState& state);
 std::array<int, 2> center_orbit_pdb_diameters();
 std::array<ProjectionPdbSummary, 2> center_orbit_pdb_summaries();
+int center_pair_pdb_distance_bounded(const FtoState& state, int cutoff);
 int center_pair_pdb_distance(const FtoState& state);
 std::array<int, 16> center_pair_pdb_diameters();
 std::array<ProjectionPdbSummary, 16> center_pair_pdb_summaries();
 int center_bridge_heuristic_distance(const FtoState& state, const CenterBridgePdb& pdb);
 int admissible_heuristic(const FtoState& state, const HeuristicSet& heuristics);
+int admissible_heuristic_bounded(
+    const FtoState& state,
+    const HeuristicSet& heuristics,
+    int cutoff);
 IdaProof ida_search(
     const FtoState& start,
     int max_depth,
     const HeuristicSet& heuristics);
 IdaProof ida_search(
     const FtoState& start,
+    int max_depth,
+    const HeuristicSet& heuristics,
+    const IdaOptions& options);
+IdaProof ida_search_depth_range(
+    const FtoState& start,
+    int min_depth,
     int max_depth,
     const HeuristicSet& heuristics,
     const IdaOptions& options);

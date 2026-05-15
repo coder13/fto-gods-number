@@ -29,6 +29,57 @@ It keeps a population of active walks, expands each walk, scores rank mutations
 on the GPU, CPU-scores smaller full-state projections for survivors, then keeps
 the best active walks for the next step.
 
+## Orbit Conflict Scoring
+
+`--orbit-conflict-scoring` adds a search-only hardness metric. For each kept
+candidate, the finder scores the legal next moves and records whether the state
+has easy escapes or whether improving one orbit tends to worsen another.
+
+Reported fields:
+
+```text
+center0_h
+center1_h
+orbit_conflict_score
+orbit_best_child_h
+orbit_escape_moves
+orbit_stagnating_moves
+orbit_conflict_moves
+orbit_multi_improve_moves
+orbit_legal_moves
+```
+
+This is not an admissible verifier heuristic. It only changes candidate
+ordering and telemetry. The verifier still uses `max(...)` over admissible
+projection distances.
+
+## Stabilizer Macro Mutations
+
+`--macro-file path` loads JSONL output from `fto_mine_stabilizers`.
+`--macro-mutation-rate N` uses those macros as occasional mutation operators.
+
+Current support:
+
+```text
+hill-climb
+gpu-rank-beam
+```
+
+Reported fields:
+
+```text
+macro_applied
+macro_length
+macro_source
+macro_mutation_attempts
+macro_mutation_candidates
+macro_mutation_skipped_boundary
+```
+
+Macros are candidate-generation moves only. They are not verifier pruning
+rules. Use low rates first because macro children are full CPU-materialized
+states added alongside the GPU beam.
+
 ## Unique Beam Expansion
 
 A one-ply append has only 14 legal children after excluding the current face.
@@ -72,6 +123,16 @@ center_pair >= 6
 These gates do not change proof correctness. They only decide whether a
 candidate is worth spending verifier time on.
 
+Conflict-aware gates are also available:
+
+```text
+--MinOrbitConflictScore N
+--MaxOrbitEscapeMoves N
+```
+
+Use them cautiously at first. They are search-quality filters, not correctness
+requirements.
+
 Existing proofs are reused only when the proof scramble matches the current
 candidate and the proof is deep enough or found a solution.
 
@@ -83,6 +144,9 @@ Good signs:
 beam_expand_depth=2
 effective_beam_neighbors_per_step near the requested fanout, up to 196
 gpu_rank_prefix_mutations increasing
+orbit_conflict_scoring=true
+high orbit_conflict_score with low orbit_escape_moves
+macro_mutation_candidates rising when macro files are enabled
 candidate_gpu event=submit/done steady
 best h=13 with improving bridge_pressure / center_pair
 proof rows reaching proved_no_solution_through=17

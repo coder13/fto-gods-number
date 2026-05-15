@@ -11,9 +11,9 @@
     <header class="topbar">
       <div>
         <h1>FTO Solver Monitor</h1>
-        <p id="rootPath" class="muted"></p>
       </div>
       <div class="controls">
+        <span id="topbarUpdate" class="topbar-update">Updating...</span>
         <label class="toggle"><input id="autoRefresh" type="checkbox" checked> Auto refresh</label>
         <button id="refreshButton" type="button">Refresh</button>
       </div>
@@ -25,6 +25,11 @@
           <span class="label">State</span>
           <strong id="runState" class="run-state">Loading</strong>
           <small id="runReason"></small>
+        </div>
+        <div>
+          <span class="label">Campaign</span>
+          <strong id="campaignStatus">n/a</strong>
+          <small id="campaignDetail"></small>
         </div>
         <div>
           <span class="label">Edge Reach</span>
@@ -42,23 +47,20 @@
           <small id="proofBestDetail"></small>
         </div>
         <div>
-          <span class="label">Latest Update</span>
-          <strong id="latestUpdate">n/a</strong>
-          <small id="generatedAt"></small>
-        </div>
-        <div>
           <span class="label">Warnings</span>
           <strong id="warningCount">0</strong>
           <small id="warningSource"></small>
         </div>
       </section>
 
+      <section id="jobStories" class="job-stories" aria-label="Job stories"></section>
+
       <section class="primary-section">
         <div class="section-head">
-          <h2>Current Progress</h2>
+          <h2>Run Readout</h2>
           <span id="progressSource" class="muted"></span>
         </div>
-        <div id="currentProgress" class="progress-grid"></div>
+        <div id="currentProgress" class="progress-dashboard"></div>
       </section>
 
       <section class="primary-section">
@@ -77,32 +79,31 @@
 
         <details id="artifactsDetails" data-lazy-section="artifacts">
           <summary>Artifacts <span id="artifactCount" class="count-pill">0</span></summary>
-          <div class="split-detail">
-            <div>
-              <h3>Checkpoints</h3>
-              <div id="checkpoints" class="detail-list"></div>
-            </div>
-            <div>
-              <h3>PDB Tables</h3>
-              <div id="pdbs" class="detail-list"></div>
-            </div>
-          </div>
+          <h3>PDB Tables</h3>
+          <div id="pdbs" class="detail-list"></div>
+          <h3>Checkpoints</h3>
+          <div id="checkpoints" class="detail-list"></div>
         </details>
 
         <details id="reportsDetails" data-lazy-section="reports">
           <summary>Reports <span id="reportCount" class="count-pill">0</span></summary>
           <h3>Candidate Runs</h3>
           <div id="candidateRuns" class="detail-list"></div>
-          <div class="split-detail">
-            <div>
-              <h3>Candidate Reports</h3>
-              <div id="candidateReports" class="detail-list"></div>
-            </div>
-            <div>
-              <h3>Proof Reports</h3>
-              <div id="proofReports" class="detail-list"></div>
+          <h3>Candidate Reports</h3>
+          <div id="candidateReports" class="detail-list"></div>
+        </details>
+
+        <details id="proofsDetails" data-lazy-section="reports">
+          <summary>Proofs <span id="proofCount" class="count-pill">0</span></summary>
+          <div class="chunk-toolbar">
+            <div></div>
+            <div class="pager">
+              <button id="proofNewerButton" type="button">Newer</button>
+              <span id="proofPageInfo" class="muted"></span>
+              <button id="proofOlderButton" type="button">Older</button>
             </div>
           </div>
+          <div id="proofReports" class="detail-list"></div>
         </details>
 
         <details id="chunksDetails" data-lazy-section="chunks">
@@ -119,7 +120,7 @@
         </details>
 
         <details id="manifestDetails" data-lazy-section="manifest">
-          <summary>Manifest / GPU</summary>
+          <summary>Manifest</summary>
           <div id="manifest" class="detail-list"></div>
         </details>
 

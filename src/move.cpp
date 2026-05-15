@@ -344,6 +344,20 @@ bool is_prime(Move move) {
     return move_index(move) >= 8;
 }
 
+bool move_faces_commute(int face_a, int face_b) {
+    if (face_a < 0 || face_a >= kNumFaces || face_b < 0 || face_b >= kNumFaces) {
+        throw std::runtime_error("bad move face");
+    }
+    if (face_a == face_b) return true;
+    const Vec3 a = face_vectors()[static_cast<size_t>(face_a)];
+    const Vec3 b = face_vectors()[static_cast<size_t>(face_b)];
+    return dot(a, b) == -3;
+}
+
+bool moves_commute(Move a, Move b) {
+    return move_faces_commute(move_face(a), move_face(b));
+}
+
 Move make_move(int face, bool prime) {
     if (face < 0 || face >= 8) throw std::runtime_error("bad move face");
     return static_cast<Move>(face + (prime ? 8 : 0));

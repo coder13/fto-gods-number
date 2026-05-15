@@ -2,6 +2,7 @@
 out/
 build/
 build-*/
+build_*/
 *.user
 *.suo
 *.pdb

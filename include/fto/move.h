@@ -54,6 +54,8 @@ Move invert_move(Move move);
 int move_index(Move move);
 int move_face(Move move);
 bool is_prime(Move move);
+bool move_faces_commute(int face_a, int face_b);
+bool moves_commute(Move a, Move b);
 Move make_move(int face, bool prime);
 std::string move_name(Move move);
 Move parse_move_token(const std::string& token);

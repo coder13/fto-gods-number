@@ -38,7 +38,7 @@ void print_usage() {
         << "  apply --scramble \"R U F'\"\n"
         << "  solve --scramble \"R U F\" --max-depth 8 [--edge-pdb path]\n"
         << "        [--no-vertex-pdb] [--no-center-pdb] [--no-center-pair-pdb]\n"
-        << "        [--no-move-ordering]\n"
+        << "        [--no-move-ordering] [--no-commutation-pruning]\n"
         << "        [--expect-depth N] [--expect-no-solution-through N]\n"
         << "  edge-pdb --max-depth 4 --out data\\edge_d4.pdb [--byte|--nibble] [--gpu]\n"
         << "        [--validate] [--meta path] [--no-meta] [--progress]\n"
@@ -213,6 +213,7 @@ int main(int argc, char** argv) {
             heuristics.center_pair_pdb = !has_arg(argc, argv, "--no-center-pair-pdb");
             IdaOptions options;
             options.move_ordering = !has_arg(argc, argv, "--no-move-ordering");
+            options.commutation_pruning = !has_arg(argc, argv, "--no-commutation-pruning");
             const std::optional<int> expect_depth = optional_int_arg(argc, argv, "--expect-depth");
             const std::optional<int> expect_no_solution_through =
                 optional_int_arg(argc, argv, "--expect-no-solution-through");
@@ -238,6 +239,7 @@ int main(int argc, char** argv) {
             std::cout << "center_pair_pdb=" << (heuristics.center_pair_pdb ? "on" : "off") << "\n";
             std::cout << "edge_pdb=" << (heuristics.edge_pdb != nullptr ? "on" : "off") << "\n";
             std::cout << "move_ordering=" << (options.move_ordering ? "on" : "off") << "\n";
+            std::cout << "commutation_pruning=" << (options.commutation_pruning ? "on" : "off") << "\n";
             if (!proof.found) {
                 std::cout << "found=no\n";
                 std::cout << "proved_no_solution_through=" << max_depth << "\n";

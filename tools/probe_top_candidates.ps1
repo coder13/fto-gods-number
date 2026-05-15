@@ -4,11 +4,12 @@ param(
     [int]$StartRank = 1,
     [int]$StartDepth = 13,
     [int]$EndDepth = 14,
+    [switch]$TargetOnly,
     [int]$GpuPrefixDepth = 5,
     [int]$GpuPrefixBatch = 262144,
     [object]$GpuRecursiveIda = $true,
-    [int]$GpuRecursiveDepth = 6,
-    [int]$GpuRecursiveBatch = 65536,
+    [int]$GpuRecursiveDepth = 10,
+    [int]$GpuRecursiveBatch = 262144,
     [string]$EdgePdb = "data\edge_full_3050.pdb",
     [string[]]$CenterBridgePdb = @(
         "data\bridges\center_bridge_o0_m1_c0.pdb",
@@ -27,6 +28,11 @@ param(
     [int]$MinBridgePressure = -1,
     [int]$MinCenterH = -1,
     [int]$MinCenterPairH = -1,
+    [int]$MinOrbitConflictScore = -1,
+    [int]$MaxOrbitEscapeMoves = -1,
+    [string]$NtfyTopic = "",
+    [string]$NtfyServer = "https://ntfy.sh",
+    [object]$NtfyThreshold = @(),
     [switch]$DryRun
 )
 
@@ -52,8 +58,34 @@ function ConvertTo-ProbeBoolean {
     }
 }
 
+function ConvertTo-ProbeIntList {
+    param(
+        [object]$Value,
+        [string]$Name
+    )
+    if ($null -eq $Value) { return @() }
+    $Items = @()
+    if ($Value -is [array]) {
+        foreach ($Item in $Value) { $Items += ConvertTo-ProbeIntList $Item $Name }
+        return $Items
+    }
+    $Text = "$Value".Trim()
+    if ([string]::IsNullOrWhiteSpace($Text)) { return @() }
+    foreach ($Part in ($Text -split ",")) {
+        $Clean = $Part.Trim()
+        if ([string]::IsNullOrWhiteSpace($Clean)) { continue }
+        $Parsed = 0
+        if (-not [int]::TryParse($Clean, [ref]$Parsed)) {
+            throw "$Name values must be integers, got '$Clean'"
+        }
+        $Items += $Parsed
+    }
+    return $Items
+}
+
 $GpuRecursiveIda = ConvertTo-ProbeBoolean $GpuRecursiveIda "-GpuRecursiveIda"
 $SkipExistingProofs = ConvertTo-ProbeBoolean $SkipExistingProofs "-SkipExistingProofs"
+$NtfyThresholds = @(ConvertTo-ProbeIntList $NtfyThreshold "-NtfyThreshold" | Sort-Object -Unique)
 
 if ($Top -le 0) { throw "-Top must be positive" }
 if ($StartRank -lt 1) { throw "-StartRank must be at least 1" }
@@ -69,13 +101,18 @@ if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 12) {
     throw "-GpuRecursiveDepth must be between 1 and 12"
 }
 if ($GpuRecursiveBatch -lt 1) { throw "-GpuRecursiveBatch must be positive" }
+foreach ($Threshold in $NtfyThresholds) {
+    if ($Threshold -lt 0) { throw "-NtfyThreshold values must be nonnegative" }
+}
 foreach ($ThresholdSpec in @(
     @{ Name = "-MinInitialH"; Value = $MinInitialH },
     @{ Name = "-MinEdgeH"; Value = $MinEdgeH },
     @{ Name = "-MinBridgeH"; Value = $MinBridgeH },
     @{ Name = "-MinBridgePressure"; Value = $MinBridgePressure },
     @{ Name = "-MinCenterH"; Value = $MinCenterH },
-    @{ Name = "-MinCenterPairH"; Value = $MinCenterPairH }
+    @{ Name = "-MinCenterPairH"; Value = $MinCenterPairH },
+    @{ Name = "-MinOrbitConflictScore"; Value = $MinOrbitConflictScore },
+    @{ Name = "-MaxOrbitEscapeMoves"; Value = $MaxOrbitEscapeMoves }
 )) {
     if ([int]$ThresholdSpec.Value -lt -1) {
         throw "$($ThresholdSpec.Name) must be -1 or greater"
@@ -110,6 +147,63 @@ function Write-ProbeLog {
     $Line | Out-File -FilePath $SummaryPath -Encoding utf8 -Append
 }
 
+function Get-ProbeNtfyAlertUri {
+    if ($NtfyTopic -match '^https?://') { return $NtfyTopic }
+    return (($NtfyServer.TrimEnd('/')) + "/" + $NtfyTopic.TrimStart('/'))
+}
+
+function Read-ProbeNtfyState {
+    $StatePath = "data\logs\${RunName}.ntfy_proof_state.json"
+    $State = @{}
+    if (Test-Path $StatePath) {
+        try {
+            $Json = Get-Content $StatePath -Raw | ConvertFrom-Json
+            foreach ($Property in $Json.PSObject.Properties) {
+                $State[$Property.Name] = [bool]$Property.Value
+            }
+        } catch {
+            Write-ProbeLog "ntfy_state_warning message=$($_.Exception.Message)"
+        }
+    }
+    return $State
+}
+
+function Write-ProbeNtfyState {
+    param([hashtable]$State)
+    $StatePath = "data\logs\${RunName}.ntfy_proof_state.json"
+    $State | ConvertTo-Json -Compress | Out-File -FilePath $StatePath -Encoding utf8
+}
+
+function Invoke-ProbeProofMilestoneAlert {
+    param(
+        [object]$ProofObj,
+        [string]$ProofPath
+    )
+    if ([string]::IsNullOrWhiteSpace($NtfyTopic) -or $NtfyThresholds.Count -eq 0) { return }
+    if ($null -eq $ProofObj -or $ProofObj.PSObject.Properties.Name -notcontains "proved_no_solution_through") { return }
+
+    $Proved = [int]$ProofObj.proved_no_solution_through
+    $State = Read-ProbeNtfyState
+    foreach ($Threshold in $NtfyThresholds) {
+        $Key = "$Threshold"
+        if ($Proved -lt $Threshold -or $State.ContainsKey($Key)) { continue }
+
+        $LowerBound = $Proved + 1
+        $Message = "FTO proof milestone: $RunName proved no solution through $Proved, so $($ProofObj.name) has lower bound >= $LowerBound. initial_h=$($ProofObj.initial_h) nodes=$($ProofObj.nodes) time_ms=$($ProofObj.time_ms) proof=$ProofPath"
+        try {
+            Invoke-RestMethod -Uri (Get-ProbeNtfyAlertUri) -Method Post -Body $Message -Headers @{
+                Title = "FTO LB >= $LowerBound"
+                Tags = "white_check_mark"
+            } | Out-Null
+            Write-ProbeLog "ntfy_proof_alert_sent proved_no_solution_through=$Proved lower_bound=$LowerBound proof=$ProofPath"
+            $State[$Key] = $true
+            Write-ProbeNtfyState $State
+        } catch {
+            Write-ProbeLog "ntfy_proof_alert_failed threshold=$Threshold message=$($_.Exception.Message)"
+        }
+    }
+}
+
 function Get-CandidateMetric {
     param(
         [object]$Candidate,
@@ -137,17 +231,31 @@ function Test-CandidateThresholds {
         @{ Label = "bridge"; Names = @("center_bridge_h", "bridge_h"); Minimum = $MinBridgeH },
         @{ Label = "bridge_pressure"; Names = @("center_bridge_pressure", "bridge_pressure"); Minimum = $MinBridgePressure },
         @{ Label = "center"; Names = @("center_h"); Minimum = $MinCenterH },
-        @{ Label = "center_pair"; Names = @("center_pair_h"); Minimum = $MinCenterPairH }
+        @{ Label = "center_pair"; Names = @("center_pair_h"); Minimum = $MinCenterPairH },
+        @{ Label = "orbit_conflict"; Names = @("orbit_conflict_score"); Minimum = $MinOrbitConflictScore },
+        @{ Label = "orbit_escape_moves"; Names = @("orbit_escape_moves"); Maximum = $MaxOrbitEscapeMoves }
     )
 
     $Failures = @()
     foreach ($Check in $Checks) {
-        $Minimum = [int]$Check.Minimum
-        if ($Minimum -lt 0) { continue }
-        $Value = Get-CandidateMetric $Candidate $Check.Names
-        if ($null -eq $Value -or $Value -lt $Minimum) {
-            $Actual = if ($null -eq $Value) { "missing" } else { "$Value" }
-            $Failures += "$($Check.Label)=$Actual<$Minimum"
+        if ($Check.ContainsKey("Minimum")) {
+            $Minimum = [int]$Check.Minimum
+            if ($Minimum -ge 0) {
+                $Value = Get-CandidateMetric $Candidate $Check.Names
+                if ($null -eq $Value -or $Value -lt $Minimum) {
+                    $Actual = if ($null -eq $Value) { "missing" } else { "$Value" }
+                    $Failures += "$($Check.Label)=$Actual<$Minimum"
+                }
+            }
+        }
+        if ($Check.ContainsKey("Maximum")) {
+            $Maximum = [int]$Check.Maximum
+            if ($Maximum -lt 0) { continue }
+            $Value = Get-CandidateMetric $Candidate $Check.Names
+            if ($null -eq $Value -or $Value -gt $Maximum) {
+                $Actual = if ($null -eq $Value) { "missing" } else { "$Value" }
+                $Failures += "$($Check.Label)=$Actual>$Maximum"
+            }
         }
     }
     return [pscustomobject]@{
@@ -207,8 +315,10 @@ if (-not $Analysis.best -or $Analysis.best.Count -eq 0) {
     throw "No candidate rows found for run: $RunName"
 }
 
-Write-ProbeLog "probe_run run=$RunName top=$Top start_rank=$StartRank start_depth=$StartDepth end_depth=$EndDepth gpu_prefix_depth=$GpuPrefixDepth gpu_prefix_batch=$GpuPrefixBatch gpu_recursive_ida=$GpuRecursiveIda gpu_recursive_depth=$GpuRecursiveDepth gpu_recursive_batch=$GpuRecursiveBatch skip_existing_proofs=$SkipExistingProofs dry_run=$($DryRun.IsPresent)"
-Write-ProbeLog "probe_thresholds min_h=$MinInitialH min_edge=$MinEdgeH min_bridge=$MinBridgeH min_bridge_pressure=$MinBridgePressure min_center=$MinCenterH min_center_pair=$MinCenterPairH"
+$ProbeDepths = if ($TargetOnly) { @($EndDepth) } else { @($StartDepth..$EndDepth) }
+
+Write-ProbeLog "probe_run run=$RunName top=$Top start_rank=$StartRank start_depth=$StartDepth end_depth=$EndDepth target_only=$($TargetOnly.IsPresent) gpu_prefix_depth=$GpuPrefixDepth gpu_prefix_batch=$GpuPrefixBatch gpu_recursive_ida=$GpuRecursiveIda gpu_recursive_depth=$GpuRecursiveDepth gpu_recursive_batch=$GpuRecursiveBatch skip_existing_proofs=$SkipExistingProofs dry_run=$($DryRun.IsPresent)"
+Write-ProbeLog "probe_thresholds min_h=$MinInitialH min_edge=$MinEdgeH min_bridge=$MinBridgeH min_bridge_pressure=$MinBridgePressure min_center=$MinCenterH min_center_pair=$MinCenterPairH min_orbit_conflict=$MinOrbitConflictScore max_orbit_escape_moves=$MaxOrbitEscapeMoves"
 Write-ProbeLog "probe_input reports=$($Analysis.reports) samples=$($Analysis.samples) rows=$($Analysis.rows)"
 
 $CaseRows = @()
@@ -218,7 +328,9 @@ for ($Index = $StartRank - 1; $Index -lt [Math]::Min($Top, $Analysis.best.Count)
     $BridgeH = Get-CandidateMetric $Candidate @("center_bridge_h", "bridge_h")
     $BridgePressure = Get-CandidateMetric $Candidate @("center_bridge_pressure", "bridge_pressure")
     $CenterPairH = Get-CandidateMetric $Candidate @("center_pair_h")
-    Write-ProbeLog "candidate rank=$($Index + 1) name=$CandidateName h=$($Candidate.initial_h) edge=$($Candidate.edge_h) bridge=$BridgeH bridge_pressure=$BridgePressure center=$($Candidate.center_h) center_pair=$CenterPairH source=$($Candidate.source)"
+    $OrbitConflict = Get-CandidateMetric $Candidate @("orbit_conflict_score")
+    $OrbitEscapeMoves = Get-CandidateMetric $Candidate @("orbit_escape_moves")
+    Write-ProbeLog "candidate rank=$($Index + 1) name=$CandidateName h=$($Candidate.initial_h) edge=$($Candidate.edge_h) bridge=$BridgeH bridge_pressure=$BridgePressure center=$($Candidate.center_h) center_pair=$CenterPairH orbit_conflict=$OrbitConflict orbit_escape_moves=$OrbitEscapeMoves source=$($Candidate.source)"
 
     $ThresholdResult = Test-CandidateThresholds $Candidate
     if (-not $ThresholdResult.passed) {
@@ -226,7 +338,7 @@ for ($Index = $StartRank - 1; $Index -lt [Math]::Min($Top, $Analysis.best.Count)
         continue
     }
 
-    foreach ($Depth in $StartDepth..$EndDepth) {
+    foreach ($Depth in $ProbeDepths) {
         $CasePath = "tests\cases\{0}_top{1:D2}_lower{2}.txt" -f $RunName, ($Index + 1), ($Depth + 1)
         $ProofPath = "data\proofs\{0}_top{1:D2}_lower{2}.jsonl" -f $RunName, ($Index + 1), ($Depth + 1)
         $CaseName = "{0}_top{1:D2}_lower{2}" -f $RunName, ($Index + 1), ($Depth + 1)
@@ -306,6 +418,7 @@ for ($Index = $StartRank - 1; $Index -lt [Math]::Min($Top, $Analysis.best.Count)
             if ($ProofObj.PSObject.Properties.Name -contains "proved_no_solution_through") {
                 $Proved = $ProofObj.proved_no_solution_through
             }
+            Invoke-ProbeProofMilestoneAlert $ProofObj $ProofPath
         }
 
         Write-ProbeLog "probe_done rank=$($Index + 1) depth=$Depth exit=$Exit seconds=$Elapsed found=$Found proved_no_solution_through=$Proved"

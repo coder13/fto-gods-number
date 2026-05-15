@@ -42,10 +42,22 @@ struct Candidate {
     int edge_h = -1;
     int vertex_h = -1;
     int center_h = -1;
+    int center0_h = -1;
+    int center1_h = -1;
     int center_pair_h = -1;
     int center_bridge_h = -1;
     int center_bridge_pressure = -1;
     std::vector<uint8_t> center_bridge_distances;
+    int orbit_conflict_score = -1;
+    int orbit_best_child_h = -1;
+    int orbit_escape_moves = -1;
+    int orbit_stagnating_moves = -1;
+    int orbit_conflict_moves = -1;
+    int orbit_multi_improve_moves = -1;
+    int orbit_legal_moves = -1;
+    bool macro_applied = false;
+    std::string macro_source;
+    int macro_length = 0;
     int sample_index = 0;
     IdaProof proof;
     bool proof_ran = false;
@@ -69,6 +81,8 @@ struct RankWalkCpuScore {
     int initial_h = 0;
     int vertex_h = -1;
     int center_h = -1;
+    int center0_h = -1;
+    int center1_h = -1;
     int center_pair_h = -1;
 };
 
@@ -85,6 +99,11 @@ struct BeamMoveSequence {
     int length = 0;
 };
 
+struct SearchMacro {
+    std::vector<Move> sequence;
+    std::string source;
+};
+
 struct ScoringStats {
     uint64_t bridge_lookups_cpu = 0;
     uint64_t bridge_lookups_gpu = 0;
@@ -96,6 +115,11 @@ struct ScoringStats {
     uint64_t gpu_rank_mutation_wait_ms = 0;
     uint64_t beam_requested_children = 0;
     uint64_t beam_duplicate_children_skipped = 0;
+    uint64_t orbit_conflict_scored = 0;
+    uint64_t orbit_conflict_child_scores = 0;
+    uint64_t macro_mutation_attempts = 0;
+    uint64_t macro_mutation_candidates = 0;
+    uint64_t macro_mutation_skipped_boundary = 0;
 };
 
 constexpr int kMaxUniqueAppendMoves = (kNumFaces - 1) * 2;
@@ -153,8 +177,11 @@ void print_usage() {
         << "                    [--no-vertex-pdb] [--no-center-pdb] [--no-center-pair-pdb]\n"
         << "                    [--gpu-score-batch N] [--gpu-progress] [--beam-unique-moves]\n"
         << "                    [--beam-expand-depth 1|2|3]\n"
+        << "                    [--orbit-conflict-scoring]\n"
+        << "                    [--macro-file path]... [--macro-mutation-rate 0..100]\n"
         << "                    [--no-staged-scoring]\n"
-        << "                    [--no-move-ordering] [--jsonl] [--candidates-out path]\n"
+        << "                    [--no-move-ordering] [--no-commutation-pruning]\n"
+        << "                    [--jsonl] [--candidates-out path]\n"
         << "                    [--progress-every N] [--progress-log path]\n\n"
         << "Ranks states by admissible lower bound and prints verifier-ready case lines.\n";
 }
@@ -177,6 +204,65 @@ std::string json_escape(const std::string& value) {
 
 std::string quote(const std::string& value) {
     return "\"" + json_escape(value) + "\"";
+}
+
+std::optional<std::string> json_string_field(const std::string& line, const std::string& field) {
+    const std::string needle = "\"" + field + "\"";
+    const size_t key_pos = line.find(needle);
+    if (key_pos == std::string::npos) return std::nullopt;
+    const size_t colon_pos = line.find(':', key_pos + needle.size());
+    if (colon_pos == std::string::npos) return std::nullopt;
+    const size_t quote_pos = line.find('"', colon_pos + 1);
+    if (quote_pos == std::string::npos) return std::nullopt;
+
+    std::string out;
+    bool escaping = false;
+    for (size_t i = quote_pos + 1; i < line.size(); ++i) {
+        const char ch = line[i];
+        if (escaping) {
+            switch (ch) {
+            case '"': out.push_back('"'); break;
+            case '\\': out.push_back('\\'); break;
+            case 'n': out.push_back('\n'); break;
+            case 'r': out.push_back('\r'); break;
+            case 't': out.push_back('\t'); break;
+            default: out.push_back(ch); break;
+            }
+            escaping = false;
+            continue;
+        }
+        if (ch == '\\') {
+            escaping = true;
+            continue;
+        }
+        if (ch == '"') return out;
+        out.push_back(ch);
+    }
+    return std::nullopt;
+}
+
+std::vector<SearchMacro> load_search_macros(const std::vector<std::string>& paths) {
+    std::vector<SearchMacro> macros;
+    std::unordered_set<std::string> seen;
+    for (const std::string& path : paths) {
+        std::ifstream in(path);
+        if (!in) throw std::runtime_error("could not read macro file: " + path);
+        std::string line;
+        int line_number = 0;
+        while (std::getline(in, line)) {
+            ++line_number;
+            const std::optional<std::string> sequence_text = json_string_field(line, "sequence");
+            if (!sequence_text || sequence_text->empty()) continue;
+            std::vector<Move> sequence = parse_alg(*sequence_text);
+            if (sequence.empty()) continue;
+            const std::string key = format_alg(sequence);
+            if (!seen.insert(key).second) continue;
+            macros.push_back(SearchMacro{
+                std::move(sequence),
+                path + ":" + std::to_string(line_number)});
+        }
+    }
+    return macros;
 }
 
 StateSignature signature_for(const FtoState& state, const HeuristicSet& heuristics) {
@@ -221,6 +307,176 @@ int center_bridge_stack_distance_and_signature(
     }
     if (distances.empty()) pressure = -1;
     return h;
+}
+
+struct OrbitScoreFields {
+    int h = 0;
+    int edge_h = -1;
+    int vertex_h = -1;
+    int center_h = -1;
+    int center0_h = -1;
+    int center1_h = -1;
+    int center_pair_h = -1;
+    int center_bridge_h = -1;
+    int center_bridge_pressure = -1;
+};
+
+struct OrbitConflictMetrics {
+    int score = -1;
+    int best_child_h = -1;
+    int escape_moves = 0;
+    int stagnating_moves = 0;
+    int conflict_moves = 0;
+    int multi_improve_moves = 0;
+    int legal_moves = 0;
+};
+
+OrbitScoreFields orbit_score_fields(
+    const FtoState& state,
+    const HeuristicSet& heuristics,
+    const std::vector<const CenterBridgePdb*>& bridge_pdbs) {
+    OrbitScoreFields out;
+    if (heuristics.edge_pdb != nullptr) {
+        const uint64_t edge_rank = rank_edges_even_12(state.edge_perm);
+        if (heuristics.edge_pdb->is_set(edge_rank)) {
+            out.edge_h = static_cast<int>(heuristics.edge_pdb->get(edge_rank));
+            out.h = std::max(out.h, out.edge_h);
+        }
+    }
+    if (heuristics.vertex_pdb) {
+        out.vertex_h = vertex_pdb_distance(state);
+        out.h = std::max(out.h, out.vertex_h);
+    }
+    if (heuristics.center_pdb) {
+        const auto center_distances = center_orbit_pdb_distances(state);
+        out.center0_h = center_distances[0];
+        out.center1_h = center_distances[1];
+        out.center_h = std::max(out.center0_h, out.center1_h);
+        out.h = std::max(out.h, out.center_h);
+    }
+    if (heuristics.center_pair_pdb) {
+        out.center_pair_h = center_pair_pdb_distance(state);
+        out.h = std::max(out.h, out.center_pair_h);
+    }
+    if (heuristics.center_bridge_pdb != nullptr || !bridge_pdbs.empty()) {
+        StateSignature sig;
+        std::vector<uint8_t> distances;
+        out.center_bridge_h = center_bridge_stack_distance_and_signature(
+            state,
+            bridge_pdbs,
+            sig,
+            distances,
+            out.center_bridge_pressure);
+        out.h = std::max(out.h, out.center_bridge_h);
+    }
+    return out;
+}
+
+bool improves(int parent, int child) {
+    return parent >= 0 && child >= 0 && child < parent;
+}
+
+bool worsens(int parent, int child) {
+    return parent >= 0 && child >= 0 && child > parent;
+}
+
+OrbitConflictMetrics compute_orbit_conflict(
+    const FtoState& state,
+    const std::vector<Move>& scramble,
+    const OrbitScoreFields& parent,
+    const HeuristicSet& heuristics,
+    const std::vector<const CenterBridgePdb*>& bridge_pdbs) {
+    OrbitConflictMetrics metrics;
+    int best_child_h = INT_MAX;
+    const int last_face = scramble.empty() ? -1 : move_face(scramble.back());
+
+    for (int mi = 0; mi < kNumMoves; ++mi) {
+        const Move move = static_cast<Move>(mi);
+        if (move_face(move) == last_face) continue;
+
+        FtoState child = state;
+        apply_move(child, move);
+        const OrbitScoreFields child_score = orbit_score_fields(child, heuristics, bridge_pdbs);
+        ++metrics.legal_moves;
+        best_child_h = std::min(best_child_h, child_score.h);
+
+        if (child_score.h < parent.h) {
+            ++metrics.escape_moves;
+        } else {
+            ++metrics.stagnating_moves;
+        }
+
+        const bool edge_improves = improves(parent.edge_h, child_score.edge_h);
+        const bool edge_worsens = worsens(parent.edge_h, child_score.edge_h);
+        const bool center_improves =
+            improves(parent.center0_h, child_score.center0_h) ||
+            improves(parent.center1_h, child_score.center1_h) ||
+            improves(parent.center_pair_h, child_score.center_pair_h) ||
+            improves(parent.center_bridge_h, child_score.center_bridge_h);
+        const bool center_worsens =
+            worsens(parent.center0_h, child_score.center0_h) ||
+            worsens(parent.center1_h, child_score.center1_h) ||
+            worsens(parent.center_pair_h, child_score.center_pair_h) ||
+            worsens(parent.center_bridge_h, child_score.center_bridge_h);
+
+        if ((edge_improves && center_worsens) || (center_improves && edge_worsens)) {
+            ++metrics.conflict_moves;
+        }
+
+        int improved_fields = 0;
+        if (edge_improves) ++improved_fields;
+        if (improves(parent.vertex_h, child_score.vertex_h)) ++improved_fields;
+        if (improves(parent.center0_h, child_score.center0_h)) ++improved_fields;
+        if (improves(parent.center1_h, child_score.center1_h)) ++improved_fields;
+        if (improves(parent.center_pair_h, child_score.center_pair_h)) ++improved_fields;
+        if (improves(parent.center_bridge_h, child_score.center_bridge_h)) ++improved_fields;
+        if (improved_fields >= 2) ++metrics.multi_improve_moves;
+    }
+
+    if (metrics.legal_moves > 0) {
+        metrics.best_child_h = best_child_h;
+        metrics.score =
+            metrics.best_child_h * 32 +
+            metrics.stagnating_moves * 4 +
+            metrics.conflict_moves * 6 -
+            metrics.escape_moves * 8 -
+            metrics.multi_improve_moves * 3;
+    }
+    return metrics;
+}
+
+void apply_orbit_conflict_metrics(
+    Candidate& candidate,
+    const FtoState& state,
+    const HeuristicSet& heuristics,
+    const std::vector<const CenterBridgePdb*>& bridge_pdbs,
+    ScoringStats& scoring_stats) {
+    OrbitScoreFields parent;
+    parent.h = candidate.initial_h;
+    parent.edge_h = candidate.edge_h;
+    parent.vertex_h = candidate.vertex_h;
+    parent.center_h = candidate.center_h;
+    parent.center0_h = candidate.center0_h;
+    parent.center1_h = candidate.center1_h;
+    parent.center_pair_h = candidate.center_pair_h;
+    parent.center_bridge_h = candidate.center_bridge_h;
+    parent.center_bridge_pressure = candidate.center_bridge_pressure;
+
+    const OrbitConflictMetrics metrics = compute_orbit_conflict(
+        state,
+        candidate.scramble,
+        parent,
+        heuristics,
+        bridge_pdbs);
+    candidate.orbit_conflict_score = metrics.score;
+    candidate.orbit_best_child_h = metrics.best_child_h;
+    candidate.orbit_escape_moves = metrics.escape_moves;
+    candidate.orbit_stagnating_moves = metrics.stagnating_moves;
+    candidate.orbit_conflict_moves = metrics.conflict_moves;
+    candidate.orbit_multi_improve_moves = metrics.multi_improve_moves;
+    candidate.orbit_legal_moves = metrics.legal_moves;
+    ++scoring_stats.orbit_conflict_scored;
+    scoring_stats.orbit_conflict_child_scores += static_cast<uint64_t>(metrics.legal_moves);
 }
 
 std::string signature_key(const StateSignature& sig) {
@@ -320,6 +576,70 @@ std::vector<Move> mutated_scramble(std::mt19937_64& rng, const std::vector<Move>
     return out;
 }
 
+bool macro_boundary_ok(const std::vector<Move>& scramble, const SearchMacro& macro) {
+    if (macro.sequence.empty()) return false;
+    if (scramble.empty()) return true;
+    return move_face(scramble.back()) != move_face(macro.sequence.front());
+}
+
+const SearchMacro* choose_macro(
+    std::mt19937_64& rng,
+    const std::vector<SearchMacro>& macros,
+    const std::vector<Move>& scramble,
+    ScoringStats& scoring_stats) {
+    if (macros.empty()) return nullptr;
+    std::uniform_int_distribution<size_t> dist(0, macros.size() - 1);
+    const int attempts = std::min<int>(32, static_cast<int>(macros.size()));
+    for (int attempt = 0; attempt < attempts; ++attempt) {
+        const SearchMacro& macro = macros[dist(rng)];
+        if (macro_boundary_ok(scramble, macro)) return &macro;
+    }
+    ++scoring_stats.macro_mutation_skipped_boundary;
+    return nullptr;
+}
+
+bool should_use_macro(
+    std::mt19937_64& rng,
+    int macro_mutation_rate,
+    const std::vector<SearchMacro>& macros) {
+    if (macro_mutation_rate <= 0 || macros.empty()) return false;
+    std::uniform_int_distribution<int> dist(1, 100);
+    return dist(rng) <= macro_mutation_rate;
+}
+
+std::vector<Move> append_macro_scramble(
+    const std::vector<Move>& scramble,
+    const SearchMacro& macro) {
+    std::vector<Move> out = scramble;
+    out.insert(out.end(), macro.sequence.begin(), macro.sequence.end());
+    return out;
+}
+
+std::vector<Move> mutated_scramble_or_macro(
+    std::mt19937_64& rng,
+    const std::vector<Move>& scramble,
+    const std::vector<SearchMacro>& macros,
+    int macro_mutation_rate,
+    ScoringStats& scoring_stats,
+    const SearchMacro*& applied_macro) {
+    applied_macro = nullptr;
+    if (should_use_macro(rng, macro_mutation_rate, macros)) {
+        ++scoring_stats.macro_mutation_attempts;
+        if (const SearchMacro* macro = choose_macro(rng, macros, scramble, scoring_stats)) {
+            applied_macro = macro;
+            ++scoring_stats.macro_mutation_candidates;
+            return append_macro_scramble(scramble, *macro);
+        }
+    }
+    return mutated_scramble(rng, scramble);
+}
+
+void tag_macro_candidate(Candidate& candidate, const SearchMacro& macro) {
+    candidate.macro_applied = true;
+    candidate.macro_source = macro.source;
+    candidate.macro_length = static_cast<int>(macro.sequence.size());
+}
+
 Move random_walk_append_move(std::mt19937_64& rng, const std::vector<Move>& scramble) {
     std::uniform_int_distribution<int> face_dist(0, kNumFaces - 1);
     std::uniform_int_distribution<int> dir_dist(0, 1);
@@ -415,8 +735,19 @@ bool candidate_better(const Candidate& a, const Candidate& b) {
     if (a.center_bridge_pressure != b.center_bridge_pressure) {
         return a.center_bridge_pressure > b.center_bridge_pressure;
     }
+    if (a.orbit_conflict_score != b.orbit_conflict_score) {
+        return a.orbit_conflict_score > b.orbit_conflict_score;
+    }
+    if (a.orbit_best_child_h != b.orbit_best_child_h) {
+        return a.orbit_best_child_h > b.orbit_best_child_h;
+    }
+    if (a.orbit_escape_moves != b.orbit_escape_moves) {
+        return a.orbit_escape_moves < b.orbit_escape_moves;
+    }
     if (a.edge_h != b.edge_h) return a.edge_h > b.edge_h;
     if (a.center_h != b.center_h) return a.center_h > b.center_h;
+    if (a.center0_h != b.center0_h) return a.center0_h > b.center0_h;
+    if (a.center1_h != b.center1_h) return a.center1_h > b.center1_h;
     if (a.center_pair_h != b.center_pair_h) return a.center_pair_h > b.center_pair_h;
     if (a.vertex_h != b.vertex_h) return a.vertex_h > b.vertex_h;
     return a.sample_index < b.sample_index;
@@ -491,7 +822,12 @@ Candidate make_candidate(
     c.sample_index = sample_index;
     c.initial_h = admissible_heuristic(state, heuristics);
     if (heuristics.vertex_pdb) c.vertex_h = vertex_pdb_distance(state);
-    if (heuristics.center_pdb) c.center_h = center_pdb_distance(state);
+    if (heuristics.center_pdb) {
+        const auto center_distances = center_orbit_pdb_distances(state);
+        c.center0_h = center_distances[0];
+        c.center1_h = center_distances[1];
+        c.center_h = std::max(c.center0_h, c.center1_h);
+    }
     if (heuristics.center_pair_pdb) c.center_pair_h = center_pair_pdb_distance(state);
     if (heuristics.center_bridge_pdb != nullptr || !heuristics.center_bridge_pdbs.empty()) {
         c.center_bridge_h = center_bridge_stack_distance_and_signature(
@@ -525,7 +861,10 @@ CandidateDraft make_candidate_draft(
         c.initial_h = std::max(c.initial_h, c.vertex_h);
     }
     if (heuristics.center_pdb) {
-        c.center_h = center_pdb_distance(draft.state);
+        const auto center_distances = center_orbit_pdb_distances(draft.state);
+        c.center0_h = center_distances[0];
+        c.center1_h = center_distances[1];
+        c.center_h = std::max(c.center0_h, c.center1_h);
         c.initial_h = std::max(c.initial_h, c.center_h);
     }
     if (heuristics.center_pair_pdb) {
@@ -635,7 +974,10 @@ Candidate make_rank_walk_cpu_candidate(
         c.initial_h = std::max(c.initial_h, c.vertex_h);
     }
     if (heuristics.center_pdb) {
-        c.center_h = center_pdb_distance(state);
+        const auto center_distances = center_orbit_pdb_distances(state);
+        c.center0_h = center_distances[0];
+        c.center1_h = center_distances[1];
+        c.center_h = std::max(c.center0_h, c.center1_h);
         c.initial_h = std::max(c.initial_h, c.center_h);
     }
     if (heuristics.center_pair_pdb) {
@@ -658,7 +1000,10 @@ RankWalkCpuScore make_rank_walk_cpu_score(
         score.initial_h = std::max(score.initial_h, score.vertex_h);
     }
     if (heuristics.center_pdb) {
-        score.center_h = center_pdb_distance(state);
+        const auto center_distances = center_orbit_pdb_distances(state);
+        score.center0_h = center_distances[0];
+        score.center1_h = center_distances[1];
+        score.center_h = std::max(score.center0_h, score.center1_h);
         score.initial_h = std::max(score.initial_h, score.center_h);
     }
     if (heuristics.center_pair_pdb) {
@@ -680,6 +1025,8 @@ Candidate make_rank_walk_candidate_from_cpu_score(
     c.initial_h = score.initial_h;
     c.vertex_h = score.vertex_h;
     c.center_h = score.center_h;
+    c.center0_h = score.center0_h;
+    c.center1_h = score.center1_h;
     c.center_pair_h = score.center_pair_h;
     return c;
 }
@@ -713,10 +1060,12 @@ Candidate make_candidate_staged(
     std::vector<Move> scramble,
     int sample_index,
     const HeuristicSet& heuristics,
+    const std::vector<const CenterBridgePdb*>& bridge_pdbs,
     int floor_h,
     int max_bridge_h,
     bool staged_scoring,
     bool force_bridge,
+    bool orbit_conflict_scoring,
     ScoringStats& scoring_stats) {
     CandidateDraft draft = make_candidate_draft(
         std::move(scramble),
@@ -731,6 +1080,14 @@ Candidate make_candidate_staged(
         score_candidate_bridge_cpu(draft.candidate, draft.state, heuristics, scoring_stats);
     } else if (has_bridge) {
         ++scoring_stats.bridge_skipped_by_stage;
+    }
+    if (orbit_conflict_scoring) {
+        apply_orbit_conflict_metrics(
+            draft.candidate,
+            draft.state,
+            heuristics,
+            bridge_pdbs,
+            scoring_stats);
     }
     return std::move(draft.candidate);
 }
@@ -808,9 +1165,16 @@ public:
                 << " best_edge_h=" << best->edge_h
                 << " best_vertex_h=" << best->vertex_h
                 << " best_center_h=" << best->center_h
+                << " best_center0_h=" << best->center0_h
+                << " best_center1_h=" << best->center1_h
                 << " best_center_pair_h=" << best->center_pair_h
                 << " best_center_bridge_h=" << best->center_bridge_h
                 << " best_bridge_h=" << best->center_bridge_h
+                << " best_orbit_conflict_score=" << best->orbit_conflict_score
+                << " best_orbit_best_child_h=" << best->orbit_best_child_h
+                << " best_orbit_escape_moves=" << best->orbit_escape_moves
+                << " best_orbit_conflict_moves=" << best->orbit_conflict_moves
+                << " best_macro_applied=" << (best->macro_applied ? 1 : 0)
                 << " best_sample=" << best->sample_index;
         }
         stream_ << "\n";
@@ -952,9 +1316,21 @@ void print_candidate_text(std::ostream& out, const Candidate& c, int rank, int p
         << " initial_h=" << c.initial_h
         << " vertex_h=" << c.vertex_h
         << " center_h=" << c.center_h
+        << " center0_h=" << c.center0_h
+        << " center1_h=" << c.center1_h
         << " center_pair_h=" << c.center_pair_h
         << " center_bridge_h=" << c.center_bridge_h
         << " center_bridge_pressure=" << c.center_bridge_pressure
+        << " orbit_conflict_score=" << c.orbit_conflict_score
+        << " orbit_best_child_h=" << c.orbit_best_child_h
+        << " orbit_escape_moves=" << c.orbit_escape_moves
+        << " orbit_stagnating_moves=" << c.orbit_stagnating_moves
+        << " orbit_conflict_moves=" << c.orbit_conflict_moves
+        << " orbit_multi_improve_moves=" << c.orbit_multi_improve_moves
+        << " orbit_legal_moves=" << c.orbit_legal_moves
+        << " macro_applied=" << (c.macro_applied ? "yes" : "no")
+        << " macro_length=" << c.macro_length
+        << " macro_source=" << quote(c.macro_source)
         << " edge_h=" << c.edge_h
         << " heuristic_no_solution_through=" << heuristic_bound
         << " edge_rank=" << c.signature.edge_rank
@@ -1001,10 +1377,22 @@ void print_candidate_jsonl(std::ostream& out, const Candidate& c, int rank, int 
         << ",\"initial_h\":" << c.initial_h
         << ",\"vertex_h\":" << c.vertex_h
         << ",\"center_h\":" << c.center_h
+        << ",\"center0_h\":" << c.center0_h
+        << ",\"center1_h\":" << c.center1_h
         << ",\"center_pair_h\":" << c.center_pair_h
         << ",\"center_bridge_h\":" << c.center_bridge_h
         << ",\"bridge_h\":" << c.center_bridge_h
         << ",\"center_bridge_pressure\":" << c.center_bridge_pressure
+        << ",\"orbit_conflict_score\":" << c.orbit_conflict_score
+        << ",\"orbit_best_child_h\":" << c.orbit_best_child_h
+        << ",\"orbit_escape_moves\":" << c.orbit_escape_moves
+        << ",\"orbit_stagnating_moves\":" << c.orbit_stagnating_moves
+        << ",\"orbit_conflict_moves\":" << c.orbit_conflict_moves
+        << ",\"orbit_multi_improve_moves\":" << c.orbit_multi_improve_moves
+        << ",\"orbit_legal_moves\":" << c.orbit_legal_moves
+        << ",\"macro_applied\":" << (c.macro_applied ? "true" : "false")
+        << ",\"macro_length\":" << c.macro_length
+        << ",\"macro_source\":\"" << json_escape(c.macro_source) << "\""
         << ",\"edge_h\":" << c.edge_h
         << ",\"heuristic_no_solution_through\":" << heuristic_bound
         << ",\"edge_rank\":" << c.signature.edge_rank
@@ -1085,9 +1473,12 @@ int main(int argc, char** argv) {
         const bool staged_scoring = !has_arg(argc, argv, "--no-staged-scoring");
         const bool gpu_progress = has_arg(argc, argv, "--gpu-progress");
         const bool beam_unique_moves = has_arg(argc, argv, "--beam-unique-moves");
+        const bool orbit_conflict_scoring = has_arg(argc, argv, "--orbit-conflict-scoring");
         const bool jsonl = has_arg(argc, argv, "--jsonl");
         const std::string candidates_out_path = arg_value(argc, argv, "--candidates-out");
         const std::string progress_log_path = arg_value(argc, argv, "--progress-log");
+        const std::vector<std::string> macro_paths = arg_values(argc, argv, "--macro-file");
+        const int macro_mutation_rate = int_arg(argc, argv, "--macro-mutation-rate", 0);
 
         if (samples <= 0) throw std::runtime_error("--samples must be positive");
         if (scramble_length < 0) throw std::runtime_error("--scramble-length must be nonnegative");
@@ -1115,6 +1506,9 @@ int main(int argc, char** argv) {
         }
         if (progress_every < 0) throw std::runtime_error("--progress-every must be nonnegative");
         if (gpu_score_batch < 0) throw std::runtime_error("--gpu-score-batch must be nonnegative");
+        if (macro_mutation_rate < 0 || macro_mutation_rate > 100) {
+            throw std::runtime_error("--macro-mutation-rate must be between 0 and 100");
+        }
         const int beam_neighbors_per_step =
             gpu_target_batch > 0
                 ? std::max(
@@ -1145,6 +1539,7 @@ int main(int argc, char** argv) {
 
         IdaOptions options;
         options.move_ordering = !has_arg(argc, argv, "--no-move-ordering");
+        options.commutation_pruning = !has_arg(argc, argv, "--no-commutation-pruning");
 
         std::unique_ptr<EdgePdb> loaded;
         const std::string pdb_path = arg_value(argc, argv, "--edge-pdb");
@@ -1202,6 +1597,10 @@ int main(int argc, char** argv) {
         }
         if ((mode == "gpu-rank-walk" || mode == "gpu-rank-beam") && !gpu_scoring_enabled) {
             throw std::runtime_error("--mode gpu-rank-walk/gpu-rank-beam requires --gpu-score-batch N and an available CUDA scorer");
+        }
+        std::vector<SearchMacro> search_macros = load_search_macros(macro_paths);
+        if (macro_mutation_rate > 0 && search_macros.empty()) {
+            throw std::runtime_error("--macro-mutation-rate requires at least one loaded --macro-file sequence");
         }
 
         std::mt19937_64 rng(seed);
@@ -1276,6 +1675,14 @@ int main(int argc, char** argv) {
                         scoring_stats);
                     for (size_t i = 0; i < batch.size(); ++i) {
                         Candidate& c = batch[i].candidate;
+                        if (orbit_conflict_scoring) {
+                            apply_orbit_conflict_metrics(
+                                c,
+                                batch[i].state,
+                                heuristics,
+                                bridge_pdbs_for_scoring,
+                                scoring_stats);
+                        }
                         consider_candidate(
                             std::move(c),
                             seen,
@@ -1306,10 +1713,12 @@ int main(int argc, char** argv) {
                             random_scramble(rng, scramble_length),
                             sample,
                             heuristics,
+                            bridge_pdbs_for_scoring,
                             competitive_floor(top, keep),
                             max_bridge_h,
                             staged_scoring,
                             false,
+                            orbit_conflict_scoring,
                             scoring_stats),
                         seen,
                         top,
@@ -1328,10 +1737,12 @@ int main(int argc, char** argv) {
                     random_scramble(rng, scramble_length),
                     sample_index++,
                     heuristics,
+                    bridge_pdbs_for_scoring,
                     competitive_floor(top, keep),
                     max_bridge_h,
                     staged_scoring,
                     true,
+                    orbit_conflict_scoring,
                     scoring_stats);
                 consider_candidate(current, seen, top, keep, diversity_mode, unique_states);
                 maybe_progress("search", sample_index, total_evaluations);
@@ -1342,11 +1753,22 @@ int main(int argc, char** argv) {
                         std::vector<CandidateDraft> neighbor_batch;
                         neighbor_batch.reserve(static_cast<size_t>(neighbors_per_step));
                         for (int neighbor = 0; neighbor < neighbors_per_step; ++neighbor) {
-                            neighbor_batch.push_back(make_candidate_draft(
-                                mutated_scramble(rng, current.scramble),
+                            const SearchMacro* applied_macro = nullptr;
+                            CandidateDraft draft = make_candidate_draft(
+                                mutated_scramble_or_macro(
+                                    rng,
+                                    current.scramble,
+                                    search_macros,
+                                    macro_mutation_rate,
+                                    scoring_stats,
+                                    applied_macro),
                                 sample_index++,
                                 heuristics,
-                                false));
+                                false);
+                            if (applied_macro != nullptr) {
+                                tag_macro_candidate(draft.candidate, *applied_macro);
+                            }
+                            neighbor_batch.push_back(std::move(draft));
                         }
                         score_candidate_batch_gpu(
                             neighbor_batch,
@@ -1355,6 +1777,14 @@ int main(int argc, char** argv) {
                             scoring_stats);
                         for (CandidateDraft& draft : neighbor_batch) {
                             Candidate next = std::move(draft.candidate);
+                            if (orbit_conflict_scoring) {
+                                apply_orbit_conflict_metrics(
+                                    next,
+                                    draft.state,
+                                    heuristics,
+                                    bridge_pdbs_for_scoring,
+                                    scoring_stats);
+                            }
                             consider_candidate(next, seen, top, keep, diversity_mode, unique_states);
                             if (!best_next || candidate_better(next, *best_next)) {
                                 best_next = std::move(next);
@@ -1363,15 +1793,27 @@ int main(int argc, char** argv) {
                         }
                     } else {
                         for (int neighbor = 0; neighbor < neighbors_per_step; ++neighbor) {
+                            const SearchMacro* applied_macro = nullptr;
                             Candidate next = make_candidate_staged(
-                                mutated_scramble(rng, current.scramble),
+                                mutated_scramble_or_macro(
+                                    rng,
+                                    current.scramble,
+                                    search_macros,
+                                    macro_mutation_rate,
+                                    scoring_stats,
+                                    applied_macro),
                                 sample_index++,
                                 heuristics,
+                                bridge_pdbs_for_scoring,
                                 std::max(competitive_floor(top, keep), current.initial_h),
                                 max_bridge_h,
                                 staged_scoring,
                                 false,
+                                orbit_conflict_scoring,
                                 scoring_stats);
+                            if (applied_macro != nullptr) {
+                                tag_macro_candidate(next, *applied_macro);
+                            }
                             consider_candidate(next, seen, top, keep, diversity_mode, unique_states);
                             if (!best_next || candidate_better(next, *best_next)) {
                                 best_next = std::move(next);
@@ -1395,10 +1837,12 @@ int main(int argc, char** argv) {
                     random_scramble(rng, scramble_length),
                     sample_index++,
                     heuristics,
+                    bridge_pdbs_for_scoring,
                     competitive_floor(top, keep),
                     max_bridge_h,
                     staged_scoring,
                     true,
+                    orbit_conflict_scoring,
                     scoring_stats);
                 FtoState current_state = state_from_scramble(current.scramble);
                 consider_candidate(current, seen, top, keep, diversity_mode, unique_states);
@@ -1484,6 +1928,14 @@ int main(int argc, char** argv) {
                             gpu_scores,
                             static_cast<size_t>(neighbor),
                             bridge_count);
+                        if (orbit_conflict_scoring) {
+                            apply_orbit_conflict_metrics(
+                                next,
+                                child_states[static_cast<size_t>(neighbor)],
+                                heuristics,
+                                bridge_pdbs_for_scoring,
+                                scoring_stats);
+                        }
                         consider_candidate(next, seen, top, keep, diversity_mode, unique_states);
                         if (!best_next || candidate_better(next, *best_next)) {
                             best_next = std::move(next);
@@ -1512,10 +1964,12 @@ int main(int argc, char** argv) {
                     random_scramble(rng, scramble_length),
                     sample_index++,
                     heuristics,
+                    bridge_pdbs_for_scoring,
                     competitive_floor(top, keep),
                     max_bridge_h,
                     staged_scoring,
                     true,
+                    orbit_conflict_scoring,
                     scoring_stats);
                 active_walk.state = state_from_scramble(active_walk.candidate.scramble);
                 consider_candidate(active_walk.candidate, seen, top, keep, diversity_mode, unique_states);
@@ -1764,6 +2218,14 @@ int main(int argc, char** argv) {
                         gpu_scores,
                         static_cast<size_t>(i),
                         bridge_count);
+                    if (orbit_conflict_scoring) {
+                        apply_orbit_conflict_metrics(
+                            next,
+                            child_states[static_cast<size_t>(i)],
+                            heuristics,
+                            bridge_pdbs_for_scoring,
+                            scoring_stats);
+                    }
                     consider_candidate(next, seen, top, keep, diversity_mode, unique_states);
                     next_pool.push_back(ActiveWalk{
                         std::move(next),
@@ -1774,6 +2236,42 @@ int main(int argc, char** argv) {
                 }
                 if (use_gpu_prefilter) {
                     sample_index = batch_sample_start + batch_count;
+                }
+
+                if (macro_mutation_rate > 0 && !search_macros.empty()) {
+                    for (const ActiveWalk& walk : active) {
+                        if (!should_use_macro(rng, macro_mutation_rate, search_macros)) continue;
+                        ++scoring_stats.macro_mutation_attempts;
+                        const SearchMacro* macro = choose_macro(
+                            rng,
+                            search_macros,
+                            walk.candidate.scramble,
+                            scoring_stats);
+                        if (macro == nullptr) continue;
+
+                        FtoState macro_state = walk.state;
+                        for (Move move : macro->sequence) apply_move(macro_state, move);
+                        Candidate next = make_candidate_staged(
+                            append_macro_scramble(walk.candidate.scramble, *macro),
+                            sample_index++,
+                            heuristics,
+                            bridge_pdbs_for_scoring,
+                            competitive_floor(top, keep),
+                            max_bridge_h,
+                            staged_scoring,
+                            true,
+                            orbit_conflict_scoring,
+                            scoring_stats);
+                        tag_macro_candidate(next, *macro);
+                        ++scoring_stats.macro_mutation_candidates;
+                        consider_candidate(next, seen, top, keep, diversity_mode, unique_states);
+                        next_pool.push_back(ActiveWalk{
+                            std::move(next),
+                            std::move(macro_state)});
+                        if (next_pool.size() >= prune_limit) {
+                            prune_next_pool();
+                        }
+                    }
                 }
                 maybe_progress("search", sample_index, total_evaluations);
 
@@ -1800,10 +2298,12 @@ int main(int argc, char** argv) {
                     shortest_edge_scramble_from_pdb(*loaded, rank),
                     sample_index++,
                     heuristics,
+                    bridge_pdbs_for_scoring,
                     competitive_floor(top, keep),
                     max_bridge_h,
                     staged_scoring,
                     false,
+                    orbit_conflict_scoring,
                     scoring_stats);
                 c.name = "edge_frontier_" + std::to_string(rank);
                 consider_candidate(std::move(c), seen, top, keep, diversity_mode, unique_states);
@@ -1835,10 +2335,12 @@ int main(int argc, char** argv) {
                     shortest_center_bridge_scramble_from_pdb(*center_bridge, rank),
                     sample_index++,
                     heuristics,
+                    bridge_pdbs_for_scoring,
                     competitive_floor(top, keep),
                     max_bridge_h,
                     staged_scoring,
                     true,
+                    orbit_conflict_scoring,
                     scoring_stats);
                 c.name = "center_bridge_frontier_" + std::to_string(rank);
                 consider_candidate(std::move(c), seen, top, keep, diversity_mode, unique_states);
@@ -1901,6 +2403,16 @@ int main(int argc, char** argv) {
                 << ",\"center_bridge_frontier_matches\":" << center_bridge_frontier_matches
                 << ",\"progress_every\":" << progress_every
                 << ",\"staged_scoring\":" << (staged_scoring ? "true" : "false")
+                << ",\"orbit_conflict_scoring\":" << (orbit_conflict_scoring ? "true" : "false")
+                << ",\"macro_mutation_rate\":" << macro_mutation_rate
+                << ",\"macro_count\":" << search_macros.size()
+                << ",\"macro_files\":[";
+            for (size_t i = 0; i < macro_paths.size(); ++i) {
+                if (i != 0) report << ",";
+                report << "\"" << json_escape(macro_paths[i]) << "\"";
+            }
+            report
+                << "]"
                 << ",\"gpu_score_batch\":" << gpu_score_batch
                 << ",\"gpu_progress\":" << (gpu_progress ? "true" : "false")
                 << ",\"gpu_scoring_enabled\":" << (gpu_scoring_enabled ? "true" : "false")
@@ -1938,7 +2450,11 @@ int main(int argc, char** argv) {
                     << ",\"edge_pdb_format\":\"" << pdb_format_name(loaded->format()) << "\""
                     << ",\"edge_pdb_checksum64\":\"" << edge_pdb_checksum64_hex(pdb_checksum) << "\"";
             }
-            report << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false") << "}}\n";
+            report
+                << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false")
+                << ",\"commutation_pruning\":"
+                << (options.commutation_pruning ? "true" : "false")
+                << "}}\n";
         } else {
             report
                 << "fto_candidate_report_version=1\n"
@@ -1964,6 +2480,13 @@ int main(int argc, char** argv) {
                 << "center_bridge_frontier_matches=" << center_bridge_frontier_matches << "\n"
                 << "progress_every=" << progress_every << "\n"
                 << "staged_scoring=" << (staged_scoring ? "on" : "off") << "\n"
+                << "orbit_conflict_scoring=" << (orbit_conflict_scoring ? "on" : "off") << "\n"
+                << "macro_mutation_rate=" << macro_mutation_rate << "\n"
+                << "macro_count=" << search_macros.size() << "\n";
+            for (size_t i = 0; i < macro_paths.size(); ++i) {
+                report << "macro_file_" << i << "=" << quote(macro_paths[i]) << "\n";
+            }
+            report
                 << "gpu_score_batch=" << gpu_score_batch << "\n"
                 << "gpu_progress=" << (gpu_progress ? "on" : "off") << "\n"
                 << "gpu_scoring_enabled=" << (gpu_scoring_enabled ? "on" : "off") << "\n"
@@ -1996,7 +2519,10 @@ int main(int argc, char** argv) {
                     << "edge_pdb_format=" << pdb_format_name(loaded->format()) << "\n"
                     << "edge_pdb_checksum64=" << edge_pdb_checksum64_hex(pdb_checksum) << "\n";
             }
-            report << "move_ordering=" << (options.move_ordering ? "on" : "off") << "\n";
+            report
+                << "move_ordering=" << (options.move_ordering ? "on" : "off") << "\n"
+                << "commutation_pruning="
+                << (options.commutation_pruning ? "on" : "off") << "\n";
         }
 
         for (size_t i = 0; i < top.size(); ++i) {
@@ -2032,6 +2558,9 @@ int main(int argc, char** argv) {
                 << ",\"center_bridge_frontier_matches\":" << center_bridge_frontier_matches
                 << ",\"progress_every\":" << progress_every
                 << ",\"staged_scoring\":" << (staged_scoring ? "true" : "false")
+                << ",\"orbit_conflict_scoring\":" << (orbit_conflict_scoring ? "true" : "false")
+                << ",\"macro_mutation_rate\":" << macro_mutation_rate
+                << ",\"macro_count\":" << search_macros.size()
                 << ",\"gpu_score_batch\":" << gpu_score_batch
                 << ",\"gpu_progress\":" << (gpu_progress ? "true" : "false")
                 << ",\"gpu_scoring_enabled\":" << (gpu_scoring_enabled ? "true" : "false")
@@ -2050,6 +2579,12 @@ int main(int argc, char** argv) {
                 << ",\"beam_requested_children\":" << scoring_stats.beam_requested_children
                 << ",\"beam_duplicate_children_skipped\":"
                 << scoring_stats.beam_duplicate_children_skipped
+                << ",\"orbit_conflict_scored\":" << scoring_stats.orbit_conflict_scored
+                << ",\"orbit_conflict_child_scores\":" << scoring_stats.orbit_conflict_child_scores
+                << ",\"macro_mutation_attempts\":" << scoring_stats.macro_mutation_attempts
+                << ",\"macro_mutation_candidates\":" << scoring_stats.macro_mutation_candidates
+                << ",\"macro_mutation_skipped_boundary\":"
+                << scoring_stats.macro_mutation_skipped_boundary
                 << ",\"vertex_pdb\":" << (heuristics.vertex_pdb ? "true" : "false")
                 << ",\"center_pdb\":" << (heuristics.center_pdb ? "true" : "false")
                 << ",\"center_pair_pdb\":" << (heuristics.center_pair_pdb ? "true" : "false")
@@ -2084,6 +2619,8 @@ int main(int argc, char** argv) {
             }
             report
                 << ",\"move_ordering\":" << (options.move_ordering ? "true" : "false")
+                << ",\"commutation_pruning\":"
+                << (options.commutation_pruning ? "true" : "false")
                 << "}}\n";
         } else {
             report
@@ -2110,6 +2647,9 @@ int main(int argc, char** argv) {
                 << " center_bridge_frontier_matches=" << center_bridge_frontier_matches
                 << " progress_every=" << progress_every
                 << " staged_scoring=" << (staged_scoring ? "on" : "off")
+                << " orbit_conflict_scoring=" << (orbit_conflict_scoring ? "on" : "off")
+                << " macro_mutation_rate=" << macro_mutation_rate
+                << " macro_count=" << search_macros.size()
                 << " gpu_score_batch=" << gpu_score_batch
                 << " gpu_progress=" << (gpu_progress ? "on" : "off")
                 << " gpu_scoring_enabled=" << (gpu_scoring_enabled ? "on" : "off")
@@ -2127,6 +2667,12 @@ int main(int argc, char** argv) {
                 << " gpu_rank_mutation_wait_ms=" << scoring_stats.gpu_rank_mutation_wait_ms
                 << " beam_requested_children=" << scoring_stats.beam_requested_children
                 << " beam_duplicate_children_skipped=" << scoring_stats.beam_duplicate_children_skipped
+                << " orbit_conflict_scored=" << scoring_stats.orbit_conflict_scored
+                << " orbit_conflict_child_scores=" << scoring_stats.orbit_conflict_child_scores
+                << " macro_mutation_attempts=" << scoring_stats.macro_mutation_attempts
+                << " macro_mutation_candidates=" << scoring_stats.macro_mutation_candidates
+                << " macro_mutation_skipped_boundary="
+                << scoring_stats.macro_mutation_skipped_boundary
                 << " vertex_pdb=" << (heuristics.vertex_pdb ? "on" : "off")
                 << " center_pdb=" << (heuristics.center_pdb ? "on" : "off")
                 << " center_pair_pdb=" << (heuristics.center_pair_pdb ? "on" : "off")
@@ -2140,6 +2686,8 @@ int main(int argc, char** argv) {
                 << " edge_pdb_checksum64="
                 << (heuristics.edge_pdb != nullptr ? edge_pdb_checksum64_hex(pdb_checksum) : "none")
                 << " move_ordering=" << (options.move_ordering ? "on" : "off")
+                << " commutation_pruning="
+                << (options.commutation_pruning ? "on" : "off")
                 << "\n";
         }
 

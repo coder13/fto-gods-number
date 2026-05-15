@@ -261,6 +261,19 @@ void test_moves() {
         apply_move(s, m);
         require(s.is_solved(), "move^3 must solve");
     }
+
+    for (int a = 0; a < kNumFaces; ++a) {
+        for (int b = a + 1; b < kNumFaces; ++b) {
+            FtoState ab = FtoState::solved();
+            FtoState ba = FtoState::solved();
+            apply_move(ab, make_move(a, false));
+            apply_move(ab, make_move(b, false));
+            apply_move(ba, make_move(b, false));
+            apply_move(ba, make_move(a, false));
+            require((ab == ba) == move_faces_commute(a, b),
+                    "commuting face predicate must match generated move tables");
+        }
+    }
 }
 
 void test_alg() {
@@ -356,6 +369,9 @@ void test_centers() {
 void test_center_pdb() {
     FtoState solved = FtoState::solved();
     require(center_pdb_distance(solved) == 0, "solved center PDB distance");
+    require(center_orbit_pdb_distances(solved)[0] == 0 &&
+                center_orbit_pdb_distances(solved)[1] == 0,
+            "solved center orbit PDB distances");
     require(center_pair_pdb_distance(solved) == 0, "solved center pair PDB distance");
     const auto diameters = center_orbit_pdb_diameters();
     require(diameters[0] > 0 && diameters[1] > 0, "center PDB diameters should be nontrivial");
@@ -368,6 +384,9 @@ void test_center_pdb() {
         FtoState one = solved;
         apply_move(one, static_cast<Move>(mi));
         require(center_pdb_distance(one) <= 1, "one-move center PDB distance should be at most one");
+        const auto center_orbit_distances = center_orbit_pdb_distances(one);
+        require(center_orbit_distances[0] <= 1 && center_orbit_distances[1] <= 1,
+                "one-move center orbit PDB distances should be at most one");
         require(center_pair_pdb_distance(one) <= 1,
                 "one-move center pair PDB distance should be at most one");
     }
@@ -590,6 +609,19 @@ void test_ida_shallow() {
     require(ordered.depth == unordered.depth, "move ordering must preserve optimal depth");
     require(ordered.nodes <= unordered.nodes,
             "move ordering should not increase node count on shallow inverse-solution test");
+
+    IdaOptions canonical_options;
+    canonical_options.commutation_pruning = true;
+    IdaOptions duplicate_options;
+    duplicate_options.commutation_pruning = false;
+    IdaProof canonical = ida_search(depth_three, 3, HeuristicSet{}, canonical_options);
+    IdaProof duplicates = ida_search(depth_three, 3, HeuristicSet{}, duplicate_options);
+    require(canonical.found && duplicates.found,
+            "IDA* should solve with and without commutation pruning");
+    require(canonical.depth == duplicates.depth,
+            "commutation pruning must preserve optimal depth");
+    require(canonical.nodes <= duplicates.nodes,
+            "commutation pruning should not increase node count on shallow test");
 
     FtoState verify_ordered = depth_three;
     for (Move move : ordered.solution) apply_move(verify_ordered, move);

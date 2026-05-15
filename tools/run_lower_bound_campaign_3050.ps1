@@ -8,6 +8,9 @@ param(
     [int]$GpuScoreBatch = 1,
     [object]$BeamUniqueMoves = $true,
     [int]$BeamExpandDepth = 2,
+    [object]$OrbitConflictScoring = $true,
+    [string[]]$MacroFile = @(),
+    [int]$MacroMutationRate = 0,
     [int]$KeepPerChunk = 500,
     [int]$ScrambleLength = 80,
     [UInt64]$Seed = 20260512,
@@ -33,11 +36,12 @@ param(
     [int]$ProbeTop = 3,
     [int]$ProbeStartDepth = 14,
     [int]$ProbeEndDepth = 15,
+    [switch]$ProbeTargetOnly,
     [int]$ProbeGpuPrefixDepth = 5,
     [int]$ProbeGpuPrefixBatch = 262144,
     [object]$ProbeGpuRecursiveIda = $true,
-    [int]$ProbeGpuRecursiveDepth = 6,
-    [int]$ProbeGpuRecursiveBatch = 65536,
+    [int]$ProbeGpuRecursiveDepth = 10,
+    [int]$ProbeGpuRecursiveBatch = 262144,
     [object]$ProbeSkipExistingProofs = $true,
     [int]$ProbeMinInitialH = -1,
     [int]$ProbeMinEdgeH = -1,
@@ -45,15 +49,17 @@ param(
     [int]$ProbeMinBridgePressure = -1,
     [int]$ProbeMinCenterH = -1,
     [int]$ProbeMinCenterPairH = -1,
+    [int]$ProbeMinOrbitConflictScore = -1,
+    [int]$ProbeMaxOrbitEscapeMoves = -1,
     [int]$ChunkVerifyGpuPrefixDepth = 0,
     [int]$ChunkVerifyGpuPrefixBatch = 262144,
     [object]$ChunkVerifyGpuRecursiveIda = $true,
-    [int]$ChunkVerifyGpuRecursiveDepth = 6,
-    [int]$ChunkVerifyGpuRecursiveBatch = 65536,
+    [int]$ChunkVerifyGpuRecursiveDepth = 10,
+    [int]$ChunkVerifyGpuRecursiveBatch = 262144,
     [switch]$SkipProbes,
     [string]$NtfyTopic = "",
     [string]$NtfyServer = "https://ntfy.sh",
-    [int[]]$NtfyThreshold = @(14, 15)
+    [object]$NtfyThreshold = @(14, 15)
 )
 
 Set-StrictMode -Version Latest
@@ -82,6 +88,28 @@ $ProbeGpuRecursiveIda = ConvertTo-CampaignBoolean $ProbeGpuRecursiveIda "-ProbeG
 $ChunkVerifyGpuRecursiveIda = ConvertTo-CampaignBoolean $ChunkVerifyGpuRecursiveIda "-ChunkVerifyGpuRecursiveIda"
 $ProbeSkipExistingProofs = ConvertTo-CampaignBoolean $ProbeSkipExistingProofs "-ProbeSkipExistingProofs"
 $BeamUniqueMoves = ConvertTo-CampaignBoolean $BeamUniqueMoves "-BeamUniqueMoves"
+$OrbitConflictScoring = ConvertTo-CampaignBoolean $OrbitConflictScoring "-OrbitConflictScoring"
+
+function ConvertTo-IntList {
+    param(
+        [object]$Value,
+        [string]$Name
+    )
+    $Items = @()
+    foreach ($Item in @($Value)) {
+        if ($null -eq $Item) { continue }
+        foreach ($Part in "$Item".Split(',', [System.StringSplitOptions]::RemoveEmptyEntries)) {
+            $Text = $Part.Trim()
+            if ($Text.Length -eq 0) { continue }
+            $Parsed = 0
+            if (-not [int]::TryParse($Text, [ref]$Parsed)) {
+                throw "$Name values must be integers, got '$Text'"
+            }
+            $Items += $Parsed
+        }
+    }
+    return @($Items)
+}
 
 $FindCandidates = Join-Path $Root "build\fto_find_candidates.exe"
 $ExtractCases = Join-Path $Root "build\fto_extract_cases.exe"
@@ -118,6 +146,16 @@ foreach ($BridgePdb in $CenterBridgePdbs) {
     }
 }
 
+$MacroFiles = @($MacroFile) |
+    ForEach-Object { "$_".Split(',', [System.StringSplitOptions]::RemoveEmptyEntries) } |
+    ForEach-Object { $_.Trim() } |
+    Where-Object { -not [string]::IsNullOrWhiteSpace($_) }
+foreach ($Path in $MacroFiles) {
+    if (-not (Test-Path $Path)) {
+        throw "Missing macro file: $Path"
+    }
+}
+
 if ($CenterBridgePdbs.Count -eq 0) { throw "This campaign expects at least one -CenterBridgePdb" }
 if ($Chunks -lt 1) { throw "-Chunks must be positive" }
 if ($StartChunk -lt 1) { throw "-StartChunk must be at least 1" }
@@ -130,6 +168,12 @@ if ($GpuPrefilterFactor -lt 0) { throw "-GpuPrefilterFactor must be nonnegative"
 if ($GpuScoreBatch -lt 1) { throw "-GpuScoreBatch must be positive for gpu-rank-beam" }
 if ($BeamExpandDepth -lt 1 -or $BeamExpandDepth -gt 3) {
     throw "-BeamExpandDepth must be between 1 and 3"
+}
+if ($MacroMutationRate -lt 0 -or $MacroMutationRate -gt 100) {
+    throw "-MacroMutationRate must be between 0 and 100"
+}
+if ($MacroMutationRate -gt 0 -and $MacroFiles.Count -eq 0) {
+    throw "-MacroMutationRate requires at least one -MacroFile"
 }
 if ($KeepPerChunk -lt 1) { throw "-KeepPerChunk must be positive" }
 if ($ProbeEveryChunks -lt 1) { throw "-ProbeEveryChunks must be positive" }
@@ -159,13 +203,15 @@ foreach ($ThresholdSpec in @(
     @{ Name = "-ProbeMinBridgeH"; Value = $ProbeMinBridgeH },
     @{ Name = "-ProbeMinBridgePressure"; Value = $ProbeMinBridgePressure },
     @{ Name = "-ProbeMinCenterH"; Value = $ProbeMinCenterH },
-    @{ Name = "-ProbeMinCenterPairH"; Value = $ProbeMinCenterPairH }
+    @{ Name = "-ProbeMinCenterPairH"; Value = $ProbeMinCenterPairH },
+    @{ Name = "-ProbeMinOrbitConflictScore"; Value = $ProbeMinOrbitConflictScore },
+    @{ Name = "-ProbeMaxOrbitEscapeMoves"; Value = $ProbeMaxOrbitEscapeMoves }
 )) {
     if ([int]$ThresholdSpec.Value -lt -1) {
         throw "$($ThresholdSpec.Name) must be -1 or greater"
     }
 }
-$NtfyThresholds = @($NtfyThreshold | Sort-Object -Unique)
+$NtfyThresholds = @(ConvertTo-IntList $NtfyThreshold "-NtfyThreshold" | Sort-Object -Unique)
 foreach ($Threshold in $NtfyThresholds) {
     if ($Threshold -lt 0) { throw "-NtfyThreshold values must be nonnegative" }
 }
@@ -262,9 +308,21 @@ function Invoke-CandidateProbe {
         "-MinBridgePressure", $ProbeMinBridgePressure,
         "-MinCenterH", $ProbeMinCenterH,
         "-MinCenterPairH", $ProbeMinCenterPairH,
+        "-MinOrbitConflictScore", $ProbeMinOrbitConflictScore,
+        "-MaxOrbitEscapeMoves", $ProbeMaxOrbitEscapeMoves,
         "-EdgePdb", $EdgePdb,
         "-CenterBridgePdb", ($CenterBridgePdbs -join ",")
     )
+    if ($ProbeTargetOnly) {
+        $ProbeArgs += @("-TargetOnly")
+    }
+    if (-not [string]::IsNullOrWhiteSpace($NtfyTopic)) {
+        $ProbeArgs += @(
+            "-NtfyTopic", $NtfyTopic,
+            "-NtfyServer", $NtfyServer,
+            "-NtfyThreshold", ($NtfyThresholds -join ",")
+        )
+    }
     Invoke-Logged $MasterLog { & powershell -NoProfile -ExecutionPolicy Bypass -File $ProbeTopCandidates @ProbeArgs }
     Write-CampaignLog "probe_campaign_done chunk=$Chunk finished=$(Get-Date -Format o)"
 }
@@ -348,11 +406,11 @@ function Invoke-ProofMilestoneAlerts {
 
 Write-CampaignLog "campaign name=$RunName started=$(Get-Date -Format o)"
 Write-CampaignLog "campaign purpose=search_for_stronger_lower_bound mode=gpu-rank-beam diversity=edge-bridge"
-Write-CampaignLog "campaign chunks=$Chunks start_chunk=$StartChunk active_walks=$ActiveWalks steps_per_chunk=$StepsPerChunk neighbors_per_step=$NeighborsPerStep beam_neighbors_per_step=$BeamNeighborsPerStep beam_unique_moves=$BeamUniqueMoves beam_expand_depth=$BeamExpandDepth beam_effective_neighbors_per_step=$BeamEffectiveNeighborsPerStep gpu_target_batch=$GpuTargetBatch gpu_prefilter_factor=$GpuPrefilterFactor gpu_score_batch=$GpuScoreBatch"
+Write-CampaignLog "campaign chunks=$Chunks start_chunk=$StartChunk active_walks=$ActiveWalks steps_per_chunk=$StepsPerChunk neighbors_per_step=$NeighborsPerStep beam_neighbors_per_step=$BeamNeighborsPerStep beam_unique_moves=$BeamUniqueMoves beam_expand_depth=$BeamExpandDepth beam_effective_neighbors_per_step=$BeamEffectiveNeighborsPerStep orbit_conflict_scoring=$OrbitConflictScoring macro_mutation_rate=$MacroMutationRate macro_files=$($MacroFiles -join ',') gpu_target_batch=$GpuTargetBatch gpu_prefilter_factor=$GpuPrefilterFactor gpu_score_batch=$GpuScoreBatch"
 Write-CampaignLog "campaign evaluations_per_chunk=$EvaluationsPerChunk total_planned=$TotalPlanned keep_per_chunk=$KeepPerChunk scramble_length=$ScrambleLength seed=$Seed progress_every=$ProgressEvery gpu_progress=$($GpuProgress.IsPresent)"
 Write-CampaignLog "campaign edge_pdb=$EdgePdb center_bridge_pdbs=$($CenterBridgePdbs -join ',')"
-Write-CampaignLog "campaign probes enabled=$(-not $SkipProbes) every_chunks=$ProbeEveryChunks top=$ProbeTop depth=$ProbeStartDepth..$ProbeEndDepth"
-Write-CampaignLog "campaign probe_policy skip_existing_proofs=$ProbeSkipExistingProofs min_h=$ProbeMinInitialH min_edge=$ProbeMinEdgeH min_bridge=$ProbeMinBridgeH min_bridge_pressure=$ProbeMinBridgePressure min_center=$ProbeMinCenterH min_center_pair=$ProbeMinCenterPairH"
+Write-CampaignLog "campaign probes enabled=$(-not $SkipProbes) every_chunks=$ProbeEveryChunks top=$ProbeTop depth=$ProbeStartDepth..$ProbeEndDepth target_only=$($ProbeTargetOnly.IsPresent)"
+Write-CampaignLog "campaign probe_policy skip_existing_proofs=$ProbeSkipExistingProofs min_h=$ProbeMinInitialH min_edge=$ProbeMinEdgeH min_bridge=$ProbeMinBridgeH min_bridge_pressure=$ProbeMinBridgePressure min_center=$ProbeMinCenterH min_center_pair=$ProbeMinCenterPairH min_orbit_conflict=$ProbeMinOrbitConflictScore max_orbit_escape_moves=$ProbeMaxOrbitEscapeMoves"
 Write-CampaignLog "campaign verifier_gpu probe_prefix_depth=$ProbeGpuPrefixDepth probe_prefix_batch=$ProbeGpuPrefixBatch probe_recursive_ida=$ProbeGpuRecursiveIda probe_recursive_depth=$ProbeGpuRecursiveDepth probe_recursive_batch=$ProbeGpuRecursiveBatch chunk_prefix_depth=$ChunkVerifyGpuPrefixDepth chunk_prefix_batch=$ChunkVerifyGpuPrefixBatch chunk_recursive_ida=$ChunkVerifyGpuRecursiveIda chunk_recursive_depth=$ChunkVerifyGpuRecursiveDepth chunk_recursive_batch=$ChunkVerifyGpuRecursiveBatch"
 Write-CampaignLog "campaign ntfy_enabled=$(-not [string]::IsNullOrWhiteSpace($NtfyTopic)) ntfy_topic=$NtfyTopic ntfy_proof_thresholds=$($NtfyThresholds -join ',')"
 Write-CampaignLog "campaign cancel_note=Press Ctrl+C any time. Completed chunk artifacts remain usable. Resume with -RunName $RunName -ResumeExisting -StartChunk N."
@@ -399,6 +457,15 @@ for ($Chunk = $StartChunk; $Chunk -le $Chunks; $Chunk++) {
     )
     if ($BeamUniqueMoves) {
         $FindArgs += @("--beam-unique-moves")
+    }
+    if ($OrbitConflictScoring) {
+        $FindArgs += @("--orbit-conflict-scoring")
+    }
+    if ($MacroMutationRate -gt 0) {
+        $FindArgs += @("--macro-mutation-rate", $MacroMutationRate)
+        foreach ($Path in $MacroFiles) {
+            $FindArgs += @("--macro-file", $Path)
+        }
     }
     if ($GpuProgress) {
         $FindArgs += @("--gpu-progress")

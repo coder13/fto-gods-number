@@ -1,6 +1,7 @@
 #include "fto/ida.h"
 
 #include <algorithm>
+#include <limits>
 #include <queue>
 #include <stdexcept>
 
@@ -26,6 +27,16 @@ struct MoveCandidate {
     int heuristic = 0;
     int order = 0;
 };
+
+bool should_prune_after(Move move, Move last, bool has_last, const IdaOptions& options) {
+    if (!has_last) return false;
+    const int face = move_face(move);
+    const int last_face = move_face(last);
+    if (face == last_face) return true;
+    return options.commutation_pruning &&
+           move_faces_commute(face, last_face) &&
+           face < last_face;
+}
 
 struct VertexPdbData {
     std::vector<uint8_t> distance;
@@ -244,25 +255,39 @@ const CenterPairPdbData& center_pair_pdb_data() {
     return data;
 }
 
-bool dfs(FtoState& state, int remaining, Move last, bool has_last, SearchCtx& ctx) {
+bool dfs(
+    FtoState& state,
+    int remaining,
+    Move last,
+    bool has_last,
+    SearchCtx& ctx,
+    int known_heuristic = -1) {
     ++ctx.nodes;
     if (state.is_solved()) return true;
     if (remaining == 0) return false;
-    if (admissible_heuristic(state, ctx.heuristics) > remaining) return false;
+    const int h = known_heuristic >= 0
+        ? known_heuristic
+        : admissible_heuristic_bounded(state, ctx.heuristics, remaining);
+    if (h > remaining) return false;
 
     std::array<MoveCandidate, kNumMoves> ordered{};
     int candidate_count = 0;
     for (int i = 0; i < kNumMoves; ++i) {
         Move move = static_cast<Move>(i);
-        if (has_last && move_face(move) == move_face(last)) {
+        if (should_prune_after(move, last, has_last, ctx.options)) {
             continue;
         }
 
         int child_h = 0;
         if (ctx.options.move_ordering) {
             apply_move(state, move);
-            child_h = state.is_solved() ? 0 : admissible_heuristic(state, ctx.heuristics);
+            child_h = state.is_solved()
+                ? 0
+                : admissible_heuristic_bounded(state, ctx.heuristics, remaining - 1);
             apply_move(state, invert_move(move));
+            if (child_h > remaining - 1) {
+                continue;
+            }
         }
         ordered[candidate_count++] = MoveCandidate{move, child_h, i};
     }
@@ -280,7 +305,15 @@ bool dfs(FtoState& state, int remaining, Move last, bool has_last, SearchCtx& ct
 
         apply_move(state, move);
         ctx.path.push_back(move);
-        if (dfs(state, remaining - 1, move, true, ctx)) return true;
+        if (dfs(
+                state,
+                remaining - 1,
+                move,
+                true,
+                ctx,
+                ctx.options.move_ordering ? ordered[i].heuristic : -1)) {
+            return true;
+        }
         ctx.path.pop_back();
         apply_move(state, invert_move(move));
     }
@@ -303,18 +336,32 @@ int vertex_pdb_diameter() {
     return vertex_pdb_data().diameter;
 }
 
-int center_pdb_distance(const FtoState& state) {
+std::array<int, 2> center_orbit_pdb_distances(const FtoState& state) {
     const auto& pdb = center_pdb_data();
     const auto ranks = rank_regular_centers(state);
-    int h = 0;
+    std::array<int, 2> out{};
     for (int orbit = 0; orbit < 2; ++orbit) {
         const uint8_t distance = pdb.distance[orbit][ranks[orbit]];
         if (distance == 0xFF) {
             throw std::runtime_error("center PDB missing reachable state");
         }
-        h = std::max(h, static_cast<int>(distance));
+        out[orbit] = static_cast<int>(distance);
+    }
+    return out;
+}
+
+int center_pdb_distance_bounded(const FtoState& state, int cutoff) {
+    const auto distances = center_orbit_pdb_distances(state);
+    int h = 0;
+    for (int distance : distances) {
+        h = std::max(h, distance);
+        if (h > cutoff) return h;
     }
     return h;
+}
+
+int center_pdb_distance(const FtoState& state) {
+    return center_pdb_distance_bounded(state, std::numeric_limits<int>::max());
 }
 
 std::array<int, 2> center_orbit_pdb_diameters() {
@@ -349,7 +396,7 @@ std::array<ProjectionPdbSummary, 2> center_orbit_pdb_summaries() {
     return summaries;
 }
 
-int center_pair_pdb_distance(const FtoState& state) {
+int center_pair_pdb_distance_bounded(const FtoState& state, int cutoff) {
     const auto& pdb = center_pair_pdb_data();
     const auto& orbits = center_orbits();
     int h = 0;
@@ -375,10 +422,15 @@ int center_pair_pdb_distance(const FtoState& state) {
                 throw std::runtime_error("center pair PDB missing reachable state");
             }
             h = std::max(h, static_cast<int>(distance));
+            if (h > cutoff) return h;
         }
     }
 
     return h;
+}
+
+int center_pair_pdb_distance(const FtoState& state) {
+    return center_pair_pdb_distance_bounded(state, std::numeric_limits<int>::max());
 }
 
 std::array<int, 16> center_pair_pdb_diameters() {
@@ -398,41 +450,62 @@ int center_bridge_heuristic_distance(const FtoState& state, const CenterBridgePd
     return center_bridge_pdb_distance(state, pdb);
 }
 
-int admissible_heuristic(const FtoState& state, const HeuristicSet& heuristics) {
+int admissible_heuristic_bounded(
+    const FtoState& state,
+    const HeuristicSet& heuristics,
+    int cutoff) {
     int h = 0;
+    auto raise = [&](int value) {
+        h = std::max(h, value);
+        return h > cutoff;
+    };
+
     if (heuristics.edge_pdb != nullptr) {
         const uint64_t edge_rank = rank_edges_even_12(state.edge_perm);
         if (heuristics.edge_pdb->is_set(edge_rank)) {
-            h = std::max(h, static_cast<int>(heuristics.edge_pdb->get(edge_rank)));
+            if (raise(static_cast<int>(heuristics.edge_pdb->get(edge_rank)))) return h;
         }
     }
     if (heuristics.vertex_pdb) {
-        h = std::max(h, vertex_pdb_distance(state));
+        if (raise(vertex_pdb_distance(state))) return h;
     }
     if (heuristics.center_pdb) {
-        h = std::max(h, center_pdb_distance(state));
+        if (raise(center_pdb_distance_bounded(state, cutoff))) return h;
     }
     if (heuristics.center_pair_pdb) {
-        h = std::max(h, center_pair_pdb_distance(state));
+        if (raise(center_pair_pdb_distance_bounded(state, cutoff))) return h;
     }
     if (heuristics.center_bridge_pdb != nullptr) {
         const int bridge_h = center_bridge_pdb_distance(state, *heuristics.center_bridge_pdb);
         if (bridge_h >= 0) {
-            h = std::max(h, bridge_h);
+            if (raise(bridge_h)) return h;
         }
     }
     for (const CenterBridgePdb* pdb : heuristics.center_bridge_pdbs) {
         if (pdb == nullptr || pdb == heuristics.center_bridge_pdb) continue;
         const int bridge_h = center_bridge_pdb_distance(state, *pdb);
         if (bridge_h >= 0) {
-            h = std::max(h, bridge_h);
+            if (raise(bridge_h)) return h;
         }
     }
     return h;
 }
 
+int admissible_heuristic(const FtoState& state, const HeuristicSet& heuristics) {
+    return admissible_heuristic_bounded(state, heuristics, std::numeric_limits<int>::max());
+}
+
 IdaProof ida_search(
     const FtoState& start,
+    int max_depth,
+    const HeuristicSet& heuristics,
+    const IdaOptions& options) {
+    return ida_search_depth_range(start, 0, max_depth, heuristics, options);
+}
+
+IdaProof ida_search_depth_range(
+    const FtoState& start,
+    int min_depth,
     int max_depth,
     const HeuristicSet& heuristics,
     const IdaOptions& options) {
@@ -442,7 +515,11 @@ IdaProof ida_search(
     ctx.options = options;
     IdaProof proof;
 
-    for (int depth = 0; depth <= max_depth; ++depth) {
+    if (min_depth < 0 || max_depth < min_depth) {
+        throw std::runtime_error("bad IDA depth range");
+    }
+
+    for (int depth = min_depth; depth <= max_depth; ++depth) {
         FtoState state = start;
         ctx.path.clear();
         const uint64_t before = ctx.nodes;

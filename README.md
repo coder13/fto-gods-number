@@ -87,7 +87,7 @@ For deliberate deep lower-bound probes, add GPU prefix filtering and the
 bounded GPU IDA suffix search:
 
 ```powershell
-.\build\fto_verify_cases.exe --cases tests\cases\candidate_lower18.txt --edge-pdb data\edge_full_3050.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c3.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c3.pdb --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 6 --gpu-recursive-batch 65536 --jsonl --proof-out data\proofs\candidate_lower18.jsonl
+.\build\fto_verify_cases.exe --cases tests\cases\candidate_lower18.txt --edge-pdb data\edge_full_3050.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c3.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c3.pdb --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 10 --gpu-recursive-batch 262144 --jsonl --proof-out data\proofs\candidate_lower18.jsonl
 ```
 
 The GPU prefix path generates a fixed-depth prefix frontier, scores edge plus
@@ -416,7 +416,7 @@ the web monitor. Add `-GpuProgress` only when you also want those timing lines
 echoed live in the production console.
 Periodic deep probes launched by the campaign use verifier GPU prefix filtering
 and bounded GPU IDA suffix search by default (`-ProbeGpuPrefixDepth 5`,
-`-ProbeGpuRecursiveIda $true`, `-ProbeGpuRecursiveDepth 6`). Routine per-chunk
+`-ProbeGpuRecursiveIda $true`, `-ProbeGpuRecursiveDepth 10`). Routine per-chunk
 case verification keeps prefixing off unless `-ChunkVerifyGpuPrefixDepth N` is
 supplied.
 

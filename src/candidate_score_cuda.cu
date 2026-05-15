@@ -87,7 +87,8 @@ __device__ int edge_distance_at(
     uint64_t rank) {
     if (table == nullptr) return -1;
     if (format == 1) {
-        return static_cast<int>(table[rank]);
+        const uint8_t value = table[rank];
+        return value == 0xFFu ? -1 : static_cast<int>(value);
     }
     const uint8_t byte = table[rank / 2];
     const uint8_t value = (rank % 2 == 0) ? (byte & 0x0Fu) : ((byte >> 4) & 0x0Fu);
@@ -353,6 +354,7 @@ struct DeviceGpuIdaInput {
     uint8_t prefix_length;
     uint8_t last_move;
     uint8_t has_last_move;
+    uint8_t commutation_pruning;
 };
 
 struct DeviceGpuIdaResult {
@@ -424,6 +426,18 @@ __device__ int ida_heuristic_device(
         }
     }
     return h;
+}
+
+__device__ bool ida_move_faces_commute_device(int face_a, int face_b) {
+    if (face_a == face_b) return true;
+    return (face_a == 0 && face_b == 7) ||
+           (face_a == 7 && face_b == 0) ||
+           (face_a == 1 && face_b == 6) ||
+           (face_a == 6 && face_b == 1) ||
+           (face_a == 2 && face_b == 3) ||
+           (face_a == 3 && face_b == 2) ||
+           (face_a == 4 && face_b == 5) ||
+           (face_a == 5 && face_b == 4);
 }
 
 __global__ void search_ida_suffixes_kernel(
@@ -511,9 +525,15 @@ __global__ void search_ida_suffixes_kernel(
         int chosen_move = -1;
         while (next_move[depth] < kNumMoves) {
             const int candidate_move = next_move[depth]++;
-            if (has_last_move[depth] != 0u &&
-                (candidate_move % kNumFaces) == (last_move[depth] % kNumFaces)) {
-                continue;
+            if (has_last_move[depth] != 0u) {
+                const int face = candidate_move % kNumFaces;
+                const int last_face = last_move[depth] % kNumFaces;
+                if (face == last_face ||
+                    (input.commutation_pruning != 0u &&
+                     ida_move_faces_commute_device(face, last_face) &&
+                     face < last_face)) {
+                    continue;
+                }
             }
             chosen_move = candidate_move;
             break;
@@ -918,6 +938,7 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
         device_input.prefix_length = input.prefix_length;
         device_input.last_move = static_cast<uint8_t>(move_index(input.last_move));
         device_input.has_last_move = input.has_last_move ? 1u : 0u;
+        device_input.commutation_pruning = input.commutation_pruning ? 1u : 0u;
     }
 
     DeviceGpuIdaInput* d_inputs = nullptr;

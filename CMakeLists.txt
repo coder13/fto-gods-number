@@ -52,6 +52,10 @@ add_executable(fto_handoff_manifest tools/fto_handoff_manifest.cpp)
 target_link_libraries(fto_handoff_manifest PRIVATE fto_core)
 set_target_properties(fto_handoff_manifest PROPERTIES CUDA_ARCHITECTURES 86)
 
+add_executable(fto_mine_stabilizers tools/fto_mine_stabilizers.cpp)
+target_link_libraries(fto_mine_stabilizers PRIVATE fto_core)
+set_target_properties(fto_mine_stabilizers PROPERTIES CUDA_ARCHITECTURES 86)
+
 add_executable(fto_extract_cases tools/fto_extract_cases.cpp)
 set_target_properties(fto_extract_cases PROPERTIES CUDA_ARCHITECTURES 86)
 
@@ -73,6 +77,9 @@ add_test(
 add_test(
     NAME fto_handoff_manifest
     COMMAND fto_handoff_manifest --root "${CMAKE_CURRENT_SOURCE_DIR}" --verify)
+add_test(
+    NAME fto_mine_stabilizers
+    COMMAND fto_mine_stabilizers --max-depth 2 --keep 3 --jsonl)
 add_test(
     NAME fto_extract_cases
     COMMAND fto_extract_cases
