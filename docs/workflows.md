@@ -121,6 +121,14 @@ For expensive cases, compare `gpu-recursive` only:
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\parallel_3050_bridge8_20260505_top01_lower17.txt -Profile gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144
 ```
 
+For lower22-shaped benchmarks, use bounded active survivors so the benchmark
+cannot accidentally become the full proof. A partial row is expected and should
+not contain `proved_no_solution_through=21`:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt -Profile gpu-recursive -Iterations 1 -RunName bounded_lower22_p5_d12 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 -CheckpointSurvivors 1 -MaxActiveSurvivors 1 -StartDepth 21 -AssumeNoSolutionThrough 20 -GpuLegacyHeuristic
+```
+
 For target-depth-20/lower-21 experiments, depth 14 is available but should be
 benchmarked deliberately:
 
@@ -177,6 +185,12 @@ already-running campaign, attach the watcher:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\watch_heuristic_ntfy.ps1 -RunName lower_bound_gpu_beam_3050_20260505_183244 -NtfyTopic cailyn-sinclair-notifications -Threshold 16,17,18
+```
+
+For the direct lower22 verifier proof path, include threshold `22`:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\watch_heuristic_ntfy.ps1 -RunName lower_bound_gpu_beam_3050_20260505_183244_top01 -NtfyTopic cailyn-sinclair-notifications -Threshold 22
 ```
 
 The watcher name is historical; these are proof milestone alerts, not heuristic

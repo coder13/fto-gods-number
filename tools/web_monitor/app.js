@@ -573,6 +573,8 @@ const renderProgressStory = (overview, candidateProgress = null, totalProgress =
         ["Branches done", checkpoint.completed_survivors],
         ["Branches left", checkpoint.remaining_survivors],
         ["Branch total", checkpoint.active_survivor_count],
+        ["Benchmark limit", positiveValue(checkpoint.max_active_survivors) ? checkpoint.max_active_survivors : undefined],
+        ["Benchmark partial", checkpoint.benchmark_partial === true ? "yes" : undefined],
         ["Branch rate", fmtPlainRate(metrics.branches_per_sec, "branches/s")],
         ["Node rate", fmtPlainRate(metrics.nodes_per_sec, "nodes/s")],
         ["GPU node rate", fmtPlainRate(metrics.gpu_nodes_per_sec, "nodes/s")],

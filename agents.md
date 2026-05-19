@@ -237,6 +237,9 @@ Milestone 9: design the coset/bucket proof for a global upper bound
 
 ## Coding Guidance
 
+- For this repository, push completed changes directly to `main` unless the
+  user explicitly asks for a feature branch or pull request. Do not spend time
+  trying to open a GitHub PR as the default handoff path.
 - Keep generated tables out of git. Large artifacts belong in `data/`.
 - Keep proof and candidate outputs reproducible and checksum-addressable.
 - Prefer small, exact projection tables before attempting huge tables.

@@ -21,6 +21,7 @@ param(
     [int]$GpuRecursiveDepth = 3,
     [int]$GpuRecursiveBatch = 4096,
     [uint64]$CheckpointSurvivors = 0,
+    [uint64]$MaxActiveSurvivors = 0,
     [int]$StartDepth = 0,
     [int]$AssumeNoSolutionThrough = -1,
     [switch]$NoMoveOrdering,
@@ -76,6 +77,9 @@ foreach ($Item in $Profiles) {
         throw "Unknown profile '$Item'. Expected one of: $($ValidProfiles -join ', ')"
     }
 }
+if ($MaxActiveSurvivors -gt 0 -and ($Profiles -notcontains "gpu-recursive")) {
+    throw "-MaxActiveSurvivors requires the gpu-recursive profile"
+}
 
 $CenterBridgePdbs = @($CenterBridgePdb) |
     ForEach-Object { "$_".Split(',', [System.StringSplitOptions]::RemoveEmptyEntries) } |
@@ -130,6 +134,9 @@ function Add-CommonArgs {
     }
     if ($CheckpointSurvivors -gt 0) {
         $VerifyArgs += @("--checkpoint-survivors", $CheckpointSurvivors)
+    }
+    if ($MaxActiveSurvivors -gt 0) {
+        $VerifyArgs += @("--max-active-survivors", $MaxActiveSurvivors)
     }
     if ($NoVertexPdb) { $VerifyArgs += "--no-vertex-pdb" }
     if ($NoCenterPdb) { $VerifyArgs += "--no-center-pdb" }
@@ -193,6 +200,9 @@ function Read-ProofSummary {
     $GpuIdaFallbackDepths = 0L
     $GpuChildEvaluated = 0L
     $GpuChildPruned = 0L
+    $PartialCases = 0
+    $CompletedSurvivors = 0L
+    $ActiveSurvivorCount = 0L
     foreach ($Case in $Cases) {
         $TimeMs = Get-JsonProperty $Case "time_ms"
         $Nodes = Get-JsonProperty $Case "nodes"
@@ -207,6 +217,9 @@ function Read-ProofSummary {
         $FallbackDepths = Get-JsonProperty $Case "gpu_ida_fallback_depths"
         $ChildEvaluated = Get-JsonProperty $Case "gpu_child_evaluated"
         $ChildPruned = Get-JsonProperty $Case "gpu_child_pruned"
+        $Status = Get-JsonProperty $Case "status"
+        $PartialCompleted = Get-JsonProperty $Case "partial_completed_survivors"
+        $PartialTotal = Get-JsonProperty $Case "partial_active_survivor_count"
 
         if ($null -ne $TimeMs) { $TotalTimeMs += [int64]$TimeMs }
         if ($null -ne $Nodes) { $TotalNodes += [int64]$Nodes }
@@ -221,6 +234,9 @@ function Read-ProofSummary {
         if ($null -ne $FallbackDepths) { $GpuIdaFallbackDepths += [int64]$FallbackDepths }
         if ($null -ne $ChildEvaluated) { $GpuChildEvaluated += [int64]$ChildEvaluated }
         if ($null -ne $ChildPruned) { $GpuChildPruned += [int64]$ChildPruned }
+        if ($Status -eq "partial") { ++$PartialCases }
+        if ($null -ne $PartialCompleted) { $CompletedSurvivors += [int64]$PartialCompleted }
+        if ($null -ne $PartialTotal) { $ActiveSurvivorCount += [int64]$PartialTotal }
     }
 
     return [pscustomobject]@{
@@ -230,6 +246,10 @@ function Read-ProofSummary {
         case_count = $Cases.Count
         passed = [int](Get-JsonProperty $Summary "passed" 0)
         failed = [int](Get-JsonProperty $Summary "failed" 0)
+        partial = [int](Get-JsonProperty $Summary "partial" $PartialCases)
+        completed_survivors = $CompletedSurvivors
+        active_survivor_count = $ActiveSurvivorCount
+        survivor_percent = if ($ActiveSurvivorCount -gt 0) { [Math]::Round(100.0 * [double]$CompletedSurvivors / [double]$ActiveSurvivorCount, 4) } else { 0.0 }
         case_time_ms = $TotalTimeMs
         nodes = $TotalNodes
         max_depth = $MaxDepth
@@ -266,6 +286,8 @@ $Header = [pscustomobject]@{
         gpu_recursive_depth = $GpuRecursiveDepth
         gpu_recursive_batch = $GpuRecursiveBatch
         checkpoint_survivors = $CheckpointSurvivors
+        max_active_survivors = $MaxActiveSurvivors
+        bounded_benchmark = ($MaxActiveSurvivors -gt 0)
         start_depth = $StartDepth
         assume_no_solution_through = $AssumeNoSolutionThrough
         no_move_ordering = [bool]$NoMoveOrdering
@@ -324,6 +346,11 @@ foreach ($ProfileName in $Profiles) {
                 case_count = $Summary.case_count
                 passed = $Summary.passed
                 failed = $Summary.failed
+                partial = $Summary.partial
+                max_active_survivors = $MaxActiveSurvivors
+                completed_survivors = $Summary.completed_survivors
+                active_survivor_count = $Summary.active_survivor_count
+                survivor_percent = $Summary.survivor_percent
                 max_depth = $Summary.max_depth
                 max_initial_h = $Summary.max_initial_h
                 gpu_prefix_score_ms = $Summary.gpu_prefix_score_ms
@@ -370,6 +397,17 @@ ConvertTo-JsonLine $Footer | Out-File -FilePath $Out -Encoding utf8 -Append
 Write-Host ""
 Write-Host "Verifier benchmark results:"
 $Results |
-    Select-Object profile, iteration, wall_ms, case_time_ms, nodes, nodes_per_wall_second, gpu_ida_nodes, gpu_ida_node_percent, gpu_child_prune_percent, gpu_heuristic_stack, gpu_ida_ms, gpu_ida_queue_wait_ms, failed |
+    Select-Object `
+        @{Name="profile"; Expression={$_.profile}},
+        @{Name="iter"; Expression={$_.iteration}},
+        @{Name="wall_ms"; Expression={$_.wall_ms}},
+        @{Name="case_ms"; Expression={$_.case_time_ms}},
+        @{Name="branches"; Expression={"$($_.completed_survivors)/$($_.active_survivor_count)"}},
+        @{Name="nodes_s"; Expression={$_.nodes_per_wall_second}},
+        @{Name="gpu_node_pct"; Expression={$_.gpu_ida_node_percent}},
+        @{Name="child_prune_pct"; Expression={$_.gpu_child_prune_percent}},
+        @{Name="stack"; Expression={$_.gpu_heuristic_stack}},
+        @{Name="partial"; Expression={$_.partial}},
+        @{Name="failed"; Expression={$_.failed}} |
     Format-Table -AutoSize
 Write-Host "benchmark_out=$Out"

@@ -94,6 +94,11 @@ struct GpuPrefixProofStats {
     std::string gpu_heuristic_stack;
     bool gpu_full_projection_enabled = false;
     bool gpu_child_pruning_enabled = false;
+    uint64_t max_active_survivors = 0;
+    bool bounded_partial = false;
+    int bounded_partial_active_depth = -1;
+    uint64_t bounded_completed_survivors = 0;
+    uint64_t bounded_active_survivor_count = 0;
 };
 
 struct VerifyCheckpoint {
@@ -283,6 +288,7 @@ void print_usage() {
         << "                 [--gpu-recursive-batch N]\n"
         << "                 [--gpu-legacy-heuristic] [--no-gpu-child-pruning]\n"
         << "                 [--checkpoint-survivors N]\n"
+        << "                 [--max-active-survivors N]\n"
         << "                 [--branch-ledger-out path]\n"
         << "                 [--start-depth N] [--assume-no-solution-through N]\n"
         << "                 [--no-vertex-pdb] [--no-center-pdb] [--no-center-pair-pdb]\n"
@@ -463,7 +469,9 @@ void write_verify_checkpoint(
     uint64_t completed_survivors,
     uint64_t active_survivor_count,
     uint64_t active_depth_nodes,
-    const std::vector<uint64_t>& nodes_by_depth) {
+    const std::vector<uint64_t>& nodes_by_depth,
+    uint64_t max_active_survivors = 0,
+    bool bounded_partial = false) {
 
     if (checkpoint_path.empty()) return;
     const std::filesystem::path path(checkpoint_path);
@@ -485,6 +493,12 @@ void write_verify_checkpoint(
             << ",\"active_prefix_depth\":" << active_prefix_depth
             << ",\"completed_survivors\":" << completed_survivors
             << ",\"active_survivor_count\":" << active_survivor_count
+            << ",\"remaining_survivors\":"
+            << (completed_survivors >= active_survivor_count
+                ? 0
+                : active_survivor_count - completed_survivors)
+            << ",\"max_active_survivors\":" << max_active_survivors
+            << ",\"benchmark_partial\":" << (bounded_partial ? "true" : "false")
             << ",\"active_depth_nodes\":" << active_depth_nodes
             << ",\"nodes_by_depth\":\"" << json_escape(nodes_by_depth_csv(nodes_by_depth)) << "\""
             << ",\"scramble\":\"" << json_escape(c.scramble) << "\""
@@ -827,6 +841,7 @@ struct SplitMoveCandidate {
 
 struct GpuIdaDepthRun {
     IdaProof proof;
+    bool partial = false;
     uint64_t resumed_nodes = 0;
     uint64_t leaves = 0;
     uint64_t split_nodes = 0;
@@ -913,7 +928,8 @@ void write_verify_metrics_snapshot(
     uint64_t completed_survivors,
     uint64_t active_survivor_count,
     uint64_t active_depth_nodes,
-    const GpuIdaDepthRun* gpu_run) {
+    const GpuIdaDepthRun* gpu_run,
+    uint64_t max_active_survivors = 0) {
 
     if (sink.path.empty()) return;
     try {
@@ -998,6 +1014,11 @@ void write_verify_metrics_snapshot(
         << ",\"active_survivor_count\":" << active_survivor_count
         << ",\"remaining_survivors\":"
         << (completed_survivors >= active_survivor_count ? 0 : active_survivor_count - completed_survivors)
+        << ",\"max_active_survivors\":" << max_active_survivors
+        << ",\"benchmark_partial\":"
+        << (max_active_survivors > 0 && completed_survivors < active_survivor_count
+            ? "true"
+            : "false")
         << ",\"survivor_percent\":" << survivor_percent
         << ",\"active_depth_nodes\":" << active_depth_nodes
         << ",\"elapsed_ms\":" << elapsed_ms
@@ -1348,6 +1369,7 @@ GpuIdaDepthRun ida_search_gpu_suffix_at_depth(
     int max_suffix_depth,
     size_t batch_size,
     uint64_t checkpoint_survivors,
+    uint64_t max_active_survivors,
     uint64_t resume_survivor_count,
     uint64_t resume_depth_nodes,
     const std::function<void(uint64_t, uint64_t, const GpuIdaDepthRun&)>&
@@ -1380,7 +1402,11 @@ GpuIdaDepthRun ida_search_gpu_suffix_at_depth(
             std::max<uint64_t>(1, estimated_leaves_per_survivor));
     const uint64_t checkpoint_survivor_interval =
         checkpoint_survivors == 0 ? auto_checkpoint_interval : checkpoint_survivors;
+    const uint64_t survivor_limit = max_active_survivors == 0
+        ? static_cast<uint64_t>(survivors.size())
+        : std::min<uint64_t>(max_active_survivors, static_cast<uint64_t>(survivors.size()));
     for (const GpuPrefixNode* prefix : survivors) {
+        if (survivor_index >= survivor_limit) break;
         if (survivor_index < resume_survivor_count) {
             ++survivor_index;
             continue;
@@ -1449,8 +1475,14 @@ GpuIdaDepthRun ida_search_gpu_suffix_at_depth(
         checkpoint_complete_survivors(survivor_index, gpu_ida_run_nodes(run), run);
     }
 
+    run.partial = !run.proof.found && survivor_index < static_cast<uint64_t>(survivors.size());
+    if (run.partial) {
+        run.proof.max_depth_searched = total_depth - 1;
+    }
     run.proof.nodes = gpu_ida_run_nodes(run);
-    run.proof.nodes_by_depth.push_back(run.proof.nodes);
+    if (!run.partial) {
+        run.proof.nodes_by_depth.push_back(run.proof.nodes);
+    }
     return run;
 }
 
@@ -1468,6 +1500,7 @@ IdaProof ida_search_gpu_prefix_filtered(
     int gpu_ida_depth,
     size_t gpu_ida_batch,
     uint64_t checkpoint_survivor_interval,
+    uint64_t max_active_survivors,
     GpuPrefixProofStats& stats,
     const std::vector<uint64_t>& resumed_nodes_by_depth,
     int resume_active_depth,
@@ -1573,12 +1606,16 @@ IdaProof ida_search_gpu_prefix_filtered(
                     gpu_ida_depth,
                     gpu_ida_batch,
                     checkpoint_survivor_interval,
+                    max_active_survivors,
                     skip_survivors,
                     skip_nodes,
                     checkpoint_survivor_progress);
                 depth_proof = gpu_run.proof;
                 used_gpu_ida = true;
             } catch (const std::exception&) {
+                if (max_active_survivors > 0) {
+                    throw;
+                }
                 gpu_ida_fallback = true;
                 ++stats.gpu_ida_fallback_depths;
                 depth_proof = ida_search_prefixes_at_depth(
@@ -1617,6 +1654,18 @@ IdaProof ida_search_gpu_prefix_filtered(
             stats.gpu_ida_queue_wait_ms += gpu_run.queue_wait_ms;
         }
         total_nodes += depth_proof.nodes;
+        if (gpu_run.partial) {
+            stats.bounded_partial = true;
+            stats.bounded_partial_active_depth = depth;
+            stats.bounded_completed_survivors =
+                std::min<uint64_t>(
+                    max_active_survivors,
+                    static_cast<uint64_t>(survivors.size()));
+            stats.bounded_active_survivor_count = static_cast<uint64_t>(survivors.size());
+            proof.max_depth_searched = depth - 1;
+            proof.nodes = total_nodes;
+            return proof;
+        }
         proof.nodes_by_depth.push_back(depth_proof.nodes);
         if (depth_proof.found) {
             proof.found = true;
@@ -1683,11 +1732,12 @@ void print_case_text(
     int initial_h,
     long long time_ms,
     bool ok,
+    bool partial,
     const GpuPrefixProofStats* gpu_stats) {
 
     out
         << "case name=" << text_quote(c.name)
-        << " status=" << (ok ? "ok" : "failed")
+        << " status=" << (partial ? "partial" : (ok ? "ok" : "failed"))
         << " line=" << c.line_number
         << " max_depth=" << c.max_depth
         << " initial_h=" << initial_h
@@ -1704,7 +1754,11 @@ void print_case_text(
     if (c.expect_no_solution_through.has_value()) {
         out << " expect_no_solution_through=" << *c.expect_no_solution_through;
     }
-    if (proof.found) {
+    if (partial) {
+        out
+            << " partial=yes"
+            << " benchmark_partial=yes";
+    } else if (proof.found) {
         out
             << " depth=" << proof.depth
             << " solution=" << text_quote(format_alg(proof.solution));
@@ -1748,6 +1802,14 @@ void print_case_text(
             << (gpu_stats->gpu_full_projection_enabled ? "yes" : "no")
             << " gpu_child_pruning_enabled="
             << (gpu_stats->gpu_child_pruning_enabled ? "yes" : "no")
+            << " max_active_survivors=" << gpu_stats->max_active_survivors
+            << " benchmark_partial="
+            << (gpu_stats->bounded_partial ? "yes" : "no")
+            << " partial_active_depth=" << gpu_stats->bounded_partial_active_depth
+            << " partial_completed_survivors="
+            << gpu_stats->bounded_completed_survivors
+            << " partial_active_survivor_count="
+            << gpu_stats->bounded_active_survivor_count
             << " gpu_child_evaluated=" << gpu_stats->gpu_ida_child_evaluated
             << " gpu_child_pruned=" << gpu_stats->gpu_ida_child_pruned
             << " gpu_child_prune_percent=" << gpu_child_prune_percent
@@ -1769,11 +1831,12 @@ void print_case_jsonl(
     int initial_h,
     long long time_ms,
     bool ok,
+    bool partial,
     const GpuPrefixProofStats* gpu_stats) {
 
     out
         << "{\"name\":\"" << json_escape(c.name) << "\""
-        << ",\"status\":\"" << (ok ? "ok" : "failed") << "\""
+        << ",\"status\":\"" << (partial ? "partial" : (ok ? "ok" : "failed")) << "\""
         << ",\"line\":" << c.line_number
         << ",\"scramble\":\"" << json_escape(c.scramble) << "\""
         << ",\"max_depth\":" << c.max_depth
@@ -1791,7 +1854,11 @@ void print_case_jsonl(
     if (c.expect_no_solution_through.has_value()) {
         out << ",\"expect_no_solution_through\":" << *c.expect_no_solution_through;
     }
-    if (proof.found) {
+    if (partial) {
+        out
+            << ",\"partial\":true"
+            << ",\"benchmark_partial\":true";
+    } else if (proof.found) {
         out
             << ",\"depth\":" << proof.depth
             << ",\"solution\":\"" << json_escape(format_alg(proof.solution)) << "\"";
@@ -1847,6 +1914,14 @@ void print_case_jsonl(
             << (gpu_stats->gpu_full_projection_enabled ? "true" : "false")
             << ",\"gpu_child_pruning_enabled\":"
             << (gpu_stats->gpu_child_pruning_enabled ? "true" : "false")
+            << ",\"max_active_survivors\":" << gpu_stats->max_active_survivors
+            << ",\"bounded_benchmark_partial\":"
+            << (gpu_stats->bounded_partial ? "true" : "false")
+            << ",\"partial_active_depth\":" << gpu_stats->bounded_partial_active_depth
+            << ",\"partial_completed_survivors\":"
+            << gpu_stats->bounded_completed_survivors
+            << ",\"partial_active_survivor_count\":"
+            << gpu_stats->bounded_active_survivor_count
             << ",\"gpu_child_evaluated\":" << gpu_stats->gpu_ida_child_evaluated
             << ",\"gpu_child_pruned\":" << gpu_stats->gpu_ida_child_pruned
             << ",\"gpu_child_prune_percent\":" << gpu_child_prune_percent
@@ -1959,6 +2034,8 @@ int main(int argc, char** argv) {
         const bool no_gpu_child_pruning = has_arg(argc, argv, "--no-gpu-child-pruning");
         const uint64_t checkpoint_survivors_arg =
             uint64_arg(argc, argv, "--checkpoint-survivors", 0);
+        const uint64_t max_active_survivors_arg =
+            uint64_arg(argc, argv, "--max-active-survivors", 0);
         const int start_depth = int_arg(argc, argv, "--start-depth", 0);
         const int assumed_no_solution_through =
             int_arg(argc, argv, "--assume-no-solution-through", -1);
@@ -1983,6 +2060,11 @@ int main(int argc, char** argv) {
         }
         if (gpu_recursive_batch_arg <= 0) {
             throw std::runtime_error("--gpu-recursive-batch must be positive");
+        }
+        if (max_active_survivors_arg > 0 &&
+            (!gpu_recursive_ida || gpu_prefix_depth <= 0)) {
+            throw std::runtime_error(
+                "--max-active-survivors requires --gpu-prefix-depth N and --gpu-recursive-ida");
         }
         HeuristicSet heuristics;
         heuristics.vertex_pdb = !has_arg(argc, argv, "--no-vertex-pdb");
@@ -2105,6 +2187,8 @@ int main(int argc, char** argv) {
             << " child_pruning=" << (gpu_projection_config.child_pruning ? "on" : "off")
             << " checkpoint_survivors="
             << (checkpoint_survivors_arg == 0 ? "auto" : std::to_string(checkpoint_survivors_arg))
+            << " max_active_survivors="
+            << (max_active_survivors_arg == 0 ? "off" : std::to_string(max_active_survivors_arg))
             << std::endl;
         std::ostringstream report;
         if (jsonl) {
@@ -2137,6 +2221,9 @@ int main(int argc, char** argv) {
                 << ",\"checkpoint_survivors\":" << checkpoint_survivors_arg
                 << ",\"checkpoint_survivors_auto\":"
                 << (checkpoint_survivors_arg == 0 ? "true" : "false")
+                << ",\"max_active_survivors\":" << max_active_survivors_arg
+                << ",\"bounded_benchmark\":"
+                << (max_active_survivors_arg > 0 ? "true" : "false")
                 << ",\"search_start_depth\":" << start_depth
                 << ",\"assumed_no_solution_through\":" << assumed_no_solution_through
                 << ",\"checkpoint_path\":\"" << json_escape(checkpoint_path) << "\""
@@ -2204,6 +2291,9 @@ int main(int argc, char** argv) {
                 << "checkpoint_survivors=" << checkpoint_survivors_arg << "\n"
                 << "checkpoint_survivors_auto="
                 << (checkpoint_survivors_arg == 0 ? "on" : "off") << "\n"
+                << "max_active_survivors=" << max_active_survivors_arg << "\n"
+                << "bounded_benchmark="
+                << (max_active_survivors_arg > 0 ? "on" : "off") << "\n"
                 << "search_start_depth=" << start_depth << "\n"
                 << "assumed_no_solution_through=" << assumed_no_solution_through << "\n"
                 << "checkpoint_path=" << text_quote(checkpoint_path) << "\n"
@@ -2239,6 +2329,7 @@ int main(int argc, char** argv) {
 
         int passed = 0;
         int failed = 0;
+        int partial_cases = 0;
         for (const VerificationCase& c : cases) {
             FtoState state = state_from_scramble(c.scramble);
             const StateSignature sig = signature_for(state);
@@ -2320,7 +2411,10 @@ int main(int argc, char** argv) {
                         completed_survivors,
                         active_survivor_count,
                         active_depth_nodes,
-                        nodes_by_depth);
+                        nodes_by_depth,
+                        max_active_survivors_arg,
+                        max_active_survivors_arg > 0 &&
+                            completed_survivors < active_survivor_count);
                     if (active_depth != last_ledger_active_depth) {
                         last_ledger_active_depth = active_depth;
                         last_ledger_completed_survivors = 0;
@@ -2354,7 +2448,8 @@ int main(int argc, char** argv) {
                         completed_survivors,
                         active_survivor_count,
                         active_depth_nodes,
-                        gpu_run);
+                        gpu_run,
+                        max_active_survivors_arg);
                 };
 
             const auto start = std::chrono::steady_clock::now();
@@ -2375,6 +2470,7 @@ int main(int argc, char** argv) {
                 gpu_stats.gpu_heuristic_stack = gpu_heuristic_stack;
                 gpu_stats.gpu_full_projection_enabled = gpu_full_projection_enabled;
                 gpu_stats.gpu_child_pruning_enabled = gpu_projection_config.child_pruning;
+                gpu_stats.max_active_survivors = max_active_survivors_arg;
                 std::vector<GpuPrefixNode> prefixes =
                     generate_gpu_prefixes(state, gpu_prefix_depth, options);
                 gpu_stats.prefixes = static_cast<uint64_t>(prefixes.size());
@@ -2400,6 +2496,7 @@ int main(int argc, char** argv) {
                     gpu_recursive_depth,
                     static_cast<size_t>(gpu_recursive_batch_arg),
                     checkpoint_survivors_arg,
+                    max_active_survivors_arg,
                     gpu_stats,
                     resumed_nodes_by_depth,
                     resume_active_depth,
@@ -2427,26 +2524,37 @@ int main(int argc, char** argv) {
                 case_start_depth,
                 case_assumed_no_solution_through);
             if (proof.found && !solution_solves(state, proof.solution)) ok = false;
+            const bool case_partial = gpu_stats.bounded_partial;
 
-            if (ok) {
+            if (case_partial) {
+                ++partial_cases;
+                // Bounded verifier runs are benchmark samples, not proof results.
+            } else if (ok) {
                 ++passed;
             } else {
                 ++failed;
             }
 
             if (jsonl) {
-                print_case_jsonl(report, c, proof, sig, initial_h, ms, ok, &gpu_stats);
+                print_case_jsonl(report, c, proof, sig, initial_h, ms, ok, case_partial, &gpu_stats);
             } else {
-                print_case_text(report, c, proof, sig, initial_h, ms, ok, &gpu_stats);
+                print_case_text(report, c, proof, sig, initial_h, ms, ok, case_partial, &gpu_stats);
             }
             std::cerr
                 << "verifier_case_done name=" << text_quote(c.name)
-                << " status=" << (ok ? "ok" : "failed")
+                << " status=" << (case_partial ? "partial" : (ok ? "ok" : "failed"))
                 << " found_solution=" << (proof.found ? "yes" : "no")
                 << " max_depth_searched=" << proof.max_depth_searched
                 << " nodes=" << proof.nodes
                 << " elapsed_ms=" << ms;
-            if (!proof.found) {
+            if (case_partial) {
+                std::cerr
+                    << " benchmark_partial=yes"
+                    << " active_depth=" << gpu_stats.bounded_partial_active_depth
+                    << " completed_survivors="
+                    << gpu_stats.bounded_completed_survivors
+                    << "/" << gpu_stats.bounded_active_survivor_count;
+            } else if (!proof.found) {
                 std::cerr << " proved_no_solution_through=" << proof.max_depth_searched;
             }
             std::cerr << std::endl;
@@ -2457,6 +2565,7 @@ int main(int argc, char** argv) {
                 << "{\"summary\":{\"total\":" << cases.size()
                 << ",\"passed\":" << passed
                 << ",\"failed\":" << failed
+                << ",\"partial\":" << partial_cases
                 << ",\"vertex_pdb\":" << (heuristics.vertex_pdb ? "true" : "false")
                 << ",\"center_pdb\":" << (heuristics.center_pdb ? "true" : "false")
                 << ",\"center_pair_pdb\":" << (heuristics.center_pair_pdb ? "true" : "false")
@@ -2482,6 +2591,9 @@ int main(int argc, char** argv) {
                 << ",\"checkpoint_survivors\":" << checkpoint_survivors_arg
                 << ",\"checkpoint_survivors_auto\":"
                 << (checkpoint_survivors_arg == 0 ? "true" : "false")
+                << ",\"max_active_survivors\":" << max_active_survivors_arg
+                << ",\"bounded_benchmark\":"
+                << (max_active_survivors_arg > 0 ? "true" : "false")
                 << ",\"search_start_depth\":" << start_depth
                 << ",\"assumed_no_solution_through\":" << assumed_no_solution_through
                 << ",\"checkpoint_path\":\"" << json_escape(checkpoint_path) << "\""
@@ -2521,6 +2633,7 @@ int main(int argc, char** argv) {
                 << "summary total=" << cases.size()
                 << " passed=" << passed
                 << " failed=" << failed
+                << " partial=" << partial_cases
                 << " vertex_pdb=" << (heuristics.vertex_pdb ? "on" : "off")
                 << " center_pdb=" << (heuristics.center_pdb ? "on" : "off")
                 << " center_pair_pdb=" << (heuristics.center_pair_pdb ? "on" : "off")
@@ -2546,6 +2659,9 @@ int main(int argc, char** argv) {
                 << " checkpoint_survivors=" << checkpoint_survivors_arg
                 << " checkpoint_survivors_auto="
                 << (checkpoint_survivors_arg == 0 ? "on" : "off")
+                << " max_active_survivors=" << max_active_survivors_arg
+                << " bounded_benchmark="
+                << (max_active_survivors_arg > 0 ? "on" : "off")
                 << " search_start_depth=" << start_depth
                 << " assumed_no_solution_through=" << assumed_no_solution_through
                 << " checkpoint_path=" << text_quote(checkpoint_path)
@@ -2569,6 +2685,7 @@ int main(int argc, char** argv) {
             << "verifier_done total=" << cases.size()
             << " passed=" << passed
             << " failed=" << failed
+            << " partial=" << partial_cases
             << " proof_out=" << text_quote(proof_out_path)
             << std::endl;
         if (!proof_out_path.empty()) {

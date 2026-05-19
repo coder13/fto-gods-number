@@ -86,7 +86,7 @@ Do not start the long run until the items below have explicit evidence.
   tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt
   ```
 
-- [ ] The command does not accidentally restart an easier target.
+- [x] The command does not accidentally restart an easier target.
 
   Watch especially for stale values like:
 
@@ -98,24 +98,34 @@ Do not start the long run until the items below have explicit evidence.
   For lower 22, the active depth should be 21 and the assumed prior proof should
   be no solution through 20.
 
+  Verified on 2026-05-19 with bounded lower22 samples:
+
+  ```text
+  --start-depth 21
+  --assume-no-solution-through 20
+  max_depth=21
+  expect_no_solution_through=21
+  ```
+
 ## 3. Verifier Mode Is The Proven Fast Path
 
-- [ ] The default long-run verifier path is the stable legacy GPU suffix path
+- [x] The default long-run verifier path is the stable legacy GPU suffix path
   unless a newer mode has beaten it in controlled benchmarks.
 
-  The full GPU projection child-pruning path reduced counted nodes, but slowed
-  lower 21 branch throughput because each child became too expensive to score.
+  The full GPU projection child-pruning path reduced counted nodes, but remains
+  slower on the current lower22-shaped one-survivor benchmark because each
+  child is more expensive to score.
 
-- [ ] If using the legacy path, the command explicitly includes:
+- [x] If using the legacy path, the command explicitly includes:
 
   ```text
   --gpu-legacy-heuristic
   ```
 
-- [ ] If testing any newer pruning mode, it is behind an explicit flag and not
+- [x] If testing any newer pruning mode, it is behind an explicit flag and not
   silently enabled for the production lower 22 run.
 
-- [ ] The startup logs confirm the intended GPU mode.
+- [x] The startup logs confirm the intended GPU mode.
 
   Look for startup lines such as:
 
@@ -129,13 +139,16 @@ Do not start the long run until the items below have explicit evidence.
   Confirm the active depth, recursive GPU depth, prefix depth, PDB paths, and
   resume/checkpoint paths before walking away.
 
+  Verified bounded samples printed `verifier_start`, `verifier_pdbs`,
+  `verifier_gpu`, and `verifier_case_start` with the intended lower22 settings.
+
 ## 4. Prefix Depth Has Been Benchmarked For Lower 22
 
-- [ ] `--gpu-prefix-depth 4` has been tested on a bounded lower 22 sample.
+- [x] `--gpu-prefix-depth 4` has been tested on a bounded lower 22 sample.
 
-- [ ] `--gpu-prefix-depth 5` has been tested on the same bounded sample.
+- [x] `--gpu-prefix-depth 5` has been tested on the same bounded sample.
 
-- [ ] `--gpu-prefix-depth 6` has been tested if branch variance or scheduling
+- [x] `--gpu-prefix-depth 6` has been tested if branch variance or scheduling
   overhead is unclear.
 
 - [ ] The comparison uses equivalent work, not raw branches/sec alone.
@@ -152,7 +165,7 @@ Do not start the long run until the items below have explicit evidence.
   checkpoint interval and lost-work risk
   ```
 
-- [ ] The selected prefix depth has a written reason.
+- [x] The selected prefix depth has a written reason.
 
   Example:
 
@@ -161,15 +174,23 @@ Do not start the long run until the items below have explicit evidence.
   branch scheduling overhead below observed GPU-search time
   ```
 
+  Current one-survivor lower22-shaped results:
+
+  ```text
+  prefix 4 / recursive 12: about 149s case time, too much work per survivor
+  prefix 5 / recursive 12: about 17.5s case time, best sampled legacy setting
+  prefix 6 / recursive 12: about 52s case time, prefix scoring dominates
+  ```
+
 ## 5. GPU Recursive Depth Has Been Benchmarked
 
-- [ ] The current known-good recursive depth has been tested on lower 22-shaped
+- [x] The current known-good recursive depth has been tested on lower 22-shaped
   work.
 
   The 3050 default has often been `--gpu-recursive-depth 12`, but lower 22 may
   shift the best point.
 
-- [ ] At least one shallower and one deeper setting were tested if time allows.
+- [x] At least one shallower and one deeper setting were tested if time allows.
 
   Suggested bounded tests:
 
@@ -179,10 +200,10 @@ Do not start the long run until the items below have explicit evidence.
   --gpu-recursive-depth 13
   ```
 
-- [ ] The selected depth keeps batches large enough without making register
+- [x] The selected depth keeps batches large enough without making register
   pressure or local-memory spills dominate.
 
-- [ ] The benchmark records:
+- [x] The benchmark records:
 
   ```text
   wall time
@@ -195,9 +216,17 @@ Do not start the long run until the items below have explicit evidence.
   completed survivor count
   ```
 
+  Current one-survivor prefix-5 legacy results:
+
+  ```text
+  recursive 11: about 20.7s case time
+  recursive 12: about 17.5s case time
+  recursive 13: about 29.2s case time
+  ```
+
 ## 6. Branch Checkpointing Is Acceptable
 
-- [ ] The branch ledger is enabled.
+- [x] The branch ledger is enabled.
 
   Expected flag:
 
@@ -207,7 +236,7 @@ Do not start the long run until the items below have explicit evidence.
 
   Or verify that the default sidecar path is being created.
 
-- [ ] Checkpoint writes are enabled and updating.
+- [x] Checkpoint writes are enabled and updating.
 
   Expected artifact:
 
@@ -215,10 +244,14 @@ Do not start the long run until the items below have explicit evidence.
   <proof-out>.checkpoint.jsonl
   ```
 
-- [ ] Restart behavior has been smoke-tested on a small case or bounded run.
+- [x] Restart behavior has been smoke-tested on a small case or bounded run.
 
   The verifier should skip completed survivor ranges and resume from the next
   incomplete range.
+
+  Verified on 2026-05-19: a bounded run advanced from 1/449,280 to
+  2/449,280 survivors using the same checkpoint. Changing prefix depth reset
+  active survivor resume to 0/0 instead of reusing incompatible survivor ranges.
 
 - [ ] The expected lost work from a desktop restart is acceptable.
 

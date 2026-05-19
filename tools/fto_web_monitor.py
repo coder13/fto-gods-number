@@ -280,6 +280,8 @@ def parse_verifier_checkpoint(path: Path, root: Path) -> dict[str, Any] | None:
                 completed_survivors = checkpoint.get("completed_survivors")
                 survivor_count = checkpoint.get("active_survivor_count")
                 active_nodes = checkpoint.get("active_depth_nodes")
+                max_active_survivors = checkpoint.get("max_active_survivors")
+                benchmark_partial = checkpoint.get("benchmark_partial")
                 remaining_survivors = None
                 survivor_percent = None
                 if isinstance(completed_survivors, int) and isinstance(survivor_count, int) and survivor_count > 0:
@@ -299,6 +301,8 @@ def parse_verifier_checkpoint(path: Path, root: Path) -> dict[str, Any] | None:
                     "remaining_survivors": remaining_survivors,
                     "survivor_progress_percent": survivor_percent,
                     "active_depth_nodes": active_nodes,
+                    "max_active_survivors": max_active_survivors,
+                    "benchmark_partial": benchmark_partial,
                     "nodes_by_depth": checkpoint.get("nodes_by_depth"),
                     "scramble": checkpoint.get("scramble"),
                 }

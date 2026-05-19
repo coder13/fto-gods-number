@@ -93,6 +93,12 @@ survivor count so changed verifier knobs do not skip mismatched branch sets. If
 the desktop restarts before the final proof report is written, rerunning the
 same verifier command resumes from the checkpoint unless
 `--no-resume-checkpoint` is supplied.
+For lower22-shaped tuning, `fto_verify_cases` now supports
+`--max-active-survivors N`. This is an explicit bounded benchmark mode for
+GPU-recursive verification: it completes only the first N active-depth survivor
+prefixes, writes normal checkpoint/metrics/branch-ledger sidecars, reports the
+case as `status=partial`, and never claims a completed proof for the active
+depth.
 
 Verifier benchmarking is available through `tools\benchmark_verify.ps1`. Use it
 before and after verifier changes to compare `cpu`, `gpu-prefix`, and
@@ -148,11 +154,13 @@ verifier probes unless a fresh benchmark says otherwise.
 3. Treat `--gpu-legacy-heuristic` as the production verifier baseline for deep
    lower-bound runs until staged/lazy GPU projection pruning beats it on wall
    time. The full GPU projection child-pruning path reduced counted nodes, but
-   slowed the depth-20/lower-21 proof because each child became too expensive
-   to score.
+   remains slower on the current lower22-shaped one-survivor benchmark because
+   each child is more expensive to score.
 4. Before attempting lower bound 22, checksum the lower21 proof artifacts,
-   derive the lower22 case from the exact same candidate, and benchmark the
-   prefix-depth / recursive-depth choices on lower22-shaped work.
+   derive the lower22 case from the exact same candidate, and use the current
+   bounded benchmark winner unless a larger sample changes the result:
+   `--gpu-prefix-depth 5 --gpu-recursive-depth 12 --gpu-recursive-batch 262144
+   --gpu-legacy-heuristic`.
 5. If candidate quality stalls, build stronger projections/PDBs instead of
    only increasing GPU throughput.
 
