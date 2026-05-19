@@ -1,3 +1,7 @@
+param(
+    [string]$CudaArch = $(if ($env:FTO_CUDA_ARCHITECTURES) { $env:FTO_CUDA_ARCHITECTURES } else { "86" })
+)
+
 $ErrorActionPreference = "Stop"
 
 $cmake = (Get-Command cmake -ErrorAction SilentlyContinue).Source
@@ -17,7 +21,7 @@ if (-not (Test-Path -LiteralPath $vcvars)) {
     throw "Could not find vcvars64.bat at $vcvars"
 }
 
-$configure = "call `"$vcvars`" >nul && `"$cmake`" -S . -B build -G `"NMake Makefiles`" -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=cl.exe -DCMAKE_CUDA_HOST_COMPILER=cl.exe"
+$configure = "call `"$vcvars`" >nul && `"$cmake`" -S . -B build -G `"NMake Makefiles`" -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=cl.exe -DCMAKE_CUDA_HOST_COMPILER=cl.exe -DFTO_CUDA_ARCHITECTURES=$CudaArch"
 $build = "call `"$vcvars`" >nul && `"$cmake`" --build build"
 
 cmd.exe /s /c $configure

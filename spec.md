@@ -133,6 +133,8 @@ should be reserved for resume smoke tests, not production.
   results, active work, and blocked milestones.
 - [docs/workflows.md](docs/workflows.md): build/test commands, monitor command,
   candidate/proof pipeline, and current 3050 campaign command.
+- [docs/cloud-gpu-vm-setup.md](docs/cloud-gpu-vm-setup.md): Linux GPU VM
+  build, artifact-copy, and benchmark instructions for rented cloud hardware.
 - [docs/gpu-candidate-search.md](docs/gpu-candidate-search.md): current GPU
   candidate search design, beam modes, probe gating, and performance signals.
 - [docs/orbit-based-strategy.md](docs/orbit-based-strategy.md): practical

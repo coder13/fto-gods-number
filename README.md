@@ -34,6 +34,19 @@ PowerShell:
 That script uses `cmake` from PATH when available, and otherwise falls back to
 Visual Studio's bundled CMake. If you just installed CMake and `cmake` is still
 not found, open a new terminal or restart the app so it picks up the new PATH.
+By default it builds for CUDA architecture `86`, matching the local RTX 3050.
+Override with `.\build.ps1 -CudaArch 89` for Ada-class Windows builds.
+
+Linux GPU VM:
+
+```bash
+chmod +x tools/setup_linux_gpu.sh
+./tools/setup_linux_gpu.sh --cuda-arch native
+```
+
+See [docs/cloud-gpu-vm-setup.md](docs/cloud-gpu-vm-setup.md) for the full
+cloud VM handoff flow, including the artifact bundle and lower22 benchmark
+command.
 
 ## Quick Checks
 

@@ -7,6 +7,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CUDA_STANDARD 17)
 set(CMAKE_CUDA_STANDARD_REQUIRED ON)
 
+set(FTO_CUDA_ARCHITECTURES "native" CACHE STRING
+    "CUDA architectures to build for. Use native on the VM, 86 for RTX 3050, 89 for Ada/L4/L40S/4090, or 90 for H100/H200.")
+
+function(fto_set_cuda_architectures target_name)
+    set_target_properties(${target_name} PROPERTIES
+        CUDA_ARCHITECTURES "${FTO_CUDA_ARCHITECTURES}")
+endfunction()
+
 add_library(fto_core
     src/alg.cpp
     src/candidate_score_cuda.cu
@@ -20,7 +28,7 @@ add_library(fto_core
 )
 
 target_include_directories(fto_core PUBLIC include)
-set_target_properties(fto_core PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_core)
 
 if (MSVC)
     target_compile_options(fto_core PRIVATE $<$<COMPILE_LANGUAGE:CXX>:/W4 /permissive->)
@@ -30,38 +38,38 @@ endif()
 
 add_executable(fto_tool tools/fto_tool.cpp)
 target_link_libraries(fto_tool PRIVATE fto_core)
-set_target_properties(fto_tool PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_tool)
 
 add_executable(fto_verify_cases tools/fto_verify_cases.cpp)
 target_link_libraries(fto_verify_cases PRIVATE fto_core)
-set_target_properties(fto_verify_cases PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_verify_cases)
 
 add_executable(fto_find_candidates tools/fto_find_candidates.cpp)
 target_link_libraries(fto_find_candidates PRIVATE fto_core)
-set_target_properties(fto_find_candidates PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_find_candidates)
 
 add_executable(fto_benchmark_candidates tools/fto_benchmark_candidates.cpp)
 target_link_libraries(fto_benchmark_candidates PRIVATE fto_core)
-set_target_properties(fto_benchmark_candidates PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_benchmark_candidates)
 
 add_executable(fto_center_bridge_pdb tools/fto_center_bridge_pdb.cpp)
 target_link_libraries(fto_center_bridge_pdb PRIVATE fto_core)
-set_target_properties(fto_center_bridge_pdb PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_center_bridge_pdb)
 
 add_executable(fto_handoff_manifest tools/fto_handoff_manifest.cpp)
 target_link_libraries(fto_handoff_manifest PRIVATE fto_core)
-set_target_properties(fto_handoff_manifest PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_handoff_manifest)
 
 add_executable(fto_mine_stabilizers tools/fto_mine_stabilizers.cpp)
 target_link_libraries(fto_mine_stabilizers PRIVATE fto_core)
-set_target_properties(fto_mine_stabilizers PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_mine_stabilizers)
 
 add_executable(fto_extract_cases tools/fto_extract_cases.cpp)
-set_target_properties(fto_extract_cases PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_extract_cases)
 
 add_executable(fto_tests tests/fto_tests.cpp)
 target_link_libraries(fto_tests PRIVATE fto_core)
-set_target_properties(fto_tests PROPERTIES CUDA_ARCHITECTURES 86)
+fto_set_cuda_architectures(fto_tests)
 
 enable_testing()
 add_test(NAME fto_tests COMMAND fto_tests)
