@@ -128,10 +128,32 @@ benchmarked deliberately:
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower18.txt -Profile gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 14 -GpuRecursiveBatch 262144
 ```
 
-Direct lower-21 verifier resume using standard default PDB locations:
+The completed lower-21 verifier run used standard default PDB locations and the
+legacy GPU suffix heuristic:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command ".\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl --start-depth 20 --assume-no-solution-through 19 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144"
+powershell -NoProfile -ExecutionPolicy Bypass -Command ".\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl --start-depth 20 --assume-no-solution-through 19 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144 --gpu-legacy-heuristic"
+```
+
+Result:
+
+```text
+status: ok
+proved_no_solution_through: 20
+certified lower bound: 21
+nodes: 31,500,033,706,264
+time_ms: 177,026,470
+gpu_ida_node_percent: 39.4772
+```
+
+Do not overwrite this proof path with an experiment. Use a new proof filename
+for lower22 or benchmark runs.
+
+Direct lower-22 proof shape, after the lower22 case file has been derived and
+the readiness checklist has been satisfied:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command ".\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.jsonl --start-depth 21 --assume-no-solution-through 20 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144 --gpu-legacy-heuristic"
 ```
 
 The most useful comparisons are:

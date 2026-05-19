@@ -149,7 +149,8 @@ high orbit_conflict_score with low orbit_escape_moves
 macro_mutation_candidates rising when macro files are enabled
 candidate_gpu event=submit/done steady
 best h=13 with improving bridge_pressure / center_pair
-proof rows reaching proved_no_solution_through=17
+proof rows reaching proved_no_solution_through=20 or preparing credible
+lower22 candidates
 ```
 
 If GPU timings are tiny and bursty, increase useful batch size with more active
@@ -158,7 +159,8 @@ verifier. If candidates stall for many chunks, build stronger projections.
 
 ## Current Learning Question
 
-The current run should answer whether the old beam was starved by shallow,
-duplicate expansion. If 2-ply beam improves tie-break fields or produces a
-depth-17 proof attempt, the search was under-exploring. If not, stronger PDBs or
+The completed lower21 proof showed the current candidate/probe pipeline can
+produce a state that survives through depth 20. The next candidate-search
+question is whether beam, macro, bridge-pressure, center-pair, and orbit-conflict
+signals can predict states likely to survive depth 21. If not, stronger PDBs or
 new projections are the next high-leverage work.

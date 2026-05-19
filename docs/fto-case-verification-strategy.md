@@ -1,6 +1,6 @@
 # FTO Case Verification Strategy
 
-Last updated: 2026-05-17.
+Last updated: 2026-05-19.
 
 This document describes the current strategy for verifying individual regular
 FTO lower-bound cases. It is written as context for another model or engineer
@@ -48,23 +48,26 @@ checkpoint_path
 The durable interpretation is:
 
 ```text
-proved_no_solution_through = 19
-certified lower bound = 20
+proved_no_solution_through = d
+certified lower bound = d + 1
 ```
 
-The active lower-21 style run is different from a finished proof. A checkpoint
-can show:
+The current strongest completed proof is:
 
 ```text
-completed_no_solution_through = 19
-active_depth = 20
-completed_survivors = 41984
-active_survivor_count = 449280
+proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl
+case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt
+status = ok
+found = false
+proved_no_solution_through = 20
+certified lower bound = 21
+nodes = 31,500,033,706,264
+time_ms = 177,026,470
 ```
 
-That means the case is already certified as at least 20 moves, and the verifier
-is partway through depth 20. If depth 20 finishes with no solution, the case is
-certified as at least 21 moves.
+A checkpoint can show active-depth progress, but it is not a final proof. Only
+a completed proof row with `status=ok` and `found=false` certifies the next
+lower bound.
 
 ## State And Heuristic Rules
 

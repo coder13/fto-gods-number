@@ -45,8 +45,9 @@ but it does not prove a global upper bound.
 Current best:
 
 ```text
-proved no solution through 16
-verified lower bound >= 17
+case: lower_bound_gpu_beam_3050_20260505_183244_top01_lower21
+proved no solution through 20
+verified lower bound >= 21
 ```
 
 ## Upper-Bound Proof Direction

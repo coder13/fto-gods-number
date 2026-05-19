@@ -1,6 +1,6 @@
 # FTO Solver App Handoff Report
 
-Last updated: 2026-05-16.
+Last updated: 2026-05-19.
 
 This report is written for a future AI agent or engineer that needs a complete
 mental model of this repository before proposing major improvements. It
@@ -31,19 +31,18 @@ therefore distance(X) >= d + 1
 The current strongest durable result recorded in project docs is:
 
 ```text
-case: lower_bound_gpu_beam_3050_20260505_183244_top01_lower19
-proved no solution through depth 18
-therefore verified lower bound >= 19
-nodes searched: 253,256,652,759
-proof time: about 58h 41m on RTX 3050
-proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.jsonl
-case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.txt
+case: lower_bound_gpu_beam_3050_20260505_183244_top01_lower21
+proved no solution through depth 20
+therefore verified lower bound >= 21
+nodes searched: 31,500,033,706,264
+proof time: 177,026,470 ms, about 49.2h on RTX 3050
+proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl
+case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt
 ```
 
-There has also been work toward a `lower21` attempt. A partial checkpoint can
-show progress through an active depth, but a checkpoint is not a final proof.
-Only a completed proof report that proves no solution through depth 20 would
-certify lower bound 21.
+That is an individual-candidate lower bound, not a global upper-bound proof.
+The proof row has `status=ok`, `found=false`, and
+`proved_no_solution_through=20`.
 
 The long-term goal is broader: build enough solver, projection, artifact, and
 proof machinery to eventually support a bucket/coset-style proof for all FTO

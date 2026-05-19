@@ -67,6 +67,12 @@ status: CUDA-generated and validated
 
 data/proofs/parallel_3050_bridge8_20260505_top01_lower17.jsonl
 meaning: candidate_10519963 proved no solution through depth 16
+
+data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl
+meaning: proved no solution through depth 20, certifying lower bound >= 21
+nodes: 31,500,033,706,264
+time: 177,026,470 ms, about 49.2h on RTX 3050
+case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt
 ```
 
 ## 3050-To-4090 Handoff Shape

@@ -1,17 +1,20 @@
 # Progress Ledger
 
-Last updated: 2026-05-16.
+Last updated: 2026-05-19.
 
 ## Strongest Verified Result
 
 ```text
-lower_bound_gpu_beam_3050_20260505_183244_top01_lower19
-proved no solution through depth 18
-verified lower bound >= 19
-nodes searched: 253,256,652,759
-time: about 58h 41m wall on RTX 3050
-proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.jsonl
-case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.txt
+lower_bound_gpu_beam_3050_20260505_183244_top01_lower21
+proved no solution through depth 20
+verified lower bound >= 21
+nodes searched: 31,500,033,706,264
+time: 177,026,470 ms, about 49.2h wall on RTX 3050
+proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl
+case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt
+gpu suffix mode: --gpu-legacy-heuristic, heuristic stack edge,bridge
+gpu IDA nodes: 12,435,317,288,732
+gpu IDA node share: 39.4772%
 ```
 
 ## Completed Foundations
@@ -139,6 +142,10 @@ All 8 center-bridge projection tables have been generated on the RTX 3050 under
   depth, recording the completed survivor count and active-depth node count.
   Active-depth resume is guarded by prefix depth and survivor count so changed
   verifier knobs do not reuse incompatible branch progress.
+- The `lower_bound_gpu_beam_3050_20260505_183244_top01_lower21` verification
+  completed successfully on 2026-05-19. It proved no solution through depth 20,
+  searched 31,500,033,706,264 nodes, and certified lower bound >= 21. This is
+  now the strongest durable result in the repository.
 
 ## Verifier Benchmark Baselines
 
@@ -315,9 +322,9 @@ small GPU batches.
 
 ## In Progress
 
-- Running longer 3050 lower-bound campaigns to find candidates that can climb
-  from the current depth-16 proof frontier toward depth 21, giving a verified
-  lower bound of at least 22.
+- Preparing lower-bound-22 work from the certified lower21 candidate. The next
+  proof target would need to prove no solution through depth 21 for the same
+  candidate, with `--start-depth 21 --assume-no-solution-through 20`.
 - Using the web monitor to watch the candidate-search -> probe -> certified-LB
   pipeline, including chunk timing, eval/sec, GPU batch timing, best heuristic
   fields, orbit conflict fields, macro usage, proof milestones, and the next
@@ -327,10 +334,8 @@ small GPU batches.
 - Continuing verifier throughput work around projection MITM filters,
   symmetry/canonical state transforms, and stronger center/bridge projections
   for deep probes.
-- A direct depth-18 rerun for the newer `top01_lower21` candidate did not
-  finish within a 20-minute benchmark window, so proving lower bound 21 on this
-  candidate still needs either a much longer resumed verifier run or stronger
-  pruning/candidate quality.
+- Preserving and checksumming the lower21 proof, branch ledger, checkpoint, case
+  file, edge PDB, and 8 center-bridge PDBs before launching any lower22 run.
 
 ## Blocked Or Not Started
 

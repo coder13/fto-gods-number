@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated: 2026-05-17.
+Last updated: 2026-05-19.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -23,11 +23,13 @@ portable proof and handoff artifacts
 The solver foundation is working. The strongest durable result so far is:
 
 ```text
-lower_bound_gpu_beam_3050_20260505_183244_top01_lower19
-proved no solution through depth 18
-therefore verified lower bound >= 19
-proof report: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.jsonl
-case file: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.txt
+lower_bound_gpu_beam_3050_20260505_183244_top01_lower21
+proved no solution through depth 20
+therefore verified lower bound >= 21
+nodes searched: 31,500,033,706,264
+time: 177,026,470 ms, about 49.2 hours on RTX 3050
+proof report: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl
+case file: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt
 ```
 
 The active search direction is bridge-aware GPU candidate generation followed
@@ -138,16 +140,20 @@ verifier probes unless a fresh benchmark says otherwise.
 
 ## Near-Term Priorities
 
-1. Let the current lower-bound GPU campaign run long enough to learn whether
-   unique 2-ply beam expansion improves candidate quality.
-2. Watch the web monitor's certified-progress panel for
-   `proved_no_solution_through=17`, which would establish a verified lower
-   bound of at least 18.
-3. If candidate search finds many threshold-passing states but proof time
-   dominates, benchmark full GPU projection pruning against
-   `--gpu-legacy-heuristic` and `--no-gpu-child-pruning`, then tune recursive
-   depth and batch size from wall time plus `gpu_child_prune_percent`.
-4. If candidate quality stalls, build stronger projections/PDBs instead of
+1. Preserve the completed lower21 proof artifacts and regenerate the handoff
+   manifest so the proof, case, PDBs, and bridge tables are checksum-addressed.
+2. Prepare a lower22 case only after confirming it uses the exact same
+   candidate that proved lower21, then benchmark lower22-shaped work before
+   launching a multi-day proof.
+3. Treat `--gpu-legacy-heuristic` as the production verifier baseline for deep
+   lower-bound runs until staged/lazy GPU projection pruning beats it on wall
+   time. The full GPU projection child-pruning path reduced counted nodes, but
+   slowed the depth-20/lower-21 proof because each child became too expensive
+   to score.
+4. Before attempting lower bound 22, checksum the lower21 proof artifacts,
+   derive the lower22 case from the exact same candidate, and benchmark the
+   prefix-depth / recursive-depth choices on lower22-shaped work.
+5. If candidate quality stalls, build stronger projections/PDBs instead of
    only increasing GPU throughput.
 
 ## Acceptance Checks
