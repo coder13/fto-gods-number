@@ -94,6 +94,7 @@ struct GpuPrefixProofStats {
     std::string gpu_heuristic_stack;
     bool gpu_full_projection_enabled = false;
     bool gpu_child_pruning_enabled = false;
+    int gpu_child_prune_max_remaining = -1;
     uint64_t max_active_survivors = 0;
     bool bounded_partial = false;
     int bounded_partial_active_depth = -1;
@@ -287,6 +288,7 @@ void print_usage() {
         << "                 [--gpu-recursive-ida] [--gpu-recursive-depth N]\n"
         << "                 [--gpu-recursive-batch N]\n"
         << "                 [--gpu-legacy-heuristic] [--no-gpu-child-pruning]\n"
+        << "                 [--gpu-child-prune-max-remaining N]\n"
         << "                 [--checkpoint-survivors N]\n"
         << "                 [--max-active-survivors N]\n"
         << "                 [--branch-ledger-out path]\n"
@@ -1802,6 +1804,8 @@ void print_case_text(
             << (gpu_stats->gpu_full_projection_enabled ? "yes" : "no")
             << " gpu_child_pruning_enabled="
             << (gpu_stats->gpu_child_pruning_enabled ? "yes" : "no")
+            << " gpu_child_prune_max_remaining="
+            << gpu_stats->gpu_child_prune_max_remaining
             << " max_active_survivors=" << gpu_stats->max_active_survivors
             << " benchmark_partial="
             << (gpu_stats->bounded_partial ? "yes" : "no")
@@ -1914,6 +1918,8 @@ void print_case_jsonl(
             << (gpu_stats->gpu_full_projection_enabled ? "true" : "false")
             << ",\"gpu_child_pruning_enabled\":"
             << (gpu_stats->gpu_child_pruning_enabled ? "true" : "false")
+            << ",\"gpu_child_prune_max_remaining\":"
+            << gpu_stats->gpu_child_prune_max_remaining
             << ",\"max_active_survivors\":" << gpu_stats->max_active_survivors
             << ",\"bounded_benchmark_partial\":"
             << (gpu_stats->bounded_partial ? "true" : "false")
@@ -2032,6 +2038,8 @@ int main(int argc, char** argv) {
         const int gpu_recursive_batch_arg = int_arg(argc, argv, "--gpu-recursive-batch", 262144);
         const bool gpu_legacy_heuristic = has_arg(argc, argv, "--gpu-legacy-heuristic");
         const bool no_gpu_child_pruning = has_arg(argc, argv, "--no-gpu-child-pruning");
+        const int gpu_child_prune_max_remaining =
+            int_arg(argc, argv, "--gpu-child-prune-max-remaining", -1);
         const uint64_t checkpoint_survivors_arg =
             uint64_arg(argc, argv, "--checkpoint-survivors", 0);
         const uint64_t max_active_survivors_arg =
@@ -2060,6 +2068,11 @@ int main(int argc, char** argv) {
         }
         if (gpu_recursive_batch_arg <= 0) {
             throw std::runtime_error("--gpu-recursive-batch must be positive");
+        }
+        if (gpu_child_prune_max_remaining < -1 ||
+            gpu_child_prune_max_remaining > kCandidateGpuIdaMaxSuffixDepth) {
+            throw std::runtime_error(
+                "--gpu-child-prune-max-remaining must be -1 or between 0 and 14");
         }
         if (max_active_survivors_arg > 0 &&
             (!gpu_recursive_ida || gpu_prefix_depth <= 0)) {
@@ -2126,6 +2139,7 @@ int main(int argc, char** argv) {
             gpu_projection_config.center_pdb = heuristics.center_pdb;
             gpu_projection_config.center_pair_pdb = heuristics.center_pair_pdb;
             gpu_projection_config.child_pruning = !no_gpu_child_pruning;
+            gpu_projection_config.child_prune_max_remaining = gpu_child_prune_max_remaining;
         }
         const std::string gpu_heuristic_stack = gpu_heuristic_stack_name(
             gpu_projection_config,
@@ -2185,6 +2199,10 @@ int main(int argc, char** argv) {
             << " heuristic_stack=" << text_quote(gpu_heuristic_stack)
             << " full_projection=" << (gpu_full_projection_enabled ? "on" : "off")
             << " child_pruning=" << (gpu_projection_config.child_pruning ? "on" : "off")
+            << " child_prune_max_remaining="
+            << (gpu_projection_config.child_prune_max_remaining < 0
+                ? "all"
+                : std::to_string(gpu_projection_config.child_prune_max_remaining))
             << " checkpoint_survivors="
             << (checkpoint_survivors_arg == 0 ? "auto" : std::to_string(checkpoint_survivors_arg))
             << " max_active_survivors="
@@ -2218,6 +2236,8 @@ int main(int argc, char** argv) {
                 << (gpu_full_projection_enabled ? "true" : "false")
                 << ",\"gpu_child_pruning_enabled\":"
                 << (gpu_projection_config.child_pruning ? "true" : "false")
+                << ",\"gpu_child_prune_max_remaining\":"
+                << gpu_projection_config.child_prune_max_remaining
                 << ",\"checkpoint_survivors\":" << checkpoint_survivors_arg
                 << ",\"checkpoint_survivors_auto\":"
                 << (checkpoint_survivors_arg == 0 ? "true" : "false")
@@ -2288,6 +2308,8 @@ int main(int argc, char** argv) {
                 << (gpu_full_projection_enabled ? "on" : "off") << "\n"
                 << "gpu_child_pruning_enabled="
                 << (gpu_projection_config.child_pruning ? "on" : "off") << "\n"
+                << "gpu_child_prune_max_remaining="
+                << gpu_projection_config.child_prune_max_remaining << "\n"
                 << "checkpoint_survivors=" << checkpoint_survivors_arg << "\n"
                 << "checkpoint_survivors_auto="
                 << (checkpoint_survivors_arg == 0 ? "on" : "off") << "\n"
@@ -2470,6 +2492,8 @@ int main(int argc, char** argv) {
                 gpu_stats.gpu_heuristic_stack = gpu_heuristic_stack;
                 gpu_stats.gpu_full_projection_enabled = gpu_full_projection_enabled;
                 gpu_stats.gpu_child_pruning_enabled = gpu_projection_config.child_pruning;
+                gpu_stats.gpu_child_prune_max_remaining =
+                    gpu_projection_config.child_prune_max_remaining;
                 gpu_stats.max_active_survivors = max_active_survivors_arg;
                 std::vector<GpuPrefixNode> prefixes =
                     generate_gpu_prefixes(state, gpu_prefix_depth, options);
@@ -2588,6 +2612,8 @@ int main(int argc, char** argv) {
                 << (gpu_full_projection_enabled ? "true" : "false")
                 << ",\"gpu_child_pruning_enabled\":"
                 << (gpu_projection_config.child_pruning ? "true" : "false")
+                << ",\"gpu_child_prune_max_remaining\":"
+                << gpu_projection_config.child_prune_max_remaining
                 << ",\"checkpoint_survivors\":" << checkpoint_survivors_arg
                 << ",\"checkpoint_survivors_auto\":"
                 << (checkpoint_survivors_arg == 0 ? "true" : "false")
@@ -2656,6 +2682,8 @@ int main(int argc, char** argv) {
                 << (gpu_full_projection_enabled ? "on" : "off")
                 << " gpu_child_pruning_enabled="
                 << (gpu_projection_config.child_pruning ? "on" : "off")
+                << " gpu_child_prune_max_remaining="
+                << gpu_projection_config.child_prune_max_remaining
                 << " checkpoint_survivors=" << checkpoint_survivors_arg
                 << " checkpoint_survivors_auto="
                 << (checkpoint_survivors_arg == 0 ? "on" : "off")

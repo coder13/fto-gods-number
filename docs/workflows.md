@@ -126,7 +126,19 @@ cannot accidentally become the full proof. A partial row is expected and should
 not contain `proved_no_solution_through=21`:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt -Profile gpu-recursive -Iterations 1 -RunName bounded_lower22_p5_d12 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 -CheckpointSurvivors 1 -MaxActiveSurvivors 1 -StartDepth 21 -AssumeNoSolutionThrough 20 -GpuLegacyHeuristic
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt -Profile gpu-recursive -Iterations 1 -RunName bounded_lower22_p5_d12_4surv_legacy_auto_ckpt -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 -MaxActiveSurvivors 4 -StartDepth 21 -AssumeNoSolutionThrough 20 -GpuLegacyHeuristic
+```
+
+Use `-CheckpointSurvivors 1` only for resume smoke tests. It forces finer
+durability but slowed the current four-survivor lower22-shaped sample. The
+production proof should use the automatic checkpoint cadence unless a fresh
+benchmark says otherwise.
+
+The current lower22-shaped benchmark winner on the RTX 3050 is:
+
+```text
+prefix 5, recursive 12, recursive batch 262144, legacy GPU heuristic,
+automatic checkpoint cadence
 ```
 
 For target-depth-20/lower-21 experiments, depth 14 is available but should be

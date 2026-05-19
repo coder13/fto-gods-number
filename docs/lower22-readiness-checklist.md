@@ -113,8 +113,12 @@ Do not start the long run until the items below have explicit evidence.
   unless a newer mode has beaten it in controlled benchmarks.
 
   The full GPU projection child-pruning path reduced counted nodes, but remains
-  slower on the current lower22-shaped one-survivor benchmark because each
-  child is more expensive to score.
+  slower on the current lower22-shaped benchmarks because each child is more
+  expensive to score. On a four-survivor sample, legacy prefix 5 / recursive 12
+  with automatic checkpoint cadence finished in about 64.2s wall / 51.7s case
+  time. Full projection with child pruning finished in about 78.0s wall / 65.5s
+  case time despite pruning about 92% of evaluated children. Full projection
+  without child pruning was worse, about 84.0s wall / 70.9s case time.
 
 - [x] If using the legacy path, the command explicitly includes:
 
@@ -151,7 +155,7 @@ Do not start the long run until the items below have explicit evidence.
 - [x] `--gpu-prefix-depth 6` has been tested if branch variance or scheduling
   overhead is unclear.
 
-- [ ] The comparison uses equivalent work, not raw branches/sec alone.
+- [x] The comparison uses equivalent work, not raw branches/sec alone.
 
   A branch at prefix depth 4 is much larger than a branch at prefix depth 5.
   A branch at prefix depth 6 is much smaller. Compare using:
@@ -180,6 +184,15 @@ Do not start the long run until the items below have explicit evidence.
   prefix 4 / recursive 12: about 149s case time, too much work per survivor
   prefix 5 / recursive 12: about 17.5s case time, best sampled legacy setting
   prefix 6 / recursive 12: about 52s case time, prefix scoring dominates
+  ```
+
+  Current four-survivor prefix-5 results:
+
+  ```text
+  prefix 5 / recursive 12 / legacy / checkpoint auto: 64.2s wall, 51.7s case
+  prefix 5 / recursive 12 / legacy / checkpoint every survivor: 68.2s wall, 55.7s case
+  prefix 5 / recursive 12 / full projection + child pruning: 78.0s wall, 65.5s case
+  prefix 5 / recursive 12 / full projection no child pruning: 84.0s wall, 70.9s case
   ```
 
 ## 5. GPU Recursive Depth Has Been Benchmarked
@@ -224,6 +237,13 @@ Do not start the long run until the items below have explicit evidence.
   recursive 13: about 29.2s case time
   ```
 
+  Current four-survivor legacy comparison:
+
+  ```text
+  recursive 10: about 115.4s wall, 102.9s case, 48 GPU batches
+  recursive 12: about 64.2s wall, 51.7s case, 1 GPU batch with auto checkpointing
+  ```
+
 ## 6. Branch Checkpointing Is Acceptable
 
 - [x] The branch ledger is enabled.
@@ -253,10 +273,13 @@ Do not start the long run until the items below have explicit evidence.
   2/449,280 survivors using the same checkpoint. Changing prefix depth reset
   active survivor resume to 0/0 instead of reusing incompatible survivor ranges.
 
-- [ ] The expected lost work from a desktop restart is acceptable.
+- [x] The expected lost work from a desktop restart is acceptable.
 
   Prefix depth 4 may have better raw throughput but can lose more in-progress
-  work if a single branch runs for a long time.
+  work if a single branch runs for a long time. The current production choice
+  is prefix depth 5 with automatic checkpoint cadence. Do not use
+  `--checkpoint-survivors 1` for the real lower22 proof; it is useful for
+  resume smoke tests but slowed the four-survivor sample.
 
 ## 7. Branch Variance Is Understood
 
@@ -272,8 +295,10 @@ Do not start the long run until the items below have explicit evidence.
 
 - [ ] Lower 22 bounded benchmarks include enough branches to catch variance.
 
-  A tiny sample can lie. Prefer at least hundreds of completed branches for
-  depth-setting comparisons, and more if branch times are noisy.
+  A tiny sample can lie. We now have one-survivor and four-survivor samples,
+  enough to choose the obvious stable settings and reject the slower pruning
+  variants. Prefer at least hundreds of completed branches for final variance
+  modeling, and more if branch times are noisy.
 
 - [ ] The web monitor or metrics file can show whether a run is slow because of
   hard branches or because the process is stuck.

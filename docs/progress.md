@@ -131,6 +131,10 @@ All 8 center-bridge projection tables have been generated on the RTX 3050 under
   depth. Proof rows, metrics, benchmark output, and the web monitor expose
   `gpu_child_evaluated`, `gpu_child_pruned`, `gpu_child_prune_percent`, and
   `gpu_heuristic_stack`.
+- GPU child compatibility pruning can now be thresholded with
+  `--gpu-child-prune-max-remaining N` for experiments. The threshold is reported
+  in startup logs, proof rows, and benchmark headers. This lets us test whether
+  full projection scoring only near leaves can win back wall time.
 - Deep verifier runs can now resume from a previously proven lower-depth
   artifact with `--start-depth N --assume-no-solution-through N-1`, avoiding
   repeated depth-18 work when probing the same scramble for lower bound 20/21.
@@ -309,6 +313,61 @@ Interpretation: depth 14 is safe and available, but not a new global default.
 The branch ledger emitted completed survivor chunks correctly; the smaller
 checkpoint interval slowed the lower17 run, as expected, because it forced many
 small GPU batches.
+
+2026-05-19 lower22-shaped bounded verifier benchmarks on RTX 3050:
+
+```text
+case: lower_bound_gpu_beam_3050_20260505_183244_top01_lower22
+bounded active survivors: 4 of 449,280 at prefix depth 5
+start depth: 21
+assume no solution through: 20
+
+legacy, prefix 5, recursive 12, checkpoint every survivor:
+  artifact: data/benchmarks/bounded_lower22_p5_d12_4surv_legacy.jsonl
+  wall_ms: 68,222
+  case_time_ms: 55,739
+  nodes: 2,538,984,981
+  nodes_per_wall_second: 37,216,513
+
+legacy, prefix 5, recursive 12, automatic checkpoint cadence:
+  artifact: data/benchmarks/bounded_lower22_p5_d12_4surv_legacy_auto_ckpt.jsonl
+  wall_ms: 64,194
+  case_time_ms: 51,706
+  nodes: 2,538,984,981
+  nodes_per_wall_second: 39,552,984
+
+full projection + child pruning, prefix 5, recursive 12:
+  artifact: data/benchmarks/bounded_lower22_p5_d12_4surv_fullproj.jsonl
+  wall_ms: 77,954
+  case_time_ms: 65,468
+  nodes: 196,208,653
+  gpu_child_prune_percent: 92.2767
+
+full projection, child pruning disabled, prefix 5, recursive 12:
+  artifact: data/benchmarks/bounded_lower22_p5_d12_4surv_fullproj_nochild.jsonl
+  wall_ms: 84,047
+  case_time_ms: 70,932
+  nodes: 2,538,982,751
+
+full projection child pruning only for remaining <= 6:
+  artifact: data/benchmarks/bounded_lower22_p5_d12_4surv_prune6.jsonl
+  wall_ms: 91,633
+  case_time_ms: 78,693
+  nodes: 2,497,410,606
+
+legacy, prefix 5, recursive 10:
+  artifact: data/benchmarks/bounded_lower22_p5_d10_4surv_legacy.jsonl
+  wall_ms: 115,369
+  case_time_ms: 102,921
+  gpu_ida_batches: 48
+```
+
+Interpretation: the production lower22 verifier should stay on legacy GPU
+suffix mode with prefix depth 5, recursive depth 12, recursive batch 262144,
+and automatic checkpoint cadence. Full projection pruning dramatically reduces
+counted nodes, but the extra projection work per child is slower on the 3050.
+Do not use `--checkpoint-survivors 1` for production; keep it for resume smoke
+tests.
 
 ## Documentation And Strategy
 

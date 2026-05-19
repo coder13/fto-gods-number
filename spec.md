@@ -69,9 +69,11 @@ compatibility fallback (`--gpu-legacy-heuristic`) and otherwise evaluates the
 same enabled projection stack as the CPU for suffix pruning: edge, vertex,
 center orbit, center pair, and center bridge. It also prunes each child inside
 the CUDA suffix search when the enabled projection heuristic cannot fit in the
-remaining depth. Proof rows and benchmark output report the GPU heuristic stack
-and child-prune counters so wall time can be judged against real pruning work,
-not raw node count alone. Active-depth verification can also append a
+remaining depth. A tuning flag, `--gpu-child-prune-max-remaining N`, can limit
+that child pruning to shallow remaining depths for experiments. Proof rows and
+benchmark output report the GPU heuristic stack, child-prune threshold, and
+child-prune counters so wall time can be judged against real pruning work, not
+raw node count alone. Active-depth verification can also append a
 branch ledger JSONL (`--branch-ledger-out`, defaulting beside `--proof-out`) so
 completed survivor ranges are durable audit records instead of only a single
 moving checkpoint. The verifier auto-loads the conventional local PDBs
@@ -104,10 +106,13 @@ Verifier benchmarking is available through `tools\benchmark_verify.ps1`. Use it
 before and after verifier changes to compare `cpu`, `gpu-prefix`, and
 `gpu-recursive` profiles on the same case file. The first smoke baseline is
 recorded in `docs/progress.md`; it proves the benchmark harness and GPU
-recursive path are working. The 2026-05-11 lower-bound benchmarks in
-`docs/progress.md` are the current serious 3050 baseline: use
-`-GpuPrefixDepth 5 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144` for deep
-verifier probes unless a fresh benchmark says otherwise.
+recursive path are working. The 2026-05-19 lower22-shaped bounded benchmarks
+are the current serious 3050 baseline: use `-GpuPrefixDepth 5
+-GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 -GpuLegacyHeuristic` for deep
+verifier probes unless a fresh benchmark says otherwise. The best four-survivor
+bounded sample used automatic checkpoint cadence and completed in about 64.2s
+wall / 51.7s case time; forcing `--checkpoint-survivors 1` was slower and
+should be reserved for resume smoke tests, not production.
 
 ## Essential Rules
 

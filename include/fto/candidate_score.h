@@ -25,6 +25,7 @@ struct CandidateGpuProjectionConfig {
     bool center_pdb = false;
     bool center_pair_pdb = false;
     bool child_pruning = false;
+    int child_prune_max_remaining = -1;
 };
 
 struct CandidateGpuScores {

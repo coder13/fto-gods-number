@@ -510,6 +510,7 @@ __global__ void search_ida_suffixes_kernel(
     int use_center,
     int use_center_pair,
     int child_pruning,
+    int child_prune_max_remaining,
     DeviceGpuIdaResult* results,
     int* found_flag) {
 
@@ -702,7 +703,10 @@ __global__ void search_ida_suffixes_kernel(
         }
 
         int child_h = -1;
-        if (child_pruning != 0) {
+        const int child_remaining = remaining_depth - depth - 1;
+        if (child_pruning != 0 &&
+            (child_prune_max_remaining < 0 ||
+             child_remaining <= child_prune_max_remaining)) {
             ++child_evaluated;
             child_h = ida_heuristic_device(edge_rank_stack[depth + 1],
                                            vertex_rank_stack[depth + 1],
@@ -719,7 +723,6 @@ __global__ void search_ida_suffixes_kernel(
                                            use_vertex,
                                            use_center,
                                            use_center_pair);
-            const int child_remaining = remaining_depth - depth - 1;
             if (child_h > child_remaining) {
                 ++child_pruned;
                 continue;
@@ -1336,6 +1339,7 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
             impl_->projection_config.center_pdb ? 1 : 0,
             impl_->projection_config.center_pair_pdb ? 1 : 0,
             impl_->projection_config.child_pruning ? 1 : 0,
+            impl_->projection_config.child_prune_max_remaining,
             impl_->d_ida_results,
             impl_->d_ida_found_flag);
         cuda_check(cudaGetLastError(), "search_ida_suffixes_kernel launch");

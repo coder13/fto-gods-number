@@ -30,7 +30,8 @@ param(
     [switch]$NoCenterPdb,
     [switch]$NoCenterPairPdb,
     [switch]$GpuLegacyHeuristic,
-    [switch]$NoGpuChildPruning
+    [switch]$NoGpuChildPruning,
+    [int]$GpuChildPruneMaxRemaining = -1
 )
 
 Set-StrictMode -Version Latest
@@ -60,6 +61,9 @@ if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 14) {
     throw "-GpuRecursiveDepth must be between 1 and 14"
 }
 if ($GpuRecursiveBatch -lt 1) { throw "-GpuRecursiveBatch must be positive" }
+if ($GpuChildPruneMaxRemaining -lt -1 -or $GpuChildPruneMaxRemaining -gt 14) {
+    throw "-GpuChildPruneMaxRemaining must be -1 or between 0 and 14"
+}
 if ($StartDepth -lt 0) { throw "-StartDepth must be nonnegative" }
 if ($StartDepth -gt 0 -and $AssumeNoSolutionThrough -lt ($StartDepth - 1)) {
     throw "-StartDepth N requires -AssumeNoSolutionThrough at least N-1"
@@ -143,6 +147,9 @@ function Add-CommonArgs {
     if ($NoCenterPairPdb) { $VerifyArgs += "--no-center-pair-pdb" }
     if ($GpuLegacyHeuristic) { $VerifyArgs += "--gpu-legacy-heuristic" }
     if ($NoGpuChildPruning) { $VerifyArgs += "--no-gpu-child-pruning" }
+    if ($GpuChildPruneMaxRemaining -ge 0) {
+        $VerifyArgs += @("--gpu-child-prune-max-remaining", $GpuChildPruneMaxRemaining)
+    }
     return $VerifyArgs
 }
 
@@ -297,6 +304,7 @@ $Header = [pscustomobject]@{
         no_center_pair_pdb = [bool]$NoCenterPairPdb
         gpu_legacy_heuristic = [bool]$GpuLegacyHeuristic
         no_gpu_child_pruning = [bool]$NoGpuChildPruning
+        gpu_child_prune_max_remaining = $GpuChildPruneMaxRemaining
         started = Get-Date -Format o
     }
 }
