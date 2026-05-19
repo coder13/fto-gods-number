@@ -40,7 +40,7 @@ param(
     [int]$ProbeGpuPrefixDepth = 5,
     [int]$ProbeGpuPrefixBatch = 262144,
     [object]$ProbeGpuRecursiveIda = $true,
-    [int]$ProbeGpuRecursiveDepth = 10,
+    [int]$ProbeGpuRecursiveDepth = 12,
     [int]$ProbeGpuRecursiveBatch = 262144,
     [object]$ProbeSkipExistingProofs = $true,
     [int]$ProbeMinInitialH = -1,
@@ -54,7 +54,7 @@ param(
     [int]$ChunkVerifyGpuPrefixDepth = 0,
     [int]$ChunkVerifyGpuPrefixBatch = 262144,
     [object]$ChunkVerifyGpuRecursiveIda = $true,
-    [int]$ChunkVerifyGpuRecursiveDepth = 10,
+    [int]$ChunkVerifyGpuRecursiveDepth = 12,
     [int]$ChunkVerifyGpuRecursiveBatch = 262144,
     [switch]$SkipProbes,
     [string]$NtfyTopic = "",
@@ -189,11 +189,11 @@ if ($ChunkVerifyGpuPrefixDepth -lt 0 -or $ChunkVerifyGpuPrefixDepth -gt 6) {
 }
 if ($ProbeGpuPrefixBatch -lt 1) { throw "-ProbeGpuPrefixBatch must be positive" }
 if ($ChunkVerifyGpuPrefixBatch -lt 1) { throw "-ChunkVerifyGpuPrefixBatch must be positive" }
-if ($ProbeGpuRecursiveDepth -lt 1 -or $ProbeGpuRecursiveDepth -gt 12) {
-    throw "-ProbeGpuRecursiveDepth must be between 1 and 12"
+if ($ProbeGpuRecursiveDepth -lt 1 -or $ProbeGpuRecursiveDepth -gt 14) {
+    throw "-ProbeGpuRecursiveDepth must be between 1 and 14"
 }
-if ($ChunkVerifyGpuRecursiveDepth -lt 1 -or $ChunkVerifyGpuRecursiveDepth -gt 12) {
-    throw "-ChunkVerifyGpuRecursiveDepth must be between 1 and 12"
+if ($ChunkVerifyGpuRecursiveDepth -lt 1 -or $ChunkVerifyGpuRecursiveDepth -gt 14) {
+    throw "-ChunkVerifyGpuRecursiveDepth must be between 1 and 14"
 }
 if ($ProbeGpuRecursiveBatch -lt 1) { throw "-ProbeGpuRecursiveBatch must be positive" }
 if ($ChunkVerifyGpuRecursiveBatch -lt 1) { throw "-ChunkVerifyGpuRecursiveBatch must be positive" }

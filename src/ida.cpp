@@ -11,10 +11,6 @@ namespace fto {
 
 namespace {
 
-constexpr int kCenterChoose3Of12 = 220;
-constexpr int kCenterPairProjectionCount = 16;
-constexpr int kCenterPairProjectionStates = kCenterChoose3Of12 * kCenterChoose3Of12;
-
 struct SearchCtx {
     HeuristicSet heuristics;
     IdaOptions options;
@@ -219,7 +215,7 @@ const CenterPairPdbData& center_pair_pdb_data() {
                     }
                 }
                 const uint32_t solved_rank =
-                    rank_center_mask3(solved_mask0) * kCenterChoose3Of12 +
+                    rank_center_mask3(solved_mask0) * kCenterMask3Count +
                     rank_center_mask3(solved_mask1);
 
                 std::queue<uint32_t> queue;
@@ -233,13 +229,13 @@ const CenterPairPdbData& center_pair_pdb_data() {
                     out.diameter[projection] =
                         std::max(out.diameter[projection], static_cast<int>(depth));
 
-                    const uint16_t mask0 = unrank_center_mask3(rank / kCenterChoose3Of12);
-                    const uint16_t mask1 = unrank_center_mask3(rank % kCenterChoose3Of12);
+                    const uint16_t mask0 = unrank_center_mask3(rank / kCenterMask3Count);
+                    const uint16_t mask1 = unrank_center_mask3(rank % kCenterMask3Count);
                     for (int mi = 0; mi < kNumMoves; ++mi) {
                         const uint16_t child0 = move_mask(0, mi, mask0);
                         const uint16_t child1 = move_mask(1, mi, mask1);
                         const uint32_t child_rank =
-                            rank_center_mask3(child0) * kCenterChoose3Of12 +
+                            rank_center_mask3(child0) * kCenterMask3Count +
                             rank_center_mask3(child1);
                         if (dist[child_rank] == 0xFF) {
                             dist[child_rank] = static_cast<uint8_t>(depth + 1);
@@ -414,7 +410,7 @@ int center_pair_pdb_distance_bounded(const FtoState& state, int cutoff) {
                 }
             }
             const uint32_t rank =
-                rank_center_mask3(mask0) * kCenterChoose3Of12 +
+                rank_center_mask3(mask0) * kCenterMask3Count +
                 rank_center_mask3(mask1);
             const int projection = color0 * 4 + color1;
             const uint8_t distance = pdb.distance[projection][rank];
@@ -444,6 +440,45 @@ std::array<ProjectionPdbSummary, 16> center_pair_pdb_summaries() {
         summaries[projection] = summarize_projection_pdb(pdb.distance[projection]);
     }
     return summaries;
+}
+
+const std::vector<uint8_t>& vertex_pdb_distance_table() {
+    return vertex_pdb_data().distance;
+}
+
+const std::array<std::vector<uint8_t>, 2>& center_orbit_pdb_distance_tables() {
+    return center_pdb_data().distance;
+}
+
+const std::array<std::vector<uint8_t>, kCenterPairProjectionCount>&
+center_pair_pdb_distance_tables() {
+    return center_pair_pdb_data().distance;
+}
+
+std::array<uint32_t, kCenterPairProjectionCount> rank_center_pair_projections(
+    const FtoState& state) {
+
+    const auto& pdb = center_pair_pdb_data();
+    const auto& orbits = center_orbits();
+    std::array<uint32_t, kCenterPairProjectionCount> ranks{};
+    for (int color0 = 0; color0 < 4; ++color0) {
+        for (int color1 = 0; color1 < 4; ++color1) {
+            uint16_t mask0 = 0;
+            uint16_t mask1 = 0;
+            for (int local = 0; local < 12; ++local) {
+                if (state.center_color[orbits[0].slots[local]] == pdb.orbit_colors[0][color0]) {
+                    mask0 |= static_cast<uint16_t>(uint16_t{1} << local);
+                }
+                if (state.center_color[orbits[1].slots[local]] == pdb.orbit_colors[1][color1]) {
+                    mask1 |= static_cast<uint16_t>(uint16_t{1} << local);
+                }
+            }
+            ranks[static_cast<size_t>(color0 * 4 + color1)] =
+                rank_center_mask3(mask0) * kCenterMask3Count +
+                rank_center_mask3(mask1);
+        }
+    }
+    return ranks;
 }
 
 int center_bridge_heuristic_distance(const FtoState& state, const CenterBridgePdb& pdb) {

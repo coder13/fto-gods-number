@@ -1,4 +1,5 @@
 #include "fto/candidate_score.h"
+#include "fto/ida.h"
 
 #include <cuda_runtime.h>
 
@@ -22,7 +23,7 @@ namespace {
 
 constexpr int kThreads = 256;
 constexpr int kIdaThreads = 128;
-constexpr int kCandidateGpuIdaMaxBridgePdbs = 16;
+constexpr int kVertexRawCount = 11520;
 
 __device__ __constant__ uint64_t kDeviceFact[13] = {
     1ull, 1ull, 2ull, 6ull, 24ull, 120ull, 720ull,
@@ -350,6 +351,9 @@ struct DeviceGpuIdaInput {
     DeviceFtoState state;
     uint64_t edge_rank;
     uint32_t bridge_ranks[kCandidateGpuIdaMaxBridgePdbs];
+    uint32_t vertex_raw_rank;
+    uint32_t center_ranks[2];
+    uint32_t center_pair_ranks[kCandidateGpuIdaCenterPairPdbs];
     uint8_t prefix_moves[kCandidateGpuIdaMaxPrefixMoves];
     uint8_t prefix_length;
     uint8_t last_move;
@@ -359,6 +363,8 @@ struct DeviceGpuIdaInput {
 
 struct DeviceGpuIdaResult {
     unsigned long long nodes;
+    unsigned long long child_evaluated;
+    unsigned long long child_pruned;
     int found;
     uint8_t suffix_length;
     uint8_t suffix_moves[kCandidateGpuIdaMaxSuffixDepth];
@@ -407,15 +413,54 @@ __device__ void ida_apply_move_device(
 
 __device__ int ida_heuristic_device(
     uint64_t edge_rank,
+    uint32_t vertex_raw_rank,
+    const uint32_t* center_ranks,
+    const uint32_t* center_pair_ranks,
     const uint32_t* bridge_ranks,
     const uint8_t* edge_table,
     int edge_format,
+    const uint8_t* vertex_table,
+    const uint8_t* center_tables,
+    const uint8_t* center_pair_tables,
     const uint8_t* bridge_tables,
-    int bridge_count) {
+    int bridge_count,
+    int use_vertex,
+    int use_center,
+    int use_center_pair) {
 
     int h = 0;
     const int edge_h = edge_distance_at(edge_table, edge_format, edge_rank);
     if (edge_h > h) h = edge_h;
+
+    if (use_vertex != 0 && vertex_table != nullptr) {
+        const uint8_t value = vertex_table[vertex_raw_rank];
+        if (value != 0xFFu && static_cast<int>(value) > h) {
+            h = static_cast<int>(value);
+        }
+    }
+
+    if (use_center != 0 && center_tables != nullptr) {
+        for (int orbit = 0; orbit < 2; ++orbit) {
+            const uint32_t rank = center_ranks[orbit];
+            const uint8_t value =
+                center_tables[static_cast<size_t>(orbit) * kRegularCenterOrbitCount + rank];
+            if (value != 0xFFu && static_cast<int>(value) > h) {
+                h = static_cast<int>(value);
+            }
+        }
+    }
+
+    if (use_center_pair != 0 && center_pair_tables != nullptr) {
+        for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+            const uint32_t rank = center_pair_ranks[projection];
+            const uint8_t value =
+                center_pair_tables[static_cast<size_t>(projection) *
+                                   kCenterPairProjectionStates + rank];
+            if (value != 0xFFu && static_cast<int>(value) > h) {
+                h = static_cast<int>(value);
+            }
+        }
+    }
 
     for (int bridge = 0; bridge < bridge_count; ++bridge) {
         const uint32_t rank = bridge_ranks[bridge];
@@ -451,12 +496,20 @@ __global__ void search_ida_suffixes_kernel(
     const uint8_t* solved_center_color,
     const uint8_t* edge_table,
     int edge_format,
+    const uint8_t* vertex_table,
+    const uint8_t* center_tables,
+    const uint8_t* center_pair_tables,
+    const uint16_t* vertex_rank_dst,
     const uint8_t* bridge_tables,
     int bridge_count,
     const uint32_t* full_rank_dst,
     const uint16_t* mask_rank_dst,
     const int* bridge_full_orbits,
     const int* bridge_mask_orbits,
+    int use_vertex,
+    int use_center,
+    int use_center_pair,
+    int child_pruning,
     DeviceGpuIdaResult* results,
     int* found_flag) {
 
@@ -466,8 +519,13 @@ __global__ void search_ida_suffixes_kernel(
     const DeviceGpuIdaInput input = inputs[idx];
     DeviceFtoState state_stack[kCandidateGpuIdaMaxSuffixDepth + 1];
     uint64_t edge_rank_stack[kCandidateGpuIdaMaxSuffixDepth + 1];
+    uint32_t vertex_rank_stack[kCandidateGpuIdaMaxSuffixDepth + 1];
+    uint32_t center_rank_stack[(kCandidateGpuIdaMaxSuffixDepth + 1) * 2];
+    uint32_t center_pair_rank_stack[(kCandidateGpuIdaMaxSuffixDepth + 1) *
+                                    kCandidateGpuIdaCenterPairPdbs];
     uint32_t bridge_rank_stack[(kCandidateGpuIdaMaxSuffixDepth + 1) *
                                kCandidateGpuIdaMaxBridgePdbs];
+    int heuristic_stack[kCandidateGpuIdaMaxSuffixDepth + 1];
     int next_move[kCandidateGpuIdaMaxSuffixDepth + 1];
     uint8_t last_move[kCandidateGpuIdaMaxSuffixDepth + 1];
     uint8_t has_last_move[kCandidateGpuIdaMaxSuffixDepth + 1];
@@ -475,6 +533,13 @@ __global__ void search_ida_suffixes_kernel(
 
     state_stack[0] = input.state;
     edge_rank_stack[0] = input.edge_rank;
+    vertex_rank_stack[0] = input.vertex_raw_rank;
+    center_rank_stack[0] = input.center_ranks[0];
+    center_rank_stack[1] = input.center_ranks[1];
+    for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+        center_pair_rank_stack[projection] = input.center_pair_ranks[projection];
+    }
+    heuristic_stack[0] = -1;
     last_move[0] = input.last_move;
     has_last_move[0] = input.has_last_move;
     for (int bridge = 0; bridge < bridge_count; ++bridge) {
@@ -482,11 +547,15 @@ __global__ void search_ida_suffixes_kernel(
     }
 
     unsigned long long nodes = 0;
+    unsigned long long child_evaluated = 0;
+    unsigned long long child_pruned = 0;
     int depth = 0;
     bool entering = true;
     while (depth >= 0) {
         if (atomicAdd(found_flag, 0) != 0) {
             results[idx].nodes = nodes;
+            results[idx].child_evaluated = child_evaluated;
+            results[idx].child_pruned = child_pruned;
             return;
         }
 
@@ -501,25 +570,43 @@ __global__ void search_ida_suffixes_kernel(
                     }
                 }
                 results[idx].nodes = nodes;
+                results[idx].child_evaluated = child_evaluated;
+                results[idx].child_pruned = child_pruned;
                 return;
             }
 
             const int remaining = remaining_depth - depth;
+            const uint32_t* center_ranks = &center_rank_stack[depth * 2];
+            const uint32_t* center_pair_ranks =
+                &center_pair_rank_stack[depth * kCandidateGpuIdaCenterPairPdbs];
             const uint32_t* bridge_ranks =
                 &bridge_rank_stack[depth * kCandidateGpuIdaMaxBridgePdbs];
+            const int h = heuristic_stack[depth] >= 0
+                ? heuristic_stack[depth]
+                : ida_heuristic_device(edge_rank_stack[depth],
+                                       vertex_rank_stack[depth],
+                                       center_ranks,
+                                       center_pair_ranks,
+                                       bridge_ranks,
+                                       edge_table,
+                                       edge_format,
+                                       vertex_table,
+                                       center_tables,
+                                       center_pair_tables,
+                                       bridge_tables,
+                                       bridge_count,
+                                       use_vertex,
+                                       use_center,
+                                       use_center_pair);
             if (remaining == 0 ||
-                ida_heuristic_device(edge_rank_stack[depth],
-                                     bridge_ranks,
-                                     edge_table,
-                                     edge_format,
-                                     bridge_tables,
-                                     bridge_count) > remaining) {
+                h > remaining) {
                 --depth;
                 entering = false;
                 continue;
             }
 
             next_move[depth] = 0;
+            entering = false;
         }
 
         int chosen_move = -1;
@@ -557,6 +644,43 @@ __global__ void search_ida_suffixes_kernel(
         suffix_moves[depth] = static_cast<uint8_t>(chosen_move);
         edge_rank_stack[depth + 1] =
             rank_edges_even_12_device(state_stack[depth + 1].edge_perm);
+        vertex_rank_stack[depth + 1] =
+            vertex_rank_dst == nullptr
+                ? 0
+                : vertex_rank_dst[static_cast<size_t>(chosen_move) * kVertexRawCount +
+                                  vertex_rank_stack[depth]];
+
+        const uint32_t* parent_center_ranks = &center_rank_stack[depth * 2];
+        uint32_t* child_center_ranks = &center_rank_stack[(depth + 1) * 2];
+        for (int orbit = 0; orbit < 2; ++orbit) {
+            child_center_ranks[orbit] =
+                full_rank_dst == nullptr
+                    ? 0
+                    : full_rank_dst[(static_cast<size_t>(orbit) * kNumMoves + chosen_move) *
+                                    kRegularCenterOrbitCount + parent_center_ranks[orbit]];
+        }
+
+        const uint32_t* parent_center_pair_ranks =
+            &center_pair_rank_stack[depth * kCandidateGpuIdaCenterPairPdbs];
+        uint32_t* child_center_pair_ranks =
+            &center_pair_rank_stack[(depth + 1) * kCandidateGpuIdaCenterPairPdbs];
+        for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+            if (mask_rank_dst == nullptr) {
+                child_center_pair_ranks[projection] = 0;
+            } else {
+                const uint32_t rank = parent_center_pair_ranks[projection];
+                const uint32_t mask0_rank = rank / kCenterMask3Count;
+                const uint32_t mask1_rank = rank % kCenterMask3Count;
+                const uint16_t child_mask0 =
+                    mask_rank_dst[(static_cast<size_t>(0) * kNumMoves + chosen_move) *
+                                  kCenterMask3Count + mask0_rank];
+                const uint16_t child_mask1 =
+                    mask_rank_dst[(static_cast<size_t>(1) * kNumMoves + chosen_move) *
+                                  kCenterMask3Count + mask1_rank];
+                child_center_pair_ranks[projection] =
+                    static_cast<uint32_t>(child_mask0) * kCenterMask3Count + child_mask1;
+            }
+        }
 
         const uint32_t* parent_bridge_ranks =
             &bridge_rank_stack[depth * kCandidateGpuIdaMaxBridgePdbs];
@@ -576,6 +700,32 @@ __global__ void search_ida_suffixes_kernel(
                               kCenterMask3Count + mask_rank];
             child_bridge_ranks[bridge] = child_full * kCenterMask3Count + child_mask;
         }
+
+        int child_h = -1;
+        if (child_pruning != 0) {
+            ++child_evaluated;
+            child_h = ida_heuristic_device(edge_rank_stack[depth + 1],
+                                           vertex_rank_stack[depth + 1],
+                                           child_center_ranks,
+                                           child_center_pair_ranks,
+                                           child_bridge_ranks,
+                                           edge_table,
+                                           edge_format,
+                                           vertex_table,
+                                           center_tables,
+                                           center_pair_tables,
+                                           bridge_tables,
+                                           bridge_count,
+                                           use_vertex,
+                                           use_center,
+                                           use_center_pair);
+            const int child_remaining = remaining_depth - depth - 1;
+            if (child_h > child_remaining) {
+                ++child_pruned;
+                continue;
+            }
+        }
+        heuristic_stack[depth + 1] = child_h;
         last_move[depth + 1] = static_cast<uint8_t>(chosen_move);
         has_last_move[depth + 1] = 1u;
         ++depth;
@@ -583,6 +733,8 @@ __global__ void search_ida_suffixes_kernel(
     }
 
     results[idx].nodes = nodes;
+    results[idx].child_evaluated = child_evaluated;
+    results[idx].child_pruned = child_pruned;
 }
 
 DeviceFtoState make_device_state(const FtoState& state) {
@@ -605,11 +757,15 @@ DeviceFtoState make_device_state(const FtoState& state) {
 struct CandidateGpuScorer::Impl {
     uint8_t* d_edge_table = nullptr;
     uint8_t* d_bridge_tables = nullptr;
+    uint8_t* d_vertex_table = nullptr;
+    uint8_t* d_center_tables = nullptr;
+    uint8_t* d_center_pair_tables = nullptr;
     uint8_t* d_vertex_move_dst = nullptr;
     uint8_t* d_vertex_ori_delta = nullptr;
     uint8_t* d_edge_move_dst = nullptr;
     uint8_t* d_center_move_dst = nullptr;
     uint8_t* d_solved_center_color = nullptr;
+    uint16_t* d_vertex_rank_dst = nullptr;
     uint32_t* d_center_full_rank_dst = nullptr;
     uint16_t* d_center_mask_rank_dst = nullptr;
     int* d_bridge_full_orbits = nullptr;
@@ -617,8 +773,10 @@ struct CandidateGpuScorer::Impl {
     int edge_format = -1;
     size_t edge_bytes = 0;
     int bridge_count = 0;
+    CandidateGpuProjectionConfig projection_config;
     bool ok = false;
     std::mutex rank_workspace_mutex;
+    std::mutex ida_workspace_mutex;
     uint64_t* d_rank_base_edge_ranks = nullptr;
     uint32_t* d_rank_base_bridge_ranks = nullptr;
     uint8_t* d_rank_moves = nullptr;
@@ -637,6 +795,11 @@ struct CandidateGpuScorer::Impl {
     size_t rank_bridge_h_capacity = 0;
     size_t rank_bridge_pressure_capacity = 0;
     size_t rank_bridge_distances_capacity = 0;
+    DeviceGpuIdaInput* d_ida_inputs = nullptr;
+    DeviceGpuIdaResult* d_ida_results = nullptr;
+    int* d_ida_found_flag = nullptr;
+    size_t ida_input_capacity = 0;
+    size_t ida_result_capacity = 0;
     std::vector<CenterBridgeSpec> bridge_specs;
 
     template <typename T>
@@ -672,7 +835,22 @@ struct CandidateGpuScorer::Impl {
                        "cudaMalloc(candidate rank workspace bridge pressure)");
     }
 
-    Impl(const EdgePdb* edge_pdb, const std::vector<const CenterBridgePdb*>& bridges) {
+    void ensure_ida_workspace(size_t input_count) {
+        reserve_device(d_ida_inputs, ida_input_capacity, input_count,
+                       "cudaMalloc(candidate GPU IDA inputs)");
+        reserve_device(d_ida_results, ida_result_capacity, input_count,
+                       "cudaMalloc(candidate GPU IDA results)");
+        if (d_ida_found_flag == nullptr) {
+            cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_ida_found_flag), sizeof(int)),
+                       "cudaMalloc(candidate GPU IDA found flag)");
+        }
+    }
+
+    Impl(
+        const EdgePdb* edge_pdb,
+        const std::vector<const CenterBridgePdb*>& bridges,
+        CandidateGpuProjectionConfig config)
+        : projection_config(config) {
         int device_count = 0;
         cuda_check(cudaGetDeviceCount(&device_count), "cudaGetDeviceCount");
         if (device_count <= 0) {
@@ -688,6 +866,89 @@ struct CandidateGpuScorer::Impl {
                 cuda_check(cudaMemcpy(d_edge_table, edge_pdb->bytes_view().data(), edge_bytes,
                                       cudaMemcpyHostToDevice),
                            "cudaMemcpy(candidate edge table)");
+            }
+
+            if (projection_config.vertex_pdb) {
+                const auto& vertex_dist = vertex_pdb_distance_table();
+                if (vertex_dist.size() != static_cast<size_t>(kVertexRawCount)) {
+                    throw std::runtime_error("unexpected vertex PDB table size for GPU IDA");
+                }
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_vertex_table),
+                                      vertex_dist.size()),
+                           "cudaMalloc(candidate vertex PDB table)");
+                cuda_check(cudaMemcpy(d_vertex_table,
+                                      vertex_dist.data(),
+                                      vertex_dist.size(),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate vertex PDB table)");
+
+                std::vector<uint16_t> host_vertex_rank_dst(
+                    static_cast<size_t>(kNumMoves) * kVertexRawCount);
+                for (int mi = 0; mi < kNumMoves; ++mi) {
+                    const Move move = static_cast<Move>(mi);
+                    for (uint32_t rank = 0; rank < static_cast<uint32_t>(kVertexRawCount); ++rank) {
+                        FtoState state = unrank_vertices_raw(rank);
+                        apply_move(state, move);
+                        host_vertex_rank_dst[static_cast<size_t>(mi) * kVertexRawCount + rank] =
+                            static_cast<uint16_t>(rank_vertices_raw(state));
+                    }
+                }
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_vertex_rank_dst),
+                                      host_vertex_rank_dst.size() * sizeof(uint16_t)),
+                           "cudaMalloc(candidate vertex-rank move table)");
+                cuda_check(cudaMemcpy(d_vertex_rank_dst,
+                                      host_vertex_rank_dst.data(),
+                                      host_vertex_rank_dst.size() * sizeof(uint16_t),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate vertex-rank move table)");
+            }
+
+            if (projection_config.center_pdb) {
+                const auto& center_dist = center_orbit_pdb_distance_tables();
+                std::vector<uint8_t> host_center_dist(
+                    static_cast<size_t>(2) * kRegularCenterOrbitCount);
+                for (int orbit = 0; orbit < 2; ++orbit) {
+                    if (center_dist[orbit].size() != kRegularCenterOrbitCount) {
+                        throw std::runtime_error("unexpected center PDB table size for GPU IDA");
+                    }
+                    std::copy(center_dist[orbit].begin(),
+                              center_dist[orbit].end(),
+                              host_center_dist.begin() +
+                                  static_cast<size_t>(orbit) * kRegularCenterOrbitCount);
+                }
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_center_tables),
+                                      host_center_dist.size()),
+                           "cudaMalloc(candidate center PDB tables)");
+                cuda_check(cudaMemcpy(d_center_tables,
+                                      host_center_dist.data(),
+                                      host_center_dist.size(),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate center PDB tables)");
+            }
+
+            if (projection_config.center_pair_pdb) {
+                const auto& pair_dist = center_pair_pdb_distance_tables();
+                std::vector<uint8_t> host_pair_dist(
+                    static_cast<size_t>(kCandidateGpuIdaCenterPairPdbs) *
+                    kCenterPairProjectionStates);
+                for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+                    if (pair_dist[projection].size() != kCenterPairProjectionStates) {
+                        throw std::runtime_error("unexpected center-pair PDB table size for GPU IDA");
+                    }
+                    std::copy(pair_dist[projection].begin(),
+                              pair_dist[projection].end(),
+                              host_pair_dist.begin() +
+                                  static_cast<size_t>(projection) *
+                                      kCenterPairProjectionStates);
+                }
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_center_pair_tables),
+                                      host_pair_dist.size()),
+                           "cudaMalloc(candidate center-pair PDB tables)");
+                cuda_check(cudaMemcpy(d_center_pair_tables,
+                                      host_pair_dist.data(),
+                                      host_pair_dist.size(),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate center-pair PDB tables)");
             }
 
             std::array<uint8_t, kNumMoves * kNumVertices> host_vertex_move_dst{};
@@ -832,35 +1093,92 @@ struct CandidateGpuScorer::Impl {
                                       cudaMemcpyHostToDevice),
                            "cudaMemcpy(candidate center mask-rank move table)");
             }
+            if (d_center_full_rank_dst == nullptr &&
+                (projection_config.center_pdb || projection_config.center_pair_pdb)) {
+                const auto center_moves = host_center_orbit_move_tables();
+                std::vector<uint32_t> host_full_dst(
+                    static_cast<size_t>(2) * kNumMoves * kRegularCenterOrbitCount);
+                std::vector<uint16_t> host_mask_dst(
+                    static_cast<size_t>(2) * kNumMoves * kCenterMask3Count);
+                for (int orbit = 0; orbit < 2; ++orbit) {
+                    for (int mi = 0; mi < kNumMoves; ++mi) {
+                        for (uint32_t rank = 0; rank < kRegularCenterOrbitCount; ++rank) {
+                            const auto state = unrank_regular_centers_orbit(rank);
+                            const auto child = host_move_center_orbit(state, center_moves[orbit][mi]);
+                            host_full_dst[(static_cast<size_t>(orbit) * kNumMoves + mi) *
+                                          kRegularCenterOrbitCount + rank] =
+                                rank_regular_centers_orbit(child);
+                        }
+                        for (uint32_t rank = 0; rank < kCenterMask3Count; ++rank) {
+                            const uint16_t mask = unrank_center_mask3(rank);
+                            host_mask_dst[(static_cast<size_t>(orbit) * kNumMoves + mi) *
+                                          kCenterMask3Count + rank] =
+                                static_cast<uint16_t>(
+                                    rank_center_mask3(host_move_mask(mask, center_moves[orbit][mi])));
+                        }
+                    }
+                }
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_center_full_rank_dst),
+                                      host_full_dst.size() * sizeof(uint32_t)),
+                           "cudaMalloc(candidate center full-rank move table)");
+                cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_center_mask_rank_dst),
+                                      host_mask_dst.size() * sizeof(uint16_t)),
+                           "cudaMalloc(candidate center mask-rank move table)");
+                cuda_check(cudaMemcpy(d_center_full_rank_dst, host_full_dst.data(),
+                                      host_full_dst.size() * sizeof(uint32_t),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate center full-rank move table)");
+                cuda_check(cudaMemcpy(d_center_mask_rank_dst, host_mask_dst.data(),
+                                      host_mask_dst.size() * sizeof(uint16_t),
+                                      cudaMemcpyHostToDevice),
+                           "cudaMemcpy(candidate center mask-rank move table)");
+            }
             ok = true;
         } catch (...) {
             cudaFree(d_bridge_tables);
+            cudaFree(d_vertex_table);
+            cudaFree(d_center_tables);
+            cudaFree(d_center_pair_tables);
             cudaFree(d_vertex_move_dst);
             cudaFree(d_vertex_ori_delta);
             cudaFree(d_edge_move_dst);
             cudaFree(d_center_move_dst);
             cudaFree(d_solved_center_color);
+            cudaFree(d_vertex_rank_dst);
             cudaFree(d_center_full_rank_dst);
             cudaFree(d_center_mask_rank_dst);
             cudaFree(d_bridge_full_orbits);
             cudaFree(d_bridge_mask_orbits);
             cudaFree(d_edge_table);
             d_bridge_tables = nullptr;
+            d_vertex_table = nullptr;
+            d_center_tables = nullptr;
+            d_center_pair_tables = nullptr;
             d_vertex_move_dst = nullptr;
             d_vertex_ori_delta = nullptr;
             d_edge_move_dst = nullptr;
             d_center_move_dst = nullptr;
             d_solved_center_color = nullptr;
+            d_vertex_rank_dst = nullptr;
             d_center_full_rank_dst = nullptr;
             d_center_mask_rank_dst = nullptr;
             d_bridge_full_orbits = nullptr;
             d_bridge_mask_orbits = nullptr;
             d_edge_table = nullptr;
+            cudaFree(d_ida_inputs);
+            cudaFree(d_ida_results);
+            cudaFree(d_ida_found_flag);
+            d_ida_inputs = nullptr;
+            d_ida_results = nullptr;
+            d_ida_found_flag = nullptr;
             throw;
         }
     }
 
     ~Impl() {
+        cudaFree(d_ida_found_flag);
+        cudaFree(d_ida_results);
+        cudaFree(d_ida_inputs);
         cudaFree(d_rank_bridge_distances);
         cudaFree(d_rank_bridge_pressure);
         cudaFree(d_rank_bridge_h);
@@ -871,11 +1189,15 @@ struct CandidateGpuScorer::Impl {
         cudaFree(d_rank_base_bridge_ranks);
         cudaFree(d_rank_base_edge_ranks);
         cudaFree(d_bridge_tables);
+        cudaFree(d_vertex_table);
+        cudaFree(d_center_tables);
+        cudaFree(d_center_pair_tables);
         cudaFree(d_vertex_move_dst);
         cudaFree(d_vertex_ori_delta);
         cudaFree(d_edge_move_dst);
         cudaFree(d_center_move_dst);
         cudaFree(d_solved_center_color);
+        cudaFree(d_vertex_rank_dst);
         cudaFree(d_center_full_rank_dst);
         cudaFree(d_center_mask_rank_dst);
         cudaFree(d_bridge_full_orbits);
@@ -886,8 +1208,9 @@ struct CandidateGpuScorer::Impl {
 
 CandidateGpuScorer::CandidateGpuScorer(
     const EdgePdb* edge_pdb,
-    const std::vector<const CenterBridgePdb*>& center_bridge_pdbs)
-    : impl_(std::make_unique<Impl>(edge_pdb, center_bridge_pdbs)) {}
+    const std::vector<const CenterBridgePdb*>& center_bridge_pdbs,
+    CandidateGpuProjectionConfig projection_config)
+    : impl_(std::make_unique<Impl>(edge_pdb, center_bridge_pdbs, projection_config)) {}
 
 CandidateGpuScorer::~CandidateGpuScorer() = default;
 
@@ -925,12 +1248,40 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
         }
         DeviceGpuIdaInput& device_input = host_inputs[i];
         device_input.state = make_device_state(input.state);
-        device_input.edge_rank = rank_edges_even_12(input.state.edge_perm);
-        for (int bridge = 0; bridge < impl_->bridge_count; ++bridge) {
-            device_input.bridge_ranks[bridge] = static_cast<uint32_t>(
-                rank_center_bridge_projection(
-                    input.state,
-                    impl_->bridge_specs[static_cast<size_t>(bridge)]));
+        if (input.has_rank_data &&
+            input.center_bridge_rank_count == static_cast<uint8_t>(impl_->bridge_count)) {
+            device_input.edge_rank = input.edge_rank;
+            for (int bridge = 0; bridge < impl_->bridge_count; ++bridge) {
+                device_input.bridge_ranks[bridge] =
+                    input.center_bridge_ranks[static_cast<size_t>(bridge)];
+            }
+        } else {
+            device_input.edge_rank = rank_edges_even_12(input.state.edge_perm);
+            for (int bridge = 0; bridge < impl_->bridge_count; ++bridge) {
+                device_input.bridge_ranks[bridge] = static_cast<uint32_t>(
+                    rank_center_bridge_projection(
+                        input.state,
+                        impl_->bridge_specs[static_cast<size_t>(bridge)]));
+            }
+        }
+        if (input.has_rank_data) {
+            device_input.vertex_raw_rank = input.vertex_raw_rank;
+            device_input.center_ranks[0] = input.center_ranks[0];
+            device_input.center_ranks[1] = input.center_ranks[1];
+            for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+                device_input.center_pair_ranks[projection] =
+                    input.center_pair_ranks[static_cast<size_t>(projection)];
+            }
+        } else {
+            device_input.vertex_raw_rank = rank_vertices_raw(input.state);
+            const auto center_ranks = rank_regular_centers(input.state);
+            device_input.center_ranks[0] = center_ranks[0];
+            device_input.center_ranks[1] = center_ranks[1];
+            const auto center_pair_ranks = rank_center_pair_projections(input.state);
+            for (int projection = 0; projection < kCandidateGpuIdaCenterPairPdbs; ++projection) {
+                device_input.center_pair_ranks[projection] =
+                    center_pair_ranks[static_cast<size_t>(projection)];
+            }
         }
         for (int move = 0; move < input.prefix_length; ++move) {
             device_input.prefix_moves[move] = input.prefix_moves[static_cast<size_t>(move)];
@@ -941,35 +1292,27 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
         device_input.commutation_pruning = input.commutation_pruning ? 1u : 0u;
     }
 
-    DeviceGpuIdaInput* d_inputs = nullptr;
-    DeviceGpuIdaResult* d_results = nullptr;
-    int* d_found_flag = nullptr;
-
     const int n = static_cast<int>(host_inputs.size());
     std::vector<DeviceGpuIdaResult> host_results(host_inputs.size());
     const auto start = std::chrono::steady_clock::now();
-    try {
-        cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_inputs),
-                              host_inputs.size() * sizeof(DeviceGpuIdaInput)),
-                   "cudaMalloc(candidate GPU IDA inputs)");
-        cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_results),
-                              host_results.size() * sizeof(DeviceGpuIdaResult)),
-                   "cudaMalloc(candidate GPU IDA results)");
-        cuda_check(cudaMalloc(reinterpret_cast<void**>(&d_found_flag), sizeof(int)),
-                   "cudaMalloc(candidate GPU IDA found flag)");
-        cuda_check(cudaMemcpy(d_inputs,
+    {
+        std::lock_guard<std::mutex> lock(impl_->ida_workspace_mutex);
+        impl_->ensure_ida_workspace(host_inputs.size());
+        cuda_check(cudaMemcpy(impl_->d_ida_inputs,
                               host_inputs.data(),
                               host_inputs.size() * sizeof(DeviceGpuIdaInput),
                               cudaMemcpyHostToDevice),
                    "cudaMemcpy(candidate GPU IDA inputs)");
-        cuda_check(cudaMemset(d_results, 0, host_results.size() * sizeof(DeviceGpuIdaResult)),
+        cuda_check(cudaMemset(impl_->d_ida_results,
+                              0,
+                              host_results.size() * sizeof(DeviceGpuIdaResult)),
                    "cudaMemset(candidate GPU IDA results)");
-        cuda_check(cudaMemset(d_found_flag, 0, sizeof(int)),
+        cuda_check(cudaMemset(impl_->d_ida_found_flag, 0, sizeof(int)),
                    "cudaMemset(candidate GPU IDA found flag)");
 
         const int blocks = (n + kIdaThreads - 1) / kIdaThreads;
         search_ida_suffixes_kernel<<<blocks, kIdaThreads>>>(
-            d_inputs,
+            impl_->d_ida_inputs,
             n,
             remaining_depth,
             impl_->d_vertex_move_dst,
@@ -979,30 +1322,29 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
             impl_->d_solved_center_color,
             impl_->d_edge_table,
             impl_->edge_format,
+            impl_->d_vertex_table,
+            impl_->d_center_tables,
+            impl_->d_center_pair_tables,
+            impl_->d_vertex_rank_dst,
             impl_->d_bridge_tables,
             impl_->bridge_count,
             impl_->d_center_full_rank_dst,
             impl_->d_center_mask_rank_dst,
             impl_->d_bridge_full_orbits,
             impl_->d_bridge_mask_orbits,
-            d_results,
-            d_found_flag);
+            impl_->projection_config.vertex_pdb ? 1 : 0,
+            impl_->projection_config.center_pdb ? 1 : 0,
+            impl_->projection_config.center_pair_pdb ? 1 : 0,
+            impl_->projection_config.child_pruning ? 1 : 0,
+            impl_->d_ida_results,
+            impl_->d_ida_found_flag);
         cuda_check(cudaGetLastError(), "search_ida_suffixes_kernel launch");
         cuda_check(cudaDeviceSynchronize(), "search_ida_suffixes_kernel sync");
         cuda_check(cudaMemcpy(host_results.data(),
-                              d_results,
+                              impl_->d_ida_results,
                               host_results.size() * sizeof(DeviceGpuIdaResult),
                               cudaMemcpyDeviceToHost),
                    "cudaMemcpy(candidate GPU IDA results)");
-
-        cudaFree(d_found_flag);
-        cudaFree(d_results);
-        cudaFree(d_inputs);
-    } catch (...) {
-        cudaFree(d_found_flag);
-        cudaFree(d_results);
-        cudaFree(d_inputs);
-        throw;
     }
     const auto end = std::chrono::steady_clock::now();
     out.elapsed_ms = static_cast<uint64_t>(
@@ -1010,6 +1352,8 @@ CandidateGpuIdaResult CandidateGpuScorer::search_ida_suffixes(
 
     for (const DeviceGpuIdaResult& result : host_results) {
         out.nodes += static_cast<uint64_t>(result.nodes);
+        out.child_evaluated += static_cast<uint64_t>(result.child_evaluated);
+        out.child_pruned += static_cast<uint64_t>(result.child_pruned);
     }
     for (size_t i = 0; i < host_results.size(); ++i) {
         const DeviceGpuIdaResult& result = host_results[i];

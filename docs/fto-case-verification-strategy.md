@@ -1,6 +1,6 @@
 # FTO Case Verification Strategy
 
-Last updated: 2026-05-15.
+Last updated: 2026-05-17.
 
 This document describes the current strategy for verifying individual regular
 FTO lower-bound cases. It is written as context for another model or engineer
@@ -38,6 +38,10 @@ gpu_ida_ms
 gpu_ida_nodes
 gpu_ida_batches
 gpu_ida_queue_wait_ms
+gpu_heuristic_stack
+gpu_child_evaluated
+gpu_child_pruned
+gpu_child_prune_percent
 checkpoint_path
 ```
 
@@ -110,6 +114,13 @@ GPU responsibilities:
 - Score large batches of shallow prefixes against edge and bridge tables.
 - Reject prefixes whose projection heuristic already exceeds remaining depth.
 - Expand selected survivor prefixes for a fixed recursive suffix depth.
+- Evaluate the enabled suffix heuristic stack in CUDA. By default this now
+  matches the CPU projection stack: edge, vertex, center orbit, center pair,
+  and center bridge. The old edge-plus-bridge CUDA suffix heuristic remains
+  available with `--gpu-legacy-heuristic` for before/after benchmarks.
+- Prune suffix children before pushing them onto the GPU DFS stack when the
+  full enabled projection heuristic cannot fit in the remaining depth after
+  that move.
 - Return `found solution?`, node counts, and GPU timing counters.
 
 This split is intentional. The GPU gets fixed-depth, packed, batchable work.
@@ -146,15 +157,35 @@ Useful knobs:
 --gpu-prefix-depth 5
 --gpu-prefix-batch 262144
 --gpu-recursive-ida
---gpu-recursive-depth 10
+--gpu-recursive-depth 12
 --gpu-recursive-batch 262144
 ```
 
-The current 3050 default is recursive depth 10. Benchmarks showed that it moves
-nearly all counted suffix nodes into CUDA for current lower-bound probes. Node
+The current 3050 default is recursive depth 12. Benchmarks showed that it moves
+essentially all counted suffix nodes into CUDA for current lower-bound probes
+and avoids expensive CPU split generation at the deepest proven depths. Node
 counts across different recursive depths are not directly comparable because
 deeper GPU suffix kernels count more internal GPU nodes. Wall time and GPU node
 percentage are the primary comparison signals.
+
+The verifier accepts recursive depth up to 14 for target-depth-20 experiments.
+Depth 14 reduces CPU split plies for lower-21-style runs, but it was slower on
+the lower18 benchmark, so it is an opt-in experiment rather than the default.
+
+The CPU split generator still owns move ordering and proof bookkeeping, but it
+now carries edge and center-bridge ranks forward while generating split leaves.
+That keeps the handoff to CUDA cheap and avoids rebuilding the same child state
+just to order moves.
+
+The GPU suffix input now also carries compact vertex, center-orbit, and
+center-pair ranks. Existing verifier switches still apply and disable the same
+projection on GPU:
+
+```text
+--no-vertex-pdb
+--no-center-pdb
+--no-center-pair-pdb
+```
 
 ## Pruning And Search Order
 
@@ -165,6 +196,10 @@ Current correctness-preserving pruning includes:
   not need to be rescored before recursive entry.
 - Early child rejection when the known admissible child score exceeds remaining
   depth.
+- GPU suffix child compatibility pruning. For each legal child inside the CUDA
+  suffix DFS, the kernel updates exact projection ranks, evaluates the enabled
+  projection heuristic, and skips the child when it cannot solve within the
+  remaining suffix depth.
 - Adjacent commuting opposite-face canonicalization for:
 
 ```text
@@ -217,6 +252,22 @@ finishes. During GPU-recursive verification, active-depth checkpoints are also
 written after deterministic survivor-prefix chunks. This limits lost work after
 a reboot.
 
+By default, `--checkpoint-survivors 0` uses an automatic survivor cadence based
+on GPU batch size and split depth so checkpointing does not force tiny CUDA
+batches. Pass an explicit `--checkpoint-survivors N` when minimizing lost work
+is more important than maximum throughput.
+
+Active-depth runs also write a branch ledger next to the proof by default:
+
+```text
+proof.jsonl.branches.jsonl
+```
+
+Each row records a completed survivor-prefix range, active depth, prefix depth,
+node totals, and GPU totals. The current resume path still uses the compact
+checkpoint sidecar, but the ledger gives us durable audit chunks and a clean
+path toward multi-worker proof coverage.
+
 Resume is guarded by:
 
 ```text
@@ -249,12 +300,16 @@ depth 19/20, start at 19 and assume no solution through 18.
 The current direct verifier shape for a lower-21 attempt is:
 
 ```powershell
-.\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt --edge-pdb data\edge_full_3050.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c3.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c1.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c2.pdb --center-bridge-pdb data\bridges\center_bridge_o1_m0_c3.pdb --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl --start-depth 19 --assume-no-solution-through 18 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 10 --gpu-recursive-batch 262144
+.\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl --start-depth 20 --assume-no-solution-through 19 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144
 ```
 
 The exact case path and proof path change per candidate. The important shape is
 full edge PDB, all center-bridge PDBs, GPU prefix depth 5, GPU recursive depth
-10, large batches, and resumable proof output.
+12, large batches, and resumable proof output.
+
+The full edge PDB and standard 8 bridge PDBs are loaded from their conventional
+local paths by default. Use explicit PDB arguments only for nonstandard tables,
+or `--no-default-pdbs` for shallow CPU-only checks.
 
 ## Monitoring Strategy
 
@@ -314,6 +369,8 @@ gpu_ida_nodes_per_second
 gpu_ida_node_percent
 gpu_ida_batches
 gpu_ida_queue_wait_ms
+gpu_heuristic_stack
+gpu_child_prune_percent
 failed
 ```
 
@@ -323,6 +380,10 @@ Interpretation rules:
 - Wall time beats raw node count for performance decisions.
 - `gpu_ida_node_percent` tells whether work is actually moving to CUDA.
 - `gpu_ida_queue_wait_ms` indicates CPU/GPU scheduling friction.
+- `gpu_heuristic_stack` confirms which projection tables the CUDA suffix kernel
+  actually used.
+- `gpu_child_prune_percent` estimates how much internal CUDA child work was
+  rejected by full projection compatibility pruning before stack push.
 - Compare recursive-depth changes carefully because node accounting changes.
 
 ## Known Bottlenecks
@@ -349,6 +410,9 @@ More pruning is better than faster traversal. Candidate ideas:
 - Better center/bridge projections.
 - Larger or combined center tables if memory allows.
 - Additional admissible orbit projections.
+- Benchmark full GPU projection pruning against `--gpu-legacy-heuristic` and
+  `--no-gpu-child-pruning` on lower17/lower18 before changing the production
+  lower-21 run shape.
 - Projection MITM filters for deep verifier probes.
 - Symmetry-reduced projection tables.
 

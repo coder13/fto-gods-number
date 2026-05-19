@@ -20,13 +20,16 @@ param(
     [int]$GpuPrefixBatch = 4096,
     [int]$GpuRecursiveDepth = 3,
     [int]$GpuRecursiveBatch = 4096,
+    [uint64]$CheckpointSurvivors = 0,
     [int]$StartDepth = 0,
     [int]$AssumeNoSolutionThrough = -1,
     [switch]$NoMoveOrdering,
     [switch]$NoCommutationPruning,
     [switch]$NoVertexPdb,
     [switch]$NoCenterPdb,
-    [switch]$NoCenterPairPdb
+    [switch]$NoCenterPairPdb,
+    [switch]$GpuLegacyHeuristic,
+    [switch]$NoGpuChildPruning
 )
 
 Set-StrictMode -Version Latest
@@ -52,8 +55,8 @@ if ($GpuPrefixDepth -lt 0 -or $GpuPrefixDepth -gt 6) {
     throw "-GpuPrefixDepth must be between 0 and 6"
 }
 if ($GpuPrefixBatch -lt 1) { throw "-GpuPrefixBatch must be positive" }
-if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 12) {
-    throw "-GpuRecursiveDepth must be between 1 and 12"
+if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 14) {
+    throw "-GpuRecursiveDepth must be between 1 and 14"
 }
 if ($GpuRecursiveBatch -lt 1) { throw "-GpuRecursiveBatch must be positive" }
 if ($StartDepth -lt 0) { throw "-StartDepth must be nonnegative" }
@@ -125,9 +128,14 @@ function Add-CommonArgs {
     if ($StartDepth -gt 0) {
         $VerifyArgs += @("--start-depth", $StartDepth, "--assume-no-solution-through", $AssumeNoSolutionThrough)
     }
+    if ($CheckpointSurvivors -gt 0) {
+        $VerifyArgs += @("--checkpoint-survivors", $CheckpointSurvivors)
+    }
     if ($NoVertexPdb) { $VerifyArgs += "--no-vertex-pdb" }
     if ($NoCenterPdb) { $VerifyArgs += "--no-center-pdb" }
     if ($NoCenterPairPdb) { $VerifyArgs += "--no-center-pair-pdb" }
+    if ($GpuLegacyHeuristic) { $VerifyArgs += "--gpu-legacy-heuristic" }
+    if ($NoGpuChildPruning) { $VerifyArgs += "--no-gpu-child-pruning" }
     return $VerifyArgs
 }
 
@@ -183,6 +191,8 @@ function Read-ProofSummary {
     $GpuIdaBatches = 0L
     $GpuIdaQueueWaitMs = 0L
     $GpuIdaFallbackDepths = 0L
+    $GpuChildEvaluated = 0L
+    $GpuChildPruned = 0L
     foreach ($Case in $Cases) {
         $TimeMs = Get-JsonProperty $Case "time_ms"
         $Nodes = Get-JsonProperty $Case "nodes"
@@ -195,6 +205,8 @@ function Read-ProofSummary {
         $IdaBatches = Get-JsonProperty $Case "gpu_ida_batches"
         $IdaQueueWaitMs = Get-JsonProperty $Case "gpu_ida_queue_wait_ms"
         $FallbackDepths = Get-JsonProperty $Case "gpu_ida_fallback_depths"
+        $ChildEvaluated = Get-JsonProperty $Case "gpu_child_evaluated"
+        $ChildPruned = Get-JsonProperty $Case "gpu_child_pruned"
 
         if ($null -ne $TimeMs) { $TotalTimeMs += [int64]$TimeMs }
         if ($null -ne $Nodes) { $TotalNodes += [int64]$Nodes }
@@ -207,6 +219,8 @@ function Read-ProofSummary {
         if ($null -ne $IdaBatches) { $GpuIdaBatches += [int64]$IdaBatches }
         if ($null -ne $IdaQueueWaitMs) { $GpuIdaQueueWaitMs += [int64]$IdaQueueWaitMs }
         if ($null -ne $FallbackDepths) { $GpuIdaFallbackDepths += [int64]$FallbackDepths }
+        if ($null -ne $ChildEvaluated) { $GpuChildEvaluated += [int64]$ChildEvaluated }
+        if ($null -ne $ChildPruned) { $GpuChildPruned += [int64]$ChildPruned }
     }
 
     return [pscustomobject]@{
@@ -228,6 +242,12 @@ function Read-ProofSummary {
         gpu_ida_batches = $GpuIdaBatches
         gpu_ida_queue_wait_ms = $GpuIdaQueueWaitMs
         gpu_ida_fallback_depths = $GpuIdaFallbackDepths
+        gpu_heuristic_stack = Get-JsonProperty $Summary "gpu_heuristic_stack" (Get-JsonProperty $Header "gpu_heuristic_stack" "")
+        gpu_full_projection_enabled = [bool](Get-JsonProperty $Summary "gpu_full_projection_enabled" (Get-JsonProperty $Header "gpu_full_projection_enabled" $false))
+        gpu_child_pruning_enabled = [bool](Get-JsonProperty $Summary "gpu_child_pruning_enabled" (Get-JsonProperty $Header "gpu_child_pruning_enabled" $false))
+        gpu_child_evaluated = $GpuChildEvaluated
+        gpu_child_pruned = $GpuChildPruned
+        gpu_child_prune_percent = if ($GpuChildEvaluated -gt 0) { [Math]::Round(100.0 * [double]$GpuChildPruned / [double]$GpuChildEvaluated, 4) } else { 0.0 }
     }
 }
 
@@ -245,6 +265,7 @@ $Header = [pscustomobject]@{
         gpu_prefix_batch = $GpuPrefixBatch
         gpu_recursive_depth = $GpuRecursiveDepth
         gpu_recursive_batch = $GpuRecursiveBatch
+        checkpoint_survivors = $CheckpointSurvivors
         start_depth = $StartDepth
         assume_no_solution_through = $AssumeNoSolutionThrough
         no_move_ordering = [bool]$NoMoveOrdering
@@ -252,6 +273,8 @@ $Header = [pscustomobject]@{
         no_vertex_pdb = [bool]$NoVertexPdb
         no_center_pdb = [bool]$NoCenterPdb
         no_center_pair_pdb = [bool]$NoCenterPairPdb
+        gpu_legacy_heuristic = [bool]$GpuLegacyHeuristic
+        no_gpu_child_pruning = [bool]$NoGpuChildPruning
         started = Get-Date -Format o
     }
 }
@@ -311,6 +334,12 @@ foreach ($ProfileName in $Profiles) {
                 gpu_ida_batches = $Summary.gpu_ida_batches
                 gpu_ida_queue_wait_ms = $Summary.gpu_ida_queue_wait_ms
                 gpu_ida_fallback_depths = $Summary.gpu_ida_fallback_depths
+                gpu_heuristic_stack = $Summary.gpu_heuristic_stack
+                gpu_full_projection_enabled = $Summary.gpu_full_projection_enabled
+                gpu_child_pruning_enabled = $Summary.gpu_child_pruning_enabled
+                gpu_child_evaluated = $Summary.gpu_child_evaluated
+                gpu_child_pruned = $Summary.gpu_child_pruned
+                gpu_child_prune_percent = $Summary.gpu_child_prune_percent
                 command = "$VerifyCases $($VerifyArgs -join ' ')"
             }
         }
@@ -341,6 +370,6 @@ ConvertTo-JsonLine $Footer | Out-File -FilePath $Out -Encoding utf8 -Append
 Write-Host ""
 Write-Host "Verifier benchmark results:"
 $Results |
-    Select-Object profile, iteration, wall_ms, case_time_ms, nodes, nodes_per_wall_second, gpu_ida_nodes, gpu_ida_node_percent, gpu_ida_ms, gpu_ida_queue_wait_ms, failed |
+    Select-Object profile, iteration, wall_ms, case_time_ms, nodes, nodes_per_wall_second, gpu_ida_nodes, gpu_ida_node_percent, gpu_child_prune_percent, gpu_heuristic_stack, gpu_ida_ms, gpu_ida_queue_wait_ms, failed |
     Format-Table -AutoSize
 Write-Host "benchmark_out=$Out"

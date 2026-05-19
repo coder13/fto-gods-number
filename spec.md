@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated: 2026-05-12.
+Last updated: 2026-05-17.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -23,11 +23,11 @@ portable proof and handoff artifacts
 The solver foundation is working. The strongest durable result so far is:
 
 ```text
-lower_bound_gpu_beam_3050_20260505_183244_top01_lower18
-proved no solution through depth 17
-therefore verified lower bound >= 18
-proof report: data/benchmarks/comm_prune_lower18_rd10_gpu-recursive_iter01.proof.jsonl
-case file: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower18.txt
+lower_bound_gpu_beam_3050_20260505_183244_top01_lower19
+proved no solution through depth 18
+therefore verified lower bound >= 19
+proof report: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.jsonl
+case file: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.txt
 ```
 
 The active search direction is bridge-aware GPU candidate generation followed
@@ -54,7 +54,31 @@ rejected by GPU edge/bridge scores. GPU-recursive verification also keeps
 prefix survivors as compact references instead of rebuilding heap-backed prefix
 move vectors at every depth. The verifier also canonicalizes adjacent commuting
 opposite-face turns (`R/BL`, `L/BR`, `U/D`, `F/B`) by keeping one face-ordering,
-and the 3050 GPU-recursive default depth is now 10 after benchmark tuning.
+and the 3050 GPU-recursive default depth is now 12 after benchmark tuning.
+GPU-recursive batches now reuse CUDA work buffers, carry precomputed edge and
+center-bridge ranks through split generation into the suffix kernel, avoid
+rebuilding split child states for move ordering, and use an automatic
+checkpoint cadence that avoids forcing tiny GPU batches unless explicitly
+requested with `--checkpoint-survivors`. The CUDA suffix kernel can now be
+compiled/run up to depth 14, but the current 3050 default remains depth 12
+because depth 14 regressed lower18 benchmarks while remaining useful to test on
+target-depth-20/lower-21 shapes. The GPU suffix path now has an opt-in
+compatibility fallback (`--gpu-legacy-heuristic`) and otherwise evaluates the
+same enabled projection stack as the CPU for suffix pruning: edge, vertex,
+center orbit, center pair, and center bridge. It also prunes each child inside
+the CUDA suffix search when the enabled projection heuristic cannot fit in the
+remaining depth. Proof rows and benchmark output report the GPU heuristic stack
+and child-prune counters so wall time can be judged against real pruning work,
+not raw node count alone. Active-depth verification can also append a
+branch ledger JSONL (`--branch-ledger-out`, defaulting beside `--proof-out`) so
+completed survivor ranges are durable audit records instead of only a single
+moving checkpoint. The verifier auto-loads the conventional local PDBs
+(`data\edge_full_3050.pdb` and the 8 standard bridge tables) when present; use
+explicit PDB arguments or `--no-default-pdbs` to override that behavior.
+At startup it prints immediate lifecycle lines to stderr (`verifier_start`,
+`verifier_pdbs`, `verifier_gpu`, and `verifier_case_start`) so console runs
+show that the verifier actually started and whether it resumed checkpointed
+work, without contaminating JSONL proof output.
 For repeated deep probes of the same scramble, `fto_verify_cases` supports
 `--start-depth N --assume-no-solution-through N-1` so a depth-20 attempt can
 rely on an existing proof through depth 18 instead of rerunning it.
@@ -74,8 +98,8 @@ before and after verifier changes to compare `cpu`, `gpu-prefix`, and
 recorded in `docs/progress.md`; it proves the benchmark harness and GPU
 recursive path are working. The 2026-05-11 lower-bound benchmarks in
 `docs/progress.md` are the current serious 3050 baseline: use
-`-GpuPrefixDepth 5 -GpuRecursiveDepth 10 -GpuRecursiveBatch 262144` for depth
-16/17/18 verifier probes unless a fresh benchmark says otherwise.
+`-GpuPrefixDepth 5 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144` for deep
+verifier probes unless a fresh benchmark says otherwise.
 
 ## Essential Rules
 
@@ -108,6 +132,9 @@ recursive path are working. The 2026-05-11 lower-bound benchmarks in
 - [docs/fto-case-verification-strategy.md](docs/fto-case-verification-strategy.md):
   current individual-case verifier design, checkpoint/resume model, GPU split,
   bottlenecks, and improvement questions.
+- [docs/app-handoff-report.md](docs/app-handoff-report.md): single-file
+  technical report describing how the app works end to end, intended as context
+  for another AI agent or engineer to reason about improvements.
 
 ## Near-Term Priorities
 
@@ -117,8 +144,9 @@ recursive path are working. The 2026-05-11 lower-bound benchmarks in
    `proved_no_solution_through=17`, which would establish a verified lower
    bound of at least 18.
 3. If candidate search finds many threshold-passing states but proof time
-   dominates, continue verifier throughput work. The next candidate is a
-   projection MITM filter for deep probes.
+   dominates, benchmark full GPU projection pruning against
+   `--gpu-legacy-heuristic` and `--no-gpu-child-pruning`, then tune recursive
+   depth and batch size from wall time plus `gpu_child_prune_percent`.
 4. If candidate quality stalls, build stronger projections/PDBs instead of
    only increasing GPU throughput.
 

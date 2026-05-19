@@ -16,7 +16,16 @@
 namespace fto {
 
 constexpr int kCandidateGpuIdaMaxPrefixMoves = 32;
-constexpr int kCandidateGpuIdaMaxSuffixDepth = 12;
+constexpr int kCandidateGpuIdaMaxSuffixDepth = 14;
+constexpr int kCandidateGpuIdaMaxBridgePdbs = 16;
+constexpr int kCandidateGpuIdaCenterPairPdbs = 16;
+
+struct CandidateGpuProjectionConfig {
+    bool vertex_pdb = false;
+    bool center_pdb = false;
+    bool center_pair_pdb = false;
+    bool child_pruning = false;
+};
 
 struct CandidateGpuScores {
     std::vector<int> edge_h;
@@ -46,6 +55,13 @@ struct CandidateGpuRankMutationScores {
 
 struct CandidateGpuIdaInput {
     FtoState state;
+    uint64_t edge_rank = 0;
+    std::array<uint32_t, kCandidateGpuIdaMaxBridgePdbs> center_bridge_ranks{};
+    uint8_t center_bridge_rank_count = 0;
+    uint32_t vertex_raw_rank = 0;
+    std::array<uint32_t, 2> center_ranks{};
+    std::array<uint32_t, kCandidateGpuIdaCenterPairPdbs> center_pair_ranks{};
+    bool has_rank_data = false;
     std::array<uint8_t, kCandidateGpuIdaMaxPrefixMoves> prefix_moves{};
     uint8_t prefix_length = 0;
     Move last_move = Move::R;
@@ -58,6 +74,8 @@ struct CandidateGpuIdaResult {
     bool complete = true;
     uint64_t nodes = 0;
     uint64_t elapsed_ms = 0;
+    uint64_t child_evaluated = 0;
+    uint64_t child_pruned = 0;
     int found_input = -1;
     std::vector<Move> solution;
 };
@@ -66,7 +84,8 @@ class CandidateGpuScorer {
 public:
     CandidateGpuScorer(
         const EdgePdb* edge_pdb,
-        const std::vector<const CenterBridgePdb*>& center_bridge_pdbs);
+        const std::vector<const CenterBridgePdb*>& center_bridge_pdbs,
+        CandidateGpuProjectionConfig projection_config = {});
     ~CandidateGpuScorer();
 
     CandidateGpuScorer(const CandidateGpuScorer&) = delete;

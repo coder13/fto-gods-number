@@ -72,7 +72,7 @@ This is the current restart shape for the `lower_bound_gpu_beam_3050_20260505_18
 campaign after stopping previous runs:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\run_lower_bound_campaign_3050.ps1 -RunName lower_bound_gpu_beam_3050_20260505_183244 -ResumeExisting -StartChunk 58 -Chunks 288 -ActiveWalks 8192 -StepsPerChunk 100 -NeighborsPerStep 16 -GpuTargetBatch 1048576 -GpuPrefilterFactor 8 -GpuScoreBatch 1 -BeamUniqueMoves true -BeamExpandDepth 2 -KeepPerChunk 500 -ScrambleLength 80 -Seed 20260512 -ProgressEvery 100000 -SkipChunkVerify -ProbeEveryChunks 6 -ProbeTop 3 -ProbeStartDepth 16 -ProbeEndDepth 17 -ProbeGpuPrefixDepth 5 -ProbeGpuPrefixBatch 262144 -ProbeGpuRecursiveIda true -ProbeGpuRecursiveDepth 10 -ProbeGpuRecursiveBatch 262144 -ProbeMinBridgeH 9 -ProbeMinCenterH 7 -ProbeMinCenterPairH 6 -ProbeSkipExistingProofs true -NtfyTopic cailyn-sinclair-notifications -NtfyThreshold 16,17,18
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\run_lower_bound_campaign_3050.ps1 -RunName lower_bound_gpu_beam_3050_20260505_183244 -ResumeExisting -StartChunk 58 -Chunks 288 -ActiveWalks 8192 -StepsPerChunk 100 -NeighborsPerStep 16 -GpuTargetBatch 1048576 -GpuPrefilterFactor 8 -GpuScoreBatch 1 -BeamUniqueMoves true -BeamExpandDepth 2 -KeepPerChunk 500 -ScrambleLength 80 -Seed 20260512 -ProgressEvery 100000 -SkipChunkVerify -ProbeEveryChunks 6 -ProbeTop 3 -ProbeStartDepth 16 -ProbeEndDepth 17 -ProbeGpuPrefixDepth 5 -ProbeGpuPrefixBatch 262144 -ProbeGpuRecursiveIda true -ProbeGpuRecursiveDepth 12 -ProbeGpuRecursiveBatch 262144 -ProbeMinBridgeH 9 -ProbeMinCenterH 7 -ProbeMinCenterPairH 6 -ProbeSkipExistingProofs true -NtfyTopic cailyn-sinclair-notifications -NtfyThreshold 16,17,18
 ```
 
 Meaning:
@@ -112,13 +112,26 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1
 Real verifier regression benchmark for the current probe shape:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\parallel_3050_bridge8_20260505_top01_lower16.txt -Profile cpu,gpu-prefix,gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 10 -GpuRecursiveBatch 262144
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\parallel_3050_bridge8_20260505_top01_lower16.txt -Profile cpu,gpu-prefix,gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144
 ```
 
 For expensive cases, compare `gpu-recursive` only:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\parallel_3050_bridge8_20260505_top01_lower17.txt -Profile gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 10 -GpuRecursiveBatch 262144
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\parallel_3050_bridge8_20260505_top01_lower17.txt -Profile gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144
+```
+
+For target-depth-20/lower-21 experiments, depth 14 is available but should be
+benchmarked deliberately:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\benchmark_verify.ps1 -CasePath tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower18.txt -Profile gpu-recursive -Iterations 1 -GpuPrefixDepth 5 -GpuPrefixBatch 262144 -GpuRecursiveDepth 14 -GpuRecursiveBatch 262144
+```
+
+Direct lower-21 verifier resume using standard default PDB locations:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command ".\build\fto_verify_cases.exe --cases tests\cases\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.txt --jsonl --proof-out data\proofs\lower_bound_gpu_beam_3050_20260505_183244_top01_lower21.jsonl --start-depth 20 --assume-no-solution-through 19 --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144"
 ```
 
 The most useful comparisons are:
@@ -131,6 +144,9 @@ The most useful comparisons are:
 - `gpu_ida_queue_wait_ms`: time CPU still had to wait for an in-flight GPU batch;
   lower is better after queue overlap.
 - `failed`: must stay zero.
+- `*.branches.jsonl`: branch ledger rows for completed active-depth survivor
+  ranges. These are audit/progress records; the compact checkpoint sidecar is
+  still what current resume uses.
 
 ## Ntfy Proof Watcher
 

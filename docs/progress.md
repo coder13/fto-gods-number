@@ -1,17 +1,17 @@
 # Progress Ledger
 
-Last updated: 2026-05-11.
+Last updated: 2026-05-16.
 
 ## Strongest Verified Result
 
 ```text
-lower_bound_gpu_beam_3050_20260505_183244_top01_lower18
-proved no solution through depth 17
-verified lower bound >= 18
-nodes searched: 10,195,509,411
-time: about 9.8 minutes wall on RTX 3050
-proof: data/benchmarks/comm_prune_lower18_rd10_gpu-recursive_iter01.proof.jsonl
-case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower18.txt
+lower_bound_gpu_beam_3050_20260505_183244_top01_lower19
+proved no solution through depth 18
+verified lower bound >= 19
+nodes searched: 253,256,652,759
+time: about 58h 41m wall on RTX 3050
+proof: data/proofs/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.jsonl
+case: tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower19.txt
 ```
 
 ## Completed Foundations
@@ -96,9 +96,38 @@ All 8 center-bridge projection tables have been generated on the RTX 3050 under
 - IDA*/verifier search now canonicalizes adjacent commuting opposite-face
   moves (`R/BL`, `L/BR`, `U/D`, `F/B`) by preserving one face-ordering. This is
   enabled by default and can be disabled with `--no-commutation-pruning`.
-- The 3050 verifier probe default is now GPU recursive depth 10, which pushes
-  nearly all suffix work into CUDA on the current top-candidate lower-bound
-  cases.
+- The 3050 verifier probe default is now GPU recursive depth 12, which pushes
+  essentially all suffix work into CUDA and avoids expensive CPU split
+  generation on the current top-candidate lower-bound cases.
+- GPU-recursive verifier batches now reuse CUDA input/result buffers instead of
+  allocating device memory for every batch.
+- GPU-recursive suffix inputs now carry precomputed edge and center-bridge
+  ranks from the prefix/split generator, avoiding repeated rank work before
+  every CUDA batch.
+- GPU-recursive split generation now carries ranked child states through move
+  ordering, avoiding duplicate child construction and reducing the remaining
+  CPU-side overhead when a proof depth still needs split leaves.
+- Active-depth verifier checkpoint cadence now auto-scales from GPU batch size
+  and split depth, so resumability no longer forces tiny CUDA batches by
+  default. Use `--checkpoint-survivors N` to trade throughput for finer restart
+  granularity.
+- Active-depth verifier work now appends a branch ledger JSONL beside proof
+  reports. Each row records a completed survivor-prefix range with active
+  depth, prefix depth, cumulative nodes, chunk nodes, and GPU totals.
+- CUDA recursive suffix depth now supports up to 14. The default remains 12 on
+  the 3050 because depth 14 was slower on lower18, but depth 14 is available
+  for lower-21/target-depth-20 experiments where it cuts CPU split plies.
+- GPU-recursive suffix search now supports full projection heuristic parity
+  with the CPU verifier: edge, vertex, center orbit, center pair, and center
+  bridge projections can all be evaluated in the CUDA suffix kernel. The old
+  edge-plus-bridge GPU behavior remains available with
+  `--gpu-legacy-heuristic`.
+- The CUDA suffix kernel now performs on-the-fly child compatibility pruning:
+  before pushing a child onto the GPU DFS stack, it recomputes the enabled
+  projection heuristic and skips the child if it cannot fit in the remaining
+  depth. Proof rows, metrics, benchmark output, and the web monitor expose
+  `gpu_child_evaluated`, `gpu_child_pruned`, `gpu_child_prune_percent`, and
+  `gpu_heuristic_stack`.
 - Deep verifier runs can now resume from a previously proven lower-depth
   artifact with `--start-depth N --assume-no-solution-through N-1`, avoiding
   repeated depth-18 work when probing the same scramble for lower bound 20/21.
@@ -188,8 +217,91 @@ recursive-depth tuning with commutation pruning:
 
 Interpretation: node counts are not directly comparable between recursive
 depth 8 and 10 because deeper GPU suffix search counts more internal GPU nodes.
-Wall time and CPU/GPU split are the useful signals here. Depth 10 is much
-better for the current 3050 proof probes.
+Wall time and CPU/GPU split are the useful signals here. Depth 10 was much
+better than depth 8 for these proof probes.
+
+2026-05-14 verifier optimization benchmarks on RTX 3050:
+
+```text
+lower17 baseline before this optimization pass, gpu recursive depth 10:
+  artifact: data/benchmarks/verifier_baseline_lower17_20260514.jsonl
+  wall_ms: 133,218
+  case_time_ms: 120,414
+  nodes: 591,879,028
+  gpu_ida_node_percent: 99.4921
+  gpu_ida_batches: 463
+
+lower17 after workspace reuse, automatic checkpoint cadence, known prefix h,
+precomputed edge/bridge ranks, and split-generator cleanup, gpu recursive
+depth 12:
+  artifact: data/benchmarks/verifier_split_cleanup_rd12_lower17_20260514.jsonl
+  wall_ms: 24,365
+  case_time_ms: 11,869
+  nodes: 624,871,743
+  gpu_ida_node_percent: 100.0
+  gpu_ida_batches: 5
+
+lower17 split-heavy comparison, same optimized binary but gpu recursive depth
+10:
+  artifact: data/benchmarks/verifier_split_cleanup_rd10_lower17_20260514.jsonl
+  wall_ms: 45,749
+  case_time_ms: 33,380
+  nodes: 622,795,151
+  gpu_ida_node_percent: 99.9304
+  gpu_ida_batches: 27
+
+lower18 after the same changes, gpu recursive depth 12:
+  artifact: data/benchmarks/verifier_split_cleanup_rd12_lower18_20260514.jsonl
+  wall_ms: 132,390
+  case_time_ms: 119,921
+  nodes: 10,221,032,851
+  gpu_ida_node_percent: 100.0
+  gpu_ida_batches: 7
+
+lower18 comparison point, old gpu recursive depth 10:
+  artifact: data/benchmarks/comm_prune_lower18_rd10_gpu-recursive_iter01.proof.jsonl
+  wall_ms: 585,892
+  case_time_ms: 572,315
+  nodes: 10,195,509,411
+  gpu_ida_node_percent: 99.9356
+```
+
+Interpretation: the lower17 target moved from about 133s wall to about 24s wall
+on the same 3050, and the lower18 target moved from about 586s wall to about
+132s wall. The split-heavy depth-10 lower17 run also improved from about 60s to
+about 46s after rank-carrying split generation. Depth 12 is the current best
+default for these cases.
+
+2026-05-15 depth-14 and branch-ledger checks on RTX 3050:
+
+```text
+lower17 with depth-14-capable binary, gpu recursive depth 12:
+  artifact: data/benchmarks/verifier_depth14_rd12_lower17_20260515.jsonl
+  wall_ms: 24,741
+  case_time_ms: 12,115
+  gpu_ida_node_percent: 100.0
+
+lower17 with gpu recursive depth 14:
+  artifact: data/benchmarks/verifier_depth14_rd14_lower17_20260515.jsonl
+  wall_ms: 24,499
+  case_time_ms: 12,026
+  gpu_ida_node_percent: 100.0
+
+lower18 with gpu recursive depth 14:
+  artifact: data/benchmarks/verifier_depth14_rd14_lower18_20260515.jsonl
+  wall_ms: 146,831
+  case_time_ms: 134,252
+  gpu_ida_node_percent: 100.0
+
+branch-ledger smoke, lower17 with checkpoint survivors 8192:
+  artifact: data/benchmarks/verifier_branch_ledger_lower17_20260515.jsonl
+  ledger: data/benchmarks/verifier_branch_ledger_lower17_20260515_gpu-recursive_iter01.proof.jsonl.branches.jsonl
+```
+
+Interpretation: depth 14 is safe and available, but not a new global default.
+The branch ledger emitted completed survivor chunks correctly; the smaller
+checkpoint interval slowed the lower17 run, as expected, because it forced many
+small GPU batches.
 
 ## Documentation And Strategy
 
@@ -197,6 +309,9 @@ better for the current 3050 proof probes.
   `docs/orbit-based-strategy.md`, including distance-vector scoring, conflict
   metrics, stabilizer macro mining, fibers, phase solvers, projection MITM
   filters, and orbit-aware symmetry rules.
+- End-to-end app architecture and improvement handoff captured in
+  `docs/app-handoff-report.md` for use as a compact prompt/context file for
+  deeper optimization reasoning.
 
 ## In Progress
 

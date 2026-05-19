@@ -47,10 +47,12 @@ DEFAULT_CANDIDATE_RUN_SCAN_LIMIT = 80
 DEFAULT_CHUNK_LIMIT = 8
 MAX_TAIL_BYTES = 512 * 1024
 CLIENT_DISCONNECT_ERRORS = (BrokenPipeError, ConnectionAbortedError, ConnectionResetError)
+PROOF_SUMMARY_CACHE_SECONDS = 10.0
 EVEN_EDGE_COUNT = 239_500_800
 CENTER_BRIDGE_COUNT = 369_600 * 220
 CHUNK_LOG_RE = re.compile(r"^(?P<run>.+)_chunk_(?P<chunk>\d{4})\.log$")
 CHUNK_PROGRESS_LOG_RE = re.compile(r"^.+_chunk_\d{4}\.progress\.log$")
+PROOF_SUMMARY_CACHE: dict[str, Any] = {}
 
 
 def utc_iso(timestamp: float | None) -> str | None:
@@ -404,6 +406,8 @@ def parse_jsonl_report(path: Path, root: Path, kind: str) -> dict[str, Any]:
     total_gpu_ida_nodes = 0
     total_gpu_ida_batches = 0
     total_gpu_ida_queue_wait_ms = 0
+    total_gpu_child_evaluated = 0
+    total_gpu_child_pruned = 0
     found_count = 0
     errors: list[str] = []
     try:
@@ -436,6 +440,8 @@ def parse_jsonl_report(path: Path, root: Path, kind: str) -> dict[str, Any]:
                         gpu_ida_nodes = obj.get("gpu_ida_nodes")
                         gpu_ida_batches = obj.get("gpu_ida_batches")
                         gpu_ida_queue_wait_ms = obj.get("gpu_ida_queue_wait_ms")
+                        gpu_child_evaluated = obj.get("gpu_child_evaluated")
+                        gpu_child_pruned = obj.get("gpu_child_pruned")
                         if isinstance(nodes, int):
                             total_nodes += nodes
                         if isinstance(time_ms, int):
@@ -450,6 +456,10 @@ def parse_jsonl_report(path: Path, root: Path, kind: str) -> dict[str, Any]:
                             total_gpu_ida_batches += gpu_ida_batches
                         if isinstance(gpu_ida_queue_wait_ms, int):
                             total_gpu_ida_queue_wait_ms += gpu_ida_queue_wait_ms
+                        if isinstance(gpu_child_evaluated, int):
+                            total_gpu_child_evaluated += gpu_child_evaluated
+                        if isinstance(gpu_child_pruned, int):
+                            total_gpu_child_pruned += gpu_child_pruned
                         if obj.get("found") is True:
                             found_count += 1
                     if kind == "proof" and isinstance(obj, dict):
@@ -487,6 +497,27 @@ def parse_jsonl_report(path: Path, root: Path, kind: str) -> dict[str, Any]:
         ),
         "gpu_ida_batches": total_gpu_ida_batches,
         "gpu_ida_queue_wait_ms": total_gpu_ida_queue_wait_ms,
+        "gpu_child_evaluated": total_gpu_child_evaluated,
+        "gpu_child_pruned": total_gpu_child_pruned,
+        "gpu_child_prune_percent": (
+            (100.0 * total_gpu_child_pruned / total_gpu_child_evaluated)
+            if total_gpu_child_evaluated > 0
+            else None
+        ),
+        "gpu_heuristic_stack": (
+            summary.get("gpu_heuristic_stack")
+            or header.get("gpu_heuristic_stack")
+        ),
+        "gpu_full_projection_enabled": (
+            summary.get("gpu_full_projection_enabled")
+            if "gpu_full_projection_enabled" in summary
+            else header.get("gpu_full_projection_enabled")
+        ),
+        "gpu_child_pruning_enabled": (
+            summary.get("gpu_child_pruning_enabled")
+            if "gpu_child_pruning_enabled" in summary
+            else header.get("gpu_child_pruning_enabled")
+        ),
         "gpu_ida_node_percent": (
             (100.0 * total_gpu_ida_nodes / total_nodes)
             if total_nodes > 0
@@ -785,6 +816,25 @@ def discover_proof_summary(root: Path) -> dict[str, Any]:
         "next_threshold": next_threshold,
         "next_certified_lower_bound": next_threshold + 1 if isinstance(next_threshold, int) else None,
     }
+
+
+def cached_proof_summary(root: Path) -> dict[str, Any]:
+    cache_key = str(root.resolve())
+    now = time.time()
+    cached = PROOF_SUMMARY_CACHE.get(cache_key)
+    if (
+        isinstance(cached, dict)
+        and now - float(cached.get("created_at", 0.0)) <= PROOF_SUMMARY_CACHE_SECONDS
+    ):
+        summary = cached.get("summary")
+        if isinstance(summary, dict):
+            return summary
+    summary = discover_proof_summary(root)
+    PROOF_SUMMARY_CACHE[cache_key] = {
+        "created_at": now,
+        "summary": summary,
+    }
+    return summary
 
 
 def discover_reports(root: Path, limit: int | None = DEFAULT_REPORT_LIMIT) -> dict[str, Any]:
@@ -1820,7 +1870,7 @@ def api_overview(root: Path) -> dict[str, Any]:
         "processes": processes,
         "candidate_progress_total": candidate_progress_total,
         "campaign": campaign,
-        "proof_summary": discover_proof_summary(root),
+        "proof_summary": cached_proof_summary(root),
     }
 
 
@@ -1891,7 +1941,7 @@ class MonitorHandler(BaseHTTPRequestHandler):
                 offset = query_int(query, "offset", 0, minimum=0, maximum=1_000_000)
                 self.send_json({**discover_proof_reports(self.root, limit, offset), "generated_at": utc_iso(time.time())})
             elif parsed.path == "/api/proof-summary":
-                self.send_json({"proof_summary": discover_proof_summary(self.root), "generated_at": utc_iso(time.time())})
+                self.send_json({"proof_summary": cached_proof_summary(self.root), "generated_at": utc_iso(time.time())})
             elif parsed.path == "/api/candidate-runs":
                 limit = query_int(query, "limit", DEFAULT_CANDIDATE_RUN_SCAN_LIMIT, minimum=1, maximum=1000)
                 self.send_json({"candidate_runs": discover_candidate_runs(self.root, limit), "generated_at": utc_iso(time.time())})

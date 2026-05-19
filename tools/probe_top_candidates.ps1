@@ -8,7 +8,7 @@ param(
     [int]$GpuPrefixDepth = 5,
     [int]$GpuPrefixBatch = 262144,
     [object]$GpuRecursiveIda = $true,
-    [int]$GpuRecursiveDepth = 10,
+    [int]$GpuRecursiveDepth = 12,
     [int]$GpuRecursiveBatch = 262144,
     [string]$EdgePdb = "data\edge_full_3050.pdb",
     [string[]]$CenterBridgePdb = @(
@@ -97,8 +97,8 @@ if ($GpuPrefixDepth -lt 0 -or $GpuPrefixDepth -gt 6) {
     throw "-GpuPrefixDepth must be between 0 and 6"
 }
 if ($GpuPrefixBatch -lt 1) { throw "-GpuPrefixBatch must be positive" }
-if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 12) {
-    throw "-GpuRecursiveDepth must be between 1 and 12"
+if ($GpuRecursiveDepth -lt 1 -or $GpuRecursiveDepth -gt 14) {
+    throw "-GpuRecursiveDepth must be between 1 and 14"
 }
 if ($GpuRecursiveBatch -lt 1) { throw "-GpuRecursiveBatch must be positive" }
 foreach ($Threshold in $NtfyThresholds) {

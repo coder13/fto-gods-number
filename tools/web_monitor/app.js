@@ -16,6 +16,8 @@ const appState = {
   overview: null,
   logs: null,
   proofSummary: null,
+  proofSummaryError: null,
+  overviewError: null,
   manifest: null,
   chunkRun: "",
   chunkOffset: 0,
@@ -589,9 +591,14 @@ const renderProgressStory = (overview, candidateProgress = null, totalProgress =
 
 const renderOverview = (overview, candidateProgress = null, totalProgress = null) => {
   const state = document.querySelector("#runState");
-  state.textContent = overview.active ? "Active" : "Idle";
+  const hasOverviewError = Boolean(appState.overviewError);
+  state.textContent = hasOverviewError && !overview.generated_at
+    ? "Error"
+    : overview.active ? "Active" : "Idle";
   state.className = `run-state ${overview.active ? "active" : "idle"}`;
-  setText("#runReason", overview.active_reason || "");
+  setText("#runReason", hasOverviewError
+    ? `Last refresh failed: ${appState.overviewError}`
+    : overview.active_reason || "");
   setText("#topbarUpdate", `Latest ${fmtTime(overview.latest_update)} - refreshed ${fmtTime(overview.generated_at)}`);
 
   const campaign = overview.campaign || {};
@@ -638,7 +645,9 @@ const renderOverview = (overview, candidateProgress = null, totalProgress = null
   );
   setText(
     "#proofBestDetail",
-    activeProofCheckpoint?.active_depth != null
+    appState.proofSummaryError && !proof
+      ? `Proof summary failed: ${appState.proofSummaryError}`
+      : activeProofCheckpoint?.active_depth != null
       ? `proved through ${fmtNumber(activeProofCheckpoint.completed_no_solution_through)}, ${fmtNumber(activeProofCheckpoint.remaining_survivors)} branches left`
       : proof?.proved_no_solution_through == null
       ? "No proof milestone found"
@@ -892,6 +901,11 @@ const renderReports = (data) => {
           ["GPU IDA rate", positiveValue(report.gpu_ida_nodes_per_second) ? fmtPlainRate(report.gpu_ida_nodes_per_second, "nodes/s") : undefined],
           ["GPU IDA batches", positiveValue(report.gpu_ida_batches) ? report.gpu_ida_batches : undefined],
           ["GPU queue wait", positiveValue(report.gpu_ida_queue_wait_ms) ? fmtDuration(report.gpu_ida_queue_wait_ms / 1000) : undefined],
+          ["GPU heuristic stack", report.gpu_heuristic_stack],
+          ["GPU full projections", report.gpu_full_projection_enabled],
+          ["GPU child pruning", report.gpu_child_pruning_enabled],
+          ["GPU child pruned", positiveValue(report.gpu_child_pruned) ? report.gpu_child_pruned : undefined],
+          ["GPU child prune %", positiveValue(report.gpu_child_prune_percent) ? fmtPercent(report.gpu_child_prune_percent) : undefined],
           ["GPU prefix", summary.gpu_prefix_enabled ?? header.gpu_prefix_enabled],
           ["GPU prefix depth", summary.gpu_prefix_depth ?? header.gpu_prefix_depth],
           ["GPU IDA", summary.gpu_recursive_ida ?? header.gpu_recursive_ida],
@@ -927,6 +941,8 @@ const proofColumns = [
   { label: "GPU IDA rate", value: (report) => positiveValue(report.gpu_ida_nodes_per_second) ? fmtPlainRate(report.gpu_ida_nodes_per_second, "nodes/s") : undefined },
   { label: "GPU IDA batches", value: (report) => positiveValue(report.gpu_ida_batches) ? report.gpu_ida_batches : undefined },
   { label: "GPU queue wait", value: (report) => positiveValue(report.gpu_ida_queue_wait_ms) ? fmtDuration(report.gpu_ida_queue_wait_ms / 1000) : undefined },
+  { label: "GPU stack", value: (report) => report.gpu_heuristic_stack },
+  { label: "GPU child prune %", value: (report) => positiveValue(report.gpu_child_prune_percent) ? fmtPercent(report.gpu_child_prune_percent) : undefined },
   { label: "Updated", value: (report) => fmtTime(report.mtime) },
 ];
 
@@ -1003,6 +1019,7 @@ const renderChunks = (data) => {
     { label: "Verifier rate", value: (chunk) => positiveValue(chunk.proof?.nodes_per_second) ? fmtPlainRate(chunk.proof.nodes_per_second, "nodes/s") : undefined },
     { label: "GPU node %", value: (chunk) => positiveValue(chunk.proof?.gpu_ida_node_percent) ? fmtPercent(chunk.proof.gpu_ida_node_percent) : undefined },
     { label: "GPU IDA rate", value: (chunk) => positiveValue(chunk.proof?.gpu_ida_nodes_per_second) ? fmtPlainRate(chunk.proof.gpu_ida_nodes_per_second, "nodes/s") : undefined },
+    { label: "GPU child prune %", value: (chunk) => positiveValue(chunk.proof?.gpu_child_prune_percent) ? fmtPercent(chunk.proof.gpu_child_prune_percent) : undefined },
     { label: "Updated", value: (chunk) => fmtTime(chunk.latest_update) },
   ], chunks, "No chunk logs found for this selection.");
 };
@@ -1065,9 +1082,13 @@ const loadProofSummary = async (generation) => {
     const data = await get("/api/proof-summary");
     if (generation !== refreshGeneration) return;
     appState.proofSummary = data.proof_summary || null;
+    appState.proofSummaryError = null;
     renderTopFromState();
   } catch (error) {
-    if (generation === refreshGeneration) setText("#proofBestDetail", `Proof summary failed: ${error.message}`);
+    if (generation === refreshGeneration) {
+      appState.proofSummaryError = error.message;
+      renderTopFromState();
+    }
   }
 };
 
@@ -1180,12 +1201,17 @@ const refresh = async () => {
     .then((overview) => {
       if (generation !== refreshGeneration) return;
       appState.overview = overview;
+      appState.overviewError = null;
       renderTopFromState();
     })
     .catch((error) => {
       if (generation === refreshGeneration) {
-        setText("#runReason", error.message);
-        document.querySelector("#runState").textContent = "Error";
+        appState.overviewError = error.message;
+        renderTopFromState();
+        if (!appState.overview) {
+          setText("#runReason", error.message);
+          document.querySelector("#runState").textContent = "Error";
+        }
       }
     });
 
