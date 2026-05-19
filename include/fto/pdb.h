@@ -1,6 +1,8 @@
 #pragma once
 
 #include <cstdint>
+#include <functional>
+#include <array>
 #include <string>
 #include <vector>
 
@@ -27,10 +29,46 @@ struct CudaDeviceInfo {
     int memory_bus_width_bits = 0;
 };
 
+struct EdgePdbLayerStats {
+    int depth = 0;
+    uint64_t expanded_frontier = 0;
+    uint64_t new_states = 0;
+    uint64_t visited = 0;
+    uint64_t elapsed_ms = 0;
+};
+
 struct EdgePdbStats {
     uint64_t visited = 0;
     int max_depth_completed = 0;
     bool used_gpu = false;
+    std::vector<EdgePdbLayerStats> layers;
+};
+
+using EdgePdbProgressCallback = std::function<void(const EdgePdbLayerStats&)>;
+
+struct EdgePdbGenerationOptions {
+    int max_depth = -1;
+    int stop_after_depth = -1;
+    int checkpoint_from_depth = 0;
+    std::string checkpoint_dir;
+    bool checkpoint_every_layer = false;
+    bool resume = false;
+};
+
+struct EdgePdbCheckpoint {
+    std::string checkpoint_dir;
+    std::string table_path;
+    std::string frontier_path;
+    std::string metadata_path;
+    PdbFormat format = PdbFormat::Byte;
+    int completed_depth = 0;
+    int target_max_depth = -1;
+    uint64_t visited = 0;
+    uint64_t table_checksum64 = 0;
+    uint64_t frontier_checksum64 = 0;
+    bool used_gpu = false;
+    std::vector<uint32_t> frontier;
+    std::vector<EdgePdbLayerStats> layers;
 };
 
 struct EdgePdbValidation {
@@ -38,6 +76,13 @@ struct EdgePdbValidation {
     uint64_t checked_edges = 0;
     bool ok = true;
     std::string message;
+};
+
+struct EdgePdbSummary {
+    uint64_t set_entries = 0;
+    uint64_t unset_entries = 0;
+    uint8_t max_distance = 0;
+    std::array<uint64_t, 256> distance_counts{};
 };
 
 struct EdgePdbMetadata {
@@ -48,6 +93,7 @@ struct EdgePdbMetadata {
     size_t bytes = 0;
     int max_depth_completed = 0;
     bool used_gpu = false;
+    std::vector<EdgePdbLayerStats> layers;
     bool cuda_device_recorded = false;
     CudaDeviceInfo cuda_device;
     uint64_t checksum64 = 0;
@@ -74,13 +120,38 @@ private:
     std::vector<uint8_t> table_;
 };
 
-EdgePdbStats edge_pdb_generate(EdgePdb& pdb, int max_depth = -1);
-EdgePdbStats edge_pdb_generate_cuda(EdgePdb& pdb, int max_depth = -1);
+EdgePdbStats edge_pdb_generate(
+    EdgePdb& pdb,
+    int max_depth = -1,
+    const EdgePdbProgressCallback& progress = {});
+EdgePdbStats edge_pdb_generate(
+    EdgePdb& pdb,
+    const EdgePdbGenerationOptions& options,
+    const EdgePdbProgressCallback& progress = {});
+EdgePdbStats edge_pdb_generate_cuda(
+    EdgePdb& pdb,
+    int max_depth = -1,
+    const EdgePdbProgressCallback& progress = {});
+EdgePdbStats edge_pdb_generate_cuda(
+    EdgePdb& pdb,
+    const EdgePdbGenerationOptions& options,
+    const EdgePdbProgressCallback& progress = {});
 EdgePdbValidation edge_pdb_validate(const EdgePdb& pdb, int generated_depth = -1);
+EdgePdbSummary edge_pdb_summarize(const EdgePdb& pdb);
 std::string pdb_format_name(PdbFormat format);
 uint64_t edge_pdb_checksum64(const EdgePdb& pdb);
+uint64_t edge_frontier_checksum64(const std::vector<uint32_t>& frontier);
 std::string edge_pdb_checksum64_hex(uint64_t checksum);
 std::string edge_pdb_default_metadata_path(const std::string& pdb_path);
+std::string edge_pdb_checkpoint_metadata_path(const std::string& checkpoint_dir);
+void edge_pdb_save_checkpoint(
+    const EdgePdb& pdb,
+    const std::vector<uint32_t>& frontier,
+    const EdgePdbStats& stats,
+    const EdgePdbGenerationOptions& options);
+EdgePdbCheckpoint edge_pdb_load_checkpoint(
+    EdgePdb& pdb,
+    const std::string& checkpoint_dir);
 EdgePdbMetadata edge_pdb_make_metadata(
     const EdgePdb& pdb,
     const std::string& table_path,

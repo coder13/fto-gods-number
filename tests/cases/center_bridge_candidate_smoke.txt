@@ -1,0 +1,9 @@
+# name|max_depth|expect_depth|expect_no_solution_through|scramble
+# extracted_from=data\candidates\center_bridge_candidate_smoke.jsonl
+# kind=lower
+candidate_17|9||9|BL R' D R U D F BL R BR'
+candidate_24|9||9|F' L' B BL D BR U R BL L'
+candidate_8|9||9|R BL B BL F B R F BR U
+candidate_23|9||9|BR L' B BL D BR U R BL L'
+candidate_6|9||9|U' BL B BL F B R F BR U
+candidate_21|9||9|BR L' B BL D BR U BR BL L'

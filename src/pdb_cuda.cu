@@ -3,9 +3,12 @@
 #include <cuda_runtime.h>
 
 #include <algorithm>
+#include <chrono>
 #include <cstdint>
+#include <sstream>
 #include <stdexcept>
 #include <string>
+#include <vector>
 
 #include "fto/rank.h"
 
@@ -141,6 +144,12 @@ void cuda_check(cudaError_t err, const char* what) {
     }
 }
 
+int cuda_device_attribute_or_zero(cudaDeviceAttr attr, int device) {
+    int value = 0;
+    const cudaError_t err = cudaDeviceGetAttribute(&value, attr, device);
+    return err == cudaSuccess ? value : 0;
+}
+
 uint32_t frontier_capacity_for_depth(int max_depth) {
     if (max_depth < 0 || max_depth > 6) {
         return static_cast<uint32_t>(kEvenEdgeCount);
@@ -154,6 +163,31 @@ uint32_t frontier_capacity_for_depth(int max_depth) {
     return static_cast<uint32_t>(std::max<uint64_t>(1024, cap));
 }
 
+int effective_stop_depth(const EdgePdbGenerationOptions& options) {
+    if (options.stop_after_depth < 0) return options.max_depth;
+    if (options.max_depth < 0) return options.stop_after_depth;
+    return std::min(options.max_depth, options.stop_after_depth);
+}
+
+void validate_cuda_generation_options(const EdgePdb& pdb, const EdgePdbGenerationOptions& options) {
+    if (pdb.format() != PdbFormat::Byte) {
+        throw std::runtime_error("CUDA edge PDB generation currently requires byte format");
+    }
+    if (options.stop_after_depth >= 0 && options.max_depth >= 0 &&
+        options.stop_after_depth > options.max_depth) {
+        throw std::runtime_error("--stop-after-depth cannot be greater than --max-depth");
+    }
+    if (options.resume && options.checkpoint_dir.empty()) {
+        throw std::runtime_error("--resume requires --checkpoint-dir");
+    }
+    if (options.checkpoint_every_layer && options.checkpoint_dir.empty()) {
+        throw std::runtime_error("--checkpoint-every-layer requires --checkpoint-dir");
+    }
+    if (options.checkpoint_from_depth < 0) {
+        throw std::runtime_error("--checkpoint-from-depth must be nonnegative");
+    }
+}
+
 } // namespace
 
 bool cuda_runtime_available() {
@@ -162,10 +196,66 @@ bool cuda_runtime_available() {
     return err == cudaSuccess && count > 0;
 }
 
-EdgePdbStats edge_pdb_generate_cuda(EdgePdb& pdb, int max_depth) {
-    if (pdb.format() != PdbFormat::Byte) {
-        throw std::runtime_error("CUDA edge PDB generation currently requires byte format");
+std::vector<CudaDeviceInfo> cuda_device_infos() {
+    int count = 0;
+    const cudaError_t err = cudaGetDeviceCount(&count);
+    if (err != cudaSuccess || count <= 0) {
+        return {};
     }
+
+    std::vector<CudaDeviceInfo> infos;
+    infos.reserve(static_cast<size_t>(count));
+    for (int device = 0; device < count; ++device) {
+        cudaDeviceProp prop{};
+        const cudaError_t prop_err = cudaGetDeviceProperties(&prop, device);
+        if (prop_err != cudaSuccess) continue;
+
+        CudaDeviceInfo info;
+        info.device_id = device;
+        info.name = prop.name;
+        info.compute_capability_major = prop.major;
+        info.compute_capability_minor = prop.minor;
+        info.total_global_mem = static_cast<uint64_t>(prop.totalGlobalMem);
+        info.multiprocessor_count = prop.multiProcessorCount;
+        info.warp_size = prop.warpSize;
+        info.max_threads_per_block = prop.maxThreadsPerBlock;
+        info.clock_rate_khz = cuda_device_attribute_or_zero(cudaDevAttrClockRate, device);
+        info.memory_clock_rate_khz = cuda_device_attribute_or_zero(cudaDevAttrMemoryClockRate, device);
+        info.memory_bus_width_bits = prop.memoryBusWidth;
+        infos.push_back(info);
+    }
+    return infos;
+}
+
+std::string cuda_device_summary(const CudaDeviceInfo& info) {
+    std::ostringstream out;
+    out << "device=" << info.device_id
+        << " name=\"" << info.name << "\""
+        << " cc=" << info.compute_capability_major << "." << info.compute_capability_minor
+        << " global_mem_bytes=" << info.total_global_mem
+        << " sms=" << info.multiprocessor_count
+        << " warp_size=" << info.warp_size
+        << " max_threads_per_block=" << info.max_threads_per_block
+        << " clock_khz=" << info.clock_rate_khz
+        << " memory_clock_khz=" << info.memory_clock_rate_khz
+        << " memory_bus_width_bits=" << info.memory_bus_width_bits;
+    return out.str();
+}
+
+EdgePdbStats edge_pdb_generate_cuda(
+    EdgePdb& pdb,
+    int max_depth,
+    const EdgePdbProgressCallback& progress) {
+    EdgePdbGenerationOptions options;
+    options.max_depth = max_depth;
+    return edge_pdb_generate_cuda(pdb, options, progress);
+}
+
+EdgePdbStats edge_pdb_generate_cuda(
+    EdgePdb& pdb,
+    const EdgePdbGenerationOptions& options,
+    const EdgePdbProgressCallback& progress) {
+    validate_cuda_generation_options(pdb, options);
 
     int device_count = 0;
     cuda_check(cudaGetDeviceCount(&device_count), "cudaGetDeviceCount");
@@ -183,11 +273,32 @@ EdgePdbStats edge_pdb_generate_cuda(EdgePdb& pdb, int max_depth) {
     cuda_check(cudaMemcpyToSymbol(c_edge_dst, edge_dst, sizeof(edge_dst)),
                "cudaMemcpyToSymbol(edge moves)");
 
-    pdb.fill_unset();
     EdgePdbStats stats;
     stats.used_gpu = true;
+    const auto start = std::chrono::steady_clock::now();
 
-    const uint32_t frontier_capacity = frontier_capacity_for_depth(max_depth);
+    std::vector<uint32_t> host_frontier;
+    int start_depth = 0;
+    if (options.resume) {
+        const EdgePdbCheckpoint checkpoint = edge_pdb_load_checkpoint(pdb, options.checkpoint_dir);
+        host_frontier = checkpoint.frontier;
+        stats.visited = checkpoint.visited;
+        stats.max_depth_completed = checkpoint.completed_depth;
+        stats.layers = checkpoint.layers;
+        start_depth = checkpoint.completed_depth;
+    } else {
+        pdb.fill_unset();
+        const uint32_t solved_rank = static_cast<uint32_t>(
+            rank_edges_even_12(FtoState::solved().edge_perm));
+        pdb.set(solved_rank, 0);
+        host_frontier.push_back(solved_rank);
+        stats.visited = 1;
+    }
+
+    const uint32_t base_capacity = frontier_capacity_for_depth(options.max_depth);
+    const uint32_t frontier_capacity = static_cast<uint32_t>(
+        std::max<uint64_t>(base_capacity, std::max<uint64_t>(1024, host_frontier.size())));
+    const int stop_depth = effective_stop_depth(options);
     uint8_t* d_dist = nullptr;
     uint32_t* d_frontier = nullptr;
     uint32_t* d_next_frontier = nullptr;
@@ -208,23 +319,20 @@ EdgePdbStats edge_pdb_generate_cuda(EdgePdb& pdb, int max_depth) {
                "cudaMalloc(overflow)");
 
     try {
-        cuda_check(cudaMemset(d_dist, 0xFF, static_cast<size_t>(kEvenEdgeCount)),
-                   "cudaMemset(dist)");
-
-        const uint32_t solved_rank = static_cast<uint32_t>(
-            rank_edges_even_12(FtoState::solved().edge_perm));
-        const uint8_t zero_distance = 0;
-        cuda_check(cudaMemcpy(d_dist + solved_rank, &zero_distance, sizeof(uint8_t),
+        cuda_check(cudaMemcpy(d_dist, pdb.bytes_view().data(), static_cast<size_t>(kEvenEdgeCount),
                               cudaMemcpyHostToDevice),
-                   "cudaMemcpy(solved distance)");
-        cuda_check(cudaMemcpy(d_frontier, &solved_rank, sizeof(uint32_t), cudaMemcpyHostToDevice),
-                   "cudaMemcpy(initial frontier)");
+                   "cudaMemcpy(initial PDB table)");
+        if (!host_frontier.empty()) {
+            cuda_check(cudaMemcpy(d_frontier, host_frontier.data(),
+                                  host_frontier.size() * sizeof(uint32_t),
+                                  cudaMemcpyHostToDevice),
+                       "cudaMemcpy(initial frontier)");
+        }
 
-        uint32_t frontier_size = 1;
-        stats.visited = 1;
+        uint32_t frontier_size = static_cast<uint32_t>(host_frontier.size());
 
-        for (int depth = 0; frontier_size > 0; ++depth) {
-            if (max_depth >= 0 && depth >= max_depth) {
+        for (int depth = start_depth; frontier_size > 0; ++depth) {
+            if (stop_depth >= 0 && depth >= stop_depth) {
                 stats.max_depth_completed = depth;
                 break;
             }
@@ -261,8 +369,33 @@ EdgePdbStats edge_pdb_generate_cuda(EdgePdb& pdb, int max_depth) {
 
             stats.visited += next_size;
             stats.max_depth_completed = depth + 1;
+            const auto now = std::chrono::steady_clock::now();
+            const auto elapsed_ms = std::chrono::duration_cast<std::chrono::milliseconds>(now - start).count();
+            EdgePdbLayerStats layer{
+                depth + 1,
+                frontier_size,
+                next_size,
+                stats.visited,
+                static_cast<uint64_t>(elapsed_ms),
+            };
+            stats.layers.push_back(layer);
+            if (progress) progress(layer);
             std::swap(d_frontier, d_next_frontier);
             frontier_size = next_size;
+            if (options.checkpoint_every_layer &&
+                stats.max_depth_completed >= options.checkpoint_from_depth) {
+                auto& bytes = pdb.bytes_view();
+                cuda_check(cudaMemcpy(bytes.data(), d_dist, bytes.size(), cudaMemcpyDeviceToHost),
+                           "cudaMemcpy(PDB table checkpoint)");
+                host_frontier.resize(frontier_size);
+                if (frontier_size > 0) {
+                    cuda_check(cudaMemcpy(host_frontier.data(), d_frontier,
+                                          static_cast<size_t>(frontier_size) * sizeof(uint32_t),
+                                          cudaMemcpyDeviceToHost),
+                               "cudaMemcpy(frontier checkpoint)");
+                }
+                edge_pdb_save_checkpoint(pdb, host_frontier, stats, options);
+            }
             if (stats.visited == kEvenEdgeCount) break;
         }
 

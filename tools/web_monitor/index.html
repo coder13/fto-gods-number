@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141819">
+    <title>FTO Solver Monitor</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>FTO Solver Monitor</h1>
+      </div>
+      <div class="controls">
+        <span id="topbarUpdate" class="topbar-update">Updating...</span>
+        <label class="toggle"><input id="autoRefresh" type="checkbox" checked> Auto refresh</label>
+        <button id="refreshButton" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary-band" aria-label="Current status">
+        <div>
+          <span class="label">State</span>
+          <strong id="runState" class="run-state">Loading</strong>
+          <small id="runReason"></small>
+        </div>
+        <div>
+          <span class="label">Campaign</span>
+          <strong id="campaignStatus">n/a</strong>
+          <small id="campaignDetail"></small>
+        </div>
+        <div>
+          <span class="label">Edge Reach</span>
+          <strong id="edgeReach">n/a</strong>
+          <small id="edgeCoverage"></small>
+        </div>
+        <div>
+          <span class="label">Candidate Best</span>
+          <strong id="candidateBest">n/a</strong>
+          <small id="candidateBestDetail"></small>
+        </div>
+        <div>
+          <span class="label">Proof LB</span>
+          <strong id="proofBest">n/a</strong>
+          <small id="proofBestDetail"></small>
+        </div>
+        <div>
+          <span class="label">Warnings</span>
+          <strong id="warningCount">0</strong>
+          <small id="warningSource"></small>
+        </div>
+      </section>
+
+      <section id="jobStories" class="job-stories" aria-label="Job stories"></section>
+
+      <section class="primary-section">
+        <div class="section-head">
+          <h2>Run Readout</h2>
+          <span id="progressSource" class="muted"></span>
+        </div>
+        <div id="currentProgress" class="progress-dashboard"></div>
+      </section>
+
+      <section class="primary-section">
+        <div class="section-head">
+          <h2>Recent Log</h2>
+          <select id="logSelect"></select>
+        </div>
+        <pre id="logPreview" class="log-preview"></pre>
+      </section>
+
+      <section class="accordion-list">
+        <details id="jobsDetails" open>
+          <summary>Active Jobs <span id="jobCount" class="count-pill">0</span></summary>
+          <div id="processes" class="detail-list"></div>
+        </details>
+
+        <details id="artifactsDetails" data-lazy-section="artifacts">
+          <summary>Artifacts <span id="artifactCount" class="count-pill">0</span></summary>
+          <h3>PDB Tables</h3>
+          <div id="pdbs" class="detail-list"></div>
+          <h3>Checkpoints</h3>
+          <div id="checkpoints" class="detail-list"></div>
+        </details>
+
+        <details id="reportsDetails" data-lazy-section="reports">
+          <summary>Reports <span id="reportCount" class="count-pill">0</span></summary>
+          <h3>Candidate Runs</h3>
+          <div id="candidateRuns" class="detail-list"></div>
+          <h3>Candidate Reports</h3>
+          <div id="candidateReports" class="detail-list"></div>
+        </details>
+
+        <details id="proofsDetails" data-lazy-section="reports">
+          <summary>Proofs <span id="proofCount" class="count-pill">0</span></summary>
+          <div class="chunk-toolbar">
+            <div></div>
+            <div class="pager">
+              <button id="proofNewerButton" type="button">Newer</button>
+              <span id="proofPageInfo" class="muted"></span>
+              <button id="proofOlderButton" type="button">Older</button>
+            </div>
+          </div>
+          <div id="proofReports" class="detail-list"></div>
+        </details>
+
+        <details id="chunksDetails" data-lazy-section="chunks">
+          <summary>Chunks <span id="chunkCount" class="count-pill">0</span></summary>
+          <div class="chunk-toolbar">
+            <select id="chunkRunSelect" aria-label="Chunk run"></select>
+            <div class="pager">
+              <button id="chunkNewerButton" type="button">Newer</button>
+              <span id="chunkPageInfo" class="muted"></span>
+              <button id="chunkOlderButton" type="button">Older</button>
+            </div>
+          </div>
+          <div id="chunks" class="detail-list"></div>
+        </details>
+
+        <details id="manifestDetails" data-lazy-section="manifest">
+          <summary>Manifest</summary>
+          <div id="manifest" class="detail-list"></div>
+        </details>
+
+        <details>
+          <summary>Full Log Tail</summary>
+          <pre id="logTail" class="log-tail"></pre>
+        </details>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
