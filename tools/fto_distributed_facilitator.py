@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""Distributed facilitator for multi-machine fto-verifier campaigns.
+
+Runs on a small VM and coordinates batch assignment/heartbeat telemetry across
+heterogeneous workers. Also serves a lightweight monitor page at `/`.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import threading
+import time
+from dataclasses import dataclass, field
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+
+def utc_now() -> dt.datetime:
+    return dt.datetime.now(tz=dt.timezone.utc)
+
+
+def utc_iso(ts: dt.datetime | None) -> str | None:
+    return ts.isoformat() if ts else None
+
+
+@dataclass
+class BatchLease:
+    batch_id: int
+    worker_id: str
+    claimed_at: dt.datetime = field(default_factory=utc_now)
+    completed_at: dt.datetime | None = None
+    status: str = "claimed"
+
+
+@dataclass
+class WorkerState:
+    worker_id: str
+    hostname: str
+    os: str
+    gpu: str
+    version: str
+    current_batch: int | None = None
+    batches_per_sec: float = 0.0
+    status: str = "idle"
+    last_seen: dt.datetime = field(default_factory=utc_now)
+
+
+class CampaignState:
+    def __init__(self, batch_start: int, batch_end: int, lease_timeout_sec: int = 300) -> None:
+        self.batch_start = batch_start
+        self.batch_end = batch_end
+        self.next_batch = batch_start
+        self.lease_timeout_sec = lease_timeout_sec
+        self._lock = threading.Lock()
+        self.workers: dict[str, WorkerState] = {}
+        self.leases: dict[int, BatchLease] = {}
+        self.completed: list[BatchLease] = []
+
+    def upsert_worker(self, payload: dict[str, Any]) -> WorkerState:
+        worker_id = str(payload.get("worker_id") or "").strip()
+        if not worker_id:
+            raise ValueError("worker_id is required")
+        with self._lock:
+            existing = self.workers.get(worker_id)
+            if existing is None:
+                existing = WorkerState(
+                    worker_id=worker_id,
+                    hostname=str(payload.get("hostname") or "unknown"),
+                    os=str(payload.get("os") or "unknown"),
+                    gpu=str(payload.get("gpu") or "unknown"),
+                    version=str(payload.get("version") or "unknown"),
+                )
+                self.workers[worker_id] = existing
+            else:
+                existing.hostname = str(payload.get("hostname") or existing.hostname)
+                existing.os = str(payload.get("os") or existing.os)
+                existing.gpu = str(payload.get("gpu") or existing.gpu)
+                existing.version = str(payload.get("version") or existing.version)
+
+            existing.current_batch = payload.get("current_batch")
+            existing.batches_per_sec = float(payload.get("batches_per_sec") or 0.0)
+            existing.status = str(payload.get("status") or existing.status)
+            existing.last_seen = utc_now()
+            return existing
+
+    def _expire_stale_leases(self) -> None:
+        now = utc_now()
+        for batch_id, lease in list(self.leases.items()):
+            if lease.status != "claimed":
+                continue
+            worker = self.workers.get(lease.worker_id)
+            worker_stale = worker is None or (now - worker.last_seen).total_seconds() > self.lease_timeout_sec
+            if worker_stale:
+                lease.status = "expired"
+                lease.completed_at = now
+                self.completed.append(lease)
+                del self.leases[batch_id]
+                self.next_batch = min(self.next_batch, batch_id)
+
+    def claim_batch(self, worker_id: str) -> BatchLease | None:
+        with self._lock:
+            self._expire_stale_leases()
+            if self.next_batch > self.batch_end:
+                return None
+            batch_id = self.next_batch
+            self.next_batch += 1
+            lease = BatchLease(batch_id=batch_id, worker_id=worker_id)
+            self.leases[batch_id] = lease
+            worker = self.workers.get(worker_id)
+            if worker:
+                worker.current_batch = batch_id
+                worker.status = "working"
+                worker.last_seen = utc_now()
+            return lease
+
+    def complete_batch(self, payload: dict[str, Any]) -> BatchLease:
+        worker_id = str(payload.get("worker_id") or "").strip()
+        batch_id = int(payload.get("batch_id"))
+        with self._lock:
+            lease = self.leases.get(batch_id)
+            if lease is None:
+                raise ValueError(f"batch {batch_id} not claimed")
+            if lease.worker_id != worker_id:
+                raise ValueError(f"batch {batch_id} owned by {lease.worker_id}, not {worker_id}")
+            lease.status = "completed"
+            lease.completed_at = utc_now()
+            self.completed.append(lease)
+            del self.leases[batch_id]
+            worker = self.workers.get(worker_id)
+            if worker:
+                worker.current_batch = None
+                worker.status = "idle"
+                worker.last_seen = utc_now()
+            return lease
+
+    def overview(self) -> dict[str, Any]:
+        with self._lock:
+            self._expire_stale_leases()
+            now = utc_now()
+            workers = []
+            total_rate = 0.0
+            active_workers = 0
+            for worker in self.workers.values():
+                age_sec = (now - worker.last_seen).total_seconds()
+                active = age_sec <= self.lease_timeout_sec
+                if active:
+                    active_workers += 1
+                    total_rate += worker.batches_per_sec
+                workers.append(
+                    {
+                        "worker_id": worker.worker_id,
+                        "hostname": worker.hostname,
+                        "os": worker.os,
+                        "gpu": worker.gpu,
+                        "version": worker.version,
+                        "status": worker.status if active else "stale",
+                        "current_batch": worker.current_batch,
+                        "batches_per_sec": worker.batches_per_sec,
+                        "last_seen": utc_iso(worker.last_seen),
+                        "seconds_since_seen": round(age_sec, 2),
+                    }
+                )
+            workers.sort(key=lambda item: item["worker_id"])
+
+            active_leases = [
+                {
+                    "batch_id": lease.batch_id,
+                    "worker_id": lease.worker_id,
+                    "claimed_at": utc_iso(lease.claimed_at),
+                }
+                for lease in sorted(self.leases.values(), key=lambda x: x.batch_id)
+            ]
+
+            return {
+                "generated_at": utc_iso(now),
+                "campaign": {
+                    "batch_start": self.batch_start,
+                    "batch_end": self.batch_end,
+                    "next_batch": self.next_batch,
+                    "remaining_batches": max(0, self.batch_end - self.next_batch + 1),
+                    "completed_batches": sum(1 for lease in self.completed if lease.status == "completed"),
+                },
+                "workers": {
+                    "active": active_workers,
+                    "registered": len(self.workers),
+                    "total_batches_per_sec": round(total_rate, 4),
+                    "list": workers,
+                },
+                "leases": {
+                    "in_progress": len(active_leases),
+                    "list": active_leases,
+                },
+            }
+
+
+class Handler(BaseHTTPRequestHandler):
+    state: CampaignState
+
+    def _send_json(self, body: dict[str, Any], status: HTTPStatus = HTTPStatus.OK) -> None:
+        raw = json.dumps(body, indent=2).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(raw)))
+        self.end_headers()
+        self.wfile.write(raw)
+
+    def _read_json(self) -> dict[str, Any]:
+        length = int(self.headers.get("Content-Length", "0"))
+        raw = self.rfile.read(length) if length > 0 else b"{}"
+        return json.loads(raw.decode("utf-8"))
+
+    def do_GET(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        if path == "/" or path == "/index.html":
+            html = """<!doctype html><html><head><meta charset='utf-8'><title>FTO Facilitator</title></head>
+<body><h1>FTO Distributed Verifier Monitor</h1><pre id='out'>loading...</pre>
+<script>
+setInterval(async ()=>{const r=await fetch('/api/overview');const j=await r.json();document.getElementById('out').textContent=JSON.stringify(j,null,2)},1500);
+</script></body></html>"""
+            data = html.encode("utf-8")
+            self.send_response(HTTPStatus.OK)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+            return
+        if path == "/api/overview":
+            self._send_json(self.state.overview())
+            return
+        self._send_json({"error": "not found"}, status=HTTPStatus.NOT_FOUND)
+
+    def do_POST(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        try:
+            payload = self._read_json()
+            if path == "/api/workers/heartbeat":
+                worker = self.state.upsert_worker(payload)
+                self._send_json({"ok": True, "worker_id": worker.worker_id, "last_seen": utc_iso(worker.last_seen)})
+                return
+            if path == "/api/batches/claim":
+                worker_id = str(payload.get("worker_id") or "").strip()
+                if not worker_id:
+                    raise ValueError("worker_id is required")
+                lease = self.state.claim_batch(worker_id)
+                if lease is None:
+                    self._send_json({"ok": True, "done": True, "batch_id": None})
+                else:
+                    self._send_json({"ok": True, "done": False, "batch_id": lease.batch_id, "claimed_at": utc_iso(lease.claimed_at)})
+                return
+            if path == "/api/batches/complete":
+                lease = self.state.complete_batch(payload)
+                self._send_json({"ok": True, "batch_id": lease.batch_id, "completed_at": utc_iso(lease.completed_at)})
+                return
+            self._send_json({"error": "not found"}, status=HTTPStatus.NOT_FOUND)
+        except Exception as exc:  # broad for robust daemon responses
+            self._send_json({"ok": False, "error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
+
+
+def build_arg_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Distributed facilitator for fto-verifier batches")
+    parser.add_argument("--host", default="0.0.0.0")
+    parser.add_argument("--port", type=int, default=8080)
+    parser.add_argument("--batch-start", type=int, default=0)
+    parser.add_argument("--batch-end", type=int, required=True)
+    parser.add_argument("--lease-timeout-sec", type=int, default=300)
+    return parser
+
+
+def main() -> int:
+    args = build_arg_parser().parse_args()
+    state = CampaignState(args.batch_start, args.batch_end, lease_timeout_sec=args.lease_timeout_sec)
+    Handler.state = state
+    server = ThreadingHTTPServer((args.host, args.port), Handler)
+    print(f"facilitator listening on http://{args.host}:{args.port} batches={args.batch_start}..{args.batch_end}")
+    try:
+        server.serve_forever(poll_interval=0.5)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
