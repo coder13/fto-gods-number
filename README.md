@@ -126,6 +126,12 @@ For distributed lower-bound verification, run a small coordinator service on a c
 python3 tools/fto_distributed_facilitator.py --batch-start 0 --batch-end 999999 --port 8080
 ```
 
+Or start both facilitator services (batch coordinator + monitor) in one command:
+
+```bash
+tools/start_facilitator_servers.sh --batch-start 0 --batch-end 999999 --facilitator-port 8080 --monitor-port 8765
+```
+
 This facilitator provides:
 
 - worker heartbeats (`/api/workers/heartbeat`) with machine id, OS, GPU, current batch, and per-worker batch rate
