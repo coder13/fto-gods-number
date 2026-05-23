@@ -182,7 +182,8 @@ enabled by default for source builds.
 
 The active public facilitator should not use `tests/cases/shallow_cases.txt`
 for production work. Its current lower-bound job should use
-`tests/cases/current_lower_bound_ladder.txt` with verifier flags
+`tests/cases/current_lower_bound_ladder.txt` as a single campaign batch
+`0..0` with verifier flags
 `--start-depth 21 --assume-no-solution-through 20 --gpu-prefix-depth 5
 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12
 --gpu-recursive-batch 262144 --gpu-legacy-heuristic`. This starts from the
