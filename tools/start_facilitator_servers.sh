@@ -12,6 +12,7 @@ BATCH_END="${BATCH_END:-999999}"
 LEASE_TIMEOUT_SEC="${LEASE_TIMEOUT_SEC:-300}"
 LOG_DIR="${LOG_DIR:-data/logs}"
 PID_DIR="${PID_DIR:-data/pids}"
+STATE_PATH="${STATE_PATH:-data/facilitator_state.json}"
 
 usage() {
   cat <<EOF
@@ -26,6 +27,7 @@ Options:
   --batch-start N              first batch id (default: ${BATCH_START})
   --batch-end N                last batch id (default: ${BATCH_END})
   --lease-timeout-sec N        facilitator lease timeout (default: ${LEASE_TIMEOUT_SEC})
+  --state-path PATH            facilitator state file (default: ${STATE_PATH})
   --log-dir PATH               logs directory (default: ${LOG_DIR})
   --pid-dir PATH               pid directory (default: ${PID_DIR})
   --help                       show this message
@@ -40,6 +42,7 @@ while [[ $# -gt 0 ]]; do
     --batch-start) BATCH_START="$2"; shift 2 ;;
     --batch-end) BATCH_END="$2"; shift 2 ;;
     --lease-timeout-sec) LEASE_TIMEOUT_SEC="$2"; shift 2 ;;
+    --state-path) STATE_PATH="$2"; shift 2 ;;
     --log-dir) LOG_DIR="$2"; shift 2 ;;
     --pid-dir) PID_DIR="$2"; shift 2 ;;
     --help|-h) usage; exit 0 ;;
@@ -84,7 +87,8 @@ start_server \
     --port "$FACILITATOR_PORT" \
     --batch-start "$BATCH_START" \
     --batch-end "$BATCH_END" \
-    --lease-timeout-sec "$LEASE_TIMEOUT_SEC"
+    --lease-timeout-sec "$LEASE_TIMEOUT_SEC" \
+    --state-path "$STATE_PATH"
 
 start_server \
   "web_monitor" \

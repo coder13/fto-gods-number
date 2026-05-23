@@ -63,6 +63,7 @@ class CampaignState:
         case_file: str = "tests/cases/shallow_cases.txt",
         case_batch_count: int | None = None,
         verifier_args: list[str] | None = None,
+        state_path: Path | None = None,
     ) -> None:
         self.batch_start = batch_start
         self.batch_end = batch_end
@@ -71,10 +72,130 @@ class CampaignState:
         self.case_file = case_file
         self.case_batch_count = case_batch_count or (batch_end - batch_start + 1)
         self.verifier_args = verifier_args or []
+        self.state_path = state_path
         self._lock = threading.Lock()
         self.workers: dict[str, WorkerState] = {}
         self.leases: dict[int, BatchLease] = {}
         self.completed: list[BatchLease] = []
+        self._completed_ids: set[int] = set()
+        self._load_state()
+
+    @staticmethod
+    def _parse_ts(value: str | None) -> dt.datetime | None:
+        if not value:
+            return None
+        return dt.datetime.fromisoformat(value)
+
+    def _lease_to_json(self, lease: BatchLease) -> dict[str, Any]:
+        return {
+            "batch_id": lease.batch_id,
+            "worker_id": lease.worker_id,
+            "claimed_at": utc_iso(lease.claimed_at),
+            "completed_at": utc_iso(lease.completed_at),
+            "status": lease.status,
+        }
+
+    def _worker_to_json(self, worker: WorkerState) -> dict[str, Any]:
+        return {
+            "worker_id": worker.worker_id,
+            "hostname": worker.hostname,
+            "os": worker.os,
+            "gpu": worker.gpu,
+            "version": worker.version,
+            "current_batch": worker.current_batch,
+            "batches_per_sec": worker.batches_per_sec,
+            "status": worker.status,
+            "last_seen": utc_iso(worker.last_seen),
+        }
+
+    def _load_state(self) -> None:
+        if self.state_path is None or not self.state_path.exists():
+            return
+        try:
+            payload = json.loads(self.state_path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            raise RuntimeError(f"failed to load facilitator state {self.state_path}: {exc}") from exc
+
+        campaign = payload.get("campaign") or {}
+        if int(campaign.get("batch_start", self.batch_start)) != self.batch_start:
+            raise RuntimeError("facilitator state batch_start does not match configured campaign")
+        if int(campaign.get("batch_end", self.batch_end)) != self.batch_end:
+            raise RuntimeError("facilitator state batch_end does not match configured campaign")
+        self.next_batch = max(self.batch_start, int(campaign.get("next_batch", self.next_batch)))
+
+        for item in payload.get("workers") or []:
+            worker_id = str(item.get("worker_id") or "").strip()
+            if not worker_id:
+                continue
+            self.workers[worker_id] = WorkerState(
+                worker_id=worker_id,
+                hostname=str(item.get("hostname") or "unknown"),
+                os=str(item.get("os") or "unknown"),
+                gpu=str(item.get("gpu") or "unknown"),
+                version=str(item.get("version") or "unknown"),
+                current_batch=item.get("current_batch"),
+                batches_per_sec=float(item.get("batches_per_sec") or 0.0),
+                status=str(item.get("status") or "idle"),
+                last_seen=self._parse_ts(item.get("last_seen")) or utc_now(),
+            )
+
+        for item in payload.get("leases") or []:
+            batch_id = int(item.get("batch_id"))
+            if batch_id < self.batch_start or batch_id > self.batch_end:
+                continue
+            self.leases[batch_id] = BatchLease(
+                batch_id=batch_id,
+                worker_id=str(item.get("worker_id") or ""),
+                claimed_at=self._parse_ts(item.get("claimed_at")) or utc_now(),
+                completed_at=self._parse_ts(item.get("completed_at")),
+                status=str(item.get("status") or "claimed"),
+            )
+
+        for item in payload.get("completed") or []:
+            batch_id = int(item.get("batch_id"))
+            if batch_id < self.batch_start or batch_id > self.batch_end:
+                continue
+            lease = BatchLease(
+                batch_id=batch_id,
+                worker_id=str(item.get("worker_id") or ""),
+                claimed_at=self._parse_ts(item.get("claimed_at")) or utc_now(),
+                completed_at=self._parse_ts(item.get("completed_at")) or utc_now(),
+                status=str(item.get("status") or "completed"),
+            )
+            self.completed.append(lease)
+            if lease.status == "completed":
+                self._completed_ids.add(batch_id)
+        self._advance_next_batch_locked()
+
+    def _save_state_locked(self) -> None:
+        if self.state_path is None:
+            return
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "version": 1,
+            "saved_at": utc_iso(utc_now()),
+            "campaign": {
+                "batch_start": self.batch_start,
+                "batch_end": self.batch_end,
+                "next_batch": self.next_batch,
+                "case_file": self.case_file,
+                "case_batch_count": self.case_batch_count,
+                "verifier_args": self.verifier_args,
+            },
+            "workers": [self._worker_to_json(worker) for worker in self.workers.values()],
+            "leases": [self._lease_to_json(lease) for lease in self.leases.values()],
+            "completed": [self._lease_to_json(lease) for lease in self.completed],
+        }
+        tmp_path = self.state_path.with_suffix(self.state_path.suffix + ".tmp")
+        tmp_path.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+        tmp_path.replace(self.state_path)
+
+    def _advance_next_batch_locked(self) -> None:
+        while (
+            self.next_batch <= self.batch_end
+            and (self.next_batch in self.leases or self.next_batch in self._completed_ids)
+        ):
+            self.next_batch += 1
 
     def upsert_worker(self, payload: dict[str, Any]) -> WorkerState:
         worker_id = str(payload.get("worker_id") or "").strip()
@@ -101,10 +222,12 @@ class CampaignState:
             existing.batches_per_sec = float(payload.get("batches_per_sec") or 0.0)
             existing.status = str(payload.get("status") or existing.status)
             existing.last_seen = utc_now()
+            self._save_state_locked()
             return existing
 
     def _expire_stale_leases(self) -> None:
         now = utc_now()
+        changed = False
         for batch_id, lease in list(self.leases.items()):
             if lease.status != "claimed":
                 continue
@@ -116,10 +239,15 @@ class CampaignState:
                 self.completed.append(lease)
                 del self.leases[batch_id]
                 self.next_batch = min(self.next_batch, batch_id)
+                changed = True
+        if changed:
+            self._advance_next_batch_locked()
+            self._save_state_locked()
 
     def claim_batch(self, worker_id: str) -> BatchLease | None:
         with self._lock:
             self._expire_stale_leases()
+            self._advance_next_batch_locked()
             if self.next_batch > self.batch_end:
                 return None
             batch_id = self.next_batch
@@ -131,6 +259,7 @@ class CampaignState:
                 worker.current_batch = batch_id
                 worker.status = "working"
                 worker.last_seen = utc_now()
+            self._save_state_locked()
             return lease
 
     def complete_batch(self, payload: dict[str, Any]) -> BatchLease:
@@ -139,18 +268,23 @@ class CampaignState:
         with self._lock:
             lease = self.leases.get(batch_id)
             if lease is None:
+                for completed in self.completed:
+                    if completed.batch_id == batch_id and completed.worker_id == worker_id:
+                        return completed
                 raise ValueError(f"batch {batch_id} not claimed")
             if lease.worker_id != worker_id:
                 raise ValueError(f"batch {batch_id} owned by {lease.worker_id}, not {worker_id}")
             lease.status = "completed"
             lease.completed_at = utc_now()
             self.completed.append(lease)
+            self._completed_ids.add(batch_id)
             del self.leases[batch_id]
             worker = self.workers.get(worker_id)
             if worker:
                 worker.current_batch = None
                 worker.status = "idle"
                 worker.last_seen = utc_now()
+            self._save_state_locked()
             return lease
 
     def overview(self) -> dict[str, Any]:
@@ -325,6 +459,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--case-file", default="tests/cases/shallow_cases.txt")
     parser.add_argument("--case-batch-count", type=int, default=0)
     parser.add_argument(
+        "--state-path",
+        type=Path,
+        default=Path("data/facilitator_state.json"),
+        help="JSON file used to persist campaign cursor, leases, workers, and completed batches.",
+    )
+    parser.add_argument(
         "--verifier-arg",
         action="append",
         default=[],
@@ -342,6 +482,7 @@ def main() -> int:
         case_file=args.case_file,
         case_batch_count=args.case_batch_count or None,
         verifier_args=args.verifier_arg,
+        state_path=args.state_path,
     )
     Handler.state = state
     server = ThreadingHTTPServer((args.host, args.port), Handler)

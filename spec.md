@@ -155,7 +155,10 @@ A lightweight facilitator service now exists at `tools/fto_distributed_facilitat
 It is intended to run on a small VM and coordinate verifier batch leasing across
 many Linux/Windows GPU workers. It also exposes a monitor-focused overview API
 for active workers, worker-to-batch assignment, GPU hardware labels, per-worker
-batch rate, and overall campaign throughput.
+batch rate, and overall campaign throughput. The facilitator persists its
+campaign cursor, active leases, completed batches, and worker status to
+`data/facilitator_state.json` by default so VM restarts do not rewind batch
+assignment.
 
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
 Release zip and open that app. Source users run `make.bat` on Windows or
