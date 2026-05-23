@@ -117,6 +117,49 @@ standard `data\bridges\center_bridge_*.pdb` files when they exist. Pass
 `--edge-pdb`, repeated `--center-bridge-pdb`, or `--no-default-pdbs` to override
 that convention.
 
+
+## Distributed Verifier Facilitator (multi-machine)
+
+For distributed lower-bound verification, run a small coordinator service on a cheap VM:
+
+```bash
+python3 tools/fto_distributed_facilitator.py --batch-start 0 --batch-end 999999 --port 8080
+```
+
+Or start both facilitator services (batch coordinator + monitor) in one command:
+
+```bash
+tools/start_facilitator_servers.sh --batch-start 0 --batch-end 999999 --facilitator-port 8080 --monitor-port 8765
+```
+
+This facilitator provides:
+
+- worker heartbeats (`/api/workers/heartbeat`) with machine id, OS, GPU, current batch, and per-worker batch rate
+- batch claiming (`/api/batches/claim`) so many verifier machines can pull disjoint batch ids
+- batch completion (`/api/batches/complete`) with batch ownership checks
+- overview telemetry (`/api/overview`) for active workers, worker-to-batch mapping, worker hardware, per-worker throughput, and aggregate batches/sec
+- a built-in minimal monitor page at `/` for live campaign visibility
+
+Suggested worker loop:
+
+1. send heartbeat with `worker_id`, `gpu`, `batches_per_sec`, and `current_batch`
+2. claim a batch id
+3. run `fto_verify_cases` for that batch slice
+4. mark batch complete
+5. repeat until `done=true`
+
+`fto_verify_cases` now supports case-level sharding directly:
+
+```bash
+./build/fto_verify_cases --cases tests/cases/known_hard_batch.txt --jsonl \
+  --case-batch-count 64 --case-batch-index 17
+```
+
+This runs only cases where `case_index % 64 == 17`, so distributed workers can
+share one common case file while proving disjoint subsets without overlap.
+
+This keeps coordinator compute requirements tiny while allowing Linux/Windows GPU workers (primarily NVIDIA) to churn in parallel on distinct verifier batches.
+
 ## Candidate Search
 
 `fto_find_candidates` samples random scrambles with a deterministic seed, dedupes

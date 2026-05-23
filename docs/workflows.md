@@ -20,6 +20,12 @@ CTest, when needed:
 python .\tools\fto_web_monitor.py --host 0.0.0.0 --port 8765
 ```
 
+Facilitator VM one-command launcher (Linux):
+
+```bash
+tools/start_facilitator_servers.sh --batch-start 0 --batch-end 999999 --facilitator-port 8080 --monitor-port 8765
+```
+
 Watch:
 
 ```text

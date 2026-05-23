@@ -297,9 +297,25 @@ void print_usage() {
         << "                 [--no-move-ordering] [--no-commutation-pruning]\n"
         << "                 [--jsonl] [--proof-out path]\n"
         << "                 [--checkpoint-out path] [--no-resume-checkpoint]\n\n"
+        << "                 [--case-batch-count N] [--case-batch-index N]\n\n"
         << "                 [--metrics-out path]\n\n"
         << "Case file format:\n"
         << "  name|max_depth|expect_depth|expect_no_solution_through|scramble\n";
+}
+
+std::vector<VerificationCase> filter_cases_for_batch(
+    const std::vector<VerificationCase>& cases,
+    int case_batch_count,
+    int case_batch_index) {
+    if (case_batch_count <= 1) return cases;
+    std::vector<VerificationCase> filtered;
+    filtered.reserve(cases.size());
+    for (size_t i = 0; i < cases.size(); ++i) {
+        if (static_cast<int>(i % static_cast<size_t>(case_batch_count)) == case_batch_index) {
+            filtered.push_back(cases[i]);
+        }
+    }
+    return filtered;
 }
 
 FtoState state_from_scramble(const std::string& scramble) {
@@ -2047,6 +2063,8 @@ int main(int argc, char** argv) {
         const int start_depth = int_arg(argc, argv, "--start-depth", 0);
         const int assumed_no_solution_through =
             int_arg(argc, argv, "--assume-no-solution-through", -1);
+        const int case_batch_count = int_arg(argc, argv, "--case-batch-count", 1);
+        const int case_batch_index = int_arg(argc, argv, "--case-batch-index", 0);
         if (gpu_prefix_depth < 0 || gpu_prefix_depth > 6) {
             throw std::runtime_error("--gpu-prefix-depth must be between 0 and 6");
         }
@@ -2056,6 +2074,13 @@ int main(int argc, char** argv) {
         if (start_depth > 0 && assumed_no_solution_through < start_depth - 1) {
             throw std::runtime_error(
                 "--start-depth N requires --assume-no-solution-through at least N-1");
+        }
+        if (case_batch_count < 1) {
+            throw std::runtime_error("--case-batch-count must be >= 1");
+        }
+        if (case_batch_index < 0 || case_batch_index >= case_batch_count) {
+            throw std::runtime_error(
+                "--case-batch-index must satisfy 0 <= index < case-batch-count");
         }
         if (gpu_prefix_batch_arg <= 0) {
             throw std::runtime_error("--gpu-prefix-batch must be positive");
@@ -2168,11 +2193,16 @@ int main(int argc, char** argv) {
             }
         }
 
-        const std::vector<VerificationCase> cases = load_cases(cases_path);
+        const std::vector<VerificationCase> all_cases = load_cases(cases_path);
+        const std::vector<VerificationCase> cases =
+            filter_cases_for_batch(all_cases, case_batch_count, case_batch_index);
         std::cerr
             << "verifier_start timestamp=" << current_time_iso()
             << " cases=" << text_quote(cases_path)
             << " case_count=" << cases.size()
+            << " all_case_count=" << all_cases.size()
+            << " case_batch_count=" << case_batch_count
+            << " case_batch_index=" << case_batch_index
             << " proof_out=" << text_quote(proof_out_path)
             << "\n"
             << "verifier_outputs checkpoint=" << text_quote(checkpoint_path)
@@ -2246,6 +2276,10 @@ int main(int argc, char** argv) {
                 << (max_active_survivors_arg > 0 ? "true" : "false")
                 << ",\"search_start_depth\":" << start_depth
                 << ",\"assumed_no_solution_through\":" << assumed_no_solution_through
+                << ",\"all_case_count\":" << all_cases.size()
+                << ",\"case_count\":" << cases.size()
+                << ",\"case_batch_count\":" << case_batch_count
+                << ",\"case_batch_index\":" << case_batch_index
                 << ",\"checkpoint_path\":\"" << json_escape(checkpoint_path) << "\""
                 << ",\"metrics_path\":\"" << json_escape(metrics_path) << "\""
                 << ",\"branch_ledger_path\":\"" << json_escape(branch_ledger_path) << "\""
@@ -2318,6 +2352,10 @@ int main(int argc, char** argv) {
                 << (max_active_survivors_arg > 0 ? "on" : "off") << "\n"
                 << "search_start_depth=" << start_depth << "\n"
                 << "assumed_no_solution_through=" << assumed_no_solution_through << "\n"
+                << "all_case_count=" << all_cases.size() << "\n"
+                << "case_count=" << cases.size() << "\n"
+                << "case_batch_count=" << case_batch_count << "\n"
+                << "case_batch_index=" << case_batch_index << "\n"
                 << "checkpoint_path=" << text_quote(checkpoint_path) << "\n"
                 << "metrics_path=" << text_quote(metrics_path) << "\n"
                 << "branch_ledger_path=" << text_quote(branch_ledger_path) << "\n"

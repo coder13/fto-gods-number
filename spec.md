@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated: 2026-05-19.
+Last updated: 2026-05-22.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -150,6 +150,14 @@ should be reserved for resume smoke tests, not production.
 - [docs/app-handoff-report.md](docs/app-handoff-report.md): single-file
   technical report describing how the app works end to end, intended as context
   for another AI agent or engineer to reason about improvements.
+
+## Distributed Verifier Coordination (new)
+
+A lightweight facilitator service now exists at `tools/fto_distributed_facilitator.py`.
+It is intended to run on a small VM and coordinate verifier batch leasing across
+many Linux/Windows GPU workers. It also exposes a monitor-focused overview API
+for active workers, worker-to-batch assignment, GPU hardware labels, per-worker
+batch rate, and overall campaign throughput.
 
 ## Near-Term Priorities
 
