@@ -2,6 +2,7 @@
 setlocal
 
 if "%BUILD_DIR%"=="" set BUILD_DIR=build
+if "%FTO_RELEASE_VERSION%"=="" set FTO_RELEASE_VERSION=0.1.0
 set CUDA_ARCH=native
 if not "%~1"=="" set CUDA_ARCH=%~1
 
@@ -16,7 +17,7 @@ if errorlevel 1 (
   )
 )
 
-cmake -S . -B %BUILD_DIR% -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DFTO_CUDA_ARCHITECTURES=%CUDA_ARCH%
+cmake -S . -B %BUILD_DIR% -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DFTO_CUDA_ARCHITECTURES=%CUDA_ARCH% -DFTO_RELEASE_VERSION=%FTO_RELEASE_VERSION%
 if errorlevel 1 exit /b %errorlevel%
 
 cmake --build %BUILD_DIR% --config Release

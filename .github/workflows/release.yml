@@ -47,11 +47,24 @@ jobs:
         with:
           arch: x64
 
+      - name: Resolve package version
+        id: package_version
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            $tag = "${{ inputs.tag }}"
+          } else {
+            $tag = "${{ github.ref_name }}"
+          }
+          $version = $tag -replace '^v', ''
+          "version=$version" >> $env:GITHUB_OUTPUT
+
       - name: Configure
         run: >
           cmake -S . -B build
           -G "${{ matrix.generator }}"
           -DCMAKE_BUILD_TYPE=Release
+          -DFTO_RELEASE_VERSION=${{ steps.package_version.outputs.version }}
           -DFTO_CUDA_ARCHITECTURES=86
 
       - name: Build
