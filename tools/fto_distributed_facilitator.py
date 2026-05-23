@@ -248,6 +248,15 @@ class CampaignState:
     def claim_batch(self, worker_id: str) -> BatchLease | None:
         with self._lock:
             self._expire_stale_leases()
+            for lease in sorted(self.leases.values(), key=lambda item: item.batch_id):
+                if lease.worker_id == worker_id and lease.status == "claimed":
+                    worker = self.workers.get(worker_id)
+                    if worker:
+                        worker.current_batch = lease.batch_id
+                        worker.status = "working"
+                        worker.last_seen = utc_now()
+                    self._save_state_locked()
+                    return lease
             self._advance_next_batch_locked()
             if self.next_batch > self.batch_end:
                 return None

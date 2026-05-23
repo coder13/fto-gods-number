@@ -55,6 +55,11 @@ struct AppState {
     std::filesystem::path app_dir;
 };
 
+struct SavedAppState {
+    bool auto_start = false;
+    std::string facilitator = kDefaultFacilitatorUrl;
+};
+
 std::string json_escape(const std::string& value) {
     std::string out;
     for (char c : value) {
@@ -65,6 +70,76 @@ std::string json_escape(const std::string& value) {
         else out += c;
     }
     return out;
+}
+
+std::string json_string_value(const std::string& body, const std::string& key, const std::string& fallback) {
+    const std::string needle = "\"" + key + "\"";
+    size_t pos = body.find(needle);
+    if (pos == std::string::npos) return fallback;
+    pos = body.find(':', pos);
+    if (pos == std::string::npos) return fallback;
+    pos = body.find('"', pos);
+    if (pos == std::string::npos) return fallback;
+    ++pos;
+    std::string out;
+    bool escaped = false;
+    for (; pos < body.size(); ++pos) {
+        const char c = body[pos];
+        if (escaped) {
+            out += c;
+            escaped = false;
+        } else if (c == '\\') {
+            escaped = true;
+        } else if (c == '"') {
+            return out;
+        } else {
+            out += c;
+        }
+    }
+    return fallback;
+}
+
+bool json_bool_value(const std::string& body, const std::string& key, bool fallback) {
+    const std::string needle = "\"" + key + "\"";
+    size_t pos = body.find(needle);
+    if (pos == std::string::npos) return fallback;
+    pos = body.find(':', pos);
+    if (pos == std::string::npos) return fallback;
+    ++pos;
+    while (pos < body.size() && std::isspace(static_cast<unsigned char>(body[pos]))) ++pos;
+    if (body.compare(pos, 4, "true") == 0) return true;
+    if (body.compare(pos, 5, "false") == 0) return false;
+    return fallback;
+}
+
+std::filesystem::path client_state_path(const std::filesystem::path& root) {
+    return root / "data" / "client_app_state.json";
+}
+
+SavedAppState load_client_state(const std::filesystem::path& root) {
+    SavedAppState saved;
+    std::ifstream in(client_state_path(root));
+    if (!in) return saved;
+    std::string body((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    saved.auto_start = json_bool_value(body, "auto_start", false);
+    saved.facilitator = json_string_value(body, "facilitator", kDefaultFacilitatorUrl);
+    if (saved.facilitator.empty()) saved.facilitator = kDefaultFacilitatorUrl;
+    return saved;
+}
+
+void save_client_state(const std::filesystem::path& root, const std::string& facilitator, bool auto_start) {
+    std::filesystem::create_directories(client_state_path(root).parent_path());
+    const auto target = client_state_path(root);
+    const auto tmp = target.string() + ".tmp";
+    std::ofstream out(tmp, std::ios::binary);
+    out << "{\n"
+        << "  \"auto_start\": " << (auto_start ? "true" : "false") << ",\n"
+        << "  \"facilitator\": \"" << json_escape(facilitator) << "\"\n"
+        << "}\n";
+    out.close();
+    std::error_code ec;
+    std::filesystem::remove(target, ec);
+    std::filesystem::rename(tmp, target);
 }
 
 std::string url_decode(const std::string& value) {
@@ -266,6 +341,7 @@ void start_worker(AppState& state, const std::string& facilitator) {
                 app_dir = state.app_dir;
             }
             const auto root = choose_root(app_dir);
+            save_client_state(root, facilitator, true);
             const auto default_build = root / "build";
             const bool helper_next_to_app =
                 std::filesystem::exists(app_dir / "fto_facilitator_worker.exe") ||
@@ -304,6 +380,18 @@ void start_worker(AppState& state, const std::string& facilitator) {
                 std::this_thread::sleep_for(std::chrono::seconds(kWorkerRetrySeconds));
             }
         } catch (const std::exception& e) {
+            std::filesystem::path app_dir;
+            std::string facilitator_value;
+            {
+                std::lock_guard<std::mutex> lock(state.mutex);
+                app_dir = state.app_dir;
+                facilitator_value = state.facilitator.empty() ? kDefaultFacilitatorUrl : state.facilitator;
+            }
+            const auto root = choose_root(app_dir);
+            try {
+                save_client_state(root, facilitator_value, false);
+            } catch (...) {
+            }
             std::lock_guard<std::mutex> lock(state.mutex);
             state.running = false;
             state.status = "failed";
@@ -388,6 +476,9 @@ int main(int argc, char** argv) {
         SocketRuntime sockets;
         AppState state;
         state.app_dir = app_dir;
+        const auto root = choose_root(app_dir);
+        const SavedAppState saved = load_client_state(root);
+        state.facilitator = saved.facilitator;
         socket_handle server = socket(AF_INET, SOCK_STREAM, 0);
         if (server == invalid_socket_handle) throw std::runtime_error("could not create UI socket");
         int yes = 1;
@@ -402,6 +493,9 @@ int main(int argc, char** argv) {
         if (listen(server, 16) != 0) throw std::runtime_error("could not listen on local UI port");
         open_browser("http://127.0.0.1:8766/");
         std::cout << "FTO client UI: http://127.0.0.1:8766/\n";
+        if (saved.auto_start) {
+            start_worker(state, saved.facilitator);
+        }
         while (true) {
             socket_handle client = accept(server, nullptr, nullptr);
             if (client == invalid_socket_handle) continue;

@@ -168,7 +168,11 @@ facilitator URL is hardcoded as `http://165.227.205.143` for release users,
 while local testing can still override it. The worker gets case file, shard
 count, shard index, and verifier flags from facilitator job claims. The app
 keeps retrying once per minute when the facilitator is unavailable or out of
-jobs, so release users can leave it running unattended. Built
+jobs, and it persists its last started facilitator so reopening the UI resumes
+the worker automatically. The facilitator also reissues an existing claimed
+batch to the same worker after a client restart, letting `fto_verify_cases`
+resume from its checkpoint instead of waiting for lease expiry or moving to a
+different batch. Built
 binaries and release zips are generated artifacts and must not be committed.
 GitHub release bundles are CPU-only for hosted-runner portability; CUDA remains
 enabled by default for source builds.
