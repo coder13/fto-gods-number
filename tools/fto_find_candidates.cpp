@@ -1898,10 +1898,12 @@ int main(int argc, char** argv) {
                     const auto gpu_wait_start = std::chrono::steady_clock::now();
                     CandidateGpuRankMutationScores gpu_scores = rank_worker.get();
                     const auto gpu_done_time = std::chrono::steady_clock::now();
-                    const auto cpu_work_ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-                        gpu_wait_start - gpu_submit_time).count();
-                    const auto cpu_wait_ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-                        gpu_done_time - gpu_wait_start).count();
+                    const auto cpu_work_ms = static_cast<long long>(
+                        std::chrono::duration_cast<std::chrono::milliseconds>(
+                            gpu_wait_start - gpu_submit_time).count());
+                    const auto cpu_wait_ms = static_cast<long long>(
+                        std::chrono::duration_cast<std::chrono::milliseconds>(
+                            gpu_done_time - gpu_wait_start).count());
                     const auto gpu_window_ms = static_cast<long long>(gpu_scores.worker_elapsed_ms);
                     const auto cpu_overlap_ms = std::min(cpu_work_ms, gpu_window_ms);
                     scoring_stats.gpu_rank_mutation_window_ms += static_cast<uint64_t>(gpu_window_ms);
@@ -2120,10 +2122,12 @@ int main(int argc, char** argv) {
                 const auto gpu_wait_start = std::chrono::steady_clock::now();
                 CandidateGpuRankMutationScores gpu_scores = rank_worker.get();
                 const auto gpu_done_time = std::chrono::steady_clock::now();
-                const auto cpu_work_ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-                    gpu_wait_start - gpu_submit_time).count();
-                const auto cpu_wait_ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-                    gpu_done_time - gpu_wait_start).count();
+                const auto cpu_work_ms = static_cast<long long>(
+                    std::chrono::duration_cast<std::chrono::milliseconds>(
+                        gpu_wait_start - gpu_submit_time).count());
+                const auto cpu_wait_ms = static_cast<long long>(
+                    std::chrono::duration_cast<std::chrono::milliseconds>(
+                        gpu_done_time - gpu_wait_start).count());
                 const auto gpu_window_ms = static_cast<long long>(gpu_scores.worker_elapsed_ms);
                 const auto cpu_overlap_ms = std::min(cpu_work_ms, gpu_window_ms);
                 scoring_stats.gpu_rank_mutation_window_ms += static_cast<uint64_t>(gpu_window_ms);
