@@ -19,59 +19,86 @@ The first milestone provides:
 - a batch verifier for reusable hard-position case files
 - a deterministic random candidate finder for harder-state hunting
 - a handoff manifest/checker for moving artifacts between GPUs
-- a small CLI and test executable
+- a double-clickable worker client app, supporting CLIs, and test executable
 
 Large generated tables belong in `data/` and should not be committed.
 
-## Build
+## Run The Worker App
 
-PowerShell:
+There are two supported user paths:
 
-```powershell
-.\build.ps1
+- Release users download the binary bundle and open `fto_client_app`.
+- Source users clone the repo, build once, then open the same app from `build/`.
+
+The app opens a small local browser UI. Paste the facilitator URL, press
+`Start Worker`, and leave the app running. The app prepares missing local PDB
+tables, asks the facilitator for verifier jobs, runs each claimed job, and
+writes proof/log artifacts under `data/`.
+
+## Build From Source
+
+Windows:
+
+```bat
+make.bat
 ```
 
-That script uses `cmake` from PATH when available, and otherwise falls back to
-Visual Studio's bundled CMake. If you just installed CMake and `cmake` is still
-not found, open a new terminal or restart the app so it picks up the new PATH.
-By default it builds for CUDA architecture `86`, matching the local RTX 3050.
-Override with `.\build.ps1 -CudaArch 89` for Ada-class Windows builds.
-
-Linux GPU VM:
+Linux:
 
 ```bash
-chmod +x tools/setup_linux_gpu.sh
-./tools/setup_linux_gpu.sh --cuda-arch native
+chmod +x make.sh
+./make.sh
 ```
 
-See [docs/cloud-gpu-vm-setup.md](docs/cloud-gpu-vm-setup.md) for the full
-cloud VM handoff flow, including the artifact bundle and lower22 benchmark
-command.
+Pass a CUDA architecture as the first argument when needed:
+
+```bash
+./make.sh 89
+```
+
+The default CUDA architecture is `native`. Use `86` for RTX 3050, `89` for
+Ada/L4/L40S/4090, or `90` for H100/H200.
+
+After building, open:
+
+```text
+build\fto_client_app.exe
+```
+
+on Windows, or:
+
+```bash
+./build/fto_client_app
+```
+
+on Linux.
+
+## PDB Tables
+
+Generated PDB tables are intentionally not tracked in git. A fresh clone starts
+without `data/edge_full_3050.pdb` or the 8 `data/bridges/center_bridge_*.pdb`
+files. The worker app runs `fto_prepare_pdbs` automatically before claiming
+work. This may take a while on a new machine, but the generated tables are
+reused on later runs.
 
 ## Quick Checks
 
-```powershell
-.\build\fto_tests.exe
-.\build\fto_tool.exe info
-.\build\fto_tool.exe cuda-info
-.\build\fto_tool.exe center-pdb-info
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 6
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 3 --expect-depth 3
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 2 --expect-no-solution-through 2
-.\build\fto_verify_cases.exe --cases tests\cases\shallow_cases.txt
-.\build\fto_find_candidates.exe --samples 1000 --scramble-length 30 --keep 10 --seed 20260504
-.\build\fto_handoff_manifest.exe --verify --out data\handoff_manifest.txt
-.\build\fto_tool.exe edge-pdb --max-depth 4 --out data\edge_d4.pdb --byte --gpu --validate
+```text
+build/fto_tests
+build/fto_tool info
+build/fto_tool cuda-info
+build/fto_verify_cases --cases tests/cases/shallow_cases.txt
+build/fto_handoff_manifest --verify --out data/handoff_manifest.txt
 ```
 
 The solver uses exact in-memory vertex and center-orbit PDBs by default.
 Disable them when comparing search behavior:
 
-```powershell
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 3 --no-vertex-pdb
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 3 --no-center-pdb
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 3 --no-center-pair-pdb
-.\build\fto_tool.exe solve --scramble "R U F" --max-depth 3 --no-move-ordering
+```text
+build/fto_tool solve --scramble "R U F" --max-depth 3 --no-vertex-pdb
+build/fto_tool solve --scramble "R U F" --max-depth 3 --no-center-pdb
+build/fto_tool solve --scramble "R U F" --max-depth 3 --no-center-pair-pdb
+build/fto_tool solve --scramble "R U F" --max-depth 3 --no-move-ordering
 ```
 
 `--expect-depth N` makes the command succeed only when IDA* proves an exact
@@ -99,8 +126,8 @@ results, and the final pass/fail summary.
 For deliberate deep lower-bound probes, add GPU prefix filtering and the
 bounded GPU IDA suffix search:
 
-```powershell
-.\build\fto_verify_cases.exe --cases tests\cases\candidate_lower18.txt --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144 --jsonl --proof-out data\proofs\candidate_lower18.jsonl
+```text
+build/fto_verify_cases --cases tests/cases/candidate_lower18.txt --gpu-prefix-depth 5 --gpu-prefix-batch 262144 --gpu-recursive-ida --gpu-recursive-depth 12 --gpu-recursive-batch 262144 --jsonl --proof-out data/proofs/candidate_lower18.jsonl
 ```
 
 The GPU prefix path generates a fixed-depth prefix frontier, scores edge plus
@@ -118,9 +145,10 @@ standard `data\bridges\center_bridge_*.pdb` files when they exist. Pass
 that convention.
 
 
-## Distributed Verifier Facilitator (multi-machine)
+## Distributed Verifier Facilitator
 
-For distributed lower-bound verification, run a small coordinator service on a cheap VM:
+The facilitator is infrastructure for campaign operators, not the public worker
+app. It can run on a small VM and lease verifier batches to many machines:
 
 ```bash
 python3 tools/fto_distributed_facilitator.py --batch-start 0 --batch-end 999999 --port 8080
@@ -140,13 +168,9 @@ This facilitator provides:
 - overview telemetry (`/api/overview`) for active workers, worker-to-batch mapping, worker hardware, per-worker throughput, and aggregate batches/sec
 - a built-in minimal monitor page at `/` for live campaign visibility
 
-Suggested worker loop:
-
-1. send heartbeat with `worker_id`, `gpu`, `batches_per_sec`, and `current_batch`
-2. claim a batch id
-3. run `fto_verify_cases` for that batch slice
-4. mark batch complete
-5. repeat until `done=true`
+Workers normally connect through `fto_client_app`; it sends heartbeats, claims
+jobs, runs the verifier with the job details returned by the facilitator, and
+marks batches complete.
 
 `fto_verify_cases` now supports case-level sharding directly:
 
@@ -159,6 +183,20 @@ This runs only cases where `case_index % 64 == 17`, so distributed workers can
 share one common case file while proving disjoint subsets without overlap.
 
 This keeps coordinator compute requirements tiny while allowing Linux/Windows GPU workers (primarily NVIDIA) to churn in parallel on distinct verifier batches.
+
+## Release Bundles
+
+Do not commit built binaries. Release bundles are generated from the build tree
+and attached to GitHub Releases.
+
+After a Release build, create a zip with:
+
+```bash
+cmake --build build --target package --config Release
+```
+
+The zip contains the worker UI and the helper executables it launches. Release
+users should download that zip, extract it, and open `fto_client_app`.
 
 ## Candidate Search
 
@@ -230,7 +268,6 @@ heuristics without attempting the full regular-center coordinate:
 
 ```powershell
 .\build\fto_center_bridge_pdb.exe --full-orbit 0 --mask-orbit 1 --mask-color 0 --out data\bridges\center_bridge_o0_m1_c0.pdb --gpu --progress --validate
-.\tools\run_center_bridge_set_3050.ps1 -Gpu -Validate
 .\build\fto_find_candidates.exe --mode hill-climb --restarts 100 --steps 100 --keep 20 --edge-pdb data\edge_full_3050.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c0.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c1.pdb --diversity edge-bridge --jsonl
 .\build\fto_find_candidates.exe --mode center-bridge-frontier --samples 1000 --keep 100 --edge-pdb data\edge_full_3050.pdb --center-bridge-pdb data\bridges\center_bridge_o0_m1_c0.pdb --jsonl --candidates-out data\candidates\center_bridge_frontier.jsonl
 ```
@@ -320,24 +357,6 @@ center-bridge projections, and the GPU worker reuses device buffers across beam
 steps. That keeps long beam runs from paying device allocation cost for every
 batch.
 
-To use more CPU, `tools\run_parallel_multiday_3050.ps1` runs several
-independent hill-climb chunks at once. Each worker writes its own candidate,
-case, proof, and log files; the manifest is refreshed at the start and end:
-
-```powershell
-.\tools\run_parallel_multiday_3050.ps1 -ParallelChunks 2 -Chunks 288 -RestartsPerChunk 2500 -StepsPerRestart 5000 -KeepPerChunk 500 -ScrambleLength 75 -ProgressEvery 100000 -EdgePdb data\edge_full_3050.pdb -CenterBridgePdb data\bridges\center_bridge_o0_m1_c0.pdb,data\bridges\center_bridge_o0_m1_c1.pdb,data\bridges\center_bridge_o0_m1_c2.pdb,data\bridges\center_bridge_o0_m1_c3.pdb,data\bridges\center_bridge_o1_m0_c0.pdb,data\bridges\center_bridge_o1_m0_c1.pdb,data\bridges\center_bridge_o1_m0_c2.pdb,data\bridges\center_bridge_o1_m0_c3.pdb -Diversity edge-bridge
-```
-
-Add `-NeighborsPerStep 8 -GpuScoreBatch 8` or larger matched values to the
-overnight, multiday, or parallel runners when the goal is better hill-climb
-decisions rather than maximum restart count. Use `-Mode gpu-rank-walk` for
-single-walk rank mutation or `-Mode gpu-rank-beam -ActiveWalks N` for larger
-GPU-fed population search. Add `-GpuProgress` when you want the GPU submit/done
-events echoed live as well as written into chunk logs. Runner logs record
-`neighbors_per_step`, `gpu_score_batch`, and compute `evaluations_per_chunk` as
-`restarts * (1 + steps * neighbors_per_step)` for hill-climb/walk modes or
-`active_walks + steps * active_walks * neighbors_per_step` for beam mode.
-
 To compare candidate GPU scoring throughput across machines, use
 `fto_benchmark_candidates`. It keeps the edge and bridge tables resident on the
 GPU and times the scoring kernel used by random sweeps and GPU-batched
@@ -406,96 +425,6 @@ so the monitor has live log output plus durable checkpoint progress if the
 browser refreshes or the job is interrupted. If the machine is not on a trusted
 private network, access the monitor through SSH tunneling or a VPN instead of
 exposing the port publicly.
-
-For an overnight 3050-friendly candidate campaign from the current verified
-full edge table, use:
-
-```powershell
-.\tools\run_overnight_3050.ps1
-```
-
-That script verifies the handoff manifest, runs a long hill-climb candidate
-search with `data\edge_full_3050.pdb`, extracts lower-bound cases, verifies
-them into `data\proofs\`, refreshes `data\handoff_manifest.txt`, and writes a
-live log under `data\logs\` for the web monitor.
-
-For a cancel-anytime multi-day run, use the chunked runner:
-
-```powershell
-.\tools\run_multiday_3050.ps1 -Chunks 288 -RestartsPerChunk 1000 -StepsPerRestart 1000 -KeepPerChunk 250 -ProgressEvery 10000
-```
-
-Each chunk evaluates about 1,001,000 candidates, then writes its own candidate
-JSONL, extracted case file, proof JSONL, chunk log, and refreshed manifest. If
-you stop the script with `Ctrl+C`, every completed chunk remains useful and
-checksum-tracked.
-
-For a heavier couple-day campaign, use larger chunks so the run spends more time
-searching and less time refreshing manifests:
-
-```powershell
-.\tools\run_multiday_3050.ps1 -Chunks 288 -RestartsPerChunk 5000 -StepsPerRestart 5000 -KeepPerChunk 500 -ScrambleLength 75 -ProgressEvery 100000
-```
-
-Each heavy chunk evaluates about 25,005,000 candidates. Canceling still loses
-only the active chunk.
-
-To resume the newest stopped multi-day run from the first incomplete chunk, use
-the same search parameters with `-ResumeLatest`:
-
-```powershell
-.\tools\run_multiday_3050.ps1 -ResumeLatest -Chunks 288 -RestartsPerChunk 5000 -StepsPerRestart 5000 -KeepPerChunk 500 -ScrambleLength 75 -ProgressEvery 100000
-```
-
-To resume a specific run, pass its run name:
-
-```powershell
-.\tools\run_multiday_3050.ps1 -RunName multiday_3050_hillclimb_20260504_195423 -Chunks 288 -RestartsPerChunk 5000 -StepsPerRestart 5000 -KeepPerChunk 500 -ScrambleLength 75 -ProgressEvery 100000
-```
-
-For the current lower-bound push, use the GPU beam campaign runner. It uses the
-full edge table, all 8 center-bridge PDBs, `gpu-rank-beam`,
-`--gpu-target-batch`, GPU projection prefiltering, chunked candidate reports,
-case extraction, optional chunk verification, and periodic deep probes of the
-best candidates:
-
-```powershell
-.\tools\run_lower_bound_campaign_3050.ps1
-```
-
-The default campaign sends about one million rank mutations to the GPU per beam
-step and keeps only the strongest projection survivors for CPU full-state
-scoring. Completed chunks remain useful if the run is canceled. Resume with the
-same run name:
-
-```powershell
-.\tools\run_lower_bound_campaign_3050.ps1 -RunName lower_bound_gpu_beam_3050_YYYYMMDD_HHMMSS -ResumeExisting -StartChunk 12
-```
-
-GPU submit/done timing is always written to each chunk's `.progress.log` for
-the web monitor. Add `-GpuProgress` only when you also want those timing lines
-echoed live in the production console.
-Periodic deep probes launched by the campaign use verifier GPU prefix filtering
-and bounded GPU IDA suffix search by default (`-ProbeGpuPrefixDepth 5`,
-`-ProbeGpuRecursiveIda $true`, `-ProbeGpuRecursiveDepth 12`). Routine per-chunk
-case verification keeps prefixing off unless `-ChunkVerifyGpuPrefixDepth N` is
-supplied.
-
-Add `-NtfyTopic your-topic-name` to send ntfy.sh alerts the first time proof
-reports show `proved_no_solution_through=14` and
-`proved_no_solution_through=15`. Those correspond to certified lower bounds 15
-and 16:
-
-```powershell
-.\tools\run_lower_bound_campaign_3050.ps1 -NtfyTopic your-topic-name
-```
-
-To attach proof-milestone alerts to an already-running campaign from another
-terminal, use:
-
-```powershell
-.\tools\watch_heuristic_ntfy.ps1 -RunName lower_bound_gpu_beam_3050_YYYYMMDD_HHMMSS -NtfyTopic your-topic-name
-```
 
 Long CUDA PDB jobs can checkpoint after each completed BFS layer:
 

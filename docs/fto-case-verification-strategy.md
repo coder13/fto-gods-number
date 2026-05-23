@@ -348,7 +348,7 @@ much more expensive than others.
 
 ## Benchmark Strategy
 
-Use `tools\benchmark_verify.ps1` before and after verifier changes. Compare the
+Use `fto_verify_cases` directly before and after verifier changes. Compare the
 same case, same depth, same PDBs, and same GPU knobs.
 
 Useful profiles:

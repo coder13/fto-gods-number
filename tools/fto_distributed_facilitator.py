@@ -55,11 +55,22 @@ class WorkerState:
 
 
 class CampaignState:
-    def __init__(self, batch_start: int, batch_end: int, lease_timeout_sec: int = 300) -> None:
+    def __init__(
+        self,
+        batch_start: int,
+        batch_end: int,
+        lease_timeout_sec: int = 300,
+        case_file: str = "tests/cases/shallow_cases.txt",
+        case_batch_count: int | None = None,
+        verifier_args: list[str] | None = None,
+    ) -> None:
         self.batch_start = batch_start
         self.batch_end = batch_end
         self.next_batch = batch_start
         self.lease_timeout_sec = lease_timeout_sec
+        self.case_file = case_file
+        self.case_batch_count = case_batch_count or (batch_end - batch_start + 1)
+        self.verifier_args = verifier_args or []
         self._lock = threading.Lock()
         self.workers: dict[str, WorkerState] = {}
         self.leases: dict[int, BatchLease] = {}
@@ -188,6 +199,9 @@ class CampaignState:
                     "next_batch": self.next_batch,
                     "remaining_batches": max(0, self.batch_end - self.next_batch + 1),
                     "completed_batches": sum(1 for lease in self.completed if lease.status == "completed"),
+                    "case_file": self.case_file,
+                    "case_batch_count": self.case_batch_count,
+                    "verifier_args": self.verifier_args,
                 },
                 "workers": {
                     "active": active_workers,
@@ -206,6 +220,9 @@ class Handler(BaseHTTPRequestHandler):
     state: CampaignState
     static_dir = FACILITATOR_STATIC_DIR
     shared_static_dir = SHARED_MONITOR_STATIC_DIR
+
+    def log_message(self, format: str, *args: Any) -> None:
+        return
 
     def _send_json(self, body: dict[str, Any], status: HTTPStatus = HTTPStatus.OK) -> None:
         raw = json.dumps(body, indent=2).encode("utf-8")
@@ -275,7 +292,19 @@ class Handler(BaseHTTPRequestHandler):
                 if lease is None:
                     self._send_json({"ok": True, "done": True, "batch_id": None})
                 else:
-                    self._send_json({"ok": True, "done": False, "batch_id": lease.batch_id, "claimed_at": utc_iso(lease.claimed_at)})
+                    self._send_json({
+                        "ok": True,
+                        "done": False,
+                        "batch_id": lease.batch_id,
+                        "claimed_at": utc_iso(lease.claimed_at),
+                        "job": {
+                            "kind": "verify_cases",
+                            "case_file": self.state.case_file,
+                            "case_batch_count": self.state.case_batch_count,
+                            "case_batch_index": lease.batch_id % self.state.case_batch_count,
+                            "verifier_args": self.state.verifier_args,
+                        },
+                    })
                 return
             if path == "/api/batches/complete":
                 lease = self.state.complete_batch(payload)
@@ -293,12 +322,27 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--batch-start", type=int, default=0)
     parser.add_argument("--batch-end", type=int, required=True)
     parser.add_argument("--lease-timeout-sec", type=int, default=300)
+    parser.add_argument("--case-file", default="tests/cases/shallow_cases.txt")
+    parser.add_argument("--case-batch-count", type=int, default=0)
+    parser.add_argument(
+        "--verifier-arg",
+        action="append",
+        default=[],
+        help="Extra verifier argument to include in claimed jobs. Repeat for each token.",
+    )
     return parser
 
 
 def main() -> int:
     args = build_arg_parser().parse_args()
-    state = CampaignState(args.batch_start, args.batch_end, lease_timeout_sec=args.lease_timeout_sec)
+    state = CampaignState(
+        args.batch_start,
+        args.batch_end,
+        lease_timeout_sec=args.lease_timeout_sec,
+        case_file=args.case_file,
+        case_batch_count=args.case_batch_count or None,
+        verifier_args=args.verifier_arg,
+    )
     Handler.state = state
     server = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"facilitator listening on http://{args.host}:{args.port} batches={args.batch_start}..{args.batch_end}")

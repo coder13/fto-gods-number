@@ -102,14 +102,12 @@ prefixes, writes normal checkpoint/metrics/branch-ledger sidecars, reports the
 case as `status=partial`, and never claims a completed proof for the active
 depth.
 
-Verifier benchmarking is available through `tools\benchmark_verify.ps1`. Use it
-before and after verifier changes to compare `cpu`, `gpu-prefix`, and
-`gpu-recursive` profiles on the same case file. The first smoke baseline is
-recorded in `docs/progress.md`; it proves the benchmark harness and GPU
-recursive path are working. The 2026-05-19 lower22-shaped bounded benchmarks
-are the current serious 3050 baseline: use `-GpuPrefixDepth 5
--GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 -GpuLegacyHeuristic` for deep
-verifier probes unless a fresh benchmark says otherwise. The best four-survivor
+Verifier benchmarking should use the compiled verifier directly or a local
+operator harness outside the tracked source tree. The 2026-05-19
+lower22-shaped bounded benchmarks are the current serious 3050 baseline: use
+`--gpu-prefix-depth 5 --gpu-recursive-depth 12 --gpu-recursive-batch 262144
+--gpu-legacy-heuristic` for deep verifier probes unless a fresh benchmark says
+otherwise. The best four-survivor
 bounded sample used automatic checkpoint cadence and completed in about 64.2s
 wall / 51.7s case time; forcing `--checkpoint-survivors 1` was slower and
 should be reserved for resume smoke tests, not production.
@@ -159,6 +157,14 @@ many Linux/Windows GPU workers. It also exposes a monitor-focused overview API
 for active workers, worker-to-batch assignment, GPU hardware labels, per-worker
 batch rate, and overall campaign throughput.
 
+The release-facing worker is `fto_client_app`. Binary users download a GitHub
+Release zip and open that app. Source users run `make.bat` on Windows or
+`make.sh` on Linux, then open the built app. The app owns PDB preparation via
+`fto_prepare_pdbs` and then launches `fto_facilitator_worker`, which gets case
+file, shard count, shard index, and verifier flags from facilitator job claims.
+Built binaries and release zips are generated artifacts and must not be
+committed.
+
 ## Near-Term Priorities
 
 1. Preserve the completed lower21 proof artifacts and regenerate the handoff
@@ -183,14 +189,8 @@ batch rate, and overall campaign throughput.
 
 Use these after implementation changes:
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
-.\build\fto_tests.exe
-.\build\fto_handoff_manifest.exe --root . --verify --out data\handoff_manifest.txt
-```
-
-For script-only changes, also parse touched PowerShell scripts with:
-
-```powershell
-$tokens=$null; $errors=$null; [System.Management.Automation.Language.Parser]::ParseFile('.\tools\script.ps1', [ref]$tokens, [ref]$errors) | Out-Null; if ($errors.Count -gt 0) { $errors | Format-List; exit 1 }
+```text
+make.bat
+build\fto_tests.exe
+build\fto_handoff_manifest.exe --root . --verify --out data\handoff_manifest.txt
 ```

@@ -29,6 +29,7 @@ add_library(fto_core
 
 target_include_directories(fto_core PUBLIC include)
 fto_set_cuda_architectures(fto_core)
+add_compile_definitions(NOMINMAX)
 
 if (MSVC)
     target_compile_options(fto_core PRIVATE $<$<COMPILE_LANGUAGE:CXX>:/W4 /permissive->)
@@ -67,9 +68,39 @@ fto_set_cuda_architectures(fto_mine_stabilizers)
 add_executable(fto_extract_cases tools/fto_extract_cases.cpp)
 fto_set_cuda_architectures(fto_extract_cases)
 
+add_executable(fto_prepare_pdbs tools/fto_prepare_pdbs.cpp)
+
+add_executable(fto_facilitator_worker tools/fto_facilitator_worker.cpp)
+
+add_executable(fto_client_app tools/fto_client_app.cpp)
+
+if (WIN32)
+    target_link_libraries(fto_facilitator_worker PRIVATE ws2_32)
+    target_link_libraries(fto_client_app PRIVATE ws2_32)
+endif()
+
 add_executable(fto_tests tests/fto_tests.cpp)
 target_link_libraries(fto_tests PRIVATE fto_core)
 fto_set_cuda_architectures(fto_tests)
+
+install(TARGETS
+    fto_tool
+    fto_verify_cases
+    fto_center_bridge_pdb
+    fto_handoff_manifest
+    fto_prepare_pdbs
+    fto_facilitator_worker
+    fto_client_app
+    RUNTIME DESTINATION .)
+install(DIRECTORY tests/cases DESTINATION tests)
+
+set(CPACK_PACKAGE_NAME "fto-worker")
+set(CPACK_PACKAGE_VENDOR "FTO God's Number Workbench")
+set(CPACK_PACKAGE_VERSION "0.1.0")
+set(CPACK_PACKAGE_FILE_NAME
+    "${CPACK_PACKAGE_NAME}-${CPACK_PACKAGE_VERSION}-${CMAKE_SYSTEM_NAME}-${CMAKE_SYSTEM_PROCESSOR}")
+set(CPACK_GENERATOR "ZIP")
+include(CPack)
 
 enable_testing()
 add_test(NAME fto_tests COMMAND fto_tests)

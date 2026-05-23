@@ -108,16 +108,8 @@ Linux GPU build is ready.
 
 Next steps after copying the VM artifact bundle:
   ${BUILD_DIR}/fto_handoff_manifest --root . --verify --out data/handoff_manifest.txt
-  pwsh -NoProfile -ExecutionPolicy Bypass -File ./tools/benchmark_verify.ps1 \\
-    -CasePath tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt \\
-    -Profile gpu-recursive -Iterations 1 \\
-    -RunName vm_lower22_p5_d12_4surv_legacy \\
-    -GpuPrefixDepth 5 -GpuPrefixBatch 262144 \\
-    -GpuRecursiveDepth 12 -GpuRecursiveBatch 262144 \\
-    -MaxActiveSurvivors 4 -StartDepth 21 -AssumeNoSolutionThrough 20 \\
-    -GpuLegacyHeuristic
 
-If PowerShell is not installed on the VM, run fto_verify_cases directly:
+Run fto_verify_cases directly:
   ${BUILD_DIR}/fto_verify_cases --cases tests/cases/lower_bound_gpu_beam_3050_20260505_183244_top01_lower22.txt \\
     --jsonl --proof-out data/benchmarks/vm_lower22_p5_d12_4surv_legacy.proof.jsonl \\
     --start-depth 21 --assume-no-solution-through 20 \\

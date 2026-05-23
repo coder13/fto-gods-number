@@ -3,6 +3,12 @@ out/
 build/
 build-*/
 build_*/
+dist/
+release/
+*.zip
+*.exe
+!build.bat
+!make.bat
 *.user
 *.suo
 *.pdb

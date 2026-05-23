@@ -545,13 +545,10 @@ checkpoint interval, and worker count can change without losing completed work.
 
 ## Campaign Orchestration
 
-The long-running campaign wrapper is:
-
-```text
-tools/run_lower_bound_campaign_3050.ps1
-```
-
-It orchestrates:
+Current release orchestration is facilitator-driven. The public worker app
+claims verifier jobs from the facilitator, and operator-side candidate/probe
+campaigns should use compiled tools or private local harnesses. Those
+operator harnesses orchestrate:
 
 ```text
 candidate-search chunks
@@ -564,15 +561,9 @@ ntfy.sh milestone alerts
 master and per-chunk logs
 ```
 
-The manual probe wrapper is:
-
-```text
-tools/probe_top_candidates.ps1
-```
-
-It selects top candidates from a run, applies optional gates, writes temporary
-case files, invokes `fto_verify_cases`, and can skip existing proofs only when
-the proof scramble matches the candidate.
+Manual probes select top candidates from a run, apply optional gates, write
+temporary case files, invoke `fto_verify_cases`, and can skip existing proofs
+only when the proof scramble matches the candidate.
 
 Probe gates are quality filters only:
 
@@ -692,13 +683,8 @@ build/fto_handoff_manifest.exe --root . --verify --out data/handoff_manifest.txt
 
 ## Benchmarking
 
-The main verifier benchmark wrapper is:
-
-```text
-tools/benchmark_verify.ps1
-```
-
-It compares profiles such as:
+Verifier benchmarking should run `fto_verify_cases` directly with fixed inputs
+and fixed GPU knobs. Compare profiles such as:
 
 ```text
 cpu
@@ -746,7 +732,7 @@ lower19 proof:
 Core checks:
 
 ```text
-powershell -NoProfile -ExecutionPolicy Bypass -File ./build.ps1
+make.bat
 build/fto_tests.exe
 ctest --test-dir build --output-on-failure
 build/fto_handoff_manifest.exe --root . --verify --out data/handoff_manifest.txt

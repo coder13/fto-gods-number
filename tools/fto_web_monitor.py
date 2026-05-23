@@ -28,16 +28,11 @@ FTO_PROCESS_NAMES = (
     "fto_verify_cases",
     "fto_handoff_manifest",
     "fto_extract_cases",
+    "fto_prepare_pdbs",
+    "fto_facilitator_worker",
+    "fto_client_app",
 )
-FTO_SCRIPT_NAMES = (
-    "run_lower_bound_campaign_3050.ps1",
-    "run_parallel_multiday_3050.ps1",
-    "run_multiday_3050.ps1",
-    "run_overnight_3050.ps1",
-    "probe_top_candidates.ps1",
-    "watch_candidate_logs.ps1",
-    "watch_heuristic_ntfy.ps1",
-)
+FTO_SCRIPT_NAMES: tuple[str, ...] = ()
 RECENT_SECONDS = 15 * 60
 TAIL_BYTES = 128 * 1024
 RATE_TAIL_BYTES = 32 * 1024
@@ -1709,14 +1704,7 @@ def attach_checkpoint_activity(processes: list[dict[str, Any]], root: Path) -> l
 
 def windows_processes() -> list[dict[str, Any]]:
     process_pattern = (
-        "fto_(tool|find_candidates|center_bridge_pdb|verify_cases|handoff_manifest|extract_cases)"
-        "|run_lower_bound_campaign_3050\\.ps1"
-        "|run_parallel_multiday_3050\\.ps1"
-        "|run_multiday_3050\\.ps1"
-        "|run_overnight_3050\\.ps1"
-        "|probe_top_candidates\\.ps1"
-        "|watch_candidate_logs\\.ps1"
-        "|watch_heuristic_ntfy\\.ps1"
+        "fto_(tool|find_candidates|center_bridge_pdb|verify_cases|handoff_manifest|extract_cases|prepare_pdbs|facilitator_worker|client_app)"
     )
     command = [
         "powershell",

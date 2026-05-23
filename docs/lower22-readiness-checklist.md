@@ -410,7 +410,7 @@ Do not start the long run until the items below have explicit evidence.
 
 ## 13. Command Is Captured Before Launch
 
-- [ ] The exact PowerShell command is saved in notes or a run log before launch.
+- [ ] The exact verifier command or facilitator job configuration is saved in notes or a run log before launch.
 
 - [ ] The command includes:
 

@@ -45,20 +45,14 @@ Useful explicit CUDA architectures:
 native: build for the GPU visible to CMake on this VM
 ```
 
-## Copy The Artifact Bundle
+## Copy Artifacts
 
-On Windows, create the bundle from the repo root:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\package_vm_handoff.ps1
-```
-
-Copy `out\fto_vm_handoff.zip` to the VM, then unpack it at the repository root:
+Generated PDB and proof artifacts are not committed. Copy selected `data/`
+artifacts to the VM with your normal transfer tool, then verify them at the
+repository root:
 
 ```bash
-unzip fto_vm_handoff.zip -d fto-gods-number
 cd fto-gods-number
-sha256sum -c VM_ARTIFACTS.sha256
 ./build-linux/fto_handoff_manifest --root . --verify --out data/handoff_manifest.txt
 ```
 
