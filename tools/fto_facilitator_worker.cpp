@@ -38,6 +38,24 @@ std::string json_escape(const std::string& value) {
     return out;
 }
 
+std::string compact_http_error(const HttpResponse& response) {
+    std::string body = response.body;
+    for (char& c : body) {
+        if (c == '\r' || c == '\n' || c == '\t') c = ' ';
+    }
+    const std::string message_open = "<p>Message: ";
+    const size_t message_start = body.find(message_open);
+    if (message_start != std::string::npos) {
+        const size_t value_start = message_start + message_open.size();
+        const size_t value_end = body.find("</p>", value_start);
+        if (value_end != std::string::npos) {
+            body = body.substr(value_start, value_end - value_start);
+        }
+    }
+    if (body.size() > 180) body = body.substr(0, 180) + "...";
+    return "HTTP " + std::to_string(response.status) + (body.empty() ? "" : ": " + body);
+}
+
 Url parse_http_url(const std::string& value) {
     const std::string prefix = "http://";
     if (value.rfind(prefix, 0) != 0) {
@@ -307,7 +325,7 @@ int main(int argc, char** argv) {
                 << ",\"status\":\"" << status << "\"}";
             const HttpResponse response = http_post(url, "/api/workers/heartbeat", body.str());
             if (response.status < 200 || response.status >= 300) {
-                throw std::runtime_error("heartbeat failed: " + response.body);
+                throw std::runtime_error("heartbeat failed: " + compact_http_error(response));
             }
         };
 
@@ -317,7 +335,7 @@ int main(int argc, char** argv) {
             const HttpResponse claim = http_post(url, "/api/batches/claim",
                 "{\"worker_id\":\"" + json_escape(worker_id) + "\"}");
             if (claim.status < 200 || claim.status >= 300) {
-                throw std::runtime_error("claim failed: " + claim.body);
+                throw std::runtime_error("claim failed: " + compact_http_error(claim));
             }
             if (body_has_true(claim.body, "done")) {
                 fto_runner::log_line(log, "worker_done reason=no_batches");
@@ -372,7 +390,7 @@ int main(int argc, char** argv) {
                 << "\",\"seconds\":" << batch_seconds << "}";
             const HttpResponse done = http_post(url, "/api/batches/complete", complete.str());
             if (done.status < 200 || done.status >= 300) {
-                throw std::runtime_error("complete failed: " + done.body);
+                throw std::runtime_error("complete failed: " + compact_http_error(done));
             }
             fto_runner::log_line(log, "batch_complete batch=" + std::to_string(batch_id) +
                 " proof=" + proof + " seconds=" + std::to_string(batch_seconds));
