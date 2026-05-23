@@ -232,8 +232,9 @@ class CampaignState:
             if lease.status != "claimed":
                 continue
             worker = self.workers.get(lease.worker_id)
+            lease_stale = (now - lease.claimed_at).total_seconds() > self.lease_timeout_sec
             worker_stale = worker is None or (now - worker.last_seen).total_seconds() > self.lease_timeout_sec
-            if worker_stale:
+            if lease_stale or worker_stale:
                 lease.status = "expired"
                 lease.completed_at = now
                 self.completed.append(lease)
