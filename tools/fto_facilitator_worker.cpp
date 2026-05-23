@@ -1,6 +1,8 @@
 #include "runner_common.h"
 
+#include <atomic>
 #include <cstdio>
+#include <thread>
 
 #ifdef _WIN32
 #include <winsock2.h>
@@ -371,7 +373,25 @@ int main(int argc, char** argv) {
                 verify_args.push_back(args.str("gpu-recursive-batch", "262144"));
             }
             if (args.boolean("gpu-legacy-heuristic")) verify_args.push_back("--gpu-legacy-heuristic");
+            std::atomic<bool> heartbeat_stop{false};
+            std::thread heartbeat_thread([&]() {
+                while (!heartbeat_stop.load()) {
+                    for (int i = 0; i < 30 && !heartbeat_stop.load(); ++i) {
+                        std::this_thread::sleep_for(std::chrono::seconds(1));
+                    }
+                    if (heartbeat_stop.load()) break;
+                    try {
+                        heartbeat("working", batch_id, 0.0);
+                    } catch (const std::exception& e) {
+                        fto_runner::log_line(
+                            log,
+                            "heartbeat_warning batch=" + std::to_string(batch_id) + " error=" + e.what());
+                    }
+                }
+            });
             const int code = fto_runner::run_logged(fto_runner::make_command(verify, verify_args), log);
+            heartbeat_stop.store(true);
+            heartbeat_thread.join();
             if (code != 0) {
                 heartbeat("failed", batch_id, 0.0);
                 return code;
