@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import mimetypes
 import threading
 import time
 from dataclasses import dataclass, field
@@ -18,6 +19,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+
+FACILITATOR_STATIC_DIR = Path(__file__).resolve().parent / "facilitator_monitor"
+SHARED_MONITOR_STATIC_DIR = Path(__file__).resolve().parent / "web_monitor"
 
 
 def utc_now() -> dt.datetime:
@@ -200,14 +204,44 @@ class CampaignState:
 
 class Handler(BaseHTTPRequestHandler):
     state: CampaignState
+    static_dir = FACILITATOR_STATIC_DIR
+    shared_static_dir = SHARED_MONITOR_STATIC_DIR
 
     def _send_json(self, body: dict[str, Any], status: HTTPStatus = HTTPStatus.OK) -> None:
         raw = json.dumps(body, indent=2).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(raw)))
         self.end_headers()
         self.wfile.write(raw)
+
+    def _send_static(self, request_path: str) -> None:
+        root = self.static_dir
+        if request_path.startswith("/shared/"):
+            root = self.shared_static_dir
+            request_path = request_path.removeprefix("/shared")
+        if request_path in {"", "/"}:
+            request_path = "/index.html"
+
+        target = (root / request_path.lstrip("/")).resolve()
+        try:
+            target.relative_to(root.resolve())
+        except ValueError:
+            self.send_error(HTTPStatus.NOT_FOUND)
+            return
+        if not target.exists() or not target.is_file():
+            self.send_error(HTTPStatus.NOT_FOUND)
+            return
+
+        data = target.read_bytes()
+        content_type = mimetypes.guess_type(target.name)[0] or "application/octet-stream"
+        self.send_response(HTTPStatus.OK)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
 
     def _read_json(self) -> dict[str, Any]:
         length = int(self.headers.get("Content-Length", "0"))
@@ -216,23 +250,14 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
-        if path == "/" or path == "/index.html":
-            html = """<!doctype html><html><head><meta charset='utf-8'><title>FTO Facilitator</title></head>
-<body><h1>FTO Distributed Verifier Monitor</h1><pre id='out'>loading...</pre>
-<script>
-setInterval(async ()=>{const r=await fetch('/api/overview');const j=await r.json();document.getElementById('out').textContent=JSON.stringify(j,null,2)},1500);
-</script></body></html>"""
-            data = html.encode("utf-8")
-            self.send_response(HTTPStatus.OK)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(data)))
-            self.end_headers()
-            self.wfile.write(data)
-            return
         if path == "/api/overview":
             self._send_json(self.state.overview())
             return
-        self._send_json({"error": "not found"}, status=HTTPStatus.NOT_FOUND)
+        if path.startswith("/api/"):
+            self._send_json({"error": "not found"}, status=HTTPStatus.NOT_FOUND)
+            return
+        self._send_static(path)
+        return
 
     def do_POST(self) -> None:  # noqa: N802
         path = urlparse(self.path).path

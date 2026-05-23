@@ -135,8 +135,8 @@ tools/start_facilitator_servers.sh --batch-start 0 --batch-end 999999 --facilita
 This facilitator provides:
 
 - worker heartbeats (`/api/workers/heartbeat`) with machine id, OS, GPU, current batch, and per-worker batch rate
-- batch leasing (`/api/batches/claim`) so many verifier machines can pull disjoint batch ids
-- batch completion (`/api/batches/complete`) with lease ownership checks
+- batch claiming (`/api/batches/claim`) so many verifier machines can pull disjoint batch ids
+- batch completion (`/api/batches/complete`) with batch ownership checks
 - overview telemetry (`/api/overview`) for active workers, worker-to-batch mapping, worker hardware, per-worker throughput, and aggregate batches/sec
 - a built-in minimal monitor page at `/` for live campaign visibility
 

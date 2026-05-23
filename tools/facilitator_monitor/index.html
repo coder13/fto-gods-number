@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141819">
+    <title>FTO Distributed Verifier Monitor</title>
+    <link rel="stylesheet" href="/shared/styles.css">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>FTO Distributed Verifier Monitor</h1>
+      </div>
+      <div class="controls">
+        <span id="topbarUpdate" class="topbar-update">Updating...</span>
+        <label class="toggle"><input id="autoRefresh" type="checkbox" checked> Auto refresh</label>
+        <button id="refreshButton" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary-band" aria-label="Distributed verifier status">
+        <div>
+          <span class="label">State</span>
+          <strong id="runState" class="run-state">Loading</strong>
+          <small id="runReason"></small>
+        </div>
+        <div>
+          <span class="label">Workers</span>
+          <strong id="activeWorkers">n/a</strong>
+          <small id="workerDetail"></small>
+        </div>
+        <div>
+          <span class="label">Batches</span>
+          <strong id="batchProgress">n/a</strong>
+          <small id="batchDetail"></small>
+        </div>
+        <div>
+          <span class="label">Throughput</span>
+          <strong id="throughput">n/a</strong>
+          <small id="throughputDetail"></small>
+        </div>
+        <div>
+          <span class="label">Batch Owners</span>
+          <strong id="ownershipCount">n/a</strong>
+          <small id="ownershipDetail"></small>
+        </div>
+        <div>
+          <span class="label">Updated</span>
+          <strong id="updatedAt">n/a</strong>
+          <small id="updatedDetail"></small>
+        </div>
+      </section>
+
+      <section class="job-stories" aria-label="Coordinator readout">
+        <article>
+          <span class="label">Queue</span>
+          <strong id="queueStory">Loading</strong>
+          <small id="queueDetail"></small>
+        </article>
+        <article>
+          <span class="label">Fleet</span>
+          <strong id="fleetStory">Loading</strong>
+          <small id="fleetDetail"></small>
+        </article>
+        <article>
+          <span class="label">ETA</span>
+          <strong id="etaStory">n/a</strong>
+          <small id="etaDetail"></small>
+        </article>
+      </section>
+
+      <section class="primary-section">
+        <div class="section-head">
+          <h2>Coordinator Readout</h2>
+          <span id="overviewSource" class="muted"></span>
+        </div>
+        <div class="progress-dashboard facilitator-dashboard">
+          <article class="progress-panel progress-panel-accent">
+            <span class="label">Completion</span>
+            <strong id="completionPercent">n/a</strong>
+            <div class="meter" aria-hidden="true"><span id="completionBar"></span></div>
+            <div class="progress-panel-rows">
+              <div><span>Completed</span><strong id="completedBatches">0</strong></div>
+              <div><span>Remaining</span><strong id="remainingBatches">0</strong></div>
+              <div><span>Next batch</span><strong id="nextBatch">0</strong></div>
+              <div><span>Range</span><strong id="batchRange">n/a</strong></div>
+            </div>
+          </article>
+          <article class="progress-panel">
+            <span class="label">Worker Health</span>
+            <strong id="workerHealth">n/a</strong>
+            <div class="progress-panel-rows">
+              <div><span>Active</span><strong id="workersActivePanel">0</strong></div>
+              <div><span>Registered</span><strong id="workersRegisteredPanel">0</strong></div>
+              <div><span>Stale</span><strong id="staleWorkers">0</strong></div>
+              <div><span>Working</span><strong id="workingWorkers">0</strong></div>
+            </div>
+          </article>
+          <article class="progress-panel">
+            <span class="label">Batch Ownership</span>
+            <strong id="ownershipPressure">n/a</strong>
+            <div class="progress-panel-rows">
+              <div><span>Claimed batches</span><strong id="ownedBatchesInProgress">0</strong></div>
+              <div><span>Idle workers</span><strong id="idleWorkers">0</strong></div>
+              <div><span>Total rate</span><strong id="totalRate">0</strong></div>
+              <div><span>Batch window</span><strong id="batchWindow">n/a</strong></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="primary-section">
+        <div class="section-head">
+          <h2>Workers</h2>
+          <span id="workerCount" class="muted"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table worker-table">
+            <thead>
+              <tr>
+                <th>Worker</th>
+                <th>Status</th>
+                <th>Batch</th>
+                <th>Rate</th>
+                <th>Hardware</th>
+                <th>Last Seen</th>
+              </tr>
+            </thead>
+            <tbody id="workersBody">
+              <tr><td colspan="6">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="primary-section split-detail facilitator-split">
+        <div>
+          <div class="section-head">
+            <h2>Active Batch Ownership</h2>
+            <span id="ownershipListCount" class="muted"></span>
+          </div>
+          <div id="batchOwnership" class="detail-list"></div>
+        </div>
+        <div>
+          <div class="section-head">
+            <h2>Raw Overview</h2>
+            <span class="muted">/api/overview</span>
+          </div>
+          <pre id="rawOverview" class="log-preview"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
