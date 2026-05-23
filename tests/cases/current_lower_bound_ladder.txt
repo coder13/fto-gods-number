@@ -1,0 +1,8 @@
+# name|max_depth|expect_depth|expect_no_solution_through|scramble
+# Current distributed lower-bound ladder for the best known regular FTO candidate.
+# The lower21 proof for this scramble completed previously, so production runs
+# should use --start-depth 21 --assume-no-solution-through 20.
+current_top01_lower22|21||21|R B' L' F R D U' F' R U R' F' R B' D B U R' D' BR' R' D' F BL' U' R' BR B' R U BL' L F R' BL B' L' U' BR B' F' BL F B BR BL' U R' L' F BR' D BL L' D' BL' D' BL' BR' R BR L U' D B' R' U' D' BL' R' BL U' BL R D R D' BR L U' F U' F D' F' D BR' F L B U' B' L U' L' U L U' L U' B' R B R' B R' B' R B R'
+current_top01_lower23|22||22|R B' L' F R D U' F' R U R' F' R B' D B U R' D' BR' R' D' F BL' U' R' BR B' R U BL' L F R' BL B' L' U' BR B' F' BL F B BR BL' U R' L' F BR' D BL L' D' BL' D' BL' BR' R BR L U' D B' R' U' D' BL' R' BL U' BL R D R D' BR L U' F U' F D' F' D BR' F L B U' B' L U' L' U L U' L U' B' R B R' B R' B' R B R'
+current_top01_lower24|23||23|R B' L' F R D U' F' R U R' F' R B' D B U R' D' BR' R' D' F BL' U' R' BR B' R U BL' L F R' BL B' L' U' BR B' F' BL F B BR BL' U R' L' F BR' D BL L' D' BL' D' BL' BR' R BR L U' D B' R' U' D' BL' R' BL U' BL R D R D' BR L U' F U' F D' F' D BR' F L B U' B' L U' L' U L U' L U' B' R B R' B R' B' R B R'
+current_top01_lower25|24||24|R B' L' F R D U' F' R U R' F' R B' D B U R' D' BR' R' D' F BL' U' R' BR B' R U BL' L F R' BL B' L' U' BR B' F' BL F B BR BL' U R' L' F BR' D BL L' D' BL' D' BL' BR' R BR L U' D B' R' U' D' BL' R' BL U' BL R D R D' BR L U' F U' F D' F' D BR' F L B U' B' L U' L' U L U' L U' B' R B R' B R' B' R B R'
