@@ -1,31 +1,48 @@
 cmake_minimum_required(VERSION 3.24)
 
-project(fto_gods_number LANGUAGES CXX CUDA)
+option(FTO_ENABLE_CUDA "Build CUDA-accelerated tools" ON)
+
+if (FTO_ENABLE_CUDA)
+    project(fto_gods_number LANGUAGES CXX CUDA)
+else()
+    project(fto_gods_number LANGUAGES CXX)
+endif()
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CUDA_STANDARD 17)
-set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+if (FTO_ENABLE_CUDA)
+    set(CMAKE_CUDA_STANDARD 17)
+    set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+endif()
 
 set(FTO_CUDA_ARCHITECTURES "native" CACHE STRING
     "CUDA architectures to build for. Use native on the VM, 86 for RTX 3050, 89 for Ada/L4/L40S/4090, or 90 for H100/H200.")
 
 function(fto_set_cuda_architectures target_name)
-    set_target_properties(${target_name} PROPERTIES
-        CUDA_ARCHITECTURES "${FTO_CUDA_ARCHITECTURES}")
+    if (FTO_ENABLE_CUDA)
+        set_target_properties(${target_name} PROPERTIES
+            CUDA_ARCHITECTURES "${FTO_CUDA_ARCHITECTURES}")
+    endif()
 endfunction()
 
-add_library(fto_core
+set(FTO_CORE_SOURCES
     src/alg.cpp
-    src/candidate_score_cuda.cu
     src/center_bridge.cpp
-    src/center_bridge_cuda.cu
     src/ida.cpp
     src/move.cpp
     src/pdb.cpp
-    src/pdb_cuda.cu
     src/rank.cpp
 )
+if (FTO_ENABLE_CUDA)
+    list(APPEND FTO_CORE_SOURCES
+        src/candidate_score_cuda.cu
+        src/center_bridge_cuda.cu
+        src/pdb_cuda.cu)
+else()
+    list(APPEND FTO_CORE_SOURCES src/cuda_stubs.cpp)
+endif()
+
+add_library(fto_core ${FTO_CORE_SOURCES})
 
 target_include_directories(fto_core PUBLIC include)
 fto_set_cuda_architectures(fto_core)

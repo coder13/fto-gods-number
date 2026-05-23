@@ -25,21 +25,17 @@ jobs:
           - name: windows-x64
             os: windows-latest
             generator: "NMake Makefiles"
+            extra_args: ""
             package_glob: "build/*.zip"
           - name: linux-x64
             os: ubuntu-24.04
             generator: "Unix Makefiles"
+            extra_args: ""
             package_glob: "build/*.zip"
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Install CUDA toolkit
-        uses: Jimver/cuda-toolkit@v0.2.19
-        with:
-          cuda: "12.6.2"
-          method: "network"
 
       - name: Configure Windows developer environment
         if: runner.os == 'Windows'
@@ -63,9 +59,10 @@ jobs:
         run: >
           cmake -S . -B build
           -G "${{ matrix.generator }}"
+          ${{ matrix.extra_args }}
           -DCMAKE_BUILD_TYPE=Release
+          -DFTO_ENABLE_CUDA=OFF
           -DFTO_RELEASE_VERSION=${{ steps.package_version.outputs.version }}
-          -DFTO_CUDA_ARCHITECTURES=86
 
       - name: Build
         run: cmake --build build --config Release

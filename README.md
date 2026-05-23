@@ -197,7 +197,9 @@ cmake --build build --target package --config Release
 ```
 
 The zip contains the worker UI and the helper executables it launches. Release
-users should download that zip, extract it, and open `fto_client_app`.
+users should download that zip, extract it, and open `fto_client_app`. GitHub
+release bundles are portable CPU builds; source builds keep CUDA enabled by
+default for GPU workers.
 
 ## Candidate Search
 

@@ -165,6 +165,8 @@ facilitator URL is hardcoded as `http://165.227.205.143` for release users,
 while local testing can still override it. The worker gets case file, shard
 count, shard index, and verifier flags from facilitator job claims. Built
 binaries and release zips are generated artifacts and must not be committed.
+GitHub release bundles are CPU-only for hosted-runner portability; CUDA remains
+enabled by default for source builds.
 
 ## Near-Term Priorities
 
