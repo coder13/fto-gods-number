@@ -62,7 +62,7 @@ jobs:
           ${{ matrix.extra_args }}
           -DCMAKE_BUILD_TYPE=Release
           -DFTO_ENABLE_CUDA=OFF
-          -DFTO_RELEASE_VERSION=${{ steps.package_version.outputs.version }}
+          "-DFTO_RELEASE_VERSION=${{ steps.package_version.outputs.version }}"
 
       - name: Build
         run: cmake --build build --config Release
