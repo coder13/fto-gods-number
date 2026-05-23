@@ -34,7 +34,8 @@ The app opens a small local browser UI already pointed at
 `http://165.227.205.143`. Press `Start Worker`, and leave the app running. The
 app prepares missing local PDB
 tables, asks the facilitator for verifier jobs, runs each claimed job, and
-writes proof/log artifacts under `data/`.
+writes proof/log artifacts under `data/`. If the facilitator is temporarily
+unavailable or has no jobs, the app keeps retrying once per minute.
 
 ## Build From Source
 

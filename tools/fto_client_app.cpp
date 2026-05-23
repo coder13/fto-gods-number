@@ -27,6 +27,7 @@ void close_socket(socket_handle s) { close(s); }
 #endif
 
 constexpr const char* kDefaultFacilitatorUrl = "http://165.227.205.143";
+constexpr int kWorkerRetrySeconds = 60;
 
 struct SocketRuntime {
     SocketRuntime() {
@@ -274,20 +275,33 @@ void start_worker(AppState& state, const std::string& facilitator) {
             const auto build = helper_next_to_app ? app_dir : (default_source_layout ? default_build : root);
             const auto worker = fto_runner::exe_name(build, "fto_facilitator_worker");
             fto_runner::ensure_exists(worker, "executable");
-            const std::vector<std::string> args = {
-                "--facilitator", facilitator,
-                "--build-dir", build.string(),
-                "--log", "data/logs/facilitator_worker.log"
-            };
-            {
-                std::lock_guard<std::mutex> lock(state.mutex);
-                state.status = "running";
+            bool prepare_pdbs = true;
+            while (true) {
+                std::vector<std::string> args = {
+                    "--facilitator", facilitator,
+                    "--build-dir", build.string(),
+                    "--log", "data/logs/facilitator_worker.log"
+                };
+                if (!prepare_pdbs) args.push_back("--skip-prepare-pdbs");
+                {
+                    std::lock_guard<std::mutex> lock(state.mutex);
+                    state.status = "running";
+                    state.last_error.clear();
+                }
+                const int code = fto_runner::run_logged(
+                    fto_runner::make_command(worker, args),
+                    root / state.log_path);
+                prepare_pdbs = false;
+                {
+                    std::lock_guard<std::mutex> lock(state.mutex);
+                    state.status = code == 0 ? "waiting for jobs" : "waiting for facilitator";
+                    state.last_error = code == 0
+                        ? ""
+                        : "worker exited with code " + std::to_string(code) +
+                              "; retrying in " + std::to_string(kWorkerRetrySeconds) + "s";
+                }
+                std::this_thread::sleep_for(std::chrono::seconds(kWorkerRetrySeconds));
             }
-            const int code = fto_runner::run_logged(fto_runner::make_command(worker, args), root / state.log_path);
-            std::lock_guard<std::mutex> lock(state.mutex);
-            state.running = false;
-            state.status = code == 0 ? "finished" : "failed";
-            if (code != 0) state.last_error = "worker exited with code " + std::to_string(code);
         } catch (const std::exception& e) {
             std::lock_guard<std::mutex> lock(state.mutex);
             state.running = false;

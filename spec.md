@@ -163,7 +163,9 @@ Release zip and open that app. Source users run `make.bat` on Windows or
 `fto_prepare_pdbs` and then launches `fto_facilitator_worker`. The default
 facilitator URL is hardcoded as `http://165.227.205.143` for release users,
 while local testing can still override it. The worker gets case file, shard
-count, shard index, and verifier flags from facilitator job claims. Built
+count, shard index, and verifier flags from facilitator job claims. The app
+keeps retrying once per minute when the facilitator is unavailable or out of
+jobs, so release users can leave it running unattended. Built
 binaries and release zips are generated artifacts and must not be committed.
 GitHub release bundles are CPU-only for hosted-runner portability; CUDA remains
 enabled by default for source builds.
