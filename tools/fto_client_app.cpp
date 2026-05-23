@@ -26,6 +26,8 @@ constexpr socket_handle invalid_socket_handle = -1;
 void close_socket(socket_handle s) { close(s); }
 #endif
 
+constexpr const char* kDefaultFacilitatorUrl = "http://165.227.205.143";
+
 struct SocketRuntime {
     SocketRuntime() {
 #ifdef _WIN32
@@ -125,7 +127,7 @@ std::string read_combined_logs(const std::filesystem::path& root) {
 }
 
 std::string html_page() {
-    return R"HTML(<!doctype html>
+    std::string html = R"HTML(<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -158,7 +160,7 @@ std::string html_page() {
     <section class="panel">
       <form id="start">
         <label for="facilitator">Facilitator URL</label>
-        <input id="facilitator" name="facilitator" placeholder="http://example.com:8080" required>
+        <input id="facilitator" name="facilitator" value="__DEFAULT_FACILITATOR_URL__" required>
         <br>
         <button id="startButton" type="submit">Start Worker</button>
       </form>
@@ -209,6 +211,10 @@ std::string html_page() {
   </script>
 </body>
 </html>)HTML";
+    const std::string token = "__DEFAULT_FACILITATOR_URL__";
+    const size_t pos = html.find(token);
+    if (pos != std::string::npos) html.replace(pos, token.size(), kDefaultFacilitatorUrl);
+    return html;
 }
 
 void send_response(socket_handle client, const std::string& content_type, const std::string& body, int status = 200) {
@@ -341,7 +347,8 @@ void handle_client(socket_handle client, AppState& state) {
     if (method == "POST" && path == "/api/start") {
         size_t body_start = request.find("\r\n\r\n");
         const std::string body = body_start == std::string::npos ? "" : request.substr(body_start + 4);
-        const std::string facilitator = form_value(body, "facilitator");
+        std::string facilitator = form_value(body, "facilitator");
+        if (facilitator.empty()) facilitator = kDefaultFacilitatorUrl;
         bool already_running = false;
         {
             std::lock_guard<std::mutex> lock(state.mutex);

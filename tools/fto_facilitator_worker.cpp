@@ -25,6 +25,8 @@ struct HttpResponse {
     std::string body;
 };
 
+constexpr const char* kDefaultFacilitatorUrl = "http://165.227.205.143";
+
 std::string json_escape(const std::string& value) {
     std::string out;
     for (char c : value) {
@@ -255,11 +257,7 @@ std::string default_os() {
 int main(int argc, char** argv) {
     try {
         const fto_runner::Args args(argc, argv);
-        const std::string facilitator = args.str("facilitator");
-        if (facilitator.empty()) {
-            std::cerr << "usage: fto_facilitator_worker --facilitator http://host:8080 --cases path --case-batch-count N [options]\n";
-            return 1;
-        }
+        const std::string facilitator = args.str("facilitator", kDefaultFacilitatorUrl);
         SocketRuntime sockets;
         const Url url = parse_http_url(facilitator);
         const auto root = fto_runner::repo_root_from_cwd();

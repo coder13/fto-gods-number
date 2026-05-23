@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated: 2026-05-22.
+Last updated: 2026-05-23.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -160,10 +160,11 @@ batch rate, and overall campaign throughput.
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
 Release zip and open that app. Source users run `make.bat` on Windows or
 `make.sh` on Linux, then open the built app. The app owns PDB preparation via
-`fto_prepare_pdbs` and then launches `fto_facilitator_worker`, which gets case
-file, shard count, shard index, and verifier flags from facilitator job claims.
-Built binaries and release zips are generated artifacts and must not be
-committed.
+`fto_prepare_pdbs` and then launches `fto_facilitator_worker`. The default
+facilitator URL is hardcoded as `http://165.227.205.143` for release users,
+while local testing can still override it. The worker gets case file, shard
+count, shard index, and verifier flags from facilitator job claims. Built
+binaries and release zips are generated artifacts and must not be committed.
 
 ## Near-Term Priorities
 

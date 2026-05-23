@@ -30,8 +30,9 @@ There are two supported user paths:
 - Release users download the binary bundle and open `fto_client_app`.
 - Source users clone the repo, build once, then open the same app from `build/`.
 
-The app opens a small local browser UI. Paste the facilitator URL, press
-`Start Worker`, and leave the app running. The app prepares missing local PDB
+The app opens a small local browser UI already pointed at
+`http://165.227.205.143`. Press `Start Worker`, and leave the app running. The
+app prepares missing local PDB
 tables, asks the facilitator for verifier jobs, runs each claimed job, and
 writes proof/log artifacts under `data/`.
 
@@ -168,9 +169,9 @@ This facilitator provides:
 - overview telemetry (`/api/overview`) for active workers, worker-to-batch mapping, worker hardware, per-worker throughput, and aggregate batches/sec
 - a built-in minimal monitor page at `/` for live campaign visibility
 
-Workers normally connect through `fto_client_app`; it sends heartbeats, claims
-jobs, runs the verifier with the job details returned by the facilitator, and
-marks batches complete.
+Workers normally connect through `fto_client_app`; it defaults to
+`http://165.227.205.143`, sends heartbeats, claims jobs, runs the verifier with
+the job details returned by the facilitator, and marks batches complete.
 
 `fto_verify_cases` now supports case-level sharding directly:
 
