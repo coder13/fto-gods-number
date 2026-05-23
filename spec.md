@@ -158,7 +158,10 @@ for active workers, worker-to-batch assignment, GPU hardware labels, per-worker
 batch rate, and overall campaign throughput. The facilitator persists its
 campaign cursor, active leases, completed batches, and worker status to
 `data/facilitator_state.json` by default so VM restarts do not rewind batch
-assignment.
+assignment. The monitor surfaces active work separately from completed
+throughput, including the claimed batch, elapsed lease time, case file, case
+shard, and verifier flags, so long-running lower-bound batches remain visible
+while they are still in progress.
 
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
 Release zip and open that app. Source users run `make.bat` on Windows or
