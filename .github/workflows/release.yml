@@ -92,6 +92,7 @@ jobs:
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
           name: FTO Worker ${{ steps.tag.outputs.tag }}
-          draft: true
+          draft: false
           prerelease: true
+          generate_release_notes: true
           files: release-assets/*.zip
