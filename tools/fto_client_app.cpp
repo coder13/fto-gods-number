@@ -196,11 +196,11 @@ std::string html_page() {
       const preparing = text.includes("prepare_pdbs started") && !text.includes("prepare_pdbs finished");
       const batch = text.match(/batch(?:=|_)(\d+)/g);
       const latestBatch = batch && batch.length ? batch[batch.length - 1].match(/\d+/)[0] : "";
-      const verifying = text.includes("fto_verify_cases") || latestBatch;
-      state.textContent = preparing ? "generating PDB tables" : (verifying ? "working on batch" : data.status);
+      const verifying = data.running && (text.includes("fto_verify_cases") || latestBatch);
+      state.textContent = data.error ? data.status : (preparing ? "generating PDB tables" : (verifying ? "working on batch" : data.status));
       details.textContent = [
         data.facilitator ? `Connected to ${data.facilitator}` : "",
-        latestBatch ? `Batch ${latestBatch}` : "",
+        data.running && latestBatch ? `Batch ${latestBatch}` : "",
         data.error ? `Error: ${data.error}` : ""
       ].filter(Boolean).join(" | ");
       log.textContent = text;
