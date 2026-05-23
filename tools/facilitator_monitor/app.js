@@ -110,7 +110,43 @@ const renderBatchOwnership = (ownedBatches) => {
     title.textContent = `Batch ${ownedBatch.batch_id}`;
     const rows = document.createElement("div");
     rows.className = "detail-rows";
-    rows.append(row("Worker", ownedBatch.worker_id), row("Claimed", fmtTime(ownedBatch.claimed_at)));
+    rows.append(
+      row("Worker", ownedBatch.worker_id),
+      row("Claimed", fmtTime(ownedBatch.claimed_at)),
+      row("Elapsed", fmtDuration(Number(ownedBatch.seconds_since_claimed || 0)))
+    );
+    item.append(title, rows);
+    list.appendChild(item);
+  }
+};
+
+const renderActiveWork = (ownedBatches) => {
+  const list = $("activeWork");
+  if (!list) return;
+  list.replaceChildren();
+  if (!ownedBatches.length) {
+    const empty = document.createElement("div");
+    empty.className = "ownership-empty";
+    empty.textContent = "No active batch is currently leased";
+    list.appendChild(empty);
+    return;
+  }
+
+  for (const ownedBatch of ownedBatches) {
+    const item = document.createElement("article");
+    item.className = "detail-item";
+    const title = document.createElement("h4");
+    const elapsed = fmtDuration(Number(ownedBatch.seconds_since_claimed || 0));
+    title.textContent = `Batch ${ownedBatch.batch_id} is running for ${elapsed}`;
+    const args = (ownedBatch.verifier_args || []).join(" ");
+    const rows = document.createElement("div");
+    rows.className = "detail-rows";
+    rows.append(
+      row("Worker", ownedBatch.worker_id),
+      row("Case file", ownedBatch.case_file || "n/a"),
+      row("Case shard", `${ownedBatch.case_batch_index ?? "n/a"} of ${ownedBatch.case_batch_count ?? "n/a"}`),
+      row("Verifier args", args || "default")
+    );
     item.append(title, rows);
     list.appendChild(item);
   }
@@ -186,12 +222,14 @@ const renderOverview = (overview) => {
   setText("batchWindow", `${fmtNumber(total)} batches`);
   setText("workerCount", `${fmtNumber(workerList.length)} workers`);
   setText("ownershipListCount", `${fmtNumber(ownedBatches.length)} claimed`);
+  setText("activeWorkCount", ownedBatches.length ? `${fmtNumber(ownedBatches.length)} running` : "none running");
   const uiOverview = { ...overview, batch_ownership: overview.leases };
   delete uiOverview.leases;
   setText("rawOverview", JSON.stringify(uiOverview, null, 2));
   setText("topbarUpdate", `Updated ${fmtTime(overview.generated_at)}`);
 
   renderWorkers(workerList);
+  renderActiveWork(ownedBatches);
   renderBatchOwnership(ownedBatches);
 };
 

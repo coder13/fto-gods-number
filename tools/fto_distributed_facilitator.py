@@ -331,6 +331,11 @@ class CampaignState:
                     "batch_id": lease.batch_id,
                     "worker_id": lease.worker_id,
                     "claimed_at": utc_iso(lease.claimed_at),
+                    "seconds_since_claimed": round((now - lease.claimed_at).total_seconds(), 2),
+                    "case_file": self.case_file,
+                    "case_batch_count": self.case_batch_count,
+                    "case_batch_index": lease.batch_id % self.case_batch_count,
+                    "verifier_args": self.verifier_args,
                 }
                 for lease in sorted(self.leases.values(), key=lambda x: x.batch_id)
             ]
