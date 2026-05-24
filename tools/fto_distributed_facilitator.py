@@ -135,11 +135,6 @@ class CampaignState:
         if int(campaign.get("batch_end", self.batch_end)) != self.batch_end:
             raise RuntimeError("facilitator state batch_end does not match configured campaign")
         self.next_batch = max(self.batch_start, int(campaign.get("next_batch", self.next_batch)))
-        self.campaign_name = str(campaign.get("campaign_name") or self.campaign_name)
-        self.target_depth = int(campaign.get("target_depth", self.target_depth) or 0)
-        self.batch_bundle_size = max(1, int(campaign.get("batch_bundle_size", self.batch_bundle_size) or 1))
-        self.stop_on_solution = bool(campaign.get("stop_on_solution", self.stop_on_solution))
-        self.next_scramble_depth = int(campaign.get("next_scramble_depth", self.next_scramble_depth) or 18)
         self.halted = bool(campaign.get("halted", False))
         self.halt_reason = str(campaign.get("halt_reason") or "")
         self.findings = list(payload.get("findings") or [])
