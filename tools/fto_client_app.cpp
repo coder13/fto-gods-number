@@ -1,6 +1,7 @@
 #include "runner_common.h"
 
 #include <atomic>
+#include <deque>
 #include <mutex>
 #include <thread>
 
@@ -60,6 +61,21 @@ struct SavedAppState {
     std::string facilitator = kDefaultFacilitatorUrl;
 };
 
+struct BatchRecord {
+    int batch_id = -1;
+    std::string proof_path;
+    double seconds = 0.0;
+};
+
+struct ClientTelemetry {
+    int current_batch = -1;
+    std::string current_case;
+    std::string batch_started_at;
+    long long batch_elapsed_seconds = -1;
+    double recent_batches_per_sec = 0.0;
+    std::deque<BatchRecord> history;
+};
+
 std::string json_escape(const std::string& value) {
     std::string out;
     for (char c : value) {
@@ -70,6 +86,11 @@ std::string json_escape(const std::string& value) {
         else out += c;
     }
     return out;
+}
+
+std::string env_or(const char* name, const std::string& fallback) {
+    const char* value = std::getenv(name);
+    return value && *value ? std::string(value) : fallback;
 }
 
 std::string json_string_value(const std::string& body, const std::string& key, const std::string& fallback) {
@@ -110,6 +131,71 @@ bool json_bool_value(const std::string& body, const std::string& key, bool fallb
     if (body.compare(pos, 4, "true") == 0) return true;
     if (body.compare(pos, 5, "false") == 0) return false;
     return fallback;
+}
+
+int parse_int_after(const std::string& text, const std::string& needle, int fallback = -1) {
+    size_t pos = text.find(needle);
+    if (pos == std::string::npos) return fallback;
+    pos += needle.size();
+    while (pos < text.size() && !std::isdigit(static_cast<unsigned char>(text[pos])) && text[pos] != '-') ++pos;
+    size_t end = pos;
+    while (end < text.size() && (std::isdigit(static_cast<unsigned char>(text[end])) || text[end] == '-')) ++end;
+    if (end == pos) return fallback;
+    return std::stoi(text.substr(pos, end - pos));
+}
+
+double parse_double_after(const std::string& text, const std::string& needle, double fallback = 0.0) {
+    size_t pos = text.find(needle);
+    if (pos == std::string::npos) return fallback;
+    pos += needle.size();
+    while (pos < text.size() && !std::isdigit(static_cast<unsigned char>(text[pos])) && text[pos] != '-') ++pos;
+    size_t end = pos;
+    while (end < text.size() && (std::isdigit(static_cast<unsigned char>(text[end])) || text[end] == '-' || text[end] == '.')) ++end;
+    if (end == pos) return fallback;
+    return std::stod(text.substr(pos, end - pos));
+}
+
+std::string parse_quoted_after(const std::string& text, const std::string& needle) {
+    size_t pos = text.find(needle);
+    if (pos == std::string::npos) return "";
+    pos += needle.size();
+    if (pos >= text.size() || text[pos] != '"') return "";
+    ++pos;
+    std::string out;
+    bool escaped = false;
+    for (; pos < text.size(); ++pos) {
+        const char c = text[pos];
+        if (escaped) {
+            out += c;
+            escaped = false;
+        } else if (c == '\\') {
+            escaped = true;
+        } else if (c == '"') {
+            break;
+        } else {
+            out += c;
+        }
+    }
+    return out;
+}
+
+std::time_t local_time_from_iso(const std::string& iso) {
+    if (iso.size() < 19) return 0;
+    std::tm tm{};
+    const int count = std::sscanf(
+        iso.c_str(),
+        "%d-%d-%dT%d:%d:%d",
+        &tm.tm_year,
+        &tm.tm_mon,
+        &tm.tm_mday,
+        &tm.tm_hour,
+        &tm.tm_min,
+        &tm.tm_sec);
+    if (count != 6) return 0;
+    tm.tm_year -= 1900;
+    tm.tm_mon -= 1;
+    tm.tm_isdst = -1;
+    return std::mktime(&tm);
 }
 
 std::filesystem::path client_state_path(const std::filesystem::path& root) {
@@ -202,6 +288,110 @@ std::string read_combined_logs(const std::filesystem::path& root) {
     return out;
 }
 
+ClientTelemetry read_client_telemetry(const std::filesystem::path& root) {
+    ClientTelemetry telemetry;
+    const std::string worker_log = read_tail(root / "data/logs/facilitator_worker.log", 131072);
+    std::istringstream in(worker_log);
+    std::string line;
+    double recent_seconds = 0.0;
+    int recent_completed = 0;
+    while (std::getline(in, line)) {
+        if (line.find("fto_verify_cases") != std::string::npos && line.find("_batch_") != std::string::npos) {
+            telemetry.current_batch = parse_int_after(line, "_batch_");
+            telemetry.current_case.clear();
+            telemetry.batch_started_at.clear();
+            telemetry.batch_elapsed_seconds = -1;
+        }
+        if (line.find("verifier_start timestamp=") != std::string::npos) {
+            const size_t pos = line.find("timestamp=");
+            if (pos != std::string::npos && line.size() >= pos + 10 + 19) {
+                telemetry.batch_started_at = line.substr(pos + 10, 19);
+                const std::time_t started = local_time_from_iso(telemetry.batch_started_at);
+                if (started > 0) {
+                    telemetry.batch_elapsed_seconds = static_cast<long long>(std::difftime(std::time(nullptr), started));
+                }
+            }
+        }
+        if (line.find("verifier_case_start") != std::string::npos) {
+            telemetry.current_case = parse_quoted_after(line, "name=");
+        }
+        if (line.find("batch_complete batch=") != std::string::npos) {
+            BatchRecord record;
+            record.batch_id = parse_int_after(line, "batch=");
+            record.proof_path = parse_quoted_after(line, "proof=");
+            if (record.proof_path.empty()) {
+                const size_t pos = line.find(" proof=");
+                if (pos != std::string::npos) {
+                    const size_t start = pos + 7;
+                    const size_t end = line.find(' ', start);
+                    record.proof_path = line.substr(start, end == std::string::npos ? std::string::npos : end - start);
+                }
+            }
+            record.seconds = parse_double_after(line, "seconds=");
+            telemetry.history.push_back(record);
+            if (telemetry.history.size() > 50) telemetry.history.pop_front();
+            if (record.seconds > 0.0) {
+                recent_seconds += record.seconds;
+                ++recent_completed;
+            }
+            if (record.batch_id == telemetry.current_batch) {
+                telemetry.current_batch = -1;
+                telemetry.current_case.clear();
+                telemetry.batch_started_at.clear();
+                telemetry.batch_elapsed_seconds = -1;
+            }
+        }
+    }
+    telemetry.recent_batches_per_sec = recent_seconds > 0.0 ? static_cast<double>(recent_completed) / recent_seconds : 0.0;
+    return telemetry;
+}
+
+std::string hardware_json() {
+    const std::string hostname =
+#ifdef _WIN32
+        env_or("COMPUTERNAME", "unknown");
+#else
+        env_or("HOSTNAME", "unknown");
+#endif
+    const std::string os =
+#ifdef _WIN32
+        "windows";
+#elif __APPLE__
+        "macos";
+#else
+        "linux";
+#endif
+    std::ostringstream out;
+    out << "{\"hostname\":\"" << json_escape(hostname)
+        << "\",\"os\":\"" << os
+        << "\",\"cpu_threads\":" << std::max(1u, std::thread::hardware_concurrency())
+        << ",\"gpu\":\"unknown\""
+        << ",\"worker_version\":\"release-worker-v1\"}";
+    return out.str();
+}
+
+std::string telemetry_json(const ClientTelemetry& telemetry) {
+    std::ostringstream out;
+    out << "{\"current_batch\":";
+    if (telemetry.current_batch >= 0) out << telemetry.current_batch; else out << "null";
+    out << ",\"current_case\":\"" << json_escape(telemetry.current_case) << "\""
+        << ",\"batch_started_at\":\"" << json_escape(telemetry.batch_started_at) << "\""
+        << ",\"batch_elapsed_seconds\":";
+    if (telemetry.batch_elapsed_seconds >= 0) out << telemetry.batch_elapsed_seconds; else out << "null";
+    out << ",\"recent_batches_per_sec\":" << telemetry.recent_batches_per_sec
+        << ",\"history\":[";
+    bool first = true;
+    for (auto it = telemetry.history.rbegin(); it != telemetry.history.rend(); ++it) {
+        if (!first) out << ",";
+        first = false;
+        out << "{\"batch_id\":" << it->batch_id
+            << ",\"seconds\":" << it->seconds
+            << ",\"proof_path\":\"" << json_escape(it->proof_path) << "\"}";
+    }
+    out << "]}";
+    return out.str();
+}
+
 std::string html_page() {
     std::string html = R"HTML(<!doctype html>
 <html lang="en">
@@ -212,7 +402,7 @@ std::string html_page() {
   <style>
     :root { color-scheme: light dark; font-family: Inter, Segoe UI, system-ui, sans-serif; }
     body { margin: 0; background: #f6f7f9; color: #17191f; }
-    main { max-width: 960px; margin: 0 auto; padding: 28px; }
+    main { max-width: 1080px; margin: 0 auto; padding: 28px; }
     h1 { font-size: 28px; margin: 0 0 16px; }
     .panel { background: white; border: 1px solid #d9dde5; border-radius: 8px; padding: 18px; margin: 14px 0; }
     label { display: block; font-size: 13px; font-weight: 650; margin-bottom: 8px; }
@@ -221,12 +411,30 @@ std::string html_page() {
     button:disabled { opacity: .55; cursor: default; }
     .status { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
     .pill { padding: 6px 10px; border-radius: 999px; background: #e9eefb; color: #12316f; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .metric { border: 1px solid #e0e4ec; border-radius: 8px; padding: 14px; min-height: 82px; background: #fbfcfe; }
+    .metric span, th { color: #576071; font-size: 12px; font-weight: 700; text-transform: uppercase; }
+    .metric strong { display: block; margin-top: 6px; font-size: 24px; }
+    .metric small { display: block; margin-top: 4px; color: #606a7a; overflow-wrap: anywhere; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 9px 8px; border-bottom: 1px solid #e0e4ec; text-align: left; vertical-align: top; }
+    td:nth-child(3) { overflow-wrap: anywhere; }
     pre { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 220px; max-height: 460px; overflow: auto; background: #10131a; color: #e8edf7; border-radius: 8px; padding: 14px; }
     @media (prefers-color-scheme: dark) {
       body { background: #111318; color: #f2f4f8; }
       .panel { background: #191d25; border-color: #303747; }
       input { background: #111318; color: #f2f4f8; border-color: #465064; }
       .pill { background: #26395f; color: #d7e4ff; }
+      .metric { background: #151922; border-color: #303747; }
+      .metric small, .metric span, th { color: #aab5c8; }
+      th, td { border-bottom-color: #303747; }
+    }
+    @media (max-width: 760px) {
+      main { padding: 16px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -248,6 +456,37 @@ std::string html_page() {
       </div>
     </section>
     <section class="panel">
+      <div class="grid">
+        <article class="metric">
+          <span>Current Batch</span>
+          <strong id="currentBatch">n/a</strong>
+          <small id="currentBatchDetail"></small>
+        </article>
+        <article class="metric">
+          <span>Elapsed</span>
+          <strong id="batchElapsed">n/a</strong>
+          <small id="batchStarted"></small>
+        </article>
+        <article class="metric">
+          <span>Throughput</span>
+          <strong id="throughput">0.00 / sec</strong>
+          <small id="throughputDetail"></small>
+        </article>
+        <article class="metric">
+          <span>Hardware</span>
+          <strong id="hardwareHost">n/a</strong>
+          <small id="hardwareDetail"></small>
+        </article>
+      </div>
+    </section>
+    <section class="panel">
+      <label>Batch History</label>
+      <table>
+        <thead><tr><th>Batch</th><th>Time</th><th>Proof</th></tr></thead>
+        <tbody id="history"><tr><td colspan="3">No completed batches yet</td></tr></tbody>
+      </table>
+    </section>
+    <section class="panel">
       <label>Live Activity</label>
       <pre id="log"></pre>
     </section>
@@ -258,6 +497,48 @@ std::string html_page() {
     const details = document.getElementById("details");
     const log = document.getElementById("log");
     const button = document.getElementById("startButton");
+    const fmtSeconds = (seconds) => {
+      if (seconds === null || seconds === undefined || Number.isNaN(Number(seconds))) return "n/a";
+      const value = Math.max(0, Number(seconds));
+      if (value < 60) return `${Math.floor(value)}s`;
+      if (value < 3600) return `${Math.floor(value / 60)}m ${Math.floor(value % 60)}s`;
+      return `${Math.floor(value / 3600)}h ${Math.floor((value % 3600) / 60)}m`;
+    };
+    const fmtRate = (value) => {
+      const rate = Number(value || 0);
+      if (rate >= 10) return rate.toFixed(1);
+      return rate.toFixed(2);
+    };
+    const setText = (id, value) => {
+      const node = document.getElementById(id);
+      if (node) node.textContent = value ?? "";
+    };
+    const renderHistory = (history) => {
+      const body = document.getElementById("history");
+      body.replaceChildren();
+      if (!history || !history.length) {
+        const row = document.createElement("tr");
+        const cell = document.createElement("td");
+        cell.colSpan = 3;
+        cell.textContent = "No completed batches yet";
+        row.appendChild(cell);
+        body.appendChild(row);
+        return;
+      }
+      for (const item of history.slice(0, 12)) {
+        const row = document.createElement("tr");
+        for (const value of [
+          item.batch_id ?? "n/a",
+          fmtSeconds(item.seconds),
+          item.proof_path || "n/a",
+        ]) {
+          const cell = document.createElement("td");
+          cell.textContent = value;
+          row.appendChild(cell);
+        }
+        body.appendChild(row);
+      }
+    };
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
       const body = new URLSearchParams(new FormData(form));
@@ -269,17 +550,29 @@ std::string html_page() {
       const res = await fetch("/api/status", { cache: "no-store" });
       const data = await res.json();
       const text = data.log || "";
+      const telemetry = data.telemetry || {};
+      const hardware = data.hardware || {};
       const preparing = text.includes("prepare_pdbs started") && !text.includes("prepare_pdbs finished");
       const batch = text.match(/batch(?:=|_)(\d+)/g);
       const latestBatch = batch && batch.length ? batch[batch.length - 1].match(/\d+/)[0] : "";
-      const showBatch = data.running && data.status === "running" && !data.error && !!latestBatch;
+      const activeBatch = telemetry.current_batch ?? latestBatch;
+      const showBatch = data.running && data.status === "running" && !data.error && activeBatch !== "";
       const verifying = showBatch || (data.running && !data.error && text.includes("fto_verify_cases"));
       state.textContent = data.error ? data.status : (preparing ? "generating PDB tables" : (verifying ? "working on batch" : data.status));
       details.textContent = [
         data.facilitator ? `Connected to ${data.facilitator}` : "",
-        showBatch ? `Batch ${latestBatch}` : "",
+        showBatch ? `Batch ${activeBatch}` : "",
         data.error ? `Error: ${data.error}` : ""
       ].filter(Boolean).join(" | ");
+      setText("currentBatch", telemetry.current_batch ?? (showBatch ? activeBatch : "n/a"));
+      setText("currentBatchDetail", telemetry.current_case || (showBatch ? "verifier running" : "waiting for a claim"));
+      setText("batchElapsed", fmtSeconds(telemetry.batch_elapsed_seconds));
+      setText("batchStarted", telemetry.batch_started_at ? `started ${telemetry.batch_started_at}` : "");
+      setText("throughput", `${fmtRate(telemetry.recent_batches_per_sec)} / sec`);
+      setText("throughputDetail", "recent completed batches from this client");
+      setText("hardwareHost", hardware.hostname || "unknown");
+      setText("hardwareDetail", `${hardware.os || "unknown"} | ${hardware.cpu_threads || "?"} CPU threads | GPU ${hardware.gpu || "unknown"} | ${hardware.worker_version || "worker"}`);
+      renderHistory(telemetry.history || []);
       log.textContent = text;
       button.disabled = data.running;
     }
@@ -437,12 +730,16 @@ void handle_client(socket_handle client, AppState& state) {
     }
     if (method == "GET" && path == "/api/status") {
         std::lock_guard<std::mutex> lock(state.mutex);
-        const std::string tail = read_combined_logs(fto_runner::repo_root_from_cwd());
+        const auto root = fto_runner::repo_root_from_cwd();
+        const std::string tail = read_combined_logs(root);
+        const ClientTelemetry telemetry = read_client_telemetry(root);
         std::ostringstream body;
         body << "{\"running\":" << (state.running ? "true" : "false")
             << ",\"status\":\"" << json_escape(state.status) << "\""
             << ",\"facilitator\":\"" << json_escape(state.facilitator) << "\""
             << ",\"error\":\"" << json_escape(state.last_error) << "\""
+            << ",\"hardware\":" << hardware_json()
+            << ",\"telemetry\":" << telemetry_json(telemetry)
             << ",\"log\":\"" << json_escape(tail) << "\"}";
         send_response(client, "application/json; charset=utf-8", body.str());
         return;

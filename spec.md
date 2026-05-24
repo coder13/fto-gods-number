@@ -189,7 +189,10 @@ jobs, and it persists its last started facilitator so reopening the UI resumes
 the worker automatically. The facilitator also reissues an existing claimed
 batch to the same worker after a client restart, letting `fto_verify_cases`
 resume from its checkpoint instead of waiting for lease expiry or moving to a
-different batch. Built
+different batch. The client UI now exposes structured worker telemetry above
+the logs: current batch, current verifier case, elapsed time on the batch,
+recent local batch throughput, host/OS/CPU-thread hardware details, and a
+history of recently completed batches with proof paths. Built
 binaries and release zips are generated artifacts and must not be committed.
 GitHub release bundles are CPU-only for hosted-runner portability; CUDA remains
 enabled by default for source builds.
