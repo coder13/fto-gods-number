@@ -48,10 +48,10 @@ const fmtDuration = (seconds) => {
 
 const totalBatches = (campaign) => Math.max(0, Number(campaign.batch_end) - Number(campaign.batch_start) + 1);
 
-const completionPercent = (campaign) => {
+const completionPercent = (campaign, running = 0) => {
   const total = totalBatches(campaign);
   if (!total) return 0;
-  return Math.max(0, Math.min(100, (Number(campaign.completed_batches || 0) / total) * 100));
+  return Math.max(0, Math.min(100, ((Number(campaign.completed_batches || 0) + running) / total) * 100));
 };
 
 const makeCell = (text) => {
@@ -170,9 +170,10 @@ const renderOverview = (overview) => {
   const batchOwnership = overview.leases;
   const ownedBatches = batchOwnership.list || [];
   const completed = Number(campaign.completed_batches || 0);
+  const inProgress = Number(batchOwnership.in_progress || ownedBatches.length || 0);
   const remaining = Number(campaign.remaining_batches || 0);
   const total = totalBatches(campaign);
-  const percent = completionPercent(campaign);
+  const percent = completionPercent(campaign, inProgress);
   const active = Number(workers.active || 0);
   const registered = Number(workers.registered || 0);
   const rate = Number(workers.total_batches_per_sec || 0);
@@ -180,34 +181,43 @@ const renderOverview = (overview) => {
   const working = workerList.filter((worker) => worker.status === "working").length;
   const idle = workerList.filter((worker) => worker.status === "idle").length;
   const stateLabel = active > 0 ? "Active" : registered > 0 ? "Idle" : "Waiting";
-  const etaSeconds = rate > 0 ? remaining / rate : Number.NaN;
+  const queued = Math.max(0, total - completed - inProgress);
+  const activeBatchText = inProgress ? `${fmtNumber(inProgress)} running` : "none running";
+  const etaSeconds = rate > 0 ? queued / rate : Number.NaN;
+  const throughputText = rate > 0 ? `${fmtRate(rate)} / sec` : inProgress ? "Working" : "0.00 / sec";
+  const throughputDetail = rate > 0
+    ? `${fmtDuration(etaSeconds)} ETA`
+    : inProgress
+      ? "Waiting for first completed batch"
+      : "No active work";
 
   setText("runState", stateLabel);
   $("runState").className = `run-state ${active > 0 ? "active" : "idle"}`;
   setText("runReason", active > 0 ? `${working} working, ${idle} idle` : `${stale} stale workers`);
   setText("activeWorkers", `${fmtNumber(active)} / ${fmtNumber(registered)}`);
   setText("workerDetail", `${stale} stale`);
-  setText("batchProgress", `${fmtNumber(completed)} / ${fmtNumber(total)}`);
-  setText("batchDetail", `${fmtNumber(remaining)} remaining`);
-  setText("throughput", `${fmtRate(rate)} / sec`);
-  setText("throughputDetail", rate > 0 ? `${fmtDuration(etaSeconds)} ETA` : "No active rate");
+  setText("batchProgress", `${fmtNumber(completed + inProgress)} / ${fmtNumber(total)}`);
+  setText("batchDetail", `${fmtNumber(completed)} complete, ${activeBatchText}, ${fmtNumber(queued)} queued`);
+  setText("throughput", throughputText);
+  setText("throughputDetail", throughputDetail);
   setText("ownershipCount", fmtNumber(batchOwnership.in_progress));
   setText("ownershipDetail", ownedBatches.length ? "claimed by workers" : "none claimed");
   setText("updatedAt", fmtTime(overview.generated_at));
   setText("updatedDetail", overview.generated_at || "");
 
-  setText("queueStory", `${fmtNumber(remaining)} queued`);
-  setText("queueDetail", `${fmtNumber(completed)} completed of ${fmtNumber(total)}`);
+  setText("queueStory", `${fmtNumber(queued)} queued`);
+  setText("queueDetail", `${fmtNumber(completed)} complete, ${activeBatchText}`);
   setText("fleetStory", `${fmtNumber(active)} online`);
   setText("fleetDetail", `${fmtNumber(registered)} registered workers`);
-  setText("etaStory", rate > 0 ? fmtDuration(etaSeconds) : "n/a");
-  setText("etaDetail", `${fmtRate(rate)} batches/sec`);
+  setText("etaStory", rate > 0 ? fmtDuration(etaSeconds) : inProgress ? "working" : "n/a");
+  setText("etaDetail", rate > 0 ? `${fmtRate(rate)} batches/sec` : throughputDetail);
 
   setText("overviewSource", `Generated ${fmtTime(overview.generated_at)}`);
-  setText("completionPercent", `${percent.toFixed(1)}%`);
+  setText("completionPercent", inProgress ? `${percent.toFixed(1)}% active` : `${percent.toFixed(1)}%`);
   $("completionBar").style.width = `${percent}%`;
   setText("completedBatches", fmtNumber(completed));
-  setText("remainingBatches", fmtNumber(remaining));
+  setText("runningBatches", fmtNumber(inProgress));
+  setText("remainingBatches", fmtNumber(queued));
   setText("nextBatch", fmtNumber(campaign.next_batch));
   setText("batchRange", `${fmtNumber(campaign.batch_start)}..${fmtNumber(campaign.batch_end)}`);
   setText("workerHealth", active > 0 ? `${fmtNumber(active)} active` : "No active workers");
@@ -218,7 +228,7 @@ const renderOverview = (overview) => {
   setText("ownershipPressure", `${fmtNumber(batchOwnership.in_progress)} claimed`);
   setText("ownedBatchesInProgress", fmtNumber(batchOwnership.in_progress));
   setText("idleWorkers", fmtNumber(idle));
-  setText("totalRate", `${fmtRate(rate)} / sec`);
+  setText("totalRate", throughputText);
   setText("batchWindow", `${fmtNumber(total)} batches`);
   setText("workerCount", `${fmtNumber(workerList.length)} workers`);
   setText("ownershipListCount", `${fmtNumber(ownedBatches.length)} claimed`);
