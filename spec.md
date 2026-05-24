@@ -192,7 +192,10 @@ resume from its checkpoint instead of waiting for lease expiry or moving to a
 different batch. The client UI now exposes structured worker telemetry above
 the logs: current batch, current verifier case, elapsed time on the batch,
 recent local batch throughput, host/OS/CPU-thread hardware details, and a
-history of recently completed batches with proof paths. Built
+history of recently completed batches with case files and proof paths. The
+local throughput card is scoped to completed batches for the active case file
+so older smoke/throughput batches are not confused with the current lower-bound
+campaign. Built
 binaries and release zips are generated artifacts and must not be committed.
 GitHub release bundles are CPU-only for hosted-runner portability; CUDA remains
 enabled by default for source builds.

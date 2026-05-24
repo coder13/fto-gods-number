@@ -1,6 +1,8 @@
 #include "runner_common.h"
 
 #include <atomic>
+#include <array>
+#include <cstdio>
 #include <deque>
 #include <mutex>
 #include <thread>
@@ -63,6 +65,7 @@ struct SavedAppState {
 
 struct BatchRecord {
     int batch_id = -1;
+    std::string case_file;
     std::string proof_path;
     double seconds = 0.0;
 };
@@ -70,6 +73,7 @@ struct BatchRecord {
 struct ClientTelemetry {
     int current_batch = -1;
     std::string current_case;
+    std::string current_case_file;
     std::string batch_started_at;
     long long batch_elapsed_seconds = -1;
     double recent_batches_per_sec = 0.0;
@@ -91,6 +95,33 @@ std::string json_escape(const std::string& value) {
 std::string env_or(const char* name, const std::string& fallback) {
     const char* value = std::getenv(name);
     return value && *value ? std::string(value) : fallback;
+}
+
+std::string first_command_line(const std::string& command) {
+#ifdef _WIN32
+    FILE* pipe = _popen(command.c_str(), "r");
+#else
+    FILE* pipe = popen(command.c_str(), "r");
+#endif
+    if (!pipe) return "";
+    std::array<char, 512> buffer{};
+    std::string line;
+    if (fgets(buffer.data(), static_cast<int>(buffer.size()), pipe)) {
+        line = buffer.data();
+    }
+#ifdef _WIN32
+    _pclose(pipe);
+#else
+    pclose(pipe);
+#endif
+    while (!line.empty() && (line.back() == '\r' || line.back() == '\n')) line.pop_back();
+    return line;
+}
+
+std::string detect_gpu_name() {
+    std::string gpu = first_command_line("nvidia-smi --query-gpu=name --format=csv,noheader 2>NUL");
+    if (gpu.empty()) gpu = first_command_line("nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null");
+    return gpu.empty() ? "unknown" : gpu;
 }
 
 std::string json_string_value(const std::string& body, const std::string& key, const std::string& fallback) {
@@ -177,6 +208,20 @@ std::string parse_quoted_after(const std::string& text, const std::string& needl
         }
     }
     return out;
+}
+
+std::string parse_command_arg(const std::string& text, const std::string& key) {
+    const std::string quoted_key = "\"" + key + "\"";
+    size_t pos = text.find(quoted_key);
+    if (pos == std::string::npos) pos = text.find(key);
+    if (pos == std::string::npos) return "";
+    pos += (text.compare(pos, quoted_key.size(), quoted_key) == 0) ? quoted_key.size() : key.size();
+    while (pos < text.size() && std::isspace(static_cast<unsigned char>(text[pos]))) ++pos;
+    if (pos < text.size() && text[pos] == '"') {
+        return parse_quoted_after(text.substr(pos), "");
+    }
+    const size_t end = text.find(' ', pos);
+    return text.substr(pos, end == std::string::npos ? std::string::npos : end - pos);
 }
 
 std::time_t local_time_from_iso(const std::string& iso) {
@@ -293,11 +338,12 @@ ClientTelemetry read_client_telemetry(const std::filesystem::path& root) {
     const std::string worker_log = read_tail(root / "data/logs/facilitator_worker.log", 131072);
     std::istringstream in(worker_log);
     std::string line;
-    double recent_seconds = 0.0;
-    int recent_completed = 0;
+    std::string active_case_file;
     while (std::getline(in, line)) {
         if (line.find("fto_verify_cases") != std::string::npos && line.find("_batch_") != std::string::npos) {
             telemetry.current_batch = parse_int_after(line, "_batch_");
+            active_case_file = parse_command_arg(line, "--cases");
+            telemetry.current_case_file = active_case_file;
             telemetry.current_case.clear();
             telemetry.batch_started_at.clear();
             telemetry.batch_elapsed_seconds = -1;
@@ -318,6 +364,7 @@ ClientTelemetry read_client_telemetry(const std::filesystem::path& root) {
         if (line.find("batch_complete batch=") != std::string::npos) {
             BatchRecord record;
             record.batch_id = parse_int_after(line, "batch=");
+            record.case_file = active_case_file;
             record.proof_path = parse_quoted_after(line, "proof=");
             if (record.proof_path.empty()) {
                 const size_t pos = line.find(" proof=");
@@ -330,16 +377,20 @@ ClientTelemetry read_client_telemetry(const std::filesystem::path& root) {
             record.seconds = parse_double_after(line, "seconds=");
             telemetry.history.push_back(record);
             if (telemetry.history.size() > 50) telemetry.history.pop_front();
-            if (record.seconds > 0.0) {
-                recent_seconds += record.seconds;
-                ++recent_completed;
-            }
             if (record.batch_id == telemetry.current_batch) {
                 telemetry.current_batch = -1;
                 telemetry.current_case.clear();
                 telemetry.batch_started_at.clear();
                 telemetry.batch_elapsed_seconds = -1;
             }
+        }
+    }
+    double recent_seconds = 0.0;
+    int recent_completed = 0;
+    for (const BatchRecord& record : telemetry.history) {
+        if (record.seconds > 0.0 && !telemetry.current_case_file.empty() && record.case_file == telemetry.current_case_file) {
+            recent_seconds += record.seconds;
+            ++recent_completed;
         }
     }
     telemetry.recent_batches_per_sec = recent_seconds > 0.0 ? static_cast<double>(recent_completed) / recent_seconds : 0.0;
@@ -365,7 +416,7 @@ std::string hardware_json() {
     out << "{\"hostname\":\"" << json_escape(hostname)
         << "\",\"os\":\"" << os
         << "\",\"cpu_threads\":" << std::max(1u, std::thread::hardware_concurrency())
-        << ",\"gpu\":\"unknown\""
+        << ",\"gpu\":\"" << json_escape(detect_gpu_name()) << "\""
         << ",\"worker_version\":\"release-worker-v1\"}";
     return out.str();
 }
@@ -375,6 +426,7 @@ std::string telemetry_json(const ClientTelemetry& telemetry) {
     out << "{\"current_batch\":";
     if (telemetry.current_batch >= 0) out << telemetry.current_batch; else out << "null";
     out << ",\"current_case\":\"" << json_escape(telemetry.current_case) << "\""
+        << ",\"current_case_file\":\"" << json_escape(telemetry.current_case_file) << "\""
         << ",\"batch_started_at\":\"" << json_escape(telemetry.batch_started_at) << "\""
         << ",\"batch_elapsed_seconds\":";
     if (telemetry.batch_elapsed_seconds >= 0) out << telemetry.batch_elapsed_seconds; else out << "null";
@@ -386,6 +438,7 @@ std::string telemetry_json(const ClientTelemetry& telemetry) {
         first = false;
         out << "{\"batch_id\":" << it->batch_id
             << ",\"seconds\":" << it->seconds
+            << ",\"case_file\":\"" << json_escape(it->case_file) << "\""
             << ",\"proof_path\":\"" << json_escape(it->proof_path) << "\"}";
     }
     out << "]}";
@@ -482,8 +535,8 @@ std::string html_page() {
     <section class="panel">
       <label>Batch History</label>
       <table>
-        <thead><tr><th>Batch</th><th>Time</th><th>Proof</th></tr></thead>
-        <tbody id="history"><tr><td colspan="3">No completed batches yet</td></tr></tbody>
+        <thead><tr><th>Batch</th><th>Time</th><th>Case File</th><th>Proof</th></tr></thead>
+        <tbody id="history"><tr><td colspan="4">No completed batches yet</td></tr></tbody>
       </table>
     </section>
     <section class="panel">
@@ -519,7 +572,7 @@ std::string html_page() {
       if (!history || !history.length) {
         const row = document.createElement("tr");
         const cell = document.createElement("td");
-        cell.colSpan = 3;
+        cell.colSpan = 4;
         cell.textContent = "No completed batches yet";
         row.appendChild(cell);
         body.appendChild(row);
@@ -530,6 +583,7 @@ std::string html_page() {
         for (const value of [
           item.batch_id ?? "n/a",
           fmtSeconds(item.seconds),
+          item.case_file || "n/a",
           item.proof_path || "n/a",
         ]) {
           const cell = document.createElement("td");
@@ -565,11 +619,11 @@ std::string html_page() {
         data.error ? `Error: ${data.error}` : ""
       ].filter(Boolean).join(" | ");
       setText("currentBatch", telemetry.current_batch ?? (showBatch ? activeBatch : "n/a"));
-      setText("currentBatchDetail", telemetry.current_case || (showBatch ? "verifier running" : "waiting for a claim"));
+      setText("currentBatchDetail", [telemetry.current_case, telemetry.current_case_file].filter(Boolean).join(" | ") || (showBatch ? "verifier running" : "waiting for a claim"));
       setText("batchElapsed", fmtSeconds(telemetry.batch_elapsed_seconds));
       setText("batchStarted", telemetry.batch_started_at ? `started ${telemetry.batch_started_at}` : "");
       setText("throughput", `${fmtRate(telemetry.recent_batches_per_sec)} / sec`);
-      setText("throughputDetail", "recent completed batches from this client");
+      setText("throughputDetail", telemetry.current_case_file ? "completed batches for the active case file" : "waiting for active campaign completions");
       setText("hardwareHost", hardware.hostname || "unknown");
       setText("hardwareDetail", `${hardware.os || "unknown"} | ${hardware.cpu_threads || "?"} CPU threads | GPU ${hardware.gpu || "unknown"} | ${hardware.worker_version || "worker"}`);
       renderHistory(telemetry.history || []);
@@ -650,6 +704,7 @@ void start_worker(AppState& state, const std::string& facilitator) {
                 std::vector<std::string> args = {
                     "--facilitator", facilitator,
                     "--build-dir", build.string(),
+                    "--gpu", detect_gpu_name(),
                     "--log", "data/logs/facilitator_worker.log"
                 };
                 if (!prepare_pdbs) args.push_back("--skip-prepare-pdbs");
