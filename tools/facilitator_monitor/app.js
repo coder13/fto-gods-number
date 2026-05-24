@@ -143,6 +143,7 @@ const renderActiveWork = (ownedBatches) => {
     rows.className = "detail-rows";
     rows.append(
       row("Worker", ownedBatch.worker_id),
+      row("Objective", ownedBatch.target_depth ? `Depth ${ownedBatch.target_depth}` : "verifier batch"),
       row("Case file", ownedBatch.case_file || "n/a"),
       row("Case shard", `${ownedBatch.case_batch_index ?? "n/a"} of ${ownedBatch.case_batch_count ?? "n/a"}`),
       row("Verifier args", args || "default")
@@ -180,7 +181,9 @@ const renderOverview = (overview) => {
   const stale = workerList.filter((worker) => worker.status === "stale").length;
   const working = workerList.filter((worker) => worker.status === "working").length;
   const idle = workerList.filter((worker) => worker.status === "idle").length;
-  const stateLabel = active > 0 ? "Active" : registered > 0 ? "Idle" : "Waiting";
+  const halted = Boolean(campaign.halted);
+  const objective = campaign.objective || (campaign.target_depth ? `Finding a solution at depth ${campaign.target_depth}` : "Coordinating verifier batches");
+  const stateLabel = halted ? "Stopped" : active > 0 ? "Active" : registered > 0 ? "Idle" : "Waiting";
   const queued = Math.max(0, total - completed - inProgress);
   const activeBatchText = inProgress ? `${fmtNumber(inProgress)} running` : "none running";
   const etaSeconds = rate > 0 ? queued / rate : Number.NaN;
@@ -192,8 +195,8 @@ const renderOverview = (overview) => {
       : "No active work";
 
   setText("runState", stateLabel);
-  $("runState").className = `run-state ${active > 0 ? "active" : "idle"}`;
-  setText("runReason", active > 0 ? `${working} working, ${idle} idle` : `${stale} stale workers`);
+  $("runState").className = `run-state ${active > 0 && !halted ? "active" : "idle"}`;
+  setText("runReason", halted ? (campaign.next_action || campaign.halt_reason || "halted") : active > 0 ? `${working} working, ${idle} idle` : `${stale} stale workers`);
   setText("activeWorkers", `${fmtNumber(active)} / ${fmtNumber(registered)}`);
   setText("workerDetail", `${stale} stale`);
   setText("batchProgress", `${fmtNumber(completed + inProgress)} / ${fmtNumber(total)}`);
@@ -205,7 +208,13 @@ const renderOverview = (overview) => {
   setText("updatedAt", fmtTime(overview.generated_at));
   setText("updatedDetail", overview.generated_at || "");
 
-  setText("queueStory", `${fmtNumber(queued)} queued`);
+  setText("objectiveStory", objective);
+  setText("objectiveDetail", [
+    campaign.target_depth ? `target depth ${campaign.target_depth}` : "",
+    campaign.batch_bundle_size ? `${fmtNumber(campaign.batch_bundle_size)} batches per claim` : "",
+    campaign.stop_on_solution ? `stop on solution, next depth-${campaign.next_scramble_depth || 18} scramble` : "",
+  ].filter(Boolean).join(" | "));
+  setText("queueStory", halted ? "stopped" : `${fmtNumber(queued)} queued`);
   setText("queueDetail", `${fmtNumber(completed)} complete, ${activeBatchText}`);
   setText("fleetStory", `${fmtNumber(active)} online`);
   setText("fleetDetail", `${fmtNumber(registered)} registered workers`);

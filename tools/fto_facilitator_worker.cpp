@@ -276,6 +276,49 @@ std::vector<std::string> body_string_array(const std::string& body, const std::s
     return out;
 }
 
+std::vector<int> body_int_array(const std::string& body, const std::string& key) {
+    std::vector<int> out;
+    const std::string needle = "\"" + key + "\"";
+    size_t pos = body.find(needle);
+    if (pos == std::string::npos) return out;
+    pos = body.find('[', pos);
+    if (pos == std::string::npos) return out;
+    const size_t end_array = body.find(']', pos);
+    if (end_array == std::string::npos) return out;
+    ++pos;
+    while (pos < end_array) {
+        while (pos < end_array && (std::isspace(static_cast<unsigned char>(body[pos])) || body[pos] == ',')) ++pos;
+        size_t end = pos;
+        while (end < end_array && (std::isdigit(static_cast<unsigned char>(body[end])) || body[end] == '-')) ++end;
+        if (end > pos) out.push_back(std::stoi(body.substr(pos, end - pos)));
+        pos = end + 1;
+    }
+    return out;
+}
+
+std::string proof_findings_json(const std::filesystem::path& proof_path, const std::string& proof_label) {
+    std::ifstream in(proof_path);
+    if (!in) return "[]";
+
+    std::ostringstream out;
+    out << "[";
+    bool first = true;
+    std::string line;
+    while (std::getline(in, line)) {
+        if (!body_has_true(line, "found")) continue;
+        if (!first) out << ",";
+        first = false;
+        out << "{\"kind\":\"solution\""
+            << ",\"name\":\"" << json_escape(body_string(line, "name", "")) << "\""
+            << ",\"depth\":" << body_int(line, "depth", -1)
+            << ",\"solution\":\"" << json_escape(body_string(line, "solution", "")) << "\""
+            << ",\"scramble\":\"" << json_escape(body_string(line, "scramble", "")) << "\""
+            << ",\"proof_path\":\"" << json_escape(proof_label) << "\"}";
+    }
+    out << "]";
+    return out.str();
+}
+
 std::string env_or(const char* name, const std::string& fallback) {
     const char* value = std::getenv(name);
     return value && *value ? std::string(value) : fallback;
@@ -370,29 +413,100 @@ int main(int argc, char** argv) {
                 fto_runner::log_line(log, "worker_done reason=no_batches");
                 break;
             }
-            const int batch_id = body_int(claim.body, "batch_id", -1);
-            if (batch_id < 0) throw std::runtime_error("claim response did not include batch_id");
             const std::string cases = body_string(claim.body, "case_file", args.str("cases", "tests/cases/shallow_cases.txt"));
             const int batch_count = body_int(claim.body, "case_batch_count", args.integer("case-batch-count", 1));
-            const int batch_index = body_int(claim.body, "case_batch_index", batch_id % std::max(1, batch_count));
             std::vector<std::string> job_verifier_args = body_string_array(claim.body, "verifier_args");
+            std::vector<int> batch_ids = body_int_array(claim.body, "batch_ids");
+            const int fallback_batch_id = body_int(claim.body, "batch_id", -1);
+            if (batch_ids.empty() && fallback_batch_id >= 0) batch_ids.push_back(fallback_batch_id);
+            if (batch_ids.empty()) throw std::runtime_error("claim response did not include batch_id");
+            std::vector<int> batch_indices = body_int_array(claim.body, "case_batch_indices");
 
-            const auto batch_started = std::chrono::steady_clock::now();
-            heartbeat("working", batch_id, 0.0);
-            const std::string proof = proof_dir + "/worker_" + worker_id + "_batch_" + std::to_string(batch_id) + ".jsonl";
-            const bool has_cases = shard_has_cases(root / cases, batch_count, batch_index);
-            if (!has_cases) {
-                std::filesystem::create_directories(root / proof_dir);
-                {
-                    std::ofstream out(root / proof);
-                    out << "{\"summary\":{\"total\":0,\"passed\":0,\"failed\":0,\"partial\":0,"
-                        << "\"case_batch_count\":" << batch_count
-                        << ",\"case_batch_index\":" << batch_index
-                        << ",\"empty_shard\":true}}\n";
+            for (size_t bundle_index = 0; bundle_index < batch_ids.size(); ++bundle_index) {
+                const int batch_id = batch_ids[bundle_index];
+                const int batch_index = bundle_index < batch_indices.size()
+                    ? batch_indices[bundle_index]
+                    : batch_id % std::max(1, batch_count);
+                const auto batch_started = std::chrono::steady_clock::now();
+                heartbeat("working", batch_id, 0.0);
+                const std::string proof = proof_dir + "/worker_" + worker_id + "_batch_" + std::to_string(batch_id) + ".jsonl";
+                const bool has_cases = shard_has_cases(root / cases, batch_count, batch_index);
+                if (!has_cases) {
+                    std::filesystem::create_directories(root / proof_dir);
+                    {
+                        std::ofstream out(root / proof);
+                        out << "{\"summary\":{\"total\":0,\"passed\":0,\"failed\":0,\"partial\":0,"
+                            << "\"case_batch_count\":" << batch_count
+                            << ",\"case_batch_index\":" << batch_index
+                            << ",\"empty_shard\":true}}\n";
+                    }
+                    fto_runner::log_line(log, "empty_shard batch=" + std::to_string(batch_id) +
+                        " proof=" + proof + " case_batch_count=" + std::to_string(batch_count) +
+                        " case_batch_index=" + std::to_string(batch_index));
+                    ++completed;
+                    const auto now = std::chrono::steady_clock::now();
+                    const double batch_seconds = std::chrono::duration<double>(now - batch_started).count();
+                    const double total_seconds = std::chrono::duration<double>(now - started).count();
+                    const double rate = total_seconds > 0.0 ? static_cast<double>(completed) / total_seconds : 0.0;
+                    heartbeat("idle", -1, rate);
+                    std::ostringstream complete;
+                    complete << "{\"worker_id\":\"" << json_escape(worker_id)
+                        << "\",\"batch_id\":" << batch_id
+                        << ",\"proof_path\":\"" << json_escape(proof)
+                        << "\",\"seconds\":" << batch_seconds
+                        << ",\"findings\":[]}";
+                    const HttpResponse done = http_post(url, "/api/batches/complete", complete.str());
+                    if (done.status < 200 || done.status >= 300) {
+                        throw std::runtime_error("complete failed: " + compact_http_error(done));
+                    }
+                    fto_runner::log_line(log, "batch_complete batch=" + std::to_string(batch_id) +
+                        " proof=" + proof + " seconds=" + std::to_string(batch_seconds));
+                    continue;
                 }
-                fto_runner::log_line(log, "empty_shard batch=" + std::to_string(batch_id) +
-                    " proof=" + proof + " case_batch_count=" + std::to_string(batch_count) +
-                    " case_batch_index=" + std::to_string(batch_index));
+                std::vector<std::string> verify_args = {
+                    "--cases", cases,
+                    "--jsonl",
+                    "--proof-out", proof,
+                    "--case-batch-count", std::to_string(batch_count),
+                    "--case-batch-index", std::to_string(batch_index)
+                };
+                verify_args.insert(verify_args.end(), job_verifier_args.begin(), job_verifier_args.end());
+                if (args.boolean("gpu-recursive-ida")) {
+                    verify_args.push_back("--gpu-prefix-depth");
+                    verify_args.push_back(args.str("gpu-prefix-depth", "5"));
+                    verify_args.push_back("--gpu-prefix-batch");
+                    verify_args.push_back(args.str("gpu-prefix-batch", "262144"));
+                    verify_args.push_back("--gpu-recursive-ida");
+                    verify_args.push_back("--gpu-recursive-depth");
+                    verify_args.push_back(args.str("gpu-recursive-depth", "12"));
+                    verify_args.push_back("--gpu-recursive-batch");
+                    verify_args.push_back(args.str("gpu-recursive-batch", "262144"));
+                }
+                if (args.boolean("gpu-legacy-heuristic")) verify_args.push_back("--gpu-legacy-heuristic");
+                std::atomic<bool> heartbeat_stop{false};
+                std::thread heartbeat_thread([&]() {
+                    while (!heartbeat_stop.load()) {
+                        for (int i = 0; i < 30 && !heartbeat_stop.load(); ++i) {
+                            std::this_thread::sleep_for(std::chrono::seconds(1));
+                        }
+                        if (heartbeat_stop.load()) break;
+                        try {
+                            heartbeat("working", batch_id, 0.0);
+                        } catch (const std::exception& e) {
+                            fto_runner::log_line(
+                                log,
+                                "heartbeat_warning batch=" + std::to_string(batch_id) + " error=" + e.what());
+                        }
+                    }
+                });
+                const int code = fto_runner::run_logged(fto_runner::make_command(verify, verify_args), log);
+                heartbeat_stop.store(true);
+                heartbeat_thread.join();
+                if (code != 0) {
+                    heartbeat("failed", batch_id, 0.0);
+                    return code;
+                }
+
                 ++completed;
                 const auto now = std::chrono::steady_clock::now();
                 const double batch_seconds = std::chrono::duration<double>(now - batch_started).count();
@@ -403,76 +517,15 @@ int main(int argc, char** argv) {
                 complete << "{\"worker_id\":\"" << json_escape(worker_id)
                     << "\",\"batch_id\":" << batch_id
                     << ",\"proof_path\":\"" << json_escape(proof)
-                    << "\",\"seconds\":" << batch_seconds << "}";
+                    << "\",\"seconds\":" << batch_seconds
+                    << ",\"findings\":" << proof_findings_json(root / proof, proof) << "}";
                 const HttpResponse done = http_post(url, "/api/batches/complete", complete.str());
                 if (done.status < 200 || done.status >= 300) {
                     throw std::runtime_error("complete failed: " + compact_http_error(done));
                 }
                 fto_runner::log_line(log, "batch_complete batch=" + std::to_string(batch_id) +
                     " proof=" + proof + " seconds=" + std::to_string(batch_seconds));
-                continue;
             }
-            std::vector<std::string> verify_args = {
-                "--cases", cases,
-                "--jsonl",
-                "--proof-out", proof,
-                "--case-batch-count", std::to_string(batch_count),
-                "--case-batch-index", std::to_string(batch_index)
-            };
-            verify_args.insert(verify_args.end(), job_verifier_args.begin(), job_verifier_args.end());
-            if (args.boolean("gpu-recursive-ida")) {
-                verify_args.push_back("--gpu-prefix-depth");
-                verify_args.push_back(args.str("gpu-prefix-depth", "5"));
-                verify_args.push_back("--gpu-prefix-batch");
-                verify_args.push_back(args.str("gpu-prefix-batch", "262144"));
-                verify_args.push_back("--gpu-recursive-ida");
-                verify_args.push_back("--gpu-recursive-depth");
-                verify_args.push_back(args.str("gpu-recursive-depth", "12"));
-                verify_args.push_back("--gpu-recursive-batch");
-                verify_args.push_back(args.str("gpu-recursive-batch", "262144"));
-            }
-            if (args.boolean("gpu-legacy-heuristic")) verify_args.push_back("--gpu-legacy-heuristic");
-            std::atomic<bool> heartbeat_stop{false};
-            std::thread heartbeat_thread([&]() {
-                while (!heartbeat_stop.load()) {
-                    for (int i = 0; i < 30 && !heartbeat_stop.load(); ++i) {
-                        std::this_thread::sleep_for(std::chrono::seconds(1));
-                    }
-                    if (heartbeat_stop.load()) break;
-                    try {
-                        heartbeat("working", batch_id, 0.0);
-                    } catch (const std::exception& e) {
-                        fto_runner::log_line(
-                            log,
-                            "heartbeat_warning batch=" + std::to_string(batch_id) + " error=" + e.what());
-                    }
-                }
-            });
-            const int code = fto_runner::run_logged(fto_runner::make_command(verify, verify_args), log);
-            heartbeat_stop.store(true);
-            heartbeat_thread.join();
-            if (code != 0) {
-                heartbeat("failed", batch_id, 0.0);
-                return code;
-            }
-
-            ++completed;
-            const auto now = std::chrono::steady_clock::now();
-            const double batch_seconds = std::chrono::duration<double>(now - batch_started).count();
-            const double total_seconds = std::chrono::duration<double>(now - started).count();
-            const double rate = total_seconds > 0.0 ? static_cast<double>(completed) / total_seconds : 0.0;
-            heartbeat("idle", -1, rate);
-            std::ostringstream complete;
-            complete << "{\"worker_id\":\"" << json_escape(worker_id)
-                << "\",\"batch_id\":" << batch_id
-                << ",\"proof_path\":\"" << json_escape(proof)
-                << "\",\"seconds\":" << batch_seconds << "}";
-            const HttpResponse done = http_post(url, "/api/batches/complete", complete.str());
-            if (done.status < 200 || done.status >= 300) {
-                throw std::runtime_error("complete failed: " + compact_http_error(done));
-            }
-            fto_runner::log_line(log, "batch_complete batch=" + std::to_string(batch_id) +
-                " proof=" + proof + " seconds=" + std::to_string(batch_seconds));
         }
         heartbeat("idle", -1, 0.0);
         return 0;

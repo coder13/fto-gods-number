@@ -166,6 +166,17 @@ leases as active progress and show `Working` instead of a zero completed-batch
 rate when a long batch is active but has not produced a completed-batch rate
 yet.
 
+Campaign state now also carries the release-facing objective, target depth,
+batch bundle size, stop-on-solution policy, and next-scramble depth. Production
+facilitators should describe the current work as finding or proving the target
+depth, such as "Finding a solution at depth 22", instead of exposing only an
+opaque batch window. New workers can claim a bundle of batches in one request
+(`batch_ids` plus `case_batch_indices`) while older workers remain compatible
+with the first `batch_id`. Workers report solution findings from verifier JSONL
+back to `/api/batches/complete`; when `--stop-on-solution` is enabled the
+facilitator halts that scramble, records the finding, and advertises the next
+action as configuring a new depth-18 scramble.
+
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
 Release zip and open that app. Source users run `make.bat` on Windows or
 `make.sh` on Linux, then open the built app. The app owns PDB preparation via

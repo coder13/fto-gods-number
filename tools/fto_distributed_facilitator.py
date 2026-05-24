@@ -63,6 +63,11 @@ class CampaignState:
         case_file: str = "tests/cases/shallow_cases.txt",
         case_batch_count: int | None = None,
         verifier_args: list[str] | None = None,
+        campaign_name: str = "",
+        target_depth: int = 0,
+        batch_bundle_size: int = 1,
+        stop_on_solution: bool = True,
+        next_scramble_depth: int = 18,
         state_path: Path | None = None,
     ) -> None:
         self.batch_start = batch_start
@@ -72,6 +77,14 @@ class CampaignState:
         self.case_file = case_file
         self.case_batch_count = case_batch_count or (batch_end - batch_start + 1)
         self.verifier_args = verifier_args or []
+        self.campaign_name = campaign_name
+        self.target_depth = target_depth
+        self.batch_bundle_size = max(1, batch_bundle_size)
+        self.stop_on_solution = stop_on_solution
+        self.next_scramble_depth = next_scramble_depth
+        self.halted = False
+        self.halt_reason = ""
+        self.findings: list[dict[str, Any]] = []
         self.state_path = state_path
         self._lock = threading.Lock()
         self.workers: dict[str, WorkerState] = {}
@@ -122,6 +135,14 @@ class CampaignState:
         if int(campaign.get("batch_end", self.batch_end)) != self.batch_end:
             raise RuntimeError("facilitator state batch_end does not match configured campaign")
         self.next_batch = max(self.batch_start, int(campaign.get("next_batch", self.next_batch)))
+        self.campaign_name = str(campaign.get("campaign_name") or self.campaign_name)
+        self.target_depth = int(campaign.get("target_depth", self.target_depth) or 0)
+        self.batch_bundle_size = max(1, int(campaign.get("batch_bundle_size", self.batch_bundle_size) or 1))
+        self.stop_on_solution = bool(campaign.get("stop_on_solution", self.stop_on_solution))
+        self.next_scramble_depth = int(campaign.get("next_scramble_depth", self.next_scramble_depth) or 18)
+        self.halted = bool(campaign.get("halted", False))
+        self.halt_reason = str(campaign.get("halt_reason") or "")
+        self.findings = list(payload.get("findings") or [])
 
         for item in payload.get("workers") or []:
             worker_id = str(item.get("worker_id") or "").strip()
@@ -181,10 +202,18 @@ class CampaignState:
                 "case_file": self.case_file,
                 "case_batch_count": self.case_batch_count,
                 "verifier_args": self.verifier_args,
+                "campaign_name": self.campaign_name,
+                "target_depth": self.target_depth,
+                "batch_bundle_size": self.batch_bundle_size,
+                "stop_on_solution": self.stop_on_solution,
+                "next_scramble_depth": self.next_scramble_depth,
+                "halted": self.halted,
+                "halt_reason": self.halt_reason,
             },
             "workers": [self._worker_to_json(worker) for worker in self.workers.values()],
             "leases": [self._lease_to_json(lease) for lease in self.leases.values()],
             "completed": [self._lease_to_json(lease) for lease in self.completed],
+            "findings": self.findings,
         }
         tmp_path = self.state_path.with_suffix(self.state_path.suffix + ".tmp")
         tmp_path.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
@@ -245,32 +274,48 @@ class CampaignState:
             self._advance_next_batch_locked()
             self._save_state_locked()
 
-    def claim_batch(self, worker_id: str) -> BatchLease | None:
+    def objective(self) -> str:
+        if self.campaign_name:
+            return self.campaign_name
+        if self.target_depth > 0:
+            return f"Finding a solution at depth {self.target_depth}"
+        return "Coordinating verifier batches"
+
+    def claim_batches(self, worker_id: str) -> list[BatchLease]:
         with self._lock:
             self._expire_stale_leases()
-            for lease in sorted(self.leases.values(), key=lambda item: item.batch_id):
-                if lease.worker_id == worker_id and lease.status == "claimed":
-                    worker = self.workers.get(worker_id)
-                    if worker:
-                        worker.current_batch = lease.batch_id
-                        worker.status = "working"
-                        worker.last_seen = utc_now()
-                    self._save_state_locked()
-                    return lease
+            existing = [
+                lease
+                for lease in sorted(self.leases.values(), key=lambda item: item.batch_id)
+                if lease.worker_id == worker_id and lease.status == "claimed"
+            ]
+            if existing:
+                worker = self.workers.get(worker_id)
+                if worker:
+                    worker.current_batch = existing[0].batch_id
+                    worker.status = "working"
+                    worker.last_seen = utc_now()
+                self._save_state_locked()
+                return existing
+            if self.halted:
+                return []
             self._advance_next_batch_locked()
-            if self.next_batch > self.batch_end:
-                return None
-            batch_id = self.next_batch
-            self.next_batch += 1
-            lease = BatchLease(batch_id=batch_id, worker_id=worker_id)
-            self.leases[batch_id] = lease
+            claimed: list[BatchLease] = []
+            while self.next_batch <= self.batch_end and len(claimed) < self.batch_bundle_size:
+                batch_id = self.next_batch
+                self.next_batch += 1
+                if batch_id in self._completed_ids or batch_id in self.leases:
+                    continue
+                lease = BatchLease(batch_id=batch_id, worker_id=worker_id)
+                self.leases[batch_id] = lease
+                claimed.append(lease)
             worker = self.workers.get(worker_id)
-            if worker:
-                worker.current_batch = batch_id
+            if worker and claimed:
+                worker.current_batch = claimed[0].batch_id
                 worker.status = "working"
                 worker.last_seen = utc_now()
             self._save_state_locked()
-            return lease
+            return claimed
 
     def complete_batch(self, payload: dict[str, Any]) -> BatchLease:
         worker_id = str(payload.get("worker_id") or "").strip()
@@ -291,9 +336,26 @@ class CampaignState:
             del self.leases[batch_id]
             worker = self.workers.get(worker_id)
             if worker:
-                worker.current_batch = None
-                worker.status = "idle"
+                remaining = [
+                    item.batch_id
+                    for item in sorted(self.leases.values(), key=lambda item: item.batch_id)
+                    if item.worker_id == worker_id and item.status == "claimed"
+                ]
+                worker.current_batch = remaining[0] if remaining else None
+                worker.status = "working" if remaining else "idle"
                 worker.last_seen = utc_now()
+            findings = payload.get("findings") or []
+            if isinstance(findings, list) and findings:
+                for finding in findings:
+                    if isinstance(finding, dict):
+                        record = dict(finding)
+                        record["batch_id"] = batch_id
+                        record["worker_id"] = worker_id
+                        record["reported_at"] = utc_iso(utc_now())
+                        self.findings.append(record)
+                if self.stop_on_solution:
+                    self.halted = True
+                    self.halt_reason = "solution_found"
             self._save_state_locked()
             return lease
 
@@ -336,6 +398,8 @@ class CampaignState:
                     "case_batch_count": self.case_batch_count,
                     "case_batch_index": lease.batch_id % self.case_batch_count,
                     "verifier_args": self.verifier_args,
+                    "target_depth": self.target_depth,
+                    "batch_bundle_size": self.batch_bundle_size,
                 }
                 for lease in sorted(self.leases.values(), key=lambda x: x.batch_id)
             ]
@@ -351,6 +415,20 @@ class CampaignState:
                     "case_file": self.case_file,
                     "case_batch_count": self.case_batch_count,
                     "verifier_args": self.verifier_args,
+                    "campaign_name": self.campaign_name,
+                    "objective": self.objective(),
+                    "target_depth": self.target_depth,
+                    "batch_bundle_size": self.batch_bundle_size,
+                    "stop_on_solution": self.stop_on_solution,
+                    "next_scramble_depth": self.next_scramble_depth,
+                    "halted": self.halted,
+                    "halt_reason": self.halt_reason,
+                    "next_action": (
+                        f"solution found; configure a new depth-{self.next_scramble_depth} scramble"
+                        if self.halted and self.halt_reason == "solution_found"
+                        else ""
+                    ),
+                    "findings": self.findings[-10:],
                 },
                 "workers": {
                     "active": active_workers,
@@ -437,21 +515,45 @@ class Handler(BaseHTTPRequestHandler):
                 worker_id = str(payload.get("worker_id") or "").strip()
                 if not worker_id:
                     raise ValueError("worker_id is required")
-                lease = self.state.claim_batch(worker_id)
-                if lease is None:
-                    self._send_json({"ok": True, "done": True, "batch_id": None})
+                leases = self.state.claim_batches(worker_id)
+                if not leases:
+                    self._send_json({
+                        "ok": True,
+                        "done": True,
+                        "batch_id": None,
+                        "halted": self.state.halted,
+                        "halt_reason": self.state.halt_reason,
+                        "next_action": (
+                            f"solution found; configure a new depth-{self.state.next_scramble_depth} scramble"
+                            if self.state.halted and self.state.halt_reason == "solution_found"
+                            else ""
+                        ),
+                    })
                 else:
+                    first = leases[0]
+                    batch_ids = [lease.batch_id for lease in leases]
+                    case_batch_indices = [
+                        lease.batch_id % self.state.case_batch_count
+                        for lease in leases
+                    ]
                     self._send_json({
                         "ok": True,
                         "done": False,
-                        "batch_id": lease.batch_id,
-                        "claimed_at": utc_iso(lease.claimed_at),
+                        "batch_id": first.batch_id,
+                        "batch_ids": batch_ids,
+                        "claimed_at": utc_iso(first.claimed_at),
                         "job": {
                             "kind": "verify_cases",
                             "case_file": self.state.case_file,
                             "case_batch_count": self.state.case_batch_count,
-                            "case_batch_index": lease.batch_id % self.state.case_batch_count,
+                            "case_batch_index": first.batch_id % self.state.case_batch_count,
+                            "case_batch_indices": case_batch_indices,
                             "verifier_args": self.state.verifier_args,
+                            "objective": self.state.objective(),
+                            "target_depth": self.state.target_depth,
+                            "batch_bundle_size": self.state.batch_bundle_size,
+                            "stop_on_solution": self.state.stop_on_solution,
+                            "next_scramble_depth": self.state.next_scramble_depth,
                         },
                     })
                 return
@@ -473,6 +575,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--lease-timeout-sec", type=int, default=300)
     parser.add_argument("--case-file", default="tests/cases/shallow_cases.txt")
     parser.add_argument("--case-batch-count", type=int, default=0)
+    parser.add_argument("--campaign-name", default="")
+    parser.add_argument("--target-depth", type=int, default=0)
+    parser.add_argument("--batch-bundle-size", type=int, default=1)
+    parser.add_argument("--stop-on-solution", action=argparse.BooleanOptionalAction, default=True)
+    parser.add_argument("--next-scramble-depth", type=int, default=18)
     parser.add_argument(
         "--state-path",
         type=Path,
@@ -497,6 +604,11 @@ def main() -> int:
         case_file=args.case_file,
         case_batch_count=args.case_batch_count or None,
         verifier_args=args.verifier_arg,
+        campaign_name=args.campaign_name,
+        target_depth=args.target_depth,
+        batch_bundle_size=args.batch_bundle_size,
+        stop_on_solution=args.stop_on_solution,
+        next_scramble_depth=args.next_scramble_depth,
         state_path=args.state_path,
     )
     Handler.state = state
