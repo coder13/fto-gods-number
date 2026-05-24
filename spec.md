@@ -161,7 +161,10 @@ campaign cursor, active leases, completed batches, and worker status to
 assignment. The monitor surfaces active work separately from completed
 throughput, including the claimed batch, elapsed lease time, case file, case
 shard, and verifier flags, so long-running lower-bound batches remain visible
-while they are still in progress.
+while they are still in progress. Its headline progress cards count running
+leases as active progress and show `Working` instead of a zero completed-batch
+rate when a long batch is active but has not produced a completed-batch rate
+yet.
 
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
 Release zip and open that app. Source users run `make.bat` on Windows or
