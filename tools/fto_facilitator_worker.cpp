@@ -2,6 +2,7 @@
 
 #include <atomic>
 #include <cstdio>
+#include <fstream>
 #include <thread>
 
 #ifdef _WIN32
@@ -56,6 +57,32 @@ std::string compact_http_error(const HttpResponse& response) {
     }
     if (body.size() > 180) body = body.substr(0, 180) + "...";
     return "HTTP " + std::to_string(response.status) + (body.empty() ? "" : ": " + body);
+}
+
+std::string trim(const std::string& value) {
+    const char* ws = " \t\r\n";
+    const size_t first = value.find_first_not_of(ws);
+    if (first == std::string::npos) return "";
+    const size_t last = value.find_last_not_of(ws);
+    return value.substr(first, last - first + 1);
+}
+
+bool shard_has_cases(const std::filesystem::path& cases_path, int case_batch_count, int case_batch_index) {
+    std::ifstream in(cases_path);
+    if (!in) throw std::runtime_error("could not open cases file: " + cases_path.string());
+
+    std::string line;
+    size_t case_index = 0;
+    while (std::getline(in, line)) {
+        const std::string cleaned = trim(line);
+        if (cleaned.empty() || cleaned[0] == '#') continue;
+        if (cleaned == "name|max_depth|expect_depth|expect_no_solution_through|scramble") continue;
+        if (static_cast<int>(case_index % static_cast<size_t>(case_batch_count)) == case_batch_index) {
+            return true;
+        }
+        ++case_index;
+    }
+    return false;
 }
 
 Url parse_http_url(const std::string& value) {
@@ -353,6 +380,38 @@ int main(int argc, char** argv) {
             const auto batch_started = std::chrono::steady_clock::now();
             heartbeat("working", batch_id, 0.0);
             const std::string proof = proof_dir + "/worker_" + worker_id + "_batch_" + std::to_string(batch_id) + ".jsonl";
+            const bool has_cases = shard_has_cases(root / cases, batch_count, batch_index);
+            if (!has_cases) {
+                std::filesystem::create_directories(root / proof_dir);
+                {
+                    std::ofstream out(root / proof);
+                    out << "{\"summary\":{\"total\":0,\"passed\":0,\"failed\":0,\"partial\":0,"
+                        << "\"case_batch_count\":" << batch_count
+                        << ",\"case_batch_index\":" << batch_index
+                        << ",\"empty_shard\":true}}\n";
+                }
+                fto_runner::log_line(log, "empty_shard batch=" + std::to_string(batch_id) +
+                    " proof=" + proof + " case_batch_count=" + std::to_string(batch_count) +
+                    " case_batch_index=" + std::to_string(batch_index));
+                ++completed;
+                const auto now = std::chrono::steady_clock::now();
+                const double batch_seconds = std::chrono::duration<double>(now - batch_started).count();
+                const double total_seconds = std::chrono::duration<double>(now - started).count();
+                const double rate = total_seconds > 0.0 ? static_cast<double>(completed) / total_seconds : 0.0;
+                heartbeat("idle", -1, rate);
+                std::ostringstream complete;
+                complete << "{\"worker_id\":\"" << json_escape(worker_id)
+                    << "\",\"batch_id\":" << batch_id
+                    << ",\"proof_path\":\"" << json_escape(proof)
+                    << "\",\"seconds\":" << batch_seconds << "}";
+                const HttpResponse done = http_post(url, "/api/batches/complete", complete.str());
+                if (done.status < 200 || done.status >= 300) {
+                    throw std::runtime_error("complete failed: " + compact_http_error(done));
+                }
+                fto_runner::log_line(log, "batch_complete batch=" + std::to_string(batch_id) +
+                    " proof=" + proof + " seconds=" + std::to_string(batch_seconds));
+                continue;
+            }
             std::vector<std::string> verify_args = {
                 "--cases", cases,
                 "--jsonl",
