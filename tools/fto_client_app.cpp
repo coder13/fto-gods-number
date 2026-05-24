@@ -553,7 +553,7 @@ std::string html_page() {
       const telemetry = data.telemetry || {};
       const hardware = data.hardware || {};
       const preparing = text.includes("prepare_pdbs started") && !text.includes("prepare_pdbs finished");
-      const batch = text.match(/batch(?:=|_)(\d+)/g);
+      const batch = text.match(/(?:batch_complete batch=|worker_[^\\s"]+_batch_)(\d+)/g);
       const latestBatch = batch && batch.length ? batch[batch.length - 1].match(/\d+/)[0] : "";
       const activeBatch = telemetry.current_batch ?? latestBatch;
       const showBatch = data.running && data.status === "running" && !data.error && activeBatch !== "";
@@ -733,9 +733,11 @@ void handle_client(socket_handle client, AppState& state) {
         const auto root = fto_runner::repo_root_from_cwd();
         const std::string tail = read_combined_logs(root);
         const ClientTelemetry telemetry = read_client_telemetry(root);
+        const bool effective_running = state.running || telemetry.current_batch >= 0;
+        const std::string effective_status = effective_running && state.status == "idle" ? "running" : state.status;
         std::ostringstream body;
-        body << "{\"running\":" << (state.running ? "true" : "false")
-            << ",\"status\":\"" << json_escape(state.status) << "\""
+        body << "{\"running\":" << (effective_running ? "true" : "false")
+            << ",\"status\":\"" << json_escape(effective_status) << "\""
             << ",\"facilitator\":\"" << json_escape(state.facilitator) << "\""
             << ",\"error\":\"" << json_escape(state.last_error) << "\""
             << ",\"hardware\":" << hardware_json()
@@ -774,30 +776,54 @@ int main(int argc, char** argv) {
         AppState state;
         state.app_dir = app_dir;
         const auto root = choose_root(app_dir);
+        fto_runner::log_line(root / "data/logs/client_ui_debug.log", "startup root=" + root.string());
         const SavedAppState saved = load_client_state(root);
+        fto_runner::log_line(root / "data/logs/client_ui_debug.log", "loaded_state auto_start=" + std::string(saved.auto_start ? "true" : "false"));
         state.facilitator = saved.facilitator;
-        socket_handle server = socket(AF_INET, SOCK_STREAM, 0);
-        if (server == invalid_socket_handle) throw std::runtime_error("could not create UI socket");
-        int yes = 1;
-        setsockopt(server, SOL_SOCKET, SO_REUSEADDR, reinterpret_cast<const char*>(&yes), sizeof(yes));
-        sockaddr_in addr{};
-        addr.sin_family = AF_INET;
-        addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
-        addr.sin_port = htons(8766);
-        if (bind(server, reinterpret_cast<sockaddr*>(&addr), sizeof(addr)) != 0) {
-            throw std::runtime_error("could not bind local UI port 8766");
+        const ClientTelemetry initial_telemetry = read_client_telemetry(root);
+        fto_runner::log_line(root / "data/logs/client_ui_debug.log", "initial_telemetry batch=" + std::to_string(initial_telemetry.current_batch));
+        if (initial_telemetry.current_batch >= 0) {
+            state.running = true;
+            state.status = "running";
+        }
+        socket_handle server = invalid_socket_handle;
+        int selected_port = 0;
+        for (int port = 8766; port <= 8770; ++port) {
+            server = socket(AF_INET, SOCK_STREAM, 0);
+            if (server == invalid_socket_handle) throw std::runtime_error("could not create UI socket");
+#ifndef _WIN32
+            int yes = 1;
+            setsockopt(server, SOL_SOCKET, SO_REUSEADDR, reinterpret_cast<const char*>(&yes), sizeof(yes));
+#endif
+            sockaddr_in addr{};
+            addr.sin_family = AF_INET;
+            addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+            addr.sin_port = htons(static_cast<unsigned short>(port));
+            if (bind(server, reinterpret_cast<sockaddr*>(&addr), sizeof(addr)) == 0) {
+                selected_port = port;
+                break;
+            }
+            close_socket(server);
+            server = invalid_socket_handle;
+        }
+        if (server == invalid_socket_handle || selected_port == 0) {
+            throw std::runtime_error("could not bind local UI port 8766-8770");
         }
         if (listen(server, 16) != 0) throw std::runtime_error("could not listen on local UI port");
-        open_browser("http://127.0.0.1:8766/");
-        std::cout << "FTO client UI: http://127.0.0.1:8766/\n";
-        if (saved.auto_start) {
+        fto_runner::log_line(root / "data/logs/client_ui_debug.log", "listening port=" + std::to_string(selected_port));
+        if (saved.auto_start && initial_telemetry.current_batch < 0) {
+            fto_runner::log_line(root / "data/logs/client_ui_debug.log", "auto_start_worker");
             start_worker(state, saved.facilitator);
         }
+        fto_runner::log_line(root / "data/logs/client_ui_debug.log", "accept_loop");
         while (true) {
             socket_handle client = accept(server, nullptr, nullptr);
             if (client == invalid_socket_handle) continue;
-            handle_client(client, state);
-            close_socket(client);
+            fto_runner::log_line(root / "data/logs/client_ui_debug.log", "accepted_client");
+            std::thread([client, &state]() {
+                handle_client(client, state);
+                close_socket(client);
+            }).detach();
         }
     } catch (const std::exception& e) {
         std::cerr << "error: " << e.what() << "\n";
