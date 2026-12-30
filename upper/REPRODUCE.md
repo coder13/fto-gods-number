@@ -1442,3 +1442,32 @@ rustc --edition=2021 -O -C lto=fat -C panic=abort -C codegen-units=1 \
 cd ../data/upper
 RAYON_NUM_THREADS=1 ./replay-orbit --relative relative.bin | diff - ../../upper/results/relative-audit.log
 ```
+
+### Fixed corners and physical completion
+
+From the repository root with the short r0 plan block available, run
+
+```sh
+python3 -B upper/frame_words.py
+python3 -B upper/corner_span.py
+python3 -B upper/deep_layout.py
+git diff --exit-code -- lean/Fto/{Frames,CornerSpan,DeepLayout}.lean
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto)
+```
+
+The fixed column header is 11,520 bytes with SHA-256
+`3a36ec98351737d57fb2534961ada85a4126e0ecdf62e87326e57114d62e4b2f`.
+The generator reindexes the solver's B sites in native order. Kernel
+checks cover the 11,520 decompositions, the mutual inverses, and the
+position and colour composition laws. The generators are untrusted.
+
+From data/upper with the release uniform binary, run
+
+```sh
+python3 -B ../../upper/sample_uniform.py --first 0 --until 32 | diff - ../../upper/results/sample32.log
+```
+
+Change the bounds to check other completed blocks. Use `--flat` when
+the raw GPU files are directly in the working directory. The CPU
+reconstruction uses the same physical solver data and computes the
+intersections independently of CUDA. This is a sample check.

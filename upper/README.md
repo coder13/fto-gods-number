@@ -1916,3 +1916,29 @@ independent Lean route via `Finish26` is still under development.
 The [217-block checkpoint](results/checkpoint216.log) covers
 571,047,091,879,749,120 difficult starts under the external checks.
 [All 389 complete rows](results/deep216.log) agree with the rank file.
+
+## Physical coverage of the fixed corner columns
+
+[Frames](../lean/Fto/Frames.lean) proves reachability of all twelve
+rotated solved frames by explicit words. Their lengths have no role in
+the solution bound. [DeepDecode](../lean/Fto/DeepDecode.lean) then
+reconstructs an actual completion from the opposite colouring, inverse
+corner permutation and edge lift. [CornerSpan](../lean/Fto/CornerSpan.lean)
+checks all 11,520 shell permutations against the 960 plan columns
+composed with the twelve frame pullbacks. [DeepLayout](../lean/Fto/DeepLayout.lean)
+checks both inverses and composition of position and colour actions.
+
+The [table theorem](../lean/Fto/DeepTable.lean) closes a supplied list
+of failures under these rotations by construction. Its decoder has no
+remaining reachability or corner-span premise. [DeepShort](../lean/Fto/DeepShort.lean)
+allows the smaller union on the first sieve and any 22-turn database
+entry for refinement. The [build](results/decode-lean.log) does not
+check membership of the actual failure list, the entrance routes,
+per-slot mask intersections or pointwise solutions.
+
+The [CPU sample](results/sample32.log) reconstructed 133 cases over
+the first 32 GPU blocks. The counts agreed for 64 zeros, 64 positive
+controls and five missing routes. Through [225 blocks](results/checkpoint224.log)
+7,372,798 slots passed, accounting for 588,034,763,272,558,080 difficult
+starts. Both open slots, 707723398 and 1159230929, occur in the
+[deferred list](results/deep224.log).

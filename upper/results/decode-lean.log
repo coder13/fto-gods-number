@@ -1,0 +1,7 @@
+info: Fto.lean:371:0: 'Fto.Physical.Frames.legalFrame' depends on axioms: [propext, Quot.sound]
+info: Fto.lean:372:0: 'Fto.Physical.DeepShort.database32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:373:0: 'Fto.Physical.DeepUniform.CornerSpan.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:374:0: 'Fto.Physical.DeepUniform.CornerSpan.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:375:0: 'Fto.Physical.DeepUniform.CornerSpan.scatter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:376:0: 'Fto.Physical.DeepUniform.CornerSpan.short32' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5377 jobs).

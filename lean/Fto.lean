@@ -1,3 +1,4 @@
+import Fto.DeepTable
 import Fto.Trapezoid
 import Fto.MixedJoin
 import Fto.ShortPaired
@@ -367,3 +368,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Trapezoid.domain
 #print axioms Fto.Physical.Trapezoid.base
 #print axioms Fto.Physical.Trapezoid.finish
+#print axioms Fto.Physical.Frames.legalFrame
+#print axioms Fto.Physical.DeepShort.database32
+#print axioms Fto.Physical.DeepUniform.CornerSpan.complete
+#print axioms Fto.Physical.DeepUniform.CornerSpan.decode
+#print axioms Fto.Physical.DeepUniform.CornerSpan.scatter
+#print axioms Fto.Physical.DeepUniform.CornerSpan.short32

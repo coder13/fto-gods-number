@@ -431,6 +431,12 @@ cyclic edge relabellings, meet the published entrance rule. The 23-turn
 bound itself remains external on this route. The [217-block checkpoint](upper/results/checkpoint216.log)
 has 7,110,655 successes and one listed residual.
 
+**Completed.** The physical decoder and corner decomposition
+[passed 5,377 Lean jobs](upper/results/decode-lean.log). The scalar
+Rust check matched all 133 sampled counts over 32 blocks. Through
+[225 blocks](upper/results/checkpoint224.log) 7,372,798 slots passed
+and both residuals are listed exceptions.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
