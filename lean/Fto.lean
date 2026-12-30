@@ -1,3 +1,4 @@
+import Fto.LongList
 import Fto.Uniform
 import Fto.Spatial
 import Fto.ThirteenClosure
@@ -255,3 +256,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Spatial.mixed32
 #print axioms Fto.Physical.Uniform.escape
 #print axioms Fto.Physical.Uniform.uniform32
+#print axioms Fto.Physical.KeyBatch.LongFamily.census
+#print axioms Fto.Physical.KeyBatch.LongFamily.exceptions

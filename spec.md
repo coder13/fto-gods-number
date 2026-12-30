@@ -275,7 +275,12 @@ jobs. Of [128 sampled slots](upper/results/uniform15.log), 125 passed
 directly and the [other three](upper/results/uniform-refine.log) passed
 after actual lift checks. The database and computations remain external.
 
-**In progress.** Scale up the projection tests, certify the long-family
+[LongFamily.census](lean/Fto/LongList.lean) verifies 1,901,840 distinct
+keys on the other sixteen labels at budget 23. The kernel bounds exceptional
+long keys by 4,011,760. The [replay histogram](upper/results/long23-pages.log)
+agrees with the GPU. The full build passed 4,679 jobs.
+
+**In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a

@@ -1,0 +1,30 @@
+patterns 37260 corners 11520 shifts 933120
+terminal prefixes 1 1 2 12 76 508 3336 20950 119788 578506 2875044 18332832 114784870
+ring 0 distinct keys 108096
+ring 1 distinct keys 106535
+ring 2 distinct keys 106190
+ring 3 distinct keys 106300
+ring 4 distinct keys 105967
+ring 5 distinct keys 106721
+ring 6 distinct keys 108627
+ring 7 distinct keys 106525
+ring 8 distinct keys 106506
+ring 9 distinct keys 111303
+ring 10 distinct keys 111259
+ring 11 distinct keys 107851
+ring 12 distinct keys 72988
+ring 13 distinct keys 70732
+ring 14 distinct keys 71554
+ring 15 distinct keys 67299
+ring 16 distinct keys 68027
+ring 17 distinct keys 68023
+ring 18 distinct keys 66877
+ring 19 distinct keys 68281
+ring 20 distinct keys 65170
+ring 21 distinct keys 68721
+ring 22 distinct keys 67408
+ring 23 distinct keys 70345
+ring 24 distinct keys 74485
+ring 25 distinct keys 66061
+ring 26 distinct keys 66413
+keys 2324264 shifts 2168817223680

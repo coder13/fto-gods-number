@@ -1275,3 +1275,16 @@ edge lifts](UNIFORM_REFINE.md) cleared all three using complete keys
 at budget 22. The [refined results](results/uniform-refine.log) include
 one control. The sample is uniform over slot indices, without weighting
 by physical multiplicity. It gives no universal bound.
+
+## The first 1,901,840 complete long-family keys
+
+For the sixteen labels assigned a budget of 23, merge the ordinary native
+twelve-turn witnesses with those using first returns through length eight.
+[The independent replay](results/long23-pages.log) records the sorted key
+hash for each label and compares the shortest observed histogram with the
+GPU run. The [174 Lean pages](../lean/Fto/LongList.lean) prove the keys
+are distinct and on the specified labels. They replay a solution of
+length at most twelve from an A shift of each key. The subgroup bound
+adds at most eleven from any other shift. Thus 1,901,840 distinct keys
+have a checked 23-turn finish, leaving at most 4,011,760 exceptional
+keys on this family. This is a separate budget from the 22-turn family.

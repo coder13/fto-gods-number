@@ -1122,3 +1122,23 @@ RAYON_NUM_THREADS=1 "$bin/uniform" --refine 3441771689 2735755139 1026107997 886
 cmp uniform-refine.log "$u/results/uniform-refine.log"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Uniform Fto)
 ```
+
+### Long-family witnesses
+
+Use the existing native key and anchor tables, the earlier plain and
+ret8 keys and the open-eight prefix-twelve counts. From data/upper run
+
+```sh
+c++ -std=c++17 -O3 "$u/key_search.cpp" -o native8
+mkdir -p long23
+(
+    cd long23
+    ln -sf ../anchors.bin anchors.bin
+    ln -sf ../native-key.bin native-key.bin
+    ../native8 12 0 26 >plain.log
+    ../native8 12 0 26 --returns 8 >extra8.log
+    python3 "$u/long_pages.py" >pages.log
+    for log in plain extra8 pages; do cmp "$log.log" "$u/results/long23-$log.log"; done
+)
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.LongList Fto)
+```
