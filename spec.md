@@ -321,6 +321,16 @@ The [external union](upper/results/fullmass09.log) covers
 19,928,692,000,627,200 difficult starts. The independent nested census
 also passes through [ten-turn returns at prefix depth fifteen](upper/results/orbit10-15-families.log).
 
+[The product graph](lean/Fto/ProductGraph.lean) reduces the closure
+premise to independent centre and edge tables. [ResidualGraph](lean/Fto/ResidualGraph.lean)
+allows the same checkerboard classifier on both sides with a shared
+deferred list. The kernel checks the [actual GPU corner permutation](lean/Fto/CornerOrder.lean)
+and multi-anchor intersection rules. The full build passed 4,761 jobs.
+All 589,824 initial slots passed under the external assumptions with
+[a combined count](upper/results/fullmass017.log) of 41,957,737,409,088,000.
+All [248 slots with 16–19 signatures](upper/results/thin19-test.log)
+also passed in a separate overlapping test.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

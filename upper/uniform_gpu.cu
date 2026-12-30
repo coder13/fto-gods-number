@@ -1,6 +1,7 @@
 // Transpose the uniform sieve. Row y contains the 960 truth values
 // [y c^-1 in U]. A word with relative action h selects row y h.
-// One warp intersects all the rows for a single y and a single plan.
+// Audit and capture use the original column order. The fast path
+// groups nearby corners and rechecks surviving words in full.
 #include <algorithm>
 #include <array>
 #include <chrono>
@@ -91,12 +92,150 @@ struct Gather {
     U operator()(U c) const { return t[0][c & 255] | t[1][(c >> 8) & 255] | t[2][c >> 16]; }
 };
 
+#ifndef GROUP
+#define GROUP 8
+#endif
+#ifndef SLOT_TILE
+#define SLOT_TILE 16
+#endif
+#ifndef PREFIX
+#define PREFIX 4
+#endif
+constexpr U G = GROUP, W = L / G;
+static_assert((G == 4 || G == 8) && PREFIX >= 1 && PREFIX <= W && SLOT_TILE > 0);
+// Consecutive groups were formed by repeatedly pairing groups with
+// the smallest failure union. Correctness requires only a permutation.
+// clang-format off
+constexpr U order[] = {
+926,392,936,591,792,603,906,261,
+910,652,932,559,681,616,935,624,
+904,181,946,615,286,258,795,610,
+894,490,925,301,361,146,432,138,
+890,502,930,346,651,607,783,330,
+887,684,958,770,345,285,701,568,
+881,649,937,284,815,653,839,455,
+880,508,883,660,814,648,956,742,
+874,612,951,809,581,185,849,627,
+865,772,870,557,641,551,922,563,
+859,293,927,469,654,176,781,265,
+846,463,929,336,800,622,942,646,
+844,47,912,442,332,68,857,470,
+842,673,899,738,797,50,875,613,
+836,710,847,734,450,203,898,268,
+834,448,866,430,479,145,596,585,
+832,638,850,505,659,513,943,683,
+830,698,852,511,453,134,955,745,
+829,693,858,368,404,151,889,476,
+823,806,903,159,626,264,905,501,
+821,270,862,276,547,393,629,58,
+819,663,947,625,226,43,328,207,
+818,811,877,655,798,500,886,678,
+817,647,863,824,732,191,882,658,
+816,657,831,439,565,319,672,57,
+810,22,838,669,485,245,813,532,
+808,315,908,671,562,41,945,287,
+803,333,878,633,288,102,723,129,
+799,17,820,348,373,249,466,222,
+791,62,871,605,98,26,670,369,
+788,595,869,429,771,561,900,459,
+787,302,940,391,428,308,949,901,
+780,747,933,643,589,539,864,410,
+779,512,891,702,491,253,746,600,
+778,572,790,601,451,165,833,703,
+775,569,953,768,362,296,617,139,
+774,567,812,289,650,329,733,192,
+767,279,851,115,349,79,766,543,
+760,536,861,394,212,10,827,666,
+755,529,895,390,303,247,548,107,
+749,583,855,522,256,34,879,636,
+748,37,892,281,137,56,367,109,
+744,316,753,300,436,187,841,372,
+743,576,916,598,728,157,750,510,
+736,205,801,194,635,4,754,527,
+735,196,917,620,351,1,468,225,
+729,169,785,590,375,252,431,311,
+720,106,804,322,515,499,594,592,
+711,218,884,661,340,223,679,334,
+709,214,825,682,337,11,708,71,
+700,619,853,518,493,120,835,449,
+691,95,873,474,355,229,486,246,
+688,63,868,412,238,27,782,582,
+687,44,934,262,632,15,840,370,
+686,66,828,339,386,263,689,65,
+685,352,726,148,426,177,845,727,
+677,550,931,458,409,96,740,213,
+675,123,680,172,422,99,902,292,
+668,381,758,533,444,324,944,471,
+664,5,885,462,358,33,400,131,
+662,144,909,769,579,32,896,725,
+645,614,876,621,566,36,761,537,
+644,170,763,514,521,42,540,481,
+642,599,807,314,630,29,802,506,
+639,6,756,374,244,92,706,199,
+637,631,826,304,387,132,716,75,
+634,202,777,571,560,189,611,186,
+623,142,805,628,484,61,938,640,
+608,116,656,125,472,89,793,437,
+606,161,796,320,597,227,737,206,
+604,18,722,113,97,25,692,516,
+602,434,786,552,498,3,699,158,
+593,9,948,388,440,231,789,384,
+588,556,759,503,427,178,921,535,
+580,201,920,523,534,517,914,546,
+574,124,718,87,360,88,465,221,
+573,135,893,712,389,266,952,784,
+564,182,776,570,452,237,697,133,
+558,282,867,577,435,154,696,507,
+554,150,704,180,416,295,752,519,
+549,153,676,545,406,350,724,130,
+538,126,713,224,255,30,445,197,
+528,294,587,82,415,164,477,235,
+525,112,854,520,383,260,939,447,
+504,81,694,118,272,141,541,117,
+497,220,584,555,331,204,707,200,
+496,219,526,364,382,259,954,856,
+495,166,911,376,312,183,848,730,
+494,64,695,121,267,136,765,542,
+478,236,578,171,421,251,425,104,
+473,230,714,59,299,233,357,356,
+460,215,464,195,323,73,342,327,
+457,105,719,90,363,8,480,239,
+423,100,843,482,127,28,751,524,
+420,149,424,103,385,40,919,280,
+414,163,530,122,283,250,405,152,
+413,162,418,167,297,291,553,179,
+408,228,705,674,399,35,417,156,
+407,155,438,111,240,84,915,575,
+403,12,443,76,402,93,950,741,
+397,274,959,837,306,23,618,143,
+396,86,757,531,298,85,380,257,
+379,193,446,198,326,70,913,441,
+377,55,667,366,365,91,419,168,
+371,114,489,77,359,234,717,78,
+354,74,690,94,310,72,488,173,
+353,305,456,211,338,21,928,275,
+347,0,918,278,51,45,924,395,
+344,217,721,108,101,48,762,277,
+343,16,461,216,318,20,822,665,
+341,31,731,174,290,52,411,160,
+335,110,454,208,190,38,907,509,
+325,69,888,378,269,175,773,398,
+321,241,487,248,313,7,433,184,
+317,188,794,609,83,49,483,242,
+309,39,739,210,67,13,897,544,
+307,209,957,860,271,140,475,232,
+273,119,941,467,80,24,715,60,
+243,46,401,147,19,2,923,764,
+128,54,492,254,53,14,872,586,
+};
+// clang-format on
+static_assert(sizeof(order) == K * sizeof(U));
 struct Instance {
     Rank rank;
     std::vector<Plan> plans;
     std::vector<U> masks;
     U failures;
-    explicit Instance(FILE *f) : masks(M * L, 0) {
+    explicit Instance(FILE *f, bool reorder) : masks(M * L, 0) {
         CHECK(get<U>(f) == 0x31534c50);
         auto n = get<U>(f);
         failures = get<U>(f);
@@ -108,11 +247,19 @@ struct Instance {
             CHECK((bad[x >> 5] & (1u << (x & 31))) == 0);
             bad[x >> 5] |= 1u << (x & 31);
         }
+        std::vector<Perm> corners(K);
+        std::vector<bool> seen(K);
+        for (auto &c : corners)
+            c = permutation(f);
+        for (auto k : order) {
+            CHECK(k < K && !seen[k]);
+            seen[k] = true;
+        }
         // Build 32 adjacent columns together for sequential writes.
         for (U b = 0; b < K / 32; ++b) {
             std::vector<Gather> cols;
             for (U j = 0; j < 32; ++j)
-                cols.emplace_back(permutation(f));
+                cols.emplace_back(corners[reorder ? order[32 * b + j] : 32 * b + j]);
             uint64_t total = 0;
             for (U i = 0; i < M; ++i) {
                 U x = rank.colours[i], v = 0;
@@ -195,6 +342,69 @@ __device__ inline U apply4(uint3 x, U sel) {
     U w = __byte_perm(__byte_perm(x.x, x.y, sel), x.z, sel >> 16);
     return (w * 0x01041040u) >> 24;
 }
+__device__ __forceinline__ U transform(uint3 x, Shuffle h, const U *rank) {
+    U b = apply4(x, h.a) | (apply4(x, h.b) << 8) | (apply4(x, h.c) << 16);
+    return rank[b >> 12] + rank[R + (b & 4095)];
+}
+// Each subwarp holds one row of group bits. OR within a group can
+// only add candidates. Recheck a whole 32-corner word whenever any
+// of its groups survives. Each word belongs to exactly one lane.
+__global__ void grouped(const U *__restrict__ masks, const U *__restrict__ small,
+                        const uint3 *__restrict__ y, const U *__restrict__ rank,
+                        const Shuffle *__restrict__ ops, const U *__restrict__ len, U *out,
+                        U slots) {
+    U slot = blockIdx.y * SLOT_TILE + blockIdx.x % SLOT_TILE;
+    U i = (blockIdx.x / SLOT_TILE) * (blockDim.x / W) + threadIdx.x / W;
+    if (slot >= slots || i >= M)
+        return;
+    U n = len[slot];
+    if (!n)
+        return;
+    U lane = threadIdx.x % W;
+    U group = ((1u << W) - 1) << ((threadIdx.x & 31) - lane);
+    uint3 x = y[i];
+    auto op = ops + slot * L;
+    U live = ~0u;
+    if (n > 8) {
+        live = small[W * i + lane];
+        U r = transform(x, op[lane], rank);
+        U v[PREFIX];
+#pragma unroll
+        for (int k = 1; k < PREFIX; ++k) {
+            U row = __shfl_sync(group, r, k, W);
+            v[k] = __ldcg(small + W * row + lane);
+        }
+#pragma unroll
+        for (int k = 1; k < PREFIX; ++k)
+            live &= v[k];
+        for (U j = PREFIX; j < n; ++j) {
+            if (!__any_sync(group, live != 0))
+                return;
+            if (j % W == 0)
+                r = transform(x, op[j + lane], rank); // ops padded to 32 entries
+            U row = __shfl_sync(group, r, j % W, W);
+            if (live)
+                live &= __ldcg(small + W * row + lane);
+        }
+    }
+    // No warp intrinsics beyond this point. Use the unfiltered exact
+    // check directly for short plans, including the single-row case.
+    if (!live)
+        return;
+    U count = 0;
+    for (U w = 0; w < G; ++w) {
+        constexpr U bits = 32 / G;
+        if ((live >> (w * bits)) & ((1u << bits) - 1)) {
+            U b = lane * G + w;
+            U keep = masks[L * i + b];
+            for (U j = 1; keep && j < n; ++j)
+                keep &= masks[L * transform(x, op[j], rank) + b];
+            count += __popc(keep);
+        }
+    }
+    if (count)
+        atomicAdd(out + P * slot + n - 1, count);
+}
 template <bool audit, bool capture = false>
 __global__ void intersect(const U *__restrict__ masks, const uint3 *__restrict__ y,
                           const U *__restrict__ rank, const Shuffle *__restrict__ ops,
@@ -252,6 +462,18 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit, FILE *save) {
     std::vector<U> rank(x.rank.base, x.rank.base + R);
     rank.insert(rank.end(), x.rank.offset, x.rank.offset + R);
     auto m = upload(x.masks.data(), x.masks.size());
+    U *small = nullptr;
+    if (!audit && !save) {
+        std::vector<U> folded(M * W);
+        for (U i = 0; i < M * W; ++i) {
+            U live = 0;
+            for (U j = 0; j < 32; ++j)
+                if ((x.masks[G * i + j * G / 32] >> ((j * G) % 32)) & ((1u << G) - 1))
+                    live |= 1u << j;
+            folded[i] = live;
+        }
+        small = upload(folded.data(), folded.size());
+    }
     auto y = upload(expanded.data(), expanded.size());
     auto d = upload(rank.data(), rank.size());
     constexpr U batch = 4096;
@@ -303,8 +525,11 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit, FILE *save) {
             }
         } else if (audit)
             intersect<true><<<grid, threads>>>(m, y, d, a, l, t);
-        else
-            intersect<false><<<grid, threads>>>(m, y, d, a, l, t);
+        else {
+            dim3 tiles(((M * W + threads - 1) / threads) * SLOT_TILE,
+                       (n + SLOT_TILE - 1) / SLOT_TILE);
+            grouped<<<tiles, threads>>>(m, small, y, d, a, l, t, n);
+        }
         CUDA(cudaGetLastError());
         CUDA(cudaMemcpy(dst, t, n * P * sizeof(U), cudaMemcpyDeviceToHost));
         for (U i = 0; i < n; ++i) {
@@ -317,6 +542,8 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit, FILE *save) {
         CUDA(cudaFree(l));
         CUDA(cudaFree(t));
     }
+    if (small)
+        CUDA(cudaFree(small));
     CUDA(cudaFree(m));
     CUDA(cudaFree(y));
     CUDA(cudaFree(d));
@@ -327,7 +554,7 @@ int main(int argc, char **argv) {
     CHECK(argc == 3 || capture);
     auto f = std::fopen(argv[1], "rb");
     CHECK(f);
-    Instance x(f);
+    Instance x(f, !std::strcmp(argv[2], "fast"));
     FILE *save = nullptr;
     if (capture) {
         auto counts = std::fopen(argv[3], "r");

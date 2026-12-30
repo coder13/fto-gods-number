@@ -117,3 +117,51 @@ The latter uses the sentinel -1. An empty intersection certifies a slot
 only under the external data and physical correspondence hypotheses.
 These slot counts are separate from the overlapping physical starts
 counted in the spatial audit.
+
+## Rechecking groups of eight corners
+
+In fast mode, permute the 960 columns so that corners with similar failure
+sets tend to occur together. In each group of eight columns, set a bit if
+any of the eight is set. A surviving original column requires its group
+bit on every route. A word of 32 columns with no surviving group can be
+discarded. Otherwise test all 32 original columns exactly. The false
+positives in the grouped test therefore do not change the count.
+
+[Grouped.check_eq](../lean/Fto/Grouped.lean) proves the bitwise implication
+and [CornerOrder.eightCount](../lean/Fto/CornerOrder.lean) checks the actual
+permutation and proves count equality given the row layout. The kernel
+checks that the list has 960 entries and all 960 bits occur. The CUDA
+code checks the same permutation separately and builds the rows.
+The audit and capture kernels keep the original order. All 32,768 final
+counts agreed on [the first block](results/q8compare.log).
+
+From the repository root check the correspondence with
+`python3 -B upper/corner_order.py | cmp - lean/Fto/CornerOrder.lean`.
+For CUDA compile uniform_gpu.cu with the flags in REPRODUCE.md and name
+the executable q8. The grouped test applies only to fast mode. Compile
+with `-DGROUP=4` for an alternative layout. The concrete eight-column
+theorem concerns the default build.
+
+### Separating CPU and GPU processing
+
+The parallel planner shares the immutable distance table across workers.
+Each small batch is collected in input order, then processed by the same
+plan encoder. Three threads reproduced the block 5 plan byte for byte.
+The [queue driver](gpu_queue.py) checks SHA-256 before and after transfer
+and publishes complete inputs and receipts by rename. For a run with a
+separate GPU host, start the following in data/upper on the planner,
+using separate terminals and the same exclusive upper endpoint. Set
+`remote` to the GPU host and absolute directory separated by a colon.
+
+```sh
+python3 -B ../../upper/uniform_blocks.py --prepare-only --threads 3 --first 33 --until 766
+python3 -B ../../upper/gpu_queue.py stage --first 33 --until 766 --remote "$remote"
+python3 -B ../../upper/gpu_queue.py fetch --first 33 --until 766 --remote "$remote"
+```
+
+Run `python3 -B gpu_queue.py work --first 33 --until 766` in the GPU
+directory with the same script and executable q8. The ordinary refinement
+and all-shapes drivers can consume the retrieved blocks. A receipt
+records hashes of both plan and result. Auditing a block still requires
+the original mask0.bin and the plan file. A queue log alone gives no
+evidence for a slot.

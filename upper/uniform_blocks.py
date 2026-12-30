@@ -9,6 +9,7 @@ from hashlib import sha256
 from pathlib import Path
 from struct import iter_unpack, unpack_from
 import os
+import time
 import re
 import subprocess as sp
 
@@ -35,16 +36,17 @@ def path(i,suffix):
     return ROOT/f'r{i}.{suffix}'
 
 
-def prepare(i):
+def prepare(i,threads=1):
     slots=block(i)
     path(i,'slots').write_text(''.join(f'{k}\n' for k in slots))
     with path(i,'prep').open('w') as out:
         sp.run([BIN,'--db',DB,'--plans',path(i,'part'),'--slots',path(i,'slots')],
-               stdout=out,env=dict(os.environ, RAYON_NUM_THREADS='1'),check=True)
+               stdout=out,env=dict(os.environ, RAYON_NUM_THREADS=str(threads)),check=True)
     path(i,'part').replace(path(i,'plans'))
 
 
-def compute(i,remote):
+def compute(i,remote,gpu='sieve'):
+    assert gpu in ('sieve','q4','q8')
     f=path(i,'plans')
     with path(i,'fetch').open('wb') as out:
         if remote:
@@ -56,10 +58,10 @@ def compute(i,remote):
             sp.run(['scp','-q',f,remote+'/'],check=True)
             digest=sha256(f.read_bytes()).hexdigest()
             cmd=(f'cd {directory} && echo "{digest}  {f.name}" | sha256sum -c - >/dev/null'
-                 f' && ./sieve {f.name} fast')
+                 f' && ./{gpu} {f.name} fast')
             sp.run(['ssh',host,cmd],stdout=out,check=True)
         else:
-            sp.run(['./sieve',f,'fast'],stdout=out,check=True)
+            sp.run(['./'+gpu,f,'fast'],stdout=out,check=True)
     path(i,'fetch').replace(path(i,'fast'))
 
 
@@ -92,18 +94,28 @@ def validate(i):
 def main(args):
     assert 0<=args.first<args.until<=(N+WIDTH-1)//WIDTH
     ROOT.mkdir(exist_ok=True)
+    assert args.threads>0
     totals=[0]*4
     with ThreadPoolExecutor(max_workers=1) as pool:
         pending=None
         if not args.audit:
             assert sha256(Path(DB).read_bytes()).hexdigest() == '3ab463f800cbb3ccd78c7a721fd9f707150e3995a8e396d782611121dd9168dd'
-            pending=pool.submit(prepare,args.first)
+            if args.prepare_only:
+                for i in range(args.first,args.until):
+                    prepare(i,args.threads)
+                    print(i,sha256(path(i,'plans').read_bytes()).hexdigest(),flush=True)
+                return
+            if not args.wait_plans:
+                pending=pool.submit(prepare,args.first,args.threads)
         for i in range(args.first,args.until):
             if pending is not None:
                 pending.result()
                 if i+1<args.until:
-                    pending=pool.submit(prepare,i+1)
-                compute(i,args.remote)
+                    pending=pool.submit(prepare,i+1,args.threads)
+            if not args.audit:
+                while args.wait_plans and not path(i,'plans').exists():
+                    time.sleep(2)
+                compute(i,args.remote,args.gpu)
             totals=[x+y for x,y in zip(totals,validate(i))]
     n,empty,unavailable,pairs=totals
     print('count',n,'passed',empty,'unavailable',unavailable,'pending',n-empty-unavailable,'pairs',pairs)
@@ -114,5 +126,10 @@ if __name__=='__main__':
     parser.add_argument('--first',type=int,default=0)
     parser.add_argument('--until',type=int,required=True,help='exclusive block number')
     parser.add_argument('--remote',help='host:/absolute/working/directory')
-    parser.add_argument('--audit',action='store_true',help='only validate existing results')
+    parser.add_argument('--threads',type=int,default=1,help='CPU workers for entrance descent')
+    parser.add_argument('--gpu',choices=('sieve','q4','q8'),default='sieve')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--prepare-only',action='store_true',help='write plans without using a GPU')
+    mode.add_argument('--wait-plans',action='store_true',help='consume separately prepared plans')
+    mode.add_argument('--audit',action='store_true',help='only validate existing results')
     main(parser.parse_args())

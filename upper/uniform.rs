@@ -9,6 +9,7 @@ use omelettehedron::{
     prune::Table2,
     tables::{AeIndex, AeSym},
 };
+use rayon::prelude::*;
 use std::{
     collections::{HashMap, HashSet},
     fs::File,
@@ -285,7 +286,14 @@ fn main() {
         eprintln!("refine setup {:?}", clock.elapsed());
         r
     });
-    for arg in args {
+    let parallel = plans.is_some()
+        && table.is_some()
+        && std::env::var("RAYON_NUM_THREADS")
+            .ok()
+            .and_then(|x| x.parse::<usize>().ok())
+            .unwrap_or(1)
+            > 1;
+    let expand = |arg: &String, file: &mut File| {
         let slot = arg.parse().unwrap();
         let (xa, e, bb) = ix.decode(slot);
         let tp = triple_pieces();
@@ -311,185 +319,201 @@ fn main() {
             slot
         );
         let mut out = vec![];
-        visit(&ix, &mut f, table.as_ref(), x, 10, &mut out);
-        let mut routes = vec![];
-        let mut maps = HashMap::new();
-        for &y in &out {
-            let cfg = s.id(&y).unwrap();
-            let q = s.pat.of_cfg[cfg as usize] as usize;
-            let shape = a[norm + 58 * q] >> 8;
-            if !shapes.contains(&(shape as usize)) {
-                continue;
-            }
-            let r = s.rot[cfg as usize] as usize;
-            let mut pad = [0; 16];
-            pad[..12].copy_from_slice(&y.xb);
-            let pre = s.pattern_xb(cfg, &pad)[..12].try_into().unwrap();
-            let pc0 = s.corners.of_fixed[r * 960 + corners().id(&y) as usize] as usize;
-            let d = perm(pre, inv[pc0]);
-            if !routes.contains(&d) {
-                routes.push(d);
-                maps.insert(d, y);
-            }
-        }
-        println!("slot {slot} distinct {family} D {}", routes.len());
-        if let Some(file) = &mut plans {
-            file.write_all(&u32::try_from(slot).unwrap().to_le_bytes())
-                .unwrap();
-            file.write_all(&(routes.len().min(limit) as u32).to_le_bytes())
-                .unwrap();
-        }
-        if routes.is_empty() {
-            assert!(pairs.is_none());
-            println!("slot {slot} unresolved (no {family} route)");
-            if refine {
-                println!("slot {slot} refine unavailable");
-            }
-            continue;
-        }
-        let mut hs = vec![routes.remove(0)];
-        // Deterministic farthest-first Hamming ordering is only a heuristic.
-        while !routes.is_empty() && hs.len() < limit {
-            let k = (0..routes.len())
-                .max_by_key(|&k| {
-                    hs.iter()
-                        .map(|h| h.iter().zip(routes[k]).filter(|(u, v)| **u != *v).count())
-                        .min()
-                        .unwrap()
-                })
-                .unwrap();
-            hs.push(routes.remove(k))
-        }
-        // Cyclic piece relabellings commute with the word. Check each
-        // endpoint really stays in the selected family with unchanged D.
-        for d in &hs {
-            let base = maps[d];
-            let frame = s.rot[s.id(&base).unwrap() as usize];
-            if verified.contains(&(base.xa, base.ep)) {
-                continue;
-            }
-            let mut orbit = Vec::with_capacity(81);
-            for mut lift in 0usize..81 {
-                let mut pe = [0u8; 12];
-                for f in 0..4 {
-                    for j in 0..3 {
-                        pe[tp[f][j] as usize] = tp[f][(j + lift % 3) % 3];
-                    }
-                    lift /= 3;
-                }
-                let y = Cube {
-                    ep: base.ep.map(|v| pe[v as usize]),
-                    ..base
-                };
+        visit(&ix, file, table.as_ref(), x, 10, &mut out);
+        (slot, x, out)
+    };
+    let tp = triple_pieces();
+    for batch in args.chunks(if parallel { 256 } else { 1 }) {
+        // Only use cloned handles with an in-memory table, so no shared seeks occur.
+        let expanded: Vec<_> = if parallel {
+            batch
+                .par_iter()
+                .map_init(|| f.try_clone().unwrap(), |file, arg| expand(arg, file))
+                .collect()
+        } else {
+            vec![expand(&batch[0], &mut f)]
+        };
+        for (slot, x, out) in expanded {
+            let mut routes = vec![];
+            let mut maps = HashMap::new();
+            for &y in &out {
                 let cfg = s.id(&y).unwrap();
-                assert_eq!(s.rot[cfg as usize], frame);
-                orbit.push((y.xa, y.ep));
                 let q = s.pat.of_cfg[cfg as usize] as usize;
                 let shape = a[norm + 58 * q] >> 8;
-                assert!(shapes.contains(&(shape as usize)));
-                assert_ne!(a[norm + 58 * q] & 255, 0);
+                if !shapes.contains(&(shape as usize)) {
+                    continue;
+                }
                 let r = s.rot[cfg as usize] as usize;
                 let mut pad = [0; 16];
                 pad[..12].copy_from_slice(&y.xb);
                 let pre = s.pattern_xb(cfg, &pad)[..12].try_into().unwrap();
                 let pc0 = s.corners.of_fixed[r * 960 + corners().id(&y) as usize] as usize;
-                assert_eq!(*d, perm(pre, inv[pc0]));
+                let d = perm(pre, inv[pc0]);
+                if !routes.contains(&d) {
+                    routes.push(d);
+                    maps.insert(d, y);
+                }
             }
-            verified.extend(orbit);
-        }
-        // For z = Xb D_0 c^-1, every later test is z (c D_0^-1 D_i c^-1).
-        let first = inverse(hs.remove(0));
-        for h in &mut hs {
-            *h = perm(first, *h)
-        }
-        if let Some(file) = &mut plans {
-            file.write_all(&first).unwrap();
-            for h in &hs {
-                file.write_all(h).unwrap();
+            println!("slot {slot} distinct {family} D {}", routes.len());
+            if let Some(file) = &mut plans {
+                file.write_all(&u32::try_from(slot).unwrap().to_le_bytes())
+                    .unwrap();
+                file.write_all(&(routes.len().min(limit) as u32).to_le_bytes())
+                    .unwrap();
             }
-            continue;
-        }
-        if let Some(p) = &mut pairs {
-            let (n, rows) = p.consume(slot, first, &hs, s, &inv, &masks, &a[rank..sym]);
-            checker
-                .as_ref()
-                .unwrap()
-                .run(slot, x, first, &out, &rows, n, &mut residual);
-            continue;
-        }
-        let timer = Instant::now();
-        let mut live = vec![0; start.len()];
-        let mut hist = vec![0usize; hs.len()];
-        let mut rem = 0;
-        let mut survivors = Vec::new();
-        for u in 0..960 {
-            let ci = inv[s.corners.of_fixed[u] as usize];
-            let c = inverse(ci);
-            live.copy_from_slice(&start);
-            let mut n = live.len();
-            for (j, &h) in hs.iter().enumerate() {
-                let p = perm(perm(c, h), ci);
-                let mut next = 0;
-                // A permutation on packed 2-bit sites distributes over OR.
-                // Tabulate images of three bytes for long lists only.
-                if n > 500 {
-                    let g = inverse(p);
-                    let mut lut = [[0u32; 256]; 3];
-                    for k in 0..3 {
-                        for x in 1usize..256 {
-                            let i = x.trailing_zeros() as usize;
-                            lut[k][x] =
-                                lut[k][x & (x - 1)] | (1 << (2 * g[k * 4 + i / 2] as usize + i % 2))
+            if routes.is_empty() {
+                assert!(pairs.is_none());
+                println!("slot {slot} unresolved (no {family} route)");
+                if refine {
+                    println!("slot {slot} refine unavailable");
+                }
+                continue;
+            }
+            let mut hs = vec![routes.remove(0)];
+            // Deterministic farthest-first Hamming ordering is only a heuristic.
+            // Update each remaining minimum only against the most recent selection.
+            let mut nearest = vec![usize::MAX; routes.len()];
+            while !routes.is_empty() && hs.len() < limit {
+                let h = hs.last().unwrap();
+                for (route, distance) in routes.iter().zip(&mut nearest) {
+                    *distance =
+                        (*distance).min(h.iter().zip(route).filter(|(u, v)| u != v).count());
+                }
+                let k = (0..routes.len()).max_by_key(|&k| nearest[k]).unwrap();
+                nearest.remove(k);
+                hs.push(routes.remove(k))
+            }
+            // Cyclic piece relabellings commute with the word. Check each
+            // endpoint really stays in the selected family with unchanged D.
+            for d in &hs {
+                let base = maps[d];
+                let frame = s.rot[s.id(&base).unwrap() as usize];
+                if verified.contains(&(base.xa, base.ep)) {
+                    continue;
+                }
+                let mut orbit = Vec::with_capacity(81);
+                for mut lift in 0usize..81 {
+                    let mut pe = [0u8; 12];
+                    for f in 0..4 {
+                        for j in 0..3 {
+                            pe[tp[f][j] as usize] = tp[f][(j + lift % 3) % 3];
+                        }
+                        lift /= 3;
+                    }
+                    let y = Cube {
+                        ep: base.ep.map(|v| pe[v as usize]),
+                        ..base
+                    };
+                    let cfg = s.id(&y).unwrap();
+                    assert_eq!(s.rot[cfg as usize], frame);
+                    orbit.push((y.xa, y.ep));
+                    let q = s.pat.of_cfg[cfg as usize] as usize;
+                    let shape = a[norm + 58 * q] >> 8;
+                    assert!(shapes.contains(&(shape as usize)));
+                    assert_ne!(a[norm + 58 * q] & 255, 0);
+                    let r = s.rot[cfg as usize] as usize;
+                    let mut pad = [0; 16];
+                    pad[..12].copy_from_slice(&y.xb);
+                    let pre = s.pattern_xb(cfg, &pad)[..12].try_into().unwrap();
+                    let pc0 = s.corners.of_fixed[r * 960 + corners().id(&y) as usize] as usize;
+                    assert_eq!(*d, perm(pre, inv[pc0]));
+                }
+                verified.extend(orbit);
+            }
+            // For z = Xb D_0 c^-1, every later test is z (c D_0^-1 D_i c^-1).
+            let first = inverse(hs.remove(0));
+            for h in &mut hs {
+                *h = perm(first, *h)
+            }
+            if let Some(file) = &mut plans {
+                file.write_all(&first).unwrap();
+                for h in &hs {
+                    file.write_all(h).unwrap();
+                }
+                continue;
+            }
+            if let Some(p) = &mut pairs {
+                let (n, rows) = p.consume(slot, first, &hs, s, &inv, &masks, &a[rank..sym]);
+                checker
+                    .as_ref()
+                    .unwrap()
+                    .run(slot, x, first, &out, &rows, n, &mut residual);
+                continue;
+            }
+            let timer = Instant::now();
+            let mut live = vec![0; start.len()];
+            let mut hist = vec![0usize; hs.len()];
+            let mut rem = 0;
+            let mut survivors = Vec::new();
+            for u in 0..960 {
+                let ci = inv[s.corners.of_fixed[u] as usize];
+                let c = inverse(ci);
+                live.copy_from_slice(&start);
+                let mut n = live.len();
+                for (j, &h) in hs.iter().enumerate() {
+                    let p = perm(perm(c, h), ci);
+                    let mut next = 0;
+                    // A permutation on packed 2-bit sites distributes over OR.
+                    // Tabulate images of three bytes for long lists only.
+                    if n > 500 {
+                        let g = inverse(p);
+                        let mut lut = [[0u32; 256]; 3];
+                        for k in 0..3 {
+                            for x in 1usize..256 {
+                                let i = x.trailing_zeros() as usize;
+                                lut[k][x] = lut[k][x & (x - 1)]
+                                    | (1 << (2 * g[k * 4 + i / 2] as usize + i % 2))
+                            }
+                        }
+                        for i in 0..n {
+                            let z = live[i] as usize;
+                            let v = (lut[0][z & 255] | lut[1][(z >> 8) & 255] | lut[2][z >> 16])
+                                as usize;
+                            live[next] = z as u32;
+                            next += ((masks[v >> 5] >> (v % 32)) & 1) as usize
+                        }
+                    } else {
+                        for i in 0..n {
+                            let z = live[i];
+                            let v = p
+                                .iter()
+                                .rev()
+                                .fold(0usize, |m, &k| 4 * m + ((z >> (2 * k)) & 3) as usize);
+                            live[next] = z;
+                            next += ((masks[v >> 5] >> (v % 32)) & 1) as usize
                         }
                     }
-                    for i in 0..n {
-                        let z = live[i] as usize;
-                        let v =
-                            (lut[0][z & 255] | lut[1][(z >> 8) & 255] | lut[2][z >> 16]) as usize;
-                        live[next] = z as u32;
-                        next += ((masks[v >> 5] >> (v % 32)) & 1) as usize
-                    }
-                } else {
-                    for i in 0..n {
-                        let z = live[i];
-                        let v = p
-                            .iter()
-                            .rev()
-                            .fold(0usize, |m, &k| 4 * m + ((z >> (2 * k)) & 3) as usize);
-                        live[next] = z;
-                        next += ((masks[v >> 5] >> (v % 32)) & 1) as usize
+                    n = next;
+                    hist[j] += n;
+                    if n == 0 {
+                        break;
                     }
                 }
-                n = next;
-                hist[j] += n;
-                if n == 0 {
-                    break;
+                rem += n;
+                if refine && n > 0 {
+                    // At most 960 * 369600 bits, including for a one-route slot.
+                    let mut bits = vec![0u64; N_MSET.div_ceil(64)];
+                    for &z in &live[..n] {
+                        let id = a[rank + z as usize] as usize;
+                        bits[id / 64] |= 1 << (id % 64);
+                    }
+                    survivors.push((u, bits));
                 }
             }
-            rem += n;
-            if refine && n > 0 {
-                // At most 960 * 369600 bits, including for a one-route slot.
-                let mut bits = vec![0u64; N_MSET.div_ceil(64)];
-                for &z in &live[..n] {
-                    let id = a[rank + z as usize] as usize;
-                    bits[id / 64] |= 1 << (id % 64);
-                }
-                survivors.push((u, bits));
+            if let Some(checker) = &checker {
+                eprintln!("slot {slot} sieve {:?}", timer.elapsed());
+                println!(
+                    "slot {slot} sieve omitted remaining {rem} histogram from route two {:?}",
+                    hist
+                );
+                checker.run(slot, x, first, &out, &survivors, rem, &mut residual);
+            } else {
+                println!(
+                    "slot {slot} sieve {:?} remaining {rem} histogram from route two {:?}",
+                    timer.elapsed(),
+                    hist
+                );
             }
-        }
-        if let Some(checker) = &checker {
-            eprintln!("slot {slot} sieve {:?}", timer.elapsed());
-            println!(
-                "slot {slot} sieve omitted remaining {rem} histogram from route two {:?}",
-                hist
-            );
-            checker.run(slot, x, first, &out, &survivors, rem, &mut residual);
-        } else {
-            println!(
-                "slot {slot} sieve {:?} remaining {rem} histogram from route two {:?}",
-                timer.elapsed(),
-                hist
-            );
         }
     }
     if let Some(mut f) = residual {

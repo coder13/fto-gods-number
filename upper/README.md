@@ -1338,3 +1338,39 @@ exhaustive search for anchors. The global bound remains conditional.
 uses exact shifts on 17,485 residual starts. [The weighted count](UNIFORM_MASS.md)
 includes both checkerboards and accounts for overlap. The remaining
 depth-ten slots and the verification of the physical inputs are open.
+
+## A classifier for both sides
+
+[SingleSide.joined32](../lean/Fto/SingleSide.lean) allows a different
+ten-turn entrance for each physical position. Ranks through nine need
+a single descending move or target membership. Rank ten needs a proof
+for the fibre. Only pairs both ranked eleven require the old join.
+A rank is an upper budget and need not be minimal. The
+[more general version](../lean/Fto/ResidualGraph.lean) allows a list of
+deferred slots at either of the two high ranks, provided the join is
+certified for that list. Both versions still assume the 23-turn target
+bound for shallow starts.
+
+[ProductGraph.checked](../lean/Fto/ProductGraph.lean) factors closure
+under every move into 22,336 centre and 20,697,600 edge checks. It uses
+the five generators preserving the chosen checkerboard and only two
+directed moves in the edge table. The other moves follow by conjugation.
+This replaces 66,043,084,800 **closure** checks. The descent, solved
+arrangement, coordinate bounds, high slots and actual fibre tests are
+separate. [ElevenGraph](../lean/Fto/ElevenGraph.lean) checks the three
+rank-eleven membership witnesses assuming agreement with the decoded
+centre and edge examples.
+
+[The first 18 blocks](results/blocks017.log) comprise 589,824 slots.
+[Refinement](results/refine017.log) leaves 1,115 for the all-shapes
+pass. Combined with the first ten blocks, [the next eight](results/all10-18.log)
+give zero unresolved slots. The [weighted union](results/fullmass017.log)
+includes the earlier comparisons. Separately, all 248 slots with 16–19
+endpoint signatures [passed](results/thin19-test.log), including 35,295
+pointwise checks. Run `python3 -B ../../upper/thin_slots.py` from data/upper
+with the same inputs as all_blocks.py. These extra slots overlap the
+consecutive blocks and are excluded from the weighted report.
+
+[Grouped masks](UNIFORM.md#rechecking-groups-of-eight-corners) reduce
+memory traffic. The concrete order and the count-preservation lemma are
+checked in Lean. The measurements still rely on the external CUDA program.

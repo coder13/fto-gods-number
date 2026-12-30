@@ -1,3 +1,11 @@
+import Fto.ElevenGraph
+import Fto.ResidualGraph
+import Fto.ProductGraph
+import Fto.CornerOrder
+import Fto.FastAnchor
+import Fto.CombinedSource
+import Fto.Grouped
+import Fto.SingleSide
 import Fto.Captured
 import Fto.AllShapes
 import Fto.DuoCensus
@@ -275,3 +283,14 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Captured.ofScan
 #print axioms Fto.Physical.Captured.refined32
 #print axioms Fto.Physical.Captured.uniformRefined32
+#print axioms Fto.Physical.SingleSide.joined32
+#print axioms Fto.Physical.SingleSide.ofStarts
+#print axioms Fto.Physical.Grouped.eightCount
+#print axioms Fto.Physical.Grouped.ofGroupedScan
+#print axioms Fto.Physical.CornerOrder.eightCount
+#print axioms Fto.Physical.KeyBatch.MultiAnchor.finish
+#print axioms Fto.Physical.KeyBatch.FastAnchor.verifiedRoutes
+#print axioms Fto.Physical.KeyBatch.Combined.solved
+#print axioms Fto.Physical.ProductGraph.checked
+#print axioms Fto.Physical.ProductGraph.Eleven.eleven
+#print axioms Fto.Physical.ResidualGraph.reduce32
