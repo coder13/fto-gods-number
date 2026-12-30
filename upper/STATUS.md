@@ -48,7 +48,7 @@ parts of the proof.
 
 | Part | Evidence | What remains |
 | --- | --- | --- |
-| Shallow descent | [External descent](results/descent.log), [action check](results/check-actions.log), [packed theorem](../lean/Fto/ClippedRanks.lean) | Supply all physical row scans in Lean |
+| Shallow descent | [CUDA descent](results/descent.log), [native CPU descent](results/native-rank.log), [action check](results/check-actions.log), [packed theorem](../lean/Fto/ClippedRanks.lean) | Supply all physical row scans in Lean |
 | 23-turn target coverage | Published computation and [partial independent proof](../lean/Fto/MixedVerified.lean) | Close all remaining keys and shifts for an independent proof |
 | Ordinary rank ten | [Scatter theorem](../lean/Fto/DeepUniform.lean), [corner audit](results/audit-products.log), checked batches | Finish the census. Formal verification also needs the routes, masks, lookup tables and transfer checks |
 | Deferred pairs | [Kernel-checked join](../lean/Fto/Classifier32.lean) | Ensure the actual rank table and census use the same exceptional slots |

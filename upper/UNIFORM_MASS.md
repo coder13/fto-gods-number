@@ -131,3 +131,35 @@ with an unresolved partner. Adding prior coverage eliminates just 35.
 A greedy selection could defer 1,097,091 more slots if every needed
 neighbour passes. This requires checking the transfer and all partner
 obligations. None of these hypothetical savings enters the census.
+
+## How much does choosing the better face class save?
+
+Run `uniform-mass --matrix` with ranks.bin and joint.bin in data/upper.
+[The full table](results/matrix.log) counts starts by both ranks.
+Rows and columns use ranks 0 to 11. The calculation checks 1,265,510,400
+centre stabilizer actions against the rank table, then checks that
+each rank count is divisible by the size of its edge orbit. It independently
+rebuilds the 856,008 directed edge lifts, verifies symmetry of the resulting
+matrix and checks the total against the full puzzle size.
+
+For orbit i, write A(i,r) for the number of centre choices of rank r
+on one edge. On a particular exact edge lift l the other centre colouring
+is independent, so the contribution at rank pair (r,s) is
+
+    960 size(i) A(i,r) A(j(i,l),s).
+
+Sum over i and all 81 lifts, with repetitions. Stabilizer invariance is
+what allows the use of the per-edge average A in this product.
+
+| Rank threshold | Fixed side at least this high | Both sides at least this high |
+| ---: | ---: | ---: |
+| 9 | 16,382,363,146,553,327,616,000 | 8,546,949,121,628,460,337,920 |
+| 10 | 190,188,926,062,958,592,000 | 1,155,720,372,584,474,880 |
+| 11 | 2,759,049,216,000 | 138,240 |
+
+For 32, either entrance of length at most 9 allows a 23-turn finish.
+This cuts the hard set by a factor of 164.56 compared with fixing the
+face class. For 31, the analogous entrance limit is 8, leaving 27.21%
+of starts outside the shortcut. That is 7,395 times the hard set at 32.
+These are counts of positions, not expected ratios of runtime. The
+computation uses the assigned ranks and makes no claim of optimality.

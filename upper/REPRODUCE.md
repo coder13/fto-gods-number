@@ -1752,3 +1752,26 @@ combined previous and new entrances and direct solutions.
 ```sh
 python3 -Bu ../../upper/opposite_queue.py --from-checked 417 --until 449 --cutoff "$(( $(date +%s) + 3600 ))"
 ```
+
+### All shallow slots and the two-sided rank matrix
+
+From the root, on a little-endian system with ranks.bin and joint.bin,
+run the following. The first command checks the frozen rank file itself.
+
+```sh
+(cd data/upper && grep '  ranks.bin$' ../../upper/results/descent.log | sha256sum -c -)
+c++ -std=c++17 -O3 -pthread upper/native_descent.cpp -o data/upper/native-descent
+data/upper/native-descent data/upper/ranks.bin 3 | diff - upper/results/native-rank.log
+cargo build --release --locked --manifest-path upper/Cargo.toml --bin uniform-mass
+cd data/upper
+../../upper/target/release/uniform-mass --matrix | diff - ../../upper/results/matrix.log
+python3 -B ../../upper/thin_slots.py --low 1 --high 15
+python3 -B ../../upper/rank_checkpoint.py --until 766 --recheck --wait 1500
+python3 -B ../../upper/deep_rows.py --until 766
+```
+
+The thin comparison requires full32 in the current directory or the
+same remote option as the all-shape pass. Compare athin1-15.left to
+the first fifteen entries of RareSlots.lean. The recheck can follow
+an active computation. It waits for each completed group and compares
+the reconstructed results without changing the source ledgers.

@@ -9,7 +9,7 @@ import subprocess as sp
 import time
 
 from uniform_blocks import BIN, DB, ROOT, path, block
-from refine_blocks import validate
+from refine_blocks import ledger, validate
 
 
 def file(group, suffix):
@@ -75,11 +75,11 @@ def run(group, slots, remote, limit):
             f('starts.open').write_bytes(b'')
 
 
-def audit(group, slots, passed, limit):
+def audit(group, slots, passed, limit, *, compare=False):
     def f(s):
         return file(group, s)
     n, good, tried, extra = validate(group, limit, path=file, slots=slots, family='all',
-                                     failures=170783, cap=32)
+                                     failures=170783, cap=32, compare=compare)
     pending = [tuple(map(int, line.split())) for line in f('open').read_text().splitlines()]
     expected = [(s, t) for s, _, _, t in pending if t > 0]
     results = [tuple(map(int, l.split())) for l in f('finish').read_text().splitlines()]
@@ -104,8 +104,8 @@ def audit(group, slots, passed, limit):
     print('short', len(passed), 'all direct', n-tried-sum(t == -1 for *_, t in pending),
           'all refined', extra, 'pointwise', len(completed), 'passed', len(passed)+len(final),
           'open', len(left), 'total', len(passed)+n, flush=True)
-    f('left').write_text(''.join(f'{s}\n' for s in left))
-    f('done').write_text(''.join(f'{s}\n' for s in sorted(passed + final)))
+    ledger(f('left'), ''.join(f'{s}\n' for s in left), compare)
+    ledger(f('done'), ''.join(f'{s}\n' for s in sorted(passed + final)), compare)
 
 
 if __name__ == '__main__':

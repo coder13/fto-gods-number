@@ -12,6 +12,7 @@ from hashlib import sha256
 from io import StringIO
 from pathlib import Path
 import subprocess as sp
+import time
 
 import all_blocks as all_shapes
 import refine_blocks as refine
@@ -44,11 +45,11 @@ def results(first, stop, recheck, output):
             for i in range(first, stop):
                 short.validate(i)
                 before = [short.path(i,s).read_bytes() for s in ('passed','open')]
-                refine.validate(i,10000)
+                refine.validate(i,10000,compare=True)
                 assert before == [short.path(i,s).read_bytes() for s in ('passed','open')]
             slots, accepted = all_shapes.inputs(first, stop)
             if slots:
-                all_shapes.audit(group,slots,accepted,200000)
+                all_shapes.audit(group,slots,accepted,200000,compare=True)
             else:
                 assert sorted(accepted) == passed and not unresolved
             assert good == done.read_bytes() and pending == left.read_bytes()
@@ -63,8 +64,10 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--until',type=int,required=True)
     parser.add_argument('--recheck',action='store_true')
+    parser.add_argument('--wait',type=int,default=0,
+                        help='maximum seconds to wait for each completed group')
     args = parser.parse_args()
-    assert __debug__ and 0 < args.until <= 766
+    assert __debug__ and 0 < args.until <= 766 and args.wait >= 0
     prefix = f'checkpoint{args.until-1:03}'
     temp = Path(prefix+'.incomplete')
     final = Path(prefix+'.passed')
@@ -75,6 +78,12 @@ def main():
         log = Path(prefix+'.recheck').open('w') if args.recheck else None
         try:
             for a,b in batches(args.until):
+                if args.wait:
+                    deadline = time.monotonic() + args.wait
+                    while not all_shapes.file(f'{a}-{b}', 'done').is_file():
+                        if time.monotonic() > deadline:
+                            raise TimeoutError(f'waiting for {a}-{b}')
+                        time.sleep(5)
                 good,pending,n,m = results(a,b,args.recheck,log)
                 out.write(good)
                 residual.write(pending)

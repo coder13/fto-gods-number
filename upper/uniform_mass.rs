@@ -149,6 +149,10 @@ fn main() {
             assert_eq!(syms().apply_a(g as usize, t as usize, &centres), centres);
         }
     }
+    if file == "--matrix" {
+        verify_links(&ix, &orbits, &oid);
+        return matrix(&ix, &orbits, &oid, &weights);
+    }
     let slots = {
         let data = fs::read("mask0.bin").unwrap();
         assert_eq!(data.len(), 5 * N);
@@ -307,17 +311,7 @@ fn main() {
     );
 }
 
-// Conditional scheduling diagnostic only. Reconstruct the lift multiset from
-// the last edge in each orbit (joint.rs uses the first), then check the
-// proposed omissions against all directed links, including repeated lifts.
-fn audit_partners(
-    ix: &AeSym,
-    orbits: &[Orbit],
-    oid: &[usize],
-    slots: &[u32],
-    closed: &[bool],
-    thin: &HashMap<u32, usize>,
-) {
+fn verify_links(ix: &AeSym, orbits: &[Orbit], oid: &[usize]) {
     use omelettehedron::{
         coord::{edge_chirality, triple_pieces},
         cube::{Cube, SWAP_AB},
@@ -358,6 +352,21 @@ fn audit_partners(
         assert!(o.links.iter().all(|&j| orbits[j].links.contains(&i)));
     }
     println!("verified {} directed lifts", 81 * n);
+}
+
+// Conditional scheduling diagnostic only. Reconstruct the lift multiset from
+// the last edge in each orbit (joint.rs uses the first), then check the
+// proposed omissions against all directed links, including repeated lifts.
+fn audit_partners(
+    ix: &AeSym,
+    orbits: &[Orbit],
+    oid: &[usize],
+    slots: &[u32],
+    closed: &[bool],
+    thin: &HashMap<u32, usize>,
+) {
+    verify_links(ix, orbits, oid);
+    let n = orbits.len();
     // Each slot's viable lifts depend only on its cost and edge orbit.
     let mut counts = vec![[0u64; OTHER + 1]; n];
     for (&id, &done) in slots.iter().zip(closed) {
@@ -436,6 +445,83 @@ fn audit_partners(
             "prior={prior} greedy orbits {} additional slots {saved} left {}",
             picked.iter().filter(|&&v| v).count(),
             total - hist[0] - saved
+        );
+    }
+}
+
+// Classify the entire regular puzzle by the two entrance ranks. The
+// stored ranks suffice, regardless of whether a shorter entrance exists.
+fn matrix(ix: &AeSym, orbits: &[Orbit], oid: &[usize], weights: &[u64]) {
+    const D: usize = 12;
+    let mut f = BufReader::new(File::open("ranks.bin").unwrap());
+    let mut raw = vec![0u8; N_ECOSET / 2];
+    let mut count = vec![[0u64; D]; orbits.len()];
+    let mut slots = [0u64; D];
+    let mut stabilizers = 0u64;
+    for (c, &w) in weights.iter().enumerate() {
+        f.read_exact(&mut raw).unwrap();
+        let rank = |e: usize| (raw[e / 2] >> (4 * (e & 1)) & 15) as usize;
+        for (e, &i) in oid.iter().enumerate() {
+            let d = rank(e);
+            slots[d] += 1;
+            count[i][d] += w;
+        }
+        // Equal ranks on all edges related by the centre stabilizer are
+        // necessary to divide per-orbit counts by the edge orbit size.
+        for &(g, t) in &ix.stab[c] {
+            for e in 0..N_ECOSET {
+                let (_, x, b) = ix.decode(e);
+                let y = moved_edge(x, b, g, t);
+                assert_eq!(oid[e], oid[y]);
+                assert_eq!(rank(e), rank(y), "centre {c} edge {e} -> {y}");
+            }
+            stabilizers += N_ECOSET as u64;
+        }
+    }
+    assert_eq!(f.read(&mut [0]).unwrap(), 0);
+    for (o, counts) in orbits.iter().zip(&mut count) {
+        for n in counts.iter_mut() {
+            assert_eq!(*n % o.size, 0);
+            *n /= o.size;
+        }
+        assert_eq!(counts[10], o.depth10);
+        assert_eq!(counts[11], o.depth11);
+        assert_eq!(counts.iter().sum::<u64>(), 369600);
+    }
+    let mut pairs = [[0u128; D]; D];
+    for (i, o) in orbits.iter().enumerate() {
+        for &j in &o.links {
+            for (a, &x) in count[i].iter().enumerate() {
+                if x == 0 {
+                    continue;
+                }
+                for (b, &y) in count[j].iter().enumerate() {
+                    pairs[a][b] += u128::from(x) * u128::from(y) * u128::from(o.size) * 960;
+                }
+            }
+        }
+    }
+    let total = pairs.iter().flatten().sum::<u128>();
+    assert_eq!(total, 31_408_133_379_194_880_000_000);
+    println!(
+        "slots {:?} stabilizer checks {stabilizers} total {total}",
+        slots
+    );
+    for a in 0..D {
+        for b in 0..D {
+            assert_eq!(pairs[a][b], pairs[b][a]);
+        }
+        println!("rank {a} {:?}", pairs[a]);
+    }
+    for d in [9, 10, 11] {
+        let both = pairs[d..].iter().flat_map(|v| &v[d..]).sum::<u128>();
+        if d == 10 {
+            assert_eq!(both, 1_155_720_372_584_474_880);
+        }
+        let one = pairs[d..].iter().flatten().sum::<u128>();
+        println!(
+            "minimum {d} one {one} both {both} saved by choice {}",
+            one - both
         );
     }
 }

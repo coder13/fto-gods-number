@@ -495,6 +495,15 @@ passed. The [449-block external check](upper/results/checkpoint448.log)
 matched 831 rows. [270,406,300 entrance words](upper/results/routes417.log)
 through block index 416 have been replayed against the native model.
 
+**Completed.** [Independent CPU descent](upper/results/native-rank.log)
+matched all Lean seed slots and discharged the rank decrease test
+externally on all 4,102,607,604 positive shallow slots. [The joint
+matrix](upper/results/matrix.log) confirms a 164.56-fold reduction
+from allowing either face class at 32. The [481-block checkpoint](upper/results/checkpoint480.log)
+covers 87.20% of the two-sided deep starts under the external assumptions.
+All 891 complete rows agree. A separate all-shape test of all 63 slots
+with at most 15 signatures left exactly the listed 15 rank-ten slots.
+
 **In progress.** Reconstruct and rescore all depth-16 witnesses. Finish
 the remaining entrance words and bind the proofs to the full census.
 

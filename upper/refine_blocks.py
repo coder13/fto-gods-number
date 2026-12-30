@@ -42,7 +42,19 @@ def call(i,limit,remote):
     path(i,'refining').replace(path(i,'refined'))
 
 
-def validate(i,limit,*,path=path,slots=None,family='short',failures=78975,cap=20):
+def ledger(dest, data, compare):
+    # A concurrent reader may take the presence of the final path as a
+    # completion marker. In replay mode never rewrite the original evidence.
+    encoded = data.encode()
+    if compare:
+        assert dest.read_bytes() == encoded, dest
+        return
+    tmp = dest.with_suffix(dest.suffix+'.writing')
+    tmp.write_bytes(encoded)
+    tmp.replace(dest)
+
+
+def validate(i,limit,*,path=path,slots=None,family='short',failures=78975,cap=20,compare=False):
     if slots is None:
         slots=block(i)
     fast=path(i,'fast').read_bytes()
@@ -95,8 +107,8 @@ def validate(i,limit,*,path=path,slots=None,family='short',failures=78975,cap=20
             missing.append((slot,n,left,triples))
     assert ptr==len(data) and pos==len(plans) and k==len(output)
     assert len(passed)+len(missing)==len(counts)
-    path(i,'passed').write_text(''.join(f'{s}\n' for s in passed))
-    path(i,'open').write_text(''.join(' '.join(map(str,row))+'\n' for row in missing))
+    ledger(path(i,'passed'),''.join(f'{s}\n' for s in passed),compare)
+    ledger(path(i,'open'),''.join(' '.join(map(str,row))+'\n' for row in missing),compare)
     print(i,'tried',tried,'fixed pairs',total,'lift tests',checks,'additional',good,
           'passed',len(passed),'open',len(missing),'pairs sha256',sha256(data).hexdigest(),
           'refinement sha256',sha256(report).hexdigest(),flush=True)

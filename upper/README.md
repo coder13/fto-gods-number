@@ -2149,3 +2149,24 @@ entrance words](results/routes417.log) to the plan files through 417 blocks.
 The [independent CPU sample](results/samples448.log) includes 1,811 checks
 through 448 blocks. Twenty sampled slots lacked a short-family route and
 are handled separately. The sample is a cross-check on the CUDA comparison.
+
+## Second check of every shallow descent
+
+[The native CPU scan](native_descent.cpp) reads the moves, centre
+witnesses, edge decoder and 27 seeds from Lean sources. It bypasses
+the solver's cover.bin and the GPU successor code. For each of the 16
+moves and 288 frame words it checks the induced permutation of 2,956,800
+edge indices. Each of the 1,396 centre rows then uses its actual Lean
+frame word, including the seven transitions with a different valid
+choice of frame in the CUDA run. [All 4,102,607,604 positive shallow
+slots](results/native-rank.log) have a strictly decreasing physical
+turn. This is an exhaustive external result. The separate Lean kernel
+checks still need to be assembled into one verified rank table.
+
+The [joint rank table](UNIFORM_MASS.md#how-much-does-choosing-the-better-face-class-save)
+quantifies the benefit of either face class. At [481 blocks](results/checkpoint480.log)
+15,761,404 slots passed and the four deferred slots are in the fixed
+rare list. [All 891 completed rows](results/deep480.log) agree.
+Testing [every slot with at most 15 route signatures](results/thin15-run.log)
+separately left exactly the 15 deferred rank-ten slots. The additional
+test is not added to the cumulative counts.
