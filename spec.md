@@ -413,6 +413,12 @@ passed the kernel. The independent host audits passed for the ordinary
 steps and both jump tables. [161 blocks](upper/results/checkpoint160.log)
 cover 434,979,258,418,920,960 difficult starts under the external checks.
 
+**Completed.** The [row runner](upper/scan_rows.py) checks each move
+in the kernel and reuses the binary rank inputs. Rows 1 through 10
+passed in addition to row 0. At [185 blocks](upper/results/checkpoint184.log),
+6,062,079 slots passed and the sole residual belongs to the deferred
+list. All 330 complete rows matched the independent high-rank mask.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

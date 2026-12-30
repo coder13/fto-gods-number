@@ -1855,3 +1855,14 @@ The [153-block](results/checkpoint152.log) and [161-block](results/checkpoint160
 tallies reach 419,236,685,197,009,920 and 434,979,258,418,920,960
 difficult starts respectively. The [rank-file comparison](results/deep160.log)
 matched all 288 complete rows. Only the earlier listed slot is deferred.
+
+[Row checks](scan_rows.py) now run in a pipeline with a separate
+kernel reduction for each move. [Rows 1 through 10](results/row-inputs.log)
+passed, in addition to the original row 0. Together they test
+32,524,800 projected indices. They still need to be joined with the
+remaining rows and the three high-rank checks on a common table.
+
+Through [185 blocks](results/checkpoint184.log), 6,062,079 slots passed
+and one was deferred. [All 330 complete rows](results/deep184.log)
+matched the rank file, with no unlisted residual. This accounts for
+495,307,258,496,893,440 difficult starts under the external checks.

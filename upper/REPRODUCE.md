@@ -1392,3 +1392,27 @@ for n in 9 10; do
     ./audit_jumps "$n" | diff - "../../upper/results/audit-jumps$n.log"
 done
 ```
+
+### Checking contiguous descent rows
+
+From lean/ with the primitives available as above, check the input
+hashes of the first ten additional rows. The second command overlaps
+preparation of one row with kernel checking of the previous one.
+
+```sh
+set -e
+LEAN_NUM_THREADS=1 lake env python3 -B ../upper/scan_rows.py --first 1 --until 3 >../data/upper/bitroute/run1.log
+LEAN_NUM_THREADS=1 lake env python3 -B ../upper/scan_rows.py --first 3 --until 11 --pipeline --reserve-gib 10 >../data/upper/bitroute/run3.log
+awk '{print $1,$2,$3,$4,$5}' ../data/upper/bitroute/run{1,3}.log | diff - ../upper/results/row-inputs.log
+```
+
+The digest includes the four bit planes for the source row, then those
+of its other distinct neighbours in ascending order, then the sixteen
+comparison masks in move order. Rows are cached by source and input
+digest. The two worker directories reuse mask files, so to check a
+particular source file again regenerate its masks by running its row.
+Use a fresh cache after changing the toolchain or imports. The default
+keeps the check logs. Add `--retain` to save the individual compiled
+row theorems for import. A row theorem applies to a table agreeing with
+the listed rank inputs. A list of successful checks alone does not
+provide a single global Lean theorem.

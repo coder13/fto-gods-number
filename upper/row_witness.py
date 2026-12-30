@@ -75,7 +75,7 @@ def row(c):
     return [int.from_bytes(raw[i:i+PLANE],'little') for i in range(0,ROW,PLANE)]
 
 
-def check(c):
+def check(c,scratch=None):
     text = (DATA.parent/'SeedGraph.lean').read_text().split('def slots : List Slot := [')[1].split(']')[0]
     seeds = sum(1<<(q%W) for q in map(int,text.split(',')) if q//W == c)
     p = row(c)
@@ -86,7 +86,8 @@ def check(c):
         dest, steps = path(c,m)
         mark = below(route(steps,row(dest)),p)
         raw = mark.to_bytes(PLANE,'little')
-        (ROOT/f'less{c}-{m}.bin').write_bytes(raw)
+        output = ROOT/f'less{c}-{m}.bin' if scratch is None else scratch/f'less-{m}.bin'
+        output.write_bytes(raw)
         new = (mark & ~clear).bit_count()
         clear |= mark
         print('move',m,'destination',dest,'steps',len(steps),'lower',mark.bit_count(),
@@ -98,6 +99,7 @@ def check(c):
 if __name__ == '__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('centre',type=int)
+    parser.add_argument('--scratch',type=Path)
     args=parser.parse_args()
     assert 0 <= args.centre < 1396
-    check(args.centre)
+    check(args.centre,args.scratch)
