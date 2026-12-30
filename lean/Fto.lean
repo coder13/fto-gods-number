@@ -1,3 +1,5 @@
+import Fto.PairedCensus
+import Fto.RouteAction
 import Fto.DeepTable
 import Fto.Trapezoid
 import Fto.MixedJoin
@@ -374,3 +376,10 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.DeepUniform.CornerSpan.decode
 #print axioms Fto.Physical.DeepUniform.CornerSpan.scatter
 #print axioms Fto.Physical.DeepUniform.CornerSpan.short32
+#print axioms Fto.Physical.RouteAction.identifies
+#print axioms Fto.Physical.RouteAction.realizes
+#print axioms Fto.Physical.RouteAction.entrance
+#print axioms Fto.Physical.KeyBatch.PairedCensus.allSolved
+#print axioms Fto.Physical.KeyBatch.PairedCensus.outside
+#print axioms Fto.Physical.KeyBatch.PairedCensus.allTails
+#print axioms Fto.Physical.KeyBatch.PairedCensus.finish

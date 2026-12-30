@@ -1942,3 +1942,36 @@ controls and five missing routes. Through [225 blocks](results/checkpoint224.log
 7,372,798 slots passed, accounting for 588,034,763,272,558,080 difficult
 starts. Both open slots, 707723398 and 1159230929, occur in the
 [deferred list](results/deep224.log).
+
+## Independent coverage above half the nonzero keys
+
+The [long-ring search](results/long13-new13.log) found 1,549,938 new
+keys. For 956,707 the [paired pages](../lean/Fto/Long13List.lean) give
+two short enough solutions with different corner actions even after
+allowing the simultaneous flip. The [merged list](../lean/Fto/LongMerge.lean)
+proves disjointness from the 1,628,054 earlier nonzero long keys.
+A single 13-turn solution suffices away from 32 exceptional shifts.
+
+[PairedCensus.allSolved](../lean/Fto/PairedCensus.lean) proves that
+**5,069,751 distinct nonzero keys** have every shift covered at 23.
+This includes 2,484,990 from the first eleven rings and 2,584,761 from
+the remaining fifteen. Of the 4,539,849 other keys, 1,001,902 already
+have a checked first anchor. There are at most 32,060,864 exceptional
+shift tests on those keys. The remaining 3,537,947 keys lie outside
+these catalogues. This count uses the 9,609,600 unweighted keys. The
+[build](results/paired-census.log) checks both the count and the
+conditional implication to 32.
+
+[RouteAction](../lean/Fto/RouteAction.lean) gives a way to check an
+entrance word without iterating over arbitrary B colours and corners.
+For a chosen symmetry and lift it suffices to check the source sites
+of the 24 ring stickers and the tip and colour maps. Matching the two
+stickers at each tip determines the entire corner action. The third
+site reads the B colour and recovers the key from the route's gather.
+[StartFacts](../lean/Fto/StartFacts.lean) shows that the inverse corner
+read is exact whenever the starting state is legal. Supplying the
+actual words and those finite checks is a separate obligation.
+
+The [249-block checkpoint](results/checkpoint248.log) accounts for
+637,375,305,359,116,800 difficult starts, leaving 518,345,067,225,358,080.
+[449 complete rows](results/deep248.log) matched with two deferred slots.

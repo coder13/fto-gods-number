@@ -1,0 +1,8 @@
+info: Fto.lean:379:0: 'Fto.Physical.RouteAction.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:380:0: 'Fto.Physical.RouteAction.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:381:0: 'Fto.Physical.RouteAction.entrance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:382:0: 'Fto.Physical.KeyBatch.PairedCensus.allSolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:383:0: 'Fto.Physical.KeyBatch.PairedCensus.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:384:0: 'Fto.Physical.KeyBatch.PairedCensus.allTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:385:0: 'Fto.Physical.KeyBatch.PairedCensus.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6245 jobs).

@@ -1471,3 +1471,23 @@ Change the bounds to check other completed blocks. Use `--flat` when
 the raw GPU files are directly in the working directory. The CPU
 reconstruction uses the same physical solver data and computes the
 intersections independently of CUDA. This is a sample check.
+
+### The nonzero long rings at thirteen turns
+
+After preparing long23 and native-key.bin as above, use the current
+key_search executable. From data/upper run
+
+```sh
+python3 -B ../../upper/long13.py | diff - ../../upper/results/long13-setup.log
+cd long13
+u=../../../upper
+../key_search 13 12 26 --new13 8 >new13.log
+diff -u "$u/results/long13-new13.log" new13.log
+python3 -B "$u/long13_pages.py" | diff - "$u/results/long13-pages.log"
+python3 -B "$u/long_merge.py" | diff - "$u/results/long13-merge.log"
+cd ../../../lean
+LEAN_NUM_THREADS=1 lake build Fto.PairedCensus Fto.RouteAction Fto
+```
+
+The 143 anchor pages and 285 merge pages are checked in ordinary Lean
+modules. A build from the checked-in certificates needs no search files.

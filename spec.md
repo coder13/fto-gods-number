@@ -437,6 +437,12 @@ Rust check matched all 133 sampled counts over 32 blocks. Through
 [225 blocks](upper/results/checkpoint224.log) 7,372,798 slots passed
 and both residuals are listed exceptions.
 
+**Completed.** [PairedCensus](lean/Fto/PairedCensus.lean) now proves
+5,069,751 distinct nonzero keys at 23 with at most 32,060,864 shift
+tests left on the 13-turn pages. The 6,245-job build includes the
+[route transfer](lean/Fto/RouteAction.lean). Through [249 blocks](upper/results/checkpoint248.log)
+the external count reaches 637,375,305,359,116,800 difficult starts.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
