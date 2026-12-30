@@ -724,3 +724,25 @@ python3 "$u/return_pairs.py" >return-pairs.log
 
 Expect 46 alternate pages covering 376,974 of the 453,289 entries and
 2,442,080 remaining shifts for this list.
+
+### Alternative recovery of the original 40,479 tails
+
+From data/upper, after both native 13-turn runs on the original and
+return lists and the original 14-turn tails run, use the original
+tail14/targets.txt. The optional extra files are in traversal order.
+Keep their order fixed to reproduce the word checksums.
+
+```sh
+c++ -O3 -std=c++17 "$u/reverse.cpp" -o reverse
+reverse_run() {
+    d="$1"; jump="$2"; targets="$3"; base="$4"
+    ./reverse "$d" "$jump" "$targets" "$base.tsv" new13-1-11.bin \
+        tails-14-1-11.bin returns7/tails-13-1-11.bin >"$base.log"
+    python3 "$u/reverse_check.py" "$targets" "$base.tsv" "$base-left.txt" >>"$base.log"
+}
+reverse_run 5 5 tail14/targets.txt reverse5
+reverse_run 8 7 reverse5-left.txt reverse8
+test ! -s reverse8-left.txt
+cmp reverse5.log "$u/results/reverse5.log"
+cmp reverse8.log "$u/results/reverse8.log"
+```

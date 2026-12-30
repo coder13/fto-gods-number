@@ -39,11 +39,11 @@ def physical(s):
     return bytes(v+48 for v in out)
 
 
-def records():
+def records(depth=14,native_only=False):
     states=dict(templates())
     bases,_=normalize(states)
     masks={}
-    data=Path('tails-14-1-11.bin').read_bytes()
+    data=Path(f'tails-{depth}-1-11.bin').read_bytes()
     for k,b,_,_,_,mask in iter_unpack('<B12sQQBI',data):
         masks[k,b]=mask
     for k in range(1,12):
@@ -61,23 +61,29 @@ def records():
             for j,(p,e) in enumerate(tails):
                 if mask>>j&1:
                     target=displaced(x,p,e)
+                    if native_only:
+                        yield b'-',0,k,b,j,target
+                        continue
                     r,= [i for i,perm in enumerate(rows[16:]) if apply(target,perm[:4])==initial[:4]]
                     yield physical(apply(target,rows[16+r])),r,k,b,j,target
     assert not masks
 
 
-def export():
-    folder=Path('tail14')
+def export(expected=40479,depth=14,native_only=False):
+    folder=Path(f'native{depth}' if native_only else f'tail{depth}')
     folder.mkdir(exist_ok=True)
     seen=set()
     digest=sha256()
     with (folder/'targets.txt').open('wb') as f:
-        for n,(raw,r,k,b,j,target) in enumerate(records(),1):
+        for n,(raw,r,k,b,j,target) in enumerate(records(depth,native_only),1):
             digest.update(target)
             seen.add(raw)
             f.write(raw+f' {r} {k} {b.hex()} {j} {target.hex()}\n'.encode())
-    assert n==40479
-    print('positions',n,'distinct fixed-frame requests',len(seen),'sha256',digest.hexdigest())
+    assert n==expected
+    if native_only:
+        print('native positions',n,'sha256',digest.hexdigest())
+    else:
+        print('positions',n,'distinct fixed-frame requests',len(seen),'sha256',digest.hexdigest())
 
 
 def answers(folder=Path('tail14')):
@@ -116,8 +122,16 @@ def remaining(folder,next_dir):
 
 
 if __name__=='__main__':
-    import sys
-    if len(sys.argv)==1:
-        export()
+    from argparse import ArgumentParser
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('--expected',type=int,default=40479)
+    parser.add_argument('--depth',type=int,choices=(12,13,14),default=14)
+    parser.add_argument('--native-only',action='store_true')
+    parser.add_argument('folders',type=Path,nargs='*')
+    args=parser.parse_args()
+    if not args.folders:
+        export(args.expected,args.depth,args.native_only)
+    elif len(args.folders)==2:
+        remaining(*args.folders)
     else:
-        remaining(Path(sys.argv[1]),Path(sys.argv[2]))
+        parser.error('expected an input and an output directory')

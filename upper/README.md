@@ -905,3 +905,18 @@ solvable in at most 22 moves. The kernel bounds any list of exceptional
 keys by 2,425,117. It also checks the remaining obligation of 2,442,080
 specified shift tests on 76,315 unmarked entries. The [external replay](results/ret7-audit13.log)
 uses additional solutions, which explains its smaller remaining count.
+
+### Reverse recovery on the original tails
+
+[Reverse search](reverse.cpp) indexes 6,142,294 known shifted solutions by
+ring and balanced B colours. Starting at a particular unsolved shift, it
+tries a short prefix and looks up a shortest bridge of A turns to a stored
+solution. It undoes both frame changes and replays the resulting word on
+all 60 sites. Failure to connect within a prefix budget is inconclusive.
+
+On the original 40,479 requests, a [five-turn search](results/reverse5.log)
+solved 40,462. An [eight-turn search](results/reverse8.log) solved the
+last 17. [Python replay](reverse_check.py) independently checks the words
+and writes the exact remaining requests in input order. This replaces the
+individual recovery passes for these inputs. The existing Lean proof still
+uses its original archive and the census is unchanged.

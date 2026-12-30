@@ -162,6 +162,11 @@ includes 7,438 successful one-turn setup adjustments. The kernel
 checks the 2,425,117 upper limit on exceptional keys and 2,442,080
 remaining shift tests in the fourth list. The full build passed 2,557 jobs.
 
+The [reverse search](upper/reverse.cpp) reproduces all 40,479 original
+tail solutions with a 22-turn limit. The two passes solve 40,462 and
+17 requests respectively. Independent replay and a second deterministic
+run agree. These keys were already counted in the Lean census.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 compare full corner masks and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

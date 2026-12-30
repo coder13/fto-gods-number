@@ -1,8 +1,8 @@
-"""Replay and archive the last 40,479 solutions in native move order."""
+"""Replay and archive individual tail solutions in native move order."""
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
-import sys
+from argparse import ArgumentParser
 from convert import move_maps, frames
 from tail_requests import records, answers
 
@@ -11,20 +11,20 @@ RUNS=['tail14','tail15','tailEarly','tailNext','tailFar','tailMiddle',
       'tailFinal','tailAfter16','tailCPU']
 
 
-def collect():
+def collect(expected=40479, runs=RUNS):
     words={}
-    for folder in RUNS:
+    for folder in runs:
         n=len(words)
         for key,solution in answers(Path(folder)):
             assert key not in words
             words[key]=solution
-        print(folder,'replayed',len(words)-n,'remaining',40479-len(words),flush=True)
+        print(folder,'replayed',len(words)-n,'remaining',expected-len(words),flush=True)
     return words
 
 
-def read():
+def read(path=ARCHIVE):
     words={}
-    for line in ARCHIVE.read_text().splitlines():
+    for line in Path(path).read_text().splitlines():
         k,b,j,f,w=line.split('\t')
         key=int(k),bytes.fromhex(b),int(j)
         assert key not in words
@@ -32,10 +32,10 @@ def read():
     return words
 
 
-def audit(words):
+def audit(words,expected=40479):
     digest=sha256()
     lengths=Counter()
-    assert len(words)==40479
+    assert len(words)==expected
     for _,_,k,b,j,target in records():
         w,f=words.pop((k,b,j))
         assert len(w)<=22 and f in range(12)
@@ -50,13 +50,19 @@ def audit(words):
 
 
 if __name__=='__main__':
-    if sys.argv[1:]==['--collect']:
-        data=collect()
-        audit(data.copy())
-        with ARCHIVE.open('w') as out:
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('--collect',action='store_true')
+    parser.add_argument('--archive',type=Path,default=ARCHIVE)
+    parser.add_argument('--expected',type=int,default=40479)
+    parser.add_argument('folders',nargs='*')
+    args=parser.parse_args()
+    if args.collect:
+        data=collect(args.expected,args.folders or RUNS)
+        audit(data.copy(),args.expected)
+        with args.archive.open('w') as out:
             for (k,b,j),(w,f) in sorted(data.items()):
                 print(k,b.hex(),j,f,''.join(f'{m:x}' for m in w),sep='\t',file=out)
-        assert read()==data
+        assert read(args.archive)==data
     else:
-        assert not sys.argv[1:]
-        audit(read())
+        assert not args.folders
+        audit(read(args.archive),args.expected)
