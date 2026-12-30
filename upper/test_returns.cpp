@@ -50,7 +50,7 @@ int main(int argc, char **argv) {
             require(t == ring(states[lift[q]]));
         }
     }
-    U counts[8] = {};
+    W counts[9] = {};
     for (U q = 0; q < graph.size(); ++q)
         native_returns::iterate(q, limit, [&](U dst, U n, W w) {
             require(dst < graph.size() && n <= limit && !(w >> (4 * n)));
@@ -68,7 +68,7 @@ int main(int argc, char **argv) {
             }
             require(ring(s) == ring(states[dst]));
         });
-    U expected[] = {0, 0, 0, 384, 1632, 56112, 270936, 1714656};
+    W expected[] = {0, 0, 0, 384, 1632, 56112, 270936, 1714656, 11963784};
     for (U n = 3; n <= limit; ++n) {
         std::cout << n << " " << counts[n] / 81 << std::endl;
         require(counts[n] == expected[n] * 81);

@@ -1,0 +1,15 @@
+ring 1 new 29117
+ring 2 new 19978
+ring 3 new 20103
+ring 4 new 5190
+ring 5 new 7181
+ring 6 new 5053
+ring 7 new 5440
+ring 8 new 3997
+ring 9 new 4356
+ring 10 new 7616
+ring 11 new 5134
+new through twelve 113165 by depth [(9, 65), (10, 885), (11, 12910), (12, 99305)]
+sha256 a6066078fcde5d58c9e0e6a4ccf04470f56d764f92e40dc03dbedc3296bb9c4b
+also in prior thirteen 94566 including full 65799
+new outside both 18599

@@ -2,6 +2,11 @@
 // anchor per normalized orbit, with smallest edge offset as a tie breaker.
 // With -DMULTI=96 also intersect up to 96 distinct witnesses per orbit.
 // The CPU prefix scan stops at depth 8 or 9, so every orbit it hits is covered.
+#ifdef EIGHT
+// Extend the same lifted table through length eight. Cost eight
+// exhausts a late GPU suffix, so only midPass needs a continuation.
+#define SEVEN
+#endif
 #include <algorithm>
 #include <array>
 #include <chrono>

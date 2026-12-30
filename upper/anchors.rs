@@ -1086,7 +1086,8 @@ fn main() {
         Some("--transfer" | "--transport") => return transfer::run(),
         Some("--requests") => return recover::prepare(false),
         Some("--finish-requests") => return recover::prepare(true),
-        Some("--long-jumps") => return excursions::factor(),
+        Some("--long-jumps") => return excursions::factor(7),
+        Some("--eight-jumps") => return excursions::factor(8),
         Some("--recover") => return recover::replay(),
         _ => {}
     }

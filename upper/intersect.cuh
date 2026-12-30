@@ -289,7 +289,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     name = "beam" + std::to_string(FRONT) + "-p" + std::to_string(PRIME) + "-j" +
            std::to_string(EXTRA) + "-" + name;
 #endif
-#ifdef SEVEN
+#ifdef EIGHT
+    name = "eight-" + name;
+#elif defined(SEVEN)
     name = "seven-" + name;
 #endif
 #ifdef OPEN_JUMP

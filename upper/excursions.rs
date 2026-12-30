@@ -227,7 +227,7 @@ impl Graph {
     }
 }
 pub fn enumerate(top: usize, mut take: impl FnMut(u16, u16, u16, u64, bool)) {
-    assert!((2..=7).contains(&top));
+    assert!((2..=8).contains(&top));
     let start = Instant::now();
     let s = space();
     let g = Graph::build(s, (top / 2) as u8);
@@ -284,7 +284,8 @@ pub fn export(top: usize) {
 /// Factor the longer jumps by the 81 cyclic renamings of A edge pieces.
 /// Store one destination for each word and check all 81 lifted destinations
 /// against the exact 37,260-state pattern table before writing the file.
-pub fn factor() {
+pub fn factor(top: usize) {
+    assert!(matches!(top, 7 | 8));
     use omelettehedron::coord::triple_pieces;
     let s = space();
     let states: Vec<_> = s.pat.cfg.iter().map(|&id| s.cfgs[id as usize]).collect();
@@ -318,7 +319,7 @@ pub fn factor() {
     assert_eq!(bases.len(), 460);
     let mut jumps = vec![vec![]; 460];
     let mut checked = 0usize;
-    enumerate(7, |q, n, dst, word, _| {
+    enumerate(top, |q, n, dst, word, _| {
         if n <= 5 {
             return;
         }
@@ -337,10 +338,14 @@ pub fn factor() {
     });
     let n: usize = jumps.iter().map(Vec::len).sum();
     assert_eq!(checked, n * 81);
-    assert_eq!(n, 5376 + 265560 + 14208 + 1700448);
-    let mut f = BufWriter::new(std::fs::File::create("long-jumps.bin").unwrap());
+    let prior = jumps.iter().flatten().filter(|&&(len, _, _)| len <= 7).count();
+    assert_eq!(prior, 5376 + 265560 + 14208 + 1700448);
+    assert_eq!(n == prior, top == 7);
+    assert!(n <= u32::MAX as usize);
+    let name = if top == 7 { "long-jumps.bin" } else { "eight-jumps.bin" };
+    let mut f = BufWriter::new(std::fs::File::create(name).unwrap());
     let mut put = |x: u32| f.write_all(&x.to_le_bytes()).unwrap();
-    put(0x46544f37);
+    put(0x46544f30 + top as u32);
     put(n as u32);
     for code in info {
         put(code);

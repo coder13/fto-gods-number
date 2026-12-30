@@ -799,3 +799,27 @@ python3 upper/nine_index.py
 python3 upper/nine_motion.py
 (cd lean && LEAN_NUM_THREADS=1 lake build Fto.NineTest Fto.NineGenerators)
 ```
+
+### Eight-turn returns
+
+From data/upper with the seven/ primary records and new13 file present,
+rebuild the Rust anchors binary, then run the two independent enumerations.
+
+```sh
+"$bin/anchors" --eight-jumps >eight-jumps.log
+shasum -a 256 -c "$u/results/eight-jumps.sha256"
+c++ -O3 -std=c++17 "$u/test_returns.cpp" -o test_returns
+./test_returns 8 >native-eight.log
+c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
+./key_search 12 1 11 --returns 8 >newret812.log
+python3 "$u/eight_keys.py" >eight-keys.log
+python3 "$u/check_seven.py" --limit 8 --prepare >eight-prepare.log
+cmp eight-keys.log "$u/results/eight-keys.log"
+```
+
+The GPU needs eight-jumps.bin in place of long-jumps.bin and the same
+other inputs used for seven-move jumps.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DEIGHT -DOPEN_JUMP "$u/long.cu" -o eight-open
+```

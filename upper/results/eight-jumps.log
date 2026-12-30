@@ -1,0 +1,15 @@
+layer 0 states 460 outside_radius_one 0
+layer 1 states 3440 outside_radius_one 0
+layer 2 states 40464 outside_radius_one 40464
+layer 3 states 434880 outside_radius_one 434880
+layer 4 states 4754934 outside_radius_one 4754934
+length 2 near 0 far 0
+length 3 near 384 far 0
+length 4 near 768 far 864
+length 5 near 2112 far 54000
+length 6 near 5376 far 265560
+length 7 near 14208 far 1700448
+length 8 near 37632 far 11926152
+near lifted 4898880
+far lifted 1129708944
+compressed jumps 13949376 lifted and checked 1129899456

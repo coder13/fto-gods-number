@@ -344,7 +344,7 @@ int main(int argc, char **argv) {
     thirteen::active = argc > 4 && std::string(argv[4]) == "--new13";
     if (argc == 6 && (tailMode || thirteen::active || std::string(argv[4]) == "--returns")) {
         jumpLimit = std::stoul(argv[5]);
-        require(jumpLimit >= 3 && jumpLimit <= 7);
+        require(jumpLimit >= 3 && jumpLimit <= 8);
     }
     require(argc <= 4 || (argc == 5 && (tailMode || thirteen::active)) || jumpLimit);
     require((thirteen::active ? top == 13

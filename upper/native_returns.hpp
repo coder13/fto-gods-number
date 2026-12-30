@@ -10,19 +10,19 @@ struct Source {
     Byte shift;
 };
 inline std::vector<Source> source;
-inline std::array<std::vector<Jump>, 8> jumps[460];
+inline std::array<std::vector<Jump>, 9> jumps[460];
 inline std::vector<uint16_t> lift[81];
 
 template <class F> inline void iterate(U r, U maxLength, F &&take) {
     const auto s = source[r];
     const auto &table = lift[s.shift];
-    for (U n = 3; n <= std::min(maxLength, 7u); ++n)
+    for (U n = 3; n <= std::min(maxLength, 8u); ++n)
         for (auto j : jumps[s.orbit][n])
             take(U(table[j.dst]), n, W(j.word));
 }
 
 inline void build(U maxLength) {
-    require(maxLength <= 7 && graph.size() == 37260);
+    require(maxLength <= 8 && graph.size() == 37260);
     for (auto &row : jumps)
         for (auto &list : row)
             list.clear();
@@ -96,11 +96,13 @@ inline void build(U maxLength) {
     // No point of a return of length n can be farther than n/2 from
     // the target set. Keep edges within that ball, including its rim.
     std::unordered_map<Ring, U, Hash> index;
-    index.reserve(maxLength >= 6 ? 480000 : 45000);
+    index.reserve(maxLength == 8 ? 5300000 : maxLength >= 6 ? 480000 : 45000);
+    states.reserve(index.bucket_count());
     for (U i = 0; i < states.size(); ++i)
         require(index.emplace(canonical(states[i]), i).second);
     std::vector<Byte> dist(states.size());
     std::vector<std::array<U, 16>> next;
+    next.reserve(index.bucket_count());
     for (U i = 0; i < states.size(); ++i) {
         std::array<U, 16> row;
         for (U m = 0; m < 16; ++m) {

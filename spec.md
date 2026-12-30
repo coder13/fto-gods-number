@@ -186,6 +186,12 @@ actions on the tail indices and the composition rule for all 24
 symmetries. [NineTest](lean/Fto/NineTest.lean) allows a different
 extra anchor for each residual shift. Its table premise remains explicit.
 
+[Eight-turn returns](upper/results/eight-jumps.log) give 11,963,784
+excursions of length eight. The two implementations agree. Native
+[replay and overlap checks](upper/results/eight-keys.log) add 113,165
+keys through twelve, including 18,599 outside the prior thirteen-turn
+list. The full external primary count is now 1,829,963.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

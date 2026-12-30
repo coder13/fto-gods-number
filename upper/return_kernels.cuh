@@ -114,6 +114,11 @@ template <int Rem> __global__ void longCross(const U *t, U *r, const Pos *seeds,
         if constexpr (Rem > 7)
             if (j.cost == 7)
                 withReturn<Rem - 7>(t, r, y, d + 7);
+#ifdef EIGHT
+        if constexpr (Rem > 8)
+            if (j.cost == 8)
+                withReturn<Rem - 8>(t, r, y, d + 8);
+#endif
     }
 }
 

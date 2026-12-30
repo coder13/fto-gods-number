@@ -972,3 +972,22 @@ excursion to eight. The original GPU pruning rule discards the shorter
 excursion while the longer one exceeds the limit. The optional
 `OPEN_JUMP` build uses only the adjacent-turn test at jump entry.
 The earlier GPU counts remain conservative.
+
+### First returns through eight turns
+
+The [Rust enumeration](results/eight-jumps.log) and the independent
+[60-site native implementation](results/native-eight.log) count
+11,963,784 eight-move excursions on the 460 shapes. There are 13,949,376
+compressed returns of lengths six to eight. Rust replayed their
+1,129,899,456 edge lifts against the exact 37,260-pattern table. The
+native check replays each representative, tests first return and checks
+that all 81 lifts commute with the site action.
+
+[Native replay](results/eight-keys.log) confirms 113,165 additions to the
+previous 1,716,798-key list through depth twelve. These comprise 13,860
+solutions through eleven and 99,305 of length twelve. Among the additions,
+94,566 already have thirteen-turn witnesses from the earlier traversal,
+including 65,799 with empty intersections. This gives 18,599 new keys
+outside **both** prior lists. The new [primary list](results/eight-prepare.log)
+has 1,829,963 entries. These are external counts. A single solution of
+length twelve still leaves up to 32 exceptional shifts.

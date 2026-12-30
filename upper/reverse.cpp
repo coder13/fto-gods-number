@@ -233,7 +233,7 @@ int main(int argc, char **argv) {
         throw std::runtime_error("reverse depth max-return targets.txt words.tsv [extra.bin ...]");
     depthLimit = std::stoul(argv[1]);
     jumpMax = std::stoul(argv[2]);
-    require(depthLimit <= 12 && (!jumpMax || (jumpMax >= 3 && jumpMax <= 7)));
+    require(depthLimit <= 12 && (!jumpMax || (jumpMax >= 3 && jumpMax <= 8)));
     std::ifstream src("native-key.bin", std::ios::binary);
     load(src, solved);
     load(src, moves);
