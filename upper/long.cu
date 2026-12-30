@@ -89,6 +89,19 @@ HD void record(const U *t, U *out, Pos x, U depth) {
 #ifdef RETURNS
 #include "returns.cuh"
 #endif
+#ifdef SEVEN
+#if !defined(REPEAT) || RETURNS != 2
+#error "SEVEN requires repeated short returns"
+#endif
+#include "long_returns.cuh"
+// Separately schedule long excursions crossing the depth-eight split.
+// Materializing their endpoints on the host would require tens of GiB.
+std::array<std::vector<Pos>, CUT> middle;
+HD Jump liftedJump(const U *t, U code, U i) {
+    U h = t[JUMPS + 2 * i];
+    return {h >> 16, t[LIFT + 81 * (h & 65535) + (code & 255)], t[JUMPS + 2 * i + 1]};
+}
+#endif
 void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, bool used = false) {
 #ifdef RETURNS
     if (used && d >= CUT) {
@@ -112,6 +125,18 @@ void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, boo
             if (canStart(t, x, j.word & 15))
                 prefix(t, out, seeds, applyJump(t, x, j), d + j.cost, 0, true);
         }
+#endif
+#ifdef SEVEN
+    if (d >= 4)
+        middle[d].push_back(x);
+    else {
+        U code = t[CODE + x.q], row = code >> 8;
+        for (U i = t[OFF + row]; i < t[OFF + row + 1]; ++i) {
+            auto j = liftedJump(t, code, i);
+            if (canStart(t, x, j.word & 15))
+                prefix(t, out, seeds, applyJump(t, x, j), d + j.cost, 0, true);
+        }
+    }
 #endif
     for (U s = pick(t, x); s;) {
         U m = lowBit(s);
@@ -252,6 +277,9 @@ int main(int argc, char **argv) {
     OK(top >= 12);
     loadReturns(host);
 #endif
+#ifdef SEVEN
+    loadLong(host);
+#endif
     std::vector<Pos> a;
     prefix(host.data(), out.data(), a, Pos{0, 0, host[2], 0, 16}, 0, (1u << 24) - 2);
     fprintf(stderr, "seeds %zu at %.2fs\n", a.size(), elapsed());
@@ -264,6 +292,9 @@ int main(int argc, char **argv) {
 #endif
 #ifdef RETURNS
     postprocess(t, r, top);
+#ifdef SEVEN
+    midPass(t, r, top);
+#endif
     fprintf(stderr, "post-return pass done at %.2fs\n", elapsed());
 #endif
     Pos *s = upload(a);

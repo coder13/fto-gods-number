@@ -6,6 +6,27 @@
 #define AFTER_JUMP descend
 #endif
 template <int Rem> __device__ __forceinline__ void withReturn(const U *t, U *r, Pos x, U depth) {
+#ifdef SEVEN
+    static_assert(Rem <= 8);
+    if constexpr (Rem >= 6) {
+        U code = t[CODE + x.q], row = code >> 8;
+        for (U i = t[OFF + row]; i < t[OFF + row + 1]; ++i) {
+            auto j = liftedJump(t, code, i);
+            if (j.cost > Rem)
+                break;
+            if (!canStart(t, x, j.word & 15))
+                continue;
+            Pos y = applyJump(t, x, j);
+            record(t, r, y, depth + j.cost);
+            if constexpr (Rem > 6)
+                if (j.cost == 6)
+                    descend<Rem - 6>(t, r, y, depth + 6);
+            if constexpr (Rem > 7)
+                if (j.cost == 7)
+                    descend<Rem - 7>(t, r, y, depth + 7);
+        }
+    }
+#endif
     if constexpr (Rem >= 3) {
         for (U i = t[INDEX + x.q]; i < t[INDEX + x.q + 1]; ++i) {
             Jump j = jump(t, i);
@@ -72,3 +93,54 @@ void postprocess(const U *t, U *r, U top) {
     }
     GPU(cudaFree(v));
 }
+
+#ifdef SEVEN
+// One block per source. Distinct threads enumerate disjoint subsequences
+// of its row, which is sorted by cost, and continue after the long jump.
+template <int Rem> __global__ void longCross(const U *t, U *r, const Pos *seeds, U d) {
+    Pos x = seeds[blockIdx.x];
+    U code = t[CODE + x.q], row = code >> 8;
+    for (U i = t[OFF + row] + threadIdx.x; i < t[OFF + row + 1]; i += blockDim.x) {
+        auto j = liftedJump(t, code, i);
+        if (j.cost > Rem)
+            break;
+        if (!canStart(t, x, j.word & 15))
+            continue;
+        Pos y = applyJump(t, x, j);
+        record(t, r, y, d + j.cost);
+        if constexpr (Rem > 6)
+            if (j.cost == 6)
+                withReturn<Rem - 6>(t, r, y, d + 6);
+        if constexpr (Rem > 7)
+            if (j.cost == 7)
+                withReturn<Rem - 7>(t, r, y, d + 7);
+    }
+}
+
+void midPass(const U *t, U *r, U top) {
+    constexpr U batch = 2048;
+    Pos *v;
+    GPU(cudaMalloc(&v, batch * sizeof(Pos)));
+    for (U d = 4; d < CUT && d + 6 <= top; ++d) {
+        auto &a = middle[d];
+        fprintf(stderr, "long starts depth %u seeds %zu\n", d, a.size());
+        for (U k = 0; k < a.size(); k += batch) {
+            U len = std::min(batch, U(a.size() - k));
+            GPU(cudaMemcpy(v, a.data() + k, len * sizeof(Pos), cudaMemcpyHostToDevice));
+#define CROSS(n)                                                                                   \
+    case n:                                                                                        \
+        longCross<n><<<len, 128>>>(t, r, v, d);                                                    \
+        break;
+            switch (top - d) {
+                CROSS(6)
+                CROSS(7) CROSS(8) CROSS(9) CROSS(10) CROSS(11) CROSS(12) default : OK(false);
+            }
+#undef CROSS
+            GPU(cudaGetLastError());
+            GPU(cudaDeviceSynchronize());
+        }
+        std::vector<Pos>().swap(a);
+    }
+    GPU(cudaFree(v));
+}
+#endif

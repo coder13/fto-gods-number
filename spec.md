@@ -149,6 +149,13 @@ by 2,802,091 after subtracting the census. The full build passed 2,461
 jobs. [External replay](upper/results/ret7-audit13.log) through 13 turns
 leaves 928,292 shifts on the fourth list.
 
+[Repeated returns through seven turns](upper/results/seven-15-families.log)
+leave 1,945,298,499,144 of 74,494,328,832,000 short positions unresolved
+at prefix depth 15. All four GPU logs pass the census checks. Native
+and GPU key totals agree by depth through 12. The [mask transport
+test](upper/results/projection-test.log) verifies all 66 colour orbits
+and 311,040 sampled corner lookups.
+
 **In progress.** Certify additional pairs of return-path solutions
 and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

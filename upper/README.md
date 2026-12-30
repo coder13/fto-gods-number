@@ -844,3 +844,45 @@ The [13-turn extension](results/ret7-tails13.log) of the return search
 and [replay](results/ret7-audit13.log) leave 928,292 shifts on 32,141
 keys of the fourth list. The remaining 421,148 keys pass the external
 intersection test.
+
+### Repeated returns through seven turns
+
+The [CUDA extension](return_kernels.cuh) permits short and long first
+returns in any order within the prefix budget. The split at depth eight
+assigns long starts at depths 0–3 to the host, depths 4–7 to one block
+per source and later starts to the recursive GPU traversal. It uses the
+previously [checked lift](results/long-jumps.log) of the 460 shapes.
+The 96 slots per key can still drop useful solutions.
+
+| Prefix limit | Unresolved positions across all labels | Unresolved positions on eleven labels | Complete keys on eleven labels |
+| ---: | ---: | ---: | ---: |
+| [12](results/seven-12.log) | 102,910,994,412,231 | [42,996,929,328,440](results/seven-12-families.log) | 1,314,794 |
+| [13](results/seven-13.log) | 58,745,023,839,816 | [21,501,850,865,856](results/seven-13-families.log) | 2,230,464 |
+| [14](results/seven-14.log) | 22,979,178,414,661 | [6,832,844,962,656](results/seven-14-families.log) | 2,906,516 |
+| [15](results/seven-15.log) | 8,178,371,594,158 | [1,945,298,499,144](results/seven-15-families.log) | 3,318,746 |
+
+The depth-15 run covers 97.39% of the 74,494,328,832,000 short target
+positions. This improves the previous depth-16 result for that family
+by 164,556,468,328 positions. The result across all labels is weaker.
+[Independent counting](results/seven-compare.log) in the native solver
+agrees on each shortest observed depth through 12 on the eleven labels.
+For this comparison each key uses its shortest available solution.
+The Lean proofs can keep an earlier twelve-turn reference even when
+a new eleven-turn word exists. These histograms alone give no correspondence
+between GPU key IDs and Lean witnesses.
+
+### Testing smaller tables for entrance comparisons
+
+The [projection test](projection_test.py) enumerates the 11,520 corner
+actions on opposite centres. The 369,600 balanced colourings split into
+66 orbits. If b = r ∘ g with representative r and corner action g, then
+b ∘ c⁻¹ = r ∘ (c ∘ g⁻¹)⁻¹. This allows exact table reuse. The
+[seeded test](results/projection-test.log) compares 311,040 transported
+bits to direct queries, with one sampled endpoint per shape class.
+
+Dropping flips has a substantial cost. Among 60 sampled endpoints with
+one normalizer, 29.46% of corner assignments fail the complete-key
+test. If a permutation is retained whenever any of its flips fails,
+96.48% of permutations survive. The samples are random target endpoints.
+The test does not estimate correlations among different routes from
+the same start.

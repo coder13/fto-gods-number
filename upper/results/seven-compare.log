@@ -1,0 +1,14 @@
+depth 1 native 1 GPU 1 weighted 8
+depth 2 native 2 GPU 2 weighted 48
+depth 3 native 12 GPU 12 weighted 288
+depth 4 native 85 GPU 85 weighted 1656
+depth 5 native 404 GPU 404 weighted 8064
+depth 6 native 1370 GPU 1370 weighted 26592
+depth 7 native 3774 GPU 3774 weighted 72208
+depth 8 native 17057 GPU 17057 weighted 326568
+depth 9 native 70591 GPU 70591 weighted 1352136
+depth 10 native 214493 GPU 214493 weighted 4201576
+depth 11 native 523247 GPU 523247 weighted 10324808
+depth 12 native 885762 GPU 885762 weighted 17441248
+through eleven 831036 through twelve 1716798
+weighted through eleven 16313952 weighted through twelve 33755200

@@ -286,8 +286,11 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     name = "repeat-" + name;
 #endif
 #ifdef BEAM
-    name = "beam" + std::to_string(FRONT) + "-p" + std::to_string(PRIME) +
-           "-j" + std::to_string(EXTRA) + "-" + name;
+    name = "beam" + std::to_string(FRONT) + "-p" + std::to_string(PRIME) + "-j" +
+           std::to_string(EXTRA) + "-" + name;
+#endif
+#ifdef SEVEN
+    name = "seven-" + name;
 #endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);

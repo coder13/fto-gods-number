@@ -149,6 +149,36 @@ def check_beam():
     print('beam147','unchecked on ten labels',left[76929280],'joint direct residual',joined[-1][-1])
 
 
+def check_seven():
+    previous=None
+    for d in range(12,17):
+        name=f'seven-{d}.log'
+        if not (directory/name).is_file():
+            break
+        hist,left=read_gpu(name,d,True,True)
+        base,_=read_gpu(f'repeat-{d}.log',d,True,True)
+        for n in range(d+1):
+            assert sum(hist[k] for k in range(n+1))>=sum(base[k] for k in range(n+1))
+        if previous:
+            old,before=previous
+            assert all(hist[k]==old[k] for k in range(d))
+            assert all(left[k]<=before[k] for k in totals)
+        previous=hist,left
+        records=rows(f'seven-{d}-families.log')
+        families=[r for r in records if r[0]=='labels']
+        assert [int(r[1]) for r in families]==[1,11,15]
+        for i,k in [(3,134217727),(7,76929280)]:
+            assert sum(int(r[i]) for r in families)==totals[k]
+            assert sum(int(r[i+2]) for r in families)==left[k]
+        print('seven',d,'remaining on eleven labels',families[1][5],'complete keys',families[1][11])
+    comparison=rows('seven-compare.log')
+    ds=[r for r in comparison if r[0]=='depth']
+    assert [int(r[1]) for r in ds]==list(range(1,13))
+    assert all(r[3]==r[5] for r in ds)
+    assert sum(int(r[3]) for r in ds)==1716798
+    assert sum(int(r[3]) for r in ds[:-1])==831036
+
+
 if __name__=='__main__':
     check()
     if (directory/'ret-1-12.log').exists():
@@ -156,3 +186,5 @@ if __name__=='__main__':
         check_repeat()
         if (directory/'beam147-16.log').exists():
             check_beam()
+    if (directory/'seven-12.log').exists():
+        check_seven()

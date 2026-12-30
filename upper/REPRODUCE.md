@@ -691,3 +691,23 @@ python3 "$u/return_merge.py" >return-merge.log
     python3 "$u/audit_tails.py" --expected 453289 13 >audit13.log
 )
 ```
+
+### Repeated short and long returns
+
+Run on the GPU host with anchors.bin, relative.bin, near5.bin,
+far5.bin and long-jumps.bin. Return the logs and counts to data/upper
+for the family and native checks.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DSEVEN "$u/long.cu" -o seven-gpu
+for d in 12 13 14 15; do
+    ./seven-gpu "$d" >"seven-$d.log"
+    python3 "$u/families.py" "seven-repeat-away-counts$d-96.bin" >"seven-$d-families.log"
+done
+python3 "$u/check_seven.py" >seven-compare.log
+python3 "$u/check_census.py" .
+python3 "$u/projection_test.py" repeat-away-counts16-96.bin >projection-test.log
+```
+
+The cross-check also writes the shortest observed 12-or-less solution
+for each of the 1,716,798 reached native keys to the seven subdirectory.

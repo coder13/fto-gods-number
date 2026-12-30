@@ -1,0 +1,35 @@
+colour orbits 66 histogram {640: 6, 1440: 6, 1920: 6, 2880: 8, 5760: 24, 11520: 16}
+shape  0 ways 24 0.1349 0.9306 0.0000
+shape  1 ways  3 0.1593 0.7944 0.0000
+shape  2 ways  1 0.2167 0.9437 0.0000
+shape  3 ways  1 0.2078 0.8889 0.0000
+shape  4 ways  1 0.2339 0.9146 0.0014
+shape  5 ways  1 0.2334 0.9563 0.0000
+shape  6 ways  1 0.2375 0.9785 0.0007
+shape  7 ways  1 0.2041 0.8118 0.0014
+shape  8 ways  1 0.2346 0.9812 0.0000
+shape  9 ways  1 0.3569 0.9979 0.0007
+shape 10 ways  3 0.2521 1.0000 0.0000
+shape 11 ways  1 0.2587 1.0000 0.0007
+shape 12 ways  1 0.3857 1.0000 0.0028
+shape 13 ways  1 0.3632 0.9993 0.0035
+shape 14 ways  2 0.3355 0.9979 0.0007
+shape 15 ways  2 0.3536 0.9965 0.0000
+shape 16 ways  2 0.3504 1.0000 0.0014
+shape 17 ways  1 0.3659 0.9993 0.0063
+shape 18 ways  1 0.3776 1.0000 0.0049
+shape 19 ways  3 0.2456 0.9799 0.0000
+shape 20 ways  1 0.3735 1.0000 0.0021
+shape 21 ways  4 0.3751 1.0000 0.0035
+shape 22 ways  2 0.3724 1.0000 0.0007
+shape 23 ways  1 0.3690 1.0000 0.0028
+shape 24 ways  8 0.3584 1.0000 0.0056
+shape 25 ways  2 0.3863 1.0000 0.0014
+shape 26 ways  4 0.3773 1.0000 0.0049
+exact mask transport verified for 27 sampled endpoints
+ways  1 samples  60 mean exact / any flip / all flips 0.2946 0.9648 0.0018 median any 1.0000
+ways  2 samples  20 mean exact / any flip / all flips 0.3596 0.9989 0.0008 median any 1.0000
+ways  3 samples  12 mean exact / any flip / all flips 0.2190 0.9248 0.0000 median any 1.0000
+ways  4 samples   8 mean exact / any flip / all flips 0.3762 1.0000 0.0042 median any 1.0000
+ways  8 samples   4 mean exact / any flip / all flips 0.3584 1.0000 0.0056 median any 1.0000
+ways 24 samples   4 mean exact / any flip / all flips 0.1349 0.9306 0.0000 median any 0.9889
