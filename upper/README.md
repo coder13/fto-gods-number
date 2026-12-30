@@ -2052,3 +2052,42 @@ At [361 blocks](results/checkpoint360.log) the external comparison
 accounts for 839,631,607,847,470,080 difficult starts. The first
 [664 complete rows](results/deep360.log) matched the rank table with
 three deferred slots, all on the existing exception list.
+
+## From physical stickers to the grouped scan
+
+[StickerBridge](../lean/Fto/StickerBridge.lean) proves that reachability
+bounds agree in the 72-sticker and 60-site models. The 16 face turns
+commute with projection and rendering. Of the 24 proper rotations of
+solved, twelve are excluded by the alternating face classes. The Lean
+proof checks the relation between the tables. The [generator](sticker_bridge.py)
+supplies the octahedral geometry. The phase-two transfer is conditional
+on 23-turn solutions from all required sticker configurations.
+
+[BuildScatter](../lean/Fto/BuildScatter.lean) proves that packing the
+failure bitmap and pulling back the corner permutations marks every
+required bit. Repeated entries and key collisions can only add bits.
+[ScanFibre](../lean/Fto/ScanFibre.lean) uses the grouped count to prove
+a capture exhaustive whenever it lists that many distinct actual hits.
+Only rows obtainable by scattering a failure need to occur in the scan.
+Its three cases are an empty short capture, refined short captures and
+all-shape captures with a possible pointwise fallback. See the
+[build](results/physical-replay.log) for the axiom reports.
+
+These results leave the actual finite scan, list membership and
+refinement tests to be supplied, along with the route and finish data.
+
+## Reconstructing the complete keys
+
+The [depth-12 rehearsal](results/stage12.log) reproduced both the
+original counts and retained partial scores byte for byte. A separate
+traversal recovered 4,993,962 words. The Rust verifier replayed them
+and CUDA rescored the corresponding keys. Of 9,979,200 unweighted keys
+including ring zero, 2,896,916 were complete, 937,174 had some coverage
+and 6,145,110 lacked an anchor. The depth-16 census used for the slot
+tests needs its own run.
+
+The first [three route files](results/route2.txt) account for
+[1,281,948 checked words](results/bind2.log). The
+[sample comparison](results/sample-bind.log) recomputes the selection
+for the first 32 blocks on a second host. See the
+[reproduction guide](REPRODUCE.md) for the scope of each check.

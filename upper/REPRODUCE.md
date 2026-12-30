@@ -1614,3 +1614,66 @@ The verifier assumes the header and slot lists are separately checked.
 It certifies only the gathers actually stored in the two plan types.
 The later pointwise and refinement searches and the GPU intersections
 are separate computations.
+
+### Sticker correspondence and grouped capture
+
+Run from the repository root.
+
+```sh
+python3 -B upper/sticker_bridge.py
+python3 -B upper/q8_order.py | cmp - lean/Fto/Q8Order.lean
+(cd lean && lake build Fto.StickerBridge Fto.ScanFibre Fto)
+```
+
+### Complete and partial prefix recovery
+
+Use the replay-orbit build above and run from data/upper on a CUDA
+Linux host with the original orbit9 inputs. Both output directories
+must be new. The second run uses the hashes of the frozen depth-16
+database. The smaller first run is optional.
+
+```sh
+u=../../upper
+for pass in TRACE_SCORES RECOVER_WORDS; do
+    nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT \
+      -DORBIT_LEN=9 -DOPEN_JUMP -DKEEP_PARTIAL -D"$pass" "$u/long.cu" -o "$pass"
+done
+nvcc -std=c++17 -arch=sm_86 -O3 "$u/check_orbit.cu" -o check_orbit
+python3 -B "$u/orbit_replay.py" --source . --output trace12 --top 12
+python3 -B "$u/orbit_replay.py" --source . --output trace16 --top 16
+```
+
+The first pass keeps the sorted score prefix needed across all 11,520
+corner rows. A key with positive residual retains all occupied scores.
+For a prefix of at most eleven moves, one word suffices by the shell
+diameter. The second pass stores the selected slots using three 32-bit
+occupancy masks per key. A single atomic operation chooses an entire
+64-bit move string. The ORW1 stream starts with four little-endian
+uint32 values for magic, key count, slot count and maximum depth.
+Each key has a uint32 length followed by that many uint32 score and
+uint64 word pairs. The low 20 bits of a score are the shift coordinate.
+The high bits are the length. Read the used nibbles of the move word
+from most to least significant.
+
+The verifier reconstructs actions and checks the claimed endpoints,
+including shell distances and relative corner products. The rescore
+pass compares each partial score list and recomputes all nonempty
+counts using the recovered witnesses. Only existence matters for a
+positive certificate. No shortestness or exhaustive word generation
+is assumed. The coverage of the key-to-position reduction remains a
+separate mathematical obligation.
+
+### Relating replay logs to the local plan files
+
+Run in data/upper with the original uniform-runs files. For a complete
+run omit both --until arguments and use the full manifest and the
+concatenated sample logs in block order.
+
+```sh
+python3 -B ../../upper/audit_receipts.py routes ../../upper/results/route2.txt --until 2
+python3 -B ../../upper/audit_receipts.py samples ../../upper/results/sample32.log --until 32
+```
+
+These commands recompute local plan digests, aggregate route counts
+and the selected sample digests. They require the original verification
+runs for the truth of the reports.

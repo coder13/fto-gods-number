@@ -53,6 +53,9 @@ __global__ void makeMasks(uint4 *masks, const uint8_t *dist) {
             mark(v, z);
     masks[i] = v;
 }
+#ifdef TRACE_SCORES
+__device__ uint8_t *traceLengths;
+#endif
 __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const uint4 *mask,
                           const uint4 *labels, uint4 *result, U start) {
     U i = start + blockIdx.x, t = threadIdx.x;
@@ -64,7 +67,11 @@ __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const
         acc[t] = 0;
     U x = t < MULTI ? r[i * MULTI + t] : EMPTY;
     if (t == 0 && prefixes[i] != EMPTY)
+#ifdef TRACE_SCORES
+        x = prefixes[i];
+#else
         x = (prefixes[i] >> 8) << 20;
+#endif
     score[t] = x;
     __syncthreads();
     // Sort short paths first. A whole warp can exit as soon as it has
@@ -80,6 +87,14 @@ __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const
         }
     }
     U first = score[0], d = first == EMPTY ? 17 : first >> 20;
+#ifdef TRACE_SCORES
+    if (t == 0 && (d <= 11 || d == 17))
+        traceLengths[i] = d <= 11 ? 1 : 0;
+    __shared__ U consumed;
+    if (t == 0)
+        consumed = 0;
+    U used = 0;
+#endif
     if (d <= 11) {
         if (t == 0)
             result[i] = {0, 0, 0, d};
@@ -91,6 +106,9 @@ __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const
             result[i] = {H, C * bitCount(all, s), C * bitCount(all, e), d};
         return;
     }
+#ifdef TRACE_SCORES
+    __syncthreads();
+#endif
     U a = 0, b = 0, f = 0;
     for (U c = t; c < C; c += 128) {
         uint4 v = all;
@@ -98,6 +116,9 @@ __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const
             U u = score[j];
             if (u == EMPTY)
                 break;
+#ifdef TRACE_SCORES
+            used = max(used, j + 1);
+#endif
             U h = u & LOW, rc = rel[(h % C) * C + c];
             uint4 w = mask[((u >> 20) - 12) * H + (h / C) * C + rc];
             v.x &= w.x;
@@ -111,16 +132,26 @@ __global__ void intersect(const U *r, const U *prefixes, const Small *rel, const
         f += bitCount(v, e);
     }
     for (U j = 16; j; j /= 2) {
+#ifdef TRACE_SCORES
+        used = max(used, __shfl_down_sync(~0u, used, j));
+#endif
         a += __shfl_down_sync(~0u, a, j);
         b += __shfl_down_sync(~0u, b, j);
         f += __shfl_down_sync(~0u, f, j);
     }
     if (!(t & 31)) {
+#ifdef TRACE_SCORES
+        atomicMax(&consumed, used);
+#endif
         atomicAdd(&acc[0], a);
         atomicAdd(&acc[1], b);
         atomicAdd(&acc[2], f);
     }
     __syncthreads();
+#ifdef TRACE_SCORES
+    if (!t)
+        traceLengths[i] = consumed;
+#endif
     if (!t)
         result[i] = {acc[0], acc[1], acc[2], d};
 }
@@ -194,6 +225,9 @@ void savePartial(const std::string &name, const U *r, const std::vector<uint4> &
 }
 #endif
 
+#ifdef TRACE_SCORES
+#include "trace_scores.cuh"
+#endif
 void combine(const std::vector<U> &host, const Relative &rel, const U *t, const U *r,
              const std::vector<U> &shorts, int top) {
     std::vector<uint4> labels(54);
@@ -217,6 +251,12 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     }
     OK(total[0] == 158645329920000ull && total[1] == 70355755008000ull &&
        total[2] == 51387291648000ull);
+#ifdef TRACE_SCORES
+    uint8_t *lengths;
+    GPU(cudaMalloc(&lengths, N));
+    GPU(cudaMemset(lengths, 255, N));
+    GPU(cudaMemcpyToSymbol(traceLengths, &lengths, sizeof(lengths)));
+#endif
     auto pre = upload(shorts);
     auto a = upload(rel.corner);
     auto b = upload(rel.dist);
@@ -337,5 +377,8 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);
 #ifdef KEEP_PARTIAL
     savePartial(name, r, vals);
+#endif
+#ifdef TRACE_SCORES
+    saveScores(r, shorts, vals, lengths, top);
 #endif
 }

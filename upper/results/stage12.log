@@ -1,0 +1,39 @@
+d605107a1c3b06c745077f6fb2e61a355b62ba9c21ba1f7a518a23dcc5ef4c5d anchors.bin
+db13535ca0c91c5c2b92600bea07d75cbe97ecacbf22c198bea750367e778934 relative.bin
+ef4673164e1a22b0b30ea01b669409bed7286be91bc94161c4b57ffc4c0ec510 near5.bin
+ad15552825af956265dfdfe7c1f55d5461b3404ae7a32c9736b9afb0100cfda1 far5.bin
+0e8d0639a76df049cf876fbddaedb17dea3d725e96e6689a7101544d5a8a804f orbit-jumps9.bin
+running replay-orbit
+symmetries 276480 relative corners 132710400 distances 933120 arcs 7464960
+running TRACE_SCORES
+slots 96 audited 6
+depth 0 orbits 1 full 1 missed 0
+depth 1 orbits 8 full 8 missed 0
+depth 2 orbits 48 full 48 missed 0
+depth 3 orbits 288 full 288 missed 0
+depth 4 orbits 1704 full 1704 missed 0
+depth 5 orbits 8928 full 8928 missed 0
+depth 6 orbits 33976 full 33976 missed 0
+depth 7 orbits 120573 full 120573 missed 0
+depth 8 orbits 549432 full 549432 missed 0
+depth 9 orbits 2159218 full 2159218 missed 0
+depth 10 orbits 6918902 full 6918902 missed 0
+depth 11 orbits 18613641 full 18613641 missed 0
+depth 12 orbits 36089049 full 19658488 missed 523981694
+depth 17 orbits 105520232 full 0 missed 98463038883840
+complete 48065207 partial 16430561 absent 105520232
+mask 134217727 total 158645329920000 covered 60181767054466 left 98463562865534
+mask 26138916 total 70355755008000 covered 24089357028097 left 46266397979903
+mask 76929280 total 51387291648000 covered 16162061561248 left 35225230086752
+nonempty 3834090 targets 4993962 partial targets 941027
+e926c74b60fc0f7d4295f994713be1ae91754da1755219af56a45e1b924e7b27 open-orbit9-repeat-away-counts12-96.bin
+7d5ba381bbec2854eabe0a726b7a840452864c17e455be86f7ed2682027561ec open-orbit9-repeat-away-counts12-96.bin.partial
+running RECOVER_WORDS
+keys 9979200 words 4993962 CPU 37758 GPU 4956204
+running replay-orbit
+ORW1 verified depth 12 rows 9979200 witnesses 4993962
+running check_orbit
+depth 12 keys 9979200 words 4993962 full 2896916 short 1745793 partial 937174 absent 6145110 matched_partial_words 941027 rescored 2088297
+4f9402fbae264dc7b9dd9929f850a9f784db5a075dfdd4f6ef6b1f59b801ffc5 targets.bin
+9ce2688d4b563e785cec9c5ea5c1acd8aa7b97d329b8263fc835b8942a5fdb39 words.bin
+verified depth 12

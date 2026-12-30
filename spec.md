@@ -469,6 +469,17 @@ passed. At [361 blocks](upper/results/checkpoint360.log) 11,829,245
 slots passed and three were deferred. All [664 complete rows](upper/results/deep360.log)
 matched with no other missing slots.
 
+**Completed.** The [6,271-job build](upper/results/physical-replay.log)
+checks the sticker and native move correspondence, packed failure masks
+and the implication from grouped counts and refinements to a fibre
+bound. The [depth-12 trace](upper/results/stage12.log) reproduced the
+original scores and verified 4,993,962 witness words. Direct replay
+matched [1,281,948 entrance words](upper/results/bind2.log) in the
+first three plan files.
+
+**In progress.** Reconstruct the full depth-16 witness database. Verify
+the remaining entrance words and the 14-turn extensions in Lean.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

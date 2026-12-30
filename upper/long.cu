@@ -43,8 +43,19 @@ constexpr U CUT = 8;
         }                                                                                          \
     } while (0)
 #define HD __host__ __device__ __forceinline__
+#if defined(TRACE_SCORES) || defined(RECOVER_WORDS)
+#if !defined(MULTI) || MULTI != 96 || !defined(ORBIT_LEN) || ORBIT_LEN != 9
+#error "Use the orbit9 MULTI=96 configuration"
+#endif
+#if defined(TRACE_SCORES) && defined(RECOVER_WORDS)
+#error "Build the two trace passes separately"
+#endif
+#endif
 struct Pos {
     U q, c, b, run, last;
+#ifdef RECOVER_WORDS
+    U hi = 0, lo = 0;
+#endif
 };
 HD U lowBit(U x) {
 #ifdef __CUDA_ARCH__
@@ -68,8 +79,15 @@ HD Pos moveTo(const U *t, Pos x, U m, U dest) {
     U y = x.b ^ (((a ^ b) & 3) << i) ^ (((b ^ c) & 3) << j) ^ (((c ^ a) & 3) << l);
     U z = TREE + x.run * 2;
     U r = (t[1] >> m & 1) ? 0 : t[z] + pop(t[z + 1] & ~t[1] & ((1u << m) - 1));
+#ifdef RECOVER_WORDS
+    return {dest & 65535, k & 65535, y, r, m, (x.hi << 4) | (x.lo >> 28), (x.lo << 4) | m};
+#else
     return {dest & 65535, k & 65535, y, r, m};
+#endif
 }
+#ifdef RECOVER_WORDS
+#include "recover_words.cuh"
+#endif
 HD void record(const U *t, U *out, Pos x, U depth) {
     U v = t[RANK + x.b];
     U p = PAT + x.q * 58, w = t[p], offset = (w >> 8) * M;
@@ -81,13 +99,28 @@ HD void record(const U *t, U *out, Pos x, U depth) {
         U corner = t[END + 24 * x.c + (m >> 8)];
         U index = C * (m & 255) + corner;
         U slot = __umulhi(index * 2654435761u, (U)MULTI);
+#ifdef RECOVER_WORDS
+        recover(out, key, slot, (depth << 20) | index, (W(x.hi) << 32) | x.lo);
+#else
         atomicMin(&out[key * MULTI + slot], (depth << 20) | index);
+#endif
 #else
         atomicMin(&out[key], score);
 #endif
 #else
         OK(v < M && key < N);
+#if defined(TRACE_SCORES) || defined(RECOVER_WORDS)
+        U index = C * (m & 255) + t[END + 24 * x.c + (m >> 8)];
+        U full = (depth << 20) | index;
+#ifdef RECOVER_WORDS
+        OK(!x.hi && depth <= CUT);
+        if (full < out[key])
+            prefixWords[key] = x.lo;
+#endif
+        out[key] = std::min(full, out[key]);
+#else
         out[key] = std::min(score, out[key]);
+#endif
 #endif
     }
 }
@@ -305,8 +338,13 @@ int main(int argc, char **argv) {
     fprintf(stderr, "seeds %zu at %.2fs\n", a.size(), elapsed());
 #ifdef MULTI
     U *t = upload(host), *r;
+#ifdef RECOVER_WORDS
+    Recovery data;
+    r = data.load(top);
+#else
     GPU(cudaMalloc(&r, size_t(N) * MULTI * sizeof(U)));
     GPU(cudaMemset(r, 255, size_t(N) * MULTI * sizeof(U)));
+#endif
 #else
     U *t = upload(host), *r = upload(out);
 #endif
@@ -336,7 +374,11 @@ int main(int argc, char **argv) {
     }
 #ifdef MULTI
     fprintf(stderr, "intersecting at %.2fs\n", elapsed());
+#ifdef RECOVER_WORDS
+    data.save(out, top);
+#else
     combine(host, rel, t, r, out, top);
+#endif
 #else
     GPU(cudaMemcpy(out.data(), r, 4 * N, cudaMemcpyDeviceToHost));
     std::string name = "best" + std::to_string(top) + ".bin";

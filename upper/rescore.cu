@@ -453,4 +453,5 @@ int main(int argc, char **argv) {
     Rescorer scorer(argv[1], argv[2]);
     for (int i = 3; i < argc; ++i)
         scorer.run(argv[i]);
+    return 0;
 }

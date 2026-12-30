@@ -32,6 +32,8 @@ import Fto.FastAnchor
 import Fto.CombinedSource
 import Fto.Grouped
 import Fto.GroupedSieve
+import Fto.ScanFibre
+import Fto.StickerBridge
 import Fto.SingleSide
 import Fto.Captured
 import Fto.AllShapes
@@ -318,6 +320,13 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.GroupedSieve.count
 #print axioms Fto.Physical.GroupedSieve.atMost
 #print axioms Fto.Physical.GroupedSieve.empty
+#print axioms Fto.Physical.BuildScatter.fromOrbit
+#print axioms Fto.Physical.ScanFibre.short
+#print axioms Fto.Physical.ScanFibre.empty
+#print axioms Fto.Physical.ScanFibre.allShapes
+#print axioms Fto.StickerBridge.framed_solution
+#print axioms Fto.StickerBridge.upper_iff
+#print axioms Fto.StickerBridge.phase_transfer
 #print axioms Fto.Physical.Grouped.ofGroupedScan
 #print axioms Fto.Physical.CornerOrder.eightCount
 #print axioms Fto.Physical.KeyBatch.MultiAnchor.finish
