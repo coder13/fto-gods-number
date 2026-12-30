@@ -1723,3 +1723,35 @@ The [remote plan producer](remote_plans.py) can prepare subsequent blocks
 beside the CUDA worker. It checks the input digest, slot order and plan
 lengths, then publishes a ready file for the existing worker. The local
 copy operation validates each input before the result fetcher uses it.
+
+## Auditing the single-side tests
+
+The [corner product audit](corner_products.rs) acts on the 24 corner
+stickers for each of 11,520 spatial corner configurations with each of
+16 moves and 12 rotations. The 322,560 results agree with multiplying
+by the image of solved on the right. All 26,880 endpoints in the fixed
+lookup agree too. Reproduce the [report](results/audit-products.log)
+with `cargo run --manifest-path upper/Cargo.toml --release --locked --bin uniform -- --check-products`.
+
+[DeepUniform](../lean/Fto/DeepUniform.lean) proves that scattering every
+listed failure into its bit suffices. Each exact survivor must have a live
+bit in the intersection. False positives may be sent to refinement. A
+zero result covers the fibre if the physical decoding, failure table,
+routes, scatter and bit results are certified. The library passed 5,135
+jobs. This theorem does not certify a particular CUDA run.
+
+The [checkpoint audit](rank_checkpoint.py) rebuilds the saved stage
+ledgers with `--recheck`. It verifies slot membership and multiplicity,
+hashes each sorted pass list and open list, and recomputes the two-sided
+tally. It matched the [113-block result](results/checkpoint112.log)
+byte for byte on all 3,702,784 passing slot IDs. The [next group](results/all113-121.log)
+included eleven pointwise checks. The [121-block tally](results/checkpoint120.log)
+is 337,498,965,675,901,440 difficult starts. All 3,964,928 slots in this
+prefix passed. The receipt audit is external and assumes correct plan
+construction, search results and the finish database.
+
+```sh
+cd data/upper
+python3 -B ../../upper/rank_checkpoint.py --until 113 --recheck
+python3 -B ../../upper/rank_checkpoint.py --until 121
+```

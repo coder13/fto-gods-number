@@ -1,3 +1,4 @@
+import Fto.DeepUniform
 import Fto.MixedCensus
 import Fto.NonzeroCensus
 import Fto.ClippedRanks
@@ -336,3 +337,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.FastMixed.allShifts
 #print axioms Fto.Physical.KeyBatch.MixedCensus.solved
 #print axioms Fto.Physical.KeyBatch.NonzeroCensus.join
+#print axioms Fto.Physical.DeepUniform.captured
+#print axioms Fto.Physical.DeepUniform.fibre32
+#print axioms Fto.Physical.DeepUniform.empty32

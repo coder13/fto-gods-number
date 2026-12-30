@@ -387,6 +387,12 @@ types before counting. A trial passed on 9,898 keys. The kernel build
 passed 5,133 jobs. The [113-block rank-ten tally](upper/results/fullmass112.log)
 covers 315,155,751,728,785,920 difficult starts under the external checks.
 
+[DeepUniform](lean/Fto/DeepUniform.lean) proves forward scatter and
+sufficiency of the survivor test. The library passed 5,135 jobs. The
+[sticker audit](upper/results/audit-products.log) verifies 322,560
+spatial corner products. The external [121-block tally](upper/results/checkpoint120.log)
+is 337,498,965,675,901,440 difficult starts.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

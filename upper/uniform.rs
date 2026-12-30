@@ -16,6 +16,7 @@ use std::{
     io::{BufWriter, Read, Seek, SeekFrom, Write},
     time::Instant,
 };
+mod corner_products;
 #[path = "uniform_pairs.rs"]
 mod pairs;
 #[path = "uniform_refine.rs"]
@@ -106,6 +107,9 @@ fn read(path: &str) -> Vec<u32> {
 }
 const SHORT: [usize; 11] = [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 19];
 fn main() {
+    if std::env::args().nth(1).as_deref() == Some("--check-products") {
+        return corner_products::audit();
+    }
     let t = Instant::now();
     let ix = AeSym::new(true);
     let mut f = File::open("phase1.bin").unwrap();
