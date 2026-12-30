@@ -1,4 +1,5 @@
 import Fto.PairedCensus
+import Fto.MixedVerified
 import Fto.RouteAction
 import Fto.Slot31
 import Fto.Fast31
@@ -423,3 +424,6 @@ theorem Fto.Physical.sameEntrancePlan :
 #print axioms Fto.Physical.KeyBatch.PairedCensus.outside
 #print axioms Fto.Physical.KeyBatch.PairedCensus.allTails
 #print axioms Fto.Physical.KeyBatch.PairedCensus.finish
+#print axioms Fto.Physical.KeyBatch.MixedVerified.allSolved
+#print axioms Fto.Physical.KeyBatch.MixedVerified.allTails
+#print axioms Fto.Physical.KeyBatch.MixedVerified.finish

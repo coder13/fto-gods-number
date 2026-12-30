@@ -1731,3 +1731,24 @@ top of audit_lift.rs. The CPU reference implementation of fast and capture
 can be built with
 `c++ -std=c++17 -O3 -x c++ upper/uniform_gpu.cu -o data/upper/sieve-cpu`.
 Use a small batch for cross-checks.
+
+### Mixed finish catalogue and further pointwise batches
+
+From data/upper, after the 14-turn search and the two 13-turn catalogues,
+run the generator and check the replacement for the original paired count.
+
+```sh
+python3 -B ../../upper/mixed_census.py
+(cd ../../lean && lake build Fto.MixedVerified Fto)
+python3 -B ../../upper/audit_receipts.py routes ../../upper/results/routes417.txt --until 417
+python3 -B ../../upper/audit_receipts.py samples ../../upper/results/samples448.txt --until 448
+```
+
+After reproducing both417 as above, continue the opposite-side check on
+new batches. Use the actual stop time as the Unix timestamp. The worker
+collects new residuals in input order, then independently replays the
+combined previous and new entrances and direct solutions.
+
+```sh
+python3 -Bu ../../upper/opposite_queue.py --from-checked 417 --until 449 --cutoff "$(( $(date +%s) + 3600 ))"
+```

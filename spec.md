@@ -487,8 +487,16 @@ checked 36,130 opposite entrances and [Lean](upper/results/flex-verified.log)
 checked the remaining 333 solution words. The 23-turn terminal input
 and the global instantiation of the fibre certificates remain open.
 
-**In progress.** Reconstruct the full depth-16 witness database. Verify
-the remaining entrance words and the 14-turn extensions in Lean.
+**Completed.** [MixedVerified](lean/Fto/MixedVerified.lean) establishes
+6,023,358 distinct keys with a 23-turn finish. Only 1,545,440 candidate
+shifts remain on the two 13-turn catalogues. The independent terminal
+proof also needs coverage outside those lists. The [6,795-job build](upper/results/mixed-final.log)
+passed. The [449-block external check](upper/results/checkpoint448.log)
+matched 831 rows. [270,406,300 entrance words](upper/results/routes417.log)
+through block index 416 have been replayed against the native model.
+
+**In progress.** Reconstruct and rescore all depth-16 witnesses. Finish
+the remaining entrance words and bind the proofs to the full census.
 
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.

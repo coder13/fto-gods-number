@@ -2118,3 +2118,34 @@ The inputs to that implication still include the physical networks,
 all rank rows, terminal coverage and the actual deep-slot certificates.
 The [lift audit](results/audit-lift.log) cross-checks the coordinate
 correspondence outside Lean.
+
+## Checked 13-turn and 14-turn alternatives
+
+[MixedVerified](../lean/Fto/MixedVerified.lean) combines the earlier
+13-turn pairs and the new alternatives into one list with a proof of
+distinctness. It proves a 23-move finish at every shift of 6,023,358
+nonzero keys out of 9,609,600. The earlier 5,069,751 keys are included.
+The [input tally](results/mixed-pages.log) adds 398,298 short-family
+keys and 555,309 long-family keys. The [Lean build](results/mixed-final.log)
+checks all 251 pages and the combined theorem.
+
+The two 13-turn catalogues contain 10,373 and 37,922 keys respectively
+without a complete certificate. For each such key only 32 shifts can
+remain, so the number of shifts needing another proof on those lists
+is at most 1,545,440. This is down from the previous limit of 32,060,864.
+The other 3,537,947 keys outside the lists have a separate obligation.
+These are counts of keys and shifts, with no weighting by physical orbits.
+
+At [449 blocks](results/checkpoint448.log) the external rank-ten
+comparison accepted 14,712,829 slots. The [row audit](results/deep448.log)
+matched all 831 complete rows, with only the same three deferred slots.
+The two-sided tally is 969,854,855,381,452,800 of 1,155,720,372,584,474,880
+difficult starts. [Replaying the opposite entrances](results/both449-audit.log)
+left just 337 individual solutions, checked on native sites. The Lean
+pointwise module currently handles the first 333.
+
+The [route receipts](results/routes417.txt) bind [270,406,300 physical
+entrance words](results/routes417.log) to the plan files through 417 blocks.
+The [independent CPU sample](results/samples448.log) includes 1,811 checks
+through 448 blocks. Twenty sampled slots lacked a short-family route and
+are handled separately. The sample is a cross-check on the CUDA comparison.
