@@ -504,8 +504,18 @@ covers 87.20% of the two-sided deep starts under the external assumptions.
 All 891 complete rows agree. A separate all-shape test of all 63 slots
 with at most 15 signatures left exactly the listed 15 rank-ten slots.
 
-**In progress.** Reconstruct and rescore all depth-16 witnesses. Finish
-the remaining entrance words and bind the proofs to the full census.
+**Completed.** [Depth-16 replay](upper/results/stage16.log) recovered
+160,324,319 physical words and verified 8,298,487 full keys. A second
+CPU pass checked every word again. [Two-sided replay](upper/results/choice481.log)
+saved 98,315 moves across 36,802 residual starts. Replacing 167 long
+words gave a [kernel-checked 31-turn bound](lean/Fto/FlexibleLimit.lean)
+on that list. The [6,805-job build](upper/results/tight481-lean.log)
+passed. The [513-block checkpoint](upper/results/checkpoint512.log)
+covers 90.26% of the difficult starts and matches 951 complete rows.
+
+**In progress.** Finish the remaining entrance words and bind the proofs
+to the full census. Measure the cost of an independent rerun from prepared
+inputs, accounting for CPU refinement and the terminal assumption.
 
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.

@@ -1,0 +1,29 @@
+NVIDIA H200, 143771 MiB, 580.196.11
+Cuda compilation tools, release 13.1, V13.1.115
+setup_seconds 67
+d605107a1c3b06c745077f6fb2e61a355b62ba9c21ba1f7a518a23dcc5ef4c5d anchors.bin
+db13535ca0c91c5c2b92600bea07d75cbe97ecacbf22c198bea750367e778934 relative.bin
+ef4673164e1a22b0b30ea01b669409bed7286be91bc94161c4b57ffc4c0ec510 near5.bin
+ad15552825af956265dfdfe7c1f55d5461b3404ae7a32c9736b9afb0100cfda1 far5.bin
+0e8d0639a76df049cf876fbddaedb17dea3d725e96e6689a7101544d5a8a804f orbit-jumps9.bin
+running replay-orbit
+symmetries 276480 relative corners 132710400 distances 933120 arcs 7464960
+elapsed_seconds replay-orbit --relative 1.973
+running TRACE_SCORES
+elapsed_seconds TRACE_SCORES 16 407.687
+3ab463f800cbb3ccd78c7a721fd9f707150e3995a8e396d782611121dd9168dd open-orbit9-repeat-away-counts16-96.bin
+fcfd1982bf856737f31af4425b36e7a5a89e6d9a9cb5d4c4577c43029b664c50 open-orbit9-repeat-away-counts16-96.bin.partial
+running RECOVER_WORDS
+keys 9979200 words 160324319 CPU 37758 GPU 160286561
+elapsed_seconds RECOVER_WORDS 16 530.839
+running replay-orbit
+ORW1 verified depth 16 rows 9979200 witnesses 160324319
+elapsed_seconds replay-orbit --depth 33.331
+running check_orbit
+depth 16 keys 9979200 words 160324319 full 8298487 short 1745793 partial 1679987 absent 726 matched_partial_words 93260887 rescored 8232681
+elapsed_seconds check_orbit relative.bin 10.916
+85f02249bd4fa9c3c9357963f8c846bb0123f1eeac7e91566eedcca677e0ce6a targets.bin
+0ca6743dbbd0eb5f9e865701d5256fc03103b05c71a2425e25e917aefc8219e7 words.bin
+verification_seconds 986.874
+verified depth 16
+wall_seconds 1055

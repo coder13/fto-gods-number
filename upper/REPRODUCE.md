@@ -1775,3 +1775,50 @@ same remote option as the all-shape pass. Compare athin1-15.left to
 the first fifteen entries of RareSlots.lean. The recheck can follow
 an active computation. It waits for each completed group and compares
 the reconstructed results without changing the source ledgers.
+
+### Two-sided word replay
+
+From the repository root, audit the archived physical residuals and
+replay the words from the committed Lean sources without any GPU files.
+
+```sh
+python3 -B upper/check_flexible.py upper/results/flexible481.gz --until 481 \
+    --ledger upper/results/ledger481.txt | diff - upper/results/flexible481.log
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto)
+```
+
+The archive contains the raw .starts rows from each group, preceded by
+the group tag and byte count. The ledger is the residual line per group
+from the all-shape reports. The Python check compares the source hashes,
+keeps the first copy of each 72-sticker start in input order and checks
+every resulting state against its Lean lane. The Lean proof checks the
+solutions and budget in the kernel. The correspondence to the original
+sieve files is checked outside Lean.
+
+To reproduce the variable-split experiment from data/upper, use the ORW1
+file from the second GPU run, the completed groups, and both481.shallow
+from opposite_queue.py. Override the trace path to match the run directory.
+
+```sh
+set -eu
+u=../../upper
+export RAYON_NUM_THREADS=1
+trace=../trace-benchmark/trace16/words.bin
+counts=open-orbit9-repeat-away-counts16-96.bin
+cargo build --locked --release --manifest-path "$u/Cargo.toml" --bin anchors --bin replay-orbit
+"$u/target/release/replay-orbit" --relative relative.bin
+"$u/target/release/replay-orbit" --depth 16 "$trace"
+"$u/target/release/anchors" --point-replay --either both481.shallow "$counts" "$trace" \
+    pointwise481.starts >choice481.tsv
+python3 -B "$u/point_cert.py" pointwise481.starts --tsv choice481.tsv
+python3 -B "$u/shorten_points.py" choice481.tsv "$u/results/rescue481.tsv" >tight481.tsv
+python3 -B "$u/point_cert.py" pointwise481.starts --tsv tight481.tsv --flexible --lean ../../lean/Fto
+python3 -B "$u/check_flexible.py" --until 481 --pack replay481.gz --ledger "$u/results/ledger481.txt"
+(cd ../../lean && LEAN_NUM_THREADS=1 lake build Fto)
+```
+
+A fresh solve-list search can replace the archived rescue file. Give
+shorten_points.py a new output path in place of the archived TSV and
+add --cutoff with an absolute Unix timestamp. Word choice may vary. The
+script requires every 32-turn entry to have a strictly shorter replacement.
+The --test mode of anchors permits partial results and must be omitted.

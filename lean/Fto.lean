@@ -38,6 +38,7 @@ import Fto.CheckedFibre
 import Fto.Flexible
 import Fto.PointTrial
 import Fto.Pointwise
+import Fto.FlexibleLimit
 import Fto.StickerBridge
 import Fto.SingleSide
 import Fto.Captured
@@ -342,6 +343,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Sliced.PointTrial.certificates
 #print axioms Fto.Sliced.Pointwise.laneCount
 #print axioms Fto.Sliced.Pointwise.certificates
+#print axioms Fto.Sliced.FlexibleWords.laneCount
+#print axioms Fto.Sliced.FlexibleWords.certificates
+#print axioms Fto.Sliced.FlexibleWords.shorter
 #print axioms Fto.Physical.Grouped.ofGroupedScan
 #print axioms Fto.Physical.CornerOrder.eightCount
 #print axioms Fto.Physical.KeyBatch.MultiAnchor.finish

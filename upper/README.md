@@ -2170,3 +2170,37 @@ rare list. [All 891 completed rows](results/deep480.log) agree.
 Testing [every slot with at most 15 route signatures](results/thin15-run.log)
 separately left exactly the 15 deferred rank-ten slots. The additional
 test is not added to the cumulative counts.
+
+## Depth-16 witnesses and variable phase lengths
+
+[The second GPU run](results/stage16.log) matched both frozen count files.
+It recovered 160,324,319 words for 9,979,200 keys. A CPU verifier checked
+each endpoint and a separate CUDA pass recomputed the shift coverage.
+There were 8,298,487 keys with every shift covered at 22, 1,679,987 partial
+keys and 726 without a witness. The full count includes 1,745,793 keys
+covered by a word of length at most 11 and the shell diameter of 11.
+[A local CPU replay](results/trace16-local.log) matched the downloaded word
+file and all seven inputs, then verified every endpoint again.
+
+For the first 481 blocks, [two-sided replay](results/choice481.log)
+compares the first qualifying ten-turn entrance with a recorded opposite
+entrance when one exists. It chooses the cheapest retained reference for
+each request, charges the actual subgroup distance and breaks ties in
+favour of the first entrance. Each of the 36,802 distinct residual starts
+has a physical solution. Switching sides improved 33,758 words, saving
+98,315 moves in total against this particular baseline. This comparison
+does not minimize over every possible entrance.
+
+Only 167 words used all 32 moves. [Separate searches](results/tight481.log)
+replaced those with 21–27 moves each. [The Lean theorem](../lean/Fto/FlexibleLimit.lean)
+now proves at most 31 moves for every represented state. [Archive replay](results/flexible481.log)
+cross-checks all 39,132 input rows including repetitions against the
+36,802 packed lanes, independently of the solver and the published
+23-turn result. The scope is the pointwise residual list through 481
+blocks. Completeness of the upstream sieve remains an external check.
+
+The separate [513-block census](results/checkpoint512.log) covers
+1,043,121,760,646,169,600 of 1,155,720,372,584,474,880 two-sided deep
+starts under the external checks. All [951 complete rows](results/deep512.log)
+matched with only four listed exceptions. [The next 96 residual starts](results/both513-audit.log)
+all have an opposite entrance of length at most nine.

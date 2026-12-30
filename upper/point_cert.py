@@ -3,6 +3,7 @@
 The first argument is the aggregate .starts from pointwise.py. With
 --cache, use previously solved physical input files in exception-cache.
 --limit checks only a prefix, with a separate namespace for the trial.
+--flexible uses separate pages for the two-sided variable-split replay.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -46,14 +47,17 @@ if __name__ == '__main__':
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument('--tsv',type=Path)
     g.add_argument('--cache',type=Path)
-    p.add_argument('--limit',type=int)
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument('--limit',type=int)
+    mode.add_argument('--flexible',action='store_true')
     p.add_argument('--lean',type=Path,help='path to lean/Fto')
     a = p.parse_args()
     assert __debug__
     recs = catalogue(a.source,a.limit,a.tsv,a.cache)
     if a.lean:
-        ns = 'PointTrial' if a.limit else 'Pointwise'
+        ns = 'FlexibleWords' if a.flexible else 'PointTrial' if a.limit else 'Pointwise'
+        dest = a.lean/('FlexiblePages' if a.flexible else 'PointWords')
         f = a.lean/(ns+'.lean')
         with f.with_suffix('.tmp').open('w') as out, redirect_stdout(out):
-            generate(recs,4096,ns,4,None if a.limit else a.lean/'PointWords')
+            generate(recs,4096,ns,4,None if a.limit else dest)
         f.with_suffix('.tmp').replace(f)

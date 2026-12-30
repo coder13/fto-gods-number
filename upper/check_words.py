@@ -16,12 +16,12 @@ from extended_check import corners, transformations
 SRC = Path(__file__).resolve().parents[1] / "lean" / "Fto"
 
 
-def unpack(name, with_word=False):
+def unpack(name, with_word=False, folder="Words"):
     index = (SRC / (name + ".lean")).read_text()
     names = re.search(r"def batches : List Batch := \[(.*)\]", index)[1].split(", ")
     n = 0
-    for module in re.findall(r"import Fto.Words\.(\w+)", index):
-        text = (SRC / "Words" / (module + ".lean")).read_text()
+    for module in re.findall(r"^import Fto\." + re.escape(folder) + r"\.(\w+)$", index, re.M):
+        text = (SRC / folder / (module + ".lean")).read_text()
         assert f'namespace Fto.Sliced.{name}\n' in text
         for block in text.split('def B')[1:]:
             if 'Start : Rows' in block:

@@ -1,0 +1,12 @@
+verified depth 16
+words.bin: OK
+0ca6743dbbd0eb5f9e865701d5256fc03103b05c71a2425e25e917aefc8219e7 words.bin
+anchors.bin: OK
+relative.bin: OK
+near5.bin: OK
+far5.bin: OK
+orbit-jumps9.bin: OK
+open-orbit9-repeat-away-counts16-96.bin: OK
+open-orbit9-repeat-away-counts16-96.bin.partial: OK
+symmetries 276480 relative corners 132710400 distances 933120 arcs 7464960
+ORW1 verified depth 16 rows 9979200 witnesses 160324319
