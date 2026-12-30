@@ -1109,3 +1109,16 @@ done
 python3 -B "$u/check_spatial.py" 13 | diff - "$u/results/spatial13.log"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Spatial Fto)
 ```
+
+### Full-projection test
+
+Rebuild uniform and use phase1.bin, mask0.bin, anchors.bin and the
+nine-turn prefix-fifteen counts in data/upper.
+
+```sh
+RAYON_NUM_THREADS=1 python3 -B "$u/uniform_sample.py" "$bin/uniform" >uniform15.log
+cmp uniform15.log "$u/results/uniform15.log"
+RAYON_NUM_THREADS=1 "$bin/uniform" --refine 3441771689 2735755139 1026107997 88630 >uniform-refine.log
+cmp uniform-refine.log "$u/results/uniform-refine.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Uniform Fto)
+```

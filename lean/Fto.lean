@@ -1,3 +1,4 @@
+import Fto.Uniform
 import Fto.Spatial
 import Fto.ThirteenClosure
 import Fto.Mixed
@@ -252,3 +253,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Spatial.routing
 #print axioms Fto.Spatial.packedCover
 #print axioms Fto.Spatial.mixed32
+#print axioms Fto.Physical.Uniform.escape
+#print axioms Fto.Physical.Uniform.uniform32

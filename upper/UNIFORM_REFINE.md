@@ -1,0 +1,72 @@
+# Refining the single-side comparison
+
+The [uniform test](UNIFORM.md) discards a starting colour and corner pair
+as soon as one route succeeds simultaneously for every normalization of
+every short shape. Its survivors can use different routes for different
+lifts. The optional [refinement](uniform_refine.rs) checks the actual
+normalizations for all surviving lifts. It uses the same complete-key
+database and admits all 27 shapes, including the shapes of the longer
+family **only when the count at budget 22 is zero**.
+
+## Why all twelve orientations are checked
+
+Take a survivor z = X D₀ c⁻¹ for a fixed corner c. Its colour on route i
+before normalization is
+
+    yᵢ = z (c D₀⁻¹ Dᵢ c⁻¹).
+
+For each of the twelve symmetries (Lₖ, k) used to partition inverse corners,
+recover the spatial starting pair (Lₖ(X), c⁻¹ k), with the second entry
+expressed as an inverse corner. Its colour on route i is
+
+    Lₖ(X) Dᵢ c⁻¹ k = Lₖ(yᵢ k).
+
+The colour permutation Lₖ commutes with all site gathers. The code checks
+the rank lookup for this action on all 369,600 colours for every k. The
+union is invariant under this operation. Individual pattern failure sets
+need no such invariance. **Each of the twelve transformed colours is
+tested separately** against the pattern belonging to each lift.
+
+For each ten-turn word in the descent, including repeated D values, the
+program relabels the endpoint edges 81 ways and checks equality of the
+relative permutations. Relabelling commutes with the word, so bit e
+always refers to the same starting lift. For each of the twelve
+orientations, initialize 81 live bits. On each word, clear bit e if
+any normalizer of its pattern gives a complete key. Stop when all bits
+are clear. A surviving bit represents an unresolved colour, spatial
+corner and lift. It does not prove that the position requires 33 turns.
+
+Survivors of the initial test use at most 960 bitsets of 369,600 bits.
+The first surviving pair per slot is also reconstructed directly from
+X = z c D₀⁻¹, substituting its actual colours and spatial inverse corner
+into the terminal calculations for all 12 × 81 choices. The program
+checks agreement with the final 12 masks. As with the uniform comparison,
+the route census and complete keys are external inputs.
+
+## Reproduction
+
+From data/upper, using the same inputs as the [pilot](UNIFORM.md), run
+
+```sh
+RAYON_NUM_THREADS=1 cargo run --locked --release --manifest-path ../../upper/Cargo.toml --bin uniform -- --refine 3441771689 2735755139 1026107997 88630
+```
+
+With `--refine`, timing goes to standard error and the counts on standard
+output are deterministic. `--db FILE` can precede or follow `--refine`
+before the slot arguments. A slot without a short route reports
+`refine unavailable` because the first comparison has no anchor.
+
+| Slot | Words available | Fixed pairs after first test | Spatial pairs checked | Individual lift tests | Remaining triples |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 3441771689 | 44 | 20,976 | 251,712 | 41,553,884 | 0 |
+| 2735755139 | 90 | 1 | 12 | 990 | 0 |
+| 1026107997 | 133 | 1 | 12 | 8,147 | 0 |
+| 88630 | 470 | 0 | 0 | 0 | 0 |
+
+An individual lift test checks one live bit on one word and can examine
+several normalizers. Counts exclude the separate direct cross-check.
+On one thread the additional setup took 0.44 seconds, and refinement
+of the first three rows took 0.63 seconds, 1.7 milliseconds and
+3.2 milliseconds respectively in one run. These times exclude the
+initial sieve and entrance descent. These comparisons establish no
+coverage of untested slots.

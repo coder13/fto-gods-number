@@ -269,7 +269,13 @@ reproduces the mixed and sum-32 residuals and finds no misses at minimum
 12 or 13. The audited union is 1,432,744,035,840 starts. The full Lean
 build passed 4,327 jobs. The search still uses external tables.
 
-**In progress.** Test whole depth-ten projections, certify the long-family
+[Uniform.uniform32](lean/Fto/Uniform.lean) reduces a whole projection
+to 960 sieves on relative permutations. The complete build passed 4,329
+jobs. Of [128 sampled slots](upper/results/uniform15.log), 125 passed
+directly and the [other three](upper/results/uniform-refine.log) passed
+after actual lift checks. The database and computations remain external.
+
+**In progress.** Scale up the projection tests, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a

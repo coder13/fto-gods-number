@@ -1256,3 +1256,22 @@ layers together required 22,045,144,320 spatial tests. All passed with
 complete keys. The union through 13 includes the direct, mixed and
 sum-48 cases, for 1,432,744,035,840 distinct starts. The external table
 and correspondence to the physical Lean masks remain unverified.
+
+## Testing whole depth-ten projections
+
+[Uniform.uniform32](../lean/Fto/Uniform.lean) proves a sufficient
+one-sided test. Collect every opposite colouring that can fail on any
+short shape under any normalization. Use the first route to restrict to
+those colours, then test the relative permutations induced by other
+routes. [The rotation argument](UNIFORM.md) reduces the 11,520 spatial
+corners to 960. An empty intersection handles all 81 edge lifts.
+The actual failure table, entrances and empty intersections are external.
+
+Using nine-turn returns at prefix depth fifteen, the five initial
+examples and 125 of 128 [pseudorandom depth-ten slots](results/uniform15.log)
+passed with at most twenty routes. The other three slots left 20,976,
+one and one colour–corner pairs. [Testing all orientations and actual
+edge lifts](UNIFORM_REFINE.md) cleared all three using complete keys
+at budget 22. The [refined results](results/uniform-refine.log) include
+one control. The sample is uniform over slot indices, without weighting
+by physical multiplicity. It gives no universal bound.
