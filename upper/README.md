@@ -1486,3 +1486,50 @@ The [first scan](results/blocks032.log), [refinement](results/refine032.log)
 and [latest all-shape batch](results/all26-33.log) pass all 1,081,344
 consecutive slots through block 32. The [overlap-adjusted total](results/fullmass032.log)
 is 87,916,954,143,628,800 difficult starts under the external assumptions.
+
+## Can the 32 farthest shifts be shortened universally?
+
+[The first search](results/tail-first.log) found no sequence of ten
+arbitrary turns equal to the inverse of one of these shifts on all
+60 sites, even allowing a free final rotation. [The second](results/tail-second.log)
+also failed at eleven turns when appending the next B turn, for all
+32 × 8 choices. They use six and 24 conjugacy representatives respectively.
+This rules out a universal permutation identity of these lengths. Specific
+colourings or longer pieces of the solution can still permit shortcuts.
+This negative experiment is independent of the upper-bound proof.
+
+The [generator](universal_tail.py) checks rotation closure and conjugation
+on the move set. The [search](universal_tail.cpp) enumerates all prefixes
+up to five turns and suffixes up to five or six. Adjacent turns of the
+same face can always be combined. For a target T, a prefix U and a reverse
+suffix W, the join tests U R = T W with any final rotation R. Inverse
+images of eight sites, normalized by the first site, filter candidates.
+Every matching bucket is searched and all 60 sites are required for a
+hit. [A rotated eight-turn control](results/tail-control.log) passed.
+
+```sh
+c++ -std=c++17 -O3 upper/universal_tail.cpp -o data/upper/universal-test
+for kind in control first second
+do
+  python3 -B upper/universal_tail.py "data/upper/tail-$kind.dat" "$kind"
+  depth=5
+  if test "$kind" = second; then depth=6; fi
+  data/upper/universal-test "data/upper/tail-$kind.dat" "$depth"
+done
+```
+
+The [alternate anchor scan](results/second13.log) instead uses two
+solutions of length thirteen with corner actions differing even up to
+the simultaneous six-flip. The [packed checker](../lean/Fto/Second23.lean)
+plays the two shifts on distinct site labels and compares each corner
+action with the other and its flipped version. A mismatch in both
+comparisons suffices by `Algebra.twoWitnesses`. Of 213,916 potential
+additional keys at budget 23, 213,905 admit this test. The other eleven
+need extra edge checks. The numbers here describe the external scan.
+
+[Blocks 0–40](results/blocks040.log) have now passed all stages of the
+depth-ten campaign under the external assumptions. The [second stage](results/refine040.log)
+left 1,637 slots for all-shape processing. In the [last batch](results/all33-41.log)
+one slot needed 37 pointwise checks, all successful. The
+[distinct count](results/fullmass040.log) after 1,343,488 consecutive
+slots is 112,265,564,338,275,840 difficult starts.

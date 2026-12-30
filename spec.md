@@ -347,6 +347,12 @@ finds a descending move for every shallow nonterminal, and the
 transition factors. The [first 33 blocks](upper/results/fullmass032.log)
 cover 87,916,954,143,628,800 difficult starts under the external checks.
 
+The [universal tail tests](upper/README.md#can-the-32-farthest-shifts-be-shortened-universally)
+found no shortcut as a permutation on all 60 sites. The new packed
+two-anchor criterion for 23 passed Lean. Independent searches through
+[block 40](upper/results/fullmass040.log) cover 112,265,564,338,275,840
+difficult starts under the external assumptions.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
