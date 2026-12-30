@@ -104,7 +104,9 @@ void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, boo
         return;
     }
 #ifdef RETURNS
+#ifndef REPEAT
     if (!used)
+#endif
         for (U i = t[INDEX + x.q]; i < t[INDEX + x.q + 1]; i++) {
             Jump j = jump(t, i);
             if (canStart(t, x, j.word & 15))

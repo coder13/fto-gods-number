@@ -1,5 +1,10 @@
-// All traversal functions in this file start with an unused excursion
-// unless they explicitly call descend(), which stays in the target.
+// With REPEAT the next excursion is allowed immediately upon returning.
+// Otherwise descend() enforces the original one-excursion limit.
+#ifdef REPEAT
+#define AFTER_JUMP withReturn
+#else
+#define AFTER_JUMP descend
+#endif
 template <int Rem> __device__ __forceinline__ void withReturn(const U *t, U *r, Pos x, U depth) {
     if constexpr (Rem >= 3) {
         for (U i = t[INDEX + x.q]; i < t[INDEX + x.q + 1]; ++i) {
@@ -12,13 +17,13 @@ template <int Rem> __device__ __forceinline__ void withReturn(const U *t, U *r, 
             record(t, r, y, depth + j.cost);
             if constexpr (Rem > 3)
                 if (j.cost == 3)
-                    descend<Rem - 3>(t, r, y, depth + 3);
+                    AFTER_JUMP<Rem - 3>(t, r, y, depth + 3);
             if constexpr (Rem > 4)
                 if (j.cost == 4)
-                    descend<Rem - 4>(t, r, y, depth + 4);
+                    AFTER_JUMP<Rem - 4>(t, r, y, depth + 4);
             if constexpr (Rem > 5)
                 if (j.cost == 5)
-                    descend<Rem - 5>(t, r, y, depth + 5);
+                    AFTER_JUMP<Rem - 5>(t, r, y, depth + 5);
         }
         for (U s = pick(t, x); s; s &= s - 1) {
             U m = lowBit(s), dst = t[PAT + 58 * x.q + 42 + m];
@@ -38,8 +43,9 @@ template <int Rem> __global__ void afterReturn(const U *t, U *r, const Pos *v, U
     if (t[1] >> x.last & 1)
         record(t, r, x, cost);
     if constexpr (Rem > 0)
-        descend<Rem>(t, r, x, cost);
+        AFTER_JUMP<Rem>(t, r, x, cost);
 }
+#undef AFTER_JUMP
 void postprocess(const U *t, U *r, U top) {
     constexpr U batch = 65536;
     Pos *v;

@@ -67,8 +67,11 @@ positions. [DeepOptimal](lean/Fto/DeepOptimal.lean) verifies minima for
 62 constraints after granting the transfer through 32 signatures. A full
 Lean build passed 319 jobs.
 
-**In progress.** Test repeated excursions and two disjoint families of
-target labels. No global bound of 32 follows from the current calculations.
+[Repeated first returns](upper/results/repeat-15.log) reduce the number
+of unchecked finishes on the extended ten labels at prefix depth 15 to
+6,442,135,778,765. CPU and GPU shortest-key counts agree through depth 13.
+
+**In progress.** Test depth 16 and two disjoint families of target labels. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

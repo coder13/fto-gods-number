@@ -514,3 +514,21 @@ The source of the clauses is computational. For a fixed choice of whole
 labels, neither the weight nor the number of exact edge representatives
 can decrease below the current values under these inputs. This leaves
 open the possibility of choosing endpoints according to the position.
+
+## Repeated first returns
+
+A path may make another excursion as soon as it reenters the target.
+Each excursion lasts three to five turns, with the same first-return
+lists as the [single-excursion search](results/ret-2-15.log). Keeping at
+most 96 exact witnesses per key gives the following counts on the ten
+labels. Each row is a fresh computation. Slot collisions can discard
+different witnesses in different experiments.
+
+| Depth | Left with one excursion | Left allowing repetitions |
+| ---: | ---: | ---: |
+| 15 | 7,326,542,374,031 | [6,442,135,778,765](results/repeat-15.log) |
+
+The [uncapped CPU check](results/repeat-cpu-13.log) agrees on the numbers
+of keys reached through 12 and 13 and leaves at most as many unresolved
+positions as the GPU. The independent mask replay in check_census.py
+applies to the new logs too. These are computational checks.

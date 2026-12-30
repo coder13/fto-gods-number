@@ -99,7 +99,37 @@ def check_returns():
             print(prefix,d,'covered',totals[134217727]-left[134217727],
                   'unchecked on ten labels',left[76929280])
 
+def check_repeat():
+    previous = None
+    for d in range(12, 17):
+        name = f'repeat-{d}.log'
+        if not (directory/name).is_file():
+            break
+        hist, left = read_gpu(name, d, True, True)
+        if d <= 13:
+            data = rows('repeat-cpu-13.log')
+            counts = [r for r in data if r[0]=='orbit_count']
+            assert sum(hist[k] for k in range(12)) == int(counts[0][2])
+            assert hist[12] == int(counts[0][4]) + int(counts[0][6])
+            assert hist[17] == int(counts[d-12][-1])
+            for key, m in zip(('all','selected','extended'), totals):
+                cpu_left = int([r for r in data if r[0] == key][d-12][-1])
+                assert left[m] >= cpu_left
+        once, _ = read_gpu(f'ret-2-{d}.log', d, True, True)
+        # Repeated excursions include all of the earlier shortest prefixes.
+        for n in range(d+1):
+            assert sum(hist[k] for k in range(n+1)) >= sum(once[k] for k in range(n+1))
+        if previous:
+            old, before = previous
+            assert all(hist[k] == old[k] for k in range(d))
+            assert all(left[k] <= before[k] for k in totals)
+        previous = hist, left
+        print('repeat', d, 'covered', totals[134217727]-left[134217727],
+              'unchecked on ten labels', left[76929280])
+
+
 if __name__=='__main__':
     check()
     if (directory/'ret-1-12.log').exists():
         check_returns()
+        check_repeat()

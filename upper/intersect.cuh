@@ -232,7 +232,12 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     for (U d = 0; d <= 17; d++) {
         seen += hist[d];
         complete += full[d];
-#ifdef RETURNS
+#if defined(REPEAT) && defined(RETURNS)
+        if (d == 11)
+            OK(seen >= (RETURNS == 1 ? 21508685ull : 23737223ull));
+        if (d == 12)
+            OK(seen >= (RETURNS == 1 ? 47103860ull : 51555896ull));
+#elif defined(RETURNS)
         if (d == 11)
             OK(seen == (RETURNS == 1 ? 21508685ull : 23737223ull));
         if (d == 12)
@@ -252,7 +257,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
                    (unsigned long long)full[d], (unsigned long long)misses[d]);
     }
     OK(seen == 170016000);
-#ifdef RETURNS
+#if defined(REPEAT) && defined(RETURNS)
+    // Repeated jumps permit additional endpoints beyond the CPU reference.
+#elif defined(RETURNS)
     if (top == 12)
         OK(left[0] >= (RETURNS == 1 ? 114692157943872ull : 110537905435572ull));
 #else
@@ -270,6 +277,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     std::string name = "counts" + std::to_string(top) + "-" + std::to_string(MULTI) + ".bin";
 #ifdef RETURNS
     name = (RETURNS == 1 ? "near-" : "away-") + name;
+#endif
+#ifdef REPEAT
+    name = "repeat-" + name;
 #endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);

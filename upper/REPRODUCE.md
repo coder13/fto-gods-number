@@ -414,3 +414,15 @@ done
 python3 "$u/residual.py" --deep | diff - "$root/lean/Fto/DeepOptimal.lean"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.DeepOptimal)
 ```
+
+## Repeated first returns
+
+Start with the inputs to the first returns on CUDA above. The CPU walk
+includes both radius-one and longer-range excursions through length five.
+
+```sh
+"$bin/anchors" 13 --repeat >repeat-cpu-13.log
+nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT "$u/long.cu" -o repeat2
+for d in 12 13 14 15; do ./repeat2 "$d" >"repeat-$d.log"; done
+python3 "$u/check_census.py" .
+```

@@ -13,6 +13,7 @@
 //! Use 12 --tree for the same coverage with A-block pruning.
 //! The optional --near and --away variants also allow one excursion
 //! of at most five moves from the target before the final A suffix.
+//! Use --repeat for any number of such excursions within the prefix budget.
 //!
 //! These are counts of covered positions. Uncovered positions may have
 //! other short solutions, including paths outside the radius-zero domain.
@@ -762,6 +763,7 @@ struct Return {
 }
 struct Walk<'a> {
     returns: Vec<Vec<Return>>,
+    repeat: bool,
     s: &'a Space,
     g: Group,
     t: Tables,
@@ -856,7 +858,11 @@ impl Walk<'_> {
                     z = self.g.cycles[y][m].apply(z);
                     y = self.s.corners.next[y][m] as usize;
                 }
-                self.walk::<false>(a.q as usize, y, z, d + a.cost, m, 0, 0);
+                if self.repeat {
+                    self.walk::<true>(a.q as usize, y, z, d + a.cost, m, 0, 0);
+                } else {
+                    self.walk::<false>(a.q as usize, y, z, d + a.cost, m, 0, 0);
+                }
             }
         }
         let mut moves = self.t.can[q][last] & node.allowed;
@@ -1100,14 +1106,15 @@ fn main() {
     let t = Tables::new(s);
     let mut returns = vec![Vec::new(); N_Q];
     let mut detour = false;
+    let repeat = std::env::args().nth(2).as_deref() == Some("--repeat");
     let use_tree = match std::env::args().nth(2).as_deref() {
         None => top == 13,
         Some("--tree") => true,
         Some("--baseline") => false,
-        Some(flag @ ("--near" | "--away")) => {
+        Some(flag @ ("--near" | "--away" | "--repeat")) => {
             detour = true;
             excursions::enumerate(5, |q, n, q1, w, b| {
-                if !b || flag == "--away" {
+                if !b || flag != "--near" {
                     assert!(t.is_b >> (w & 15) & 1 != 0 && t.is_b >> (w >> (4 * (n - 1))) & 1 != 0);
                     returns[q as usize].push(Return {
                         word: w as u32,
@@ -1121,7 +1128,7 @@ fn main() {
             }
             true
         }
-        _ => panic!("usage: anchors [depth <= 13] [--tree|--baseline|--near|--away]"),
+        _ => panic!("usage: anchors [depth <= 13] [--tree|--baseline|--near|--away|--repeat]"),
     };
     let tree = if use_tree {
         tree(s, &g, t.is_b)
@@ -1149,6 +1156,7 @@ fn main() {
         .collect();
     let cells = vec![Cell::default(); t.orbits.len() * N_MSET];
     let mut w = Walk {
+        repeat,
         returns,
         s,
         g,
