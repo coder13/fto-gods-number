@@ -310,3 +310,11 @@ duplicate-free by a [generic merge checker](Fto/ManyMerge.lean).
 the upper limit of 4,065,600 distinct balanced keys on the eleven labels.
 [RemainingBound](Fto/RemainingBound.lean) subtracts any certified list
 of keys from this limit.
+
+[ReturnCensus](Fto/ReturnCensus.lean) proves 376,974 additional
+all-shift keys using one checked alternate word per marked lane.
+`Fto.Physical.KeyBatch.ReturnUnion.census` proves the combined count of
+1,640,483 distinct balanced keys. The theorem `exceptionBound` gives
+the complementary upper limit of 2,425,117. The sufficient theorem
+`reduce32` still requires the entrance comparison, unmarked tails, keys
+outside the four lists and long finishes.

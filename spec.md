@@ -156,8 +156,14 @@ and GPU key totals agree by depth through 12. The [mask transport
 test](upper/results/projection-test.log) verifies all 66 colour orbits
 and 311,040 sampled corner lookups.
 
-**In progress.** Certify additional pairs of return-path solutions
-and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
+[ReturnCensus](lean/Fto/ReturnCensus.lean) verifies all shifts for
+1,640,483 distinct balanced short keys. The [pair search](upper/results/return-pairs.log)
+includes 7,438 successful one-turn setup adjustments. The kernel
+checks the 2,425,117 upper limit on exceptional keys and 2,442,080
+remaining shift tests in the fourth list. The full build passed 2,557 jobs.
+
+**In progress.** Recover and certify the remaining return-path shifts,
+compare full corner masks and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

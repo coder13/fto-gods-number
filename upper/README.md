@@ -886,3 +886,22 @@ test. If a permutation is retained whenever any of its flips fails,
 96.48% of permutations survive. The samples are random target endpoints.
 The test does not estimate correlations among different routes from
 the same start.
+
+### All-shift proof for the return-path pairs
+
+[ReturnPair](../lean/Fto/ReturnPair.lean) checks a 12-turn primary
+and one alternate solution of at most 13 turns. For some secondary
+solutions of length 12, appending one A turn to the setup and prepending
+its inverse to the solution gives a compatible relative corner index.
+Both words are replayed after this change. The [generator](return_pairs.py)
+finds 19,155 direct twelve-turn matches, 7,438 shifted matches and
+350,381 direct thirteen-turn matches.
+
+[ReturnCensus](../lean/Fto/ReturnCensus.lean) checks 376,974 marked
+entries in the fourth list. The selected entries are a sublist of the
+four-way merge inputs, so the count cannot include any duplicate keys.
+This gives **1,640,483** distinct, balanced keys with every A shift
+solvable in at most 22 moves. The kernel bounds any list of exceptional
+keys by 2,425,117. It also checks the remaining obligation of 2,442,080
+specified shift tests on 76,315 unmarked entries. The [external replay](results/ret7-audit13.log)
+uses additional solutions, which explains its smaller remaining count.

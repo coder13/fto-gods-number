@@ -1,3 +1,4 @@
+import Fto.ReturnCensus
 import Fto.ReturnBase
 import Fto.RemainingBound
 import Fto.ReturnShort
@@ -190,3 +191,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.primaryCoverage
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.firstCensus
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.firstBound
+
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.newCount
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.outstanding
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.census
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.exceptionBound
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.reduce32

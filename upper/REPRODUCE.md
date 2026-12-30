@@ -711,3 +711,16 @@ python3 "$u/projection_test.py" repeat-away-counts16-96.bin >projection-test.log
 
 The cross-check also writes the shortest observed 12-or-less solution
 for each of the 1,716,798 reached native keys to the seven subdirectory.
+
+### Checked return pairs
+
+Use the 12- and 13-turn alternate witnesses in data/upper/returns7.
+Run from data/upper.
+
+```sh
+python3 "$u/return_pairs.py" >return-pairs.log
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.ReturnCensus)
+```
+
+Expect 46 alternate pages covering 376,974 of the 453,289 entries and
+2,442,080 remaining shifts for this list.
