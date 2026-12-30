@@ -1,3 +1,4 @@
+import Fto.Downhill
 import Fto.ElevenGraph
 import Fto.ResidualGraph
 import Fto.ProductGraph
@@ -294,3 +295,11 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.ProductGraph.checked
 #print axioms Fto.Physical.ProductGraph.Eleven.eleven
 #print axioms Fto.Physical.ResidualGraph.reduce32
+#print axioms Fto.Physical.ProductGraph.EdgeCodec.checked
+#print axioms Fto.Physical.ProductGraph.CentreGraph.checked
+#print axioms Fto.Physical.ProductGraph.SeedGraph.hit
+#print axioms Fto.Join.JRare.verified
+#print axioms Fto.Physical.Family.rare_second_of_act
+#print axioms Fto.Physical.ProductGraph.rareAgreement
+#print axioms Fto.Physical.ProductGraph.complete
+#print axioms Fto.Physical.ProductGraph.downhill32

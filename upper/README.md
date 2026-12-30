@@ -1374,3 +1374,70 @@ consecutive blocks and are excluded from the weighted report.
 [Grouped masks](UNIFORM.md#rechecking-groups-of-eight-corners) reduce
 memory traffic. The concrete order and the count-preservation lemma are
 checked in Lean. The measurements still rely on the external CUDA program.
+
+## A concrete full projection in Lean
+
+[Downhill](../lean/Fto/Downhill.lean) gives a sufficient condition for
+32. Its representatives are explicit functions of the slot number. The
+kernel checks the following independently of the search ranks.
+
+* [CentreGraph](../lean/Fto/CentreGraph.lean) checks all 1,396 × 16
+  centre transitions, including the change of frame on each step.
+* [EdgeCodec](../lean/Fto/EdgeCodec.lean) decodes 2,956,800 edge columns.
+  Three successive choices of three sites, in increasing bitmask order,
+  give 220 × 84 × 20 assignments. Three signs determine the fourth by
+  parity. [Unshuffle](../lean/Fto/Unshuffle.lean) and
+  [EdgeLayout](../lean/Fto/EdgeLayout.lean) factor the closure check
+  through adjacent swaps and parity. Recovering an assignment up to four
+  independent cyclic permutations suffices.
+* [ConcreteGraph.complete](../lean/Fto/ConcreteGraph.lean) covers both
+  checkerboards of every reachable position. It does not assume that
+  distinct slots give distinct projections. [SeedGraph.hit](../lean/Fto/SeedGraph.lean)
+  checks all 27 terminal slots against the physical examples.
+* [Classifier32](../lean/Fto/Classifier32.lean) defers three rank-eleven
+  slots and fifteen expensive rank-ten slots. When both checkerboards are
+  deferred, the [join](../lean/Fto/JoinProofRare.lean) checks 18 rows,
+  81 edge lifts per row and all compatible second projections. The
+  generator found 852 right entries and 40 compatible pairs. The 157
+  existing direct solution tables suffice. This does not assert a uniform
+  32-turn finish for each entire deferred fibre.
+
+The remaining premises are a strictly decreasing move from each
+nonterminal of rank at most nine, a 23-turn finish over the targets, and
+a 32-turn finish over each nondeferred rank-ten fibre. With the external
+histogram, the last obligation has 25,085,151 slots. A checked closure
+alone gives no distance bound. The 23-turn step currently relies on the
+reported 33 proof when used outside Lean.
+
+The [initial search](results/blocks025.log), [refinement](results/refine025.log)
+and [all-shape pass](results/all18-26.log) now clear 851,968 consecutive
+slots under the external checks. [Counting overlap](results/fullmass025.log)
+with prior coverage gives 66,742,070,383,848,960 of the
+1,155,720,372,584,474,880 starts with both ranks at least ten.
+
+### Rebuilding the short certificate inputs
+
+From the repository root with the pinned dependency built in release
+mode, use the matching rlib for the three extractors.
+
+```sh
+mkdir -p data/upper/rare data/upper/eleven-graph
+RLIB=$(ls upper/target/release/deps/libomelettehedron-*.rlib | head -1)
+for x in centre_graph rare_graph eleven_graph
+do
+  rustc --edition=2021 -O -C panic=abort -C lto=thin \
+    -L dependency=upper/target/release/deps --extern omelettehedron="$RLIB" \
+    upper/$x.rs -o data/upper/$x
+done
+data/upper/centre_graph | python3 -B upper/centre_graph.py > lean/Fto/CentreData.lean
+data/upper/rare_graph > data/upper/rare/raw
+data/upper/eleven_graph > data/upper/eleven-graph/raw
+(cd data/upper && python3 -B ../../upper/rare_graph.py)
+python3 -B upper/rare_slots.py > lean/Fto/RareSlots.lean
+python3 -B upper/seed_graph.py > lean/Fto/SeedGraph.lean
+(cd lean && lake build Fto)
+```
+
+The small shuffle literal has a generator in
+[UnshuffleData](../lean/Fto/UnshuffleData.lean). These generators supply
+witnesses. Their correctness is unnecessary for the Lean theorems.

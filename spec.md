@@ -331,12 +331,18 @@ All 589,824 initial slots passed under the external assumptions with
 All [248 slots with 16–19 signatures](upper/results/thin19-test.log)
 also passed in a separate overlapping test.
 
-**In progress.** Scale up the projection tests, certify further 13-turn
-anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
+The [concrete classifier](lean/Fto/Downhill.lean) now covers every
+reachable position on both sides. Lean checks 22,336 centre transitions,
+the parity-sensitive edge decoder, the 27 target correspondences and
+the two-sided join for 18 exceptional slots. All 4,841 build jobs passed.
+[The first 26 blocks](upper/results/fullmass025.log) cover
+66,742,070,383,848,960 difficult starts under the external assumptions.
 
-**Next.** Verify the 22-move finish obligation or replace it with a
-state-dependent choice among several endpoints. Keep the external search
-hypotheses in the [Lean project](lean/) explicit.
+**In progress.** Audit downhill moves, extend coverage over rank ten,
+and certify further anchors for the finish. The global bound is open.
+
+**Next.** Discharge the three premises in `downhill32`. These concern
+shallow descent, 23-turn targets and 32-turn nondeferred rank-ten fibres.
 
 **Acceptance checks.** All seven CPU CTest cases passed after the directory
 change. For the upper-bound work, require the exact projection histogram,
