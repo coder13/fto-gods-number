@@ -70,3 +70,27 @@ of the first three rows took 0.63 seconds, 1.7 milliseconds and
 3.2 milliseconds respectively in one run. These times exclude the
 initial sieve and entrance descent. These comparisons establish no
 coverage of untested slots.
+
+## Passing sparse pairs from the GPU
+
+[Refinement.refined32](../lean/Fto/Refinement.lean) proves the extension
+to nonempty sieves. It allows an independent entrance word and a choice
+of normalizer for each of the 81 lifts after restoring the orientation.
+The database must certify every marked shape at budget 22.
+
+For each positive GPU count up to a chosen limit, rerun the same plan
+and emit sorted colour and corner pairs. The number must match the
+previous run. [The importer](uniform_pairs.rs) reconstructs the entrance
+plan and demands byte equality of every permutation. It checks ordered
+distinctness, recovers the ordinary multiset rank and checks membership
+in the failure set along every selected route. It then invokes the same
+refinement code as the direct Rust run. The GPU count is an external
+completeness assumption. The CPU checks membership for each supplied
+pair. [The pilot](results/pilot15.capture) matches the direct counts.
+
+With a cutoff of 10,000, [the first two blocks](results/refine01.log)
+give 32,425 and 32,725 complete slots respectively. Of the 2,198
+retested slots in the first block, two still have misses. Both have
+twelve signatures, so their difficult starts are covered separately
+by the earlier minimum comparison. The open files retain both rows.
+The method intentionally leaves larger lists for other checks.

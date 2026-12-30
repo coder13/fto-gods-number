@@ -1,3 +1,4 @@
+import Fto.Refinement
 import Fto.Transposed
 import Fto.LongList
 import Fto.Uniform
@@ -261,3 +262,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.LongFamily.exceptions
 #print axioms Fto.Physical.Transposed.words32
 #print axioms Fto.Physical.Transposed.uniform32
+#print axioms Fto.Physical.Refinement.fromDatabase
+#print axioms Fto.Physical.Refinement.refined32

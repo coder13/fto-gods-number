@@ -15,6 +15,8 @@ use std::{
     io::{BufWriter, Read, Seek, SeekFrom, Write},
     time::Instant,
 };
+#[path = "uniform_pairs.rs"]
+mod pairs;
 #[path = "uniform_refine.rs"]
 mod refine;
 const N_C: usize = 11520;
@@ -120,8 +122,14 @@ fn main() {
     let mut refine = false;
     let mut export = None;
     let mut slots_file = None;
+    let mut pairs_file = None;
     loop {
         match args.peek().map(String::as_str) {
+            Some("--pairs") => {
+                args.next();
+                pairs_file = Some(args.next().expect("missing pair file"));
+                refine = true;
+            }
             Some("--plans") => {
                 args.next();
                 export = Some(args.next().expect("missing output path"));
@@ -209,7 +217,11 @@ fn main() {
             t.elapsed()
         );
     }
-    let args = if let Some(path) = slots_file {
+    let mut pairs = pairs_file.map(|path| pairs::Pairs::new(&path, start.len()));
+    let args = if let Some(p) = &mut pairs {
+        assert!(args.next().is_none() && slots_file.is_none() && export.is_none());
+        p.slots()
+    } else if let Some(path) = slots_file {
         assert!(args.next().is_none());
         std::fs::read_to_string(path)
             .unwrap()
@@ -219,8 +231,11 @@ fn main() {
     } else {
         args.collect::<Vec<_>>()
     };
-    assert!(!args.is_empty(), "provide depth-ten slot numbers");
-    let table = (export.is_some() && args.len() >= 100).then(|| {
+    assert!(
+        pairs.is_some() || !args.is_empty(),
+        "provide depth-ten slot numbers"
+    );
+    let table = ((export.is_some() || pairs.is_some()) && args.len() >= 100).then(|| {
         let d = Table2::load(std::path::Path::new("phase1.bin"), ix.size()).unwrap();
         assert_eq!(d.hist.len(), 12);
         d
@@ -304,6 +319,7 @@ fn main() {
                 .unwrap();
         }
         if routes.is_empty() {
+            assert!(pairs.is_none());
             println!("slot {slot} unresolved (no short route)");
             if refine {
                 println!("slot {slot} refine unavailable");
@@ -370,6 +386,11 @@ fn main() {
             for h in &hs {
                 file.write_all(h).unwrap();
             }
+            continue;
+        }
+        if let Some(p) = &mut pairs {
+            let (n, rows) = p.consume(slot, first, &hs, s, &inv, &masks, &a[rank..sym]);
+            checker.as_ref().unwrap().run(slot, first, &out, &rows, n);
             continue;
         }
         let timer = Instant::now();
@@ -446,6 +467,9 @@ fn main() {
                 hist
             );
         }
+    }
+    if let Some(mut p) = pairs {
+        p.finish();
     }
     if let Some(mut file) = plans {
         file.flush().unwrap();

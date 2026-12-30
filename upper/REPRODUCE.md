@@ -1193,3 +1193,22 @@ For split machines transfer only the plans to the GPU and return its
 text logs. The CPU mode also builds with a C++17 compiler and -x c++.
 For a block run, supply --remote host:/absolute/workdir containing sieve.
 Use --audit to recount completed blocks without rerunning the GPU.
+
+### Retest compact residual pairs
+
+After rebuilding both binaries, the following commands compare all
+pilot residuals with the independent Rust counts and extend the block run.
+
+```sh
+./sieve uniform15.plans capture sieve15-fast.log 100000 pilot15.pairs
+"$bin/uniform" --pairs pilot15.pairs >pilot15.capture
+cmp pilot15.capture "$u/results/pilot15.capture"
+python3 -B "$u/uniform_blocks.py" --first 1 --until 2
+python3 -B "$u/uniform_blocks.py" --audit --until 2 | diff - "$u/results/blocks01.log"
+python3 -B "$u/refine_blocks.py" --until 2 | diff - "$u/results/refine01.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Refinement Fto)
+```
+
+For remote refinement use the same --remote directory as the previous
+run with a current copy of the CUDA executable named stream. The
+separate executable allows concurrent work with an earlier sieve build.

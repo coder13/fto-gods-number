@@ -1,0 +1,3 @@
+0 tried 2198 fixed pairs 935514 lift tests 2036112664 additional 2196 passed 32425 open 343 pairs sha256 03db3b4cb61cf967a976c268c07f93eff9142c77a88296ac5c2017a1af0646ee refinement sha256 ad5a2e7f20c794bd95b0373bdd9c914c3e91b671dd5b8799c22a4cb64818391f
+1 tried 955 fixed pairs 247832 lift tests 537393291 additional 955 passed 32725 open 43 pairs sha256 8f1f92faaa96e438779f06a76324105bb39098da045c19f2e522339856e2a41f refinement sha256 76b74024b10e04dadb611b969bd1e2426e3743eef5aceae5d2579af133fab5cb
+slots 65536 passed 65150 open 386 exact checks 3153 additional 3151

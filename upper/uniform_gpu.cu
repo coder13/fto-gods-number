@@ -9,6 +9,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <vector>
+#include <string>
 #ifdef __CUDACC__
 #include <cuda_runtime.h>
 #endif
@@ -39,7 +40,7 @@ Perm permutation(FILE *file) {
     return p;
 }
 struct Plan {
-    U slot, n;
+    U slot, n, pending;
     Perm first;
     Perm h[P];
 };
@@ -194,10 +195,11 @@ __device__ inline U apply4(uint3 x, U sel) {
     U w = __byte_perm(__byte_perm(x.x, x.y, sel), x.z, sel >> 16);
     return (w * 0x01041040u) >> 24;
 }
-template <bool audit>
+template <bool audit, bool capture = false>
 __global__ void intersect(const U *__restrict__ masks, const uint3 *__restrict__ y,
                           const U *__restrict__ rank, const Shuffle *__restrict__ ops,
-                          const U *__restrict__ len, U *out) {
+                          const U *__restrict__ len, U *out, const U *offset = nullptr,
+                          U *pairs = nullptr) {
     U tid = blockIdx.x * blockDim.x + threadIdx.x;
     U i = tid >> 5, lane = tid & 31, slot = blockIdx.y;
     if (i >= M)
@@ -227,10 +229,20 @@ __global__ void intersect(const U *__restrict__ masks, const uint3 *__restrict__
                 atomicAdd(out + P * slot + j, count);
         }
     }
-    if (!audit && live)
-        atomicAdd(out + P * slot + n - 1, __popc(live));
+    if (!audit && live) {
+        U j = atomicAdd(out + P * slot + n - 1, __popc(live));
+        if (capture) {
+            j += offset[slot];
+            while (live) {
+                U c = 32 * lane + __ffs(live) - 1;
+                if (j < offset[slot + 1])
+                    pairs[j++] = c * M + i;
+                live &= live - 1;
+            }
+        }
+    }
 }
-void gpu(const Instance &x, std::vector<U> &out, bool audit) {
+void gpu(const Instance &x, std::vector<U> &out, bool audit, FILE *save) {
     std::vector<uint3> expanded;
     auto expand = [](U b) {
         return (b & 3) | ((b & 12) << 6) | ((b & 48) << 12) | ((b & 192) << 18);
@@ -245,6 +257,14 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit) {
     constexpr U batch = 4096;
     for (U start = 0; start < x.plans.size(); start += batch) {
         U n = std::min<U>(batch, x.plans.size() - start);
+        std::vector<U> offsets(1, 0);
+        if (save) {
+            for (U i = 0; i < n; ++i) {
+                uint64_t next = uint64_t(offsets.back()) + x.plans[start + i].pending;
+                CHECK(next <= 16000000);
+                offsets.push_back(U(next));
+            }
+        }
         std::vector<Shuffle> ops(n * L);
         std::vector<U> len(n);
         for (U i = 0; i < n; ++i) {
@@ -261,13 +281,35 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit) {
         auto t = upload(dst, n * P);
         constexpr U threads = 128;
         dim3 grid((M * 32 + threads - 1) / threads, n);
-        if (audit)
+        if (save) {
+            auto off = upload(offsets.data(), n + 1);
+            std::vector<U> pairs(offsets.back());
+            auto buff = upload(pairs.data(), pairs.size());
+            intersect<false, true><<<grid, threads>>>(m, y, d, a, l, t, off, buff);
+            CUDA(cudaGetLastError());
+            CUDA(cudaMemcpy(pairs.data(), buff, pairs.size() * sizeof(U), cudaMemcpyDeviceToHost));
+            CUDA(cudaFree(off));
+            CUDA(cudaFree(buff));
+            for (U i = 0; i < n; ++i) {
+                auto &p = x.plans[start + i];
+                auto first = pairs.begin() + offsets[i], end = pairs.begin() + offsets[i + 1];
+                std::sort(first, end);
+                CHECK(std::adjacent_find(first, end) == end && *(end - 1) < K * M);
+                U row[] = {p.slot, p.n, p.pending};
+                CHECK(std::fwrite(row, 4, 3, save) == 3);
+                CHECK(std::fwrite(p.first.data(), 1, 12, save) == 12);
+                CHECK(std::fwrite(p.h + 1, 12, p.n - 1, save) == p.n - 1);
+                CHECK(std::fwrite(&*first, 4, p.pending, save) == p.pending);
+            }
+        } else if (audit)
             intersect<true><<<grid, threads>>>(m, y, d, a, l, t);
         else
             intersect<false><<<grid, threads>>>(m, y, d, a, l, t);
         CUDA(cudaGetLastError());
         CUDA(cudaMemcpy(dst, t, n * P * sizeof(U), cudaMemcpyDeviceToHost));
         for (U i = 0; i < n; ++i) {
+            if (save)
+                CHECK(dst[P * i + len[i] - 1] == x.plans[start + i].pending);
             if (len[i] > 1 || audit)
                 dst[P * i] = x.failures * K;
         }
@@ -281,10 +323,36 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit) {
 }
 #endif
 int main(int argc, char **argv) {
-    CHECK(argc == 3);
+    bool capture = argc == 6 && !std::strcmp(argv[2], "capture");
+    CHECK(argc == 3 || capture);
     auto f = std::fopen(argv[1], "rb");
     CHECK(f);
     Instance x(f);
+    FILE *save = nullptr;
+    if (capture) {
+        auto counts = std::fopen(argv[3], "r");
+        CHECK(counts);
+        U limit = std::stoul(argv[4]);
+        std::vector<Plan> subset;
+        for (auto p : x.plans) {
+            U s, n;
+            int v;
+            CHECK(std::fscanf(counts, "%u %u %d", &s, &n, &v) == 3);
+            CHECK(s == p.slot && n == p.n && (n ? v >= 0 && U(v) <= x.failures * K : v == -1));
+            if (v <= 0 || U(v) > limit)
+                continue;
+            p.pending = v;
+            subset.push_back(p);
+        }
+        int extra;
+        CHECK(std::fscanf(counts, "%d", &extra) == EOF);
+        std::fclose(counts);
+        x.plans.swap(subset);
+        save = std::fopen(argv[5], "wb");
+        CHECK(save);
+        U header[] = {0x31525053, static_cast<U>(x.plans.size()), x.failures};
+        CHECK(std::fwrite(header, 4, 3, save) == 3);
+    }
     auto start = std::chrono::steady_clock::now();
     std::vector<U> result(x.plans.size() * P, 0);
     bool full = !std::strcmp(argv[2], "cpu") || !std::strcmp(argv[2], "audit");
@@ -294,8 +362,10 @@ int main(int argc, char **argv) {
                 x.cpu(x.plans[i], result.data() + i * P);
     } else {
 #ifdef __CUDACC__
-        CHECK(full || !std::strcmp(argv[2], "fast"));
-        gpu(x, result, full);
+        CHECK(full || capture || !std::strcmp(argv[2], "fast"));
+        gpu(x, result, full, save);
+        if (save)
+            CHECK(std::fclose(save) == 0);
 #else
         CHECK(false);
 #endif

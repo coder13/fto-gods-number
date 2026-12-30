@@ -292,6 +292,12 @@ of 30-word intersections. The full Lean build passed 4,681 jobs. All
 the two CPU methods and CUDA. The [first block](upper/results/block0.log)
 has 30,229 passes and 2,539 open slots under the database assumptions.
 
+[Refinement.refined32](lean/Fto/Refinement.lean) permits an independent
+route for each remaining lift. The full Lean build passed 4,683 jobs.
+The [first two blocks](upper/results/refine01.log) give 65,150 of 65,536
+slots with empty residuals using the external tables. The transfer files
+are checked against the plans and the GPU counts.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
