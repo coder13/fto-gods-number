@@ -281,11 +281,7 @@ pub fn export(top: usize) {
     }
 }
 
-/// Factor the longer jumps by the 81 cyclic renamings of A edge pieces.
-/// Store one destination for each word and check all 81 lifted destinations
-/// against the exact 37,260-state pattern table before writing the file.
-pub fn factor(top: usize) {
-    assert!(matches!(top, 7 | 8));
+fn lifts() -> (Vec<u32>, Vec<usize>, Vec<[u32; 81]>) {
     use omelettehedron::coord::triple_pieces;
     let s = space();
     let states: Vec<_> = s.pat.cfg.iter().map(|&id| s.cfgs[id as usize]).collect();
@@ -317,6 +313,19 @@ pub fn factor(top: usize) {
         }
     }
     assert_eq!(bases.len(), 460);
+    (info, bases, apply)
+}
+
+#[path = "quotient.rs"]
+mod quotient;
+pub use quotient::export as orbit_jumps;
+
+/// Factor the longer jumps by the 81 cyclic renamings of A edge pieces.
+/// Store one destination for each word and check all 81 lifted destinations
+/// against the exact 37,260-state pattern table before writing the file.
+pub fn factor(top: usize) {
+    assert!(matches!(top, 7 | 8));
+    let (info, bases, apply) = lifts();
     let mut jumps = vec![vec![]; 460];
     let mut checked = 0usize;
     enumerate(top, |q, n, dst, word, _| {

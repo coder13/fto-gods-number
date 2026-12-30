@@ -829,7 +829,7 @@ Run the GPU on the same machine as the jump tables, then put the counts
 in data/upper for the native comparisons. Use the native binary built above.
 
 ```sh
-for d in 12 13 14; do
+for d in 12 13 14 15; do
     ./eight-open "$d" >"eight-$d.log"
     python3 "$u/families.py" "open-eight-repeat-away-counts$d-96.bin" >"eight-$d-families.log"
 done
@@ -863,3 +863,35 @@ python3 upper/nine_routes.py
 The representative rows are sorted by the two twelve-bit tail indices.
 The kernel checks their membership, ordering, multiplicities and all
 corner transports. The root module prints the axioms of NineRoutes.checked.
+
+
+### Compressed returns through nine turns
+
+Rebuild the Rust anchors binary. Run from data/upper using the same
+files as the eight-turn experiment. Include the old long-jumps.bin for
+the host-side comparison. On the GPU host use the two new jump tables
+alongside the short jump and anchor data.
+
+```sh
+for n in 7 9; do
+    "$bin/anchors" --orbit-jumps "$n" >"orbit-jumps$n.log"
+    c++ -std=c++17 -O3 -DORBIT_LEN="$n" "$u/orbit_compare.cpp" -o "orbit_compare$n"
+    "./orbit_compare$n"
+done
+shasum -a 256 -c "$u/results/orbit-jumps.sha256"
+for n in 7 9; do
+    nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DORBIT_LEN="$n" -DOPEN_JUMP -DKEEP_PARTIAL "$u/long.cu" -o "orbit$n"
+done
+./orbit7 13 >orbit7-13.log
+cmp open-13.log orbit7-13.log
+cmp open-seven-repeat-away-counts13-96.bin open-orbit7-repeat-away-counts13-96.bin
+for d in 12 13 14; do
+    ./orbit9 "$d" >"orbit9-$d.log"
+    python3 "$u/families.py" "open-orbit9-repeat-away-counts$d-96.bin" >"orbit9-$d-families.log"
+done
+python3 "$u/check_census.py"
+```
+
+The optional KEEP_PARTIAL flag writes a second file ending in .partial,
+containing sorted subgroup indices and solution lengths for incomplete
+keys with at least one witness. It has no effect on the coverage counts.

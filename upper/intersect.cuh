@@ -160,6 +160,40 @@ void audit(const std::vector<U> &host, const Relative &rel, const U *r, U i, uin
         }
     OK(got.x == missed && got.y == sel && got.z == ext);
 }
+#ifdef KEEP_PARTIAL
+// Retain the actual subgroup indices for pointwise tests on incomplete
+// keys. The count file distinguishes absent keys from completely covered
+// ones. No word is claimed here: replay still requires a prefix recovery.
+void savePartial(const std::string &name, const U *r, const std::vector<uint4> &vals) {
+    FILE *file = fopen((name + ".partial").c_str(), "wb");
+    constexpr U batch = 32768;
+    std::vector<U> scores(batch * MULTI);
+    U h[] = {0x31545250, N, MULTI};
+    OK(file && fwrite(h, 4, 3, file) == 3);
+    W saved = 0, keys = 0;
+    for (U k = 0; k < N; k += batch) {
+        U n = std::min(batch, N - k);
+        GPU(cudaMemcpy(scores.data(), r + k * MULTI, 4 * n * MULTI, cudaMemcpyDeviceToHost));
+        for (U i = 0; i < n; ++i) {
+            uint4 v = vals[k + i];
+            if (!v.x || v.x == H)
+                continue;
+            U *row = scores.data() + i * MULTI;
+            std::sort(row, row + MULTI);
+            U len = std::lower_bound(row, row + MULTI, EMPTY) - row;
+            OK(len && (row[0] >> 20) == v.w);
+            U head[] = {k + i, len};
+            OK(fwrite(head, 4, 2, file) == 2 && fwrite(row, 4, len, file) == len);
+            saved += len;
+            keys++;
+        }
+    }
+    OK(fclose(file) == 0);
+    fprintf(stderr, "partial keys %llu witnesses %llu\n", (unsigned long long)keys,
+            (unsigned long long)saved);
+}
+#endif
+
 void combine(const std::vector<U> &host, const Relative &rel, const U *t, const U *r,
              const std::vector<U> &shorts, int top) {
     std::vector<uint4> labels(54);
@@ -289,7 +323,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     name = "beam" + std::to_string(FRONT) + "-p" + std::to_string(PRIME) + "-j" +
            std::to_string(EXTRA) + "-" + name;
 #endif
-#ifdef EIGHT
+#ifdef ORBIT_LEN
+    name = "orbit" + std::to_string(ORBIT_LEN) + "-" + name;
+#elif defined(EIGHT)
     name = "eight-" + name;
 #elif defined(SEVEN)
     name = "seven-" + name;
@@ -299,4 +335,7 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
 #endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);
+#ifdef KEEP_PARTIAL
+    savePartial(name, r, vals);
+#endif
 }

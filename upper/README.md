@@ -1017,6 +1017,7 @@ checks 2,646,166 words for this last group. It covers all shifts on
 | [12](results/eight-12.log) | 99,985,353,929,810 | [41,033,671,062,784](results/eight-12-families.log) | 1,398,159 |
 | [13](results/eight-13.log) | 53,594,337,130,066 | [18,185,391,874,360](results/eight-13-families.log) | 2,390,320 |
 | [14](results/eight-14.log) | 18,530,677,454,189 | [4,382,625,815,168](results/eight-14-families.log) | 3,100,744 |
+| [15](results/eight-15.log) | 5,810,114,796,358 | [973,573,390,624](results/eight-15-families.log) | 3,499,151 |
 
 As a separate check, the [seven-turn depth-14 replay](results/ret7-audit14.log)
 on the existing 453,289 twelve-turn primaries tests 1,164,154 additional
@@ -1032,3 +1033,27 @@ The 11,520 corner transports account for every ordered pair of the
 2,489 exceptional shifts. This proves the lookup is sufficient to
 check any number of additional thirteen-turn solutions. Actual words
 for each covered key are separate inputs.
+
+
+### First returns through nine turns
+
+[Quotienting the 460 source rows](quotient.rs) by the 24 symmetries of
+solved leaves 27 representatives. A lookup renames the moves, conjugates
+the destination and then applies one of 81 cyclic edge relabellings.
+The [nine-turn enumeration](results/orbit-jumps9.log) has 77,131,176
+return paths of length nine, stored in 4,306,705 entries. The complete
+table for lengths six through nine occupies 56,515,516 bytes.
+
+[Host decoding](results/orbit-compare.log) checked every original word
+and all 1,129,899,456 lifted destinations through length eight. A separate
+depth-13 comparison with seven-turn jumps produced [identical count
+files](results/orbit7-check.log) with and without compression. Both runs
+use the adjacent-turn boundary convention. The longer tables supply
+additional candidates, with no exhaustiveness assumption about the
+resulting physical solutions.
+
+| Prefix limit | Unresolved positions across all labels | Unresolved positions on eleven labels | Complete keys on eleven labels |
+| ---: | ---: | ---: | ---: |
+| [12](results/orbit9-12.log) | 98,463,562,865,534 | [40,242,800,951,760](results/orbit9-12-families.log) | 1,437,148 |
+| [13](results/orbit9-13.log) | 51,325,733,987,296 | [17,163,273,688,336](results/orbit9-13-families.log) | 2,459,998 |
+| [14](results/orbit9-14.log) | 16,762,162,302,516 | [3,778,612,369,184](results/orbit9-14-families.log) | 3,175,828 |

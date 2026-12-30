@@ -2,9 +2,9 @@
 // anchor per normalized orbit, with smallest edge offset as a tie breaker.
 // With -DMULTI=96 also intersect up to 96 distinct witnesses per orbit.
 // The CPU prefix scan stops at depth 8 or 9, so every orbit it hits is covered.
-#ifdef EIGHT
-// Extend the same lifted table through length eight. Cost eight
-// exhausts a late GPU suffix, so only midPass needs a continuation.
+#if defined(EIGHT) || defined(ORBIT_LEN)
+// Extend the lifted table. A late GPU suffix has at most eight turns,
+// so only earlier starts can cross a jump longer than eight.
 #define SEVEN
 #endif
 #include <algorithm>
@@ -98,14 +98,19 @@ HD void record(const U *t, U *out, Pos x, U depth) {
 #if !defined(REPEAT) || RETURNS != 2
 #error "SEVEN requires repeated short returns"
 #endif
-#include "long_returns.cuh"
 // Separately schedule long excursions crossing the depth-eight split.
 // Materializing their endpoints on the host would require tens of GiB.
 std::array<std::vector<Pos>, CUT> middle;
+#ifdef ORBIT_LEN
+#include "orbit_returns.cuh"
+#else
+#include "long_returns.cuh"
+HD U longRow(U code) { return code >> 8; }
 HD Jump liftedJump(const U *t, U code, U i) {
     U h = t[JUMPS + 2 * i];
     return {h >> 16, t[LIFT + 81 * (h & 65535) + (code & 255)], t[JUMPS + 2 * i + 1]};
 }
+#endif
 #endif
 void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, bool used = false) {
 #ifdef RETURNS
@@ -135,7 +140,7 @@ void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, boo
     if (d >= 4)
         middle[d].push_back(x);
     else {
-        U code = t[CODE + x.q], row = code >> 8;
+        U code = t[CODE + x.q], row = longRow(code);
         for (U i = t[OFF + row]; i < t[OFF + row + 1]; ++i) {
             auto j = liftedJump(t, code, i);
             if (canStart(t, x, j.word & 15))

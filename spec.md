@@ -206,6 +206,12 @@ their expansion to 6,195,121 ordered pairs across 11,520 corners. The
 full build passed 2,731 jobs. The completeness theorem uses only propext,
 Classical.choice and Quot.sound.
 
+[Source compression](upper/results/orbit-compare.log) preserves every
+lifted destination through eight moves and the complete seven-turn
+depth-13 GPU output. The [nine-turn pass](upper/results/orbit9-14-families.log)
+leaves 3,778,612,369,184 short positions at prefix depth fourteen. The
+eight-turn depth-fifteen run leaves 973,573,390,624.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

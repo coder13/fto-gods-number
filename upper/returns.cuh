@@ -8,7 +8,12 @@ static_assert(CUT == 8, "use the depth-eight prefix split for excursions");
 static_assert(RETURNS == 1 || RETURNS == 2);
 constexpr U INDEX = END + 24 * C, WORDS = INDEX + Q + 1;
 struct Jump {
-    U cost, q, word;
+    U cost, q;
+#if defined(ORBIT_LEN) && ORBIT_LEN == 9
+    W word;
+#else
+    U word;
+#endif
 };
 HD Jump jump(const U *t, U i) {
     U h = t[WORDS + 2 * i];

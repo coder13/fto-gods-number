@@ -1088,6 +1088,9 @@ fn main() {
         Some("--finish-requests") => return recover::prepare(true),
         Some("--long-jumps") => return excursions::factor(7),
         Some("--eight-jumps") => return excursions::factor(8),
+        Some("--orbit-jumps") => {
+            return excursions::orbit_jumps(std::env::args().nth(2).unwrap().parse().unwrap())
+        }
         Some("--recover") => return recover::replay(),
         _ => {}
     }

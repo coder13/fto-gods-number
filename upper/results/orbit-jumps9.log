@@ -1,0 +1,8 @@
+source representatives 27 multiplicities [1, 8, 24, 24, 24, 24, 24, 24, 24, 24, 24, 8, 24, 12, 12, 24, 12, 8, 24, 24, 6, 24, 24, 12, 12, 6, 3]
+layer 0 states 460 outside_radius_one 0
+layer 1 states 3440 outside_radius_one 0
+layer 2 states 40464 outside_radius_one 40464
+layer 3 states 434880 outside_radius_one 434880
+layer 4 states 4754934 outside_radius_one 4754934
+compressed [0, 0, 0, 20, 82, 3142, 15180, 95819, 668868, 4306705] expanded [0, 0, 0, 384, 1632, 56112, 270936, 1714656, 11963784, 77131176]
+stored 5086572 conjugates checked 122077728

@@ -156,7 +156,11 @@ def check_lifted(prefix, baseline, totals12=None):
         if not (directory/name).is_file():
             break
         hist,left=read_gpu(name,d,True,True)
-        base,_=read_gpu(f'{baseline}-{d}.log',d,True,True)
+        ref=f'{baseline}-{d}.log'
+        if not (directory/ref).is_file():
+            assert prefix == 'orbit9' and d == 16
+            ref='seven-16.log'
+        base,_=read_gpu(ref,d,True,True)
         for n in range(d+1):
             assert sum(hist[k] for k in range(n+1))>=sum(base[k] for k in range(n+1))
         if previous:
@@ -194,3 +198,9 @@ if __name__=='__main__':
         check_lifted('eight','seven',(874802,1829963))
         assert rows('eight-open-translate.log')[-1] == 'native new 1234702 native only 0 GPU only 0'.split()
         assert rows('eight-audit-new13.log')[0][:4] == 'new 1234702 replayed 2646166'.split()
+
+    if (directory/'orbit9-12.log').exists():
+        assert rows('open-13.log') == rows('orbit7-13.log')
+        orig, compact = rows('orbit7-check.log')
+        assert orig[0] == compact[0] and orig[1] != compact[1]
+        check_lifted('orbit9','eight')
