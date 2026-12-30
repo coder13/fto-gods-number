@@ -251,7 +251,13 @@ assumptions. One retained miss maps to a checked 32-turn solution.
 comparison, verified transfers, the 23-turn finish and the (10,10) case.
 The full build passed 3,587 jobs.
 
-**In progress.** Extend the native 13-turn census, certify the long-family
+The [overlap audit](upper/results/layers.log) gives 379,425,600,000
+distinct fixed-corner starts across the mixed, sum-48 and minimum-through-11
+searches including the direct controls. Every minimum layer had empty
+residuals. The union check replays the twelve earlier 32-turn solutions.
+The marginal counts and transfer results remain external.
+
+**In progress.** Share entrance searches across orientations, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a

@@ -1,0 +1,8 @@
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+open-orbit9-repeat-away-counts15-96.bin T residual 4895175572063
+open-orbit9-repeat-away-counts15-96.bin.partial partial keys 1971675 witnesses 24705486
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+bases 663108 prior 138240 eligible 636445440 visited_side_endpoints 3050784
+open-orbit9-repeat-away-counts15-96.bin covered 636445439 whole_bases 662963 left 1
+partial candidates 460 additional covered 459
+union left 1

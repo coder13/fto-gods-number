@@ -1,0 +1,23 @@
+shared by mixed+fold48 1193909760
+shared by fold48+min4 398960640
+shared by fold48+min6 81285120
+shared by fold48+min8 1013575680
+shared by fold48+min9 242196480
+shared by fold48+min11 380436480
+direct controls 138240
+mixed marginal 41153495040 overlap with prior 0 added 41153495040 cumulative 41153633280
+fold48 marginal 30019852800 overlap with prior 1193909760 added 28825943040 cumulative 69979576320
+min4 marginal 32384240640 overlap with prior 398960640 added 31985280000 cumulative 101964856320
+min6 marginal 13274357760 overlap with prior 81285120 added 13193072640 cumulative 115157928960
+min8 marginal 121247884800 overlap with prior 1013575680 added 120234309120 cumulative 235392238080
+min9 marginal 38106685440 overlap with prior 242196480 added 37864488960 cumulative 273256727040
+min11 marginal 106549309440 overlap with prior 380436480 added 106168872960 cumulative 379425600000
+union 379425600000
+mixed retained 1 expanded 12 sha256 9a9ed82175be488350e41dd73cc4a30ad37ad635fa7aa8e0a3f5fedfaf421bda
+fold48 retained 1 expanded 12 sha256 9a9ed82175be488350e41dd73cc4a30ad37ad635fa7aa8e0a3f5fedfaf421bda
+min4 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+min6 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+min8 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+min9 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+min11 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+shared rows [4032, 4033, 4034, 4035, 4036, 4037, 4038, 4039, 4040, 4041, 4042, 4043] lengths [(32, 12)]

@@ -119,14 +119,17 @@ fn main() {
     };
     let n = read() as usize;
     assert_eq!(n, 10568);
+    let mut totals = Vec::new();
     let mut orbits: Vec<Orbit> = (0..n)
         .map(|_| {
             let size = read() as u64;
             let k = read();
+            let mut count = 0;
             for _ in 0..k {
                 read();
-                read();
+                count += read() as u64;
             }
+            totals.push(count);
             let links = std::array::from_fn(|_| read() as usize);
             Orbit {
                 size,
@@ -189,6 +192,70 @@ fn main() {
     let mut weight = vec![0u64; ix.cls.rep.len()];
     for &c in ix.cls.sym.iter() {
         weight[(c & 65535) as usize] += 1;
+    }
+    if args.iter().any(|x| x == "--minimum") {
+        // The joint file counts all centre choices per edge.  The complete
+        // short table splits off each exact signature count through 32.
+        // Bucket 33 includes every larger count.
+        let mut hist = vec![[0u64; DEEP + 2]; n];
+        let mut seen = HashSet::new();
+        for (id, cost) in ZERO.into_iter().map(|id| (id, 0)).chain(
+            fs::read_to_string("thin32.txt")
+                .unwrap()
+                .lines()
+                .map(|line| {
+                    let (i, w) = line.split_once(' ').unwrap();
+                    let cost: usize = w.parse().unwrap();
+                    assert!((1..=DEEP).contains(&cost));
+                    (i.parse::<usize>().unwrap(), cost)
+                }),
+        ) {
+            assert!(seen.insert(id));
+            hist[oid[id % N_ECOSET]][cost] += weight[id / N_ECOSET];
+        }
+        assert_eq!(seen.len(), 24626);
+        for (i, h) in hist.iter_mut().enumerate() {
+            for x in h.iter_mut() {
+                assert_eq!(*x % orbits[i].size, 0);
+                *x /= orbits[i].size;
+            }
+            let sum = h.iter().sum::<u64>();
+            assert!(sum <= totals[i]);
+            h[DEEP + 1] = totals[i] - sum;
+        }
+        let mut matrix = [[0u64; DEEP + 2]; DEEP + 2];
+        for (i, o) in orbits.iter().enumerate() {
+            let mut opposite = [0u64; DEEP + 2];
+            for &j in &o.links {
+                for (a, b) in opposite.iter_mut().zip(hist[j]) {
+                    *a += b;
+                }
+            }
+            for (u, &a) in hist[i].iter().enumerate() {
+                if a == 0 {
+                    continue;
+                }
+                for (v, &b) in opposite.iter().enumerate() {
+                    matrix[u][v] += 960 * o.size * a * b;
+                }
+            }
+        }
+        let mut sum = 0;
+        println!("minimum equal unequal cumulative");
+        for i in 0..=DEEP + 1 {
+            for j in 0..i {
+                assert_eq!(matrix[i][j], matrix[j][i]);
+            }
+            let equal = matrix[i][i];
+            let unequal = 2 * matrix[i][i + 1..].iter().sum::<u64>();
+            sum += equal + unequal;
+            println!("{i} {equal} {unequal} {sum}");
+            if i == 0 {
+                assert_eq!((equal, unequal), (138240, 41153495040));
+            }
+        }
+        assert_eq!(sum, 1155720372584474880);
+        return;
     }
     let data: Vec<_> = (0..4)
         .map(|j| fs::read(format!("mask{j}.bin")).unwrap())

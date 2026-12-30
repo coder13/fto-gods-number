@@ -1194,3 +1194,25 @@ key or a pointwise hit on a valid list of anchors. One comparison with
 the eleven side first suffices. The census inclusion, validation of the
 external transfers, the general 23-turn finish and the (10,10) branch
 are premises. The latter contains 1,155,720,331,430,841,600 starts.
+
+## Small signature counts on either side
+
+For a (10,10) start let the two counts be the numbers of different
+shortest-route signatures on its two sides. [The minimum census](results/minimum.log)
+groups by their minimum. Row 33 collects all minima strictly above 32.
+For each positive minimum through eleven, the join lifts only slots
+at that minimum. It excludes partner slots with a smaller count, then
+deduplicates equal minima by symmetry. The partner can have any larger
+count. All five nonempty layers passed the nine-turn depth-fifteen
+transfer with no residual starts.
+
+The separate [sum cutoff of 48](results/routes48.log) contains
+30,019,991,040 positions including the direct cases. Its one retained
+miss is the same as in the mixed comparison. [The union audit](check_layers.py)
+merges the sorted rows and computes the physical orbit sizes of shared
+rows independently. It uses census totals for the marginals and the
+transfer logs for completion. It checks the residual words on stickers.
+The [seven groups together](results/layers.log) account for
+379,425,600,000 starts including direct controls, after removing overlaps.
+These are external checks on about 0.000033% of the depth-at-least-ten
+intersection. The large minimum layers still require another argument.

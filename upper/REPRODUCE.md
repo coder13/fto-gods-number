@@ -1052,3 +1052,27 @@ cmp mixed-expanded.txt fold32-lazy-expanded.txt
 python3 "$u/check_mixed.py" | diff - "$u/results/mixed-check.log"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Mixed Fto)
 ```
+
+### Minimum layers through eleven and combined cutoff 48
+
+Use the mixed setup above, plus joint.bin and the depth-32 thin list.
+Rebuild routes, fold and anchors. Run from data/upper.
+
+```sh
+"$bin/routes" --minimum >minimum.log
+cmp minimum.log "$u/results/minimum.log"
+RAYON_NUM_THREADS=2 "$bin/routes" --extended 48 >routes48.log
+awk '$2<=32' thin48.txt | cmp - thin32.txt
+"$bin/fold" join 48 deep0-bases.txt >fold48.txt 2>fold48.log
+shasum -a 256 -c "$u/results/routes48.sha256"
+for n in 4 6 8 9 11; do
+    "$bin/fold" join "min$n" deep0-bases.txt >"min$n.txt" 2>"min$n.log"
+    shasum -a 256 -c "$u/results/min$n.sha256"
+done
+for name in fold48 min4 min6 min8 min9 min11; do
+    "$bin/anchors" --lazy --left "$name-left.txt" "$name.txt" "$db" >"$name-transfer.log"
+    "$bin/fold" expand "$name-left.txt" >"$name-expanded.txt" 2>"$name-expand.log"
+    cmp "$name-transfer.log" "$u/results/$name-transfer.log"
+done
+python3 -B "$u/check_layers.py" | diff - "$u/results/layers.log"
+```

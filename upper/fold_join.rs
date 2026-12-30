@@ -1,5 +1,6 @@
 // fold join K DIRECT [TABLE_LIMIT] > folded.txt
 // fold join eleven DIRECT > folded.txt uses all 25,085,166 depth-ten slots.
+// fold join minK DIRECT > folded.txt selects exact minimum K at (10,10).
 // Input: thin{TABLE_LIMIT}.txt and routes{TABLE_LIMIT}.log, default TABLE_LIMIT=K.
 // Like exceptions --through K --bases followed by fold bases, without
 // materializing all physical bases or all transformed AE projections.
@@ -19,9 +20,20 @@ use std::{
 pub(super) fn run(args: &[String], ops: &[Motion]) {
     assert!((4..=5).contains(&args.len()));
     let mixed = args[2] == "eleven";
-    let k: usize = if mixed { 1 } else { args[2].parse().unwrap() };
-    let table = args.get(4).map_or(k, |s| s.parse().unwrap());
-    assert!(if mixed {
+    let minimum = args[2].starts_with("min");
+    let k: usize = if mixed {
+        1
+    } else {
+        args[2].trim_start_matches("min").parse().unwrap()
+    };
+    let table = if minimum {
+        32
+    } else {
+        args.get(4).map_or(k, |s| s.parse().unwrap())
+    };
+    assert!(if minimum {
+        args.len() == 4 && (1..=32).contains(&k)
+    } else if mixed {
         args.len() == 4
     } else {
         k <= table && (32..=64).contains(&table)
@@ -32,7 +44,21 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
         .map(parse)
         .collect();
     assert_eq!(direct.len(), 144);
-    let expected = if mixed {
+    let expected = if minimum {
+        let report = fs::read_to_string("minimum.log").unwrap();
+        let row: Vec<usize> = report
+            .lines()
+            .nth(k + 1)
+            .unwrap()
+            .split_whitespace()
+            .map(|x| x.parse().unwrap())
+            .collect();
+        assert_eq!((row.len(), row[0]), (4, k));
+        let mut bins = vec![0; k + 1];
+        bins[0] = 138240;
+        bins[k] = row[1] + row[2];
+        bins
+    } else if mixed {
         // The independent joint census counts each order separately.
         vec![138240, 2 * 20576747520]
     } else {
@@ -59,6 +85,10 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let ix = AeSym::new(true);
     let mut slots = vec![(4121835715, 0), (4124943795, 0), (4127405819, 0)];
     let mut ids: HashSet<_> = slots.iter().map(|p| p.0).collect();
+    let mut lower = HashSet::new();
+    if minimum {
+        slots.clear();
+    }
     if !mixed {
         for line in fs::read_to_string(format!("thin{table}.txt"))
             .unwrap()
@@ -68,7 +98,10 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
             let id: usize = id.parse().unwrap();
             let w: usize = w.parse().unwrap();
             assert!(ids.insert(id) && (1..=table).contains(&w));
-            if w <= k {
+            if minimum && w < k {
+                lower.insert(id);
+            }
+            if w == k || (!minimum && w < k) {
                 slots.push((id, w));
             }
         }
@@ -80,7 +113,7 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let mut partners = HashMap::new();
     let tp = triple_pieces();
     for &(slot, w) in &slots {
-        if 2 * w > k {
+        if !minimum && 2 * w > k {
             continue;
         }
         let (a, e, b) = ix.decode(slot);
@@ -115,10 +148,15 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let s = syms();
     let es = edge_syms();
     assert_eq!(s.pairs.len(), 288);
-    if mixed {
-        // Only the three depth-eleven slots are possible first sides.
-        // Mark whole compatible edge orbits before scanning the slot file.
-        assert_eq!(low.len(), 3 * 81);
+    if mixed || minimum {
+        // With a fixed minimum only the slots at that minimum need lifting.
+        // The opposite projection may have arbitrarily many signatures.
+        assert_eq!(low.len(), slots.len() * 81);
+        let seeds = slots.len();
+        if minimum {
+            slots.clear();
+            ids.clear();
+        }
         let mut wanted = vec![false; N_ECOSET];
         for &(e, b) in partners.keys() {
             for &(g, t) in &s.pairs {
@@ -130,12 +168,16 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
         assert_eq!(mask.len(), 25085166 * 5);
         for row in mask.chunks_exact(5) {
             let slot = u32::from_le_bytes(row[..4].try_into().unwrap()) as usize;
-            if wanted[slot % N_ECOSET] {
+            if wanted[slot % N_ECOSET] && !lower.contains(&slot) {
                 assert!(ids.insert(slot));
-                slots.push((slot, 1));
+                slots.push((slot, usize::from(!minimum)));
             }
         }
-        eprintln!("matched depth-ten slots {}", slots.len() - 3);
+        if minimum {
+            eprintln!("minimum {k} seeds {seeds} matched partners {}", slots.len());
+        } else {
+            eprintln!("matched depth-ten slots {}", slots.len() - 3);
+        }
     }
     for &(slot, w) in &slots {
         let (a, e, b) = ix.decode(slot);
@@ -154,6 +196,12 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let mut seen = HashMap::new();
     let mut out = BTreeSet::new();
     let mut counts = vec![0usize; k + 1];
+    if minimum {
+        // Transfer always expects the direct controls. They contribute
+        // to bin zero only and are excluded from the reported layer.
+        out.extend(direct.iter().copied());
+        counts[0] = 960 * direct.len();
+    }
     let mut reps = 0;
     for (key, y, w) in low {
         if !partners[&key].iter().any(|&(_, v)| w + v <= k) {
