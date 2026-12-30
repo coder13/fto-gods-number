@@ -1,0 +1,23 @@
+ring 1 slot/symmetry [(1, 0), (1, 6), (1, 9)]
+ring 2 slot/symmetry [(3, 17)]
+ring 3 slot/symmetry [(2, 0)]
+ring 4 slot/symmetry [(5, 17)]
+ring 5 slot/symmetry [(7, 5)]
+ring 6 slot/symmetry [(6, 6)]
+ring 7 slot/symmetry [(4, 6)]
+ring 8 slot/symmetry [(10, 14), (10, 19), (10, 20)]
+ring 9 slot/symmetry [(11, 19)]
+ring 10 slot/symmetry [(8, 14)]
+ring 11 slot/symmetry [(19, 2), (19, 4), (19, 11)]
+prior 1716798
+ring colours slot rank shift solution frame remaining GPU_depth
+11 282a272b2a2a2b2827282b27 19 198760 010d0002010502 0e0801020c010f02050001080f 0 2489 17
+11 28282b272a2b282a272b2a27 19 124806 0105080a01020108 0c0805010b050f01020005080f 0 2489 17
+11 282b2a282a27272b27282a2b 19 110788 050100010a090a05 0b0802050e020f05010002080f 0 2489 17
+native new 1176863 native only 3 GPU only 6
+GPU-only key 2 344354
+GPU-only key 3 295919
+GPU-only key 6 299786
+GPU-only key 10 195229
+GPU-only key 10 226354
+GPU-only key 10 363041

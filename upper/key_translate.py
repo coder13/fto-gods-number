@@ -28,7 +28,7 @@ def mapped(path):
         return memoryview(mmap(f.fileno(), 0, access=ACCESS_READ)).cast('I')
 
 
-def main(path):
+def main(path, folder, compare):
     anchor = mapped(Path('anchors.bin'))
     ranks = anchor[RANK_OFFSET:SYM_OFFSET]
     sym = anchor[SYM_OFFSET:]
@@ -46,7 +46,7 @@ def main(path):
     # Infer the slot and conjugation from a sample, then verify the entire
     # bijection and every shortest depth through 12 in both directions.
     for k in range(1, 12):
-        keys = Path(f'seven/key{k}-12.bin').read_bytes()
+        keys = (folder / f'key{k}-12.bin').read_bytes()
         ways = [(i, j) for i in slots for j in range(24)]
         for b, _, w, _ in PRIOR.iter_unpack(keys[:PRIOR.size*500]):
             r = rank(b)
@@ -66,7 +66,7 @@ def main(path):
     print('prior', sum(seen))
     print('ring colours slot rank shift solution frame remaining GPU_depth')
     missing = {}
-    raw = Path('seven/new13-1-11.bin').read_bytes()
+    raw = (folder / 'new13-1-11.bin').read_bytes()
     for k, b, shift, w, f, m in NEW.iter_unpack(raw):
         i, table = tables[k]
         r = table[rank(b)]
@@ -78,13 +78,20 @@ def main(path):
             assert depth == 17 and p not in missing and f == 0 and m == 2489
             missing[p] = bytes(move ^ 8 for move in unpack(w)[::-1])
             print(k, b.hex(), i, r, unpack(shift).hex(), unpack(w).hex(), f, m, depth)
+    extra = []
     for i in slots:
         for p in range(i*N_KEYS, (i+1)*N_KEYS):
             depth = counts[4*p+3]
             assert (depth <= 12) == (seen[p] == 1)
             if depth == 13:
-                assert seen[p] == 2, ('GPU-only key', i, p % N_KEYS)
-    print('native new', seen.count(2), 'native only', len(missing), 'GPU only', 0)
+                if seen[p] != 2:
+                    extra.append((i, p % N_KEYS))
+    print('native new', seen.count(2), 'native only', len(missing), 'GPU only', len(extra))
+    if compare:
+        for i, rank in extra:
+            print('GPU-only key', i, rank)
+        return
+    assert not extra, extra[:10]
     if missing:
         check(missing.values())
 
@@ -93,4 +100,8 @@ if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('counts', type=Path, nargs='?',
                         default=Path('seven-repeat-away-counts13-96.bin'))
-    main(parser.parse_args().counts)
+    parser.add_argument('--folder', type=Path, default=Path('seven'))
+    parser.add_argument('--compare', action='store_true',
+                        help='list both differences instead of testing the original seven-turn rule')
+    args = parser.parse_args()
+    main(args.counts, args.folder, args.compare)

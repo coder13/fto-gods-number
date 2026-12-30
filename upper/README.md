@@ -860,10 +860,11 @@ The 96 slots per key can still drop useful solutions.
 | [13](results/seven-13.log) | 58,745,023,839,816 | [21,501,850,865,856](results/seven-13-families.log) | 2,230,464 |
 | [14](results/seven-14.log) | 22,979,178,414,661 | [6,832,844,962,656](results/seven-14-families.log) | 2,906,516 |
 | [15](results/seven-15.log) | 8,178,371,594,158 | [1,945,298,499,144](results/seven-15-families.log) | 3,318,746 |
+| [16](results/seven-16.log) | 3,062,371,848,293 | [624,947,887,208](results/seven-16-families.log) | 3,462,514 |
 
-The depth-15 run covers 97.39% of the 74,494,328,832,000 short target
-positions. This improves the previous depth-16 result for that family
-by 164,556,468,328 positions. The result across all labels is weaker.
+The depth-16 run covers 99.16% of the 74,494,328,832,000 short target
+positions. It leaves 1,320,350,611,936 fewer positions unresolved than
+depth 15. A partially covered key can account for many solved positions.
 [Independent counting](results/seven-compare.log) in the native solver
 agrees on each shortest observed depth through 12 on the eleven labels.
 For this comparison each key uses its shortest available solution.
@@ -991,3 +992,33 @@ including 65,799 with empty intersections. This gives 18,599 new keys
 outside **both** prior lists. The new [primary list](results/eight-prepare.log)
 has 1,829,963 entries. These are external counts. A single solution of
 length twelve still leaves up to 32 exceptional shifts.
+
+
+### Comparing the two search orders
+
+With seven-turn returns, the [adjacent-turn jump rule](results/seven-open-translate.log)
+leaves three keys seen only by the native traversal and six seen only by
+CUDA through depth 13. Both implementations retain one shortest spelling
+for each A block. Changing the move order can change its last move, which
+matters at the jump boundary. The boundary test therefore remains a
+search heuristic. Both sets of witnesses can be used after replay.
+
+With eight-turn returns, [the comparison](results/eight-open-translate.log)
+finds identical shortest depths for all 4,065,600 keys through depth 13,
+including unreached keys. The [primary list](results/eight-compare.log)
+has 874,802 keys through eleven and 955,161 more at twelve. The
+[native search](results/eight-new13.log) adds another 1,234,702 at
+thirteen, giving **3,064,665** distinct keys. The [replay](results/eight-audit-new13.log)
+checks 2,646,166 words for this last group. It covers all shifts on
+601,025 keys and leaves 1,022,031,015 shifts on the others.
+
+| Prefix limit | Unresolved positions across all labels | Unresolved positions on eleven labels | Complete keys on eleven labels |
+| ---: | ---: | ---: | ---: |
+| [12](results/eight-12.log) | 99,985,353,929,810 | [41,033,671,062,784](results/eight-12-families.log) | 1,398,159 |
+| [13](results/eight-13.log) | 53,594,337,130,066 | [18,185,391,874,360](results/eight-13-families.log) | 2,390,320 |
+| [14](results/eight-14.log) | 18,530,677,454,189 | [4,382,625,815,168](results/eight-14-families.log) | 3,100,744 |
+
+As a separate check, the [seven-turn depth-14 replay](results/ret7-audit14.log)
+on the existing 453,289 twelve-turn primaries tests 1,164,154 additional
+solutions. This leaves 44,675 of their 14,505,248 shift tests unresolved.
+The reverse search uses different solutions for those same keys.

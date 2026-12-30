@@ -1,0 +1,14 @@
+ring 1 slot/symmetry [(1, 0), (1, 6), (1, 9)]
+ring 2 slot/symmetry [(3, 17)]
+ring 3 slot/symmetry [(2, 0)]
+ring 4 slot/symmetry [(5, 17)]
+ring 5 slot/symmetry [(7, 5)]
+ring 6 slot/symmetry [(6, 6)]
+ring 7 slot/symmetry [(4, 6)]
+ring 8 slot/symmetry [(10, 14), (10, 19), (10, 20)]
+ring 9 slot/symmetry [(11, 19)]
+ring 10 slot/symmetry [(8, 14)]
+ring 11 slot/symmetry [(19, 2), (19, 4), (19, 11)]
+prior 1829963
+ring colours slot rank shift solution frame remaining GPU_depth
+native new 1234702 native only 0 GPU only 0

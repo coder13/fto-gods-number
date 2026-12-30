@@ -700,7 +700,7 @@ for the family and native checks.
 
 ```sh
 nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DSEVEN "$u/long.cu" -o seven-gpu
-for d in 12 13 14 15; do
+for d in 12 13 14 15 16; do
     ./seven-gpu "$d" >"seven-$d.log"
     python3 "$u/families.py" "seven-repeat-away-counts$d-96.bin" >"seven-$d-families.log"
 done
@@ -786,7 +786,8 @@ seven-turn experiment. Copy the counts file back before comparing.
 ```sh
 nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DSEVEN -DOPEN_JUMP "$u/long.cu" -o seven-open
 ./seven-open 13 >open-13.log
-python3 "$u/key_translate.py" open-seven-repeat-away-counts13-96.bin >open-translate.log
+python3 "$u/key_translate.py" --compare open-seven-repeat-away-counts13-96.bin >seven-open-translate.log
+cmp seven-open-translate.log "$u/results/seven-open-translate.log"
 ```
 
 ### Nine-turn index and symmetry generators
@@ -822,4 +823,29 @@ other inputs used for seven-move jumps.
 
 ```sh
 nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DEIGHT -DOPEN_JUMP "$u/long.cu" -o eight-open
+```
+
+Run the GPU on the same machine as the jump tables, then put the counts
+in data/upper for the native comparisons. Use the native binary built above.
+
+```sh
+for d in 12 13 14; do
+    ./eight-open "$d" >"eight-$d.log"
+    python3 "$u/families.py" "open-eight-repeat-away-counts$d-96.bin" >"eight-$d-families.log"
+done
+python3 "$u/check_seven.py" --limit 8 >eight-compare.log
+(
+    cd eight
+    ../key_search 13 1 11 --new13 8 >new13.log
+    python3 "$u/audit_new13.py" --prior 1829963 >audit-new13.log
+)
+python3 "$u/key_translate.py" --folder eight --compare open-eight-repeat-away-counts13-96.bin >eight-open-translate.log
+cmp eight-open-translate.log "$u/results/eight-open-translate.log"
+cmp eight/audit-new13.log "$u/results/eight-audit-new13.log"
+(
+    cd returns7
+    ../key_search 14 1 11 --tails 7 >tails14.log
+    python3 "$u/audit_tails.py" --expected 453289 14 >audit14.log
+)
+python3 "$u/check_census.py"
 ```

@@ -192,6 +192,14 @@ excursions of length eight. The two implementations agree. Native
 keys through twelve, including 18,599 outside the prior thirteen-turn
 list. The full external primary count is now 1,829,963.
 
+The [seven-turn depth-16 search](upper/results/seven-16-families.log)
+leaves 624,947,887,208 positions unchecked on the eleven labels. The
+[eight-turn comparison](upper/results/eight-open-translate.log) agrees
+on every short key through depth thirteen. Independent replay covers
+all shifts on 601,025 of the 1,234,702 new keys at thirteen. The second
+seven-turn comparison retains three native-only and six GPU-only keys.
+All recorded GPU histograms pass the census checks.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
