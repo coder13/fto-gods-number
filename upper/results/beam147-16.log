@@ -1,0 +1,24 @@
+decoded 2187 patterns 369600 colours 11520 corners identity 0
+slots 96 audited 30
+depth 0 orbits 1 full 1 missed 0
+depth 1 orbits 8 full 8 missed 0
+depth 2 orbits 48 full 48 missed 0
+depth 3 orbits 288 full 288 missed 0
+depth 4 orbits 1704 full 1704 missed 0
+depth 5 orbits 8928 full 8928 missed 0
+depth 6 orbits 33976 full 33976 missed 0
+depth 7 orbits 119997 full 119997 missed 0
+depth 8 orbits 523812 full 523812 missed 0
+depth 9 orbits 1959758 full 1959758 missed 0
+depth 10 orbits 5926490 full 5926490 missed 0
+depth 11 orbits 15298389 full 15298389 missed 0
+depth 12 orbits 28287739 full 28249840 missed 139067
+depth 13 orbits 42449398 full 40394111 missed 193747868
+depth 14 orbits 42917275 full 16315358 missed 206210556176
+depth 15 orbits 22331057 full 4635 missed 3598543632720
+depth 16 orbits 9485136 full 0 missed 5720236686296
+depth 17 orbits 671996 full 0 missed 627052907520
+complete 108837343 partial 60506661 absent 671996
+mask 134217727 total 158645329920000 covered 148493092250353 left 10152237669647
+mask 26138916 total 70355755008000 covered 65121382324887 left 5234372683113
+mask 76929280 total 51387291648000 covered 47162132957670 left 4225158690330

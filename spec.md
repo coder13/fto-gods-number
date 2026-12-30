@@ -109,6 +109,12 @@ individually verified variants. Lean proves all shifts on 509,821
 of 576,206 keys, leaving at most 2,124,320 shift tests for that list.
 The full build passed 1,089 jobs.
 
+The [bounded breadth run](upper/results/beam147-families.log) found
+fewer complete keys overall. Combining its witnesses with earlier sets
+reduced the [external transfer remainder](upper/results/merged-transfer.log)
+from 11,070 to 10,998 starts, all in the known direct set. Census checks
+and strict inclusion of the two residual lists passed.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

@@ -545,3 +545,21 @@ python3 "$u/orbit13.py"
 python3 "$u/triple_keys.py" >triples.log
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.TripleFinishes)
 ```
+
+### Bounded breadth experiment
+
+Use the same data as for repeated excursions, including long-jumps.bin.
+The CUDA stage uses about 7.3 GB of free device memory. Run it separately
+from other GPU jobs.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 -DFRONT=40 -DPRIME=14 -DEXTRA=7 "$u/beam.cu" -o beam147
+./beam147 16 >beam147-16.log
+mv beam40-p14-j7-repeat-away-counts16-96.bin beam147-counts16-96.bin
+python3 "$u/families.py" beam147-counts16-96.bin >beam147-families.log
+"$bin/anchors" --transfer --left merged-left.txt deep32-bases.txt \
+    away-counts16-96.bin repeat-away-counts16-96.bin beam147-counts16-96.bin >merged-transfer.log
+python3 "$u/rescue.py" merged-left.txt >merged-rescue.txt
+python3 -c "from pathlib import Path as P; a,b=[set(P(f).read_text().splitlines()) for f in ('repeat-left.txt','merged-left.txt')]; assert len(a)==11070 and len(b)==10998 and b<a"
+python3 "$u/check_census.py"
+```

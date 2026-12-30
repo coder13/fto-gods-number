@@ -10,6 +10,8 @@ def rows(name):
 
 def read_gpu(name, d, multi, returns=False):
     data=rows(name)
+    if name.startswith('beam'):
+        assert data.pop(0)==['decoded','2187','patterns','369600','colours','11520','corners','identity','0']
     left={}
     depth={}
     complete=0
@@ -128,8 +130,29 @@ def check_repeat():
               'unchecked on ten labels', left[76929280])
 
 
+def check_beam():
+    hist,left=read_gpu('beam147-16.log',16,True,True)
+    base,_=read_gpu('repeat-16.log',16,True,True)
+    assert sum(hist[i] for i in range(9))==688762
+    for n in range(15):
+        assert sum(hist[i] for i in range(n+1))>=sum(base[i] for i in range(n+1))
+    report=rows('beam147-families.log')
+    families=[r for r in report if r[0]=='labels']
+    assert [int(r[1]) for r in families]==[1,11,15]
+    for i,k in [(3,134217727),(7,76929280)]:
+        assert sum(int(r[i]) for r in families)==totals[k]
+        assert sum(int(r[i+2]) for r in families)==left[k]
+    joined=rows('merged-transfer.log')
+    assert joined[-1]==['union','left','10998']
+    assert joined[-2][0]=='beam147-counts16-96.bin'
+    assert all(int(r[2])+int(r[6])==159667200 for r in joined[-4:-1])
+    print('beam147','unchecked on ten labels',left[76929280],'joint direct residual',joined[-1][-1])
+
+
 if __name__=='__main__':
     check()
     if (directory/'ret-1-12.log').exists():
         check_returns()
         check_repeat()
+        if (directory/'beam147-16.log').exists():
+            check_beam()

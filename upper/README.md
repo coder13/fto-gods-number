@@ -701,3 +701,21 @@ second-list obligation to at most **2,124,320** shifts across 66,385
 keys. The supplied 13-turn witness need not be optimal. Restricting
 the check to pairs with two complete depth-nine rows explains the gap
 to the external count, which also uses partial rows and intersections.
+
+### Bounded breadth comparison
+
+[beam.cu](beam.cu) keeps a second frontier for intermediate A turns,
+separate from the table of anchors that end with a B turn. Each retained
+value is an exact displacement. Slot collisions can discard candidates.
+The program checks the inverse decoding of all normalized patterns,
+colourings and corners before expanding them. With 40 transient slots,
+96 anchor slots, an initial search through depth 14 and excursions up to
+length seven, the [depth-16 run](results/beam147-16.log) left
+4,225,158,690,330 unverified positions on the ten labels. The previous
+repeated-excursion run was stronger overall.
+
+Some witnesses are complementary. The [combined transfer](results/merged-transfer.log)
+on the bases with at most 32 signatures left 10,998 of 159,667,200
+eligible starts using whole-key coverage, down from 11,070. All these
+survivors belong to the previously checked direct set. This comparison
+does not change the global upper bound or add to the native key count.

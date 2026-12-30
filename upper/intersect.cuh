@@ -232,7 +232,11 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     for (U d = 0; d <= 17; d++) {
         seen += hist[d];
         complete += full[d];
-#if defined(REPEAT) && defined(RETURNS)
+#ifdef BEAM
+        // The breadth-limited branch can lose witnesses even at depth nine.
+        if (d == 8)
+            OK(seen == 688762);
+#elif defined(REPEAT) && defined(RETURNS)
         if (d == 11)
             OK(seen >= (RETURNS == 1 ? 21508685ull : 23737223ull));
         if (d == 12)
@@ -280,6 +284,10 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
 #endif
 #ifdef REPEAT
     name = "repeat-" + name;
+#endif
+#ifdef BEAM
+    name = "beam" + std::to_string(FRONT) + "-p" + std::to_string(PRIME) +
+           "-j" + std::to_string(EXTRA) + "-" + name;
 #endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);
