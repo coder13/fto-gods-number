@@ -407,6 +407,12 @@ the mask/exception split. The [145-block audit](upper/results/checkpoint144.log)
 leaves one listed exception and covers 400,279,439,055,283,200 difficult
 starts under the external assumptions.
 
+[Verified primitives](lean/Trials/Primitives.lean) supply the physical
+action on all 22,336 transitions. [Row zero](lean/Trials/RowZero.lean)
+passed the kernel. The independent host audits passed for the ordinary
+steps and both jump tables. [161 blocks](upper/results/checkpoint160.log)
+cover 434,979,258,418,920,960 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

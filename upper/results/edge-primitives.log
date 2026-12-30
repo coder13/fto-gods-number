@@ -1,0 +1,4 @@
+'Fto.Physical.ProductGraph.BitDownhill.Primitives.verifiedAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fto.Physical.ProductGraph.BitDownhill.Primitives.descent' depends on axioms: [propext, Classical.choice, Quot.sound]

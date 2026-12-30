@@ -1354,3 +1354,41 @@ python3 -B ../../upper/rank_checkpoint.py --until 137 --recheck | diff - ../../u
 python3 -B ../../upper/deep_rows.py --until 137 --trial 0 135 239 | diff - ../../upper/results/deep136.log
 (cd ../../lean && LEAN_NUM_THREADS=1 lake env lean Trials/DeepRows.lean)
 ```
+
+### First verified descent row
+
+After generating and checking the primitives, retain their local compiled
+objects and the sixteen lower-neighbour files from row_witness.py. Run
+from the repository root.
+
+```sh
+python3 -B upper/row_trial.py
+cd lean
+LEAN_PATH="$PWD/../data/upper/bitroute/lib" LEAN_NUM_THREADS=1 lake env lean Trials/RowZero.lean
+```
+
+The individual move checks bound the size of each kernel evaluation.
+Reducing the entire 16-move scan in a single kernel invocation caused
+heavy swapping in a trial on a 16 GiB machine.
+
+### Independent sticker and jump audits
+
+After generating anchors.bin, relative.bin, the short returns and both
+orbit-jump tables, use the pinned solver dependency from the release
+build. These checks run entirely on the CPU.
+
+```sh
+cd upper
+rlib=$(ls target/release/deps/libomelettehedron-*.rlib | head -1)
+for test in audit_anchor_steps audit_jumps; do
+    rustc --edition=2021 -O -C lto=fat -C panic=abort -C codegen-units=1 \
+        -L dependency=target/release/deps --extern omelettehedron="$rlib" \
+        "$test.rs" -o "../data/upper/$test"
+done
+cd ../data/upper
+export RAYON_NUM_THREADS=1
+./audit_anchor_steps | diff - ../../upper/results/audit-anchor-steps.log
+for n in 9 10; do
+    ./audit_jumps "$n" | diff - "../../upper/results/audit-jumps$n.log"
+done
+```

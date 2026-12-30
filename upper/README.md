@@ -1823,3 +1823,35 @@ In the [145-block tally](results/checkpoint144.log) 4,751,359 slots passed
 individually and one was deferred. The [260 complete rows](results/deep144.log)
 agree with the external ranks. Including earlier direct work, the total
 is 400,279,439,055,283,200 difficult starts, or 34.63%.
+
+## Physical transition and return audits
+
+The [21 primitive modules](../lean/Trials/Primitives.lean) all passed
+the kernel. [Composition](results/edge-primitives.log) now supplies
+verified networks for all 22,336 centre-dependent transitions. The
+[first concrete row](../lean/Trials/RowZero.lean) checks the actual
+rank digits for centres 0 and 135 and all sixteen per-move comparisons
+over 2,956,800 indices. [The theorem](results/edge-row0-lean.log)
+establishes local descent on row 0 for any table matching those two
+rows and satisfying the three high-rank conditions. The other 1,395
+row checks are separate obligations. The optional trials use binary
+inputs and are outside the ordinary library build.
+
+The [ordinary step checker](audit_anchor_steps.rs) found agreement on
+317,520 legal pattern arcs, 184,320 corner moves with 24 one-bit B
+inputs each, 52,488 normalizers, 276,480 corner symmetry images and
+8,870,400 B rank images. See the [log](results/audit-anchor-steps.log).
+The [jump checker](audit_jumps.rs) reconstructs the pullback of a
+physical face turn on the twelve A sites and twelve edge positions.
+It replays all 4,708,368 short returns. For long returns it checks every
+stored representative together with the 24 conjugations on move names,
+every configuration image, the 81 independent edge relabellings and
+all 37,260 source codes. The [nine-turn table](results/audit-jumps9.log)
+contains 5,086,572 representatives. The [ten-turn table](results/audit-jumps10.log)
+contains 35,336,982. The audits use the pinned solver's sticker geometry.
+They check the transition tables without certifying each GPU record.
+
+The [153-block](results/checkpoint152.log) and [161-block](results/checkpoint160.log)
+tallies reach 419,236,685,197,009,920 and 434,979,258,418,920,960
+difficult starts respectively. The [rank-file comparison](results/deep160.log)
+matched all 288 complete rows. Only the earlier listed slot is deferred.
