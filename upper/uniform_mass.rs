@@ -1,0 +1,305 @@
+//! Conditional mass of passed depth-ten slots. See UNIFORM_MASS.md.
+//! From data/upper, pass a text file of decimal slot IDs, one per line.
+use omelettehedron::{
+    coord::{mset, N_ECOSET},
+    sym::{edge_syms, syms},
+    tables::{AeIndex, AeSym},
+};
+use std::{
+    collections::HashMap,
+    fs::{self, File},
+    io::{BufRead, BufReader, Read},
+};
+const ELEVEN: [u32; 3] = [4121835715, 4124943795, 4127405819];
+const N: usize = 25_085_166;
+const OTHER: usize = 49;
+const DIM: usize = 2 * (OTHER + 1);
+type Counts = [u64; DIM];
+struct Orbit {
+    size: u64,
+    depth10: u64,
+    depth11: u64,
+    links: [usize; 81],
+    hist: Counts,
+}
+
+fn read_joint() -> Vec<Orbit> {
+    let mut f = BufReader::new(File::open("joint.bin").unwrap());
+    let mut get = || {
+        let mut b = [0; 4];
+        f.read_exact(&mut b).unwrap();
+        u32::from_le_bytes(b)
+    };
+    let n = get() as usize;
+    assert_eq!(n, 10568);
+    let orbits = (0..n)
+        .map(|_| {
+            let size = get() as u64;
+            let mut depth10 = 0;
+            let mut depth11 = 0;
+            for _ in 0..get() {
+                let mask = get();
+                let count = get() as u64;
+                if mask == 0 {
+                    depth11 += count;
+                } else {
+                    depth10 += count;
+                }
+            }
+            let links = std::array::from_fn(|_| get() as usize);
+            Orbit {
+                size,
+                depth10,
+                depth11,
+                links,
+                hist: [0; DIM],
+            }
+        })
+        .collect();
+    assert_eq!(f.read(&mut [0]).unwrap(), 0);
+    orbits
+}
+
+fn moved_edge(e: u32, b: u8, g: u8, t: u8) -> usize {
+    let (f, h) = edge_syms().apply_e(g as usize, t as usize, e, b);
+    f as usize * 8 + (h & 7) as usize
+}
+
+fn edge_ids(ix: &AeSym, orbits: &[Orbit]) -> Vec<usize> {
+    let mut oid = vec![usize::MAX; N_ECOSET];
+    let mut id = 0;
+    for i in 0..N_ECOSET {
+        if oid[i] != usize::MAX {
+            continue;
+        }
+        let (_, e, b) = ix.decode(i);
+        let mut size = 0;
+        for &(g, t) in &syms().pairs {
+            let j = moved_edge(e, b, g, t);
+            if oid[j] == usize::MAX {
+                size += 1;
+                oid[j] = id;
+            }
+            assert_eq!(oid[j], id);
+        }
+        assert_eq!(orbits[id].size, size);
+        id += 1;
+    }
+    assert_eq!(orbits.len(), id);
+    oid
+}
+
+// x is a canonical centre representative paired with one edge. The
+// stabilizer can change the latter even though x's centre is fixed.
+fn images(ix: &AeSym, id: u32, mut process: impl FnMut(u32)) {
+    let c = id as usize / N_ECOSET;
+    let (_, e, b) = ix.decode(id as usize);
+    for &(g, t) in &ix.stab[c] {
+        process((c * N_ECOSET + moved_edge(e, b, g, t)) as u32);
+    }
+}
+
+fn read_thin(ix: &AeSym) -> HashMap<u32, usize> {
+    let mut m = HashMap::new();
+    for row in fs::read_to_string("thin48.txt").unwrap().lines() {
+        let (i, cost) = row.split_once(' ').unwrap();
+        let cost = cost.parse().unwrap();
+        assert!((1..=48).contains(&cost));
+        assert!(m.insert(i.parse().unwrap(), cost).is_none());
+    }
+    let mut short = HashMap::new();
+    for row in fs::read_to_string("thin32.txt").unwrap().lines() {
+        let (i, cost) = row.split_once(' ').unwrap();
+        assert!(short
+            .insert(i.parse::<u32>().unwrap(), cost.parse::<usize>().unwrap())
+            .is_none());
+    }
+    assert_eq!(short.len(), 24623);
+    assert_eq!(
+        short,
+        m.iter()
+            .filter(|(_, c)| **c <= 32)
+            .map(|(&k, &v)| (k, v))
+            .collect()
+    );
+    for i in ELEVEN {
+        assert!(m.insert(i, 0).is_none());
+    }
+    for (&i, &cost) in &m {
+        images(ix, i, |j| assert_eq!(m.get(&j), Some(&cost)));
+    }
+    m
+}
+
+fn main() {
+    let file = std::env::args().nth(1).expect("pass a plain slot list");
+    let ix = AeSym::new(true);
+    let mut orbits = read_joint();
+    let oid = edge_ids(&ix, &orbits);
+    let mut weights = vec![0u64; ix.cls.rep.len()];
+    for &v in ix.cls.sym.iter() {
+        weights[(v & 65535) as usize] += 1;
+    }
+    assert_eq!(syms().pairs.len(), 288);
+    for (c, &w) in weights.iter().enumerate() {
+        let rep = ix.cls.rep[c];
+        let centres = mset().unrank(rep);
+        assert_eq!(w * (1 + ix.stab[c].len() as u64), 288);
+        for &(g, t) in &ix.stab[c] {
+            assert_eq!(syms().apply_a(g as usize, t as usize, &centres), centres);
+        }
+    }
+    let slots = {
+        let data = fs::read("mask0.bin").unwrap();
+        assert_eq!(data.len(), 5 * N);
+        let mut ids: Vec<_> = data
+            .chunks_exact(5)
+            .map(|v| u32::from_le_bytes(v[..4].try_into().unwrap()))
+            .collect();
+        ids.sort_unstable();
+        assert!(ids.windows(2).all(|w| w[0] < w[1]));
+        ids
+    };
+    let index = |id: u32| {
+        slots
+            .binary_search(&id)
+            .unwrap_or_else(|_| panic!("not a depth-ten slot: {id}"))
+    };
+    let mut passed = vec![false; N];
+    let mut selected = 0;
+    let mut direct = 0u64;
+    let mut literal10 = 0;
+    let mut literal11 = 0;
+    let partners: Vec<_> = orbits
+        .iter()
+        .map(|o| {
+            let a = o.links.iter().map(|&j| orbits[j].depth10).sum::<u64>();
+            let b = o.links.iter().map(|&j| orbits[j].depth11).sum::<u64>();
+            (a, b)
+        })
+        .collect();
+    for line in BufReader::new(File::open(file).unwrap()).lines() {
+        let id: u32 = line
+            .unwrap()
+            .trim()
+            .parse()
+            .expect("one unsigned slot number per line");
+        let k = index(id);
+        assert!(!passed[k], "duplicate slot {id}");
+        passed[k] = true;
+        selected += 1;
+        let w = weights[id as usize / N_ECOSET];
+        let (a, b) = partners[oid[id as usize % N_ECOSET]];
+        direct += w;
+        literal10 += 960 * w * a;
+        literal11 += 960 * w * b;
+    }
+    // Use the actual stabilizers, not just divisibility of orbit sums.
+    let mut closed = passed.clone();
+    for (k, &id) in slots.iter().enumerate() {
+        if passed[k] {
+            images(&ix, id, |j| closed[index(j)] = true);
+        }
+    }
+    let thin = read_thin(&ix);
+    for &i in thin.keys() {
+        if !ELEVEN.contains(&i) {
+            index(i);
+        }
+    }
+    let mut added = 0;
+    let mut projections = 0;
+    let mut totals = vec![0u64; orbits.len()];
+    for (k, &id) in slots.iter().enumerate() {
+        let w = weights[id as usize / N_ECOSET];
+        let i = oid[id as usize % N_ECOSET];
+        totals[i] += w;
+        if closed[k] {
+            images(&ix, id, |j| assert!(closed[index(j)]));
+            added += usize::from(!passed[k]);
+            projections += w;
+            orbits[i].hist[2 * thin.get(&id).copied().unwrap_or(OTHER) + 1] += w;
+        }
+    }
+    for (&id, &cost) in &thin {
+        if cost == 0 || !closed[index(id)] {
+            orbits[oid[id as usize % N_ECOSET]].hist[2 * cost] += weights[id as usize / N_ECOSET];
+        }
+    }
+    assert_eq!(totals.iter().sum::<u64>(), 6_617_546_556);
+    for (i, o) in orbits.iter_mut().enumerate() {
+        assert_eq!(totals[i], o.size * o.depth10);
+        for n in &mut o.hist {
+            assert_eq!(*n % o.size, 0);
+            *n /= o.size;
+        }
+        assert_eq!(o.hist[0], o.depth11);
+        let counted = o.hist[2..].iter().sum::<u64>();
+        assert!(counted <= o.depth10);
+        o.hist[2 * OTHER] = o.depth10 - counted;
+    }
+    let mut matrix = [[0u64; DIM]; DIM];
+    for o in &orbits {
+        let mut opposite = [0; DIM];
+        for &j in &o.links {
+            for (x, &y) in opposite.iter_mut().zip(&orbits[j].hist) {
+                *x += y;
+            }
+        }
+        for (i, &x) in o.hist.iter().enumerate() {
+            if x == 0 {
+                continue;
+            }
+            for (j, &y) in opposite.iter().enumerate() {
+                matrix[i][j] += 960 * o.size * x * y;
+            }
+        }
+    }
+    let mass = |f: fn(usize, usize, bool, bool) -> bool| {
+        let mut sum = 0u64;
+        for i in 0..DIM {
+            for j in 0..DIM {
+                assert_eq!(matrix[i][j], matrix[j][i]);
+                if f(i / 2, j / 2, i % 2 == 1, j % 2 == 1) {
+                    sum += matrix[i][j];
+                }
+            }
+        }
+        sum
+    };
+    let all = mass(|_, _, _, _| true);
+    let direct11 = mass(|i, j, _, _| i == 0 && j == 0);
+    let mixed = mass(|i, j, _, _| (i == 0) ^ (j == 0));
+    let one = mass(|_, _, u, _| u);
+    let one10 = mass(|_, j, u, _| j > 0 && u);
+    let both = mass(|_, _, u, v| u && v);
+    let either = mass(|_, _, u, v| u || v);
+    let min15 = mass(|i, j, _, _| i.min(j) <= 15);
+    let fold = mass(|i, j, _, _| i + j <= 48);
+    let prior = mass(|i, j, _, _| i.min(j) <= 15 || i + j <= 48);
+    let fresh = mass(|i, j, u, v| i.min(j) > 15 && i + j > 48 && (u || v));
+    let union = mass(|i, j, u, v| i.min(j) <= 15 || i + j <= 48 || u || v);
+    assert_eq!(all, 1_155_720_372_584_474_880);
+    assert_eq!((direct11, mixed), (138240, 41153495040));
+    assert_eq!(min15, 3590783377920);
+    assert_eq!(fold, 30019991040);
+    assert_eq!(either, 2 * one - both);
+    assert_eq!(union, prior + fresh);
+    assert!(one10 >= literal10 && one - one10 >= literal11);
+    if added == 0 {
+        assert_eq!(one10, literal10);
+        assert_eq!(one - one10, literal11);
+    }
+    println!("input slots {selected} projections {direct} one side 10x10 {literal10} one side 10x11 {literal11}");
+    println!(
+        "stabilizer closure extra {added} slots {} projections {projections}",
+        selected + added
+    );
+    println!("closed one side 10x10 {one10} one side 10x11 {} both {both} either 10x10 {} either all {either}",one-one10,2*one10-both);
+    println!("prior 11x11 {direct11} mixed {mixed} through minimum 15 {min15} fold48 {fold} fold48 extra {} union {prior}",prior-min15);
+    println!(
+        "uniform overlap {} added {fresh} combined {union} remaining {} difficult {all}",
+        either - fresh,
+        all - union
+    );
+}

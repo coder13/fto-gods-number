@@ -1,0 +1,123 @@
+# Counting starts covered by a partial uniform run
+
+[uniform_mass.rs](uniform_mass.rs) takes one decimal depth-ten slot ID per
+line, with no duplicates. Its results count fixed-corner starts whose two
+AE distances are both at least ten. The list must contain only slots for
+which every edge lift, opposite colouring and spatial corner has been
+covered. The program checks membership in mask0.bin and counts coverage
+conditional on the listed successes. It does not verify solver witnesses.
+
+## Why partial lists need special care
+
+A slot represents one centre-class representative and one edge coset.
+Its weight is the number of raw centre colourings mapped to that
+representative by AeSym. For each such colouring, the chosen mapping
+permutes the edge cosets bijectively. All preimages of this slot have
+edges in the same orbit. Thus the original list has a well-defined
+one-side count even if its coverage differs between edges in that orbit.
+
+For an edge orbit i, let T(i) count the opposite centre choices of
+depth ten on each edge, with E(i) counting those of depth eleven.
+Let j(i,l) describe the opposite edge orbit on lift l. The one-side
+depth-(10,10) contribution of a listed slot of weight w is
+
+    960 w Σ_l T(j(i,l)).
+
+The analogous formula with E gives (10,11). The 81-term sums are
+independent of which edge in orbit i is used. Matched symmetries
+permute the lifts and conjugation by the checkerboard exchange
+preserves the matched symmetry group, as in [joint.rs](joint.rs).
+
+Simply averaging a partial list over each edge orbit could give a wrong
+two-side intersection. The program first adds every image of each
+listed edge under the stabilizer of its centre representative. Each
+added slot inherits coverage because the matched colour and position
+symmetry acts bijectively on legal completions, preserves lengths and
+takes a solved frame to a solved frame. Two maps of the same raw centre
+to its representative differ by an element of this stabilizer. The
+expanded predicate therefore depends only on the full matched
+symmetry orbit, regardless of AeSym's tie-breaking rule. In particular,
+for any two edges in the same orbit, a group element mapping one edge
+to the other bijects their allowed centres.
+
+The program verifies centre weights times stabilizer orders equal 288,
+checks that each added slot is at depth ten, and repeats the stabilizer
+test on the expanded set to check closure. The reports distinguish
+the original one-side count from the two-sided result after expansion.
+For example the singleton slot 31 represents 12 projections and has
+23 further images at the representative. Counting all 24 gives 288
+projections before joining the opposite side.
+
+## Removing earlier coverage
+
+Use cost zero for the three depth-eleven slots. For depth-ten slots use
+the endpoint count in thin48.txt and a sentinel 49 for unlisted entries.
+As in [routes.rs](routes.rs), entries above 32 need only be present when
+a partner could bring their sum to at most 48. The sentinel is sufficient
+for both the minimum-15 and sum-48 predicates. The code compares all
+entries through cost 32 to thin32.txt and checks closure of the stored
+costs under each representative's stabilizer.
+
+For each edge orbit, split the weighted centre counts by cost and
+uniform status, then divide each bucket by orbit size, checking exact
+divisibility. Write H(i,a) for these per-edge counts. The matrix of
+ordered checkerboard buckets is
+
+    M(a,b) = 960 Σ_i size(i) H(i,a) Σ_l H(j(i,l),b).
+
+The code checks every transposed pair and the total of
+1,155,720,372,584,474,880 difficult starts. It accounts for the
+(11,11) controls, both mixed orders, minimum cost through 15 and fold48
+by the single predicate min(a.cost,b.cost) ≤ 15 or a.cost+b.cost ≤ 48.
+The result of 3,611,721,346,560 agrees with
+[the spatial census](results/spatial15.log). Only the complementary
+matrix entries can add new uniform coverage. This calculation assumes
+the earlier transfers, the depth and endpoint tables and the native
+symmetry correspondence.
+
+## Reproduction
+
+From data/upper, with the existing joint.bin, mask0.bin, thin32.txt
+and thin48.txt files and a completed three-column fast output, run
+
+```sh
+awk 'NF == 3 && $3 == 0 {print $1}' uniform-runs/r0.fast > passed.txt
+RAYON_NUM_THREADS=1 cargo run --locked --release --manifest-path ../../upper/Cargo.toml --bin uniform-mass -- passed.txt
+```
+
+For the second column below, concatenate the passing rows of r0.fast,
+r1.fast and r2.fast before counting. No later refinement successes are
+included. Each block has 32,768 input rows.
+
+| Measure | First block | First three blocks |
+| --- | ---: | ---: |
+| Passing slots | 30,229 | 93,409 |
+| Extra slots by symmetry | 44 | 1,081 |
+| Original one-side (10,10) | 159,534,060,606,720 | 1,958,934,357,953,280 |
+| Original one-side (10,11) | 2,073,600 | 38,845,440 |
+| Closed intersection of both sides | 21,589,205,760 | 3,399,855,264,000 |
+| Closed union of both sides | 319,232,533,190,400 | 3,966,142,618,287,360 |
+| Overlap with earlier coverage | 534,712,320 | 6,293,376,000 |
+| New starts | 319,231,998,478,080 | 3,966,136,324,911,360 |
+| Including earlier coverage | 322,843,719,824,640 | 3,969,748,046,257,920 |
+
+An empty input recovers just the earlier coverage. The blocks are
+ordered by slot enumeration and cannot be extrapolated as a random sample.
+
+## Including refined passes
+
+After running the block and refinement drivers, audit both stages and
+count the union of their passes. The upper endpoint is exclusive.
+
+```sh
+python3 -B ../../upper/uniform_blocks.py --until 7 --audit
+python3 -B ../../upper/refine_blocks.py --until 7 --audit
+cat uniform-runs/r{0..6}.passed >pass06.txt
+../../upper/target/release/uniform-mass pass06.txt
+```
+
+The [first two blocks](results/mass01.log) gain 8,722 slots by stabilizer
+closure. The [first seven](results/mass06.log) contain all their own
+stabilizer images. These counts use [the first stage](results/blocks06.log)
+and [refinement](results/refine06.log) only. A subsequent test of the open
+slots must replace these input lists before a new union is counted.

@@ -56,3 +56,7 @@ path = "fold.rs"
 [[bin]]
 name = "uniform"
 path = "uniform.rs"
+
+[[bin]]
+name = "uniform-mass"
+path = "uniform_mass.rs"

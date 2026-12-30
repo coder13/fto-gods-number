@@ -304,6 +304,13 @@ for every shift. At most 2,307,585 distinct keys can be exceptional.
 The full build passed 4,735 jobs. The three new root checks list only
 propext, Classical.choice and Quot.sound.
 
+[The symmetry count](upper/UNIFORM_MASS.md) converts partial slot lists
+to overlapping two-sided coverage and subtracts the earlier comparisons.
+[Seven blocks](upper/results/refine06.log) passed 228,573 of 229,376
+slots. The [audited union](upper/results/mass06.log) under the external
+assumptions is 10,084,622,503,472,640 of 1,155,720,372,584,474,880
+difficult starts. Counts use both checkerboards and 960 fixed corners.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
