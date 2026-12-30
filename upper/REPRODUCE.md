@@ -470,3 +470,22 @@ python3 "$u/family_words.py" || {
 python3 "$u/check_families.py" .
 python3 "$u/family_join.py"
 ```
+
+For depth 16 run the following after both 16-turn counts files are
+available. Use a fresh output directory for the 299 representatives
+so this check leaves the earlier rescue words intact.
+
+```sh
+./repeat2 16 >repeat-16.log
+python3 "$u/check_census.py" .
+python3 "$u/families.py" counts16-96.bin away-counts16-96.bin repeat-away-counts16-96.bin
+"$bin/anchors" --transfer --left repeat-left.txt deep32-bases.txt \
+    away-counts16-96.bin repeat-away-counts16-96.bin >repeat-transfer16.log
+python3 "$u/rescue.py" repeat-left.txt >repeat-rescue.txt
+python3 -c "from pathlib import Path as P; a,b=[set(P(f).read_text().splitlines()) for f in ('deep32-left.txt','repeat-left.txt')]; assert len(a)==13410 and len(b)==11070 and b<=a"
+"$bin/anchors" --long-jumps >long-jumps.log
+```
+
+The last command produces long-jumps.bin, checked on all edge lifts.
+It is an input for the longer-branch experiments and was not used in
+the repeated depth-16 record above.

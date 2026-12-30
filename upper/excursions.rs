@@ -253,3 +253,89 @@ pub fn export(top: usize) {
         f.flush().unwrap();
     }
 }
+
+/// Factor the longer jumps by the 81 cyclic renamings of A edge pieces.
+/// Store one destination for each word and check all 81 lifted destinations
+/// against the exact 37,260-state pattern table before writing the file.
+pub fn factor() {
+    use omelettehedron::coord::triple_pieces;
+    let s = space();
+    let states: Vec<_> = s.pat.cfg.iter().map(|&id| s.cfgs[id as usize]).collect();
+    let exact: HashMap<_, _> = states.iter().enumerate().map(|(i, &x)| (x, i)).collect();
+    assert_eq!(exact.len(), 37260);
+    let mut relabel = [[0u8; 12]; 81];
+    for (e, row) in relabel.iter_mut().enumerate() {
+        for (j, triple) in triple_pieces().iter().enumerate() {
+            for i in 0..3 {
+                row[triple[i] as usize] = triple[(i + e / 3usize.pow(j as u32)) % 3];
+            }
+        }
+    }
+    let mut apply = vec![[0u32; 81]; states.len()];
+    let mut info = vec![NO; states.len()];
+    let mut bases = Vec::new();
+    for (q, &(a, b)) in states.iter().enumerate() {
+        for (e, map) in relabel.iter().enumerate() {
+            let p = exact[&(a, b.map(|x| map[x as usize]))];
+            assert_eq!(key(states[p]), key(states[q]));
+            apply[q][e] = p as u32;
+        }
+        if info[q] == NO {
+            for (e, &p) in apply[q].iter().enumerate() {
+                assert_eq!(info[p as usize], NO);
+                info[p as usize] = ((bases.len() as u32) << 8) | e as u32;
+            }
+            bases.push(q);
+        }
+    }
+    assert_eq!(bases.len(), 460);
+    let mut jumps = vec![vec![]; 460];
+    let mut checked = 0usize;
+    enumerate(7, |q, n, dst, word, _| {
+        if n <= 5 {
+            return;
+        }
+        let code = info[q as usize];
+        let (i, e) = ((code >> 8) as usize, (code & 255) as usize);
+        if e == 0 {
+            assert_eq!(q as usize, bases[i]);
+            jumps[i].push((n, dst, word as u32));
+        }
+        let &(cost, end, w) = jumps[i].last().unwrap();
+        assert_eq!(
+            (cost, apply[end as usize][e], w),
+            (n, dst as u32, word as u32)
+        );
+        checked += 1;
+    });
+    let n: usize = jumps.iter().map(Vec::len).sum();
+    assert_eq!(checked, n * 81);
+    assert_eq!(n, 5376 + 265560 + 14208 + 1700448);
+    let mut f = BufWriter::new(std::fs::File::create("long-jumps.bin").unwrap());
+    let mut put = |x: u32| f.write_all(&x.to_le_bytes()).unwrap();
+    put(0x46544f37);
+    put(n as u32);
+    for code in info {
+        put(code);
+    }
+    for row in apply {
+        for q in row {
+            put(q);
+        }
+    }
+    let mut pos = 0;
+    for row in &jumps {
+        put(pos);
+        pos += row.len() as u32;
+    }
+    put(pos);
+    for mut row in jumps {
+        row.sort_unstable();
+        for (cost, end, word) in row {
+            put(((cost as u32) << 16) | end as u32);
+            put(word);
+        }
+    }
+    f.flush().unwrap();
+    println!("compressed jumps {n} lifted and checked {checked}");
+}

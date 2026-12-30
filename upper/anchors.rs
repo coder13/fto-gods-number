@@ -1083,6 +1083,7 @@ mod transfer;
 fn main() {
     match std::env::args().nth(1).as_deref() {
         Some("--requests") => return recover::prepare(),
+        Some("--long-jumps") => return excursions::factor(),
         Some("--recover") => return recover::replay(),
         _ => {}
     }

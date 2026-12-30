@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated 2026-12-29.
+Last updated 2026-12-30.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -76,8 +76,14 @@ compatibility checks. Lean checked 157 complete corner tables, including
 107 new ones. The [external orbit audit](upper/results/family-bases.log)
 finds 36,529,920 distinct starts. The full build passed 551 jobs.
 
-**In progress.** Test depth 16 with repeated returns and certify short
-anchors in the native frame for the 11-label family. No global bound of 32 follows from the current calculations.
+The [depth-16 repeat search](upper/results/repeat-16.log) leaves
+2,109,854,967,472 positions on the 11 labels and 3,252,035,166,002 on
+the ten. Combining both traversal results through 32 signatures leaves
+11,070 known direct cases. The longer jump exporter checks all 160,832,952
+lifts through lengths six and seven.
+
+**In progress.** Certify short anchors in the native frame and test
+longer excursions for the 11-label family. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

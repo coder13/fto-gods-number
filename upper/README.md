@@ -568,3 +568,25 @@ representatives respectively, each with 81 exact edge arrangements.
 comparisons for the chosen group and uniform finishes in 22 or 23.
 The count of starts and the assignment of every missing projection to
 the lists still depend on the external census.
+
+### Repeated excursions through depth 16
+
+The [depth-16 computation](results/repeat-16.log) uses prefixes with
+any number of first returns, each of length three through five. It
+leaves 7,571,321,495,551 positions across the target and 3,252,035,166,002
+in the ten-label set. On the [11-label plan](results/families.log)
+3,120,895 of 4,065,600 keys are completely covered by the selected
+witnesses. Across all keys, the remaining weighted count is
+2,109,854,967,472 out of 74,494,328,832,000.
+
+In the [transfer test](results/repeat-transfer16.log) on starts with
+at most 32 signatures, the two traversals leave 13,410 and 11,226
+respectively. Their union leaves 11,070 in 299 symmetry classes. We
+checked containment in the 13,410 previously handled by direct solutions.
+Each traversal discards some witnesses when its 96 slots fill, so the
+second is not guaranteed to subsume the first.
+
+The new [longer excursion table](results/long-jumps.log) groups six- and
+seven-turn first returns by cyclic relabelling of the edge pieces of each
+A colour. There are 1,985,592 quotient words. The exporter checks their
+160,832,952 lifted destinations against exact configurations.
