@@ -1,3 +1,5 @@
+import Fto.TwinFinishes
+import Fto.MarkedCount
 import Fto.FastCount
 import Fto.SparseFinishes
 import Fto.NativeFinishes
@@ -146,3 +148,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 
 #print axioms Fto.Relative13.twoAnchors
 #print axioms Fto.Relative13.count
+
+#print axioms Fto.Physical.KeyBatch.Sparse.marked
+#print axioms Fto.Physical.KeyBatch.Sparse.markedCount
+#print axioms Fto.Physical.KeyBatch.Sparse.unmarkedBound
+#print axioms Fto.Physical.KeyBatch.Sparse.twin32

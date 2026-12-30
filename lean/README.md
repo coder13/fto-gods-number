@@ -269,5 +269,11 @@ checks 607,578 distinct balanced keys and arbitrary A shifts, all in the
 11-label group. [SparseFinishes](Fto/SparseFinishes.lean) checks a second
 list of 576,206 distinct keys, reduces each to at most 32 relative
 exceptions, and derives `sparse32` with explicit remaining premises.
-Disjointness between the lists and the extra tail recoveries are checked
-outside Lean.
+[TwinFinishes](Fto/TwinFinishes.lean) eliminates all 32 tests for
+[346,389 checked lanes](Fto/MarkedCount.lean) using a second solution
+of length twelve. Its theorem `twin32` still requires the unmarked tails,
+other short keys, the entrance comparison and the long finish.
+[Relative13](Fto/Relative13.lean) verifies the analogous two-solution
+criterion at length thirteen. The kernel checks [9,582 compatible
+rows](Fto/FastCount.lean). Disjointness between the two original lists
+and the stronger external intersections remain separate checks.

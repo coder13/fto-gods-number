@@ -96,6 +96,13 @@ solutions of lengths 12 and 13 settles the whole shift orbit. Lean checks
 9,582 passing relative corner indices among 11,520. The build passed 803
 jobs. Applying the test to specific alternate words is separate work.
 
+[TwinFinishes](lean/Fto/TwinFinishes.lean) discharges every shift on
+346,389 of the 576,206 sparse keys. The kernel verifies the flagged count
+and the resulting upper limit of 7,354,144 unmarked tests. The full build
+passed 927 jobs. [External replay](upper/results/audit14.log) at length
+14 checks 1,493,906 additional witnesses and leaves 40,479 shifts over
+3,501 keys before any individual recovery.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

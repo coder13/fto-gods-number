@@ -628,12 +628,14 @@ The reference position for each test is determined by the packed word.
 [Alternate anchors](key_tails.hpp) solve more of those tests. The
 [independent checker](audit_tails.py) replays every useful word, composes
 the two corner permutations and consults the actual distance masks in
-Lean's ShellData file. The following improvements are still external.
+Lean's ShellData file. These totals include all useful intersections
+and use external replay.
 
 | Maximum length | Keys fully covered out of 576,206 | Unchecked shifts |
 | --- | ---: | ---: |
 | [12](results/audit12.log) | 346,491 | 7,309,617 |
 | [13](results/audit13.log) | 551,032 | 694,131 |
+| [14](results/audit14.log) | 572,705 | 40,479 |
 
 These counts use the same reference words, and must not be added to the
 GPU census. The sufficient theorem still requires the two one-sided
@@ -655,3 +657,21 @@ costs at most 9 + 13. All other shifts already cost at most 10 + 12.
 row indices. The [test](../lean/Fto/FastPair.lean) checks the supplied
 partner permutation and both complete masks. This is a sufficient test.
 Its acceptance rate is unrelated to the distribution of actual witnesses.
+
+### Checked pairs of twelve-turn solutions
+
+[Twin](../lean/Fto/Twin.lean) checks a second solution in parallel with
+the original list of length-12 keys. On a marked lane it checks that the
+two corner actions differ, even after composing with the fixed flip.
+The exceptional shifts of the two solutions are then disjoint. This
+covers every shift on that lane. No assertion about the accuracy of the
+external search masks is needed.
+
+[MarkedCount](../lean/Fto/MarkedCount.lean) certifies 346,389 marked
+lanes. The kernel checks that the flags are binary, so a block of at most
+240 bytes can be counted by reducing its value modulo 255. This leaves
+229,817 keys with at most **7,354,144** shift tests altogether. The
+[conditional bound](../lean/Fto/TwinFinishes.lean) needs only these
+unmarked tests instead of all 18,438,592. The external result for two
+length-12 solutions is slightly stronger because it also allows the
+edge offsets and multiple witnesses to resolve a key.

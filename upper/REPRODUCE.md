@@ -505,7 +505,7 @@ c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
 ./key_search 12 >key12.log
 python3 "$u/key_pages.py" --lean >native-keys.log
 python3 "$u/key_pages.py" --top 12 --lean >native-keys12.log
-for n in 12 13; do
+for n in 12 13 14; do
     ./key_search "$n" 1 11 --tails >"tails$n.log"
     python3 "$u/audit_tails.py" "$n" >"audit$n.log"
 done
@@ -524,4 +524,14 @@ relative thirteen-turn test from the committed shell rows.
 ```sh
 python3 "$u/relative_map.py"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.FastCount)
+```
+
+
+Recreate the alternate 12-turn pages from the depth-12 tail file. The
+original sparse pages determine the key order. Each alternate page imports
+its matching primary page and shares its ring and colours.
+
+```sh
+python3 "$u/paired_keys.py" >paired.log
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.TwinFinishes Fto.MarkedCount)
 ```
