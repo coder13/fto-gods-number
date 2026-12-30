@@ -382,6 +382,11 @@ primitive networks also passed. All 5,129 library jobs passed. The
 The [first 97 blocks](upper/results/fullmass096.log) account for
 271,239,853,972,354,560 difficult starts under the external checks.
 
+The [mixed checker](lean/Fto/MixedCensus.lean) merges the two witness
+types before counting. A trial passed on 9,898 keys. The kernel build
+passed 5,133 jobs. The [113-block rank-ten tally](upper/results/fullmass112.log)
+covers 315,155,751,728,785,920 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

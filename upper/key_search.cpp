@@ -237,7 +237,7 @@ State applyWord(State s, W w);
 #include "key_thirteen.hpp"
 void hit(U r, U c, const Colours &b, U d, W raw) {
     ++hits[d];
-    if (thirteen::active && d != 13)
+    if (thirteen::active && d != top)
         return;
     for (auto a : graph[r].images) {
         if (a.k < lo || a.k > hi)
@@ -341,13 +341,14 @@ int main(int argc, char **argv) {
         hi = std::stoul(argv[3]);
     }
     tailMode = argc > 4 && std::string(argv[4]) == "--tails";
-    thirteen::active = argc > 4 && std::string(argv[4]) == "--new13";
+    thirteen::extend = argc > 4 && std::string(argv[4]) == "--new14";
+    thirteen::active = thirteen::extend || (argc > 4 && std::string(argv[4]) == "--new13");
     if (argc == 6 && (tailMode || thirteen::active || std::string(argv[4]) == "--returns")) {
         jumpLimit = std::stoul(argv[5]);
         require(jumpLimit >= 3 && jumpLimit <= 8);
     }
     require(argc <= 4 || (argc == 5 && (tailMode || thirteen::active)) || jumpLimit);
-    require((thirteen::active ? top == 13
+    require((thirteen::active ? top == (thirteen::extend ? 14u : 13u)
              : tailMode       ? top >= 12 && top <= 14
                               : top <= 12) &&
             lo <= hi && hi <= 26);

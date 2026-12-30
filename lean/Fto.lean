@@ -1,3 +1,5 @@
+import Fto.MixedCensus
+import Fto.NonzeroCensus
 import Fto.ClippedRanks
 import Fto.FastMixed
 import Fto.BitPhysical
@@ -332,3 +334,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.ProductGraph.BitDownhill.combined_verified
 #print axioms Fto.Physical.ProductGraph.BitDownhill.finish
 #print axioms Fto.Physical.KeyBatch.FastMixed.allShifts
+#print axioms Fto.Physical.KeyBatch.MixedCensus.solved
+#print axioms Fto.Physical.KeyBatch.NonzeroCensus.join

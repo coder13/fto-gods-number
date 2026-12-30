@@ -13,7 +13,13 @@ std::vector<std::vector<uint16_t>> overlap(H);
 std::vector<U> offsets;
 std::vector<uint16_t> rowOf(C, 65535), product;
 std::ofstream result;
-bool active = false;
+bool active = false, extend = false;
+// A zero word count with a nonzero reference identifies a thirteen-turn
+// anchor outside the corner-separated set. Seek a fourteen-turn solution
+// whose radius-nine ball contains both exceptional corner rows in full.
+std::array<bool, C> safe;
+std::ofstream mixed;
+W pending = 0, paired = 0;
 void prepare() {
     std::vector<U> support;
     std::unordered_map<Colours, U, Hash> index;
@@ -55,6 +61,17 @@ void prepare() {
                 d[i] = perms[c][perms[support[j]][i]];
             product[c * 1260 + j] = index.at(d);
         }
+    if (extend) {
+        U count = 0;
+        for (U c = 0; c < C; ++c) {
+            safe[c] = rowOf[c] == 65535 && rowOf[flipCorner[c]] == 65535;
+            count += safe[c];
+        }
+        require(count == 9582);
+        mixed.open("mixed-" + std::to_string(lo) + "-" + std::to_string(hi) + ".bin",
+                   std::ios::binary);
+        require(bool(mixed));
+    }
     W prior = 0;
     for (U k = lo; k <= hi; ++k) {
         pool[k].reserve(M);
@@ -70,8 +87,21 @@ void prepare() {
             require(pool[k].emplace(b, Set{}).second);
             ++prior;
         }
+        if (extend) {
+            std::ifstream extra("unpaired" + std::to_string(k) + ".bin", std::ios::binary);
+            require(bool(extra));
+            while (extra.peek() != EOF) {
+                Colours b;
+                Set s;
+                load(extra, b);
+                load(extra, s.ref);
+                pending += s.ref != 0;
+                require(pool[k].emplace(b, std::move(s)).second);
+                ++prior;
+            }
+        }
     }
-    result.open("new13-" + std::to_string(lo) + "-" + std::to_string(hi) + ".bin",
+    result.open("new" + std::to_string(top) + "-" + std::to_string(lo) + "-" + std::to_string(hi) + ".bin",
                 std::ios::binary);
     require(bool(result));
     std::cout << "prior " << prior << " offsets " << T << " disjoint " << empty << std::endl;
@@ -81,7 +111,14 @@ void visit(U k, const Colours &b, U t, U edge, const Sym &g, W raw) {
     auto [it, first] = pool[k].try_emplace(b);
     auto &a = it->second;
     U n = T;
-    if (!first) {
+    bool tail = !first && !a.words;
+    if (tail) {
+        if (!a.ref || !safe[deltaCorner(t, a.ref)])
+            return;
+        a.ref = 0;
+        ++paired;
+        n = 0;
+    } else if (!first) {
         if (!a.ref || (a.words >= 2 && a.left.empty()))
             return;
         U c = deltaCorner(t, a.ref), e = diffEdge[wordEdge(a.ref)][edge];
@@ -104,32 +141,40 @@ void visit(U k, const Colours &b, U t, U edge, const Sym &g, W raw) {
             return;
         n = a.left.size();
     }
-    ++a.words;
+    if (!tail)
+        ++a.words;
     W shift = tree[nodeOf[81 * t + edge]].word, sol = 1;
     if (first)
         a.ref = shift;
-    for (U i = 0; i < 13; ++i, raw >>= 4)
+    for (U i = 0; i < top; ++i, raw >>= 4)
         sol = (sol << 4) | (g.m[raw & 15] ^ 8);
     State x = base[k];
     std::copy_n(solved.begin(), 24, x.begin());
     for (U j = 0; j < 12; ++j)
         x[bs[j]] = b[j];
     require(applyWord(applyWord(x, shift), sol) == frames[g.frame]);
-    result.put(k);
-    result.write((const char *)b.data(), 12);
-    result.write((const char *)&shift, 8);
-    result.write((const char *)&sol, 8);
-    result.put(g.frame);
-    result.write((const char *)&n, 4);
+    auto &out = tail ? mixed : result;
+    out.put(k);
+    out.write((const char *)b.data(), 12);
+    out.write((const char *)&shift, 8);
+    out.write((const char *)&sol, 8);
+    out.put(g.frame);
+    out.write((const char *)&n, 4);
 }
 void report() {
+    if (extend) {
+        mixed.flush();
+        require(bool(mixed));
+        std::cout << "mixed candidates " << pending << " paired " << paired << " left "
+                  << pending - paired << std::endl;
+    }
     result.flush();
     require(bool(result));
     W total = 0, missing = 0, full = 0, single = 0, pair = 0, three = 0, words = 0;
     for (U k = lo; k <= hi; ++k) {
         W hits = 0;
         for (auto &[b, a] : pool[k]) {
-            if (!a.ref)
+            if (!a.words)
                 continue;
             ++hits;
             words += a.words;

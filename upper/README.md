@@ -1678,3 +1678,48 @@ two-sided counts under those assumptions are
 [271,239,853,972,354,560](results/fullmass096.log) through block 96.
 The 3,178,496 slots in this prefix have different weights. The resulting
 23.47% measures difficult starts, not progress through the formal proof.
+
+## Combining 13-turn and 14-turn solutions
+
+The [mixed census](../lean/Fto/MixedCensus.lean) uses the same ordered
+list as the thirteen-turn search. A marked lane can be justified by two
+13-turn solutions, or by a 13-turn solution and a 14-turn solution.
+The marker is a bitwise union. Filtering the original list preserves its
+order and counts a key at most once. [NonzeroCensus](../lean/Fto/NonzeroCensus.lean)
+combines the two disjoint ring ranges. The library passed 5,133 jobs.
+The trial on ring 6, page 1 checked 9,898 marked keys, including 2,113
+from the mixed test. This is a trial on partial input, excluded from
+the published aggregate pending complete lists and uniqueness checks.
+
+The short and long native 13-turn searches leave 1,001,902 keys with
+only one qualifying corner class. The [extension](key_thirteen.hpp)
+tries a 14-turn solution on each of these. Two relative corner rows
+must each be entirely inside the radius-nine ball. For previously unseen
+keys it separately records new 14-turn solutions, keeping only witnesses
+which improve the intersection of the 2,489 exceptional shifts.
+
+Run after generating the seven and long13 inputs. The last command is
+an optional trial while the extension runs, using only complete records.
+The full mixed page export requires the final report.
+
+```sh
+c++ -std=c++17 -O3 upper/key_search.cpp -o data/upper/native14
+cd data/upper
+python3 -B ../../upper/fourteen.py
+(cd fourteen && ../native14 14 1 26 --new14 8 >new14.log)
+python3 -B ../../upper/mixed_census.py --trial 6 1
+```
+
+## Rank-ten checkpoint through block 112
+
+The [105-block tally](results/fullmass104.log) reached 293,304,251,788,439,040
+distinct difficult starts. The [next 8 blocks](results/all105-113.log)
+included one pointwise check. All 3,702,784 slots through block 112
+passed the [initial sieve](results/blocks112.log), [refinement](results/refine112.log)
+or later stages. The [overlap-adjusted tally](results/fullmass112.log)
+is 315,155,751,728,785,920 of 1,155,720,372,584,474,880 difficult starts
+(27.27%). This is external coverage using the nine-turn return database.
+The [remote plan producer](remote_plans.py) can prepare subsequent blocks
+beside the CUDA worker. It checks the input digest, slot order and plan
+lengths, then publishes a ready file for the existing worker. The local
+copy operation validates each input before the result fetcher uses it.
