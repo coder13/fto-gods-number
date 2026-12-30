@@ -1,0 +1,67 @@
+"""Compare conservative 22-turn coverage totals. Run from any directory."""
+from pathlib import Path
+import sys
+
+directory = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent/'results'
+totals = {134217727: 158645329920000, 26138916: 70355755008000, 76929280: 51387291648000}
+
+def rows(name):
+    return [s.split() for s in (directory/name).read_text().splitlines()]
+
+def read_gpu(name, d, multi):
+    data=rows(name)
+    left={}
+    depth={}
+    complete=0
+    for r in data:
+        if r[0] in ('depth','best_depth'):
+            z=int(r[1])
+            assert 0 <= z <= d or z==17
+            assert z not in depth
+            depth[z]=int(r[3])
+            if multi:
+                assert 0 <= int(r[5]) <= depth[z]
+                complete+=int(r[5])
+        if r[0]=='mask':
+            m,n,c,u=map(int,r[1::2])
+            assert totals[m]==n==c+u and 0<=u<=n
+            left[m]=u
+    assert sum(depth.values())==170016000 and left.keys()==totals.keys()
+    assert sum(int(r[-1]) for r in data if r[0] in ('depth','best_depth'))==left[134217727]
+    assert sum(depth[k] for k in range(11))==6858526
+    if multi:
+        assert data[0]==['slots','96','audited',str((d-11)*6)]
+        assert ['complete',str(complete),'partial',str(170016000-complete-depth[17]),'absent',str(depth[17])] in data
+    return depth,left
+
+def cpu(d):
+    data=rows('anchors%d.log'%d)
+    return {m:int([r for r in data if r[0]==k][-1][-1]) for k,m in zip(('all','selected','extended'),totals)}
+
+def check():
+    reference={d:cpu(d) for d in (12,13)}
+    def baseline(name):
+        return [r for r in rows(name) if r[0] not in ('anchors','length-13')]
+    assert baseline('anchors13.log')==baseline('anchors13-baseline.log')
+    previous=None
+    for d in range(12,17):
+        fname='multi%d.log'%d
+        if not (directory/fname).exists():
+            assert d==16
+            break
+        hist,left=read_gpu(fname,d,True)
+        if d<=15:
+            first,one=read_gpu('single%d.log'%d,d,False)
+            assert first==hist
+            assert all(left[k]<=one[k] for k in totals)
+        if d in reference:
+            assert all(left[k]>=reference[d][k] for k in totals)
+        if previous:
+            old,before=previous
+            assert all(hist[k]==old[k] for k in range(d))
+            assert all(left[k]<=before[k] for k in totals)
+        previous=(hist,left)
+        print(d, 'covered',totals[134217727]-left[134217727],'unchecked on ten labels',left[76929280])
+
+if __name__=='__main__':
+    check()

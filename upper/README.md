@@ -181,3 +181,57 @@ used all 16 turns and 12 final frames. [None fit in ten turns](results/tailcheck
 even when testing only the ordinary colours from solved. This rules out
 shortening these particular shifts in isolation. A different anchor or
 a reduction at a word boundary could still work.
+
+## GPU intersection experiment
+
+[long.cu](long.cu) follows the radius-zero A-block traversal. In single mode
+it keeps one shortest anchor per normalized orbit, breaking ties by edge
+offset. In multi mode it keeps the least (length, offset, corner) in each
+of 96 slots per orbit. Each complete shift index is assigned deterministically
+to a slot. Collisions discard witnesses. A surviving witness always retains
+its exact index. For a corner row, [intersect.cuh](intersect.cuh) intersects
+81-bit sets of shifts left uncovered by each retained anchor.
+
+| Maximum prefix | Coverage of T with one anchor | Coverage of T with up to 96 | Left in ten labels with up to 96 |
+| ---: | ---: | ---: | ---: |
+| 12 | [37,472,573,516,576](results/single12.log) | [37,472,954,835,370](results/multi12.log) | 41,500,589,304,730 |
+| 13 | [68,249,382,907,631](results/single13.log) | [68,295,803,705,790](results/multi13.log) | 31,622,256,008,945 |
+| 14 | [100,713,764,795,036](results/single14.log) | [105,428,246,973,840](results/multi14.log) | 19,449,947,410,680 |
+| 15 | [109,559,627,437,532](results/single15.log) | [126,564,318,476,205](results/multi15.log) | 12,129,159,032,153 |
+
+The uncapped CPU traversal covers 1,272,098 more positions at depth 12
+and 158,267,984 more at depth 13 than the 96-slot experiment. At depths
+12 through 14 two different CPU/GPU split points produced the same final
+totals. The 15-move computation checked 24 sampled orbits directly on CPU
+using individual distances instead of bit intersections. These checks do
+not certify every step of the GPU execution. The [Lean intersection
+theorem](../lean/Fto/Multi.lean) applies to verified words and the kernel's
+own coordinate tables. No CUDA output is assumed by that theorem.
+
+The logs use depth 17 as the sentinel for an orbit with no anchor. The
+aggregates above pertain only to the indicated word families. Even perfect
+radius-zero coverage of the positions reachable in 22 under that restriction
+would leave 2,095,971,260,950 targets outside the restricted 22-ball,
+according to the [published layers](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
+Improving the global bound requires additional paths or avoiding these
+endpoints.
+
+## Two limits on symmetry shortcuts
+
+[move_symmetry.py](move_symmetry.py) checks the product orders of directed
+moves on native sites. All 60 site columns can be distinguished using just
+the solved colours and their 16 neighbours, so the orders also hold on
+ordinary legal positions. Preserving the pair orders allows 96 move maps.
+One triple cuts that to 48. The existing generators realize
+[all 576 combinations](results/move_symmetry.log) of these maps and solved
+frames. This constrains symmetries with a fixed permutation of move names.
+
+[normalizer.py](normalizer.py) tests using some of the nine entrance
+turns at the solved end, while retaining the 23-turn guarantee for T.
+For this test each solved-end word maps every centre triple as a whole to
+a centre triple. This ensures its action is independent of the permutation
+of identical centres in the unknown 23-turn word. Even choosing the most
+favourable opposite-side multiplicities, the
+[union bound](results/normalizer.log) leaves at least
+903,277,422,530,991,360 positions outside those entrances. Neither test
+limits approaches that use the specific labelled action of a solution.

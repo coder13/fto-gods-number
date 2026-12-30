@@ -110,3 +110,12 @@ blocks and commuting opposite turns admit a normal form
 (`anchorPrefix`). These proofs describe the mathematical pruning rules.
 The implementations in Rust and CUDA and their numerical tallies still
 require external checks.
+
+[Multi.lean](Fto/Multi.lean) proves a conservative intersection rule for any
+list of solution lengths and A displacements. `Multi.masked` reduces an orbit
+to rows and offsets still to be verified. With a 12-move anchor,
+`Multi.orbit` starts with at most 32 offsets. `Multi.threeAnchors` checks a
+concrete mixed-cost example. A base solved in 12 moves plus solutions in
+14 moves at native displacements `[13,2,13]` and `[0,1,0,1]` cover an orbit.
+Each single extra solution leaves 11 offsets from the original 32. The two
+lists of survivors are disjoint.

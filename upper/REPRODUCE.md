@@ -130,3 +130,27 @@ files for the optional GPU calculation. The `probe` binary is a diagnostic
 for the TNoodle comparison. It expects one 72-digit fixed-corner position
 in the pinned solver's sticker convention and a populated `local-tables`
 directory relative to the working directory.
+
+## GPU anchor and intersection checks
+
+Use `anchors.bin` and, for multi mode, `relative.bin` from the export step.
+Use the correct GPU architecture for your device. On the RTX 3050 the
+following commands run from the data directory with the variables above.
+Run only one multi job at once. A 96-slot job uses about 4.7 GB of GPU
+memory. The output counts files and intermediate binaries stay in the data
+directory. The optional `-DDEEP` moves the CPU/GPU split from depth 8 to 9.
+
+```sh
+nvcc -std=c++17 -O3 -arch=sm_86 "$u/long.cu" -o single
+nvcc -std=c++17 -O3 -arch=sm_86 -DDEEP -DMULTI=96 "$u/long.cu" -o multi
+for k in 10 12 13 14 15; do ./single "$k" >"single$k.log"; done
+for k in 12 13 14 15; do ./multi "$k" >"multi$k.log"; done
+python3 "$u/check_census.py" .
+python3 "$u/move_symmetry.py"
+python3 "$u/normalizer.py" joint.bin
+```
+
+The comparison requires the CPU logs from the anchor section. With no
+argument, `check_census.py` reads the small logs in `upper/results`. Model
+checks, raw layer counts and total comparisons deliberately fail on a
+mismatch. Use standard Python with assertions enabled.

@@ -59,6 +59,25 @@ check the resulting intersections independently.
 coverage total. All 115 Lean build tasks passed. The enumerations are
 external to the kernel and the global bound of 32 is open.
 
+## GPU coverage and search limits
+
+**Completed.** [GPU intersections](upper/README.md#gpu-intersection-experiment)
+with at most 96 anchors through 15 turns cover 126,564,318,476,205 target
+positions in 22. [Multi.lean](lean/Fto/Multi.lean) proves a conservative
+intersection theorem in the native model. The normalizer and move-map
+experiments bound two proposed symmetry shortcuts.
+
+**In progress.** Search through 16 turns and test first-return words
+that temporarily leave the target.
+
+**Next.** Compare runs with and without paths outside radius one on
+the same exact target set.
+
+**Acceptance checks.** The Lean build passed 117 tasks. The GPU tallies
+pass `python3 upper/check_census.py`. CPU sample replays cover six
+orbits for each nontrivial minimum anchor length in each multi log.
+The 22-turn finish and the global 32-turn theorem remain open.
+
 ## Lower-bound status
 
 The solver foundation is working. One recorded result from the earlier campaign is:

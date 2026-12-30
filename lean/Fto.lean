@@ -1,3 +1,4 @@
+import Fto.Multi
 import Fto.Coverage
 import Fto.HA
 import Fto.Pair
@@ -45,3 +46,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Coverage.Cursor.orbit
 #print axioms Fto.Coverage.Cursor.eleven
 #print axioms Fto.Coverage.Cursor.twoTwelves
+
+#print axioms Fto.Multi.masked
+#print axioms Fto.Multi.orbit
+#print axioms Fto.Multi.threeAnchors
