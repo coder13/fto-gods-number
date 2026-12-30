@@ -1163,3 +1163,34 @@ uses 24,705,486 saved witnesses on 1,971,675 partial keys. Of the same
 4,230 starts, 3,408 remain when only complete keys count and twelve
 remain when partial keys count too. These starts have direct certificates
 independently of the comparison.
+
+## The complete mixed-depth comparison
+
+Take **all** starts with one side at distance eleven and one at ten,
+with no signature cutoff. The [join](results/mixed.log) matches 47,658
+depth-ten slots against the 81 lifts of each of the three depth-eleven
+slots. Minimizing the edge permutation first reduces the number of
+symmetries that need the centre comparison. Ties at the least full
+tuple give the stabilizer order. The [native orbit audit](results/mixed-check.log)
+independently recovers 75,659 orbits with a total of **41,153,495,040**
+fixed-corner starts over both orders. The old 144 bases at (11,11)
+are handled separately.
+
+The twelve rotations of each orbit representative require 907,908
+rows with 960 corners each. The [depth-fifteen comparison](results/mixed-transfer.log)
+uses nine-turn returns. Complete keys miss 458 of the 871,591,680 tests.
+Testing the exact shift against partial keys covers 457 more. The last
+case expands to twelve starts, precisely rows 4032 through 4043 of
+[SharedRoutes](../lean/Fto/SharedRoutes.lean) using zero-based numbering.
+Each has a verified solution of length 32. This gives coverage of the
+mixed branch under the external search and identification assumptions.
+
+[Fold.expand](../lean/Fto/Fold.lean) proves the symmetry reduction for
+any bound. Two packed corner columns locate all possible normalized
+corners in a block of 960 of the 11,520 stored corner rows.
+[Mixed.residual32](../lean/Fto/Mixed.lean) checks the remaining representative
+against row 4042. Mixed.reduce32 allows a transfer to a previously proved
+key or a pointwise hit on a valid list of anchors. One comparison with
+the eleven side first suffices. The census inclusion, validation of the
+external transfers, the general 23-turn finish and the (10,10) branch
+are premises. The latter contains 1,155,720,331,430,841,600 starts.

@@ -243,6 +243,14 @@ seven- and nine-turn tables. [Nine-turn depth fifteen](upper/results/orbit9-15-f
 leaves 755,898,884,760 positions on eleven labels. The exact shift check
 leaves twelve of the 4,230 previously solved starts.
 
+The [mixed-depth comparison](upper/results/mixed-check.log) accounts for
+all 41,153,495,040 (11,10) and (10,11) positions under the external search
+assumptions. One retained miss maps to a checked 32-turn solution.
+[Fold.expand](lean/Fto/Fold.lean) proves the twelve-rotation reduction.
+[Mixed.reduce32](lean/Fto/Mixed.lean) handles both orders given a single
+comparison, verified transfers, the 23-turn finish and the (10,10) case.
+The full build passed 3,587 jobs.
+
 **In progress.** Extend the native 13-turn census, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

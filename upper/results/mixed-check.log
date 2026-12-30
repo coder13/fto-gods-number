@@ -1,0 +1,4 @@
+orbits 75659 weights [(72, 8), (144, 140), (288, 2246), (576, 73265)] positions 41153495040
+mixed retained 1 expanded 12 sha256 9a9ed82175be488350e41dd73cc4a30ad37ad635fa7aa8e0a3f5fedfaf421bda
+fold32-lazy retained 1 expanded 12 sha256 9a9ed82175be488350e41dd73cc4a30ad37ad635fa7aa8e0a3f5fedfaf421bda
+shared rows [4032, 4033, 4034, 4035, 4036, 4037, 4038, 4039, 4040, 4041, 4042, 4043] lengths [(32, 12)]

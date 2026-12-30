@@ -100,6 +100,10 @@ impl Transport {
         }
     }
 
+    pub(super) fn corner_products(&self, pc0: usize) -> &[u16; FIXED] {
+        &self.products[pc0]
+    }
+
     pub(super) fn intersect(
         &self,
         q: usize,

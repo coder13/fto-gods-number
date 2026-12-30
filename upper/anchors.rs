@@ -1083,7 +1083,7 @@ mod transfer;
 mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
-        Some("--transfer" | "--transport") => return transfer::run(),
+        Some("--transfer" | "--transport" | "--partial" | "--lazy") => return transfer::run(),
         Some("--physical-routes") => return recover::physical_routes(),
         Some("--requests") => return recover::prepare(false),
         Some("--finish-requests") => return recover::prepare(true),

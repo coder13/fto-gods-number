@@ -1,3 +1,5 @@
+import Fto.Mixed
+import Fto.Fold
 import Fto.ReturnComplete
 import Fto.ExtendedRoutes
 import Fto.LongFamily
@@ -237,3 +239,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.completeCensus
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.remainingBound
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.complete32
+#print axioms Fto.Fold.expand
+#print axioms Fto.Mixed.residual32
+#print axioms Fto.Mixed.hit
+#print axioms Fto.Mixed.mixed
+#print axioms Fto.Mixed.reduce32

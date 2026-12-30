@@ -1026,3 +1026,29 @@ python3 "$u/families.py" open-orbit9-repeat-away-counts15-96.bin >orbit9-15-fami
 python3 "$u/partial_check.py" point16 open-orbit9-repeat-away-counts15-96.bin | diff - "$u/results/point16-partial15.log"
 python3 "$u/check_census.py"
 ```
+
+### All mixed depths and partial-key transport
+
+From data/upper, rebuild fold and anchors. Keep mask0.bin, phase1.bin,
+the depth-fifteen orbit9 files including .partial, and the earlier
+deep0-bases.txt and fold32.txt files in place. The lazy mode stops taking
+new words after every corner has a complete-key hit. Both modes then
+test the exact shifts on the remaining corners.
+
+```sh
+db=open-orbit9-repeat-away-counts15-96.bin
+for mode in partial lazy; do
+    "$bin/anchors" "--$mode" --left "fold32-$mode-left.txt" fold32.txt "$db" >"fold32-$mode.log"
+    cmp "fold32-$mode.log" "$u/results/fold32-$mode.log"
+done
+cmp fold32-partial-left.txt fold32-lazy-left.txt
+"$bin/fold" expand fold32-lazy-left.txt >fold32-lazy-expanded.txt
+"$bin/fold" join eleven deep0-bases.txt >mixed.txt 2>mixed.log
+shasum -a 256 -c "$u/results/mixed.sha256"
+"$bin/anchors" --lazy --left mixed-left.txt mixed.txt "$db" >mixed-transfer.log
+"$bin/fold" expand mixed-left.txt >mixed-expanded.txt 2>mixed-expand.log
+cmp mixed-transfer.log "$u/results/mixed-transfer.log"
+cmp mixed-expanded.txt fold32-lazy-expanded.txt
+python3 "$u/check_mixed.py" | diff - "$u/results/mixed-check.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Mixed Fto)
+```

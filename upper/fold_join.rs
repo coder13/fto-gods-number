@@ -1,10 +1,11 @@
 // fold join K DIRECT [TABLE_LIMIT] > folded.txt
+// fold join eleven DIRECT > folded.txt uses all 25,085,166 depth-ten slots.
 // Input: thin{TABLE_LIMIT}.txt and routes{TABLE_LIMIT}.log, default TABLE_LIMIT=K.
 // Like exceptions --through K --bases followed by fold bases, without
 // materializing all physical bases or all transformed AE projections.
 use super::{base, parse, Motion};
 use omelettehedron::{
-    coord::{mset, triple_pieces, Coords},
+    coord::{mset, triple_pieces, Coords, N_ECOSET},
     cube::{Cube, SWAP_AB},
     sym::{edge_syms, syms},
     tables::{AeIndex, AeSym},
@@ -17,50 +18,61 @@ use std::{
 
 pub(super) fn run(args: &[String], ops: &[Motion]) {
     assert!((4..=5).contains(&args.len()));
-    let k: usize = args[2].parse().unwrap();
+    let mixed = args[2] == "eleven";
+    let k: usize = if mixed { 1 } else { args[2].parse().unwrap() };
     let table = args.get(4).map_or(k, |s| s.parse().unwrap());
-    assert!(k <= table && (32..=64).contains(&table));
+    assert!(if mixed {
+        args.len() == 4
+    } else {
+        k <= table && (32..=64).contains(&table)
+    });
     let direct: BTreeSet<_> = fs::read_to_string(&args[3])
         .unwrap()
         .lines()
         .map(parse)
         .collect();
     assert_eq!(direct.len(), 144);
-    let report = fs::read_to_string(format!("routes{table}.log")).unwrap();
-    let mut rows = report
-        .lines()
-        .skip_while(|s| !s.starts_with("pairs "))
-        .skip(1);
-    let expected: Vec<_> = (0..=k)
-        .map(|i| {
-            let row: Vec<usize> = rows
-                .next()
-                .unwrap()
-                .split_whitespace()
-                .map(|v| v.parse().unwrap())
-                .collect();
-            assert_eq!(row.len(), 4);
-            assert_eq!(row[0], i);
-            row[2]
-        })
-        .collect();
+    let expected = if mixed {
+        // The independent joint census counts each order separately.
+        vec![138240, 2 * 20576747520]
+    } else {
+        let report = fs::read_to_string(format!("routes{table}.log")).unwrap();
+        let mut rows = report
+            .lines()
+            .skip_while(|s| !s.starts_with("pairs "))
+            .skip(1);
+        (0..=k)
+            .map(|i| {
+                let row: Vec<usize> = rows
+                    .next()
+                    .unwrap()
+                    .split_whitespace()
+                    .map(|v| v.parse().unwrap())
+                    .collect();
+                assert_eq!(row.len(), 4);
+                assert_eq!(row[0], i);
+                row[2]
+            })
+            .collect()
+    };
 
     let ix = AeSym::new(true);
     let mut slots = vec![(4121835715, 0), (4124943795, 0), (4127405819, 0)];
     let mut ids: HashSet<_> = slots.iter().map(|p| p.0).collect();
-    for line in fs::read_to_string(format!("thin{table}.txt"))
-        .unwrap()
-        .lines()
-    {
-        let (id, w) = line.split_once(' ').unwrap();
-        let id: usize = id.parse().unwrap();
-        let w: usize = w.parse().unwrap();
-        assert!(ids.insert(id) && (1..=table).contains(&w));
-        if w <= k {
-            slots.push((id, w));
+    if !mixed {
+        for line in fs::read_to_string(format!("thin{table}.txt"))
+            .unwrap()
+            .lines()
+        {
+            let (id, w) = line.split_once(' ').unwrap();
+            let id: usize = id.parse().unwrap();
+            let w: usize = w.parse().unwrap();
+            assert!(ids.insert(id) && (1..=table).contains(&w));
+            if w <= k {
+                slots.push((id, w));
+            }
         }
     }
-
     // One side costs at most floor(K/2). By swapping sides and acting
     // by a class-preserving pair, move it to a decoded slot. The choice
     // of initial piece in each triple accounts for all 3^4 lifts.
@@ -103,6 +115,28 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let s = syms();
     let es = edge_syms();
     assert_eq!(s.pairs.len(), 288);
+    if mixed {
+        // Only the three depth-eleven slots are possible first sides.
+        // Mark whole compatible edge orbits before scanning the slot file.
+        assert_eq!(low.len(), 3 * 81);
+        let mut wanted = vec![false; N_ECOSET];
+        for &(e, b) in partners.keys() {
+            for &(g, t) in &s.pairs {
+                let (f, h) = es.apply_e(g as usize, t as usize, e, b);
+                wanted[f as usize * 8 + (h & 7) as usize] = true;
+            }
+        }
+        let mask = fs::read("mask0.bin").unwrap();
+        assert_eq!(mask.len(), 25085166 * 5);
+        for row in mask.chunks_exact(5) {
+            let slot = u32::from_le_bytes(row[..4].try_into().unwrap()) as usize;
+            if wanted[slot % N_ECOSET] {
+                assert!(ids.insert(slot));
+                slots.push((slot, 1));
+            }
+        }
+        eprintln!("matched depth-ten slots {}", slots.len() - 3);
+    }
     for &(slot, w) in &slots {
         let (a, e, b) = ix.decode(slot);
         let labels = mset().unrank(a);
@@ -122,6 +156,25 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     let mut counts = vec![0usize; k + 1];
     let mut reps = 0;
     for (key, y, w) in low {
+        if !partners[&key].iter().any(|&(_, v)| w + v <= k) {
+            continue;
+        }
+        // The edge permutation is independent of the partner colouring.
+        // Only motions giving the least edge array can attain the minimum
+        // tuple. Count all ties at that minimum to get the stabilizer size.
+        let mut candidates = Vec::new();
+        let mut edge = [u8::MAX; 12];
+        let sample = y.to_stickers();
+        for g in ops {
+            let ep = Cube::from_stickers(&base(g.apply(&sample))).unwrap().ep;
+            if ep < edge {
+                edge = ep;
+                candidates.clear();
+            }
+            if ep == edge {
+                candidates.push(g);
+            }
+        }
         for &(xa, v) in &partners[&key] {
             let cost = w + v;
             if cost > k {
@@ -133,13 +186,16 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
             assert_eq!(raw, base(raw));
             let mut stabilizer = 0;
             let mut least = None;
-            for g in ops {
+            for g in &candidates {
                 let t = base(g.apply(&raw));
-                stabilizer += usize::from(t == raw);
                 let c = Cube::from_stickers(&t).unwrap();
+                assert_eq!(c.ep, edge);
                 let key = (c.ep, c.xa, c.xb);
                 if least.as_ref().is_none_or(|&(old, _)| key < old) {
                     least = Some((key, t));
+                    stabilizer = 1;
+                } else if least.unwrap().0 == key {
+                    stabilizer += 1;
                 }
             }
             assert!(stabilizer > 0 && 576 % stabilizer == 0);
