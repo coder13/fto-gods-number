@@ -1142,3 +1142,24 @@ mkdir -p long23
 )
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.LongList Fto)
 ```
+
+### Spatial extension and GPU returns
+
+Repeat the spatial loop for min14 and min15 with the same depth-fifteen
+database. Run the following checks from data/upper. The two CUDA binaries
+use the open-jump and partial-output options described above.
+
+```sh
+python3 -B "$u/check_spatial.py" 15 | diff - "$u/results/spatial15.log"
+for run in 9-16 10-12 10-13 10-14; do
+    n=${run%-*}
+    d=${run#*-}
+    "./orbit$n" "$d" >"orbit$run.log"
+    file="open-orbit$n-repeat-away-counts$d-96.bin"
+    shasum -a 256 -c "$u/results/orbit$run.sha256"
+    python3 "$u/families.py" "$file" >"orbit$run-families.log"
+    cmp "orbit$run-families.log" "$u/results/orbit$run-families.log"
+done
+python3 "$u/partial_check.py" point16 open-orbit9-repeat-away-counts16-96.bin | diff - "$u/results/point16-partial16.log"
+python3 "$u/check_census.py"
+```

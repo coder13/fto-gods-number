@@ -1,0 +1,14 @@
+rep32 tests 4377600 partial 460 left 1 endpoints 21609 to 2568
+repeleven tests 871591680 partial 458 left 1 endpoints 4371956 to 543034
+previous through 11 379425600000
+mixed retained 1 expanded 12 sha256 9a9ed82175be488350e41dd73cc4a30ad37ad635fa7aa8e0a3f5fedfaf421bda
+repmin12 partial 0 marginal 958201436160 shared reps 5114 overlap 2756367360 added 955445068800 cumulative 1334870668800
+repmin12 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+repmin13 partial 0 marginal 98072432640 shared reps 360 overlap 199065600 added 97873367040 cumulative 1432744035840
+repmin13 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+repmin14 partial 0 marginal 542007659520 shared reps 1667 overlap 895104000 added 541112555520 cumulative 1973856591360
+repmin14 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+repmin15 partial 0 marginal 1639785738240 shared reps 3474 overlap 1920983040 added 1637864755200 cumulative 3611721346560
+repmin15 retained 0 expanded 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+shared rows [4032, 4033, 4034, 4035, 4036, 4037, 4038, 4039, 4040, 4041, 4042, 4043] lengths [(32, 12)]
+union 3611721346560

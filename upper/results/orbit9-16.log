@@ -1,0 +1,23 @@
+slots 96 audited 30
+depth 0 orbits 1 full 1 missed 0
+depth 1 orbits 8 full 8 missed 0
+depth 2 orbits 48 full 48 missed 0
+depth 3 orbits 288 full 288 missed 0
+depth 4 orbits 1704 full 1704 missed 0
+depth 5 orbits 8928 full 8928 missed 0
+depth 6 orbits 33976 full 33976 missed 0
+depth 7 orbits 120573 full 120573 missed 0
+depth 8 orbits 549432 full 549432 missed 0
+depth 9 orbits 2159218 full 2159218 missed 0
+depth 10 orbits 6918902 full 6918902 missed 0
+depth 11 orbits 18613641 full 18613641 missed 0
+depth 12 orbits 36089049 full 36083955 missed 13000
+depth 13 orbits 50563341 full 50093009 missed 22214187
+depth 14 orbits 38918556 full 27278534 missed 22904898063
+depth 15 orbits 14283410 full 288397 missed 695774709083
+depth 16 orbits 1746669 full 0 missed 773789356330
+depth 17 orbits 8256 full 0 missed 7703838720
+complete 142150614 partial 27857130 absent 8256
+mask 134217727 total 158645329920000 covered 157145134890617 left 1500195029383
+mask 26138916 total 70355755008000 covered 69467235867650 left 888519140350
+mask 76929280 total 51387291648000 covered 50614408618267 left 772883029733

@@ -1288,3 +1288,23 @@ length at most twelve from an A shift of each key. The subgroup bound
 adds at most eleven from any other shift. Thus 1,901,840 distinct keys
 have a checked 23-turn finish, leaving at most 4,011,760 exceptional
 keys on this family. This is a separate budget from the 22-turn family.
+
+## Minimum fifteen and deeper returns
+
+The [extended audit](results/spatial15.log) finds no remaining rows at
+minimum 14 or 15. The cumulative count is **3,611,721,346,560 distinct
+starts** after removing overlaps, including the mixed branch, direct
+cases and combined cutoff of 48. The new layers use the same nine-turn
+return database at prefix depth fifteen.
+
+At prefix depth sixteen the [nine-turn search](results/orbit9-16-families.log)
+has complete 22-turn coverage on 3,692,138 of the 4,065,600 short keys.
+It leaves 184,078,938,424 of 74,494,328,832,000 short target positions
+unchecked. [Pointwise lookups](results/point16-partial16.log) also cover
+all 4,230 starts in the earlier direct replay test. These positions were
+already in the total above. The GPU witnesses and the all-shift keys
+proved in Lean use different representations and cannot be added.
+
+The [ten-turn return search at depth fourteen](results/orbit10-14-families.log)
+leaves 2,941,211,710,256 short targets. Its counts through depth fourteen
+pass the histogram and nested search checks in check_census.py.

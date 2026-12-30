@@ -280,6 +280,12 @@ keys on the other sixteen labels at budget 23. The kernel bounds exceptional
 long keys by 4,011,760. The [replay histogram](upper/results/long23-pages.log)
 agrees with the GPU. The full build passed 4,679 jobs.
 
+[Minimum fifteen](upper/results/spatial15.log) brings external coverage
+to 3,611,721,346,560 starts. [Nine-turn depth sixteen](upper/results/orbit9-16-families.log)
+leaves 184,078,938,424 unchecked positions on the eleven short shapes.
+All 4,230 earlier direct cases pass the new pointwise test. The nested
+census checks passed through ten-turn depth fourteen.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
