@@ -1,3 +1,8 @@
+import Fto.BitPhysical
+import Fto.BitDownhill
+import Fto.MixedCheck
+import Fto.LongPaired
+import Fto.LongTail
 import Fto.SecondCensus
 import Fto.SecondList
 import Fto.Reduced32
@@ -316,3 +321,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Extended23.census
 #print axioms Fto.Physical.KeyBatch.Extended23.outstanding
 #print axioms Fto.Physical.KeyBatch.Extended23.finish32
+#print axioms Fto.Physical.KeyBatch.LongTail.reduce
+#print axioms Fto.Physical.KeyBatch.LongPaired.covered
+#print axioms Fto.Physical.KeyBatch.Mixed.allShifts
+#print axioms Fto.BitRoute.source_lt
+#print axioms Fto.Physical.ProductGraph.BitDownhill.downhill
+#print axioms Fto.Physical.ProductGraph.BitDownhill.physical

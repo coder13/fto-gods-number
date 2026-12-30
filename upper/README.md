@@ -1593,3 +1593,42 @@ In the separate rank-ten search all [first 57 blocks](results/blocks056.log)
 passed after [refinement](results/refine056.log) and the
 [all-shape pass](results/all49-57.log). The [two-sided tally](results/fullmass056.log)
 is 159,955,290,494,876,160 difficult starts under the external assumptions.
+
+## Verifying packed descent in Lean
+
+The [downhill theorem](../lean/Fto/BitDownhill.lean) now accepts one
+packed comparison per centre row. Each row has 2,956,800 edge indices.
+Four natural numbers encode its four binary rank digits. The
+[borrow calculation](../lean/Fto/RankPlanes.lean) marks all indices
+that have a lower successor. The scan also permits a high rank or one
+of the 27 exact seed slots. Every other index needs a decreasing move.
+
+[BitRoute](../lean/Fto/BitRoute.lean) proves that the same source bit
+is used for every digit and every label through a list of swaps.
+The test of the live range excludes padding. [EdgePlanes](../lean/Fto/EdgePlanes.lean)
+builds the physical edge labels from periodic bit patterns for the
+three interleavings and the four reversal signs. [StepPlanes](../lean/Fto/StepPlanes.lean)
+pulls them through a turn and the centre correction. For each face,
+[BitLabels](../lean/Fto/BitLabels.lean) compares all three possible
+cyclic shifts, requiring one to work at all twelve edge sites.
+[BitPhysical](../lean/Fto/BitPhysical.lean) then certifies a network
+without any assumption on the permutation generator.
+
+These theorems describe the checker. The 22,336 concrete transitions,
+rank data and comparisons remain to be supplied. In particular the
+[seven different centre witnesses](results/check-actions.log) need
+attention when relating the two computations. A network that takes
+a valid but different centre stabilizer may fail this specific check.
+
+The kernel also accepts a [mixed-length criterion](../lean/Fto/MixedLemma.lean).
+If one 13-turn witness leaves 32 exceptional shifts, a 14-turn
+witness can cover all of them when its two relevant relative corner
+rows admit every edge offset in at most nine turns. [MixedCheck](../lean/Fto/MixedCheck.lean)
+tests a sufficient condition against the checked radius-nine exception
+list. No new keys are counted from this criterion yet.
+
+The first [65](results/fullmass064.log) and [73](results/fullmass072.log)
+rank-ten blocks respectively cover 184,282,450,488,599,040 and
+206,633,497,529,111,040 difficult starts with both ranks at least ten,
+under the external checks. In [blocks 65 through 72](results/all65-73.log)
+one slot needed 274 pointwise checks after refinement. All passed.

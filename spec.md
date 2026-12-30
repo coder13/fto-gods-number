@@ -366,6 +366,14 @@ nonzero keys covered at 23 outside Lean. There are 336,157 open keys.
 The [first 57 blocks](upper/results/fullmass056.log) cover
 159,955,290,494,876,160 difficult starts under the external checks.
 
+[BitDownhill](lean/Fto/BitDownhill.lean) now reduces the full shallow
+premise to comparisons of packed ranks with edge permutations verified
+by [BitPhysical](lean/Fto/BitPhysical.lean). [MixedCheck](lean/Fto/MixedCheck.lean)
+combines 13- and 14-turn anchors at budget 23. All 5,121 Lean jobs passed,
+with the concrete network and rank checks still outstanding. The
+[first 73 blocks](upper/results/fullmass072.log) cover
+206,633,497,529,111,040 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
