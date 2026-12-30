@@ -295,3 +295,9 @@ proves disjointness via [MergeProof](Fto/MergeProof.lean).
 `Fto.Physical.KeyBatch.Union.census` is unconditional for 1,183,784
 distinct keys and all their A shifts. `Union.reduce32` still needs
 `Family.Missing .eleven`, `Sparse.Outside` and `Family.Long .eleven`.
+
+[ReturnShort](Fto/ReturnShort.lean) proves all shifts on a further list
+of 79,725 internally distinct keys found using excursions. Its reduction
+skips both this list and the previous union. [PairNine](Fto/PairNine.lean)
+gives a triple certificate conditional on a complete table of differences
+between the 2,489 nine-turn misses.

@@ -3,7 +3,6 @@ from functools import lru_cache
 from operator import itemgetter
 from pathlib import Path
 import re
-import sys
 from struct import iter_unpack
 from check_words import SRC
 from convert import initial, move_maps, frames, rows
@@ -60,7 +59,7 @@ def leftover(c,e,length):
                if not (shell[bytes(c[j] for j in p)]>>(81*(22-length)+add[e][f]))&1)
 
 
-def audit(top):
+def audit(top,expected=576206):
     states=dict(templates())
     bases,_=normalize(states)
     remaining={}
@@ -68,7 +67,7 @@ def audit(top):
         for b,a,w,f in iter_unpack('<12sQQB',Path(f'key{k}-12.bin').read_bytes()):
             if w>>48==1:
                 remaining[k,b]=(a,2**32-1)
-    assert len(remaining)==576206
+    assert len(remaining)==expected
     improvements=0
     solved_by_one=0
     data=Path(f'tails-{top}-1-11.bin').read_bytes()
@@ -95,9 +94,14 @@ def audit(top):
     print('top',top,'updates',improvements,'keys',len(remaining),'full',full,
           'last witness alone sufficient',solved_by_one,'missing',missed,flush=True)
     totals=Path(f'tails{top}.log').read_text().splitlines()[-1].replace('tail pairs','pairs').split()
-    assert list(map(int,totals[1::2]))==[improvements,576206,full,18438592,missed]
+    assert list(map(int,totals[1::2]))==[improvements,expected,full,32*expected,missed]
 
 
 if __name__=='__main__':
-    for name in sys.argv[1:]:
-        audit(int(name))
+    from argparse import ArgumentParser
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('--expected',type=int,default=576206)
+    parser.add_argument('depths',nargs='+',type=int)
+    args=parser.parse_args()
+    for depth in args.depths:
+        audit(depth,args.expected)

@@ -232,6 +232,7 @@ std::array<std::unordered_map<Colours, Word, Hash>, 27> cert;
 U top = 11, lo = 1, hi = 11;
 W hits[15] = {};
 State applyWord(State s, W w);
+#include "native_returns.hpp"
 #include "key_tails.hpp"
 #include "key_thirteen.hpp"
 void hit(U r, U c, const Colours &b, U d, W raw) {
@@ -266,10 +267,32 @@ void hit(U r, U c, const Colours &b, U d, W raw) {
         entry = {tree[nodeOf[81 * t + a.d]].word, sol, g.frame};
     }
 }
-void walk(U r, U c, const Colours &b, U node, U last, U d, U stab, W raw) {
-    if (!d || (B >> last & 1))
+U jumpLimit = 0;
+// With returns enabled, search just the extra paths. At a first return
+// both endpoints of the word are B moves, so the A subtree restarts.
+void walk(U r, U c, const Colours &b, U node, U last, U d, U stab, W raw, bool used) {
+    if ((used || !jumpLimit) && (!d || (B >> last & 1)))
         hit(r, c, b, d, raw);
     if (d == top)
+        return;
+    if (jumpLimit && d + 3 <= top) {
+        native_returns::iterate(r, std::min(jumpLimit, top - d), [&](U dst, U n, W word) {
+            U first = word >> (4 * (n - 1));
+            if (!(allowed[last] >> first & 1))
+                return;
+            U nc = c;
+            Colours y = b;
+            for (U i = n; i; --i) {
+                U m = (word >> (4 * (i - 1))) & 15;
+                nc = cn[nc][m];
+                Colours z = y;
+                for (U j = 0; j < 12; ++j)
+                    y[j] = z[bn[m][j]];
+            }
+            walk(dst, nc, y, 0, word & 15, d + n, 0, (raw << (4 * n)) | word, true);
+        });
+    }
+    if (jumpLimit && !used && d + 3 >= top)
         return;
     auto &t = tree[node];
     U choices = t.accept & graph[r].valid & allowed[last];
@@ -293,7 +316,7 @@ void walk(U r, U c, const Colours &b, U node, U last, U d, U stab, W raw) {
         Colours y;
         for (U j = 0; j < 12; ++j)
             y[j] = b[bn[m][j]];
-        walk(nr, cn[c][m], y, nn, m, d + 1, next, (raw << 4) | m);
+        walk(nr, cn[c][m], y, nn, m, d + 1, next, (raw << 4) | m, used);
     }
 }
 State applyWord(State s, W w) {
@@ -319,7 +342,11 @@ int main(int argc, char **argv) {
     }
     tailMode = argc > 4 && std::string(argv[4]) == "--tails";
     thirteen::active = argc > 4 && std::string(argv[4]) == "--new13";
-    require(argc <= 4 || tailMode || thirteen::active);
+    if (argc == 6 && (tailMode || std::string(argv[4]) == "--returns")) {
+        jumpLimit = std::stoul(argv[5]);
+        require(jumpLimit >= 3 && jumpLimit <= 7);
+    }
+    require(argc <= 4 || (argc == 5 && (tailMode || thirteen::active)) || jumpLimit);
     require((thirteen::active ? top == 13
              : tailMode       ? top >= 12 && top <= 14
                               : top <= 12) &&
@@ -335,6 +362,8 @@ int main(int argc, char **argv) {
     require(in.peek() == EOF);
     build_graph();
     build_shifts();
+    if (jumpLimit)
+        native_returns::build(jumpLimit);
     std::cout << "patterns " << graph.size() << " corners " << corners.size() << " shifts "
               << tree.size() << std::endl;
     if (tailMode)
@@ -346,7 +375,8 @@ int main(int argc, char **argv) {
     Colours start;
     for (U j = 0; j < 12; ++j)
         start[j] = solved[bs[j]];
-    walk(0, 0, start, 0, 16, 0, (1u << 24) - 1, 1);
+    // A fresh tails run needs both ordinary and return-containing paths.
+    walk(0, 0, start, 0, 16, 0, (1u << 24) - 1, 1, tailMode);
     std::cout << "terminal prefixes";
     for (U i = 0; i <= top; ++i)
         std::cout << " " << hits[i];
@@ -361,7 +391,8 @@ int main(int argc, char **argv) {
     }
     W total = 0;
     for (U k = lo; k <= hi; ++k) {
-        std::ofstream out("key" + std::to_string(k) + "-" + std::to_string(top) + ".bin",
+        std::string prefix = jumpLimit ? "ret" + std::to_string(jumpLimit) + "-" : "";
+        std::ofstream out(prefix + "key" + std::to_string(k) + "-" + std::to_string(top) + ".bin",
                           std::ios::binary);
         std::vector<Colours> keys;
         for (auto &x : cert[k])
@@ -384,4 +415,5 @@ int main(int argc, char **argv) {
         total += keys.size();
     }
     std::cout << "keys " << total << " shifts " << total * H << std::endl;
+    return 0;
 }

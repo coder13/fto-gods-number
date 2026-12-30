@@ -134,8 +134,15 @@ directories generated identical group counts, and all 110 merge pages
 passed. The full build passed 2,009 jobs. The census and reduction use
 only propext, Classical.choice and Quot.sound.
 
-**In progress.** Search for additional short solutions via first returns
-and reduce the outstanding length-13 intersections. No global bound of 32 follows from the current calculations.
+[First returns](upper/results/return-keys.log) through seven moves give
+533,014 keys outside the two original lists. [ReturnShort](lean/Fto/ReturnShort.lean)
+checks every shift for 79,725 internally distinct keys. The twelve-turn
+[external replay](upper/results/ret7-audit12.log) settles another 144,351.
+[PairNine](lean/Fto/PairNine.lean) proves a triple criterion conditional
+on a complete difference table. The full Lean build passed 2,039 jobs.
+
+**In progress.** Certify the four-way merge, extend the return-path
+intersections and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

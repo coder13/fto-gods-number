@@ -1,3 +1,5 @@
+import Fto.ReturnShort
+import Fto.PairNine
 import Fto.CompletedKeys
 import Fto.Thin9
 import Fto.TripleFinishes
@@ -171,3 +173,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Union.nodup
 #print axioms Fto.Physical.KeyBatch.Union.census
 #print axioms Fto.Physical.KeyBatch.Union.reduce32
+
+#print axioms Fto.PairNine.threeAnchors
+#print axioms Fto.Physical.KeyBatch.ReturnShort.distinctKeys
+#print axioms Fto.Physical.KeyBatch.ReturnShort.everyShift
+#print axioms Fto.Physical.KeyBatch.ReturnShort.reduce32

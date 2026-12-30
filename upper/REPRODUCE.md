@@ -652,3 +652,29 @@ python3 "$u/merge_keys.py" >merge-inputs.log
 Expect 66,385 unmarked keys, 2,124,320 lanes with zero missing words,
 and 1,183,784 merged keys. The top-level lake build also prints the
 axiom dependencies of `Union.census` and `Union.reduce32`.
+
+### First returns in the native search
+
+Use the original data/upper directory with native-key.bin, key*-12.bin
+and new13-1-11.bin. The new search writes distinct filenames and puts
+the additional keys in a subdirectory.
+
+```sh
+c++ -O3 -std=c++17 "$u/test_returns.cpp" -o test_returns
+./test_returns 7 >native-returns.log
+c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
+./key_search 11 1 11 --returns 7 >newret711.log
+./key_search 12 1 11 --returns 7 >newret712.log
+python3 "$u/return_keys.py" >return-keys.log
+python3 "$u/return_pages.py" 11
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ReturnShort Fto.PairNine)
+(
+    cd returns7
+    ../key_search 12 1 11 --tails 7 >tails12.log
+    python3 "$u/audit_tails.py" --expected 453289 12 >audit12.log
+)
+```
+
+The optional limit in the tails command includes both ordinary paths
+and paths with first returns. The primary --returns mode emits only
+paths containing a return.

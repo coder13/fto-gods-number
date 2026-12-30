@@ -789,3 +789,40 @@ with three. The other 504,232 keys have 885,757,370 unchecked shifts.
 Of those, 883,659,714 belong to the 355,026 keys with just one recorded
 solution. A further 2,081,109 of the 4,065,600 possible keys in this
 family are outside all three lists. The new search totals are external.
+
+[PairNine](../lean/Fto/PairNine.lean) proves that checking the
+intersection of two small candidate lists suffices for a triple of
+thirteen-turn solutions. For each ordered pair of misses p and q,
+a bucket indexed by the first five tip images of p q⁻¹ and the edge
+difference must contain p. Collisions can add candidates. The formal
+completeness hypothesis rules out false negatives. The small tests
+check the sign convention. The full table of 6,195,121 pairs remains
+an open certificate obligation.
+
+### First returns in native coordinates
+
+[The return generator](native_returns.hpp) works on the 460 shapes
+obtained by cyclically relabelling each of the four edge triples. It
+lifts each return to 81 patterns. A return of length at most seven
+has no intermediate point more than three moves from the region.
+A [separate test](test_returns.cpp) uses the 60-site maps to replay each
+representative, check the first return time and verify all relabellings.
+It reproduces the [five Rust counts](results/native-returns.log).
+
+A first-return word begins and ends on the opposite set of faces.
+The ordinary A-word search therefore restarts at its root. Additional
+returns are allowed while the total length fits. The search can miss
+solutions. Its exported words are checked on the full state.
+
+| Search | Distinct keys found | Outside the earlier two lists |
+| --- | ---: | ---: |
+| [At most 11](results/newret711.log) | 625,660 | 79,725 |
+| [At most 12](results/newret712.log) | 1,548,641 | 533,014 |
+
+The rows are cumulative. [Comparison](results/return-keys.log) finds
+338,622 of the 533,014 keys also occur in the thirteen-turn search.
+[ReturnShort](../lean/Fto/ReturnShort.lean) checks 79,725 distinct keys
+and all their shifts. For the 453,289 additional length-12 keys, the
+[alternate-word search](results/ret7-tails12.log) and [independent
+audit](results/ret7-audit12.log) find 144,351 complete keys with
+9,851,060 remaining shifts across the rest.

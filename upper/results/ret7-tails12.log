@@ -1,0 +1,14 @@
+patterns 37260 corners 11520 shifts 933120
+terminal prefixes 1 1 2 12 76 512 3460 22241 133007 689999 3775824 25448524 168866261
+ring 1 keys 51541 full 18001 missing 1066803
+ring 2 keys 50202 full 15937 missing 1090728
+ring 3 keys 49983 full 16079 missing 1079494
+ring 4 keys 36903 full 10769 missing 834426
+ring 5 keys 44146 full 15444 missing 915068
+ring 6 keys 37525 full 10977 missing 847080
+ring 7 keys 37576 full 11355 missing 836229
+ring 8 keys 33216 full 9594 missing 755280
+ring 9 keys 38595 full 12932 missing 819115
+ring 10 keys 38334 full 12778 missing 814852
+ring 11 keys 35268 full 10485 missing 791985
+updates 146570 keys 453289 full 144351 tail pairs 14505248 missing 9851060

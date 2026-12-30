@@ -1,0 +1,14 @@
+ring 1 short 15792 twelve 51541
+ring 2 short 9328 twelve 50202
+ring 3 short 9332 twelve 49983
+ring 4 short 5774 twelve 36903
+ring 5 short 7490 twelve 44146
+ring 6 short 5535 twelve 37525
+ring 7 short 5896 twelve 37576
+ring 8 short 4413 twelve 33216
+ring 9 short 5071 twelve 38595
+ring 10 short 6719 twelve 38334
+ring 11 short 4375 twelve 35268
+new 533014 lengths [(8, 38), (9, 706), (10, 7329), (11, 71652), (12, 453289)]
+also among thirteen 338622 lengths [(8, 32), (9, 575), (10, 5567), (11, 51303), (12, 281145)]
+concatenated sha256 dd2304a48ce39c04306acfe758e3b25138f2d8ea3a0e84d8fddf62f72b8333a0
