@@ -107,9 +107,12 @@ pub(crate) fn run() {
     assert_eq!(
         args.len(),
         5,
-        "anchors --probe31 words.bin (draws seed | --file INPUT)"
+        "anchors --probe31 words.bin (draws seed | --file INPUT | --all-file INPUT)"
     );
-    let (sample, source) = if args[3] == "--file" {
+    // Also produce physical solutions for the cases normally omitted by
+    // the 8+23 shortcut. Preserve the original random and --file pilots.
+    let all = args[3] == "--all-file";
+    let (sample, source) = if all || args[3] == "--file" {
         let mut seen = HashSet::new();
         let rows = fs::read_to_string(&args[4])
             .unwrap()
@@ -129,7 +132,7 @@ pub(crate) fn run() {
                 x
             })
             .collect::<Vec<_>>();
-        (rows, String::from("file"))
+        (rows, String::from(if all { "all-file" } else { "file" }))
     } else {
         let draws: usize = args[3].parse().unwrap();
         let seed: u64 = args[4].parse().unwrap();
@@ -177,12 +180,12 @@ pub(crate) fn run() {
     let mut examples = 0usize;
     for x in sample {
         let r = a.rank(&Coords::of(&x));
-        if r < 9 {
+        if !all && r < 9 {
             continue;
         }
         let y = x.conjugate(&SWAP_AB).unwrap();
         let q = a.rank(&Coords::of(&y));
-        if q < 9 {
+        if !all && q < 9 {
             continue;
         }
         assert!(r <= 11 && q <= 11);
@@ -192,7 +195,7 @@ pub(crate) fn run() {
         let raw = x.to_stickers();
         let label = String::from_utf8(raw.map(|b| b + b'0').to_vec()).unwrap();
         let mut hit = false;
-        'attempt: for d in 9..=11 {
+        'attempt: for d in 9.min(r).min(q)..=11 {
             for (side, z, k) in [(0, x, r), (1, y, q)] {
                 if k > d {
                     continue;

@@ -1,0 +1,8 @@
+Wed Dec 30 03:49:26 PM UTC 2026
+targets.bin: OK
+words.bin: OK
+symmetries 276480 relative corners 132710400 distances 933120 arcs 7464960
+ORW1 verified depth 16 rows 9979200 witnesses 160324319
+depth 16 keys 9979200 words 160324319 full 8298487 short 1745793 partial 1679987 absent 726 matched_partial_words 93260887 rescored 8232681
+stage orbit complete in 296 seconds
+Wed Dec 30 03:54:22 PM UTC 2026

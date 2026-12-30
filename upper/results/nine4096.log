@@ -1,0 +1,18 @@
+seed 310922 offset 0 slots 4096
+source anchors.bin 119451316 d605107a1c3b06c745077f6fb2e61a355b62ba9c21ba1f7a518a23dcc5ef4c5d
+source open-orbit9-repeat-away-counts16-96.bin 159667200 3ab463f800cbb3ccd78c7a721fd9f707150e3995a8e396d782611121dd9168dd
+native symmetry images 8870400
+corner columns 960 3a36ec98351737d57fb2534961ada85a4126e0ecdf62e87326e57114d62e4b2f
+failures 78975 header b27f640cff4bb4d4540d1ab6b46033a98706e84ac7efdd1626a41e45b20f4a95
+failures 170783 header 7f8d0c754e3a532c2ab70b61c73f81c07454bf545f72f4e1b1eb60ec1220e583
+short plans a4f877dfc3d0e77dcdc58139be18af349823610f0ad6cdd89ad58b537dc7185a routes 1c3bcb6f159baddf93a9046502f6a33c05c3f416c3da62b9214d9b64da2cc1a1
+short route counts [(0, 410), (1, 430), (2, 532), (3, 483), (4, 429), (5, 318), (6, 261), (7, 216), (8, 199), (9, 158), (10, 105), (11, 96), (12, 74), (13, 58), (14, 55), (15, 46), (16, 25), (17, 31), (18, 25), (19, 24), (20, 121)]
+short missing 410 uniform 109 of 4096
+short limit 10000 capture 1338629
+short tried 686 fixed pairs 1338629 lift tests 3179396592 additional 505 passed 614 open 3482 pairs sha256 e20096c7c7afacc9e7a73e6699effb9e9d67ee904ad5211ecdcedcee8fc3fd6f refinement sha256 df23ae88ed94d6f33a1a4e428cd1ca421361d02028aef28260db86c77c106c68
+all plans 74c4c1026ae5985fd06d9d2317039643344e326c6b27f10d1867a480ca97b580 routes e1920c6d2f05728df4fa23ffb7f62a58f5bc6bf94792149a6cacd5d709ec0d90
+all route counts [(1, 93), (2, 162), (3, 166), (4, 261), (5, 268), (6, 236), (7, 264), (8, 243), (9, 246), (10, 226), (11, 192), (12, 174), (13, 156), (14, 131), (15, 111), (16, 116), (17, 84), (18, 59), (19, 56), (20, 34), (21, 35), (22, 25), (23, 19), (24, 20), (25, 22), (26, 17), (27, 7), (28, 12), (29, 9), (30, 6), (31, 2), (32, 30)]
+all missing 0 uniform 1 of 3482
+all limit 10000 capture 703537
+all tried 250 fixed pairs 703537 lift tests 1051339591 additional 200 passed 201 open 3281 pairs sha256 1a6701c173f1e5ab132e2653e610143c2e668e75f159d9f933160370cfd325f1 refinement sha256 d4168499c4323b8b61d0011e91cb51560d5dad24649fc1832cc20962a13e39cc
+sample 4096 covered 815 inconclusive 3281 seconds 75.12

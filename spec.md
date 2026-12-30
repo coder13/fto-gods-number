@@ -523,6 +523,18 @@ set for 32 is covered under external checks. All 1,041 complete rows
 match. The [timing sample](upper/results/primary-timing.log) spans
 24 blocks and excludes the follow-up pass over their 572 open slots.
 
+**Completed.** [The focused Lean build](upper/results/lean-census32.log)
+checks the conditional theorem Trapezoid.census32 in 674 jobs. Its import
+closure went from 1,728 to 336 files. [The H200 run](upper/REPRODUCE.md)
+reconstructed the [trace](upper/results/rebuild-orbit32.log), replayed
+all [160,324,319 words](upper/results/independent-orbit32.log), regenerated
+the [native entrance table](upper/results/regenerate-map.log), and matched
+[all 25,085,166 starts](upper/results/check-starts.log). The fresh
+[409-block checkpoint](upper/results/checkpoint408.log) covers 79.25%
+of difficult starts under the external assumptions. The separate
+[nine-turn pilot](upper/THIRTY_ONE.md) checked the same 4,096 rank-nine
+slots with two refinement limits.
+
 **In progress.** Finish the remaining entrance words and bind the proofs
 to the full census. Measure the cost of an independent rerun from prepared
 inputs, accounting for CPU refinement and the terminal assumption.

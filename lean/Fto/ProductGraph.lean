@@ -1,4 +1,4 @@
-import Fto.SingleSide
+import Fto.SingleSideCore
 
 namespace Fto.Physical.ProductGraph
 open Projection SingleSide

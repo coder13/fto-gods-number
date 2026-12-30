@@ -82,3 +82,32 @@ The useful next experiment for 31 is to count how many rank-nine slots
 admit a common 22-turn finish certificate for all their lifts. Sparse
 slots need a two-sided test or a longer entrance. A count of randomly
 solved positions cannot substitute for that comparison.
+
+## A pilot on rank-nine families
+
+The [nine-turn test](nine31.py) samples 4,096 distinct slots uniformly by
+rejection from the packed ranks with seed 310922. It adapts the entrance
+search to nine moves, checks each 36-bit word in the native 3+4+2 replay,
+and keeps the original depth-16 database for the remaining 22 turns. The
+sample weights slots equally. Stabilizer sizes and admissible opposite
+sides vary, so the percentages do not measure the proportion of positions.
+
+| Maximum survivors to refine per slot | Covered on short pass | More on all-shape pass | Covered | Inconclusive |
+| ---: | ---: | ---: | ---: | ---: |
+| [10,000](results/nine4096.log) | 614 | 201 | 815 | 3,281 |
+| [50,000](results/nine50k.log) | 701 | 149 | 850 | 3,246 |
+
+Only 109 slots passed the short GPU intersection directly. In the short
+family 410 had no entrance. Every one of those had an entrance in the
+larger family. Raising the refinement limit by a factor of five gained
+35 cases on these same inputs. Neither a missed entrance nor a nonempty
+intersection gives a lower bound.
+
+Run from data/upper in the H200 workspace. Use the job's Cargo and Rust
+environment. Each pilot uses its own build and output directories.
+
+```sh
+python3 -Bu ../../upper/nine31.py --build
+python3 -Bu ../../upper/nine31.py --count 4096
+python3 -Bu ../../upper/nine31.py --count 4096 --limit 50000
+```

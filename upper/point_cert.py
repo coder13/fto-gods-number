@@ -50,13 +50,15 @@ if __name__ == '__main__':
     mode = p.add_mutually_exclusive_group()
     mode.add_argument('--limit',type=int)
     mode.add_argument('--flexible',action='store_true')
+    mode.add_argument('--census',action='store_true',help='use a separate namespace for the final rank-ten census')
     p.add_argument('--lean',type=Path,help='path to lean/Fto')
     a = p.parse_args()
     assert __debug__
     recs = catalogue(a.source,a.limit,a.tsv,a.cache)
     if a.lean:
-        ns = 'FlexibleWords' if a.flexible else 'PointTrial' if a.limit else 'Pointwise'
-        dest = a.lean/('FlexiblePages' if a.flexible else 'PointWords')
+        ns = ('CensusPoints' if a.census else 'FlexibleWords' if a.flexible
+              else 'PointTrial' if a.limit else 'Pointwise')
+        dest = a.lean/('CensusPages' if a.census else 'FlexiblePages' if a.flexible else 'PointWords')
         f = a.lean/(ns+'.lean')
         with f.with_suffix('.tmp').open('w') as out, redirect_stdout(out):
             generate(recs,4096,ns,4,None if a.limit else dest)

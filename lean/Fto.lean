@@ -407,6 +407,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Trapezoid.seeds
 #print axioms Fto.Physical.Trapezoid.domain
 #print axioms Fto.Physical.Trapezoid.base
+#print axioms Fto.Physical.Trapezoid.census32
 #print axioms Fto.Physical.Trapezoid.finish
 #print axioms Fto.Physical.Frames.legalFrame
 #print axioms Fto.Physical.DeepShort.database32

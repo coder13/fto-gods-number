@@ -121,6 +121,15 @@ theorem base (phase : PhaseTwo) (j : Label) (b : Side) (x : State)
   obtain ⟨t,e,ho,ht⟩ := toTemplate hx hit
   exact RawOrbit.undo hx ho (phase t (toFrame ⟨x,hx,ho⟩) (domain ht))
 
+/-- Interface for the native rank and fibre census. The rank assignment,
+    its descent check, the published phase-two result, and all ordinary
+    depth-ten fibres remain explicit inputs. The exceptional join and the
+    move budget are proved inside Lean. -/
+theorem census32 (d : Slot → Fin 11) (next : Downhill d) (phase : PhaseTwo)
+    (ten : ∀ q, (ProductGraph.budget d q).val = 10 → q ∉ rareSlots →
+      Fibre32 ((concrete d).rep q)) : upper 32 :=
+  skipZero32 d next (fun j _ => base phase j) ten
+
 theorem finish {p : BitDownhill.Table} (l : BitDownhill.large p)
     {w : C → Move → BitDownhill.Network}
     (v : ∀ c m, BitDownhill.Verified c m (w c m))

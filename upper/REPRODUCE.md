@@ -1859,3 +1859,83 @@ The count-only test verifies distinctness and solutions. Compare the
 digest with the published receipt to check reproducibility of the draw.
 The two physical lists are checked in order. A search exit code of zero
 alone is insufficient. Check the replay counts and the Lean build.
+
+### Complete rank-ten run on one H200
+
+This run starts from the [17 frozen inputs](results/run32-inputs.sha256).
+The descent program writes a new rank table. The trace programs regenerate
+the depth-16 target and word files. The 766 short plans and the first 561
+blocks of earlier results are **checksums only** in the input kit. Neither
+file set is accepted as the new result. See [the external proof boundary](STATUS.md).
+
+Build the kit from a prepared checkout. The existing Cargo vendor directory
+should contain the exact solver revision in Cargo.lock and its dependencies.
+If needed, create it as follows, starting at the repository root.
+
+```sh
+mkdir -p data/upper/remote-src/.cargo
+cargo vendor --locked --manifest-path upper/Cargo.toml data/upper/remote-src/dependencies \
+    > data/upper/remote-src/.cargo/config.toml
+# The extracted workspace places dependencies at its root.
+sed -i.bak 's|directory = "data/upper/remote-src/dependencies"|directory = "dependencies"|' data/upper/remote-src/.cargo/config.toml
+cp upper/results/targets.txt data/upper/targets.txt
+bash upper/pack32.sh
+```
+
+Transfer the printed archive and verify its SHA-256 before extracting it
+into a fresh private directory on an x86-64 Ubuntu NVIDIA CUDA image.
+The build targets sm_90. The machine needs nvcc, g++, Python 3.10 or
+later, GNU tar, zstd, curl, flock and GNU coreutils. The fresh runner
+checks the memory, CPU and disk budget, installs pinned Rust and Lean
+toolchains locally, then uses Cargo offline. Choose a wall-time cap for
+the rental. For example, on the remote host inside the private directory
+
+```sh
+umask 077
+tar --zstd --no-same-owner -xf /path/to/production32.tar.zst
+nohup setsid timeout -k 20s 110m bash upper/run32.sh >run.log 2>&1 </dev/null &
+tail -f run.log
+```
+
+The timeout only limits computation. The user must separately release a
+rented instance. Keep the numerical outputs until an independent machine
+has verified the evidence archive.
+
+* [build32.sh](build32.sh) compiles the GPU passes and the separately
+  implemented native checkers. [prepare32.py](prepare32.py) publishes
+  CPU plans atomically. [census32.py](census32.py) pipelines two CUDA passes
+  with exact CPU refinement, then runs all shapes on short-family misses.
+  The first group must match the earlier run before later groups proceed.
+* [stage32.sh](stage32.sh) also runs the independent entrance-word search
+  and replay, direct pointwise solution checks, header reconstruction,
+  scalar samples and the complete raw receipt recheck. The [secondary
+  pass](secondary32.py) recomputes all all-shape counts with full masks
+  and no corner reordering. [check_starts.rs](check_starts.rs) compares
+  every decoded depth-ten centre and edge representative to the native
+  chart. The route table is reconstructed separately from the Lean model.
+* For live progress inspect `logs/census.run`, `logs/checkpoint765.log`,
+  `logs/routes.run` and `logs/*.exit`. Block numbers in `group A-B` are
+  half-open. A completed GPU block can still need refinement. The final
+  group ends at 766 and includes a shorter last block.
+* The focused Lean target is `Fto.Trapezoid`. Splitting
+  [SingleSideCore](../lean/Fto/SingleSideCore.lean) from the optional
+  [refinement bridge](../lean/Fto/SingleSide.lean) avoids pulling unrelated
+  partial catalogues into this target. The same move and join theorems
+  are retained. The separate target `Fto.CensusPoints` is generated only
+  after direct solution replay.
+* [evidence32.py](evidence32.py) refuses an incomplete run, checks
+  per-file digests and every block, and creates `evidence32.tar.zst`.
+  Verify its printed SHA-256 after transfer, then check
+  `(cd evidence32 && sha256sum -c SHA256SUMS)` after extraction.
+  This is an audit bundle with hashes for the larger raw files.
+  [backup32.py](backup32.py) optionally saves every entrance word plus
+  later raw refinements as the job progresses. Run it in `data/upper`.
+  Earlier raw results and every short plan are assumed already preserved
+  when using this incremental backup.
+
+The original staged run reused the benchmark's wide trace executables,
+then reran the Rust and CUDA witness checks with a fresh build. The clean
+runner compiles the wide trace programs from source. For a new run, compare
+both products with [the depth-16 digests](results/stage16.log). Timings
+can differ. A count, a digest, or a successful Lean build alone does not
+establish the upper bound.
