@@ -66,7 +66,7 @@ impl Partial {
                 .filter(|count| (1..N_H as u32).contains(&words(count).next().unwrap()))
                 .count()
         );
-        println!("{path} partial keys {rows} witnesses {witnesses}");
+        progress!("{path} partial keys {rows} witnesses {witnesses}");
         Self {
             offsets,
             data,
@@ -75,7 +75,7 @@ impl Partial {
         }
     }
 
-    fn covers(&self, key: usize, corner: usize, edge: usize) -> bool {
+    pub(super) fn covers(&self, key: usize, corner: usize, edge: usize) -> bool {
         let offset = self.offsets[key] as usize;
         if offset == 0 {
             return false;

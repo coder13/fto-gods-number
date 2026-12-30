@@ -1,4 +1,4 @@
-//! Expand the short-union misses in all orientations, then use the actual
+//! Expand the uniform misses in all orientations, then use the actual
 //! normalization list of each lifted endpoint. See UNIFORM_REFINE.md.
 use super::*;
 
@@ -168,16 +168,80 @@ impl<'a> Refiner<'a> {
         })
     }
 
+    // Recover each physical start in the fixed-corner frame. A bit
+    // denotes one edge lift in one unfolded orientation. Never deduplicate
+    // repeated starts when reconciling the count against the sieve.
+    fn export(
+        &self,
+        file: &mut BufWriter<File>,
+        slot: usize,
+        base: Cube,
+        x: Perm,
+        ci: Perm,
+        live: [u128; 12],
+    ) -> u64 {
+        let mut written = 0;
+        for (j, mut mask) in live.into_iter().enumerate() {
+            if mask == 0 {
+                continue;
+            }
+            let (f, g) = self.s.pat.sym_xb[self.rotations[j]];
+            let xb = x.map(|v| f[v as usize]);
+            let full_ci = perm(ci, g[..12].try_into().unwrap());
+            let pc = self.inv.iter().position(|&a| a == full_ci).unwrap();
+            let (cp, co) = self.s.corners.states[pc];
+            let frame = self
+                .s
+                .corners
+                .of_fixed
+                .iter()
+                .position(|&a| a as usize == pc)
+                .unwrap();
+            let rot = omelettehedron::cube::defs()
+                .sm
+                .whole(&omelettehedron::geometry::rotation_group()[frame / 960]);
+            while mask != 0 {
+                let e = mask.trailing_zeros() as usize;
+                mask &= mask - 1;
+                let raw = Cube {
+                    cp,
+                    co,
+                    xb,
+                    ..lift(base, e)
+                }
+                .to_stickers();
+                let mut norm = raw;
+                for k in 0..72 {
+                    norm[rot[k]] = raw[k];
+                }
+                let orig = Cube::from_stickers(&norm).unwrap();
+                assert_eq!(corners().id(&orig) as usize, frame % 960);
+                assert_eq!(orig.to_stickers(), norm);
+                assert!(norm.iter().all(|&x| x < 8));
+                writeln!(
+                    file,
+                    "{slot} {}",
+                    std::str::from_utf8(&norm.map(|v| v + b'0')).unwrap()
+                )
+                .unwrap();
+                written += 1;
+            }
+        }
+        written
+    }
     pub(super) fn run(
         &self,
         slot: usize,
+        base: Cube,
         first: Perm,
         out: &[Cube],
         survivors: &[(usize, Vec<u64>)],
         rem: usize,
+        residual: &mut Option<BufWriter<File>>,
     ) {
         let now = Instant::now();
         let mut total = 0u64;
+        let mut written = 0u64;
         let mut checked = 0;
         let mut tested = 0u64;
         let mut remain = 0u64;
@@ -216,9 +280,12 @@ impl<'a> Refiner<'a> {
                                 break;
                             }
                         }
-                        if checked == 0 {
+                        if checked == 0 || (residual.is_some() && live.iter().any(|&v| v != 0)) {
                             let x = perm(perm(z, c), first);
                             assert_eq!(live, self.direct(out, x, ci));
+                            if let Some(file) = residual.as_mut() {
+                                written += self.export(file, slot, base, x, ci, live);
+                            }
                         }
                         checked += 1;
                         for (hist, bits) in histogram.iter_mut().zip(live) {
@@ -231,6 +298,9 @@ impl<'a> Refiner<'a> {
             }
         }
         assert_eq!(checked, rem);
+        if residual.is_some() {
+            assert_eq!(written, total);
+        }
         eprintln!("slot {slot} refine {:?}", now.elapsed());
         println!("slot {slot} refine words {} oriented pairs {} lift tests {tested} unresolved pairs {remain} unresolved triples {total} per orientation {:?}",out.len(),12*checked,histogram);
     }

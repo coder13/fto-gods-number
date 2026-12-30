@@ -17,6 +17,17 @@
 //!
 //! These are counts of covered positions. Uncovered positions may have
 //! other short solutions, including paths outside the radius-zero domain.
+// Keep the legacy reports byte-compatible. --finish uses stdout
+// exclusively for its machine-readable per-slot counts.
+macro_rules! progress {
+    ($($arg:tt)*) => {
+        if std::env::args().nth(1).as_deref() == Some("--finish") {
+            eprintln!($($arg)*)
+        } else {
+            println!($($arg)*)
+        }
+    };
+}
 use omelettehedron::{
     chen::space::{space, Space},
     coord::{mset, Coords, N_MSET},
@@ -226,7 +237,7 @@ impl Group {
         let diff = (0..N_E)
             .map(|i| std::array::from_fn(|j| minus(j, i) as u8))
             .collect();
-        println!(
+        progress!(
             "H_A elements {} diameter 11 bad {} corner components {} bad-pair differences {}",
             q.len(),
             bad.len(),
@@ -612,7 +623,7 @@ impl Tables {
         for (i, w) in &norm {
             assert_eq!(orbits[*i].weight * w.len() as u64, 24);
         }
-        println!(
+        progress!(
             "right-A orbits {} symmetry components {} indexed slots {}",
             460 * N_MSET,
             orbits.len(),
@@ -1083,6 +1094,7 @@ mod transfer;
 mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
+        Some("--finish") => return transfer::uniform_finish::run(),
         Some("--transfer" | "--transport" | "--partial" | "--lazy" | "--spatial") => {
             return transfer::run()
         }

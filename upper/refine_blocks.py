@@ -42,26 +42,28 @@ def call(i,limit,remote):
     path(i,'refining').replace(path(i,'refined'))
 
 
-def validate(i,limit):
+def validate(i,limit,*,path=path,slots=None,family='short',failures=78975,cap=20):
+    if slots is None:
+        slots=block(i)
     fast=path(i,'fast').read_bytes()
     plans=path(i,'plans').read_bytes()
     data=path(i,'pairs').read_bytes()
     report=path(i,'refined').read_bytes()
     output=report.decode().splitlines()
-    assert output.pop(0)=='short union 78975 inverse corners 11520 setup omitted'
+    assert output.pop(0)==f'{family} union {failures} inverse corners 11520 setup omitted'
     counts=[tuple(map(int,s.split())) for s in fast.splitlines()]
-    assert [x[0] for x in counts]==block(i)
+    assert [x[0] for x in counts]==slots
     magic,size,m=unpack_from('<III',plans)
-    assert (magic,size,m)==(0x31534c50,len(counts),78975)
+    assert (magic,size,m)==(0x31534c50,len(counts),failures)
     pos=12+m*4+960*12
     magic,size,m=unpack_from('<III',data)
-    assert (magic,size,m)==(0x31525053,len(output)//2,78975)
+    assert (magic,size,m)==(0x31525053,len(output)//2,failures)
     ptr=12
     passed,missing=[],[]
     k=total=checks=tried=good=0
     for slot,n,left in counts:
         assert unpack_from('<II',plans,pos)==(slot,n)
-        assert n<=20 and ((n==0 and left==-1) or (n>0 and 0<=left<=960*m))
+        assert n<=cap and ((n==0 and left==-1) or (n>0 and 0<=left<=960*m))
         pos+=8+12*n
         if left==0:
             passed.append(slot)
@@ -73,8 +75,8 @@ def validate(i,limit):
         ptr+=12
         assert data[ptr:ptr+12*n]==plans[pos-12*n:pos]
         ptr+=12*n+4*left
-        prefix=f'slot {slot} distinct short D '
-        assert output[k].startswith(prefix) and min(20,int(output[k][len(prefix):]))==n
+        prefix=f'slot {slot} distinct {family} D '
+        assert output[k].startswith(prefix) and min(cap,int(output[k][len(prefix):]))==n
         r=RECORD.fullmatch(output[k+1])
         assert r,output[k+1]
         key,words,orient,lifts,remain,triples=map(int,r.groups()[:-1])

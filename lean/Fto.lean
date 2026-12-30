@@ -1,3 +1,5 @@
+import Fto.Captured
+import Fto.AllShapes
 import Fto.DuoCensus
 import Fto.Refinement
 import Fto.Transposed
@@ -268,3 +270,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.DuoCensus.verifiedCensus
 #print axioms Fto.Physical.KeyBatch.DuoCensus.verifiedBound
 #print axioms Fto.Physical.KeyBatch.DuoCensus.complete32
+#print axioms Fto.Physical.AllShapes.gpu32
+#print axioms Fto.Physical.AllShapes.refined32
+#print axioms Fto.Physical.Captured.ofScan
+#print axioms Fto.Physical.Captured.refined32
+#print axioms Fto.Physical.Captured.uniformRefined32

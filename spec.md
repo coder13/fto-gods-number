@@ -311,6 +311,16 @@ slots. The [audited union](upper/results/mass06.log) under the external
 assumptions is 10,084,622,503,472,640 of 1,155,720,372,584,474,880
 difficult starts. Counts use both checkerboards and 960 fixed corners.
 
+[AllShapes](lean/Fto/AllShapes.lean) permits any shape certified at
+22. [Captured](lean/Fto/Captured.lean) reduces the two refinements to a
+list of distinct marked pairs and a checked upper count. The full build
+passed 4,739 jobs with only the standard axioms in the five new checks.
+[The first ten blocks](upper/UNIFORM_REFINE.md#pointwise-finishes)
+passed all 327,680 slots with 17,485 individual fallback checks.
+The [external union](upper/results/fullmass09.log) covers
+19,928,692,000,627,200 difficult starts. The independent nested census
+also passes through [ten-turn returns at prefix depth fifteen](upper/results/orbit10-15-families.log).
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

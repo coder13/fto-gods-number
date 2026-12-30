@@ -41,7 +41,7 @@ impl Pairs {
             slots.push(slot.to_string());
             let n = word(&mut self.file);
             let m = word(&mut self.file);
-            assert!((1..=20).contains(&n) && (1..=960 * N_MSET).contains(&m));
+            assert!((1..=32).contains(&n) && (1..=960 * N_MSET).contains(&m));
             self.file
                 .seek(SeekFrom::Current((12 * n + 4 * m) as i64))
                 .unwrap();

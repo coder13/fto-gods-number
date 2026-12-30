@@ -94,3 +94,62 @@ retested slots in the first block, two still have misses. Both have
 twelve signatures, so their difficult starts are covered separately
 by the earlier minimum comparison. The open files retain both rows.
 The method intentionally leaves larger lists for other checks.
+
+## Pointwise finishes
+
+For a second pass over the open slots, use all 27 shapes and up to 32
+distinct gathers. The union grows from 78,975 to 170,783 balanced colours.
+A larger union makes any one test weaker. More distinct routes and the
+availability of a first route even for slots without a short shape can
+compensate. The budget for every accepted key stays at 22.
+
+[AllShapes.refined32](../lean/Fto/AllShapes.lean) allows a pointwise
+transfer for a surviving legal triple. [Captured](../lean/Fto/Captured.lean)
+connects both refinements to the transposed rows. If a duplicate-free list
+of balanced marked pairs attains an upper bound on the count of marked
+pairs, every actual survivor is present. Neither the GPU count nor its
+input tables are checked by those theorems.
+
+The Rust refinement reconstructs the starting colours, spatial corners
+and lifted edge permutation of every surviving bit. It double-checks the
+whole 12 × 81 mask for each affected pair, rotates to the fixed-corner
+frame and tests a sticker round trip. [The finisher](uniform_finish.rs)
+decodes each start afresh, checks parity, centres, corner fixing and its
+projection slot, and searches actual ten-move entrances. It replays the
+entrance and tests the specific edge and corner shift in the partial
+database. No 23-turn key is accepted. This step uses the computed
+database and the external identification of the physical coordinates.
+The block audit reconciles every row count and retains skipped slots.
+
+| Mask indices | Short pass including refinement | New all-shape passes without refinement | New passes by refinement | Slots needing individual checks | Individual checks | Open |
+|---|---:|---:|---:|---:|---:|---:|
+| [0–65,535](results/all01.log) | 65,150 | 225 | 150 | 11 | 16,428 | 0 |
+| [65,536–327,679](results/all29.log) | 261,630 | 375 | 128 | 11 | 1,057 | 0 |
+
+See [first pass](results/blocks09.log), [short refinement](results/refine09.log),
+[the pointwise counts](results/finish09.log) and
+[the two-sided union](results/fullmass09.log). These consecutive inputs
+are 327,680 of the 25,085,166 depth-ten slots. Their weights differ and
+they were selected by enumeration order.
+
+### Run the checks
+
+From data/upper, rebuild the three release binaries uniform, anchors and
+uniform-mass with Cargo.lock. Use [the depth-sixteen files](results/orbit9-16.sha256)
+and compile uniform_gpu.cu as full32 with the same flags as sieve. Both
+drivers also accept `--remote host:/absolute/directory` for GPU work.
+The first driver expects sieve, the second uses stream on the remote
+host, and the third uses full32. All three can use the same CUDA source.
+Use the same block boundaries when comparing the hashes. Audit mode
+reads finished files and validates their structure and counts.
+
+```sh
+u=../../upper
+python3 -B "$u/uniform_blocks.py" --until 10
+python3 -B "$u/refine_blocks.py" --until 10 --limit 10000
+python3 -B "$u/all_blocks.py" --until 2
+python3 -B "$u/all_blocks.py" --first 2 --until 10
+cat uniform-runs/a{0-2,2-10}.finish
+cat uniform-runs/a{0-2,2-10}.done >pass-full09.txt
+"$u/target/release/uniform-mass" pass-full09.txt
+```

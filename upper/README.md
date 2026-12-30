@@ -1330,3 +1330,11 @@ disjointness from the twelve-turn list then applies. The kernel certifies
 At most 2,307,585 other short keys can be exceptional. The count uses
 only the supplied words and checked certificates, without assuming an
 exhaustive search for anchors. The global bound remains conditional.
+
+## Testing the open slots with all 27 shapes
+
+[The second pass](UNIFORM_REFINE.md#pointwise-finishes) checks all
+327,680 slots in the first ten blocks under the stated assumptions. It
+uses exact shifts on 17,485 residual starts. [The weighted count](UNIFORM_MASS.md)
+includes both checkerboards and accounts for overlap. The remaining
+depth-ten slots and the verification of the physical inputs are open.

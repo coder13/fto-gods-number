@@ -15,7 +15,7 @@
 #endif
 using U = uint32_t;
 using Perm = std::array<uint8_t, 12>;
-constexpr U M = 369600, K = 960, L = 32, P = 20, R = 4096;
+constexpr U M = 369600, K = 960, L = 32, P = 32, R = 4096;
 #define CHECK(x)                                                                                   \
     do {                                                                                           \
         if (!(x)) {                                                                                \

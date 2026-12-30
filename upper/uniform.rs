@@ -120,11 +120,21 @@ fn main() {
     let default = "open-orbit9-repeat-away-counts15-96.bin";
     let mut db = default.to_string();
     let mut refine = false;
+    let mut all_shapes = false;
     let mut export = None;
     let mut slots_file = None;
     let mut pairs_file = None;
+    let mut residual_file = None;
     loop {
         match args.peek().map(String::as_str) {
+            Some("--all-shapes") => {
+                args.next();
+                all_shapes = true;
+            }
+            Some("--residual") => {
+                args.next();
+                residual_file = Some(args.next().expect("missing residual output path"));
+            }
             Some("--pairs") => {
                 args.next();
                 pairs_file = Some(args.next().expect("missing pair file"));
@@ -149,6 +159,13 @@ fn main() {
             _ => break,
         }
     }
+    let family = if all_shapes { "all" } else { "short" };
+    let shapes: Vec<_> = if all_shapes {
+        (0..27).collect()
+    } else {
+        SHORT.to_vec()
+    };
+    let limit = if all_shapes { 32 } else { 20 };
     let b = read(&db);
     let norm = 3 + 24 * 16 + 27 * 82 + 12 * 81;
     assert_eq!(a[0], 0x414e4331);
@@ -167,7 +184,7 @@ fn main() {
     let mut masks = vec![0u32; 1 << 19];
     let mut start = vec![];
     for z in 0..N_MSET {
-        if SHORT
+        if shapes
             .iter()
             .any(|&q| (0..24).any(|w| b[4 * (q * N_MSET + a[sym + w * N_MSET + z] as usize)] != 0))
         {
@@ -177,7 +194,7 @@ fn main() {
             start.push(p as u32)
         }
     }
-    if db == default {
+    if db == default && !all_shapes {
         assert_eq!(start.len(), 95247);
     }
     // For c^-1 = f^-1 k the simultaneous action of k and its colour
@@ -204,14 +221,14 @@ fn main() {
 
     if refine {
         println!(
-            "short union {} inverse corners {} setup omitted",
+            "{family} union {} inverse corners {} setup omitted",
             start.len(),
             cs.len()
         );
         eprintln!("setup {:?}", t.elapsed());
     } else {
         println!(
-            "short union {} inverse corners {} setup {:?}",
+            "{family} union {} inverse corners {} setup {:?}",
             start.len(),
             cs.len(),
             t.elapsed()
@@ -258,6 +275,10 @@ fn main() {
         }
         file
     });
+    let mut residual = residual_file.map(|file| {
+        assert!(refine, "--residual requires --pairs or --refine");
+        BufWriter::new(File::create(file).unwrap())
+    });
     let checker = refine.then(|| {
         let clock = Instant::now();
         let r = refine::Refiner::new(&a, &b, norm, rank, sym, &inv, s);
@@ -297,7 +318,7 @@ fn main() {
             let cfg = s.id(&y).unwrap();
             let q = s.pat.of_cfg[cfg as usize] as usize;
             let shape = a[norm + 58 * q] >> 8;
-            if !SHORT.contains(&(shape as usize)) {
+            if !shapes.contains(&(shape as usize)) {
                 continue;
             }
             let r = s.rot[cfg as usize] as usize;
@@ -311,16 +332,16 @@ fn main() {
                 maps.insert(d, y);
             }
         }
-        println!("slot {slot} distinct short D {}", routes.len());
+        println!("slot {slot} distinct {family} D {}", routes.len());
         if let Some(file) = &mut plans {
             file.write_all(&u32::try_from(slot).unwrap().to_le_bytes())
                 .unwrap();
-            file.write_all(&(routes.len().min(20) as u32).to_le_bytes())
+            file.write_all(&(routes.len().min(limit) as u32).to_le_bytes())
                 .unwrap();
         }
         if routes.is_empty() {
             assert!(pairs.is_none());
-            println!("slot {slot} unresolved (no short route)");
+            println!("slot {slot} unresolved (no {family} route)");
             if refine {
                 println!("slot {slot} refine unavailable");
             }
@@ -328,7 +349,7 @@ fn main() {
         }
         let mut hs = vec![routes.remove(0)];
         // Deterministic farthest-first Hamming ordering is only a heuristic.
-        while !routes.is_empty() && hs.len() < 20 {
+        while !routes.is_empty() && hs.len() < limit {
             let k = (0..routes.len())
                 .max_by_key(|&k| {
                     hs.iter()
@@ -340,7 +361,7 @@ fn main() {
             hs.push(routes.remove(k))
         }
         // Cyclic piece relabellings commute with the word. Check each
-        // endpoint really stays in the short family with unchanged D.
+        // endpoint really stays in the selected family with unchanged D.
         for d in &hs {
             let base = maps[d];
             let frame = s.rot[s.id(&base).unwrap() as usize];
@@ -365,7 +386,7 @@ fn main() {
                 orbit.push((y.xa, y.ep));
                 let q = s.pat.of_cfg[cfg as usize] as usize;
                 let shape = a[norm + 58 * q] >> 8;
-                assert!(SHORT.contains(&(shape as usize)));
+                assert!(shapes.contains(&(shape as usize)));
                 assert_ne!(a[norm + 58 * q] & 255, 0);
                 let r = s.rot[cfg as usize] as usize;
                 let mut pad = [0; 16];
@@ -390,7 +411,10 @@ fn main() {
         }
         if let Some(p) = &mut pairs {
             let (n, rows) = p.consume(slot, first, &hs, s, &inv, &masks, &a[rank..sym]);
-            checker.as_ref().unwrap().run(slot, first, &out, &rows, n);
+            checker
+                .as_ref()
+                .unwrap()
+                .run(slot, x, first, &out, &rows, n, &mut residual);
             continue;
         }
         let timer = Instant::now();
@@ -459,7 +483,7 @@ fn main() {
                 "slot {slot} sieve omitted remaining {rem} histogram from route two {:?}",
                 hist
             );
-            checker.run(slot, first, &out, &survivors, rem);
+            checker.run(slot, x, first, &out, &survivors, rem, &mut residual);
         } else {
             println!(
                 "slot {slot} sieve {:?} remaining {rem} histogram from route two {:?}",
@@ -467,6 +491,9 @@ fn main() {
                 hist
             );
         }
+    }
+    if let Some(mut f) = residual {
+        f.flush().unwrap();
     }
     if let Some(mut p) = pairs {
         p.finish();
