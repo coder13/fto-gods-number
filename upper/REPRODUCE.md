@@ -1677,3 +1677,57 @@ python3 -B ../../upper/audit_receipts.py samples ../../upper/results/sample32.lo
 These commands recompute local plan digests, aggregate route counts
 and the selected sample digests. They require the original verification
 runs for the truth of the reports.
+
+### Depth-16 replay on a second GPU
+
+The [manifest](results/orbit16.sha256) gives the seven inputs, totalling
+1,064,358,260 bytes. On a Linux host with CUDA, Rust, Python and a copy
+of these files, use a fresh directory on the local disk. From the root
+of the repository run
+
+```sh
+upper/run_orbit16.sh data/upper data/trace-benchmark sm_90
+```
+
+Use sm_86 on the 3050. Save run.log and trace16/words.bin. The script
+checks the source hashes, times compilation, recomputes the frozen counts,
+recovers the words, replays their actions on the CPU and rescores on the
+GPU. Count the run only if every command exits successfully and the log
+ends with verified depth 16, the wall time and the timestamp. The wall
+time excludes provisioning and input transfer. This tests the witness
+database, one of several requirements of the upper bound.
+
+### Opposite face class and direct certificates
+
+In the repository root run the following commands with the completed
+blocks, rank table, route dictionary and solver tables in data/upper.
+A second run may select different solution words. Keep the original
+TSV for exact regeneration of the Lean file.
+
+```sh
+cargo build --manifest-path upper/Cargo.toml --locked --release --bin opposite --bin solve-list
+cd data/upper
+u=../../upper
+python3 -B "$u/pointwise.py" --until 417
+RAYON_NUM_THREADS=1 "$u/target/release/opposite" pointwise417.starts both417
+python3 -B "$u/opposite_check.py" pointwise417.starts both417
+n=$(wc -l <both417.txt)
+"$u/target/release/solve-list" both417.txt "$(( $(date +%s) + 3600 ))" 0 "$n" --rescue "$n" "$n" >both417.tsv
+python3 -B "$u/point_cert.py" both417.starts --tsv both417.tsv --lean ../../lean/Fto
+cd ../../lean
+lake build Fto
+```
+
+The .shallow records store the source slot, original 72 stickers, opposite
+slot, projected target ID, entrance length and fixed-frame moves. The
+independent checker ignores the two new numeric IDs, applies the moves
+in the native model and exchanges the face classes. It compares the
+resulting 24 sites with the dictionary and checks disjoint, exhaustive
+membership in the original input. The earlier PointTrial is a 512-word
+test of the packing code, outside the count of 333.
+
+For an independent check of the lift tables follow the commands at the
+top of audit_lift.rs. The CPU reference implementation of fast and capture
+can be built with
+`c++ -std=c++17 -O3 -x c++ upper/uniform_gpu.cu -o data/upper/sieve-cpu`.
+Use a small batch for cross-checks.

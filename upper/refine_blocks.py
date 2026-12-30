@@ -118,7 +118,14 @@ if __name__=='__main__':
         if not args.audit:
             while args.wait and not path(i,'fast').exists():
                 time.sleep(10)
-            call(i,args.limit,args.remote)
+            for attempt in range(4):
+                try:
+                    call(i,args.limit,args.remote)
+                    break
+                except sp.CalledProcessError as err:
+                    if not args.remote or err.cmd[0] not in ('ssh','scp') or err.returncode != 255 or attempt == 3:
+                        raise
+                    time.sleep(15)
         sums=[x+y for x,y in zip(sums,validate(i,args.limit))]
     n,done,count,extra=sums
     print('slots',n,'passed',done,'open',n-done,'exact checks',count,'additional',extra)

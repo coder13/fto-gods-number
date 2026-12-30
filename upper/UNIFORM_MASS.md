@@ -121,3 +121,13 @@ closure. The [first seven](results/mass06.log) contain all their own
 stabilizer images. These counts use [the first stage](results/blocks06.log)
 and [refinement](results/refine06.log) only. A subsequent test of the open
 slots must replace these input lists before a new union is counted.
+
+## Can the two sides save whole slots?
+
+Run `uniform-mass checkpoint416.passed --partners` in data/upper.
+[The diagnostic](results/partner416.log) reconstructed 856,008 directed
+lifts. After the first 417 blocks every remaining slot can still pair
+with an unresolved partner. Adding prior coverage eliminates just 35.
+A greedy selection could defer 1,097,091 more slots if every needed
+neighbour passes. This requires checking the transfer and all partner
+obligations. None of these hypothetical savings enters the census.

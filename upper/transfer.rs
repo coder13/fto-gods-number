@@ -345,3 +345,6 @@ pub fn run() {
 
 #[path = "uniform_finish.rs"]
 pub(super) mod uniform_finish;
+
+#[path = "point_replay.rs"]
+pub(super) mod point_replay;

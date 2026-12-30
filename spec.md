@@ -477,6 +477,16 @@ original scores and verified 4,993,962 witness words. Direct replay
 matched [1,281,948 entrance words](upper/results/bind2.log) in the
 first three plan files.
 
+**Completed.** At [417 blocks](upper/results/checkpoint416.log),
+13,664,253 slots passed. Three listed slots were deferred, with [769
+complete rows matched](upper/results/deep416.log). The two-sided tally
+was 926,297,420,963,051,520 of 1,155,720,372,584,474,880 deep starts.
+[Flexible](lean/Fto/Flexible.lean) allows variable entrance lengths and
+reference radii. The [native replay](upper/results/both417-native.log)
+checked 36,130 opposite entrances and [Lean](upper/results/flex-verified.log)
+checked the remaining 333 solution words. The 23-turn terminal input
+and the global instantiation of the fibre certificates remain open.
+
 **In progress.** Reconstruct the full depth-16 witness database. Verify
 the remaining entrance words and the 14-turn extensions in Lean.
 

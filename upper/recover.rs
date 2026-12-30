@@ -164,7 +164,7 @@ pub fn prepare(finish: bool) {
 }
 
 // A word from the subgroup identity to the requested relative element.
-fn suffix(s: &Space, g: &Group, mut delta: usize) -> Vec<usize> {
+pub(super) fn suffix(s: &Space, g: &Group, mut delta: usize) -> Vec<usize> {
     let mut back = vec![];
     while delta != 0 {
         let mut step = None;
@@ -185,6 +185,34 @@ fn suffix(s: &Space, g: &Group, mut delta: usize) -> Vec<usize> {
     }
     back.reverse();
     back
+}
+pub(super) fn fixed_end(
+    views: &Views,
+    rotations: &[omelettehedron::geometry::Mat],
+    z: Cube,
+    back: &[usize],
+) -> Vec<usize> {
+    let p = views.of_p2(&P2::of(&z).unwrap());
+    views.to_fixed(&p, back).unwrap_or_else(|| {
+        // During a return excursion the intermediate pattern need not
+        // exist in P2. Track the full physical frame across these steps.
+        rotations
+            .iter()
+            .find_map(|&r| {
+                let mut frame = Frame(r);
+                let v: Vec<_> = back
+                    .iter()
+                    .map(|&m| {
+                        let pm = omelettehedron::chen::p2bfs::solve::phys_move(m);
+                        let (k, next) = frame.to_internal(pm);
+                        frame = next;
+                        k
+                    })
+                    .collect();
+                (z.apply_seq(&v) == Cube::solved()).then_some(v)
+            })
+            .expect("no physical frame solves the requested position")
+    })
 }
 pub fn replay() {
     use std::io::BufRead;
@@ -250,27 +278,7 @@ pub fn replay() {
             x
         };
         let z = y.apply_seq(&w);
-        let p = views.of_p2(&P2::of(&z).unwrap());
-        let end = views.to_fixed(&p, &back).unwrap_or_else(|| {
-            // During a return excursion the intermediate pattern need not
-            // exist in P2. Track the full physical frame across these steps.
-            rotations
-                .iter()
-                .find_map(|&r| {
-                    let mut frame = Frame(r);
-                    let v: Vec<_> = back
-                        .iter()
-                        .map(|&m| {
-                            let pm = omelettehedron::chen::p2bfs::solve::phys_move(m);
-                            let (k, next) = frame.to_internal(pm);
-                            frame = next;
-                            k
-                        })
-                        .collect();
-                    (z.apply_seq(&v) == Cube::solved()).then_some(v)
-                })
-                .expect("no physical frame solves the requested position")
-        });
+        let end = fixed_end(&views, &rotations, z, &back);
         w.extend(end);
         if side {
             for m in &mut w {

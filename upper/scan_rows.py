@@ -15,7 +15,7 @@ import subprocess as sp
 import sys
 import time
 
-from multi_anchor import write
+from isolated_rows import write, install
 from row_witness import path
 
 ROOT = Path('../data/upper/bitroute')
@@ -52,7 +52,8 @@ end {NS}.Input
 
 
 def scan(i,rows,folder):
-    yield 'import Fto.RowScan\nimport Trials.Primitives'
+    yield ('import Fto.RowKernel\nimport Mini.Primitives' if NS == 'Fto.RowKernel' else
+           'import Fto.RowScan\nimport Trials.Primitives')
     for j in rows:
         yield f'import Inputs.R{j}'
     yield f'namespace {NS}.Scan{i}\n{OPEN}'
@@ -143,9 +144,21 @@ if __name__ == '__main__':
     p.add_argument('--pipeline',action='store_true',
                    help='prepare the next row during the current kernel check')
     p.add_argument('--reserve-gib',type=int,default=9)
+    p.add_argument('--isolated',action='store_true',help='load only the row kernel and checked network inputs')
+    p.add_argument('--descending',action='store_true',help='visit the highest rows first (serial only)')
+    p.add_argument('--min-mib',type=int,default=0,help='wait between rows on a low-memory Linux host')
+    p.add_argument('--pause',type=Path,help='pause between rows while this file exists')
     a = p.parse_args()
     assert 0 <= a.first < a.until <= 1396 and a.reserve_gib >= 0
-    assert (LIB/'Trials/Primitives.olean').is_file()
+    assert __debug__ and a.min_mib >= 0
+    assert not a.pipeline or not (a.descending or a.min_mib or a.pause)
+    if a.isolated:
+        LIB = ROOT/'isolated-lib'
+        SRC = ROOT/'isolated-inputs'
+        NS = 'Fto.RowKernel'
+        OPEN = OPEN.replace('Projection ','')
+    else:
+        assert (LIB/'Trials/Primitives.olean').is_file()
     os.environ['LEAN_PATH'] = str(LIB.resolve()) + os.pathsep + os.environ['LEAN_PATH']
     os.environ['LEAN_NUM_THREADS'] = '1'
     folder = ROOT/f'worker-{a.first}'
@@ -153,8 +166,21 @@ if __name__ == '__main__':
     for d in (LIB,SRC):
         for name in ('Inputs','Scans'):
             (d/name).mkdir(exist_ok=True,parents=True)
+    if a.isolated:
+        install(ROOT,SRC,LIB)
     if not a.pipeline:
-        for i in range(a.first,a.until):
+        def ready():
+            if a.pause and a.pause.exists():
+                return False
+            if not a.min_mib:
+                return True
+            line, = (s for s in Path('/proc/meminfo').read_text().splitlines()
+                     if s.startswith('MemAvailable:'))
+            return int(line.split()[1])//1024 >= a.min_mib
+        todo = range(a.first,a.until)
+        for i in (reversed(todo) if a.descending else todo):
+            while not ready():
+                time.sleep(20)
             verify(*prepare(i,folder,a.reserve_gib,a.native),a.retain)
     else:
         other = ROOT/f'worker-{a.first}-alternate'

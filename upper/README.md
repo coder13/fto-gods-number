@@ -2091,3 +2091,30 @@ The first [three route files](results/route2.txt) account for
 [sample comparison](results/sample-bind.log) recomputes the selection
 for the first 32 blocks on a second host. See the
 [reproduction guide](REPRODUCE.md) for the scope of each check.
+
+## Choosing an entrance separately for each position
+
+[Flexible](../lean/Fto/Flexible.lean) proves that a position can use any
+entrance and any covering reference for its shift, provided the entrance
+length, subgroup radius and reference solution length sum to at most
+the chosen bound. Each reference can have a different radius. A set bit
+in the intersection means this test has supplied no certificate yet.
+At 32, a residual may instead use a shallow descent on the opposite face
+class, or a separately certified deep slot. Those deep certificates must
+be independent of this fallback, preventing circular use.
+
+Of the [36,463 residual positions](results/pointwise417.log) from the
+first 417 blocks, switching face classes provided [36,130 checked
+entrances](results/both417-native.log) of six to nine turns. Each needs
+the separate 23-turn terminal bound. The other [333 positions](results/both417-check.log)
+have [kernel-checked words](../lean/Fto/Pointwise.lean) of 21 to 27 moves.
+These are a more economical way to handle the pointwise part of the
+same blocks. They add no new slots to the census.
+
+[CheckedFibre](../lean/Fto/CheckedFibre.lean) connects the grouped
+comparison and refinement masks with a conditional theorem on the 72
+stickers. [The build](results/flex-verified.log) checks this implication.
+The inputs to that implication still include the physical networks,
+all rank rows, terminal coverage and the actual deep-slot certificates.
+The [lift audit](results/audit-lift.log) cross-checks the coordinate
+correspondence outside Lean.

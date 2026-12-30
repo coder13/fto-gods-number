@@ -33,6 +33,10 @@ import Fto.CombinedSource
 import Fto.Grouped
 import Fto.GroupedSieve
 import Fto.ScanFibre
+import Fto.CheckedFibre
+import Fto.Flexible
+import Fto.PointTrial
+import Fto.Pointwise
 import Fto.StickerBridge
 import Fto.SingleSide
 import Fto.Captured
@@ -327,6 +331,16 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.StickerBridge.framed_solution
 #print axioms Fto.StickerBridge.upper_iff
 #print axioms Fto.StickerBridge.phase_transfer
+#print axioms Fto.Physical.ProductGraph.BitDownhill.rowTransfer
+#print axioms Fto.Physical.CheckedFibre.maskSound
+#print axioms Fto.Physical.CheckedFibre.sound
+#print axioms Fto.Physical.CheckedFibre.finish
+#print axioms Fto.Multi.routeAt
+#print axioms Fto.Physical.CheckedFibre.flexibleFinish
+#print axioms Fto.Sliced.PointTrial.laneCount
+#print axioms Fto.Sliced.PointTrial.certificates
+#print axioms Fto.Sliced.Pointwise.laneCount
+#print axioms Fto.Sliced.Pointwise.certificates
 #print axioms Fto.Physical.Grouped.ofGroupedScan
 #print axioms Fto.Physical.CornerOrder.eightCount
 #print axioms Fto.Physical.KeyBatch.MultiAnchor.finish

@@ -60,3 +60,11 @@ path = "uniform.rs"
 [[bin]]
 name = "uniform-mass"
 path = "uniform_mass.rs"
+
+[[bin]]
+name = "opposite"
+path = "opposite.rs"
+
+[[bin]]
+name = "replay-orbit"
+path = "replay_orbit.rs"

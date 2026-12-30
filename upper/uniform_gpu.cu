@@ -230,6 +230,17 @@ constexpr U order[] = {
 };
 // clang-format on
 static_assert(sizeof(order) == K * sizeof(U));
+void write_pairs(FILE *save, const Plan &p, std::vector<U>::iterator first,
+                 std::vector<U>::iterator end) {
+    CHECK(p.pending && end - first == p.pending);
+    std::sort(first, end);
+    CHECK(std::adjacent_find(first, end) == end && *(end - 1) < K * M);
+    U row[] = {p.slot, p.n, p.pending};
+    CHECK(std::fwrite(row, 4, 3, save) == 3);
+    CHECK(std::fwrite(p.first.data(), 1, 12, save) == 12);
+    CHECK(std::fwrite(p.h + 1, 12, p.n - 1, save) == p.n - 1);
+    CHECK(std::fwrite(&*first, 4, p.pending, save) == p.pending);
+}
 struct Instance {
     Rank rank;
     std::vector<Plan> plans;
@@ -288,8 +299,9 @@ struct Instance {
         CHECK(std::fgetc(f) == EOF);
         std::fclose(f);
     }
-    void cpu(const Plan &p, U *hist) const {
+    void cpu(const Plan &p, U *hist, std::vector<U> *pairs = nullptr) const {
         std::vector<Gather> lut;
+        lut.reserve(p.n - 1);
         for (U j = 1; j < p.n; ++j)
             lut.emplace_back(p.h[j]);
         for (U i = 0; i < M; ++i) {
@@ -304,6 +316,13 @@ struct Instance {
                 if (!count)
                     break;
                 hist[j] += count;
+            }
+            if (pairs) {
+                for (U b = 0; b < K / 32; ++b)
+                    for (U v = live[b]; v; v &= v - 1) {
+                        CHECK(pairs->size() < p.pending);
+                        pairs->push_back((32 * b + __builtin_ctz(v)) * M + i);
+                    }
             }
         }
         hist[0] = failures * K;
@@ -515,13 +534,7 @@ void gpu(const Instance &x, std::vector<U> &out, bool audit, FILE *save) {
             for (U i = 0; i < n; ++i) {
                 auto &p = x.plans[start + i];
                 auto first = pairs.begin() + offsets[i], end = pairs.begin() + offsets[i + 1];
-                std::sort(first, end);
-                CHECK(std::adjacent_find(first, end) == end && *(end - 1) < K * M);
-                U row[] = {p.slot, p.n, p.pending};
-                CHECK(std::fwrite(row, 4, 3, save) == 3);
-                CHECK(std::fwrite(p.first.data(), 1, 12, save) == 12);
-                CHECK(std::fwrite(p.h + 1, 12, p.n - 1, save) == p.n - 1);
-                CHECK(std::fwrite(&*first, 4, p.pending, save) == p.pending);
+                write_pairs(save, p, first, end);
             }
         } else if (audit)
             intersect<true><<<grid, threads>>>(m, y, d, a, l, t);
@@ -583,20 +596,29 @@ int main(int argc, char **argv) {
     auto start = std::chrono::steady_clock::now();
     std::vector<U> result(x.plans.size() * P, 0);
     bool full = !std::strcmp(argv[2], "cpu") || !std::strcmp(argv[2], "audit");
-    if (!std::strcmp(argv[2], "cpu")) {
-        for (U i = 0; i < x.plans.size(); ++i)
-            if (x.plans[i].n)
-                x.cpu(x.plans[i], result.data() + i * P);
-    } else {
+    CHECK(full || capture || !std::strcmp(argv[2], "fast"));
 #ifdef __CUDACC__
-        CHECK(full || capture || !std::strcmp(argv[2], "fast"));
+    if (std::strcmp(argv[2], "cpu"))
         gpu(x, result, full, save);
-        if (save)
-            CHECK(std::fclose(save) == 0);
-#else
-        CHECK(false);
+    else
 #endif
+    {
+        std::vector<U> pairs;
+        for (U i = 0; i < x.plans.size(); ++i) {
+            const auto &p = x.plans[i];
+            if (!p.n)
+                continue;
+            pairs.clear();
+            auto hist = result.data() + i * P;
+            x.cpu(p, hist, save ? &pairs : nullptr);
+            if (save) {
+                CHECK(hist[p.n - 1] == p.pending);
+                write_pairs(save, p, pairs.begin(), pairs.end());
+            }
+        }
     }
+    if (save)
+        CHECK(std::fclose(save) == 0);
     double seconds =
         std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
     std::fprintf(stderr, "%zu slots in %.6f seconds, %.2f slots/s\n", x.plans.size(), seconds,

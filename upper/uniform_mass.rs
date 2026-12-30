@@ -238,6 +238,9 @@ fn main() {
         assert!(counted <= o.depth10);
         o.hist[2 * OTHER] = o.depth10 - counted;
     }
+    if std::env::args().nth(2).as_deref() == Some("--partners") {
+        audit_partners(&ix, &orbits, &oid, &slots, &closed, &thin);
+    }
     let mut matrix = [[0u64; DIM]; DIM];
     for o in &orbits {
         let mut opposite = [0; DIM];
@@ -302,4 +305,137 @@ fn main() {
         either - fresh,
         all - union
     );
+}
+
+// Conditional scheduling diagnostic only. Reconstruct the lift multiset from
+// the last edge in each orbit (joint.rs uses the first), then check the
+// proposed omissions against all directed links, including repeated lifts.
+fn audit_partners(
+    ix: &AeSym,
+    orbits: &[Orbit],
+    oid: &[usize],
+    slots: &[u32],
+    closed: &[bool],
+    thin: &HashMap<u32, usize>,
+) {
+    use omelettehedron::{
+        coord::{edge_chirality, triple_pieces},
+        cube::{Cube, SWAP_AB},
+    };
+    let n = orbits.len();
+    let mut reps = vec![0; n];
+    for (e, &i) in oid.iter().enumerate() {
+        reps[i] = e;
+    }
+    let pieces = triple_pieces();
+    for (i, o) in orbits.iter().enumerate() {
+        let (_, e, b) = ix.decode(reps[i]);
+        let labels = mset().unrank(e);
+        let mut actual = [0; 81];
+        for (z, j) in actual.iter_mut().enumerate() {
+            let mut used = [0; 4];
+            let ep = labels.map(|h| {
+                let k = h as usize;
+                let start = z / 3usize.pow(k as u32) % 3;
+                let pos = (start + used[k] * (1 + usize::from((b >> k) & 1))) % 3;
+                used[k] += 1;
+                pieces[k][pos]
+            });
+            assert_eq!(edge_chirality(&ep), b);
+            let swap = Cube {
+                ep,
+                ..Cube::solved()
+            }
+            .conjugate(&SWAP_AB)
+            .unwrap();
+            *j = oid[mset().rank(&swap.etri()) as usize * 8
+                + usize::from(edge_chirality(&swap.ep) & 7)];
+        }
+        let mut expected = o.links;
+        actual.sort_unstable();
+        expected.sort_unstable();
+        assert_eq!(actual, expected);
+        assert!(o.links.iter().all(|&j| orbits[j].links.contains(&i)));
+    }
+    println!("verified {} directed lifts", 81 * n);
+    // Each slot's viable lifts depend only on its cost and edge orbit.
+    let mut counts = vec![[0u64; OTHER + 1]; n];
+    for (&id, &done) in slots.iter().zip(closed) {
+        if !done {
+            counts[oid[id as usize % N_ECOSET]][thin.get(&id).copied().unwrap_or(OTHER)] += 1;
+        }
+    }
+    for prior in [false, true] {
+        let mut hist = [0u64; 82];
+        let mut weight = vec![0u64; n];
+        for (i, o) in orbits.iter().enumerate() {
+            for (a, &count) in counts[i].iter().enumerate() {
+                if count == 0 {
+                    continue;
+                }
+                let live = o
+                    .links
+                    .iter()
+                    .filter(|&&j| {
+                        (0..=OTHER).any(|b| {
+                            orbits[j].hist[2 * b] > 0 && (!prior || (a.min(b) > 15 && a + b > 48))
+                        })
+                    })
+                    .count();
+                hist[live] += count;
+                if live > 0 {
+                    weight[i] += count;
+                }
+            }
+        }
+        let total: u64 = hist.iter().sum();
+        let lifts: u64 = hist.iter().enumerate().map(|(k, &c)| k as u64 * c).sum();
+        println!("prior={prior} slots {total} none {} all {} live lifts {lifts} of {} histogram {hist:?}",hist[0],hist[81],81*total);
+        // Greedy by remaining slot count per distinct available neighbour
+        // (including self in the denominator). Keep the depth-11 exclusion
+        // even when earlier coverage is assumed.
+        let mut free: Vec<_> = orbits
+            .iter()
+            .enumerate()
+            .map(|(i, o)| {
+                weight[i] > 0 && o.links.iter().all(|&j| i != j && orbits[j].depth11 == 0)
+            })
+            .collect();
+        let adj: Vec<_> = orbits
+            .iter()
+            .map(|o| {
+                let mut row = o.links.to_vec();
+                row.sort_unstable();
+                row.dedup();
+                row
+            })
+            .collect();
+        let mut picked = vec![false; n];
+        loop {
+            let best = (0..n).filter(|&i| free[i]).max_by_key(|&i| {
+                let degree = adj[i].iter().filter(|&&j| free[j]).count();
+                (weight[i] * 1000000 / (degree as u64 + 1), weight[i], i)
+            });
+            let Some(i) = best else { break };
+            picked[i] = true;
+            free[i] = false;
+            for &j in &adj[i] {
+                free[j] = false;
+            }
+        }
+        let mut saved = 0;
+        for (i, o) in orbits.iter().enumerate() {
+            if picked[i] {
+                saved += weight[i];
+                for &j in &o.links {
+                    assert!(!picked[j] && orbits[j].depth11 == 0);
+                }
+            }
+        }
+        println!(
+            "prior={prior} greedy orbits {} additional slots {saved} left {}",
+            picked.iter().filter(|&&v| v).count(),
+            total - hist[0] - saved
+        );
+    }
 }

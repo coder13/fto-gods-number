@@ -66,10 +66,14 @@ def main():
     if a.top == 16:
         assert hashes == EXPECTED
 
+    verification = time.monotonic()
+
     def run(cmd, *args):
+        before = time.monotonic()
         print('running', cmd, flush=True)
         sp.run([Path(cmd).resolve(), *args], cwd=out, check=True,
                env=dict(os.environ, RAYON_NUM_THREADS='1'))
+        print('elapsed_seconds',cmd,args[0],round(time.monotonic()-before,3),flush=True)
 
     run('replay-orbit', '--relative', 'relative.bin')
     run('TRACE_SCORES', str(a.top))
@@ -87,6 +91,8 @@ def main():
     run('check_orbit', 'relative.bin', 'anchors.bin', src/name, 'words.bin')
     for f in ('targets.bin','words.bin'):
         print(digest(out/f), f, flush=True)
+    print('verification_seconds',round(time.monotonic()-verification,3),flush=True)
+    print('total_seconds_including_wait',round(time.monotonic()-start,3),flush=True)
     print('verified depth', top, flush=True)
 
 
