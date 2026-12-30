@@ -16,7 +16,7 @@ from extended_check import corners, transformations
 SRC = Path(__file__).resolve().parents[1] / "lean" / "Fto"
 
 
-def unpack(name):
+def unpack(name, with_word=False):
     index = (SRC / (name + ".lean")).read_text()
     names = re.search(r"def batches : List Batch := \[(.*)\]", index)[1].split(", ")
     n = 0
@@ -42,7 +42,7 @@ def unpack(name):
                 for m in word:
                     x = apply(x, rows[m])
                 assert x == frames[lane[60]]
-                yield state, len(word)
+                yield (state, word, lane[60]) if with_word else (state, len(word))
             n += 1
     assert n == len(names)
 

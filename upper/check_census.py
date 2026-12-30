@@ -8,7 +8,7 @@ totals = {134217727: 158645329920000, 26138916: 70355755008000, 76929280: 513872
 def rows(name):
     return [s.split() for s in (directory/name).read_text().splitlines()]
 
-def read_gpu(name, d, multi):
+def read_gpu(name, d, multi, returns=False):
     data=rows(name)
     left={}
     depth={}
@@ -28,7 +28,8 @@ def read_gpu(name, d, multi):
             left[m]=u
     assert sum(depth.values())==170016000 and left.keys()==totals.keys()
     assert sum(int(r[-1]) for r in data if r[0] in ('depth','best_depth'))==left[134217727]
-    assert sum(depth[k] for k in range(11))==6858526
+    if not returns:
+        assert sum(depth[k] for k in range(11))==6858526
     if multi:
         assert data[0]==['slots','96','audited',str((d-11)*6)]
         assert ['complete',str(complete),'partial',str(170016000-complete-depth[17]),'absent',str(depth[17])] in data
@@ -63,5 +64,42 @@ def check():
         previous=(hist,left)
         print(d, 'covered',totals[134217727]-left[134217727],'unchecked on ten labels',left[76929280])
 
+def check_returns():
+    for mode,prefix in [(1,'near'),(2,'away')]:
+        previous=None
+        for d in range(12,17):
+            name=f'ret-{mode}-{d}.log'
+            if not (directory/name).is_file():
+                assert d==16
+                break
+            hist, left=read_gpu(name,d,True,True)
+            # Shortest-orbit counts are exact even when witnesses collide.
+            # A prefix of length <=11 already covers the entire right orbit.
+            if d<=13:
+                data=rows(f'{prefix}-{d}.log')
+                counts=[r for r in data if r[0]=='orbit_count']
+                assert sum(hist[k] for k in range(12))==int(counts[0][2])
+                assert hist[12]==int(counts[0][4])+int(counts[0][6])
+                assert hist[17]==int(counts[-1][-1])
+                for key,m in zip(('all','selected','extended'),totals):
+                    cpu_left=int([r for r in data if r[0]==key][-1][-1])
+                    assert left[m]>=cpu_left
+            if previous:
+                old,before=previous
+                assert all(hist[k]==old[k] for k in range(d))
+                assert all(left[k]<=before[k] for k in totals)
+            # The larger search should see at least as many distinct orbits
+            # through each depth. No containment of capped witness sets is assumed.
+            smaller = f'multi{d}.log' if mode==1 else f'ret-1-{d}.log'
+            if (directory/smaller).is_file():
+                h0,_=read_gpu(smaller,d,True,mode==2)
+                for n in range(d+1):
+                    assert sum(hist[k] for k in range(n+1))>=sum(h0[k] for k in range(n+1))
+            previous=(hist,left)
+            print(prefix,d,'covered',totals[134217727]-left[134217727],
+                  'unchecked on ten labels',left[76929280])
+
 if __name__=='__main__':
     check()
+    if (directory/'ret-1-12.log').exists():
+        check_returns()

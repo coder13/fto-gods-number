@@ -1,3 +1,4 @@
+import Fto.BaseCover
 import Fto.Certified
 import Fto.Canonical
 import Fto.Mass
@@ -79,3 +80,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Certified.size
 #print axioms Fto.Certified.images
 #print axioms Fto.Certified.tenLabels
+
+#print axioms Fto.Fibre.table
+#print axioms Fto.Fibre.verified
+#print axioms Fto.Fibre.complete
+#print axioms Fto.Fibre.allCorners
+#print axioms Fto.Fibre.ten

@@ -258,3 +258,39 @@ python3 "$u/sliced.py" ../data/upper/remaining.txt --namespace Remaining --split
 LEAN_NUM_THREADS=2 lake build
 python3 "$u/check_words.py" ../data/upper
 ```
+
+## Full corner fibres
+
+Run from the repository root. These generators use the committed solution
+modules. The converted solution words are padded to length 32 using
+inverse pairs and, for odd lengths, replacing one turn by two inverse
+turns. Each move occupies four bits. The checker replays the padded words.
+
+```sh
+python3 upper/corner_rows.py >lean/Fto/CornerRows.lean
+python3 upper/corner_network.py
+python3 upper/fibre_words.py
+(cd lean && LEAN_NUM_THREADS=2 lake build Fto.BaseCover)
+python3 upper/check_bases.py data/upper
+```
+
+Omit the last argument to check_bases.py for a standalone orbit census.
+To test the four reported hard positions, from the repository root run
+`cut -d' ' -f1 upper/results/known-labels.log | upper/target/release/probe --labels`.
+The program also accepts one physical scramble per line without rotations.
+
+## First returns on CUDA
+
+Use the two excursion files from the CPU export, anchors.bin and
+relative.bin. Run in the data directory. The excursion kernels expect a
+depth-eight split, so omit `-DDEEP`.
+
+```sh
+for mode in 1 2; do
+    nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=$mode "$u/long.cu" -o "jump$mode"
+    for d in 12 13 14 15; do
+        "./jump$mode" "$d" >"ret-$mode-$d.log"
+    done
+done
+python3 "$u/check_census.py" .
+```

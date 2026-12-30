@@ -48,7 +48,7 @@ private theorem byte_succ (x i : Nat) : byte x (i+1) = byte (x / 256) i := by
 
 private theorem byte_zero (x : Nat) : byte x 0 = x % 256 := by simp [byte]
 
-private theorem byte_repeat {n i c : Nat} (hi : i < n) (hc : c < 256) :
+theorem byte_repeat {n i c : Nat} (hi : i < n) (hc : c < 256) :
     byte (ones n * c) i = c := by
   induction n generalizing i with
   | zero => omega
@@ -88,11 +88,11 @@ private theorem byte_fill {n i : Nat} (hi : i < n) (x : Nat) :
       rw [byte_succ, Nat.mul_add_div (by decide), Nat.div_eq_of_lt (by omega : x%2*255 < 256),
           Nat.add_zero, ih (by omega), Nat.mul_succ, Nat.testBit_add]
 
-private theorem byte_xor (a b i : Nat) :
+theorem byte_xor (a b i : Nat) :
     byte (a ^^^ b) i = byte a i ^^^ byte b i := by
   simp only [byte, Nat.shiftRight_xor_distrib, show 256 = 2^8 from rfl, Nat.xor_mod_two_pow]
 
-private theorem byte_and (a b i : Nat) :
+theorem byte_and (a b i : Nat) :
     byte (a &&& b) i = byte a i &&& byte b i := by
   simp only [byte, Nat.shiftRight_and_distrib, show 256 = 2^8 from rfl, Nat.and_mod_two_pow]
 
@@ -135,7 +135,7 @@ private theorem smear_zero (x i : Nat) :
 def mask (n w j : Nat) := fill n (smear (w ^^^ (ones n * j)))
 def choose (a b m : Nat) := a ^^^ ((a ^^^ b) &&& m)
 
-private theorem byte_choose {n i j : Nat} (hi : i < n) (hj : j < 256) (w a b : Nat) :
+theorem byte_choose {n i j : Nat} (hi : i < n) (hj : j < 256) (w a b : Nat) :
     byte (choose a b (mask n w j)) i = if byte w i = j then byte a i else byte b i := by
   simp only [choose, mask, byte_xor, byte_and, byte_fill hi]
   have hm := smear_zero (w ^^^ (ones n * j)) i

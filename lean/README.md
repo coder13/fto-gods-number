@@ -169,3 +169,24 @@ The count of distinct positions is verified by
 comparison and both finish hypotheses in `Certified.tenLabels` remain
 open in Lean. A verified word gives an upper bound for its starting state.
 It need not be a shortest solution.
+
+## Covering whole corner fibres
+
+[BaseCover](Fto/BaseCover.lean) now proves `Fibre.allCorners`. A legal state
+needs only a match on its 12 edges and 24 centres to a symmetry image of
+one of 38 listed bases. The result gives a solution in at most 32 turns
+for every choice of its corners.
+
+[CornerTable](Fto/CornerTable.lean) checks a table of 11,520 corner rows.
+All solved frames occur and a move sends any row to another row. A Beneš
+network routes all 24 sticker columns with the same masks. A column of ones
+checks that routing never reads the padding. The kernel checks the result
+against each move. Completeness follows by induction on legal words, with
+no assumption that the rows are distinct or that a generator is correct.
+
+[TileList](Fto/TileList.lean) checks one batch per base with a common corner
+table. The 437,760 lanes re-express the earlier solutions in common frames.
+They do not count as additional states. [Fibre](Fto/Fibre.lean) transfers
+the bound back through the generation of the orbit of a base. The
+`Fibre.ten` theorem still requires a verified entrance filter, a compatible
+slot map and the 23-turn and 22-turn finishes.

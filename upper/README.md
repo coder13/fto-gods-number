@@ -342,3 +342,37 @@ spanning 7,476,480 fixed-corner positions. The maximum submitted length is
 32. The group action and 48-way canonicalization are proved in Lean. The
 distinct counts and the correspondence with the phase-one enumeration
 are checked externally. The universal 22-turn finish is still open.
+
+## Removing the corner comparison
+
+Only 38 symmetry orbits occur among the 7,788 edge and centre assignments.
+[The audit](results/bases.log) found 22 orbits only in the ten-label
+exception set, 15 only in the few-choice set and one shared orbit.
+The original words were conjugated into a common frame for each class.
+[Lean](../lean/Fto/BaseCover.lean) checks a complete corner table and every
+word on every row of those 38 bases. It now suffices to compare edges and
+centres. The attribution of the classes to the phase-one filter is external.
+
+## Allowing one excursion on the GPU
+
+The 96-slot traversal permits one first return of length 3 through 5.
+The [checks](check_census.py) compare shortest-orbit counts with the
+uncapped CPU runs at depths 12 and 13, check the three residual totals
+against those reference runs, and audit sampled orbits in the CUDA program.
+The two extension modes use different witness sets. Their totals cannot
+be added.
+
+| Prefix cap | Near excursion only, left in ten labels | Either excursion, left in ten labels |
+| ---: | ---: | ---: |
+| 12 | [39,563,687,033,472](results/ret-1-12.log) | [38,283,828,449,917](results/ret-2-12.log) |
+| 13 | [28,005,351,044,853](results/ret-1-13.log) | [26,296,355,382,197](results/ret-2-13.log) |
+| 14 | [15,741,121,441,126](results/ret-1-14.log) | [14,115,958,479,416](results/ret-2-14.log) |
+| 15 | [8,701,985,136,387](results/ret-1-15.log) | [7,326,542,374,031](results/ret-2-15.log) |
+
+## Testing published hard examples
+
+The four regular positions reported by [coldsun0630](https://www.speedsolving.com/threads/some-hard-positions-for-face-turning-octahedron-puzzle.95216/)
+as requiring 23 moves fall [outside the target on both
+checkerboards](results/known-labels.log) under the pinned solver's face
+convention. This tests membership only. It neither confirms optimality
+nor establishes that every target fits in 22.

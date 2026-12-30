@@ -38,8 +38,13 @@ Lean checked 157,254 explicit solutions in 39 packed batches and their
 symmetry images. [The independent check](upper/results/words.log) recovered
 the 7,476,480 fixed-corner positions from the committed proof inputs.
 
-**In progress.** Search for 22-turn finishes allowing a return through
-positions outside the original domain. No global bound of 32 follows from the current calculations.
+[Fibre.allCorners](lean/Fto/BaseCover.lean) checks the complete orbit of
+each of 38 edge and centre bases for arbitrary legal corners. A full Lean
+build passed 251 jobs. At prefix depth 15, one excursion of up to five turns
+leaves 7,326,542,374,031 targets unchecked on the selected ten labels.
+
+**In progress.** Check the compatibility of two single-side exception
+tables in Lean. Extend the GPU traversal to depth 16 with excursions. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

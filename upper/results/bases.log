@@ -1,0 +1,4 @@
+ten_label_only 22 few_choices_only 15 both 1
+orbits 38 sizes [(12, 1), (72, 4), (96, 4), (144, 14), (192, 1), (288, 11), (576, 3)]
+distinct bases 7788 canonical positions 7476480
+sha256 of sorted 36-byte base rows 9ba08a9792a41c5753c3bfc2e7740d6c1c8a79686891dcda9f1546d9f9e86e0b
