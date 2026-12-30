@@ -286,6 +286,12 @@ leaves 184,078,938,424 unchecked positions on the eleven short shapes.
 All 4,230 earlier direct cases pass the new pointwise test. The nested
 census checks passed through ten-turn depth fourteen.
 
+[Transposed.uniform32](lean/Fto/Transposed.lean) proves the sufficiency
+of 30-word intersections. The full Lean build passed 4,681 jobs. All
+[5,014 intermediate counts](upper/results/check-uniform.log) matched across
+the two CPU methods and CUDA. The [first block](upper/results/block0.log)
+has 30,229 passes and 2,539 open slots under the database assumptions.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

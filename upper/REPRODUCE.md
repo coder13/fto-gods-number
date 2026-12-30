@@ -1163,3 +1163,33 @@ done
 python3 "$u/partial_check.py" point16 open-orbit9-repeat-away-counts16-96.bin | diff - "$u/results/point16-partial16.log"
 python3 "$u/check_census.py"
 ```
+
+### Transposed uniform test
+
+In data/upper, use the uniform15.log sample and the nine-turn prefix
+fifteen and sixteen counts. Build on the GPU machine as appropriate.
+The planner writes a little-endian file with the failure union, the
+960 inverse corners and a plan for each slot. Its contents are independent
+of the runtime timings. The direct Rust sieve uses streamed residues.
+For a batch of at least 100 plans the exporter loads the full checked table.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 "$u/uniform_gpu.cu" -o sieve
+awk '$1=="pilot" || ($1=="sample" && $2 ~ /^[0-9]+$/) {print $2}' uniform15.log >pilot.slots
+for n in 15 16; do
+    db="open-orbit9-repeat-away-counts$n-96.bin"
+    "$bin/uniform" --db "$db" --refine --slots pilot.slots >"sieve$n-original.log"
+    "$bin/uniform" --db "$db" --plans "uniform$n.plans" --slots pilot.slots >"plans$n.log"
+    for mode in cpu audit fast; do
+        ./sieve "uniform$n.plans" "$mode" >"sieve$n-$mode.log"
+    done
+done
+python3 -B "$u/check_uniform.py" | diff - "$u/results/check-uniform.log"
+python3 -B "$u/uniform_blocks.py" --until 1 | diff - "$u/results/block0.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Transposed Fto)
+```
+
+For split machines transfer only the plans to the GPU and return its
+text logs. The CPU mode also builds with a C++17 compiler and -x c++.
+For a block run, supply --remote host:/absolute/workdir containing sieve.
+Use --audit to recount completed blocks without rerunning the GPU.

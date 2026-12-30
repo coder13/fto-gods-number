@@ -3,15 +3,16 @@
 //! This audits coverage relative to external input tables.
 use omelettehedron::{
     chen::space::{space, Space},
-    coord::{corners, mset, triple_pieces, Coords, N_MSET},
+    coord::{corners, move_tables, mset, triple_pieces, Coords, N_MSET},
     cube::Cube,
     geometry::A_FACES,
+    prune::Table2,
     tables::{AeIndex, AeSym},
 };
 use std::{
     collections::{HashMap, HashSet},
     fs::File,
-    io::{Read, Seek, SeekFrom},
+    io::{BufWriter, Read, Seek, SeekFrom, Write},
     time::Instant,
 };
 #[path = "uniform_refine.rs"]
@@ -64,26 +65,32 @@ fn corner_inverse(s: &Space) -> Vec<Perm> {
     bp.into_iter().map(inverse).collect()
 }
 
-// Read single distance residues to avoid loading the 984 MiB file.
+// In batch mode load and checksum the full distance table. The
+// streaming mode serves individual queries with less memory.
 // This is just a word finder. Actual membership is checked at the leaf.
 // Distinct B site IDs track a gather permutation, so supply ordinary
 // colours to the coordinate encoder, which does not need B for AE.
-fn visit(ix: &AeSym, f: &mut File, x: Cube, d: u8, out: &mut Vec<Cube>) {
+fn visit(ix: &AeSym, f: &mut File, db: Option<&Table2>, x: Cube, d: u8, out: &mut Vec<Cube>) {
     if d == 0 {
         out.push(x);
         return;
     }
+    let coords = Coords::of(&Cube {
+        xb: Cube::solved().xb,
+        ..x
+    });
     for m in 0..16 {
-        let y = x.apply(m);
-        let i = ix.index(&Coords::of(&Cube {
-            xb: Cube::solved().xb,
-            ..y
-        }));
-        let mut b = [0];
-        f.seek(SeekFrom::Start(128 + (i / 4) as u64)).unwrap();
-        f.read_exact(&mut b).unwrap();
-        if ((b[0] >> (2 * (i % 4))) & 3) == (d - 1) % 3 {
-            visit(ix, f, y, d - 1, out)
+        let i = ix.index(&move_tables().apply(&coords, m));
+        let v = if let Some(table) = db {
+            table.get(i)
+        } else {
+            let mut b = [0];
+            f.seek(SeekFrom::Start(128 + (i / 4) as u64)).unwrap();
+            f.read_exact(&mut b).unwrap();
+            (b[0] >> (2 * (i % 4))) & 3
+        };
+        if v == (d - 1) % 3 {
+            visit(ix, f, db, x.apply(m), d - 1, out)
         }
     }
 }
@@ -111,8 +118,18 @@ fn main() {
     let default = "open-orbit9-repeat-away-counts15-96.bin";
     let mut db = default.to_string();
     let mut refine = false;
+    let mut export = None;
+    let mut slots_file = None;
     loop {
         match args.peek().map(String::as_str) {
+            Some("--plans") => {
+                args.next();
+                export = Some(args.next().expect("missing output path"));
+            }
+            Some("--slots") => {
+                args.next();
+                slots_file = Some(args.next().expect("missing input path"));
+            }
             Some("--db") => {
                 args.next();
                 db = args.next().expect("missing count file");
@@ -192,7 +209,40 @@ fn main() {
             t.elapsed()
         );
     }
-    assert!(args.peek().is_some(), "provide depth-ten slot numbers");
+    let args = if let Some(path) = slots_file {
+        assert!(args.next().is_none());
+        std::fs::read_to_string(path)
+            .unwrap()
+            .split_whitespace()
+            .map(String::from)
+            .collect::<Vec<_>>()
+    } else {
+        args.collect::<Vec<_>>()
+    };
+    assert!(!args.is_empty(), "provide depth-ten slot numbers");
+    let table = (export.is_some() && args.len() >= 100).then(|| {
+        let d = Table2::load(std::path::Path::new("phase1.bin"), ix.size()).unwrap();
+        assert_eq!(d.hist.len(), 12);
+        d
+    });
+    // The 81 lift checks depend only on the edge and A-centre
+    // configuration, since the rotation fixes the B gather as well.
+    let mut verified = HashSet::new();
+    let mut plans = export.map(|path| {
+        assert!(!refine);
+        let mut file = BufWriter::new(File::create(path).unwrap());
+        for n in [0x31534c50, args.len() as u32, start.len() as u32] {
+            file.write_all(&n.to_le_bytes()).unwrap();
+        }
+        for z in &start {
+            file.write_all(&z.to_le_bytes()).unwrap();
+        }
+        for u in 0..960 {
+            file.write_all(&inv[s.corners.of_fixed[u] as usize])
+                .unwrap();
+        }
+        file
+    });
     let checker = refine.then(|| {
         let clock = Instant::now();
         let r = refine::Refiner::new(&a, &b, norm, rank, sym, &inv, s);
@@ -225,7 +275,7 @@ fn main() {
             slot
         );
         let mut out = vec![];
-        visit(&ix, &mut f, x, 10, &mut out);
+        visit(&ix, &mut f, table.as_ref(), x, 10, &mut out);
         let mut routes = vec![];
         let mut maps = HashMap::new();
         for &y in &out {
@@ -247,6 +297,12 @@ fn main() {
             }
         }
         println!("slot {slot} distinct short D {}", routes.len());
+        if let Some(file) = &mut plans {
+            file.write_all(&u32::try_from(slot).unwrap().to_le_bytes())
+                .unwrap();
+            file.write_all(&(routes.len().min(20) as u32).to_le_bytes())
+                .unwrap();
+        }
         if routes.is_empty() {
             println!("slot {slot} unresolved (no short route)");
             if refine {
@@ -271,6 +327,11 @@ fn main() {
         // endpoint really stays in the short family with unchanged D.
         for d in &hs {
             let base = maps[d];
+            let frame = s.rot[s.id(&base).unwrap() as usize];
+            if verified.contains(&(base.xa, base.ep)) {
+                continue;
+            }
+            let mut orbit = Vec::with_capacity(81);
             for mut lift in 0usize..81 {
                 let mut pe = [0u8; 12];
                 for f in 0..4 {
@@ -284,6 +345,8 @@ fn main() {
                     ..base
                 };
                 let cfg = s.id(&y).unwrap();
+                assert_eq!(s.rot[cfg as usize], frame);
+                orbit.push((y.xa, y.ep));
                 let q = s.pat.of_cfg[cfg as usize] as usize;
                 let shape = a[norm + 58 * q] >> 8;
                 assert!(SHORT.contains(&(shape as usize)));
@@ -295,11 +358,19 @@ fn main() {
                 let pc0 = s.corners.of_fixed[r * 960 + corners().id(&y) as usize] as usize;
                 assert_eq!(*d, perm(pre, inv[pc0]));
             }
+            verified.extend(orbit);
         }
         // For z = Xb D_0 c^-1, every later test is z (c D_0^-1 D_i c^-1).
         let first = inverse(hs.remove(0));
         for h in &mut hs {
             *h = perm(first, *h)
+        }
+        if let Some(file) = &mut plans {
+            file.write_all(&first).unwrap();
+            for h in &hs {
+                file.write_all(h).unwrap();
+            }
+            continue;
         }
         let timer = Instant::now();
         let mut live = vec![0; start.len()];
@@ -375,5 +446,8 @@ fn main() {
                 hist
             );
         }
+    }
+    if let Some(mut file) = plans {
+        file.flush().unwrap();
     }
 }

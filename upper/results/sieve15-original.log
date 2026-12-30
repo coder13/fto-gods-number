@@ -1,0 +1,400 @@
+short union 95247 inverse corners 11520 setup omitted
+slot 88630 distinct short D 103
+slot 88630 sieve omitted remaining 0 histogram from route two [20743492, 4057262, 657007, 137757, 37243, 5677, 413, 61, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 88630 refine words 470 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 119672 distinct short D 117
+slot 119672 sieve omitted remaining 0 histogram from route two [18974761, 4085540, 678292, 192855, 38330, 3410, 322, 30, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 119672 refine words 353 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 147148 distinct short D 117
+slot 147148 sieve omitted remaining 0 histogram from route two [20788602, 2817030, 325536, 79127, 10372, 1711, 161, 32, 6, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 147148 refine words 353 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 226340 distinct short D 117
+slot 226340 sieve omitted remaining 0 histogram from route two [15225550, 3583558, 592296, 135643, 31899, 4616, 410, 89, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 226340 refine words 353 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 294192 distinct short D 117
+slot 294192 sieve omitted remaining 0 histogram from route two [22717821, 4647690, 740243, 114479, 25551, 4100, 361, 68, 20, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 294192 refine words 353 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 4049259064 distinct short D 57
+slot 4049259064 sieve omitted remaining 0 histogram from route two [22745659, 3580883, 677909, 102862, 17180, 3518, 1014, 251, 46, 22, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 4049259064 refine words 229 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1039515009 distinct short D 26
+slot 1039515009 sieve omitted remaining 0 histogram from route two [22795265, 3665358, 958574, 124516, 49944, 13327, 3593, 1187, 151, 49, 28, 13, 3, 1, 1, 1, 0, 0, 0]
+slot 1039515009 refine words 108 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3176412091 distinct short D 42
+slot 3176412091 sieve omitted remaining 0 histogram from route two [20784323, 4533988, 752503, 182339, 52373, 4835, 1380, 193, 49, 14, 4, 3, 1, 1, 0, 0, 0, 0, 0]
+slot 3176412091 refine words 212 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3135985454 distinct short D 38
+slot 3135985454 sieve omitted remaining 0 histogram from route two [20960212, 4466706, 830360, 91704, 12252, 1176, 214, 56, 11, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3135985454 refine words 201 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3822044613 distinct short D 70
+slot 3822044613 sieve omitted remaining 0 histogram from route two [22756388, 4986715, 1027861, 173159, 48500, 9783, 600, 247, 35, 6, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3822044613 refine words 246 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1367999093 distinct short D 36
+slot 1367999093 sieve omitted remaining 0 histogram from route two [22698758, 4038327, 843625, 151834, 47850, 6985, 1502, 645, 331, 116, 34, 2, 0, 0, 0, 0, 0, 0, 0]
+slot 1367999093 refine words 130 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3744092728 distinct short D 24
+slot 3744092728 sieve omitted remaining 0 histogram from route two [20738266, 5012091, 1230879, 294350, 73793, 28178, 10359, 5091, 810, 366, 120, 36, 10, 8, 7, 5, 1, 0, 0]
+slot 3744092728 refine words 125 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 892666621 distinct short D 30
+slot 892666621 sieve omitted remaining 0 histogram from route two [22653529, 4989517, 826834, 133633, 19658, 5574, 1844, 278, 101, 20, 10, 4, 4, 1, 0, 0, 0, 0, 0]
+slot 892666621 refine words 131 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3911973549 distinct short D 33
+slot 3911973549 sieve omitted remaining 0 histogram from route two [20842629, 5105764, 1402810, 189337, 16076, 4529, 1654, 283, 62, 8, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3911973549 refine words 271 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2561424921 distinct short D 52
+slot 2561424921 sieve omitted remaining 0 histogram from route two [22807536, 4055301, 674512, 175992, 21228, 6940, 1963, 275, 126, 60, 28, 5, 0, 0, 0, 0, 0, 0, 0]
+slot 2561424921 refine words 212 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3087474356 distinct short D 47
+slot 3087474356 sieve omitted remaining 0 histogram from route two [20868270, 4056546, 942206, 140175, 45911, 20611, 8221, 2713, 210, 52, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3087474356 refine words 129 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1053854057 distinct short D 36
+slot 1053854057 sieve omitted remaining 0 histogram from route two [22919002, 3655118, 562945, 141956, 24508, 4050, 295, 97, 40, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1053854057 refine words 87 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3060638169 distinct short D 41
+slot 3060638169 sieve omitted remaining 0 histogram from route two [19040855, 4115454, 920208, 174677, 33337, 4013, 485, 41, 13, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3060638169 refine words 174 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 565108390 distinct short D 80
+slot 565108390 sieve omitted remaining 0 histogram from route two [22753263, 4678329, 813655, 141038, 45530, 7207, 1262, 209, 29, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 565108390 refine words 278 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1230963387 distinct short D 59
+slot 1230963387 sieve omitted remaining 0 histogram from route two [17068741, 3992311, 871743, 176485, 72159, 15842, 5095, 1264, 545, 75, 30, 10, 4, 3, 1, 0, 0, 0, 0]
+slot 1230963387 refine words 246 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1849998816 distinct short D 39
+slot 1849998816 sieve omitted remaining 0 histogram from route two [17087704, 4041712, 1017515, 175056, 32799, 7630, 2078, 256, 91, 30, 12, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1849998816 refine words 147 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3122801988 distinct short D 36
+slot 3122801988 sieve omitted remaining 0 histogram from route two [18966677, 3641777, 502673, 77197, 19572, 4103, 1532, 316, 80, 15, 5, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3122801988 refine words 123 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3324737618 distinct short D 151
+slot 3324737618 sieve omitted remaining 0 histogram from route two [22696706, 4934506, 655030, 81602, 13619, 2548, 236, 34, 9, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3324737618 refine words 649 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2562670901 distinct short D 31
+slot 2562670901 sieve omitted remaining 0 histogram from route two [22762890, 5438394, 872454, 187027, 48887, 12078, 3389, 1090, 510, 85, 34, 18, 7, 4, 2, 0, 0, 0, 0]
+slot 2562670901 refine words 142 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1962032940 distinct short D 64
+slot 1962032940 sieve omitted remaining 0 histogram from route two [21040218, 4450715, 819032, 203564, 45227, 7565, 1459, 475, 165, 37, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1962032940 refine words 301 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 4065465072 distinct short D 22
+slot 4065465072 sieve omitted remaining 0 histogram from route two [19206532, 3493182, 906537, 221782, 43836, 9220, 2887, 1433, 534, 195, 95, 32, 1, 1, 0, 0, 0, 0, 0]
+slot 4065465072 refine words 79 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3583294039 distinct short D 33
+slot 3583294039 sieve omitted remaining 0 histogram from route two [17053337, 3324312, 506239, 138095, 53529, 23617, 3367, 1595, 578, 242, 74, 36, 11, 2, 1, 1, 1, 0, 0]
+slot 3583294039 refine words 119 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1447983676 distinct short D 37
+slot 1447983676 sieve omitted remaining 0 histogram from route two [17045002, 4225835, 889100, 176548, 32496, 10215, 2337, 342, 36, 7, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1447983676 refine words 147 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1825951725 distinct short D 34
+slot 1825951725 sieve omitted remaining 0 histogram from route two [22808028, 4946197, 711272, 103438, 34061, 4467, 548, 103, 22, 10, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1825951725 refine words 140 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3936053387 distinct short D 26
+slot 3936053387 sieve omitted remaining 0 histogram from route two [18879498, 3656124, 704546, 126428, 33853, 15198, 3091, 1120, 219, 87, 23, 4, 0, 0, 0, 0, 0, 0, 0]
+slot 3936053387 refine words 198 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2412863424 distinct short D 40
+slot 2412863424 sieve omitted remaining 0 histogram from route two [18881927, 3629343, 693691, 172496, 51569, 4572, 1447, 356, 127, 22, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 2412863424 refine words 193 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3601953429 distinct short D 22
+slot 3601953429 sieve omitted remaining 0 histogram from route two [18912746, 4204925, 811793, 117894, 44530, 10412, 2917, 565, 74, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3601953429 refine words 92 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1580963793 distinct short D 32
+slot 1580963793 sieve omitted remaining 0 histogram from route two [20929924, 3277050, 619961, 145144, 33240, 5186, 1439, 192, 79, 12, 6, 2, 1, 0, 0, 0, 0, 0, 0]
+slot 1580963793 refine words 126 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3694972154 distinct short D 27
+slot 3694972154 sieve omitted remaining 0 histogram from route two [22693015, 4942835, 1105300, 165477, 33181, 7791, 1233, 505, 166, 61, 21, 6, 2, 1, 1, 1, 1, 0, 0]
+slot 3694972154 refine words 104 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2626705556 distinct short D 67
+slot 2626705556 sieve omitted remaining 0 histogram from route two [18853718, 3263649, 759881, 203283, 27278, 2677, 1408, 412, 69, 27, 16, 4, 1, 0, 0, 0, 0, 0, 0]
+slot 2626705556 refine words 251 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 4073796272 distinct short D 24
+slot 4073796272 sieve omitted remaining 0 histogram from route two [22781359, 4517473, 1392931, 371023, 82102, 25385, 2604, 837, 230, 46, 8, 2, 0, 0, 0, 0, 0, 0, 0]
+slot 4073796272 refine words 121 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2401668843 distinct short D 60
+slot 2401668843 sieve omitted remaining 0 histogram from route two [20795929, 4505222, 1084435, 296881, 57757, 14524, 2639, 373, 163, 45, 3, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 2401668843 refine words 180 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1932585053 distinct short D 37
+slot 1932585053 sieve omitted remaining 0 histogram from route two [18818281, 4413617, 1012991, 214355, 48520, 12468, 731, 124, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1932585053 refine words 150 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2001989548 distinct short D 45
+slot 2001989548 sieve omitted remaining 0 histogram from route two [20876855, 5077532, 595344, 105734, 23609, 9270, 2351, 886, 296, 172, 93, 27, 16, 8, 3, 0, 0, 0, 0]
+slot 2001989548 refine words 144 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1165301428 distinct short D 31
+slot 1165301428 sieve omitted remaining 0 histogram from route two [18904899, 4081627, 985086, 233147, 47134, 10311, 4684, 1007, 152, 18, 3, 2, 1, 1, 1, 0, 0, 0, 0]
+slot 1165301428 refine words 171 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 134735157 distinct short D 37
+slot 134735157 sieve omitted remaining 0 histogram from route two [22804461, 2825908, 746797, 211454, 53384, 16395, 4573, 1729, 390, 114, 34, 10, 1, 1, 1, 0, 0, 0, 0]
+slot 134735157 refine words 197 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 195742753 distinct short D 41
+slot 195742753 sieve omitted remaining 0 histogram from route two [20764051, 4526609, 1051818, 178430, 16252, 4660, 651, 87, 17, 3, 1, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 195742753 refine words 158 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 549994230 distinct short D 34
+slot 549994230 sieve omitted remaining 0 histogram from route two [20761342, 3216570, 621033, 136944, 23979, 6202, 985, 278, 17, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 549994230 refine words 148 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1994833115 distinct short D 39
+slot 1994833115 sieve omitted remaining 0 histogram from route two [20952806, 4595981, 670976, 99382, 21666, 3336, 379, 50, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1994833115 refine words 148 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2277523746 distinct short D 34
+slot 2277523746 sieve omitted remaining 0 histogram from route two [17137306, 2965364, 892404, 199397, 61551, 12634, 5378, 1652, 500, 97, 13, 6, 1, 1, 0, 0, 0, 0, 0]
+slot 2277523746 refine words 175 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1654560333 distinct short D 31
+slot 1654560333 sieve omitted remaining 0 histogram from route two [20797732, 2863339, 557134, 121913, 26452, 10861, 2393, 613, 120, 33, 11, 3, 2, 0, 0, 0, 0, 0, 0]
+slot 1654560333 refine words 114 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2157849510 distinct short D 54
+slot 2157849510 sieve omitted remaining 0 histogram from route two [20818884, 3619055, 891449, 180756, 32529, 5110, 1220, 487, 115, 43, 11, 3, 0, 0, 0, 0, 0, 0, 0]
+slot 2157849510 refine words 212 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 557607927 distinct short D 30
+slot 557607927 sieve omitted remaining 0 histogram from route two [22675403, 4969865, 978923, 171916, 37157, 14070, 1277, 404, 135, 57, 20, 6, 2, 0, 0, 0, 0, 0, 0]
+slot 557607927 refine words 132 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2886596046 distinct short D 51
+slot 2886596046 sieve omitted remaining 0 histogram from route two [22673912, 5290939, 666083, 125817, 30183, 6420, 792, 124, 26, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2886596046 refine words 218 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1559785924 distinct short D 44
+slot 1559785924 sieve omitted remaining 0 histogram from route two [22916870, 4090397, 696413, 120082, 11505, 2072, 738, 122, 40, 6, 4, 3, 2, 0, 0, 0, 0, 0, 0]
+slot 1559785924 refine words 166 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 547708130 distinct short D 74
+slot 547708130 sieve omitted remaining 0 histogram from route two [22755806, 4503062, 923700, 169082, 48638, 6016, 841, 237, 57, 14, 3, 3, 0, 0, 0, 0, 0, 0, 0]
+slot 547708130 refine words 250 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1999146337 distinct short D 54
+slot 1999146337 sieve omitted remaining 0 histogram from route two [18961569, 3612915, 821180, 216906, 59030, 15985, 4111, 400, 103, 14, 9, 4, 3, 0, 0, 0, 0, 0, 0]
+slot 1999146337 refine words 193 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3307724482 distinct short D 32
+slot 3307724482 sieve omitted remaining 0 histogram from route two [20850777, 4498805, 1091585, 118326, 51733, 12868, 5884, 1139, 330, 98, 42, 22, 8, 3, 0, 0, 0, 0, 0]
+slot 3307724482 refine words 135 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 424129504 distinct short D 47
+slot 424129504 sieve omitted remaining 0 histogram from route two [20848823, 4573127, 731437, 166232, 35825, 6026, 1911, 487, 107, 13, 11, 7, 1, 0, 0, 0, 0, 0, 0]
+slot 424129504 refine words 141 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2992949390 distinct short D 39
+slot 2992949390 sieve omitted remaining 0 histogram from route two [22779221, 4551630, 986840, 253613, 53509, 6556, 1475, 557, 167, 62, 25, 10, 5, 2, 0, 0, 0, 0, 0]
+slot 2992949390 refine words 140 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1121205798 distinct short D 30
+slot 1121205798 sieve omitted remaining 0 histogram from route two [20796702, 3886001, 874956, 280530, 61314, 11649, 2250, 583, 229, 65, 26, 10, 5, 2, 1, 0, 0, 0, 0]
+slot 1121205798 refine words 133 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 251660261 distinct short D 36
+slot 251660261 sieve omitted remaining 0 histogram from route two [22783179, 5564289, 1220735, 366819, 47517, 6814, 831, 494, 62, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 251660261 refine words 143 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 357206995 distinct short D 24
+slot 357206995 sieve omitted remaining 0 histogram from route two [22671151, 4983642, 1439012, 246493, 43597, 17463, 6380, 1006, 255, 66, 23, 10, 3, 0, 0, 0, 0, 0, 0]
+slot 357206995 refine words 103 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1261634218 distinct short D 38
+slot 1261634218 sieve omitted remaining 0 histogram from route two [17161850, 2514935, 450186, 60397, 11187, 1024, 544, 207, 65, 33, 6, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1261634218 refine words 166 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3441771689 distinct short D 9
+slot 3441771689 sieve omitted remaining 20976 histogram from route two [21339901, 5287763, 1227226, 345398, 108357, 50878, 32372, 20976]
+slot 3441771689 refine words 44 oriented pairs 251712 lift tests 41553884 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2469778421 distinct short D 28
+slot 2469778421 sieve omitted remaining 0 histogram from route two [20904516, 5293089, 1030897, 201150, 48154, 17830, 2541, 726, 242, 91, 35, 11, 4, 0, 0, 0, 0, 0, 0]
+slot 2469778421 refine words 151 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1174616708 distinct short D 42
+slot 1174616708 sieve omitted remaining 0 histogram from route two [20815630, 4031442, 662044, 87817, 13164, 2170, 550, 195, 28, 11, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1174616708 refine words 200 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2641700917 distinct short D 75
+slot 2641700917 sieve omitted remaining 0 histogram from route two [20792313, 4505662, 610119, 123920, 31582, 2570, 183, 42, 4, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2641700917 refine words 233 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2823982770 distinct short D 30
+slot 2823982770 sieve omitted remaining 0 histogram from route two [22963378, 4538773, 743731, 121591, 28451, 7137, 1955, 233, 30, 9, 3, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 2823982770 refine words 106 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1392289709 distinct short D 25
+slot 1392289709 sieve omitted remaining 0 histogram from route two [22722892, 4556417, 650498, 117852, 15785, 3306, 881, 86, 37, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1392289709 refine words 149 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 51304170 distinct short D 29
+slot 51304170 sieve omitted remaining 0 histogram from route two [20875321, 5158310, 610759, 79339, 20105, 6164, 2038, 491, 105, 35, 13, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 51304170 refine words 171 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 728592646 distinct short D 56
+slot 728592646 sieve omitted remaining 0 histogram from route two [20710018, 4988896, 1274501, 256501, 91495, 13097, 2519, 193, 27, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 728592646 refine words 229 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1354964826 distinct short D 22
+slot 1354964826 sieve omitted remaining 0 histogram from route two [17050562, 3189796, 692341, 135947, 33096, 9797, 1832, 728, 311, 160, 25, 12, 2, 1, 0, 0, 0, 0, 0]
+slot 1354964826 refine words 117 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2190568769 distinct short D 30
+slot 2190568769 sieve omitted remaining 0 histogram from route two [22723871, 4996537, 989895, 189592, 36014, 14551, 4931, 879, 166, 55, 16, 3, 3, 3, 1, 1, 0, 0, 0]
+slot 2190568769 refine words 132 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3279918489 distinct short D 41
+slot 3279918489 sieve omitted remaining 0 histogram from route two [18933956, 4151596, 957787, 159454, 21361, 2515, 194, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3279918489 refine words 159 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 948144212 distinct short D 29
+slot 948144212 sieve omitted remaining 0 histogram from route two [20684423, 4051204, 602115, 85616, 18645, 3367, 1003, 437, 269, 110, 17, 15, 2, 1, 0, 0, 0, 0, 0]
+slot 948144212 refine words 189 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3559224097 distinct short D 27
+slot 3559224097 sieve omitted remaining 0 histogram from route two [20876741, 3280448, 466492, 88628, 10988, 697, 310, 76, 13, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3559224097 refine words 112 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2423054315 distinct short D 49
+slot 2423054315 sieve omitted remaining 0 histogram from route two [22858583, 4526368, 956857, 221907, 38458, 8448, 1739, 816, 198, 31, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2423054315 refine words 159 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3831585157 distinct short D 85
+slot 3831585157 sieve omitted remaining 0 histogram from route two [22644859, 4520644, 943584, 249978, 66544, 12709, 4761, 1236, 251, 14, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3831585157 refine words 274 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1628621286 distinct short D 58
+slot 1628621286 sieve omitted remaining 0 histogram from route two [17161067, 4094164, 561019, 143673, 28291, 6099, 1355, 467, 27, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1628621286 refine words 268 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2463037014 distinct short D 28
+slot 2463037014 sieve omitted remaining 0 histogram from route two [19141702, 2941330, 696691, 105640, 19058, 6276, 2319, 576, 151, 22, 5, 4, 2, 0, 0, 0, 0, 0, 0]
+slot 2463037014 refine words 117 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3801313376 distinct short D 23
+slot 3801313376 sieve omitted remaining 0 histogram from route two [20765016, 4862273, 718137, 110341, 19993, 5336, 654, 276, 77, 21, 4, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 3801313376 refine words 69 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 708918424 distinct short D 28
+slot 708918424 sieve omitted remaining 0 histogram from route two [20878650, 4636357, 1411094, 335112, 65122, 23040, 3631, 1336, 496, 232, 37, 16, 2, 1, 0, 0, 0, 0, 0]
+slot 708918424 refine words 137 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3988038896 distinct short D 23
+slot 3988038896 sieve omitted remaining 0 histogram from route two [18882636, 3632553, 509356, 100589, 14011, 3113, 290, 55, 25, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3988038896 refine words 87 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1007012021 distinct short D 48
+slot 1007012021 sieve omitted remaining 0 histogram from route two [20798741, 3311337, 371450, 50402, 5352, 1574, 503, 165, 30, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1007012021 refine words 169 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 399037826 distinct short D 38
+slot 399037826 sieve omitted remaining 0 histogram from route two [22824552, 3630876, 846886, 140610, 27847, 5484, 934, 249, 29, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 399037826 refine words 174 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2369050171 distinct short D 42
+slot 2369050171 sieve omitted remaining 0 histogram from route two [20795450, 4027398, 782749, 197577, 18026, 5891, 792, 198, 55, 15, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2369050171 refine words 137 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 30319239 distinct short D 21
+slot 30319239 sieve omitted remaining 0 histogram from route two [18988888, 3339880, 522155, 97040, 20758, 5810, 1297, 173, 52, 19, 5, 3, 1, 1, 0, 0, 0, 0, 0]
+slot 30319239 refine words 120 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3696171075 distinct short D 39
+slot 3696171075 sieve omitted remaining 0 histogram from route two [22910513, 6073988, 952257, 196036, 20625, 5126, 1689, 534, 125, 54, 9, 2, 0, 0, 0, 0, 0, 0, 0]
+slot 3696171075 refine words 146 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1660184455 distinct short D 49
+slot 1660184455 sieve omitted remaining 0 histogram from route two [18876868, 3285654, 587459, 117689, 24531, 4287, 1031, 235, 51, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1660184455 refine words 155 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3354866460 distinct short D 45
+slot 3354866460 sieve omitted remaining 0 histogram from route two [20765317, 3174205, 400994, 110407, 25673, 3557, 956, 339, 86, 17, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3354866460 refine words 128 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 69720336 distinct short D 40
+slot 69720336 sieve omitted remaining 0 histogram from route two [20987908, 4028888, 992975, 186133, 44314, 15046, 1315, 367, 107, 16, 5, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 69720336 refine words 134 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3669756386 distinct short D 30
+slot 3669756386 sieve omitted remaining 0 histogram from route two [18899517, 2873536, 658310, 131993, 19708, 3483, 1143, 377, 146, 26, 11, 4, 1, 0, 0, 0, 0, 0, 0]
+slot 3669756386 refine words 103 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1817938826 distinct short D 35
+slot 1817938826 sieve omitted remaining 0 histogram from route two [22856325, 4102630, 1004060, 305875, 47693, 8509, 2320, 507, 81, 15, 6, 4, 2, 1, 0, 0, 0, 0, 0]
+slot 1817938826 refine words 157 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2340242511 distinct short D 54
+slot 2340242511 sieve omitted remaining 0 histogram from route two [21007809, 3729660, 876844, 172273, 28868, 1841, 126, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2340242511 refine words 310 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3435822217 distinct short D 34
+slot 3435822217 sieve omitted remaining 0 histogram from route two [22617808, 5087129, 664446, 121350, 30680, 5591, 1272, 319, 145, 44, 16, 9, 7, 1, 0, 0, 0, 0, 0]
+slot 3435822217 refine words 174 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2735755139 distinct short D 19
+slot 2735755139 sieve omitted remaining 1 histogram from route two [22859966, 4895136, 1196102, 257019, 67827, 19957, 4040, 2126, 485, 318, 193, 136, 42, 23, 15, 1, 1, 1]
+slot 2735755139 refine words 90 oriented pairs 12 lift tests 990 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2679962698 distinct short D 18
+slot 2679962698 sieve omitted remaining 0 histogram from route two [20905706, 4520341, 831146, 141001, 40541, 10154, 3553, 1631, 267, 47, 20, 15, 9, 6, 4, 3, 0]
+slot 2679962698 refine words 83 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2971328479 distinct short D 35
+slot 2971328479 sieve omitted remaining 0 histogram from route two [22717619, 5015422, 1155426, 225450, 71383, 21946, 2842, 451, 90, 10, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 2971328479 refine words 151 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1736193374 distinct short D 85
+slot 1736193374 sieve omitted remaining 0 histogram from route two [20849021, 4045876, 653174, 167952, 27650, 4983, 872, 292, 56, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1736193374 refine words 217 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2070509539 distinct short D 39
+slot 2070509539 sieve omitted remaining 0 histogram from route two [20849021, 4093903, 777571, 205004, 48252, 12568, 4152, 875, 143, 38, 12, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 2070509539 refine words 151 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3439676970 distinct short D 34
+slot 3439676970 sieve omitted remaining 0 histogram from route two [18851932, 4094334, 1059748, 299655, 62632, 10645, 3160, 408, 196, 64, 15, 6, 4, 1, 0, 0, 0, 0, 0]
+slot 3439676970 refine words 162 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1694535840 distinct short D 49
+slot 1694535840 sieve omitted remaining 0 histogram from route two [22672497, 4485774, 665021, 105061, 27692, 9419, 4220, 1050, 277, 47, 7, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1694535840 refine words 164 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2281028709 distinct short D 33
+slot 2281028709 sieve omitted remaining 0 histogram from route two [20796775, 4135012, 957661, 122530, 25276, 8526, 2096, 274, 57, 13, 6, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 2281028709 refine words 133 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3462108058 distinct short D 24
+slot 3462108058 sieve omitted remaining 0 histogram from route two [22802592, 6252704, 1489773, 248711, 52434, 6758, 1302, 333, 38, 11, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3462108058 refine words 77 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2316225986 distinct short D 38
+slot 2316225986 sieve omitted remaining 0 histogram from route two [20739689, 4413740, 1329638, 291056, 64259, 18025, 4020, 564, 230, 51, 8, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 2316225986 refine words 173 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2882975310 distinct short D 42
+slot 2882975310 sieve omitted remaining 0 histogram from route two [17087704, 3644600, 500508, 85979, 7331, 1876, 367, 110, 46, 25, 5, 4, 0, 0, 0, 0, 0, 0, 0]
+slot 2882975310 refine words 147 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1829812686 distinct short D 22
+slot 1829812686 sieve omitted remaining 0 histogram from route two [22696422, 5483008, 759840, 87996, 11437, 3512, 1018, 156, 40, 15, 5, 1, 1, 1, 0, 0, 0, 0, 0]
+slot 1829812686 refine words 115 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3509923136 distinct short D 36
+slot 3509923136 sieve omitted remaining 0 histogram from route two [17065934, 3609546, 737415, 107424, 19512, 3505, 1168, 552, 156, 23, 7, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3509923136 refine words 105 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3416344566 distinct short D 28
+slot 3416344566 sieve omitted remaining 0 histogram from route two [18853273, 3298366, 645549, 132012, 28417, 6728, 1902, 323, 105, 17, 3, 2, 1, 0, 0, 0, 0, 0, 0]
+slot 3416344566 refine words 86 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 970913060 distinct short D 47
+slot 970913060 sieve omitted remaining 0 histogram from route two [22887983, 4105284, 745511, 217742, 33634, 7559, 2525, 925, 243, 79, 22, 2, 1, 1, 0, 0, 0, 0, 0]
+slot 970913060 refine words 136 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2739654660 distinct short D 34
+slot 2739654660 sieve omitted remaining 0 histogram from route two [20906291, 3248698, 1000752, 136167, 29763, 5279, 1563, 283, 145, 11, 10, 4, 1, 0, 0, 0, 0, 0, 0]
+slot 2739654660 refine words 162 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1026107997 distinct short D 16
+slot 1026107997 sieve omitted remaining 1 histogram from route two [22919498, 3214911, 745880, 184773, 52377, 17478, 6888, 3852, 883, 435, 237, 91, 33, 12, 1]
+slot 1026107997 refine words 133 oriented pairs 12 lift tests 8147 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1344540583 distinct short D 25
+slot 1344540583 sieve omitted remaining 0 histogram from route two [20765171, 3650193, 931543, 98014, 14407, 4903, 1223, 489, 127, 38, 6, 3, 1, 1, 0, 0, 0, 0, 0]
+slot 1344540583 refine words 104 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3347800448 distinct short D 30
+slot 3347800448 sieve omitted remaining 0 histogram from route two [20693468, 5192183, 1224288, 302504, 57975, 20638, 6839, 1074, 176, 11, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 3347800448 refine words 164 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2757340498 distinct short D 47
+slot 2757340498 sieve omitted remaining 0 histogram from route two [20901374, 3661490, 696666, 263510, 47393, 7203, 1712, 388, 60, 16, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2757340498 refine words 212 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1356341622 distinct short D 38
+slot 1356341622 sieve omitted remaining 0 histogram from route two [22758111, 4061446, 587211, 144713, 17096, 4023, 1169, 233, 53, 13, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 1356341622 refine words 128 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3943533281 distinct short D 18
+slot 3943533281 sieve omitted remaining 0 histogram from route two [20797999, 5605362, 1102749, 163777, 28748, 4326, 817, 402, 239, 49, 13, 9, 6, 0, 0, 0, 0]
+slot 3943533281 refine words 111 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 358076112 distinct short D 22
+slot 358076112 sieve omitted remaining 0 histogram from route two [22636656, 5545733, 1282470, 151175, 43077, 8851, 2242, 550, 226, 79, 7, 3, 1, 1, 1, 0, 0, 0, 0]
+slot 358076112 refine words 143 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1249583472 distinct short D 27
+slot 1249583472 sieve omitted remaining 0 histogram from route two [23023445, 5188431, 1047306, 237010, 29888, 3586, 931, 381, 24, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1249583472 refine words 89 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3152806881 distinct short D 55
+slot 3152806881 sieve omitted remaining 0 histogram from route two [22644725, 4972556, 1231926, 252513, 29901, 7543, 2666, 778, 220, 51, 7, 2, 0, 0, 0, 0, 0, 0, 0]
+slot 3152806881 refine words 174 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3342039272 distinct short D 36
+slot 3342039272 sieve omitted remaining 0 histogram from route two [15300720, 3200845, 911132, 96624, 25179, 3421, 447, 71, 15, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3342039272 refine words 155 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 31614051 distinct short D 51
+slot 31614051 sieve omitted remaining 0 histogram from route two [19032480, 4112287, 1165531, 216784, 55544, 3799, 912, 224, 73, 35, 12, 3, 0, 0, 0, 0, 0, 0, 0]
+slot 31614051 refine words 176 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1147649402 distinct short D 59
+slot 1147649402 sieve omitted remaining 0 histogram from route two [17040975, 3737255, 665146, 142652, 27087, 5000, 1774, 230, 73, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1147649402 refine words 167 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3160448462 distinct short D 24
+slot 3160448462 sieve omitted remaining 0 histogram from route two [20870239, 5045182, 595300, 66483, 12045, 5027, 458, 225, 32, 11, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3160448462 refine words 103 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 548181872 distinct short D 32
+slot 548181872 sieve omitted remaining 0 histogram from route two [20874782, 4509224, 1086840, 205257, 34120, 10329, 2592, 613, 258, 129, 51, 11, 6, 1, 1, 1, 0, 0, 0]
+slot 548181872 refine words 178 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 745513546 distinct short D 93
+slot 745513546 sieve omitted remaining 0 histogram from route two [20708764, 5008994, 726755, 71314, 12168, 2571, 301, 31, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 745513546 refine words 309 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3060547596 distinct short D 33
+slot 3060547596 sieve omitted remaining 0 histogram from route two [18932455, 3646555, 995185, 213246, 34221, 7838, 1317, 250, 46, 16, 4, 1, 1, 0, 0, 0, 0, 0, 0]
+slot 3060547596 refine words 171 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3748995991 distinct short D 41
+slot 3748995991 sieve omitted remaining 0 histogram from route two [23028196, 4633508, 828005, 194559, 27091, 6626, 1001, 151, 34, 10, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3748995991 refine words 196 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2537285215 distinct short D 40
+slot 2537285215 sieve omitted remaining 0 histogram from route two [22721950, 4904267, 612961, 130899, 25252, 3477, 1159, 422, 111, 15, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2537285215 refine words 143 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2763581872 distinct short D 21
+slot 2763581872 sieve omitted remaining 0 histogram from route two [20741320, 4977644, 1397438, 446561, 113350, 50621, 8257, 1721, 582, 122, 22, 2, 0, 0, 0, 0, 0, 0, 0]
+slot 2763581872 refine words 159 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1190651026 distinct short D 50
+slot 1190651026 sieve omitted remaining 0 histogram from route two [22676183, 4525537, 633174, 119386, 27999, 7104, 1947, 365, 91, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1190651026 refine words 192 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 1821291494 distinct short D 32
+slot 1821291494 sieve omitted remaining 0 histogram from route two [20792330, 4067352, 976254, 195112, 31425, 9417, 2866, 1171, 281, 45, 11, 4, 1, 1, 0, 0, 0, 0, 0]
+slot 1821291494 refine words 132 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 42100483 distinct short D 34
+slot 42100483 sieve omitted remaining 0 histogram from route two [22718577, 4437271, 836028, 152563, 17013, 3815, 867, 298, 87, 32, 19, 4, 1, 0, 0, 0, 0, 0, 0]
+slot 42100483 refine words 167 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2782750944 distinct short D 90
+slot 2782750944 sieve omitted remaining 0 histogram from route two [22918247, 4560105, 926189, 210537, 27155, 4354, 1822, 622, 169, 65, 19, 5, 3, 0, 0, 0, 0, 0, 0]
+slot 2782750944 refine words 309 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2916166550 distinct short D 41
+slot 2916166550 sieve omitted remaining 0 histogram from route two [22783457, 4087625, 1041382, 209621, 42352, 4444, 936, 260, 33, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 2916166550 refine words 156 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 547238355 distinct short D 40
+slot 547238355 sieve omitted remaining 0 histogram from route two [18961569, 3663934, 1168143, 268355, 83870, 10138, 1558, 230, 123, 32, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+slot 547238355 refine words 209 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+slot 3978587927 distinct short D 35
+slot 3978587927 sieve omitted remaining 0 histogram from route two [22745722, 4957881, 1472516, 223742, 32024, 13428, 1528, 252, 82, 31, 12, 5, 1, 0, 0, 0, 0, 0, 0]
+slot 3978587927 refine words 132 oriented pairs 0 lift tests 0 unresolved pairs 0 unresolved triples 0 per orientation [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

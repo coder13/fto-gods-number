@@ -1308,3 +1308,11 @@ proved in Lean use different representations and cannot be added.
 The [ten-turn return search at depth fourteen](results/orbit10-14-families.log)
 leaves 2,941,211,710,256 short targets. Its counts through depth fourteen
 pass the histogram and nested search checks in check_census.py.
+
+### Transposed corner masks
+
+[Transposed.uniform32](../lean/Fto/Transposed.lean) justifies intersecting
+30 words per colouring instead of scanning the colours separately for
+every corner. See the [derivation and tests](UNIFORM.md#transposing-the-corner-test).
+The first consecutive block of 32,768 projections has 30,229 passes under
+the external inputs. The other 2,539 require additional work.

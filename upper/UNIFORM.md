@@ -85,3 +85,35 @@ The histogram starts **after the second route**.
 The single-threaded sieve took roughly 0.26–0.50 seconds per slot on the
 test machine, excluding setup, word search and lift checks. The sample
 does not measure how many slots would pass in a full run.
+
+## Transposing the corner test
+
+Set y = X D₀ and hᵢ = D₀⁻¹ Dᵢ. For each balanced y, precompute a row V(y)
+whose bit c records whether y c⁻¹ belongs to U. The same corner must
+survive V(y) and every V(y hᵢ). A row uses 30 words of 32 bits for all
+960 fixed corners. The CUDA version pads each row to a warp of 32 words.
+It ignores the two zero words. Balanced colours can be indexed by
+separating the first and last six positions. Given the high six colours,
+the required multiplicities in the low half are determined. Within those
+multiplicities, the rank of the low half is independent of the high half.
+This gives two tables of 4,096 entries each.
+
+[Transposed.words32](../lean/Fto/Transposed.lean) proves that empty
+intersections of these rows suffice. The theorem permits extra set bits.
+The [Rust planner](uniform.rs) checks lift families, caches the identical
+rotation for all 81 relabellings, and exports relative permutations.
+[The C++17 and CUDA implementations](uniform_gpu.cu) build the transposed
+table from the raw union and corner actions. For both the depth-fifteen
+and depth-sixteen databases, [all stage counts](results/check-uniform.log)
+agree between the Rust sieve, the C++ transposition and the GPU. The fast
+kernel agrees on the final counts. For depth sixteen the 78,975-colour
+union left only 5,235 fixed pairs on one of the 128 sampled slots.
+Refinement covered all of those.
+
+The [first consecutive block](results/block0.log) starts at index zero
+of mask0.bin and covers 32,768 projection slots. It has 30,229 empty
+intersections, 2,538 positive counts and one slot without a short route.
+The latter uses the sentinel -1. An empty intersection certifies a slot
+only under the external data and physical correspondence hypotheses.
+These slot counts are separate from the overlapping physical starts
+counted in the spatial audit.

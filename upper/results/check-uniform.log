@@ -1,0 +1,16 @@
+15 slot 3441771689 fixed survivors 20976 after refinement 0
+15 slot 2735755139 fixed survivors 1 after refinement 0
+15 slot 1026107997 fixed survivors 1 after refinement 0
+15 plans 133 stage counts matched 2507 initial per plan 91437120
+sample 128 unresolved before refinement 3 pairs 20978 first zero (0 unresolved) [(0, 3), (10, 2), (11, 1), (12, 12), (13, 26), (14, 28), (15, 25), (16, 17), (17, 7), (18, 4), (19, 3)]
+283914e09089a1dff0218769dc616d435d1aef094fc7a485f6a30551062adef1 uniform15.plans
+48336442650bf873cc90359bf0556c80f5c5e93fdb761c93a98340602a72a6ce sieve15-audit.log
+54a72c1baa3570f9b4a6154dc880e7b313b08aabc076513e387d316543b96509 sieve15-fast.log
+9226edff0ac1f11143b8fe3d5aebf475d9980edd6afce811167f6f5a085aa540 sieve15-original.log
+16 slot 3441771689 fixed survivors 5235 after refinement 0
+16 plans 133 stage counts matched 2507 initial per plan 75816000
+sample 128 unresolved before refinement 1 pairs 5235 first zero (0 unresolved) [(0, 1), (10, 9), (11, 21), (12, 42), (13, 30), (14, 16), (15, 6), (16, 2), (17, 1)]
+98473a19899a1e16eadcf776713ed493ba8770b042072909ee71f488510c5784 uniform16.plans
+38e169732dc19c925fae0f1cd9282344c409274ce5ab3dfbc8a4c60017936244 sieve16-audit.log
+1988ed46c2804578e2df046533d12746085c8d303956733d374ed02733c80f03 sieve16-fast.log
+b74a9175cf133151b42ccad47e52bd25739fdfaba401bb649fe9c6275661c15b sieve16-original.log
