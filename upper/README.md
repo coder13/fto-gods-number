@@ -938,3 +938,37 @@ searches handled 192 of these. The joint residual is 7,206, all in
 the previously certified list of 13,410 direct cases. This tests the
 two transfer implementations on this subset. The global entrance and
 finish obligations remain open.
+
+### Native thirteen-turn solutions with first returns
+
+On the eleven labels, [the uncapped traversal](results/seven-new13.log)
+finds 1,176,863 additional keys beyond the 1,716,798 reached through
+twelve turns. A [second implementation](results/seven-audit-new13.log)
+replays 2,488,252 retained solution words. The distance-nine failures
+of a thirteen-turn solution comprise 2,489 relative shifts. Intersecting
+them leaves 1,015,144,936 shifts across 622,576 keys. For 554,287 keys
+the intersection is empty.
+
+[PairOrbit](../lean/Fto/PairOrbit.lean) proves a general way to check
+that no pair is missing. A relative corner determines a row. Check
+distinctness and the defining relation in each representative row,
+then transport it by conjugation and optional pair reversal. Two
+different rows cannot contain the same ordered pair. If their sizes
+sum to the size of the Cartesian product, they cover it.
+[SmallNine](../lean/Fto/SmallNine.lean) also indexes by the difference
+of the four edge trits. The signed permutation and reversal are undone
+on the query before lookup. The [reduced audit](results/small-nine.log)
+uses 335 corner representatives and 27,135 buckets with 255,965 pairs
+to check the same 554,287 empty intersections. Instantiating these
+generic theorems with the concrete tables remains open.
+
+[Key translation](key_translate.py) matches every old key and its
+shortest observed length through twelve. The original GPU run at
+thirteen misses [32 native keys](results/key_translate_checked.log).
+For each, a different spelling of a five-turn A block permits commuting
+its last move across a B turn. The [permutation test](key_translate_test.py)
+checks that this leaves the same action but lengthens a seven-turn
+excursion to eight. The original GPU pruning rule discards the shorter
+excursion while the longer one exceeds the limit. The optional
+`OPEN_JUMP` build uses only the adjacent-turn test at jump entry.
+The earlier GPU counts remain conservative.

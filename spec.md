@@ -172,6 +172,14 @@ byte for byte with direct evaluation on the 166,464 deep32 bases.
 The intersection with earlier searches leaves 7,206 positions, all
 among the directly certified 13,410. This is an external comparison.
 
+[Native depth thirteen](upper/results/seven-audit-new13.log) adds
+1,176,863 keys and completes 554,287 in external replay. The
+[smaller pair table](upper/results/small-nine.log) independently
+reproduces every intersection size. Lean proves the generic
+[transport and edge lookup](lean/Fto/SmallNine.lean). The GPU runs
+through twelve agree key by key. At thirteen the original jump pruning
+omits 32 native keys, all explained by the permutation test.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

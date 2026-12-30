@@ -1,3 +1,5 @@
+import Fto.SmallNine
+import Fto.ThirteenBase
 import Fto.ReturnCensus
 import Fto.ReturnBase
 import Fto.RemainingBound
@@ -197,3 +199,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.census
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.exceptionBound
 #print axioms Fto.Physical.KeyBatch.ReturnUnion.reduce32
+
+#print axioms Fto.PairOrbit.complete
+#print axioms Fto.SmallNine.complete
+#print axioms Fto.SmallNine.pullback
+#print axioms Fto.Physical.KeyBatch.Thirteen.anyTail
+#print axioms Fto.Physical.KeyBatch.Thirteen.exceptionBound

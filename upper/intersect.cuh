@@ -292,6 +292,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
 #ifdef SEVEN
     name = "seven-" + name;
 #endif
+#ifdef OPEN_JUMP
+    name = "open-" + name;
+#endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);
 }

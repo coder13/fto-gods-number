@@ -1,0 +1,15 @@
+patterns 37260 corners 11520 shifts 933120
+prior 1716798 offsets 2489 disjoint 63732
+terminal prefixes 1 1 2 12 76 512 3460 22241 133007 689999 3775824 25448524 168866261 1080752787
+ring 1 new 118595 outside 77137
+ring 2 new 107866 outside 96014
+ring 3 new 107496 outside 96489
+ring 4 new 109340 outside 111616
+ring 5 new 107845 outside 103398
+ring 6 new 107251 outside 110662
+ring 7 new 108880 outside 110723
+ring 8 new 103682 outside 121783
+ring 9 new 102349 outside 112282
+ring 10 new 101629 outside 111659
+ring 11 new 101930 outside 120176
+new 1176863 words 2488252 single 406807 full 554287 by_two 41217 by_three 492054 missing 1015144936

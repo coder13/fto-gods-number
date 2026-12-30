@@ -760,3 +760,31 @@ done
 python3 "$u/check_transport.py" seven15 >seven15-check.log
 cmp seven15-check.log "$u/results/seven15-check.log"
 ```
+
+### Native and GPU comparisons at depth thirteen
+
+After check_seven.py has written the union through twelve, run from
+data/upper. Native witnesses are retained without a 96-slot cap.
+
+```sh
+c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
+(
+    cd seven
+    ../key_search 13 1 11 --new13 7 >new13.log
+    python3 "$u/audit_new13.py" --prior 1716798 >audit-new13.log
+)
+python3 "$u/small_nine.py" --audit >small-nine.log
+python3 "$u/key_translate.py" >key_translate_checked.log
+cmp small-nine.log "$u/results/small-nine.log"
+cmp key_translate_checked.log "$u/results/key_translate_checked.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.SmallNine Fto.ThirteenBase)
+```
+
+For the optional alternate jump test, use the same data as the GPU
+seven-turn experiment. Copy the counts file back before comparing.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DSEVEN -DOPEN_JUMP "$u/long.cu" -o seven-open
+./seven-open 13 >open-13.log
+python3 "$u/key_translate.py" open-seven-repeat-away-counts13-96.bin >open-translate.log
+```

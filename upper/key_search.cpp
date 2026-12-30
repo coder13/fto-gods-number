@@ -342,7 +342,7 @@ int main(int argc, char **argv) {
     }
     tailMode = argc > 4 && std::string(argv[4]) == "--tails";
     thirteen::active = argc > 4 && std::string(argv[4]) == "--new13";
-    if (argc == 6 && (tailMode || std::string(argv[4]) == "--returns")) {
+    if (argc == 6 && (tailMode || thirteen::active || std::string(argv[4]) == "--returns")) {
         jumpLimit = std::stoul(argv[5]);
         require(jumpLimit >= 3 && jumpLimit <= 7);
     }
@@ -375,8 +375,8 @@ int main(int argc, char **argv) {
     Colours start;
     for (U j = 0; j < 12; ++j)
         start[j] = solved[bs[j]];
-    // A fresh tails run needs both ordinary and return-containing paths.
-    walk(0, 0, start, 0, 16, 0, (1u << 24) - 1, 1, tailMode);
+    // Both intersection modes include ordinary and return-containing paths.
+    walk(0, 0, start, 0, 16, 0, (1u << 24) - 1, 1, tailMode || thirteen::active);
     std::cout << "terminal prefixes";
     for (U i = 0; i <= top; ++i)
         std::cout << " " << hits[i];

@@ -33,7 +33,7 @@ def overlap():
     return table
 
 
-def main():
+def main(expected_prior=1183784):
     db=overlap()
     st=dict(templates())
     bases,_=normalize(st)
@@ -41,7 +41,7 @@ def main():
     for k in range(1,12):
         for b,*_ in iter_unpack('<12sQQB',Path(f'key{k}-12.bin').read_bytes()):
             previous[k].add(b)
-    assert sum(map(len,previous))==1183784
+    assert sum(map(len,previous))==expected_prior
     refs={}
     completed=Counter()
     n=0
@@ -79,4 +79,7 @@ def main():
 
 
 if __name__=='__main__':
-    main()
+    from argparse import ArgumentParser
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('--prior',type=int,default=1183784)
+    main(parser.parse_args().prior)

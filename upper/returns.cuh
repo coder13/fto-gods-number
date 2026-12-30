@@ -17,7 +17,14 @@ HD Jump jump(const U *t, U i) {
 HD bool canStart(const U *t, Pos x, U first) {
     // Row 0 has all 16 moves available, so this tests the adjacent-face
     // convention without rejecting the first move outside the domain.
+#ifdef OPEN_JUMP
+    // A different shortest spelling of the preceding A block may move
+    // a commuting turn inside the excursion. The longer excursion need
+    // not be in the jump table. Keep the spelling at this boundary.
+    return t[PAT + 25 + x.last] >> first & 1;
+#else
     return (t[PAT + 25 + x.last] & t[TREE + 2 * x.run + 1]) >> first & 1;
+#endif
 }
 HD Pos applyJump(const U *t, Pos x, Jump j) {
     for (U l = 0; l < j.cost; l++) {
