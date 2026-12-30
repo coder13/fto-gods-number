@@ -1822,3 +1822,40 @@ shorten_points.py a new output path in place of the archived TSV and
 add --cutoff with an absolute Unix timestamp. Word choice may vary. The
 script requires every 32-turn entry to have a strictly shorter replacement.
 The --test mode of anchors permits partial results and must be omitted.
+
+### Thirty-one turns on the original catalogue
+
+The committed proof can be checked without the search inputs.
+
+```sh
+(cd lean && LEAN_NUM_THREADS=2 lake build Fto.Certified31 Fto)
+```
+
+For a fresh search, use the depth-16 ORW1 trace and ranks.bin from the
+previous sections. The random pilot intentionally emits only starts with
+both ranks at least nine. The second and third tests require the physical
+lists from the earlier direct certificates and the deep32 transfer.
+
+```sh
+set -eu
+cargo build --locked --release --manifest-path upper/Cargo.toml --bin anchors
+cd data/upper
+export RAYON_NUM_THREADS=1
+u=../../upper
+bin="$u/target/release/anchors"
+trace=../trace-benchmark/trace16/words.bin
+"$bin" --probe31 "$trace" 1048576 3102 >probe31.tsv 2>probe31.log
+python3 -B "$u/check_probe31.py" probe31.tsv --count 285640
+cat extended.txt remaining.txt >probe31-thin.txt
+"$bin" --probe31 "$trace" --file probe31-thin.txt >test31-probe31-thin.tsv
+python3 -B "$u/check_probe31.py" test31-probe31-thin.tsv --original
+"$bin" --probe31 "$trace" --file deep32-left.txt >test31-deep32-left.tsv
+python3 -B "$u/check_probe31.py" test31-deep32-left.tsv --input deep32-left.txt
+python3 -B "$u/tighter.py" test31-probe31-thin.tsv
+(cd ../../lean && LEAN_NUM_THREADS=2 lake build Fto)
+```
+
+The count-only test verifies distinctness and solutions. Compare the
+digest with the published receipt to check reproducibility of the draw.
+The two physical lists are checked in order. A search exit code of zero
+alone is insufficient. Check the replay counts and the Lean build.

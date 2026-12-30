@@ -11,6 +11,10 @@ The objective here is to establish 32 as an upper bound. Even a successful
 proof would leave the exact diameter open. The latest measurements are at
 the [end of the report](README.md) and in the [progress ledger](../spec.md).
 
+The [31-turn results](THIRTY_ONE.md) cover specific families. They do
+not lower the global bound. The 32-turn search can use the [fully replayed
+depth-16 word catalogue](results/stage16.log) for its deep cases.
+
 ## Proof by cases
 
 Choose either of the two alternating classes of faces. Track its centre

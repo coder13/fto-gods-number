@@ -1,0 +1,14 @@
+available_cpus 24 phase orbit
+elapsed_seconds replay-orbit --relative 2.014
+elapsed_seconds TRACE_SCORES 16 132.92
+elapsed_seconds RECOVER_WORDS 16 172.578
+ORW1 verified depth 16 rows 9979200 witnesses 160324319
+elapsed_seconds replay-orbit --depth 3.546
+depth 16 keys 9979200 words 160324319 full 8298487 short 1745793 partial 1679987 absent 726 matched_partial_words 93260887 rescored 8232681
+elapsed_seconds check_orbit relative.bin 10.988
+85f02249bd4fa9c3c9357963f8c846bb0123f1eeac7e91566eedcca677e0ce6a targets.bin
+0ca6743dbbd0eb5f9e865701d5256fc03103b05c71a2425e25e917aefc8219e7 words.bin
+verified depth 16
+wide_wall_seconds 324.955
+identical targets.bin
+identical words.bin

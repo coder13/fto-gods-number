@@ -116,7 +116,7 @@ fn requests(
 // The saved word is in its original orientation. Recover a normalizing
 // symmetry that realizes the complete recorded key and shift, including
 // the B labels when more than one symmetry sends the pattern to its root.
-fn normalized(
+pub(super) fn normalized(
     s: &Space,
     t: &Tables,
     inv: &[Perm],

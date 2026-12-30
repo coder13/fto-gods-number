@@ -1,0 +1,11 @@
+blocks [8, 26, 43, 60, 78, 95, 112, 130, 147, 165, 182, 199, 217, 234, 251, 269, 286, 304, 321, 338, 356, 373, 390, 408] threads 24
+slots 786432 routes 15550267
+stage_seconds plan 34.892
+stage_seconds sieve 45.17
+stage_seconds capture 14.213
+stage_seconds refine 12.569
+stage_seconds routes 12.424
+stage_seconds audit 2.57
+reference_open_slots 572
+matched_all 24 total_seconds 121.895
+pilot wall 121.94 user 1251.09 peak_kib 1548156

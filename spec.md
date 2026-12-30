@@ -513,6 +513,16 @@ on that list. The [6,805-job build](upper/results/tight481-lean.log)
 passed. The [513-block checkpoint](upper/results/checkpoint512.log)
 covers 90.26% of the difficult starts and matches 951 complete rows.
 
+**Completed.** [Certified.solved31](lean/Fto/Certified31.lean) covers
+the symmetry images of the original 157,254 representatives at 31.
+[The 6,833-job build](upper/results/tighter-final.log) passed. The
+[separate pilot](upper/THIRTY_ONE.md) verified 285,640 physical words
+on the subset outside the 8+23 shortcut in a draw of 1,048,576.
+At [561 blocks](upper/results/checkpoint560.log), 93.87% of the difficult
+set for 32 is covered under external checks. All 1,041 complete rows
+match. The [timing sample](upper/results/primary-timing.log) spans
+24 blocks and excludes the follow-up pass over their 572 open slots.
+
 **In progress.** Finish the remaining entrance words and bind the proofs
 to the full census. Measure the cost of an independent rerun from prepared
 inputs, accounting for CPU refinement and the terminal assumption.

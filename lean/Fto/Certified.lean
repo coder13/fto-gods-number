@@ -16,7 +16,7 @@ theorem size : (Extended.batches.map Batch.count).sum +
 theorem direct (s : State) (h : row s) : within s 32 :=
   h.elim (Extended.certificates s) (Remaining.certificates s)
 
-private theorem labels {s : State} {n : Nat} (h : within s n) : ∀ i, s i < 60 := by
+theorem labels {s : State} {n : Nat} (h : within s n) : ∀ i, s i < 60 := by
   obtain ⟨w,hlen,hg⟩ := h
   clear hlen n
   induction w generalizing s with

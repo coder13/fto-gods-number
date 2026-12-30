@@ -83,7 +83,7 @@ import Fto.ColourKeys
 import Fto.Joined
 import Fto.Residual
 import Fto.BaseCover
-import Fto.Certified
+import Fto.Certified31
 import Fto.Canonical
 import Fto.Mass
 import Fto.Sliced
@@ -162,6 +162,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Canonical.exactly48
 #print axioms Fto.Canonical.orbit_iff
 #print axioms Fto.Certified.size
+#print axioms Fto.Certified.direct31
+#print axioms Fto.Certified.solved31
 #print axioms Fto.Certified.images
 #print axioms Fto.Certified.tenLabels
 

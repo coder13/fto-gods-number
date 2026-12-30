@@ -21,7 +21,7 @@
 // exclusively for its machine-readable per-slot counts.
 macro_rules! progress {
     ($($arg:tt)*) => {
-        if matches!(std::env::args().nth(1).as_deref(), Some("--finish" | "--point-replay")) {
+        if matches!(std::env::args().nth(1).as_deref(), Some("--finish" | "--point-replay" | "--probe31")) {
             eprintln!($($arg)*)
         } else {
             println!($($arg)*)
@@ -1095,6 +1095,7 @@ mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
         Some("--point-replay") => return transfer::point_replay::run(),
+        Some("--probe31") => return transfer::probe31::run(),
         Some("--finish") => return transfer::uniform_finish::run(),
         Some("--transfer" | "--transport" | "--partial" | "--lazy" | "--spatial") => {
             return transfer::run()

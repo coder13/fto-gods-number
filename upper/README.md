@@ -2204,3 +2204,18 @@ The separate [513-block census](results/checkpoint512.log) covers
 starts under the external checks. All [951 complete rows](results/deep512.log)
 matched with only four listed exceptions. [The next 96 residual starts](results/both513-audit.log)
 all have an opposite entrance of length at most nine.
+
+## A first 31-turn result and the 561-block checkpoint
+
+[Certified.solved31](../lean/Fto/Certified31.lean) gives a 31-turn
+bound on the original 157,254 representatives and their symmetry images.
+[The analysis of 31](THIRTY_ONE.md) separates this theorem from the
+random pilot and the timing estimates. This is a subset result. The
+global rank-ten comparison still uses a 32-turn budget.
+
+At [561 blocks](results/checkpoint560.log), 18,382,844 slots passed
+and all four unresolved slots appear on the fixed deferred list.
+[All 1,041 complete rows](results/deep560.log) matched. The measured
+two-sided union is 1,084,860,099,842,135,040 of 1,155,720,372,584,474,880
+difficult starts under the external checks. The [earlier opposite-side
+audit](results/both545-audit.log) reaches 545 blocks.
