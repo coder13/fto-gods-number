@@ -118,3 +118,38 @@ The layer and orbit inputs are computational, and their interpretation as
 the physical puzzle is not formalized in Lean.
 
 See [reproduction steps](REPRODUCE.md) and [small run records](results/).
+
+## Covering many positions from one solution
+
+The four A faces generate a subgroup H with 933,120 actions. An anchor
+is a position with a known short solution. Every A-only shift of an
+11-turn anchor has a solution in 22. The [Lean theorems](../lean/README.md#subgroup-proof)
+also handle longer anchors, including two 13-turn anchors separated by
+a particular shift. The native displacement is `[0,10,9,0]` in the
+repository's move table. A solution in TNoodle notation uses different
+face names. Always translate before applying this criterion.
+
+The full trapezoid target splits into 170,016,000 orbits of H. The
+[12-turn experiment](results/anchors12.log) covers 37,472,956,107,468 target
+positions using prefixes from solved and an A-only suffix. It leaves
+55,480,686,236,688 of the minimum-weight selection unchecked, or
+41,500,588,930,560 of the extended selection. Those figures describe a
+particular family of paths. They cannot be subtracted from the published
+radius-one tail, because both families can certify the same states.
+See [the literature review](LITERATURE.md) for ways to extend this search.
+
+## TNoodle cross-check
+
+[blocks.py](blocks.py) implements the first reduction suggested by
+[TNoodle's FtoCubie](https://github.com/thewca/tnoodle-lib/blob/86e2dd5b9cba84b6a74a61809cdd6dbbc4803b74/fto3phase/src/main/java/levigibson/fto3phase/FtoCubie.java).
+For a single colour it tracks 220 centre triples times 440 cyclic edge
+triples. A fixed target face has maximum distance nine. With any rotated
+target on the matching checkerboard it drops to seven. The
+[example](results/blocks.log) is obtained by reversing a solution and
+replaying it from solved. All eight colours have distance seven in that
+example. Therefore choosing the easiest colour does not reduce the worst
+case below seven. This statement is about the first step only.
+
+Run `python3 upper/blocks.py` for these checks. Compile the small subgroup
+BFS with `c++ -O3 -std=c++17 -Iinclude upper/ha.cpp src/move.cpp -o data/ha`,
+then run `data/ha`.

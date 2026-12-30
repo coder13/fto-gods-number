@@ -1,0 +1,34 @@
+subgroup depth 0 positions 1
+subgroup depth 1 positions 8
+subgroup depth 2 positions 48
+subgroup depth 3 positions 288
+subgroup depth 4 positions 1728
+subgroup depth 5 positions 9896
+subgroup depth 6 positions 51808
+subgroup depth 7 positions 220111
+subgroup depth 8 positions 480467
+subgroup depth 9 positions 166276
+subgroup depth 10 positions 2457
+subgroup depth 11 positions 32
+worst 8 corners 24
+worst 9 corners 10236
+worst 10 corners 1258
+worst 11 corners 2
+trapezoid shapes 460
+shape classes 12
+prefix 1 count 9 minimum per shape 0 deficit 170015991
+prefix 2 count 57 minimum per shape 0 deficit 170015943
+prefix 3 count 345 minimum per shape 0 deficit 170015655
+prefix 4 count 2169 minimum per shape 0 deficit 170013831
+prefix 5 count 14361 minimum per shape 3 deficit 170001639
+prefix 6 count 96345 minimum per shape 39 deficit 169919655
+prefix 7 count 646809 minimum per shape 348 deficit 169369191
+prefix 8 count 4334073 minimum per shape 2805 deficit 165681927
+prefix 9 count 29019705 minimum per shape 21339 deficit 141162376
+prefix 10 count 194366169 minimum per shape 156885 deficit 51689568
+prefix 11 count 1302267897 minimum per shape 1127767 deficit 0
+prefix 12 count 8727230457 minimum per shape 7978817 deficit 0
+prefix 13 count 58496441049 minimum per shape 55794002 deficit 0
+prefix 14 count 392142807609 minimum per shape 386748322 deficit 0
+prefix 15 count 2629091513241 minimum per shape 2662893568 deficit 0
+prefix 16 count 17627962336761 minimum per shape 18239581822 deficit 0

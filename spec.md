@@ -263,3 +263,22 @@ make.bat
 build\fto_tests.exe
 build\fto_handoff_manifest.exe --root . --verify --out data\handoff_manifest.txt
 ```
+
+## Subgroup coverage milestone
+
+**Completed.** Lean checks all subgroup rows, the 32-code remainder,
+the two-anchor criteria and their connection to all 60 native sites.
+A separate search covered 37,472,956,107,468 trapezoid positions within
+22 turns. The TNoodle-style first-step maximum is seven even with free
+choice of colour and compatible frame.
+
+**In progress.** Longer prefixes, smaller residual sets and the extended
+direct-certificate run.
+
+**Next.** Intersect unsolved sets across alternate first-phase routes,
+and certify the remaining position classes.
+
+**Acceptance checks.** The Lean build passed 113 jobs including
+`Fto.HA.sparseAnchor`, `Fto.bridge` and the two conditional reductions.
+See [the proof guide](lean/README.md) for reproduction. The diameter
+target remains open.

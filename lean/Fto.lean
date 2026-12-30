@@ -1,3 +1,6 @@
+import Fto.HA
+import Fto.Pair
+import Fto.Finish
 import Fto.Reduction
 import Fto.Counting
 import Fto.Exceptions
@@ -24,3 +27,16 @@ end Fto
 #print axioms Fto.Replay.exceptions
 #print axioms Fto.Counting.residual
 #print axioms Fto.conditional32
+
+/-- The native four-move displacement covers every A shift by two balls
+of radius nine. In particular two 13-move anchors suffice for a 22 finish. -/
+theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
+    (ht : Fto.within (Fto.run s [0,10,9,0]) n) (w : List Fto.Algebra.Shift) :
+    Fto.within (Fto.run s (w.map Fto.Algebra.move)) (n+9) :=
+  Fto.Pair.twoWitnesses Fto.HA.valid s hs ht w
+
+#print axioms Fto.HA.oneAnchor
+#print axioms Fto.HA.sparseAnchor
+#print axioms Fto.HA.twoAnchors
+#print axioms Fto.Finish.reduce32
+#print axioms Fto.bridge
