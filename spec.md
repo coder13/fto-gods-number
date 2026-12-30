@@ -552,21 +552,25 @@ of difficult starts under the external assumptions. The separate
 [nine-turn pilot](upper/THIRTY_ONE.md) checked the same 4,096 rank-nine
 slots with two refinement limits.
 
-**In progress.** Finish the remaining entrance words and bind the proofs
-to the full census. Measure the cost of an independent rerun from prepared
-inputs, accounting for CPU refinement and the terminal assumption.
+**Completed.** The [final external census](upper/results/run32/summary.txt)
+matched all 1,396 rows in 766 blocks. All 25,085,151 ordinary rank-ten slots
+passed. The remaining 15 coincide with the fixed exceptional list, which
+joins with the three rank-eleven slots in Lean. The weighted remainder
+is zero. The argument for 32 uses the published 23-turn finish and the
+native computations in [the evidence ledger](upper/STATUS.md).
 
-**In progress.** Extend the rank-ten search and discharge further
-23-turn shifts with alternate witnesses. The global bound remains open.
+**Acceptance checks.** Replay of 496,473,347 entrance words and 160,324,319
+reference words passed. The 97 follow-up groups matched a second GPU kernel.
+The [compact checker](upper/reconcile32.py) reconciled 112,691 occurrences,
+including 2,330 duplicates, to all 110,361 distinct Lean starts and solutions.
+The focused [Run32 build](upper/results/run32/finallean.run) passed 692 jobs.
 
-**Next.** Connect the audited ranks to the Lean descent premise, finish
-the nonzero keys and check all nondeferred rank-ten fibres.
+**In progress.** The [final theorem](lean/Fto/Run32.lean) makes the four
+external hypotheses explicit. An independent all-Lean proof remains open.
 
-**Acceptance checks.** All seven CPU CTest cases passed after the directory
-change. For the upper-bound work, require the exact projection histogram,
-independent route and sticker checks, and a clean Lean build. The global
-milestone requires all premises of the reduction, including complete
-22-move coverage or a proved alternative.
+**Next.** Reproduce the external result from fresh inputs and narrow the
+gap between the native slot tests and the formal partition. The earlier
+uniform 22-turn target tests below are alternative sufficient conditions.
 
 ## Alternate-face coverage
 

@@ -1,0 +1,4 @@
+External census 766 blocks, 25085166 rank-ten slots, 25085151 passed, 15 deferred to the fixed rare join.
+Entrance words 496473347, individual starts 110361.
+All 1396 rows matched. No ordinary high slot remains.
+The 32-turn argument uses the published 23-turn trapezoid result and external rank and fibre checks. Lean verifies the conditional reduction and individual words.

@@ -1,10 +1,15 @@
-# Searching for an upper bound of 32
+# A computer-assisted upper bound of 32
 
-**Status.** The strongest published upper bound we found is
-[33 turns](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
-The [proof by cases](STATUS.md) lists the open premises for 32. In particular,
-the ordinary rank-ten computation still has unfinished batches. The Lean
-proof has additional obligations, including independent target coverage.
+The [proof by cases](STATUS.md) combines the published
+[23-turn trapezoid result](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
+with [all 766 rank-ten blocks](results/run32/summary.txt) and the
+[checked exceptional join](../lean/Fto/Classifier32.lean).
+The [final Lean theorem](../lean/Fto/Run32.lean) records the external
+premises. The exact diameter remains open. For the final numbers, use
+[the completed run](results/run32/reconcile-final.log) and
+[reproduction guide](REPRODUCE.md#checking-the-final-32-turn-result).
+The sections below document the development of the argument. Earlier
+checkpoints and alternate sufficient tests retain their original scope.
 
 We use regular FTO, 16 directed outer face turns, indistinguishable centres
 of each colour and free whole-puzzle rotations. Physical names follow

@@ -5,6 +5,7 @@ import Fto.Slot31
 import Fto.Fast31
 import Fto.DeepTable
 import Fto.Trapezoid
+import Fto.Run32
 import Fto.MixedJoin
 import Fto.ShortPaired
 import Fto.DeepRows
@@ -408,6 +409,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Trapezoid.domain
 #print axioms Fto.Physical.Trapezoid.base
 #print axioms Fto.Physical.Trapezoid.census32
+#print axioms Fto.Physical.Run32.upper32
+#print axioms Fto.Sliced.CensusPoints.certificates
+#print axioms Fto.Sliced.CensusPoints.laneCount
 #print axioms Fto.Physical.Trapezoid.finish
 #print axioms Fto.Physical.Frames.legalFrame
 #print axioms Fto.Physical.DeepShort.database32

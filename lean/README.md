@@ -32,20 +32,24 @@ short reduction and counting arguments.
   and a lifting property yield actual words. It combines short reductions,
   selected 10-move reductions and direct solutions.
 
-## What remains
+## Final theorem for the 32-turn census
 
-The [root theorem](Fto.lean) is **conditional**. Inspect the arguments
-of `Fto.conditional32`. A concrete atlas, its lift, descent, coverage and
-exception correspondence, and the two finish guarantees are required.
-The 23-move premise is supported by a published computational result.
-The selected 22-move premise is open. No declaration of a proof of
-`Fto.upper 32` without hypotheses is included.
+Run `lake build Fto.Run32` in this directory. The theorem
+[`Fto.Physical.Run32.upper32`](Fto/Run32.lean) combines the physical
+reduction, the finite exceptional join and [all 110,361 residual
+solutions](Fto/CensusPoints.lean). It takes the shallow descent, published
+23-turn finish, complete-key guarantees and coverage partition as inputs.
+The [evidence ledger](../upper/STATUS.md) explains the external checks.
+There is no declaration of `Fto.upper 32` without hypotheses.
 
-The model itself uses native tables as definitions. The geometric interpretation
-of those bytes is an external check. The generated tables can be compared
-against a fresh build using [the reproduction instructions](../upper/README.md).
-The kernel checks the proof terms, with no `sorry`, `native_decide` or custom
-axioms. `#print axioms` in the root module reports standard Lean dependencies.
+Earlier sections of the search also developed `Fto.conditional32`,
+which asks for a uniform 22-turn guarantee on selected labels.
+The final argument permits a separate entrance for every completion.
+
+The formal model takes its native move tables as definitions. Their physical
+interpretation is an external check. The [reproduction guide](../upper/REPRODUCE.md)
+explains how to compare them. The focused axiom audit reports only standard
+Lean dependencies.
 
 ## Subgroup proof
 

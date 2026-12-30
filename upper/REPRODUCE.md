@@ -1,5 +1,36 @@
 # Reproducing the upper-bound work
 
+## Checking the final 32-turn result
+
+For a quick check, start at the repository root with Python 3.10+ and Lean
+4.37.1. Run Python with assertions enabled. These commands need no GPU or
+external solver tables.
+
+```sh
+shasum -a 256 -c upper/results/run32/SHA256SUMS
+python3 -B upper/reconcile32.py
+(cd lean && lake build Fto.Run32)
+```
+
+On Linux, `sha256sum -c` also works. Compare the Python output with
+[the receipt](results/run32/reconcile-final.log). The script checks all
+766 block and 97 group tallies against the raw digest list, checks the
+deferred IDs against the formal list, reconstructs 112,691 occurrences
+from 110,361 starts and 2,330 repeated indices, and matches every native
+word, start and frame to the unpacked Lean pages. The Lean build checks
+[the conditional theorem](../lean/Fto/Run32.lean) and the individual words.
+Neither check regenerates the large raw data.
+
+The checksum list covers the compact evidence and the 345 Lean sources
+imported by or including Fto.Run32. [Archive digests](results/run32/archives.sha256)
+identify separately retained run artifacts. The large raw archives are
+outside Git. The guides below give the stages for rebuilding their inputs.
+For the final job, see [the H200 procedure](#complete-rank-ten-run-on-one-h200).
+The original job ran the stages individually. The combined launcher has
+not been tested on a second empty machine.
+
+## Earlier builds and computational inputs
+
 Start in the repository root. The Lean proofs need no GPU, Rust, solver
 tables or external certificate files.
 
@@ -1939,3 +1970,17 @@ runner compiles the wide trace programs from source. For a new run, compare
 both products with [the depth-16 digests](results/stage16.log). Timings
 can differ. A count, a digest, or a successful Lean build alone does not
 establish the upper bound.
+
+To check a fresh evidence bundle against its original occurrence order,
+from the staging root after the final run use
+
+```sh
+python3 -B upper/reconcile32.py --duplicates data/upper/uniform-runs > evidence32/duplicates.txt
+python3 -B upper/reconcile32.py evidence32
+(cd formal/lean && lake build Fto.Run32)
+```
+
+The second command uses the new Lean pages in the evidence directory.
+The optional occurrence index supplements the archived files. The
+published replay expects the original deterministic ordering of the blocks
+and the frozen phase-two database. Timing fields will vary on other hosts.

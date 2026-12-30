@@ -1,19 +1,16 @@
-# What a proof of 32 still needs
+# Regular FTO can be solved in at most 32 face turns
 
-Regular FTO uses interchangeable centres of each colour and free rotations.
-A turn of one outer face in either direction costs one move. The public
-[hard positions](https://www.speedsolving.com/threads/some-hard-positions-for-face-turning-octahedron-puzzle.95216/)
-and [Chaudhary's upper bound](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
-give a reported interval of **23 through 33**. Lengths in a restricted
-search cannot by themselves improve the lower bound.
+This is a computer-assisted result for interchangeable centres of each
+colour and free rotations. Each outer face turn costs one move in either
+direction. No claim of optimality for 32 follows.
 
-The objective here is to establish 32 as an upper bound. Even a successful
-proof would leave the exact diameter open. The latest measurements are at
-the [end of the report](README.md) and in the [progress ledger](../spec.md).
-
-The [31-turn results](THIRTY_ONE.md) cover specific families. They do
-not lower the global bound. The 32-turn search can use the [fully replayed
-depth-16 word catalogue](results/stage16.log) for its deep cases.
+The argument uses the 23-turn finish from [Arhan Chaudhary’s 33-turn
+proof](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
+The [rank-ten census](results/run32/summary.txt) is complete. Lean checks
+the case split, the exceptional join and every individual solution in
+the final catalogue. [Run32.upper32](../lean/Fto/Run32.lean) exposes
+the four inputs still supplied outside the kernel. The separate
+[31-turn tests](THIRTY_ONE.md) concern specific families.
 
 ## Proof by cases
 
@@ -48,14 +45,43 @@ parts of the proof.
    rank-eleven and fifteen rank-ten representatives. Membership on just
    one side never permits omitting the other side's test.
 
-## Evidence and remaining assumptions
+## Final accounting
 
-| Part | Evidence | What remains |
-| --- | --- | --- |
-| Shallow descent | [CUDA descent](results/descent.log), [native CPU descent](results/native-rank.log), [action check](results/check-actions.log), [packed theorem](../lean/Fto/ClippedRanks.lean) | Supply all physical row scans in Lean |
-| 23-turn target coverage | Published computation and [partial independent proof](../lean/Fto/MixedVerified.lean) | Close all remaining keys and shifts for an independent proof |
-| Ordinary rank ten | [Scatter theorem](../lean/Fto/DeepUniform.lean), [corner audit](results/audit-products.log), checked batches | Finish the census. Formal verification also needs the routes, masks, lookup tables and transfer checks |
-| Deferred pairs | [Kernel-checked join](../lean/Fto/Classifier32.lean) | Ensure the actual rank table and census use the same exceptional slots |
+Each row counts disjoint rank-ten slots. A slot includes every completion of
+its tracked centres and edges. The first pass uses a restricted family of
+terminal shapes, and the second admits every shape.
+
+| How the slot was discharged | Slots |
+| --- | ---: |
+| Restricted family, empty intersection | 24,592,273 |
+| Restricted family, exact lift checks | 474,984 |
+| All shapes, empty intersection | 13,958 |
+| All shapes, exact lift checks | 3,851 |
+| Remaining lifts solved individually | 85 |
+| Deferred to the two-sided join | 15 |
+| **Total** | **25,085,166** |
+
+[The reconciliation](results/run32/reconcile-final.log) ties each group
+to the raw file digests. All 112,691 residual occurrences are represented
+by 110,361 distinct physical starts. The [Lean pages](../lean/Fto/CensusPages)
+and [independent replay](reconcile32.py) check the words and solved frames.
+[All 1,396 rows](results/run32/deep765.log) match with precisely 15 deferred
+slots and no other omission. The [overlap calculation](results/run32/checkpoint765.log)
+leaves zero of 1,155,720,372,584,474,880 starts with both ranks at least ten.
+
+## What still depends on external evidence
+
+| Hypothesis of Run32.upper32 | Evidence |
+| --- | --- |
+| Downhill | [CUDA table](results/run32/descent.log), [native scan](results/run32/native.log), [action comparison](results/run32/actions.log) |
+| PhaseTwo | Chaudhary’s radius-one search and exceptional words. Lean [checks domain inclusion](../lean/Fto/Trapezoid.lean) |
+| CompleteKeys | [Depth-16 anchor replay and 22-turn coverage](results/run32/orbit.run) |
+| Partition | [Entrance words](results/run32/route-replay.log), [lift checks](results/run32/lift.log), [group rechecks](results/run32/checkpoint765.recheck), [row audit](results/run32/deep765.log) and the link from the native coordinates to the formal model |
+
+The [finite join](../lean/Fto/JoinProofRare.lean) covers the 15 listed
+slots together with the three rank-eleven slots when both sides land on
+this list. [The kernel audit](results/run32/finallean.run) checks a theorem
+with the above hypotheses. It does not execute the large searches.
 
 The external computation fixes the nine-turn return database at prefix
 depth sixteen for the rank-ten batches. Changing it changes the failure

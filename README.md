@@ -1,7 +1,15 @@
 # Face-Turning Octahedron God's number
 
-We study regular FTO with interchangeable same-colour centres. The target of
-the upper-bound project is **32 face turns**. The [proof status](upper/STATUS.md) lists the remaining obligations.
+**Computer-assisted result, 30 December 2026.** Every position of regular
+FTO can be solved in at most **32 outer face turns**, using interchangeable
+same-colour centres and free rotations. The argument uses Arhan Chaudhary’s
+[published 23-turn trapezoid result](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
+and an external computation. The exact diameter remains open.
+
+Read the [proof by cases](upper/STATUS.md), inspect the
+[final census](upper/results/run32/reconcile-final.log), or
+[replay the published evidence](upper/REPRODUCE.md#checking-the-final-32-turn-result).
+[The Lean theorem](lean/Fto/Run32.lean) states the remaining hypotheses explicitly.
 
 | Area | What lives here |
 | --- | --- |

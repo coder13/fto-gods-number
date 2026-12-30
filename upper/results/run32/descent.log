@@ -1,0 +1,25 @@
+free 146670157824 total 150109880320
+depth 6 0 time 0.71
+depth 7 0 time 0.99
+depth 8 0 time 1.26
+depth 9 0 time 1.41
+depth 10 0 time 1.43
+depth 11 0 time 1.44
+level 0 slots 27 weight 5520
+level 1 slots 157 weight 41280
+level 2 slots 1821 weight 485568
+level 3 slots 19736 weight 5218560
+level 4 slots 214719 weight 57048840
+level 5 slots 2335758 weight 619174704
+level 6 slots 24990693 weight 6614267016
+level 7 slots 249435122 weight 66027701124
+level 8 slots 1697755845 weight 449491646892
+level 9 slots 2127853753 weight 563400143844
+level 10 slots 25085166 weight 6617546556
+level 11 slots 3 weight 96
+rank 0 exact set 27
+rank 11 exact set 3
+rank 10 exact set 25085166
+checked ranks 1 9 time 2.60
+downhill slots 4102607604 failures 0
+wrote ranks 515961600 4 time 4.66

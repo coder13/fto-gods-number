@@ -1,0 +1,2 @@
+'Fto.Sliced.CensusPoints.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Physical.Trapezoid.census32' depends on axioms: [propext, Classical.choice, Quot.sound]
