@@ -1212,3 +1212,14 @@ python3 -B "$u/refine_blocks.py" --until 2 | diff - "$u/results/refine01.log"
 For remote refinement use the same --remote directory as the previous
 run with a current copy of the CUDA executable named stream. The
 separate executable allows concurrent work with an earlier sieve build.
+
+### Two thirteen-turn anchors
+
+From data/upper with the same seven/new13-1-11.bin as for the H pages,
+regenerate the paired witnesses and their subset certificates.
+
+```sh
+python3 -B "$u/two_anchor.py"
+python3 -B "$u/duo_census.py"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.DuoCensus Fto)
+```

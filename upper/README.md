@@ -1316,3 +1316,17 @@ pass the histogram and nested search checks in check_census.py.
 every corner. See the [derivation and tests](UNIFORM.md#transposing-the-corner-test).
 The first consecutive block of 32,768 projections has 30,229 passes under
 the external inputs. The other 2,539 require additional work.
+
+## Two thirteen-turn anchors
+
+[TwoAnchor](../lean/Fto/TwoAnchor.lean) checks two words per key on
+native stickers. The first reduces a possible miss to the 2,489
+exceptional nine-turn tails. The second rules those tails out for
+41,217 keys using the certified relative-action lookup.
+[DuoCensus](../lean/Fto/DuoCensus.lean) embeds these keys into the
+thirteen-turn pages by matching marked lanes. The earlier proof of
+disjointness from the twelve-turn list then applies. The kernel certifies
+22-turn solutions for **all shifts of 1,758,015 distinct short keys**.
+At most 2,307,585 other short keys can be exceptional. The count uses
+only the supplied words and checked certificates, without assuming an
+exhaustive search for anchors. The global bound remains conditional.

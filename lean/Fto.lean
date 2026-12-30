@@ -1,3 +1,4 @@
+import Fto.DuoCensus
 import Fto.Refinement
 import Fto.Transposed
 import Fto.LongList
@@ -264,3 +265,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Transposed.uniform32
 #print axioms Fto.Physical.Refinement.fromDatabase
 #print axioms Fto.Physical.Refinement.refined32
+#print axioms Fto.Physical.KeyBatch.DuoCensus.verifiedCensus
+#print axioms Fto.Physical.KeyBatch.DuoCensus.verifiedBound
+#print axioms Fto.Physical.KeyBatch.DuoCensus.complete32

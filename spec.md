@@ -298,6 +298,12 @@ The [first two blocks](upper/results/refine01.log) give 65,150 of 65,536
 slots with empty residuals using the external tables. The transfer files
 are checked against the plans and the GPU counts.
 
+[DuoCensus.verifiedCensus](lean/Fto/DuoCensus.lean) adds 41,217
+two-anchor keys. Lean now checks 1,758,015 distinct short keys at 22
+for every shift. At most 2,307,585 distinct keys can be exceptional.
+The full build passed 4,735 jobs. The three new root checks list only
+propext, Classical.choice and Quot.sound.
+
 **In progress.** Scale up the projection tests, certify further 13-turn
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
