@@ -614,9 +614,9 @@ the page boundaries.
 | Length of second word | Keys | What the kernel checks |
 | --- | ---: | --- |
 | [Up to 11](results/native-keys.log) | 607,578 | All A shifts solve in 22. The keys are distinct, balanced and belong to the prescribed family. |
-| [12 additional](results/native-keys12.log) | 576,206 | Each key has at most 32 relative shifts still to check. The second list has no repetitions. |
+| [12 additional](results/native-keys12.log) | 576,206 | All A shifts solve in 22, including all 32 exceptional offsets. The second list is duplicate-free and disjoint from the first. |
 
-The converter verifies disjointness **between** the two lists. The first
+Lean verifies disjointness **between** the two lists. The first
 list accounts for 566,943,183,360 key and shift pairs. Weighting ring
 types by symmetry gives 11,181,360,476,160 physical target positions,
 the same total as the separate Rust census through depth eleven. These
@@ -638,9 +638,7 @@ and use external replay.
 | [14](results/audit14.log) | 572,705 | 40,479 |
 
 These counts use the same reference words, and must not be added to the
-GPU census. The sufficient theorem still requires the two one-sided
-entrance comparisons, the unlisted short keys, the relative tails, and
-the 23-turn finishes for the other ring types.
+GPU census. The final proof below closes all relative tails for this list.
 
 ### When the second solution costs thirteen turns
 
@@ -747,8 +745,25 @@ The [word archive](results/tail-words.tsv) has one row per position
 with ring, colours, offset index, solved frame and moves. Each hexadecimal
 digit of the final field is a native turn in execution order. The
 [archive audit](results/archive.log) reports lengths 17 through 22.
-This is an external check of the individual residuals of the second
-list. It does not certify unlisted keys or the entrance comparison.
+The [Lean replay](../lean/Fto/TailBundle.lean) covers all 66,385 keys
+left over from the compatible-pair tests. It checks the correspondence
+between [58 compact pages](results/compact.log) and their source keys.
+For each compact page it checks the complete list of 32 offsets, with
+a word of at most 22 turns from each shifted state. The [212 groups](results/final-groups.log)
+hold 2,124,320 solutions in all. The 40,479 recovered words above are
+included in that count.
+
+[MergeProof](../lean/Fto/MergeProof.lean) checks that a strictly ordered
+list of the same total length comes from the two source lists. The
+[110 merge pages](results/merge-inputs.log) certify disjointness without
+trusting the search order. [Union.census](../lean/Fto/CompletedKeys.lean)
+proves that 1,183,784 distinct balanced keys belong to the required family
+and every A shift of each key solves in at most 22 moves. This is 29.12%
+of the 4,065,600 key space for the eleven labels. Using the external
+orbit weights gives 21,719,808,737,280 physical targets. Neither ratio
+measures progress on arbitrary starting positions. The three premises
+of `Union.reduce32` concern the two entrance comparisons, the other
+short keys and the 23-turn finishes.
 
 ### Keys first seen at length thirteen
 

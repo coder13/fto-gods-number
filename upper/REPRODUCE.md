@@ -634,3 +634,21 @@ c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
 python3 "$u/audit_new13.py" >audit-new13.log
 python3 "$u/pair13.py" >pair13.log
 ```
+
+### Full two-list kernel replay
+
+To check the committed proof inputs, run the last command alone.
+To regenerate them, work in data/upper with the earlier key*-12.bin,
+U flags and tails-14-1-11.bin. The word archive replaces the entire
+individual GPU and CPU recovery stage.
+
+```sh
+python3 "$u/tail_pages.py" >compact.log
+python3 "$u/tail_pages.py" archive >final-groups.log
+python3 "$u/merge_keys.py" >merge-inputs.log
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.CompletedKeys)
+```
+
+Expect 66,385 unmarked keys, 2,124,320 lanes with zero missing words,
+and 1,183,784 merged keys. The top-level lake build also prints the
+axiom dependencies of `Union.census` and `Union.reduce32`.

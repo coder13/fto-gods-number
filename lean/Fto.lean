@@ -1,3 +1,4 @@
+import Fto.CompletedKeys
 import Fto.Thin9
 import Fto.TripleFinishes
 import Fto.TwinFinishes
@@ -164,3 +165,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 
 #print axioms Fto.Thin9.tailSize
 #print axioms Fto.Thin9.sparse
+
+#print axioms Fto.Physical.KeyBatch.Sparse.allLast
+#print axioms Fto.Physical.KeyBatch.Union.disjoint
+#print axioms Fto.Physical.KeyBatch.Union.nodup
+#print axioms Fto.Physical.KeyBatch.Union.census
+#print axioms Fto.Physical.KeyBatch.Union.reduce32

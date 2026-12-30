@@ -275,8 +275,7 @@ of length twelve. Its theorem `twin32` still requires the unmarked tails,
 other short keys, the entrance comparison and the long finish.
 [Relative13](Fto/Relative13.lean) verifies the analogous two-solution
 criterion at length thirteen. The kernel checks [9,582 compatible
-rows](Fto/FastCount.lean). Disjointness between the two original lists
-and the stronger external intersections remain separate checks.
+rows](Fto/FastCount.lean). The external intersections also use longer words.
 
 [AllOrbit13](Fto/AllOrbit13.lean) checks the 12,288 variants used in the
 parallel relative lookup. [TripleFinishes](Fto/TripleFinishes.lean)
@@ -287,3 +286,12 @@ the other three premises unchanged.
 [Thin9](Fto/Thin9.lean) gives the analogous single-anchor result at
 cost thirteen. The theorem `sparse` allows at most 2,489 specific shifts.
 It does not depend on the subsequent witness search.
+
+[CompletedKeys](Fto/CompletedKeys.lean) discharges every remaining test
+of the second list by direct replay. [TailBundle](Fto/TailBundle.lean)
+checks the connection to the original keys and equality of the sequence
+of offsets with the complete exception list. [Union](Fto/Union.lean)
+proves disjointness via [MergeProof](Fto/MergeProof.lean).
+`Fto.Physical.KeyBatch.Union.census` is unconditional for 1,183,784
+distinct keys and all their A shifts. `Union.reduce32` still needs
+`Family.Missing .eleven`, `Sparse.Outside` and `Family.Long .eleven`.

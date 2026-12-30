@@ -119,8 +119,7 @@ and strict inclusion of the two residual lists passed.
 remaining length-14 tail targets in at most 22 turns, with unrestricted
 CPU solutions for the last three. The [word archive](upper/results/tail-words.tsv)
 passed native replay. The six CUDA search configurations compiled, and
-the Rust prefix-code test passed. The full second-list Lean replay is
-still in progress.
+the Rust prefix-code test passed. The complete kernel replay is recorded below.
 
 [Thin9](lean/Fto/Thin9.lean) proves the 2,489-shift residual for one
 length-13 anchor. The build passed 1,111 jobs. The [independent audit](upper/results/audit-new13.log)
@@ -128,8 +127,15 @@ replayed 1,543,006 words on 800,707 keys outside the first two lists.
 Of those, 296,475 have complete coverage in the external intersection
 test, with 885,757,370 shifts unchecked on the remaining keys.
 
-**In progress.** Test longer excursions and turn the alternate solutions
-into smaller checked obligations. No global bound of 32 follows from the current calculations.
+[Union.census](lean/Fto/CompletedKeys.lean) proves all A shifts for
+1,183,784 distinct balanced short keys. The [212 replay groups](upper/results/final-groups.log)
+check all 2,124,320 outstanding shifts. The archive and original recovery
+directories generated identical group counts, and all 110 merge pages
+passed. The full build passed 2,009 jobs. The census and reduction use
+only propext, Classical.choice and Quot.sound.
+
+**In progress.** Search for additional short solutions via first returns
+and reduce the outstanding length-13 intersections. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search
