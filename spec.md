@@ -41,6 +41,24 @@ independent route and sticker checks, and a clean Lean build. The global
 milestone requires all premises of the reduction, including complete
 22-move coverage or a proved alternative.
 
+## Alternate-face coverage
+
+**Completed.** The [native Lean orbit theorem](lean/Fto/Coverage.lean)
+recognizes an A orbit and bounds the distance inside one by 11. The
+[13-turn computation](upper/results/anchors13.log) covers 68,295,961,973,774
+target states at total cost at most 22. An independent ten-turn check found
+no improvement for the 32 exceptional A shifts in isolation.
+
+**In progress.** Test longer and alternative paths. The unresolved sets
+of different searches overlap and must be intersected in one frame.
+
+**Next.** Quantify the benefit of keeping several witnesses per orbit and
+check the resulting intersections independently.
+
+**Acceptance checks.** The two CPU traversals agreed on every depth-13
+coverage total. All 115 Lean build tasks passed. The enumerations are
+external to the kernel and the global bound of 32 is open.
+
 ## Lower-bound status
 
 The solver foundation is working. One recorded result from the earlier campaign is:

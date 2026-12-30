@@ -153,3 +153,31 @@ case below seven. This statement is about the first step only.
 Run `python3 upper/blocks.py` for these checks. Compile the small subgroup
 BFS with `c++ -O3 -std=c++17 -Iinclude upper/ha.cpp src/move.cpp -o data/ha`,
 then run `data/ha`.
+
+## Longer prefixes and orbit coverage
+
+[anchors.rs](anchors.rs) starts from solved, strips terminal A runs and
+records the positions reached at the last B move. It also includes the
+empty word. Positions are indexed by the B colours relative to the corner
+stickers and a ring configuration modulo four independent A turns.
+[Coverage.lean](../lean/Fto/Coverage.lean) proves the native orbit test.
+The Rust computation checks its own coordinates and folds the 460 ring
+classes into 27 symmetry classes. The 27 ring classes and the 27 labels
+for the first phase have different meanings. An orbit's 81 edge shifts
+can belong to different labels.
+
+The [13-turn census](results/anchors13.log) certifies by computation
+68,295,961,973,774 of 158,645,329,920,000 target positions within 22 turns.
+It covers 51,399,107 entire orbits and parts of 21,830,890 others. The
+12-label plan has 41,896,145,945,716 positions left, and the 10-label plan
+has 31,622,204,108,692 left. A [second traversal](results/anchors13-baseline.log)
+without the A-block tree matched every per-label and per-orbit total.
+The tree reduced the number of 13-turn leaves from 2,073,717,108 to
+692,726,302. Both traversals stay within the radius-zero move domain.
+
+[tailcheck.cpp](tailcheck.cpp) tests a possible shortcut for the 32
+exceptional shifts of length 11. A five-plus-five meet-in-the-middle search
+used all 16 turns and 12 final frames. [None fit in ten turns](results/tailcheck.log)
+even when testing only the ordinary colours from solved. This rules out
+shortening these particular shifts in isolation. A different anchor or
+a reduction at a word boundary could still work.

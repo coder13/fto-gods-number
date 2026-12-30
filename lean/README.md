@@ -89,3 +89,24 @@ optimality for an individual position.
 It permits a superset of possible misses, rejects branches with better exits
 and allows direct certificates for surviving paths. It does not require a
 uniform improvement on an entire label.
+
+### Recognizing a whole orbit
+
+[Coverage.lean](Fto/Coverage.lean) tracks the B centres by indexing them
+with the B corner stickers in the original frame. This key is independent
+of the word producing a given position. An A move preserves it. A B move
+permutes three entries in a way determined by the current corner action.
+
+`Fto.Coverage.Cursor.orbit` proves both directions of the following test on
+positions reached from solved in the native fixed spatial frame. They are
+connected by at most 11 A turns exactly when they have equal keys and their
+four rings of A centres and edge stickers agree up to independent cyclic
+shifts. This lets `Cursor.eleven` and `Cursor.twoTwelves` certify a 22-turn
+solution without accepting a table of suffix words. The latter theorem
+also checks the corner separation condition.
+
+The same file proves that, in an A-closed domain, shortest canonical A
+blocks and commuting opposite turns admit a normal form
+(`anchorPrefix`). These proofs describe the mathematical pruning rules.
+The implementations in Rust and CUDA and their numerical tallies still
+require external checks.

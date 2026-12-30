@@ -105,3 +105,28 @@ of `joint` in [Optimal.lean](../lean/Fto/Optimal.lean).
 of highly symmetric FTO states. It can optionally replay an existing public
 solution set. Its header identifies the exact input version. This is a
 different subset from the simultaneous depth-11 positions.
+
+## Anchor search
+
+From the repository root build the locked Rust package as above. Run from
+`data/upper` with `bin` and `u` set as in the first section.
+
+```sh
+"$bin/anchors" 12 >anchors12.log
+"$bin/anchors" 13 >anchors13.log
+"$bin/anchors" 13 --baseline >anchors13-baseline.log
+for a in anchors13 anchors13-baseline; do
+    grep -vE '^(anchors by depth|length-13 anchors)' "$a.log" >"$a.summary"
+done
+cmp anchors13.summary anchors13-baseline.summary
+"$bin/anchors" --export
+c++ -O3 -std=c++17 "$u/tailcheck.cpp" -o tailcheck
+./tailcheck "$root/lean/Fto/Data.lean" >tailcheck.log
+```
+
+The CPU census uses one thread. The first invocation preserves the
+original depth-12 traversal. The `--export` invocation produces two binary
+files for the optional GPU calculation. The `probe` binary is a diagnostic
+for the TNoodle comparison. It expects one 72-digit fixed-corner position
+in the pinned solver's sticker convention and a populated `local-tables`
+directory relative to the working directory.

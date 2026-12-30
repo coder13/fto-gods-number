@@ -28,3 +28,11 @@ path = "solve_list.rs"
 codegen-units = 1
 lto = "fat"
 panic = "abort"
+
+[[bin]]
+name = "anchors"
+path = "anchors.rs"
+
+[[bin]]
+name = "probe"
+path = "probe.rs"
