@@ -53,8 +53,16 @@ hypotheses to single-side entrance comparisons and balanced B-colour
 keys over 27 ring types. The kernel checks 531 short offsets and the
 symmetry and corner maps. The complete build passed 283 jobs.
 
-**In progress.** Extend the GPU traversal to depth 16 with excursions and
-count up to 33 distinct endpoints per projection. No global bound of 32 follows from the current calculations.
+The expanded [route census](upper/results/routes32.log) visits 25,085,166
+slots and 1,306,339,487 shortest words. Up to 32 side-tagged signatures
+there are 159,805,440 starts. The depth-16 one-excursion traversal and the
+prior (11,11) proof leave 13,410 of them. Lean checks all 353 survivor
+representatives. The build passed 289 jobs. Census and transfer remain
+external inputs. The ten-label finish still has 4,006,948,627,063
+unchecked positions in this GPU search.
+
+**In progress.** Produce direct solutions through 20 signatures and test
+repeated excursions. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

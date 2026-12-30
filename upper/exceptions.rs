@@ -16,8 +16,37 @@ fn main() {
     let args: Vec<_> = std::env::args().collect();
     let mut ids = vec![4121835715, 4124943795, 4127405819];
     let extra = args.len() > 1;
-    let thin = args.iter().any(|x| x == "--thin");
-    let goal = if thin {
+    let through = args
+        .iter()
+        .position(|x| x == "--through")
+        .map(|i| args[i + 1].parse::<usize>().unwrap());
+    let thin = through.is_some() || args.iter().any(|x| x == "--thin");
+    let limit = through.unwrap_or(12);
+    let added = args.iter().any(|x| x == "--new");
+    assert!(!added || through.is_some());
+    let goal = if through.is_some() {
+        // Compare the independent join of physical colourings to the
+        // histogram before exporting any bases for transfer.
+        assert!((12..=32).contains(&limit));
+        assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate"));
+        let report = std::fs::read_to_string("routes32.log").unwrap();
+        let mut it = report
+            .lines()
+            .skip_while(|s| !s.starts_with("pairs "))
+            .skip(1);
+        (0..=limit)
+            .map(|i| {
+                let row: Vec<_> = it.next().unwrap().split_whitespace().collect();
+                assert_eq!(row.len(), 4);
+                assert_eq!(row[0].parse::<usize>().unwrap(), i);
+                if added && i <= 12 {
+                    0
+                } else {
+                    row[2].parse::<usize>().unwrap()
+                }
+            })
+            .sum()
+    } else if thin {
         2833920
     } else if extra {
         4780800
@@ -26,11 +55,19 @@ fn main() {
     };
     let mut costs = std::collections::HashMap::new();
     if thin {
-        for line in std::fs::read_to_string("thin.txt").unwrap().lines() {
+        let name = if through.is_some() {
+            "thin32.txt"
+        } else {
+            "thin.txt"
+        };
+        for line in std::fs::read_to_string(name).unwrap().lines() {
             let (i, w) = line.split_once(' ').unwrap();
             let slot = i.parse::<usize>().unwrap();
             let count = w.parse::<usize>().unwrap();
-            assert!((1..=12).contains(&count));
+            assert!((1..=if through.is_some() { 32 } else { 12 }).contains(&count));
+            if count > limit {
+                continue;
+            }
             assert_eq!(costs.insert(slot, count), None);
             ids.push(slot);
         }
@@ -46,6 +83,7 @@ fn main() {
         }
     }
     let mut basecost = std::collections::HashMap::new();
+    let mut byedge = std::collections::HashMap::new();
     for id in ids {
         let cost = costs.get(&id).copied().unwrap_or(0usize);
         let (a, e, b) = ix.decode(id);
@@ -53,6 +91,15 @@ fn main() {
             let (g, t) = (g as usize, t as usize);
             let labels = syms().apply_a(g, t, &mset().unrank(a));
             let (r, h) = edge_syms().apply_e(g, t, e, b);
+            byedge
+                .entry((r, h))
+                .or_insert_with(Vec::new)
+                .push((labels, cost));
+            // The two costs add. One side must be at or below half
+            // the limit, so only that side needs the 81 exact lifts.
+            if thin && cost * 2 > limit {
+                continue;
+            }
             ae.insert((labels, r, h));
             if thin {
                 if let Some(old) = basecost.insert((labels, r, h), cost) {
@@ -61,7 +108,12 @@ fn main() {
             }
         }
     }
-    eprintln!("uncovered AE states {}", ae.len());
+    for rows in byedge.values_mut() {
+        rows.sort_unstable();
+        rows.dedup();
+    }
+    let count: usize = byedge.values().map(Vec::len).sum();
+    eprintln!("uncovered AE states {count}");
     if !extra {
         assert_eq!(ae.len(), 96);
     }
@@ -69,10 +121,6 @@ fn main() {
     if export {
         assert!(extra && !thin);
         assert_eq!(ae.len(), 6660);
-    }
-    let mut byedge = std::collections::HashMap::new();
-    for &(x, r, h) in &ae {
-        byedge.entry((r, h)).or_insert_with(Vec::new).push(x);
     }
     let tp = triple_pieces();
     let mut bases = BTreeSet::new();
@@ -105,8 +153,11 @@ fn main() {
             let y = c.conjugate(&SWAP_AB).unwrap();
             let cy = Coords::of(&y);
             if let Some(xs) = byedge.get(&(cy.e, cy.ebits)) {
-                for &x in xs {
-                    if thin && basecost[&(xa, e, b)] + basecost[&(x, cy.e, cy.ebits)] > 12 {
+                for &(x, other) in xs {
+                    if thin
+                        && (basecost[&(xa, e, b)] + other > limit
+                            || added && basecost[&(xa, e, b)] + other <= 12)
+                    {
                         continue;
                     }
                     let xb = Cube { xa: x, ..y }
@@ -114,6 +165,10 @@ fn main() {
                         .unwrap()
                         .xb;
                     bases.insert((ep, xa, xb));
+                    if thin && other * 2 > limit {
+                        let reverse = Cube { xa: x, ..y };
+                        bases.insert((reverse.ep, reverse.xa, reverse.xb));
+                    }
                 }
             }
         }
@@ -141,17 +196,6 @@ fn main() {
         }
         return;
     }
-    let t = Tables::load(
-        std::path::Path::new("local-tables"),
-        ix,
-        MoveSet::FACE,
-        false,
-    )
-    .unwrap();
-    let limits = Limits {
-        max_length: Some(30),
-        ..Limits::default()
-    };
     use omelettehedron::{
         cube::defs,
         geometry::{
@@ -221,6 +265,17 @@ fn main() {
         }
         return;
     }
+    let t = Tables::load(
+        std::path::Path::new("local-tables"),
+        ix,
+        MoveSet::FACE,
+        false,
+    )
+    .unwrap();
+    let limits = Limits {
+        max_length: Some(30),
+        ..Limits::default()
+    };
     let count = AtomicUsize::new(0);
     std::fs::create_dir_all("exception-cache").unwrap();
     let results = std::thread::scope(|scope| {

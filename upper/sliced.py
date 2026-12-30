@@ -82,7 +82,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('source', type=Path)
     p.add_argument('--cache', type=Path)
-    p.add_argument('--namespace', choices=['Extended','Remaining'],default='')
+    p.add_argument('--namespace', choices=['Extended','Remaining','Survivors','NewTwenty'],default='')
     p.add_argument('--split', type=Path, help='Lean subdirectory under Fto for generated modules')
     p.add_argument('--width', type=int, default=4096)
     p.add_argument('--limit', type=int)

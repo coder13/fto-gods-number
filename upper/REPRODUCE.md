@@ -344,3 +344,33 @@ python3 upper/ring_targets.py --lean | diff - upper/results/ring_targets.log
 git diff --exit-code -- lean/Fto/Stabilizers.lean lean/Fto/RingTargets.lean
 (cd lean && LEAN_NUM_THREADS=1 lake build)
 ```
+
+## Longer excursion run and the 33-signature cutoff
+
+Run in the data directory. Use jump2 and the 96-slot counts16 file from
+the earlier steps. Run check_census.py in a directory containing the
+earlier logs as well.
+
+```sh
+./jump2 16 >ret-2-16.log
+"$bin/fibres" away-counts16-96.bin >away-fibres16.log
+"$bin/anchors" --transfer --left away-left16.txt thin-bases.txt counts16-96.bin away-counts16-96.bin >away-transfer16.log
+RAYON_NUM_THREADS=4 "$bin/routes" --deep >routes32.log
+for n in 12 27 32; do
+    "$bin/exceptions" . --through "$n" --bases >"deep$n-bases.txt"
+done
+cmp deep12-bases.txt thin-bases.txt
+for n in 27 32; do
+    "$bin/anchors" --transfer --left "deep$n-left.txt" "deep$n-bases.txt" counts16-96.bin away-counts16-96.bin >"deep$n-transfer.log"
+done
+python3 "$u/rescue.py" deep32-left.txt >deep32-reps.txt
+"$bin/solve-list" deep32-reps.txt "$CUTOFF_UNIX" 0 353 --rescue 353 13410
+python3 "$u/sliced.py" deep32-reps.txt --namespace Survivors --split "$root/lean/Fto/Words" >"$root/lean/Fto/Survivors.lean"
+python3 "$u/check_deep.py" .
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build)
+```
+
+For a standalone audit run `python3 upper/check_deep.py` from the repository
+root. No local solver cache is needed. To recreate certificates with a
+different cache the words may vary. The physical input positions and the
+orbit sizes should agree.

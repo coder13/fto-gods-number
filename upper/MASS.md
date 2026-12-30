@@ -76,3 +76,24 @@ shortcut requires verification of that bijection for the frame convention.
 The incoming census is outstanding. For scale, C = 100,000 and B = 0
 would imply U ≤ 4,729,578,941,339,052. This is an illustration only.
 The row histogram alone gives no such cap.
+
+## Extending the count to 33
+
+The [deeper census](results/routes32.log) stops at 33 distinct side-tagged
+signatures per projection. Exclude the two previously certified direct
+sets. In the last column of the histogram, all rows through length 12
+are removed, and 156,556,800 rows remain below 33. Their total deficit
+from 33 is 485,015,040.
+
+Mass.shortageBound proves the deficit calculation by summing prefix counts.
+Mass.deepIncidence gives the following inequality for a list of U unresolved
+starts with incoming excess at most B over cap C.
+
+    33 U ≤ 614,845,262,278 C + B + 485,015,040.
+
+If every short row is accounted for, ManyRoutes.incidence removes the
+last term. Its premise allows a direct solution or a ten-turn word with
+a 22-turn finish. The [transfer](results/deep32-transfer.log) and
+[direct checks](results/deep-check.log) provide evidence for this premise.
+A new congestion estimate is necessary for these inequalities to give a
+numerical improvement. The hard-terminal count and the census are external.

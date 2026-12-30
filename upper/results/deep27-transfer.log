@@ -1,0 +1,7 @@
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+counts16-96.bin T residual 20318930574312
+away-counts16-96.bin T residual 9301851756723
+bases 20376 prior 138240 eligible 19422720 distinct_side_endpoints 437184
+counts16-96.bin covered 19382814 whole_bases 18546 left 39906
+away-counts16-96.bin covered 19409322 whole_bases 19044 left 13398
+union left 13398

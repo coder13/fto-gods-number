@@ -14,6 +14,7 @@ use omelettehedron::{
     sym::{edge_syms, syms},
     tables::{AeIndex, AeSym},
 };
+use rayon::prelude::*;
 use std::{
     collections::HashSet,
     fs,
@@ -21,7 +22,8 @@ use std::{
     path::Path,
 };
 const LIMIT: usize = 12;
-const DIM: usize = LIMIT + 1;
+const DEEP: usize = 32;
+const DIM: usize = DEEP + 1;
 const TEN: u32 = 76929280;
 type Pair = (u16, u32, [u8; 12]);
 struct Reach {
@@ -33,6 +35,7 @@ struct Search<'a> {
     ix: &'a AeSym,
     t: &'a Table2,
     goals: &'a [usize],
+    limit: usize,
 }
 impl Search<'_> {
     fn visit(&self, x: Coords, p: Cube, d: u8, r: &mut Reach) {
@@ -48,6 +51,9 @@ impl Search<'_> {
             let y = move_tables().apply(&x, m);
             if self.t.get(self.ix.index(&y)) == (d - 1) % 3 {
                 self.visit(y, p.apply(m), d - 1, r);
+                if self.limit == DEEP && r.endpoints.len() > DEEP {
+                    return;
+                }
             }
         }
     }
@@ -70,7 +76,10 @@ impl Search<'_> {
             b: 0,
         };
         self.visit(x, p, 10, &mut r);
-        assert_eq!(r.bits, mask);
+        assert_eq!(r.bits & !mask, 0);
+        if self.limit == LIMIT || r.endpoints.len() <= DEEP {
+            assert_eq!(r.bits, mask);
+        }
         assert!(r.endpoints.len() >= mask.count_ones() as usize);
         (r.endpoints.len(), r.words)
     }
@@ -82,6 +91,10 @@ struct Orbit {
     count: Counts,
 }
 fn main() {
+    // For --deep retain all short rows exactly. A longer row needs only
+    // 33 distinct witnesses, so the remaining branches can be skipped.
+    let deep = std::env::args().any(|a| a == "--deep");
+    let limit = if deep { DEEP } else { LIMIT };
     let ix = AeSym::new(true);
     let goals = relaxed_targets(&ix);
     let t = Table2::load(Path::new("phase1.bin"), ix.size()).unwrap();
@@ -89,6 +102,7 @@ fn main() {
         ix: &ix,
         t: &t,
         goals: &goals,
+        limit,
     };
     let mut file = BufReader::new(fs::File::open("joint.bin").unwrap());
     let mut read = || {
@@ -147,31 +161,49 @@ fn main() {
     let mut thin = String::new();
     let mut sampled = 0;
     let mut paths = 0;
-    for (k, row) in data[0].chunks_exact(5).enumerate() {
-        let mask = u32::from_le_bytes([row[4], data[1][k], data[2][k], data[3][k]]);
-        let z = mask.count_ones() as usize;
-        assert!(z > 0);
-        if z > LIMIT {
-            continue;
+    let clocks = std::time::Instant::now();
+    let size = data[0].len() / 5;
+    for first in (0..size).step_by(262144) {
+        let stop = (first + 262144).min(size);
+        let batch: Vec<_> = (first..stop)
+            .into_par_iter()
+            .map(|k| {
+                let row = &data[0][5 * k..5 * k + 5];
+                let mask = u32::from_le_bytes([row[4], data[1][k], data[2][k], data[3][k]]);
+                let z = mask.count_ones() as usize;
+                assert!(z > 0);
+                if z > limit {
+                    return None;
+                }
+                let slot = u32::from_le_bytes(row[..4].try_into().unwrap()) as usize;
+                let (len, w) = s.count(slot, mask);
+                Some((slot, mask, z, len, w))
+            })
+            .collect();
+        for (slot, mask, z, len, w) in batch.into_iter().flatten() {
+            if z == 1 {
+                println!(
+                    "singleton {slot} label {} words {w} endpoints {len}",
+                    mask.trailing_zeros()
+                );
+            }
+            let o = &mut orbits[oid[slot % N_ECOSET]];
+            let v = weight[slot / N_ECOSET];
+            let selected = usize::from(mask & TEN != 0);
+            o.count[0][selected][z] += v;
+            if len <= limit {
+                o.count[1][selected][len] += v;
+                thin.push_str(&format!("{slot} {len}\n"));
+            }
+            sampled += 1;
+            paths += w;
         }
-        let slot = u32::from_le_bytes(row[0..4].try_into().unwrap()) as usize;
-        let (len, w) = s.count(slot, mask);
-        if z == 1 {
-            println!(
-                "singleton {slot} label {} words {w} endpoints {len}",
-                mask.trailing_zeros()
+        if deep {
+            eprintln!(
+                "{stop}/{size} slots in {:.1}s",
+                clocks.elapsed().as_secs_f64()
             );
         }
-        let o = &mut orbits[oid[slot % N_ECOSET]];
-        let v = weight[slot / N_ECOSET];
-        let selected = usize::from(mask & TEN != 0);
-        o.count[0][selected][z] += v;
-        if len <= LIMIT {
-            o.count[1][selected][len] += v;
-            thin.push_str(&format!("{slot} {len}\n"));
-        }
-        sampled += 1;
-        paths += w;
     }
     for slot in [4121835715usize, 4124943795, 4127405819] {
         let o = &mut orbits[oid[slot % N_ECOSET]];
@@ -213,16 +245,22 @@ fn main() {
     }
     let mut count = [0; 2];
     println!("pairs by_labels by_endpoints endpoints_after_direct_filter");
-    for i in 0..DIM {
+    for i in 0..=limit {
         let a = total[0][0][i] + total[0][1][i];
         let b = total[1][0][i] + total[1][1][i];
         println!("{i} {a} {b} {}", total[1][1][i]);
         count[0] += a;
         count[1] += b;
         assert!(count[0] >= count[1]);
+        if i == LIMIT {
+            assert_eq!(count, [6524248320, 2833920]);
+        }
     }
     assert_eq!(total[1][0][0], 138240);
-    assert_eq!(count[0], 6524248320);
-    assert_eq!(count[1], 2_833_920);
-    fs::write("thin.txt", thin).unwrap();
+    if deep {
+        assert_eq!(sampled, 25085166);
+        assert_eq!(count[0], 24_218_827_997_126_400);
+        println!("through {limit} by_endpoints {}", count[1]);
+    }
+    fs::write(if deep { "thin32.txt" } else { "thin.txt" }, thin).unwrap();
 }

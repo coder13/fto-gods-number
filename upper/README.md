@@ -368,6 +368,13 @@ be added.
 | 13 | [28,005,351,044,853](results/ret-1-13.log) | [26,296,355,382,197](results/ret-2-13.log) |
 | 14 | [15,741,121,441,126](results/ret-1-14.log) | [14,115,958,479,416](results/ret-2-14.log) |
 | 15 | [8,701,985,136,387](results/ret-1-15.log) | [7,326,542,374,031](results/ret-2-15.log) |
+| 16 | — | [4,006,948,627,063](results/ret-2-16.log) |
+
+At depth 16 this covers 47,380,343,020,937 of the 51,387,291,648,000
+positions on the ten labels. Across all targets 116,445,707 right orbits
+are full, 52,368,398 partial and 1,201,895 have no anchor in this search.
+[Grouping by B colour classes](results/away-fibres16.log) still gives no
+entirely covered class for a fixed ring type.
 
 ## Testing published hard examples
 
@@ -433,3 +440,42 @@ some redundant 23-turn demands at unused offsets. This is a sufficient
 test. An uncovered key or a failure of the test alone cannot disprove 32.
 These rings use native coordinates. The GPU traversal uses its own
 representatives and still needs a verified link or native certificates.
+
+## Extending the shortest-route check to 32 options
+
+The [extended census](results/routes32.log) covers all 25,085,166 slots at
+depth ten. It visited 1,306,339,487 shortest words, stopping each traversal
+as soon as it found 33 distinct signatures. A signature ignores the other
+centre set. Each side has its own tag. Equal physical endpoints reached
+from opposite sides can therefore count twice. Small counts describe the
+chosen signatures and may underestimate the available routes.
+
+The first thirteen rows match the original exhaustive short-mask scan.
+After removing both previously proved sets, 156,556,800 starts have at
+most 32 signatures, the smallest count being 16. For the transfer test
+we retained all starts including earlier direct proofs. The independent
+join uses the cheaper side for the 81 exact edge lifts, since one side must
+cost at most half the threshold. At 27 it gave the same 20,376 sorted base
+rows as the full join.
+
+| Maximum combined signatures | Fixed-corner starts | Left by the original depth 16 | Left with one excursion |
+| ---: | ---: | ---: | ---: |
+| [12](results/away-transfer16.log) | 2,833,920 | 38,634 | 12,996 |
+| [27](results/deep27-transfer.log) | 19,560,960 | 39,906 | 13,398 |
+| [32](results/deep32-transfer.log) | 159,805,440 | 39,972 | 13,410 |
+
+All three rows include 138,240 starts at (11,11) handled by the prior
+26-turn proof. The depth-16 one-excursion test otherwise uses only wholly
+covered A orbits. At the largest threshold it covers 159,653,790 positions
+by actual ten-move entrances into those orbits. [The 353 representatives](results/deep32-reps.txt)
+of the remaining 13,410 positions have [Lean certificates](../lean/Fto/Survivors.lean).
+The [audit](check_deep.py) replays the certificates and expands their
+orbits independently. This includes positions already proved directly.
+Counts from overlapping tests must not be added.
+
+The combined calculation gives computer evidence that a position requiring
+over 32 turns would need at least 33 side-tagged signatures, subject also
+to the published 23-turn finish and depth table. The mask traversal, route
+enumeration, transfer and comparison with the certificate inputs remain
+outside Lean. [ManyRoutes](../lean/Fto/ManyRoutes.lean) separates the direct
+proofs from the conditional counting consequence.

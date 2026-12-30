@@ -55,7 +55,7 @@ private theorem upperSum (tickets cols : List β) (cap : Nat) :
   induction cols with
   | nil => simp [excess]
   | cons j cols ih =>
-    simp only [excess,List.map_cons,List.sum_cons,List.length_cons,Nat.mul_succ] at *
+    simp only [excess,List.map_cons,List.sum_cons,List.length_cons,Nat.mul_succ] at ih ⊢
     omega
 
 private theorem lowerSum (tickets cols : List β) (h : ∀ j ∈ tickets, j ∈ cols) :
@@ -116,5 +116,115 @@ theorem incidence (rows : List α) (ends : α → List β) (hard : List β)
   have hi := upperSum (rows.flatMap ends) hard cap
   have ht := Nat.mul_le_mul_left cap tail
   omega
+
+/-- Count how far short rows fall below a chosen number of witnesses.
+    Long rows need not be truncated for this inequality. -/
+def shortage (k : Nat) (rows : List α) (ends : α → List β) :=
+  (rows.map fun x => k - (ends x).length).sum
+
+theorem generalIncidence (rows : List α) (ends : α → List β) (hard : List β)
+    (k cap budget loss : Nat)
+    (targets : ∀ x ∈ rows, ∀ j ∈ ends x, j ∈ hard)
+    (deficit : shortage k rows ends ≤ loss)
+    (tail : hard.length ≤ 2 * 307422631139)
+    (bound : excess (rows.flatMap ends) hard cap ≤ budget) :
+    k * rows.length ≤ cap * (2 * 307422631139) + budget + loss := by
+  have short (rs : List α) : k * rs.length ≤ (rs.flatMap ends).length + shortage k rs ends := by
+    induction rs with
+    | nil => simp [shortage]
+    | cons x rs ih =>
+      simp only [shortage,List.map_cons,List.sum_cons,List.flatMap_cons,
+        List.length_append,List.length_cons,Nat.mul_succ] at ih ⊢
+      omega
+  have lo := lowerSum (rows.flatMap ends) hard (by
+    intro j hj
+    obtain ⟨x,hx,hj⟩ := List.mem_flatMap.mp hj
+    exact targets x hx j hj)
+  have hi := upperSum (rows.flatMap ends) hard cap
+  have ht := Nat.mul_le_mul_left cap tail
+  have hr := short rows
+  omega
+
+omit [DecidableEq β] in
+/-- A certified direct table can only decrease the shortage when rows
+    are removed. There is no hypothesis about statistical independence. -/
+theorem restrictShortage (k : Nat) (ends : α → List β) {xs ys : List α}
+    (sub : xs.Sublist ys) : shortage k xs ends ≤ shortage k ys ends := by
+  induction sub with
+  | slnil => exact Nat.le_refl _
+  | cons a _ ih => simp only [shortage,List.map_cons,List.sum_cons] at *; omega
+  | cons_cons a _ ih => simp only [shortage,List.map_cons,List.sum_cons] at *; omega
+
+
+/-- Short rows of the external census after removing the direct cases.
+    The list stores a count at each length from 0 through 32. -/
+def histogram : List Nat := [
+  0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0, 0, 0, 0, 0, 0,
+  1105920, 0, 552960, 0, 691200, 0, 2211840, 2764800,
+  2488320, 1105920, 3594240, 2211840, 24744960, 12718080, 12165120, 25989120,
+  64212480]
+
+
+def prefixCount (hist : List Nat) : Nat → Nat
+  | 0 => 0
+  | k+1 => prefixCount hist k + hist[k]?.getD 0
+
+def weightedLoss (hist : List Nat) : Nat → Nat
+  | 0 => 0
+  | k+1 => weightedLoss hist k + prefixCount hist (k+1)
+
+theorem totals : histogram.length = 33 ∧ histogram.sum = 156556800 ∧
+    weightedLoss histogram 33 = 485015040 := by decide +kernel
+
+omit [DecidableEq β] in
+theorem shortageBound (rows : List α) (ends : α → List β) (hist : List Nat) (k : Nat)
+    (census : ∀ i < k, rows.countP (fun x => (ends x).length == i) ≤ hist[i]?.getD 0) :
+    shortage k rows ends ≤ weightedLoss hist k := by
+  let before (n : Nat) (rs : List α) := rs.countP (fun x => decide ((ends x).length < n))
+  have inc (n : Nat) (rs : List α) :
+      before (n+1) rs = before n rs + rs.countP (fun x => (ends x).length == n) := by
+    induction rs with
+    | nil => rfl
+    | cons x rs ih =>
+      simp only [before,List.countP_cons,decide_eq_true_eq,beq_iff_eq] at ih ⊢
+      split <;> split <;> split <;> omega
+  have advance (n : Nat) (rs : List α) :
+      shortage (n+1) rs ends = shortage n rs ends + before (n+1) rs := by
+    induction rs with
+    | nil => rfl
+    | cons x rs ih =>
+      simp only [shortage,before,List.map_cons,List.sum_cons,List.countP_cons,decide_eq_true_eq]
+        at ih ⊢
+      split <;> omega
+  have pre (i : Nat) (hi : i ≤ k) : before i rows ≤ prefixCount hist i := by
+    induction i with
+    | zero => simp [prefixCount,before]
+    | succ i ih =>
+      rw [inc,prefixCount]
+      exact Nat.add_le_add (ih (by omega)) (census i hi)
+  suffices ∀ i, i ≤ k → shortage i rows ends ≤ weightedLoss hist i from this k (Nat.le_refl _)
+  intro i hi
+  induction i with
+  | zero =>
+    rw [weightedLoss]
+    clear pre census hi
+    induction rows with
+    | nil => exact Nat.le_refl _
+    | cons x xs ih => simpa [shortage] using ih
+  | succ i ih =>
+    rw [advance,weightedLoss]
+    exact Nat.add_le_add (ih (by omega)) (pre _ hi)
+
+theorem deepIncidence (rows : List α) (ends : α → List β) (hard : List β)
+    (cap budget : Nat)
+    (targets : ∀ x ∈ rows, ∀ j ∈ ends x, j ∈ hard)
+    (census : ∀ i < 33, rows.countP (fun x => (ends x).length == i) ≤ histogram[i]?.getD 0)
+    (tail : hard.length ≤ 2 * 307422631139)
+    (bound : excess (rows.flatMap ends) hard cap ≤ budget) :
+    33 * rows.length ≤ cap * (2 * 307422631139) + budget + 485015040 := by
+  have h := shortageBound rows ends histogram 33 census
+  rw [totals.2.2] at h
+  exact generalIncidence rows ends hard _ _ _ _ targets h tail bound
 
 end Fto.Mass

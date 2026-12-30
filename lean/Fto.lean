@@ -1,3 +1,4 @@
+import Fto.ManyRoutes
 import Fto.ColourKeys
 import Fto.Joined
 import Fto.Residual
@@ -107,3 +108,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.offsets
 #print axioms Fto.Physical.coverByMasks
 #print axioms Fto.Physical.key32
+
+#print axioms Fto.Mass.deepIncidence
+#print axioms Fto.ManyRoutes.direct
+#print axioms Fto.ManyRoutes.incidence
