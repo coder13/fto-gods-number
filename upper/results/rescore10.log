@@ -1,0 +1,400 @@
+input open-orbit10-repeat-away-counts16-96.bin
+ring IDs use the zero-based solver shape order in anchors.bin; Lean ring IDs use their own order
+partial_keys_checked 1489955 retained_witnesses 86208535
+solver_ring 0 weight 1 depth 0 keys 1 full22 1 full23 1 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 5 keys 72 full22 72 full23 72 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 6 keys 184 full22 184 full23 184 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 7 keys 1268 full22 1268 full23 1268 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 8 keys 6156 full22 6156 full23 6156 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 9 keys 15358 full22 15358 full23 15358 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 10 keys 54342 full22 54342 full23 54342 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 11 keys 112075 full22 112075 full23 112075 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 12 keys 114414 full22 114414 full23 114414 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 13 keys 58556 full22 58555 full23 58556 missing22 1 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 14 keys 7059 full22 6992 full23 7059 missing22 473 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 15 keys 114 full22 20 full23 114 missing22 16631 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 depth 16 keys 1 full22 0 full23 1 missing22 7364 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 0 weight 1 total keys 369600 full22 369437 full23 369600 missing22 24469 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 1 keys 1 full22 1 full23 1 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 4 keys 12 full22 12 full23 12 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 5 keys 24 full22 24 full23 24 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 6 keys 169 full22 169 full23 169 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 7 keys 666 full22 666 full23 666 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 8 keys 2859 full22 2859 full23 2859 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 9 keys 13469 full22 13469 full23 13469 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 10 keys 36102 full22 36102 full23 36102 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 11 keys 82732 full22 82732 full23 82732 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 12 keys 115754 full22 115749 full23 115754 missing22 15 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 1 weight 8 depth 13 keys 95224 full22 94510 full23 95224 missing22 9276 missing23 0 select22 2809 select23 0 extend22 745 extend23 0
+solver_ring 1 weight 8 depth 14 keys 20535 full22 16288 full23 20534 missing22 1352962 missing23 1 select22 319146 select23 1 extend22 68069 extend23 1
+solver_ring 1 weight 8 depth 15 keys 2053 full22 74 full23 2020 missing22 10877052 missing23 135 select22 2465614 select23 36 extend22 493575 extend23 3
+solver_ring 1 weight 8 total keys 369600 full22 362655 full23 369566 missing22 12239305 missing23 136 select22 2787569 select23 37 extend22 562389 extend23 4
+solver_ring 2 weight 24 depth 2 keys 1 full22 1 full23 1 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 4 keys 5 full22 5 full23 5 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 5 keys 37 full22 37 full23 37 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 6 keys 118 full22 118 full23 118 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 7 keys 387 full22 387 full23 387 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 8 keys 2059 full22 2059 full23 2059 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 9 keys 7749 full22 7749 full23 7749 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 10 keys 24838 full22 24838 full23 24838 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 11 keys 55452 full22 55452 full23 55452 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 12 keys 109572 full22 109564 full23 109572 missing22 14 missing23 0 select22 1 select23 0 extend22 0 extend23 0
+solver_ring 2 weight 24 depth 13 keys 116222 full22 115828 full23 116222 missing22 5080 missing23 0 select22 1481 select23 0 extend22 335 extend23 0
+solver_ring 2 weight 24 depth 14 keys 48975 full22 39269 full23 48958 missing22 7410200 missing23 45 select22 1733232 select23 16 extend22 346505 extend23 5
+solver_ring 2 weight 24 depth 15 keys 4148 full22 125 full23 3856 missing22 52148312 missing23 13084 select22 11735492 select23 3160 extend22 2228033 extend23 738
+solver_ring 2 weight 24 depth 16 keys 35 full22 0 full23 2 missing22 5816857 missing23 33716 select22 1290406 select23 7907 extend22 230307 extend23 1644
+solver_ring 2 weight 24 total keys 369600 full22 355434 full23 369258 missing22 65380463 missing23 46845 select22 14760612 select23 11083 extend22 2805180 extend23 2387
+solver_ring 3 weight 24 depth 2 keys 1 full22 1 full23 1 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 4 keys 6 full22 6 full23 6 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 5 keys 37 full22 37 full23 37 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 6 keys 112 full22 112 full23 112 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 7 keys 364 full22 364 full23 364 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 8 keys 2059 full22 2059 full23 2059 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 9 keys 7768 full22 7768 full23 7768 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 10 keys 24455 full22 24455 full23 24455 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 11 keys 55031 full22 55031 full23 55031 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 12 keys 108747 full22 108742 full23 108747 missing22 9 missing23 0 select22 2 select23 0 extend22 0 extend23 0
+solver_ring 3 weight 24 depth 13 keys 117242 full22 116812 full23 117242 missing22 7580 missing23 0 select22 2100 select23 0 extend22 439 extend23 0
+solver_ring 3 weight 24 depth 14 keys 49618 full22 39522 full23 49602 missing22 7657197 missing23 30 select22 1795308 select23 6 extend22 360857 extend23 2
+solver_ring 3 weight 24 depth 15 keys 4131 full22 131 full23 3783 missing22 56790224 missing23 11622 select22 12790163 select23 2950 extend22 2427493 extend23 629
+solver_ring 3 weight 24 depth 16 keys 27 full22 0 full23 2 missing22 3335152 missing23 4994 select22 741450 select23 1240 extend22 134626 extend23 281
+solver_ring 3 weight 24 total keys 369600 full22 355042 full23 369211 missing22 67790162 missing23 16646 select22 15329023 select23 4196 extend22 2923415 extend23 912
+solver_ring 4 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 4 keys 8 full22 8 full23 8 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 5 keys 28 full22 28 full23 28 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 6 keys 116 full22 116 full23 116 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 7 keys 305 full22 305 full23 305 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 8 keys 1312 full22 1312 full23 1312 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 9 keys 5755 full22 5755 full23 5755 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 10 keys 18501 full22 18501 full23 18501 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 11 keys 48699 full22 48699 full23 48699 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 12 keys 84392 full22 84391 full23 84392 missing22 1 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 4 weight 24 depth 13 keys 125962 full22 125297 full23 125962 missing22 11060 missing23 0 select22 3297 select23 0 extend22 760 extend23 0
+solver_ring 4 weight 24 depth 14 keys 71360 full22 56352 full23 71331 missing22 8595307 missing23 105 select22 2003324 select23 25 extend22 391537 extend23 3
+solver_ring 4 weight 24 depth 15 keys 12963 full22 532 full23 11593 missing22 217235565 missing23 234171 select22 48820949 select23 57217 extend22 8967147 extend23 11523
+solver_ring 4 weight 24 depth 16 keys 197 full22 0 full23 12 missing22 42126950 missing23 540950 select22 9364079 select23 124851 extend22 1627680 extend23 23857
+solver_ring 4 weight 24 total keys 369600 full22 341298 full23 368016 missing22 267968883 missing23 775226 select22 60191649 select23 182093 extend22 10987124 extend23 35383
+solver_ring 5 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 4 keys 9 full22 9 full23 9 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 5 keys 30 full22 30 full23 30 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 6 keys 104 full22 104 full23 104 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 7 keys 282 full22 282 full23 282 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 8 keys 1326 full22 1326 full23 1326 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 9 keys 5672 full22 5672 full23 5672 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 10 keys 17899 full22 17899 full23 17899 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 11 keys 48585 full22 48585 full23 48585 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 12 keys 83726 full22 83726 full23 83726 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 5 weight 24 depth 13 keys 126018 full22 125432 full23 126018 missing22 12297 missing23 0 select22 3406 select23 0 extend22 820 extend23 0
+solver_ring 5 weight 24 depth 14 keys 72631 full22 56997 full23 72600 missing22 9039366 missing23 125 select22 2108368 select23 41 extend22 415190 extend23 4
+solver_ring 5 weight 24 depth 15 keys 13074 full22 461 full23 11493 missing22 246715087 missing23 234128 select22 55442051 select23 57488 extend22 10217916 extend23 11849
+solver_ring 5 weight 24 depth 16 keys 242 full22 0 full23 14 missing22 53605270 missing23 806933 select22 11912619 select23 188771 extend22 2084302 extend23 36854
+solver_ring 5 weight 24 total keys 369600 full22 340525 full23 367760 missing22 309372020 missing23 1041186 select22 69466444 select23 246300 extend22 12718228 extend23 48707
+solver_ring 6 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 4 keys 9 full22 9 full23 9 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 5 keys 34 full22 34 full23 34 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 6 keys 109 full22 109 full23 109 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 7 keys 280 full22 280 full23 280 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 8 keys 1254 full22 1254 full23 1254 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 9 keys 5748 full22 5748 full23 5748 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 10 keys 18074 full22 18074 full23 18074 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 11 keys 48962 full22 48962 full23 48962 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 12 keys 85102 full22 85098 full23 85102 missing22 5 missing23 0 select22 1 select23 0 extend22 0 extend23 0
+solver_ring 6 weight 24 depth 13 keys 123408 full22 122898 full23 123408 missing22 11273 missing23 0 select22 3237 select23 0 extend22 781 extend23 0
+solver_ring 6 weight 24 depth 14 keys 73256 full22 57843 full23 73235 missing22 8107290 missing23 103 select22 1887127 select23 26 extend22 372611 extend23 4
+solver_ring 6 weight 24 depth 15 keys 13174 full22 448 full23 11700 missing22 230353107 missing23 199172 select22 51744702 select23 49000 extend22 9531217 extend23 10059
+solver_ring 6 weight 24 depth 16 keys 188 full22 0 full23 4 missing22 39845856 missing23 585595 select22 8849445 select23 135320 extend22 1545924 extend23 26386
+solver_ring 6 weight 24 total keys 369600 full22 340759 full23 367921 missing22 278317531 missing23 784870 select22 62484512 select23 184346 extend22 11450533 extend23 36449
+solver_ring 7 weight 24 depth 3 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 4 keys 10 full22 10 full23 10 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 5 keys 35 full22 35 full23 35 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 6 keys 143 full22 143 full23 143 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 7 keys 383 full22 383 full23 383 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 8 keys 1325 full22 1325 full23 1325 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 9 keys 6266 full22 6266 full23 6266 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 10 keys 20549 full22 20549 full23 20549 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 11 keys 52200 full22 52200 full23 52200 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 12 keys 91446 full22 91445 full23 91446 missing22 1 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 7 weight 24 depth 13 keys 121810 full22 121380 full23 121810 missing22 5817 missing23 0 select22 1688 select23 0 extend22 359 extend23 0
+solver_ring 7 weight 24 depth 14 keys 64634 full22 52389 full23 64620 missing22 6390143 missing23 68 select22 1485320 select23 18 extend22 285675 extend23 5
+solver_ring 7 weight 24 depth 15 keys 10674 full22 499 full23 9826 missing22 142833945 missing23 96794 select22 32102556 select23 23509 extend22 5837035 extend23 4850
+solver_ring 7 weight 24 depth 16 keys 123 full22 0 full23 3 missing22 22432547 missing23 168834 select22 4988169 select23 39532 extend22 867165 extend23 7543
+solver_ring 7 weight 24 total keys 369600 full22 346626 full23 368618 missing22 171662453 missing23 265696 select22 38577733 select23 63059 extend22 6990234 extend23 12398
+solver_ring 8 weight 24 depth 4 keys 8 full22 8 full23 8 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 5 keys 56 full22 56 full23 56 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 6 keys 128 full22 128 full23 128 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 7 keys 311 full22 311 full23 311 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 8 keys 1333 full22 1333 full23 1333 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 9 keys 5098 full22 5098 full23 5098 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 10 keys 17975 full22 17975 full23 17975 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 11 keys 52034 full22 52034 full23 52034 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 8 weight 24 depth 12 keys 92641 full22 92638 full23 92641 missing22 10 missing23 0 select22 2 select23 0 extend22 1 extend23 0
+solver_ring 8 weight 24 depth 13 keys 108495 full22 108248 full23 108495 missing22 4405 missing23 0 select22 1022 select23 0 extend22 194 extend23 0
+solver_ring 8 weight 24 depth 14 keys 75346 full22 59721 full23 75309 missing22 9944544 missing23 415 select22 2268182 select23 122 extend22 408493 extend23 34
+solver_ring 8 weight 24 depth 15 keys 15785 full22 771 full23 14333 missing22 241476608 missing23 260436 select22 54067714 select23 60547 extend22 9318064 extend23 11224
+solver_ring 8 weight 24 depth 16 keys 390 full22 0 full23 20 missing22 82320622 missing23 1313881 select22 18314829 select23 300831 extend22 3095435 extend23 53045
+solver_ring 8 weight 24 total keys 369600 full22 338321 full23 367741 missing22 333746189 missing23 1574732 select22 74651749 select23 361500 extend22 12822187 extend23 64303
+solver_ring 9 weight 24 depth 4 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 5 keys 16 full22 16 full23 16 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 6 keys 72 full22 72 full23 72 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 7 keys 254 full22 254 full23 254 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 8 keys 944 full22 944 full23 944 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 9 keys 3966 full22 3966 full23 3966 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 10 keys 13348 full22 13348 full23 13348 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 11 keys 38659 full22 38659 full23 38659 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 9 weight 24 depth 12 keys 83696 full22 83688 full23 83696 missing22 19 missing23 0 select22 16 select23 0 extend22 10 extend23 0
+solver_ring 9 weight 24 depth 13 keys 106313 full22 105478 full23 106311 missing22 24929 missing23 8 select22 16982 select23 6 extend22 14552 extend23 5
+solver_ring 9 weight 24 depth 14 keys 90668 full22 63550 full23 90466 missing22 34022447 missing23 4058 select22 22161109 select23 2773 extend22 19866909 extend23 2330
+solver_ring 9 weight 24 depth 15 keys 30328 full22 826 full23 25344 missing22 863987413 missing23 4208415 select22 557695051 select23 2741790 extend22 503959544 extend23 2446718
+solver_ring 9 weight 24 depth 16 keys 1334 full22 0 full23 41 missing22 404747973 missing23 25884952 select22 260389489 select23 16716493 extend22 235501256 extend23 15062005
+solver_ring 9 weight 24 total keys 369600 full22 310803 full23 363119 missing22 1302782781 missing23 30097433 select22 840262647 select23 19461062 extend22 759342271 extend23 17511058
+solver_ring 10 weight 8 depth 4 keys 6 full22 6 full23 6 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 5 keys 39 full22 39 full23 39 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 6 keys 97 full22 97 full23 97 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 7 keys 250 full22 250 full23 250 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 8 keys 1192 full22 1192 full23 1192 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 9 keys 4466 full22 4466 full23 4466 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 10 keys 15431 full22 15431 full23 15431 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 11 keys 45628 full22 45628 full23 45628 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 12 keys 85535 full22 85532 full23 85535 missing22 4 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 10 weight 8 depth 13 keys 109299 full22 108990 full23 109299 missing22 3900 missing23 0 select22 946 select23 0 extend22 177 extend23 0
+solver_ring 10 weight 8 depth 14 keys 84816 full22 65708 full23 84751 missing22 14141596 missing23 651 select22 3261624 select23 194 extend22 613796 extend23 40
+solver_ring 10 weight 8 depth 15 keys 21626 full22 879 full23 18976 missing22 437600186 missing23 1146208 select22 98007423 select23 271287 extend22 17483502 extend23 52590
+solver_ring 10 weight 8 depth 16 keys 1215 full22 0 full23 37 missing22 321562052 missing23 10769101 select22 71486585 select23 2467858 extend22 12257259 extend23 446308
+solver_ring 10 weight 8 total keys 369600 full22 328218 full23 365707 missing22 773307738 missing23 11915960 select22 172756578 select23 2739339 extend22 30354734 extend23 498938
+solver_ring 11 weight 24 depth 4 keys 6 full22 6 full23 6 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 5 keys 45 full22 45 full23 45 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 6 keys 147 full22 147 full23 147 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 7 keys 314 full22 314 full23 314 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 8 keys 1214 full22 1214 full23 1214 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 9 keys 5185 full22 5185 full23 5185 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 10 keys 16739 full22 16739 full23 16739 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 11 keys 49179 full22 49179 full23 49179 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 12 keys 91801 full22 91798 full23 91801 missing22 3 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 11 weight 24 depth 13 keys 109419 full22 109134 full23 109419 missing22 7596 missing23 0 select22 1778 select23 0 extend22 416 extend23 0
+solver_ring 11 weight 24 depth 14 keys 76520 full22 60906 full23 76476 missing22 8881020 missing23 211 select22 2038620 select23 64 extend22 374727 extend23 10
+solver_ring 11 weight 24 depth 15 keys 18412 full22 904 full23 16703 missing22 284335285 missing23 372676 select22 63653267 select23 87795 extend22 11172599 extend23 16860
+solver_ring 11 weight 24 depth 16 keys 619 full22 0 full23 29 missing22 134547233 missing23 2279949 select22 29920518 select23 523501 extend22 5097145 extend23 95272
+solver_ring 11 weight 24 total keys 369600 full22 335571 full23 367257 missing22 427771137 missing23 2652836 select22 95614183 select23 611360 extend22 16644887 extend23 112142
+solver_ring 12 weight 24 depth 5 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 6 keys 20 full22 20 full23 20 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 7 keys 178 full22 178 full23 178 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 8 keys 865 full22 865 full23 865 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 9 keys 2907 full22 2907 full23 2907 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 10 keys 9328 full22 9328 full23 9328 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 11 keys 28732 full22 28732 full23 28732 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 12 weight 24 depth 12 keys 67127 full22 67111 full23 67127 missing22 71 missing23 0 select22 44 select23 0 extend22 30 extend23 0
+solver_ring 12 weight 24 depth 13 keys 108362 full22 107085 full23 108353 missing22 73668 missing23 33 select22 48904 select23 22 extend22 43226 extend23 18
+solver_ring 12 weight 24 depth 14 keys 100586 full22 67947 full23 100060 missing22 66555606 missing23 31847 select22 43189010 select23 21258 extend22 38818521 extend23 18471
+solver_ring 12 weight 24 depth 15 keys 46245 full22 807 full23 34856 missing22 2301618365 missing23 32606892 select22 1484616959 select23 21166658 extend22 1341182353 extend23 18952985
+solver_ring 12 weight 24 depth 16 keys 5240 full22 0 full23 90 missing22 2177033770 missing23 307135415 select22 1399841986 select23 198033846 extend22 1265499456 extend23 178590816
+solver_ring 12 weight 24 depth 17 keys 8 full22 0 full23 0 missing22 7464960 missing23 7464960 select22 4792320 select23 4792320 extend22 4331520 extend23 4331520
+solver_ring 12 weight 24 total keys 369600 full22 284982 full23 352518 missing22 4552746440 missing23 347239147 select22 2932489223 select23 224014104 extend22 2649875106 extend23 201893810
+solver_ring 13 weight 24 depth 5 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 6 keys 26 full22 26 full23 26 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 7 keys 189 full22 189 full23 189 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 8 keys 962 full22 962 full23 962 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 9 keys 3471 full22 3471 full23 3471 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 10 keys 10958 full22 10958 full23 10958 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 11 keys 31483 full22 31483 full23 31483 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 13 weight 24 depth 12 keys 70310 full22 70296 full23 70310 missing22 36 missing23 0 select22 20 select23 0 extend22 19 extend23 0
+solver_ring 13 weight 24 depth 13 keys 108369 full22 107019 full23 108360 missing22 74195 missing23 23 select22 49600 select23 13 extend22 43330 extend23 12
+solver_ring 13 weight 24 depth 14 keys 97952 full22 66572 full23 97499 missing22 57090635 missing23 17178 select22 37069099 select23 11426 extend22 33295033 extend23 10029
+solver_ring 13 weight 24 depth 15 keys 41615 full22 824 full23 32332 missing22 1812023554 missing23 21150954 select22 1168906367 select23 13720831 extend22 1056020802 extend23 12288840
+solver_ring 13 weight 24 depth 16 keys 4259 full22 0 full23 54 missing22 1668921583 missing23 193448584 select22 1073301953 select23 124794207 extend22 970356199 extend23 112499728
+solver_ring 13 weight 24 depth 17 keys 4 full22 0 full23 0 missing22 3732480 missing23 3732480 select22 2396160 select23 2396160 extend22 2165760 extend23 2165760
+solver_ring 13 weight 24 total keys 369600 full22 291802 full23 355646 missing22 3541842483 missing23 218349219 select22 2281723199 select23 140922637 extend22 2061881143 extend23 126964369
+solver_ring 14 weight 12 depth 5 keys 4 full22 4 full23 4 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 6 keys 34 full22 34 full23 34 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 7 keys 240 full22 240 full23 240 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 8 keys 1101 full22 1101 full23 1101 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 9 keys 4031 full22 4031 full23 4031 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 10 keys 13118 full22 13118 full23 13118 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 11 keys 35748 full22 35748 full23 35748 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 14 weight 12 depth 12 keys 77953 full22 77930 full23 77953 missing22 50 missing23 0 select22 34 select23 0 extend22 24 extend23 0
+solver_ring 14 weight 12 depth 13 keys 109057 full22 107920 full23 109054 missing22 40429 missing23 7 select22 27184 select23 4 extend22 23567 extend23 7
+solver_ring 14 weight 12 depth 14 keys 91525 full22 63633 full23 91231 missing22 40493441 missing23 7548 select22 26268448 select23 5090 extend22 23607337 extend23 4401
+solver_ring 14 weight 12 depth 15 keys 34485 full22 827 full23 27735 missing22 1241163261 missing23 9195274 select22 800853004 select23 5979213 extend22 723475401 extend23 5346805
+solver_ring 14 weight 12 depth 16 keys 2300 full22 0 full23 60 missing22 770996993 missing23 61340311 select22 495968402 select23 39587811 extend22 448471337 extend23 35684694
+solver_ring 14 weight 12 depth 17 keys 4 full22 0 full23 0 missing22 3732480 missing23 3732480 select22 2396160 select23 2396160 extend22 2165760 extend23 2165760
+solver_ring 14 weight 12 total keys 369600 full22 304586 full23 360309 missing22 2056426654 missing23 74275620 select22 1325513232 select23 47968278 extend22 1197743426 extend23 43201667
+solver_ring 15 weight 12 depth 5 keys 3 full22 3 full23 3 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 6 keys 35 full22 35 full23 35 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 7 keys 216 full22 216 full23 216 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 8 keys 945 full22 945 full23 945 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 9 keys 3166 full22 3166 full23 3166 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 10 keys 10558 full22 10558 full23 10558 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 11 keys 30934 full22 30934 full23 30934 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 15 weight 12 depth 12 keys 72215 full22 72206 full23 72215 missing22 34 missing23 0 select22 20 select23 0 extend22 15 extend23 0
+solver_ring 15 weight 12 depth 13 keys 113743 full22 112477 full23 113735 missing22 52741 missing23 10 select22 35594 select23 9 extend22 30801 extend23 8
+solver_ring 15 weight 12 depth 14 keys 95043 full22 65250 full23 94635 missing22 52000869 missing23 17209 select22 33779747 select23 11734 extend22 30339541 extend23 10038
+solver_ring 15 weight 12 depth 15 keys 39295 full22 810 full23 30853 missing22 1578954883 missing23 12977925 select22 1018848496 select23 8446013 extend22 920462507 extend23 7550957
+solver_ring 15 weight 12 depth 16 keys 3440 full22 0 full23 58 missing22 1289476810 missing23 139604097 select22 829331885 select23 90090613 extend22 749845805 extend23 81198257
+solver_ring 15 weight 12 depth 17 keys 7 full22 0 full23 0 missing22 6531840 missing23 6531840 select22 4193280 select23 4193280 extend22 3790080 extend23 3790080
+solver_ring 15 weight 12 total keys 369600 full22 296600 full23 357353 missing22 2927017177 missing23 159131081 select22 1886189022 select23 102741649 extend22 1704468749 extend23 92549340
+solver_ring 16 weight 12 depth 5 keys 11 full22 11 full23 11 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 6 keys 78 full22 78 full23 78 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 7 keys 261 full22 261 full23 261 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 8 keys 935 full22 935 full23 935 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 9 keys 3494 full22 3494 full23 3494 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 10 keys 12437 full22 12437 full23 12437 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 11 keys 36199 full22 36199 full23 36199 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 16 weight 12 depth 12 keys 79701 full22 79684 full23 79701 missing22 70 missing23 0 select22 45 select23 0 extend22 39 extend23 0
+solver_ring 16 weight 12 depth 13 keys 109227 full22 108309 full23 109226 missing22 26173 missing23 1 select22 17349 select23 1 extend22 15297 extend23 1
+solver_ring 16 weight 12 depth 14 keys 89166 full22 64141 full23 88990 missing22 26312517 missing23 4279 select22 17091759 select23 2755 extend22 15360695 extend23 2460
+solver_ring 16 weight 12 depth 15 keys 36062 full22 1030 full23 30121 missing22 1050044732 missing23 5867138 select22 677785425 select23 3817639 extend22 612412996 extend23 3413023
+solver_ring 16 weight 12 depth 16 keys 2029 full22 0 full23 82 missing22 630797788 missing23 47989072 select22 405750271 select23 30952082 extend22 366977836 extend23 27910861
+solver_ring 16 weight 12 total keys 369600 full22 306579 full23 361535 missing22 1707181280 missing23 53860490 select22 1100644849 select23 34772477 extend22 994766863 extend23 31326345
+solver_ring 17 weight 24 depth 5 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 6 keys 19 full22 19 full23 19 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 7 keys 168 full22 168 full23 168 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 8 keys 861 full22 861 full23 861 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 9 keys 2985 full22 2985 full23 2985 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 10 keys 9354 full22 9354 full23 9354 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 11 keys 28358 full22 28358 full23 28358 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 17 weight 24 depth 12 keys 67162 full22 67150 full23 67162 missing22 44 missing23 0 select22 28 select23 0 extend22 25 extend23 0
+solver_ring 17 weight 24 depth 13 keys 111003 full22 109628 full23 110988 missing22 70112 missing23 26 select22 46797 select23 15 extend22 41148 extend23 15
+solver_ring 17 weight 24 depth 14 keys 100684 full22 68710 full23 100126 missing22 68378516 missing23 26126 select22 44381917 select23 17484 extend22 39889925 extend23 15335
+solver_ring 17 weight 24 depth 15 keys 44084 full22 854 full23 33486 missing22 2123891248 missing23 27235357 select22 1369992951 select23 17674214 extend22 1237583739 extend23 15832273
+solver_ring 17 weight 24 depth 16 keys 4917 full22 0 full23 82 missing22 2016886372 missing23 270745686 select22 1296904787 select23 174537070 extend22 1172438967 extend23 157419677
+solver_ring 17 weight 24 depth 17 keys 3 full22 0 full23 0 missing22 2799360 missing23 2799360 select22 1797120 select23 1797120 extend22 1624320 extend23 1624320
+solver_ring 17 weight 24 total keys 369600 full22 288089 full23 353591 missing22 4212025652 missing23 300806555 select22 2713123600 select23 194025903 extend22 2451578124 extend23 174891620
+solver_ring 18 weight 24 depth 5 keys 2 full22 2 full23 2 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 6 keys 22 full22 22 full23 22 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 7 keys 165 full22 165 full23 165 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 8 keys 884 full22 884 full23 884 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 9 keys 3001 full22 3001 full23 3001 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 10 keys 9454 full22 9454 full23 9454 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 11 keys 28636 full22 28636 full23 28636 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 18 weight 24 depth 12 keys 66318 full22 66304 full23 66318 missing22 50 missing23 0 select22 33 select23 0 extend22 28 extend23 0
+solver_ring 18 weight 24 depth 13 keys 108983 full22 107736 full23 108971 missing22 68898 missing23 30 select22 45421 select23 24 extend22 40310 extend23 24
+solver_ring 18 weight 24 depth 14 keys 101137 full22 69163 full23 100571 missing22 69741950 missing23 31243 select22 45257795 select23 20836 extend22 40671360 extend23 18382
+solver_ring 18 weight 24 depth 15 keys 45705 full22 903 full23 34662 missing22 2230167787 missing23 29210918 select22 1438531713 select23 18961071 extend22 1299554093 extend23 16985381
+solver_ring 18 weight 24 depth 16 keys 5285 full22 0 full23 93 missing22 2163415275 missing23 295091247 select22 1391164083 select23 190301529 extend22 1257648274 extend23 171600969
+solver_ring 18 weight 24 depth 17 keys 8 full22 0 full23 0 missing22 7464960 missing23 7464960 select22 4792320 select23 4792320 extend22 4331520 extend23 4331520
+solver_ring 18 weight 24 total keys 369600 full22 286270 full23 352779 missing22 4470858920 missing23 331798398 select22 2879791365 select23 214075780 extend22 2602245585 extend23 192936276
+solver_ring 19 weight 8 depth 4 keys 6 full22 6 full23 6 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 5 keys 39 full22 39 full23 39 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 6 keys 127 full22 127 full23 127 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 7 keys 232 full22 232 full23 232 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 8 keys 1124 full22 1124 full23 1124 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 9 keys 4739 full22 4739 full23 4739 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 10 keys 16235 full22 16235 full23 16235 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 11 keys 46655 full22 46655 full23 46655 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 12 keys 88005 full22 88005 full23 88005 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 19 weight 8 depth 13 keys 110078 full22 109748 full23 110078 missing22 3317 missing23 0 select22 819 select23 0 extend22 170 extend23 0
+solver_ring 19 weight 8 depth 14 keys 80706 full22 62565 full23 80653 missing22 13791288 missing23 490 select22 3176729 select23 136 extend22 591367 extend23 30
+solver_ring 19 weight 8 depth 15 keys 20789 full22 849 full23 18573 missing22 369390865 missing23 733332 select22 82628602 select23 169966 extend22 14549355 extend23 32408
+solver_ring 19 weight 8 depth 16 keys 865 full22 0 full23 36 missing22 198595432 missing23 4110064 select22 44166258 select23 940510 extend22 7522366 extend23 171241
+solver_ring 19 weight 8 total keys 369600 full22 330324 full23 366502 missing22 581780902 missing23 4843886 select22 129972408 select23 1110612 extend22 22663258 extend23 203679
+solver_ring 20 weight 24 depth 6 keys 20 full22 20 full23 20 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 7 keys 174 full22 174 full23 174 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 8 keys 849 full22 849 full23 849 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 9 keys 2969 full22 2969 full23 2969 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 10 keys 9012 full22 9012 full23 9012 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 11 keys 28008 full22 28008 full23 28008 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 20 weight 24 depth 12 keys 66995 full22 66980 full23 66995 missing22 25 missing23 0 select22 19 select23 0 extend22 12 extend23 0
+solver_ring 20 weight 24 depth 13 keys 110293 full22 109002 full23 110290 missing22 57728 missing23 6 select22 37894 select23 3 extend22 33651 extend23 0
+solver_ring 20 weight 24 depth 14 keys 102701 full22 69981 full23 102105 missing22 70833817 missing23 30697 select22 45891401 select23 20378 extend22 41296577 extend23 17967
+solver_ring 20 weight 24 depth 15 keys 43124 full22 740 full23 32462 missing22 2143403142 missing23 29984611 select22 1381845156 select23 19427415 extend22 1248730115 extend23 17421535
+solver_ring 20 weight 24 depth 16 keys 5449 full22 0 full23 96 missing22 2238810278 missing23 299169216 select22 1439508784 select23 192917662 extend22 1301420914 extend23 173961131
+solver_ring 20 weight 24 depth 17 keys 6 full22 0 full23 0 missing22 5598720 missing23 5598720 select22 3594240 select23 3594240 extend22 3248640 extend23 3248640
+solver_ring 20 weight 24 total keys 369600 full22 287735 full23 352980 missing22 4458703710 missing23 334783250 select22 2870877494 select23 215959698 extend22 2594729909 extend23 194649273
+solver_ring 21 weight 6 depth 6 keys 14 full22 14 full23 14 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 7 keys 141 full22 141 full23 141 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 8 keys 694 full22 694 full23 694 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 9 keys 2879 full22 2879 full23 2879 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 10 keys 8517 full22 8517 full23 8517 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 11 keys 26165 full22 26165 full23 26165 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 21 weight 6 depth 12 keys 60747 full22 60725 full23 60747 missing22 61 missing23 0 select22 36 select23 0 extend22 28 extend23 0
+solver_ring 21 weight 6 depth 13 keys 103197 full22 101981 full23 103185 missing22 82850 missing23 85 select22 55365 select23 52 extend22 48805 extend23 41
+solver_ring 21 weight 6 depth 14 keys 105538 full22 69889 full23 104836 missing22 88540035 missing23 46791 select22 57478034 select23 31064 extend22 51666340 extend23 27289
+solver_ring 21 weight 6 depth 15 keys 53569 full22 965 full23 39781 missing22 2870717885 missing23 55349669 select22 1851764235 select23 35856420 extend22 1672747253 extend23 32148824
+solver_ring 21 weight 6 depth 16 keys 8069 full22 0 full23 139 missing22 3643219751 missing23 659270669 select22 2342529604 select23 424924532 extend22 2117448345 extend23 383291240
+solver_ring 21 weight 6 depth 17 keys 70 full22 0 full23 0 missing22 65318400 missing23 65318400 select22 41932800 select23 41932800 extend22 37900800 extend23 37900800
+solver_ring 21 weight 6 total keys 369600 full22 271970 full23 347098 missing22 6667878982 missing23 779985614 select22 4293760074 select23 502744868 extend22 3879811571 extend23 453368194
+solver_ring 22 weight 12 depth 6 keys 27 full22 27 full23 27 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 7 keys 249 full22 249 full23 249 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 8 keys 843 full22 843 full23 843 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 9 keys 2942 full22 2942 full23 2942 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 10 keys 10241 full22 10241 full23 10241 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 11 keys 29742 full22 29742 full23 29742 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 22 weight 12 depth 12 keys 70366 full22 70348 full23 70366 missing22 44 missing23 0 select22 27 select23 0 extend22 25 extend23 0
+solver_ring 22 weight 12 depth 13 keys 112515 full22 111292 full23 112509 missing22 63538 missing23 35 select22 42041 select23 27 extend22 36658 extend23 17
+solver_ring 22 weight 12 depth 14 keys 97333 full22 66473 full23 96842 missing22 62032723 missing23 21453 select22 40214805 select23 13907 extend22 36167595 extend23 12484
+solver_ring 22 weight 12 depth 15 keys 40494 full22 755 full23 31239 missing22 1771907562 missing23 18065162 select22 1142855569 select23 11725114 extend22 1032772081 extend23 10504862
+solver_ring 22 weight 12 depth 16 keys 4839 full22 0 full23 107 missing22 1891269031 missing23 219477588 select22 1216203553 select23 141522379 extend22 1099598762 extend23 127613943
+solver_ring 22 weight 12 depth 17 keys 9 full22 0 full23 0 missing22 8398080 missing23 8398080 select22 5391360 select23 5391360 extend22 4872960 extend23 4872960
+solver_ring 22 weight 12 total keys 369600 full22 292912 full23 355107 missing22 3733670978 missing23 245962318 select22 2404707355 select23 158652787 extend22 2173448081 extend23 143004266
+solver_ring 23 weight 24 depth 6 keys 23 full22 23 full23 23 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 7 keys 197 full22 197 full23 197 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 8 keys 867 full22 867 full23 867 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 9 keys 3278 full22 3278 full23 3278 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 10 keys 10297 full22 10297 full23 10297 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 11 keys 29771 full22 29771 full23 29771 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 23 weight 24 depth 12 keys 69302 full22 69277 full23 69302 missing22 55 missing23 0 select22 34 select23 0 extend22 34 extend23 0
+solver_ring 23 weight 24 depth 13 keys 109045 full22 107716 full23 109039 missing22 66639 missing23 28 select22 43839 select23 14 extend22 38974 extend23 19
+solver_ring 23 weight 24 depth 14 keys 100049 full22 68679 full23 99493 missing22 64759225 missing23 24080 select22 42005645 select23 15921 extend22 37760805 extend23 13982
+solver_ring 23 weight 24 depth 15 keys 41958 full22 809 full23 32444 missing22 1859973379 missing23 21574654 select22 1199800155 select23 14011134 extend22 1083963662 extend23 12543788
+solver_ring 23 weight 24 depth 16 keys 4810 full22 0 full23 82 missing22 1912642352 missing23 231307779 select22 1230112818 select23 149250594 extend22 1112029413 extend23 134521672
+solver_ring 23 weight 24 depth 17 keys 3 full22 0 full23 0 missing22 2799360 missing23 2799360 select22 1797120 select23 1797120 extend22 1624320 extend23 1624320
+solver_ring 23 weight 24 total keys 369600 full22 290914 full23 354793 missing22 3840241010 missing23 255705901 select22 2473759611 select23 165074783 extend22 2235417208 extend23 148703781
+solver_ring 24 weight 3 depth 7 keys 137 full22 137 full23 137 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 24 weight 3 depth 8 keys 774 full22 774 full23 774 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 24 weight 3 depth 9 keys 2696 full22 2696 full23 2696 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 24 weight 3 depth 10 keys 8390 full22 8390 full23 8390 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 24 weight 3 depth 11 keys 25608 full22 25608 full23 25608 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 24 weight 3 depth 12 keys 60677 full22 60667 full23 60677 missing22 13 missing23 0 select22 11 select23 0 extend22 10 extend23 0
+solver_ring 24 weight 3 depth 13 keys 106328 full22 105032 full23 106319 missing22 73271 missing23 33 select22 45942 select23 25 extend22 41181 extend23 17
+solver_ring 24 weight 3 depth 14 keys 106643 full22 72173 full23 105901 missing22 95823205 missing23 88223 select22 61944124 select23 55710 extend22 55797049 extend23 51572
+solver_ring 24 weight 3 depth 15 keys 50940 full22 1011 full23 37976 missing22 2723441524 missing23 51538940 select22 1755322955 select23 33318714 extend22 1586011636 extend23 29916964
+solver_ring 24 weight 3 depth 16 keys 7351 full22 0 full23 64 missing22 3494491856 missing23 680851531 select22 2245910854 select23 438199155 extend22 2030266385 extend23 395547909
+solver_ring 24 weight 3 depth 17 keys 56 full22 0 full23 0 missing22 52254720 missing23 52254720 select22 33546240 select23 33546240 extend22 30320640 extend23 30320640
+solver_ring 24 weight 3 total keys 369600 full22 276488 full23 348542 missing22 6366084589 missing23 784733447 select22 4096770126 select23 505119844 extend22 3702436901 extend23 455837102
+solver_ring 25 weight 12 depth 6 keys 7 full22 7 full23 7 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 7 keys 128 full22 128 full23 128 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 8 keys 825 full22 825 full23 825 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 9 keys 2610 full22 2610 full23 2610 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 10 keys 8139 full22 8139 full23 8139 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 11 keys 25678 full22 25678 full23 25678 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 25 weight 12 depth 12 keys 60872 full22 60844 full23 60872 missing22 40 missing23 0 select22 30 select23 0 extend22 30 extend23 0
+solver_ring 25 weight 12 depth 13 keys 106701 full22 105404 full23 106699 missing22 73145 missing23 10 select22 48757 select23 8 extend22 42697 extend23 6
+solver_ring 25 weight 12 depth 14 keys 107457 full22 73094 full23 106636 missing22 95015701 missing23 53942 select22 61589657 select23 36119 extend22 55394719 extend23 31495
+solver_ring 25 weight 12 depth 15 keys 50077 full22 1012 full23 37165 missing22 2747438548 missing23 49877216 select22 1771702589 select23 32290990 extend22 1600306320 extend23 28982828
+solver_ring 25 weight 12 depth 16 keys 7075 full22 0 full23 110 missing22 3236366661 missing23 578586980 select22 2080636589 select23 372833974 extend22 1880621319 extend23 336343119
+solver_ring 25 weight 12 depth 17 keys 31 full22 0 full23 0 missing22 28926720 missing23 28926720 select22 18570240 select23 18570240 extend22 16784640 extend23 16784640
+solver_ring 25 weight 12 total keys 369600 full22 277741 full23 348869 missing22 6107820815 missing23 657444868 select22 3932547862 select23 423731331 extend22 3553149725 extend23 382142088
+solver_ring 26 weight 6 depth 6 keys 16 full22 16 full23 16 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 7 keys 152 full22 152 full23 152 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 8 keys 811 full22 811 full23 811 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 9 keys 3093 full22 3093 full23 3093 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 10 keys 8914 full22 8914 full23 8914 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 11 keys 27134 full22 27134 full23 27134 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+solver_ring 26 weight 6 depth 12 keys 61503 full22 61492 full23 61503 missing22 14 missing23 0 select22 8 select23 0 extend22 4 extend23 0
+solver_ring 26 weight 6 depth 13 keys 104717 full22 103559 full23 104707 missing22 90317 missing23 32 select22 59756 select23 13 extend22 53117 extend23 19
+solver_ring 26 weight 6 depth 14 keys 104961 full22 71158 full23 104206 missing22 90078422 missing23 57071 select22 58488899 select23 37318 extend22 52549923 extend23 32822
+solver_ring 26 weight 6 depth 15 keys 50954 full22 979 full23 38252 missing22 2693332023 missing23 47725337 select22 1737521592 select23 30941072 extend22 1569406031 extend23 27746903
+solver_ring 26 weight 6 depth 16 keys 7298 full22 0 full23 115 missing22 3235745274 missing23 563704404 select22 2080454027 select23 363288439 extend22 1880662130 extend23 327687084
+solver_ring 26 weight 6 depth 17 keys 47 full22 0 full23 0 missing22 43856640 missing23 43856640 select22 28154880 select23 28154880 extend22 25447680 extend23 25447680
+solver_ring 26 weight 6 total keys 369600 full22 277308 full23 348903 missing22 6063102690 missing23 655343484 select22 3904679162 select23 422421722 extend22 3528118885 extend23 380914508
+weighted depth 0 keys 1 full22 1 full23 1 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 1 keys 8 full22 8 full23 8 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 2 keys 48 full22 48 full23 48 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 3 keys 288 full22 288 full23 288 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 4 keys 1704 full22 1704 full23 1704 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 5 keys 8928 full22 8928 full23 8928 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 6 keys 33976 full22 33976 full23 33976 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 7 keys 120573 full22 120573 full23 120573 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 8 keys 549432 full22 549432 full23 549432 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 9 keys 2159218 full22 2159218 full23 2159218 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 10 keys 6918902 full22 6918902 full23 6918902 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 11 keys 18779361 full22 18779361 full23 18779361 missing22 0 missing23 0 select22 0 select23 0 extend22 0 extend23 0
+weighted depth 12 keys 37397669 full22 37393141 full23 37397669 missing22 11729 missing23 0 select22 6969 select23 0 extend22 5634 extend23 0
+weighted depth 13 keys 51819404 full22 51426331 full23 51817661 missing22 16493720 missing23 5253 select22 10294948 select23 3381 extend22 8755131 extend23 3111
+weighted depth 14 keys 38271534 full22 27759797 full23 38145350 missing22 16841504922 missing23 6142093 select22 10169637922 select23 4064786 extend22 8842626625 extend23 3563998
+weighted depth 15 keys 12790852 full22 313557 full23 10197100 missing22 504138565811 missing23 5957350052 select22 307572923839 select23 3844453730 extend22 271080969216 extend23 3436329010
+weighted depth 16 keys 1161852 full22 0 full23 22281 missing22 460941134510 missing23 61147840471 select22 290774075452 select23 39319945039 extend22 260693729225 extend23 35416085671
+weighted depth 17 keys 2250 full22 0 full23 0 missing22 2099520000 missing23 2099520000 select22 1347840000 select23 1347840000 extend22 1218240000 extend23 1218240000
+unweighted total keys 9979200 full22 8488989 full23 9730299 missing22 65297745413 missing23 5253434844 select22 40673431281 select23 3377200848 extend22 36219935716 extend23 3040908999
+weighted total keys 170016000 full22 145465265 full23 166152500 missing22 984037230692 missing23 69210857869 select22 609874779130 select23 44516306936 extend22 541844325831 extend23 40074221790

@@ -1,7 +1,7 @@
 # Face-Turning Octahedron God's number
 
 We study regular FTO with interchangeable same-colour centres. The target of
-the upper-bound project is **32 face turns**. This is an open proof obligation.
+the upper-bound project is **32 face turns**. The [proof status](upper/STATUS.md) lists the remaining obligations.
 
 | Area | What lives here |
 | --- | --- |

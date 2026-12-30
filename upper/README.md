@@ -1,9 +1,10 @@
 # Searching for an upper bound of 32
 
-**Status.** The best verified reference we used is the [reported bound of
-33](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
-The [Lean reduction](../lean/Fto.lean) still has open premises. In particular,
-there is no proof here that every selected target admits a 22-turn finish.
+**Status.** The strongest published upper bound we found is
+[33 turns](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
+The [proof by cases](STATUS.md) lists the open premises for 32. In particular,
+the ordinary rank-ten computation still has unfinished batches. The Lean
+proof has additional obligations, including independent target coverage.
 
 We use regular FTO, 16 directed outer face turns, indistinguishable centres
 of each colour and free whole-puzzle rotations. Physical names follow
@@ -1755,3 +1756,39 @@ cd data/upper
 python3 -B ../../upper/rank_checkpoint.py --until 113 --recheck
 python3 -B ../../upper/rank_checkpoint.py --until 121
 ```
+
+## Ten-turn returns with sixteen-turn prefixes
+
+The [depth-sixteen search](results/orbit10-16.log) with excursions of
+up to ten moves left 984,037,230,692 weighted target starts at budget 22
+across all 27 labels. The [family split](results/orbit10-16-families.log)
+matches the [rescore](results/rescore10.log). Recomputing the 22-turn
+intersections for 1,489,955 partial keys checked 86,208,535 stored
+witnesses. The [audited results](results/rescore10-check.log) at the
+two budgets exclude ring zero in the total below.
+
+| Nonzero rings | Keys | Complete at 22 | Complete at 23 | Open at 23 | Weighted starts left at 23 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1–11 | 4,065,600 | 3,774,773 | 4,047,557 | 18,043 | 305,872,744 |
+| 12–26 | 5,544,000 | 4,344,779 | 5,313,142 | 230,858 | 68,904,985,125 |
+| Total | 9,609,600 | 8,119,552 | 9,360,699 | 248,901 | 69,210,857,869 |
+
+The weighted gap at 23 fell by 55.87% from the nine-turn run. This
+search leaves 0.04372% of 158,300,448,768,000 nonzero starts open.
+The complete-key entries at 22 are inherited from the original pass.
+The rescore cannot independently replay their solutions. No lower
+bound on solution length follows from a missed shift.
+
+[FourteenTail](../lean/Fto/FourteenTail.lean) proves that a 14-turn
+solution leaves at most 2,489 exceptional shifts at budget 23 and
+allows multiple such solutions to cover each other's exceptions.
+[ExtendedFinish](../lean/Fto/ExtendedFinish.lean) combines 13-turn
+and 14-turn layers with descent and the rank-ten test. The main build
+passed 5,139 jobs. A second trial on ring 12, page 0 checked 10,091
+marked entries including 2,244 mixed witnesses. As with the ring 6
+trial, this contributes no additional keys to the formal aggregate yet.
+
+The [rank-ten checkpoint](results/checkpoint128.log) through block 128
+uses the original nine-turn return database. The [last group](results/all121-129.log)
+passed without pointwise checks. The tally is 4,227,072 slots and
+358,766,021,807,654,400 distinct difficult starts, or 31.04%.

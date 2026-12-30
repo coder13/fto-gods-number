@@ -1151,7 +1151,7 @@ use the open-jump and partial-output options described above.
 
 ```sh
 python3 -B "$u/check_spatial.py" 15 | diff - "$u/results/spatial15.log"
-for run in 9-16 10-12 10-13 10-14; do
+for run in 9-16 10-12 10-13 10-14 10-15 10-16; do
     n=${run%-*}
     d=${run#*-}
     "./orbit$n" "$d" >"orbit$run.log"
@@ -1265,22 +1265,27 @@ cmp phase1.bin reconstructed.bin
 ### Score the same witnesses at 22 and 23
 
 Starting in data/upper, use the relative.bin and anchors.bin from the
-original search and the depth-16 files from the nine-turn return run.
+original search and the depth-16 files from the nine- and ten-turn return runs.
 Retain the partial file next to its corresponding counts file. The input
 log from families.py supplies a separate check of the 22-turn totals.
 Use Python 3.10 or newer with assertions enabled.
 
 ```sh
 u=../../upper
-shasum -a 256 -c "$u/results/orbit9-16.sha256"
 nvcc -O3 -std=c++17 -arch=sm_86 "$u/rescore.cu" -o rescore
-./rescore relative.bin anchors.bin open-orbit9-repeat-away-counts16-96.bin >rescore9.log
-cmp rescore9.log "$u/results/rescore9.log"
-python3 -B "$u/check_rescore.py" rescore9.log | diff - "$u/results/rescore9-check.log"
+for n in 9 10; do
+    shasum -a 256 -c "$u/results/orbit$n-16.sha256"
+    ./rescore relative.bin anchors.bin "open-orbit$n-repeat-away-counts16-96.bin" >"rescore$n.log"
+    cmp "rescore$n.log" "$u/results/rescore$n.log"
+    python3 -B "$u/check_rescore.py" "rescore$n.log" | diff - "$u/results/rescore$n-check.log"
+done
 ```
 
 Depth 17 in this log denotes absence of a retained witness through 16.
-The scan can only test the at most 96 witnesses kept per key.
+The scan tests up to 96 retained witnesses per partially covered key.
+A complete key is carried forward from the original 22-turn classification.
+Its witnesses are absent from the partial file, so independent verification
+of every such solution requires additional evidence or a new computation.
 
 ### Physical edge routing
 

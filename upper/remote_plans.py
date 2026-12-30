@@ -37,11 +37,15 @@ def publish(i, threads):
     if ready.exists():
         assert digest(dest) == ready.read_text().strip()
     else:
-        assert not dest.exists()
-        prepare(i,threads)
         src = path(i, 'plans')
-        check(i, src)
-        dest.hardlink_to(src)
+        if dest.exists():
+            # Interrupted after link creation but before the ready marker.
+            assert dest.samefile(src)
+            check(i,src)
+        else:
+            prepare(i,threads)
+            check(i, src)
+            dest.hardlink_to(src)
         tmp = ready.with_suffix('.publishing')
         tmp.write_text(digest(dest)+'\n')
         tmp.replace(ready)
@@ -68,6 +72,13 @@ def copy(i, host, folder, idle):
     return expected
 
 
+def free_memory():
+    for line in Path('/proc/meminfo').read_text().splitlines():
+        if line.startswith('MemAvailable:'):
+            return int(line.split()[1]) // 1024
+    raise RuntimeError('Linux MemAvailable unavailable')
+
+
 def main():
     p = ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['produce','copy'])
@@ -76,7 +87,10 @@ def main():
     p.add_argument('--threads',type=int,default=1)
     p.add_argument('--remote')
     p.add_argument('--idle',type=int,default=3600)
+    p.add_argument('--min-memory',type=int,default=0,
+                   help='wait for this many available MiB before producing a block on Linux')
     a=p.parse_args()
+    assert a.min_memory >= 0 and (not a.min_memory or a.action == 'produce')
     assert 0 <= a.first < a.until <= 766 and a.threads > 0 and a.idle > 0
     ROOT.mkdir(exist_ok=True)
     assert digest(Path(DB)) == DB_SHA
@@ -89,6 +103,8 @@ def main():
     for i in range(a.first,a.until):
         start=time.monotonic()
         if a.action=='produce':
+            if a.min_memory:
+                wait(lambda: free_memory() >= a.min_memory,a.idle,10)
             h=publish(i,a.threads)
         else:
             for trial in range(5):

@@ -1,3 +1,5 @@
+import Fto.ExtendedFinish
+import Fto.FourteenTail
 import Fto.DeepUniform
 import Fto.MixedCensus
 import Fto.NonzeroCensus
@@ -340,3 +342,10 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.DeepUniform.captured
 #print axioms Fto.Physical.DeepUniform.fibre32
 #print axioms Fto.Physical.DeepUniform.empty32
+#print axioms Fto.Physical.KeyBatch.FourteenTail.anyTail
+#print axioms Fto.Physical.KeyBatch.FourteenTail.tailBound
+#print axioms Fto.Physical.KeyBatch.FourteenTail.listed
+#print axioms Fto.Physical.KeyBatch.FourteenTail.allShifts
+#print axioms Fto.Physical.KeyBatch.ExtendedFinish.Layer.bounds
+#print axioms Fto.Physical.KeyBatch.ExtendedFinish.base
+#print axioms Fto.Physical.KeyBatch.ExtendedFinish.finish

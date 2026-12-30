@@ -393,6 +393,13 @@ sufficiency of the survivor test. The library passed 5,135 jobs. The
 spatial corner products. The external [121-block tally](upper/results/checkpoint120.log)
 is 337,498,965,675,901,440 difficult starts.
 
+[FourteenTail](lean/Fto/FourteenTail.lean) and [ExtendedFinish](lean/Fto/ExtendedFinish.lean)
+combine the 2,489-shift check with the 32-turn reduction. The full
+library passed 5,139 jobs. The [ten-turn return rescore](upper/results/rescore10-check.log)
+leaves 248,901 nonzero keys and 69,210,857,869 weighted starts at budget
+23. The separate [129-block tally](upper/results/checkpoint128.log)
+covers 358,766,021,807,654,400 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
