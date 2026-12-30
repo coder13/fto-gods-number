@@ -1,0 +1,3 @@
+info: Fto.lean:360:0: 'Fto.Physical.KeyBatch.MixedJoin.allSolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:361:0: 'Fto.Physical.KeyBatch.MixedJoin.allTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5363 jobs).

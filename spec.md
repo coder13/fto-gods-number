@@ -419,6 +419,12 @@ passed in addition to row 0. At [185 blocks](upper/results/checkpoint184.log),
 6,062,079 slots passed and the sole residual belongs to the deferred
 list. All 330 complete rows matched the independent high-rank mask.
 
+**Completed.** The mixed-list join passed the kernel build (5,363 jobs).
+The [GPU primitive check](upper/results/audit-q8.log) and the
+[relative group audit](upper/results/relative-audit.log) passed. Through
+[201 blocks](upper/results/checkpoint200.log) the external tally reaches
+533,927,302,464,821,760 difficult starts, with no unlisted residual.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

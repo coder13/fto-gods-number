@@ -1,3 +1,4 @@
+import Fto.MixedJoin
 import Fto.ShortPaired
 import Fto.DeepRows
 import Fto.ExtendedFinish
@@ -356,3 +357,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ShortPaired.tailBound
 #print axioms Fto.Physical.KeyBatch.ShortPaired.close
 #print axioms Fto.Physical.ProductGraph.BitDownhill.mask32
+#print axioms Fto.Physical.KeyBatch.MixedJoin.allSolved
+#print axioms Fto.Physical.KeyBatch.MixedJoin.allTails

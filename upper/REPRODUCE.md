@@ -1416,3 +1416,29 @@ keeps the check logs. Add `--retain` to save the individual compiled
 row theorems for import. A row theorem applies to a table agreeing with
 the listed rank inputs. A list of successful checks alone does not
 provide a single global Lean theorem.
+
+### GPU primitive and relative table checks
+
+Compile the GPU check on the CUDA host against the same source as the
+sieve. Its renamed, unused main may trigger a return-type warning.
+Use any standard depth-16 short plan file with the 78,975-element union.
+The log includes the hashes for the particular r0 run and executable.
+
+```sh
+nvcc -std=c++17 -arch=sm_86 -O3 "$u/audit_q8.cu" -o audit_q8
+./audit_q8 r0.plans
+sha256sum "$u/audit_q8.cu" "$u/uniform_gpu.cu" q8 r0.plans
+```
+
+Build the Rust verifier in upper/ with the pinned release dependency.
+The relative check needs only relative.bin as data. It reconstructs
+corner action from face turns in the sticker model.
+
+```sh
+rlib=$(ls target/release/deps/libomelettehedron-*.rlib | head -1)
+rustc --edition=2021 -O -C lto=fat -C panic=abort -C codegen-units=1 \
+    -L dependency=target/release/deps --extern omelettehedron="$rlib" \
+    replay_orbit.rs -o ../data/upper/replay-orbit
+cd ../data/upper
+RAYON_NUM_THREADS=1 ./replay-orbit --relative relative.bin | diff - ../../upper/results/relative-audit.log
+```

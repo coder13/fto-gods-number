@@ -1866,3 +1866,25 @@ Through [185 blocks](results/checkpoint184.log), 6,062,079 slots passed
 and one was deferred. [All 330 complete rows](results/deep184.log)
 matched the rank file, with no unlisted residual. This accounts for
 495,307,258,496,893,440 difficult starts under the external checks.
+
+The [mixed join](../lean/Fto/MixedJoin.lean) takes two disjoint
+families of verified pages, including the earlier pairs within the
+selected entries. It proves a total of 3,344,852 plus the two selected
+counts, with at most 32 exceptional shifts per unselected 13-turn key.
+Its [build](results/mixed-join.log) leaves the concrete page checks
+as separate tasks.
+
+[CUDA primitive checks](results/audit-q8.log) passed for the 11,880
+ordered four-site choices, all 256 possible values on two backgrounds,
+all 369,600 ranks, all 354,816,000 corner mask bits and the padding.
+The [relative table audit](results/relative-audit.log) checked the
+132,710,400 relative corner products by composition of the B-site
+permutations reconstructed from sticker moves. It also verified the
+A-only shell distances by checking descent and the one-step distance
+inequality on all 7,464,960 arcs. The per-slot GPU intersections still
+rely on the running code.
+
+[201 completed blocks](results/checkpoint200.log) account for
+533,927,302,464,821,760 of the 1,155,720,372,584,474,880 difficult
+starts under the external checks. The [comparison](results/deep200.log)
+matched all 360 complete rows with one listed residual.
