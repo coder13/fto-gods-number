@@ -563,7 +563,8 @@ IdaProof ida_search_depth_range(
             proof.found = true;
             proof.solution = ctx.path;
             proof.nodes = ctx.nodes;
-            proof.depth = depth;
+            // A range can start above the actual solution length.
+            proof.depth = static_cast<int>(ctx.path.size());
             proof.nodes_by_depth.push_back(ctx.nodes - before);
             return proof;
         }

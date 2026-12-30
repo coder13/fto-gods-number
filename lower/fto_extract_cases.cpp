@@ -53,45 +53,19 @@ std::string json_unescape(const std::string& value) {
     return out;
 }
 
-std::vector<std::string> read_lines(const std::string& path) {
-    std::ifstream in(path);
-    if (!in) throw std::runtime_error("could not open input report: " + path);
-    std::vector<std::string> lines;
-    std::string line;
-    while (std::getline(in, line)) lines.push_back(line);
-    return lines;
-}
-
-std::string extract_json_string_value(const std::string& line, const std::string& key) {
-    const std::string needle = "\"" + key + "\":\"";
+std::string extract_quoted_value(const std::string& line, const std::string& key) {
+    const auto first = line.find_first_not_of(" \t");
+    const bool json = first != std::string::npos && line[first] == '{';
+    const std::string needle = json ? "\"" + key + "\"" : key + "=";
     const size_t start = line.find(needle);
     if (start == std::string::npos) return "";
-    size_t pos = start + needle.size();
-    std::string raw;
-    bool escaped = false;
-    for (; pos < line.size(); ++pos) {
-        const char ch = line[pos];
-        if (escaped) {
-            raw.push_back('\\');
-            raw.push_back(ch);
-            escaped = false;
-            continue;
-        }
-        if (ch == '\\') {
-            escaped = true;
-            continue;
-        }
-        if (ch == '"') return json_unescape(raw);
-        raw.push_back(ch);
+    size_t pos = line.find_first_not_of(" \t", start + needle.size());
+    if (json) {
+        if (pos == std::string::npos || line[pos] != ':') return "";
+        pos = line.find_first_not_of(" \t", pos + 1);
     }
-    throw std::runtime_error("unterminated JSON string for " + key);
-}
-
-std::string extract_text_quoted_value(const std::string& line, const std::string& key) {
-    const std::string needle = key + "=\"";
-    const size_t start = line.find(needle);
-    if (start == std::string::npos) return "";
-    size_t pos = start + needle.size();
+    if (pos == std::string::npos || line[pos] != '"') return "";
+    ++pos;
     std::string raw;
     bool escaped = false;
     for (; pos < line.size(); ++pos) {
@@ -113,7 +87,10 @@ std::string extract_text_quoted_value(const std::string& line, const std::string
 }
 
 bool valid_case_line(const std::string& line) {
-    return std::count(line.begin(), line.end(), '|') == 4;
+    const auto first = line.find_first_not_of(" \t");
+    return first != std::string::npos && line[first] != '#' &&
+        line.find_first_of("\r\n") == std::string::npos &&
+        std::count(line.begin(), line.end(), '|') == 4;
 }
 
 void add_case_if_present(
@@ -121,8 +98,7 @@ void add_case_if_present(
     const std::string& key,
     std::set<std::string>& seen,
     std::vector<std::string>& out) {
-    std::string value = extract_json_string_value(line, key);
-    if (value.empty()) value = extract_text_quoted_value(line, key);
+    const std::string value = extract_quoted_value(line, key);
     if (value.empty()) return;
     if (!valid_case_line(value)) {
         throw std::runtime_error("extracted invalid case line from " + key + ": " + value);
@@ -150,7 +126,10 @@ int main(int argc, char** argv) {
 
         std::set<std::string> seen;
         std::vector<std::string> cases;
-        for (const std::string& line : read_lines(input_path)) {
+        std::ifstream input(input_path);
+        if (!input) throw std::runtime_error("could not open input report: " + input_path);
+        std::string line;
+        while (std::getline(input, line)) {
             if (kind == "lower" || kind == "both") {
                 add_case_if_present(line, "lower_bound_case", seen, cases);
             }
@@ -159,7 +138,16 @@ int main(int argc, char** argv) {
             }
         }
 
+        if (input.bad()) throw std::runtime_error("error reading report: " + input_path);
+        if (cases.empty()) {
+            std::cerr << "no matching cases, output unchanged\n";
+            return 2;
+        }
+
         const std::filesystem::path output(out_path);
+        if (std::filesystem::exists(output) && std::filesystem::equivalent(input_path, output)) {
+            throw std::runtime_error("input and output must differ");
+        }
         if (output.has_parent_path()) {
             std::filesystem::create_directories(output.parent_path());
         }
@@ -170,12 +158,14 @@ int main(int argc, char** argv) {
         out << "# kind=" << kind << "\n";
         for (const std::string& c : cases) out << c << "\n";
 
+        out.close();
+        if (!out) throw std::runtime_error("incomplete case file: " + out_path);
         std::cout
             << "input=" << input_path << "\n"
             << "out=" << out_path << "\n"
             << "kind=" << kind << "\n"
             << "cases=" << cases.size() << "\n";
-        return cases.empty() ? 2 : 0;
+        return 0;
     } catch (const std::exception& e) {
         std::cerr << "error: " << e.what() << "\n";
         return 1;

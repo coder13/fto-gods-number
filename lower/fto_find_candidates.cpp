@@ -761,7 +761,19 @@ bool gpu_projection_better(const GpuProjectionCandidate& a, const GpuProjectionC
     return a.index < b.index;
 }
 
-std::string lower_bound_case_line(const Candidate& c, int bound_depth) {
+std::string lower_bound_case_line(const Candidate& c) {
+    // Search scores such as pressure and conflict are never admissible bounds.
+    int bound_depth = c.initial_h - 1;
+    if (c.proof_ran) {
+        const int searched = c.proof.found ? c.proof.depth - 1 : c.proof.max_depth_searched;
+        if (c.proof.found && bound_depth > searched) {
+            throw std::runtime_error("heuristic exceeds solution length for " + c.name);
+        }
+        bound_depth = std::max(bound_depth, searched);
+    }
+    if (bound_depth >= static_cast<int>(c.scramble.size())) {
+        throw std::runtime_error("lower bound contradicts inverse scramble for " + c.name);
+    }
     if (bound_depth < 0) return "";
     std::ostringstream out;
     out << c.name << '|' << bound_depth << "||" << bound_depth << '|'
@@ -808,39 +820,6 @@ bool solution_solves(const FtoState& start, const std::vector<Move>& solution) {
     FtoState state = start;
     for (Move move : solution) apply_move(state, move);
     return state.is_solved();
-}
-
-Candidate make_candidate(
-    std::vector<Move> scramble,
-    int sample_index,
-    const HeuristicSet& heuristics) {
-    FtoState state = state_from_scramble(scramble);
-    Candidate c;
-    c.name = "candidate_" + std::to_string(sample_index);
-    c.scramble = std::move(scramble);
-    c.signature = signature_for(state, heuristics);
-    c.sample_index = sample_index;
-    c.initial_h = admissible_heuristic(state, heuristics);
-    if (heuristics.vertex_pdb) c.vertex_h = vertex_pdb_distance(state);
-    if (heuristics.center_pdb) {
-        const auto center_distances = center_orbit_pdb_distances(state);
-        c.center0_h = center_distances[0];
-        c.center1_h = center_distances[1];
-        c.center_h = std::max(c.center0_h, c.center1_h);
-    }
-    if (heuristics.center_pair_pdb) c.center_pair_h = center_pair_pdb_distance(state);
-    if (heuristics.center_bridge_pdb != nullptr || !heuristics.center_bridge_pdbs.empty()) {
-        c.center_bridge_h = center_bridge_stack_distance_and_signature(
-            state,
-            heuristics.center_bridge_pdbs,
-            c.signature,
-            c.center_bridge_distances,
-            c.center_bridge_pressure);
-    }
-    if (heuristics.edge_pdb != nullptr && heuristics.edge_pdb->is_set(c.signature.edge_rank)) {
-        c.edge_h = static_cast<int>(heuristics.edge_pdb->get(c.signature.edge_rank));
-    }
-    return c;
 }
 
 CandidateDraft make_candidate_draft(
@@ -1304,13 +1283,11 @@ std::vector<uint32_t> sample_center_bridge_frontier_ranks(
 void print_candidate_text(std::ostream& out, const Candidate& c, int rank, int prove_max_depth) {
     const std::string scramble = format_alg(c.scramble);
     const int heuristic_bound = c.initial_h > 0 ? c.initial_h - 1 : -1;
-    const int proved_bound = c.proof_ran && !c.proof.found ?
-        std::max(heuristic_bound, prove_max_depth) : heuristic_bound;
-    const std::string lower_case = lower_bound_case_line(c, proved_bound);
+    const std::string lower_case = lower_bound_case_line(c);
     const std::string exact_case = exact_case_line(c);
 
     out
-        << "candidate rank=" << rank
+        << "candidate rank=" << rank << " goal_mode=fixed"
         << " name=" << quote(c.name)
         << " sample=" << c.sample_index
         << " initial_h=" << c.initial_h
@@ -1364,13 +1341,11 @@ void print_candidate_text(std::ostream& out, const Candidate& c, int rank, int p
 void print_candidate_jsonl(std::ostream& out, const Candidate& c, int rank, int prove_max_depth) {
     const std::string scramble = format_alg(c.scramble);
     const int heuristic_bound = c.initial_h > 0 ? c.initial_h - 1 : -1;
-    const int proved_bound = c.proof_ran && !c.proof.found ?
-        std::max(heuristic_bound, prove_max_depth) : heuristic_bound;
-    const std::string lower_case = lower_bound_case_line(c, proved_bound);
+    const std::string lower_case = lower_bound_case_line(c);
     const std::string exact_case = exact_case_line(c);
 
     out
-        << "{\"rank\":" << rank
+        << "{\"rank\":" << rank << ",\"goal_mode\":\"fixed\""
         << ",\"name\":\"" << json_escape(c.name) << "\""
         << ",\"sample\":" << c.sample_index
         << ",\"scramble\":\"" << json_escape(scramble) << "\""
@@ -2364,7 +2339,8 @@ int main(int argc, char** argv) {
                 const auto end = std::chrono::steady_clock::now();
                 c.proof_time_ms = std::chrono::duration_cast<std::chrono::milliseconds>(end - start).count();
                 c.proof_ran = true;
-                if (c.proof.found && !solution_solves(state, c.proof.solution)) {
+                if (c.proof.found && (!solution_solves(state, c.proof.solution) ||
+                    c.proof.depth != static_cast<int>(c.proof.solution.size()))) {
                     throw std::runtime_error("IDA* returned a non-solving candidate solution");
                 }
                 ++proved;
@@ -2704,6 +2680,8 @@ int main(int argc, char** argv) {
             std::ofstream out(candidates_out_path, std::ios::binary);
             if (!out) throw std::runtime_error("could not write candidate report: " + candidates_out_path);
             out.write(report_text.data(), static_cast<std::streamsize>(report_text.size()));
+            out.close();
+            if (!out) throw std::runtime_error("incomplete candidate report: " + candidates_out_path);
         }
         std::cout << report_text;
 

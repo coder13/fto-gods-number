@@ -18,6 +18,23 @@ candidate search
 portable proof and handoff artifacts
 ```
 
+## Lower-bound progress
+
+**Completed.** The [CPU tools](lower/README.md) handle solution depth,
+case extraction, resume checks and all twelve solved frames. The
+[GPU worker](lower/h200/README.md) searches corner families in a common
+body. Lean checks [two conditional reductions](lower/LEAN.md) to a
+depth-23 exclusion, with and without the stabilizer.
+
+**Acceptance checks.** Six CPU regressions passed. H200 comparisons with
+unrestricted sticker search passed through depth four, including a
+production edge-index smoke test. Lean checked the reductions and
+small examples on both architectures. No new lower bound follows yet.
+
+**In progress.** A depth-23 search needs complete coverage of every
+required shard. **Next.** Measure a small set of deeper shards against
+unrestricted search before committing to a full run.
+
 ## Progress ledger for the upper bound
 
 **Completed.** Separated the five lower-bound command sources from the upper

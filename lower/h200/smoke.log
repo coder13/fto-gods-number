@@ -1,0 +1,10 @@
+case 0: through 4, radius 2, 1 covered, OK
+case 1: through 3, radius 3, 1 covered, OK
+case 2: through 2, radius 0, 1 covered, OK
+case 3: through 3, radius 1, 0 covered, OK
+case 4: through 0, radius 0, 1 covered, OK
+case 5: through 4, radius 2, 1 covered, OK
+case 6: through 4, radius 1, 1 covered, OK
+unrestricted sticker comparisons, corner witnesses and receipt checks passed
+case 0: through 4, radius 2, 1 covered, OK
+unrestricted sticker comparisons, corner witnesses and receipt checks passed
