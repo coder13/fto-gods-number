@@ -895,3 +895,49 @@ python3 "$u/check_census.py"
 The optional KEEP_PARTIAL flag writes a second file ending in .partial,
 containing sorted subgroup indices and solution lengths for incomplete
 keys with at least one witness. It has no effect on the coverage counts.
+
+### Shared finish experiment
+
+From data/upper, build anchors with the physical route exporter. Repeat
+the two transfer methods with the depth-sixteen counts and the previous
+deep32 input files. Use the native search files from both seven/ and eight/.
+
+```sh
+for mode in transfer transport; do
+    "$bin/anchors" "--$mode" --left "seven16-$mode-left.txt" deep32-bases.txt \
+        seven-repeat-away-counts16-96.bin >"seven16-$mode.log"
+done
+python3 "$u/check_transport.py" seven16 >seven16-check.log
+cmp seven16-check.log "$u/results/seven16-check.log"
+mkdir -p point16
+(
+    cd point16
+    test -e phase1.bin || ln -s ../phase1.bin phase1.bin
+    "$bin/anchors" --requests ../seven16-transport-left.txt >requests.log
+    "$bin/anchors" --physical-routes
+)
+python3 "$u/route_cover.py" point16 >point16/targets.log
+c++ -O3 -std=c++17 "$u/reverse.cpp" -o reverse
+endpoints_run() {
+    d="$1"; jump="$2"; targets="$3"; base="point16/rev$d"
+    ./reverse "$d" "$jump" "$targets" "$base.tsv" new13-1-11.bin \
+        tails-14-1-11.bin returns7/tails-13-1-11.bin seven/new13-1-11.bin \
+        eight/new13-1-11.bin >"$base.log"
+    python3 "$u/reverse_check.py" "$targets" "$base.tsv" "$base-left.txt" >>"$base.log"
+}
+endpoints_run 6 5 point16/targets.txt
+python3 "$u/route_cover.py" point16 point16/rev6.tsv >point16/check6.log
+endpoints_run 9 7 point16/rev6-left.txt
+python3 "$u/route_cover.py" point16 point16/rev6.tsv point16/rev9.tsv >point16/check9.log
+cmp point16/check9.log "$u/results/point16-check9.log"
+test ! -s point16/left.txt
+endpoints_run 11 8 point16/rev9-left.txt
+test ! -s point16/rev11-left.txt
+python3 "$u/route_certificate.py" point16 point16/rev6.tsv point16/rev9.tsv point16/rev11.tsv
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.SharedRoutes Fto)
+python3 "$u/partial_check.py" point16 open-orbit9-repeat-away-counts14-96.bin >point16/partial14.log
+cmp point16/partial14.log "$u/results/point16-partial14.log"
+```
+
+The last two commands need the optional .partial file from the GPU.
+The native replay and the Lean certificates have no such dependency.

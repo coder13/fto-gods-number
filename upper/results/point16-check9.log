@@ -1,0 +1,4 @@
+starts 4230 routes 27498 queries 736 native representatives 669
+replayed finishes 667 greedy cover 129 unresolved 0
+multiplicities [(6, 7), (12, 35), (24, 17), (48, 70)] lengths [(29, 96), (30, 390), (31, 2430), (32, 1314)]
+full paths sha256 d01173dd7e189e22b2246fc2232f70600a389142b67a98b819aa67ff171540bc

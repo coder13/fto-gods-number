@@ -1,3 +1,4 @@
+import Fto.SharedRoutes
 import Fto.NineComplete
 import Fto.NineTest
 import Fto.NineGenerators
@@ -216,3 +217,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.NineTest.finish
 
 #print axioms Fto.NineRoutes.checked
+
+#print axioms Fto.SharedRoutes.finish22
+#print axioms Fto.SharedRoutes.start32
+#print axioms Fto.SharedRoutes.via

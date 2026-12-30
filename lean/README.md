@@ -340,3 +340,9 @@ weight of 6,195,121, exactly 2,489². The counting argument in
 [NineLookup](Fto/NineLookup.lean) rules out a missing ordered pair.
 Applying this result to a specific key still requires checked solution
 words and a coverage check for the resulting relative shifts.
+
+[SharedRoutes](Fto/SharedRoutes.lean) replays 669 terminal words at
+budget 22 and 4,230 starting words at budget 32. The theorem
+`SharedRoutes.via` covers any ten-turn entrance into the symmetry
+orbit of a listed terminal. Matching the lists to the route histogram
+is a separate computational step.

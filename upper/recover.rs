@@ -48,6 +48,38 @@ fn decode(mut v: u64) -> Vec<usize> {
     assert_eq!(v, 1);
     w
 }
+// Recover each ten-turn physical prefix, with the original stickers as
+// the reference frame. Pair normalization is independently checked later.
+pub fn physical_routes() {
+    use std::io::BufRead;
+    let mut output = BufWriter::new(fs::File::create("routes.tsv").unwrap());
+    let mut count = 0;
+    for line in std::io::BufReader::new(fs::File::open("sources.txt").unwrap()).lines() {
+        let line = line.unwrap();
+        let mut fields = line.split_whitespace();
+        let raw = fields.next().unwrap();
+        let side: usize = fields.next().unwrap().parse().unwrap();
+        let mut w = decode(fields.next().unwrap().parse().unwrap());
+        let _k = fields.next().unwrap();
+        let q: usize = fields.next().unwrap().parse().unwrap();
+        assert!(fields.next().is_none() && side <= 1 && w.len() == 10);
+        let x = Cube::from_stickers(&stickers(raw)).unwrap();
+        if side == 1 {
+            let want = x.conjugate(&SWAP_AB).unwrap().apply_seq(&w);
+            for m in &mut w {
+                *m = conjugate_move(*m, &transpose(&SWAP_AB));
+            }
+            assert_eq!(x.apply_seq(&w).conjugate(&SWAP_AB).unwrap(), want);
+        }
+        let phys = solution_to_physical(Frame::identity(), &w, false);
+        assert_eq!(phys.len(), 10);
+        writeln!(output, "{raw}\t{side}\t{q}\t{}", format_moves(&phys)).unwrap();
+        count += 1;
+    }
+    output.flush().unwrap();
+    println!("physical prefixes {count}");
+}
+
 pub fn prepare(finish: bool) {
     let s = space();
     let t = Tables::new(s);

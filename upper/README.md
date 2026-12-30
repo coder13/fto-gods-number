@@ -1057,3 +1057,29 @@ resulting physical solutions.
 | [12](results/orbit9-12.log) | 98,463,562,865,534 | [40,242,800,951,760](results/orbit9-12-families.log) | 1,437,148 |
 | [13](results/orbit9-13.log) | 51,325,733,987,296 | [17,163,273,688,336](results/orbit9-13-families.log) | 2,459,998 |
 | [14](results/orbit9-14.log) | 16,762,162,302,516 | [3,778,612,369,184](results/orbit9-14-families.log) | 3,175,828 |
+
+### Shared finishes for unresolved starts
+
+At depth sixteen the [accelerated transfer](results/seven16-transport.log)
+and the [direct calculation](results/seven16-check.log) agree on the same
+4,230 unresolved starts among 159,667,200 eligible positions through
+32 signatures. The [requests](results/point16-requests.log) contain
+27,498 route choices and 736 distinct normalized endpoints. A separate
+[sticker calculation](route_cover.py) groups the endpoints into 669
+symmetry classes and checks every move relabelling used in replay.
+
+Reverse search found [641](results/point16-rev6.log), [26](results/point16-rev9.log)
+and [two](results/point16-rev11.log) solutions in the successive passes.
+The [greedy selection](results/point16-check9.log) before the last pass
+already covers all 4,230 starts with 129 distinct finishes. No claim
+of minimality is needed. Lean checks [the 669 finishes and all 4,230
+complete words](../lean/Fto/SharedRoutes.lean) independently. These starts
+were already in the direct list. The new proof gives reusable bounds on
+the intermediate positions. The correspondence with the external route
+census and the size of the greedy cover are checked outside Lean.
+
+On these same 4,230 starts, the nine-turn table through prefix depth
+fourteen leaves [4,182 starts](results/point16-partial14.log) when
+restricted to wholly covered keys. Testing the exact corner and edge
+shifts on incomplete keys brings this down to 438. These counts rely on
+the search table. They are separate from the replay proof above.

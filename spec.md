@@ -212,6 +212,12 @@ depth-13 GPU output. The [nine-turn pass](upper/results/orbit9-14-families.log)
 leaves 3,778,612,369,184 short positions at prefix depth fourteen. The
 eight-turn depth-fifteen run leaves 973,573,390,624.
 
+[SharedRoutes](lean/Fto/SharedRoutes.lean) checks all 669 shared
+finishes within 22 and all 4,230 starting words within 32. The full
+build passed 2,733 jobs. The [external comparison](upper/results/seven16-check.log)
+found exactly these starts with both transfer methods. They are all
+members of the earlier 13,410 direct list.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

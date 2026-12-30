@@ -1084,6 +1084,7 @@ mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
         Some("--transfer" | "--transport") => return transfer::run(),
+        Some("--physical-routes") => return recover::physical_routes(),
         Some("--requests") => return recover::prepare(false),
         Some("--finish-requests") => return recover::prepare(true),
         Some("--long-jumps") => return excursions::factor(7),
