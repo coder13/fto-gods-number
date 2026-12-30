@@ -103,6 +103,12 @@ passed 927 jobs. [External replay](upper/results/audit14.log) at length
 14 checks 1,493,906 additional witnesses and leaves 40,479 shifts over
 3,501 keys before any individual recovery.
 
+[TripleFinishes](lean/Fto/TripleFinishes.lean) applies the 13-turn
+relative check through a table of 128 representatives with 12,288
+individually verified variants. Lean proves all shifts on 509,821
+of 576,206 keys, leaving at most 2,124,320 shift tests for that list.
+The full build passed 1,089 jobs.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

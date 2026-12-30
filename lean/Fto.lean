@@ -1,3 +1,4 @@
+import Fto.TripleFinishes
 import Fto.TwinFinishes
 import Fto.MarkedCount
 import Fto.FastCount
@@ -153,3 +154,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Sparse.markedCount
 #print axioms Fto.Physical.KeyBatch.Sparse.unmarkedBound
 #print axioms Fto.Physical.KeyBatch.Sparse.twin32
+
+#print axioms Fto.Relative13.lookupOK
+#print axioms Fto.Physical.KeyBatch.Sparse.covered
+#print axioms Fto.Physical.KeyBatch.Sparse.totalMarked
+#print axioms Fto.Physical.KeyBatch.Sparse.outstanding
+#print axioms Fto.Physical.KeyBatch.Sparse.triple32

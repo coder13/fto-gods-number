@@ -675,3 +675,29 @@ lanes. The kernel checks that the flags are binary, so a block of at most
 unmarked tests instead of all 18,438,592. The external result for two
 length-12 solutions is slightly stronger because it also allows the
 edge offsets and multiple witnesses to resolve a key.
+
+### Applying the relative test in parallel
+
+The generator [orbit13.py](orbit13.py) starts with the tetrahedral
+symmetries on four alternate faces, inversion, and composition with the
+global flip. It finds 128 representatives covering the passing rows.
+For proof purposes these operations only suggest indices. Lean checks
+[all 12,288 choices](../lean/Fto/AllOrbit13.lean) of representative,
+symmetry, inversion and flip separately, including the exact permutation
+identity and both depth-nine rows. No invariance assumption about a
+computed distance table is needed.
+
+[SelectTips](../lean/Fto/SelectTips.lean) applies these choices to many
+lanes in parallel. [TipMatch](../lean/Fto/TipMatch.lean) proves the two
+corner sticker rows uniquely identify each tip and recovers the relative
+permutation from the comparison. The [new pages](../lean/Fto/TripleList.lean)
+reference the original primary and twin pages. Each marked lane either
+already passed the two-twelve test or now has a compatible alternate
+solution of length thirteen.
+
+[TripleFinishes](../lean/Fto/TripleFinishes.lean) verifies **509,821**
+marked lanes, including the 346,389 already covered. It reduces the
+second-list obligation to at most **2,124,320** shifts across 66,385
+keys. The supplied 13-turn witness need not be optimal. Restricting
+the check to pairs with two complete depth-nine rows explains the gap
+to the external count, which also uses partial rows and intersections.

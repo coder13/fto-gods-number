@@ -277,3 +277,9 @@ other short keys, the entrance comparison and the long finish.
 criterion at length thirteen. The kernel checks [9,582 compatible
 rows](Fto/FastCount.lean). Disjointness between the two original lists
 and the stronger external intersections remain separate checks.
+
+[AllOrbit13](Fto/AllOrbit13.lean) checks the 12,288 variants used in the
+parallel relative lookup. [TripleFinishes](Fto/TripleFinishes.lean)
+checks the 509,821 cumulative marked lanes. The theorem `triple32`
+reduces the second-list premise to 2,124,320 relative shift tests, with
+the other three premises unchanged.

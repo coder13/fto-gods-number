@@ -535,3 +535,13 @@ its matching primary page and shares its ring and colours.
 python3 "$u/paired_keys.py" >paired.log
 (cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.TwinFinishes Fto.MarkedCount)
 ```
+
+Generate the relative symmetry table and check the 13-turn alternatives.
+The 58 U pages inherit their original keys and first two words via the T
+pages. The generated flags include all passing T lanes.
+
+```sh
+python3 "$u/orbit13.py"
+python3 "$u/triple_keys.py" >triples.log
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.TripleFinishes)
+```

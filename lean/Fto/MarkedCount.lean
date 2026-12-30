@@ -58,15 +58,15 @@ private theorem blocksEq (f n x : Nat) (hf : n ≤ f*240)
     obtain ⟨_,b,c⟩ := chunk (min n 240) n x (by omega) (by omega) h
     rw [b, blocks, ih _ _ (by omega) c]
 
-private def fast (t : Twin) :=
+def markedBytes (t : Twin) :=
   let n := t.main.count
   let x := t.marked
   if x &&& ones n = x then blocks (n / 240 + 1) n x else hits n x
 
-private theorem fastEq (t : Twin) :
+theorem markedBytesEq (t : Twin) :
     ((List.finRange t.main.count).filter fun i => byte t.marked i.val != 0).length =
-    fast t := by
-  unfold fast
+    markedBytes t := by
+  unfold markedBytes
   dsimp only
   split
   · rename_i h
@@ -86,7 +86,7 @@ theorem markedCount :
     (twins.map fun t =>
       ((List.finRange t.main.count).filter fun i => byte t.marked i.val != 0).length).sum =
       346389 := by
-  simp only [fastEq]
+  simp only [markedBytesEq]
   decide +kernel
 
 theorem laneCount : (twins.map fun t => t.main.count).sum = 576206 := by
