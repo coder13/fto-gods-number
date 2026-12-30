@@ -1975,3 +1975,24 @@ actual words and those finite checks is a separate obligation.
 The [249-block checkpoint](results/checkpoint248.log) accounts for
 637,375,305,359,116,800 difficult starts, leaving 518,345,067,225,358,080.
 [449 complete rows](results/deep248.log) matched with two deferred slots.
+
+## Physical entrance certificates
+
+[Slot31.allRoutes](../lean/Fto/Slot31.lean) proves the entrance
+condition for the first twenty-gather plan. The kernel checks all
+1,620 word and lift combinations. Each result holds for every legal
+corner arrangement and opposite centre colouring. For reflections the
+second corner sticker is read at the opposite tip of the same corner.
+[RouteAction.pullOther](../lean/Fto/RouteAction.lean) transports that
+pairing through every legal starting pullback. The
+[build](results/route-full.log) checks the plan relative to an arbitrary
+corner table. The complete-key condition and the empty intersection
+are still required even for this slot.
+
+[Header reconstruction](audit_headers.py) independently orders the
+balanced colourings and uses the native symmetry action to reconstruct
+the 78,975 and 170,783 failure sets from the database flags. All
+8,870,400 symmetry images and all 960 fixed columns agreed. The
+[first 281 short plans and 36 all-shape batches](results/headers280.log)
+match those headers exactly. These tests do not establish the flags
+or the output of each GPU intersection.

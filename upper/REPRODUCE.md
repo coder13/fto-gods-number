@@ -1510,3 +1510,44 @@ LEAN_NUM_THREADS=1 lake build Fto.PairedCensus Fto.RouteAction Fto
 
 The 143 anchor pages and 285 merge pages are checked in ordinary Lean
 modules. A build from the checked-in certificates needs no search files.
+
+### Native entrance check and header reconstruction
+
+The solver trace is only a word finder. Rebuild the first block and the
+pinned Cargo project as above. To reproduce the physical Lean certificate
+for slot 31, run from the repository root.
+
+```sh
+set -e
+cd upper
+rlib=$(ls target/release/deps/libomelettehedron-*.rlib | head -1)
+rustc --edition=2021 -O -C lto=fat -C panic=abort -C codegen-units=1 \
+  -L dependency=target/release/deps --extern omelettehedron="$rlib" \
+  route_trace.rs -o ../data/upper/route-trace
+cd ../data/upper
+./route-trace 31 >route31.txt
+python3 -B ../../upper/route_page.py route31.txt uniform-runs/r0.plans >Slot31.lean
+diff -u ../../lean/Fto/Slot31.lean Slot31.lean
+cd ../../lean
+LEAN_NUM_THREADS=1 lake build Fto.Slot31 Fto
+```
+
+The entry payload uses 69 bits per lift. From low to high it stores
+a ring ID in 5 bits, a ring shift in 7, a frame in 4, an index into
+the 24 relabellings in 5, and twelve four-bit tip indices. The kernel
+checks the maps, the ten-move budget and the normalized shape over all
+81 lifts. The list of routes is explicit. Regeneration against the plan
+connects these constants to the externally stored gathers.
+
+With the depth-16 database, anchors and block files in data/upper:
+
+```sh
+python3 -B ../../upper/audit_headers.py --until 281
+```
+
+This check enumerates balanced colourings by subsets. It reconstructs
+all 24 site and colour actions from the native symmetry tables and
+matches each to exactly one action in the solver file. It compares
+the full set of failure words in rank order and the 960 inverse corner
+columns against the beginning of every plan. This is complementary to
+the block ledger, which checks the variable-size per-slot records.

@@ -12,20 +12,21 @@ at every destination. No initial corner or B colour enters this map. -/
 def source (q : Route) (g : Symmetry.Index) (j : Site) :=
   pull q.word (Symmetry.pos g j)
 
-/-- The inverse position action on the normalized key is recorded by n.
-The two tip stickers may be interchanged, e.g. by a reflection. -/
+def other (mirror : Bool) (i : Tip) := if mirror then Algebra.flip i else i
+
+/-- A reflection changes the pairing of the two rows of corner
+stickers. It can read the second row at the opposite tip of the
+same corner. The first row still determines the B-centre gather. -/
 structure Tips (q : Route) (g : Symmetry.Index) (n : Perm) where
   srcTip : Gather
-  left : Tip → Fin 3
-  right : Tip → Fin 3
-  low : ∀ i, (left i).val < 2 ∧ (right i).val < 2
+  mirror : Bool
   sites : ∀ i,
-    source q g (tipSite 0 i) = tipSite (left i) (srcTip i) ∧
-    source q g (tipSite 1 i) = tipSite (right i) (srcTip i) ∧
+    source q g (tipSite 0 i) = tipSite 0 (srcTip i) ∧
+    source q g (tipSite 1 i) = tipSite 1 (other mirror (srcTip i)) ∧
     source q g (tipSite 2 i) = tipSite 2 (q.d (srcTip i))
-  labels : ∀ i j,
-    Symmetry.col g (solved (tipSite (left i) j)) = solved (tipSite 0 (n.inv j)) ∧
-    Symmetry.col g (solved (tipSite (right i) j)) = solved (tipSite 1 (n.inv j))
+  labels : ∀ j,
+    Symmetry.col g (solved (tipSite 0 j)) = solved (tipSite 0 (n.inv j)) ∧
+    Symmetry.col g (solved (tipSite 1 (other mirror j))) = solved (tipSite 1 (n.inv j))
 
 def Rings (u : State) (q : Route) (e : Lift) (g : Symmetry.Index) (d : Edge) :=
   ∀ r f i, let j := source q g (ringSite r f i)
@@ -50,6 +51,22 @@ theorem ringAction (h : Rings u q e g d) :
   rw [read,startRing _ valid]
   exact correct
 
+theorem pullOther (hs : legal (start u x ci e)) (b : Bool) (i : Tip) :
+    pullAt ci (other b i) = other b (pullAt ci i) := by
+  obtain ⟨a,_,_,hc⟩ := matchCorners (toFrame ⟨_,hs,.start rfl⟩) 0
+  have small : ∀ j, (tipSite 0 j).val < 24 ∧ (tipSite 1 j).val < 24 := by decide +kernel
+  have unique : ∀ j k, solved (tipSite 0 j) = solved (tipSite 0 k) →
+      solved (tipSite 1 j) = solved (tipSite 1 k) → j = k := by decide +kernel
+  unfold turns at hc
+  have pullEq (j) : cWord a j = pullAt ci j := by
+    apply unique
+    · rw [← tips a solved,hc _ (small j).1,startTip 0 (by decide)]
+    · rw [← tips a solved,hc _ (small j).2,startTip 1 (by decide)]
+  rw [← pullEq,← pullEq]
+  cases b
+  · rfl
+  · exact c_flip a i
+
 private theorem extract (t : Tips q g n) (hs : legal (start u x ci e))
     {s : State} (corner : Fibre.sameCorners s solved) {a : Block}
     (ha : run s (turns a) = endpoint u q g x ci e) :
@@ -64,8 +81,8 @@ private theorem extract (t : Tips q g n) (hs : legal (start u x ci e))
   have sourceEq (i : Tip) : n.val (cWord a i) = pullAt ci (t.srcTip i) := by
     have l := eq 0 i
     have r := eq 1 i
-    rw [corner _ (small _).1,(t.sites i).1,startTip _ (t.low i).1,(t.labels i _).1] at l
-    rw [corner _ (small _).2,(t.sites i).2.1,startTip _ (t.low i).2,(t.labels i _).2] at r
+    rw [corner _ (small _).1,(t.sites i).1,startTip 0 (by decide),(t.labels _).1] at l
+    rw [corner _ (small _).2,(t.sites i).2.1,startTip 1 (by decide),pullOther hs,(t.labels _).2] at r
     rw [unique _ _ l r,n.cancel]
   funext j
   let i := cWord (back a) j

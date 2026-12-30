@@ -449,6 +449,12 @@ uses four bit planes at once. The unchanged kernel checks cover rows
 account for 670,713,574,708,800,000 difficult starts. All 480 complete
 rows match the high-slot masks, counting two listed exceptions separately.
 
+**Completed.** [Slot 31](lean/Fto/Slot31.lean) has all twenty
+ten-turn routes proved for all 81 lifts and every legal completion.
+The [6,249-job build](upper/results/route-full.log) includes the
+reflected corner pairing. [Header reconstruction](upper/results/headers280.log)
+matched both failure sets and the corner columns through block 280.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
