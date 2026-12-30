@@ -443,6 +443,12 @@ tests left on the 13-turn pages. The 6,245-job build includes the
 [route transfer](lean/Fto/RouteAction.lean). Through [249 blocks](upper/results/checkpoint248.log)
 the external count reaches 637,375,305,359,116,800 difficult starts.
 
+**Completed.** The [accelerated row preparation](upper/fast_prepare.c)
+uses four bit planes at once. The unchanged kernel checks cover rows
+0 through 70. [265 external blocks](upper/results/checkpoint264.log)
+account for 670,713,574,708,800,000 difficult starts. All 480 complete
+rows match the high-slot masks, counting two listed exceptions separately.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

@@ -98,13 +98,14 @@ end {NS}.Scan{i}
 '''
 
 
-def prepare(i,folder,reserve):
+def prepare(i,folder,reserve,native):
     if shutil.disk_usage(ROOT).free < reserve * 2**30:
         raise RuntimeError('disk space below reserve before row '+str(i))
     start = time.monotonic()
     rows = [i]+sorted({path(i,m)[0] for m in range(16)}-{i})
     with (folder/f'row{i}.log').open('w') as out:
-        sp.run([sys.executable,'-B','../../upper/row_witness.py',str(i),
+        script = 'fast_prepare.py' if native else 'row_witness.py'
+        sp.run([sys.executable,'-B','../../upper/'+script,str(i),
                 '--scratch',str(folder.resolve())],cwd=ROOT.parent,stdout=out,check=True)
     for j in rows:
         compile_rank(j)
@@ -137,6 +138,8 @@ if __name__ == '__main__':
     p.add_argument('--first',required=True,type=int)
     p.add_argument('--until',required=True,type=int)
     p.add_argument('--retain',action='store_true')
+    p.add_argument('--native',action='store_true',
+                   help='prepare swap masks using the compiled fast-prep/route.so')
     p.add_argument('--pipeline',action='store_true',
                    help='prepare the next row during the current kernel check')
     p.add_argument('--reserve-gib',type=int,default=9)
@@ -152,15 +155,15 @@ if __name__ == '__main__':
             (d/name).mkdir(exist_ok=True,parents=True)
     if not a.pipeline:
         for i in range(a.first,a.until):
-            verify(*prepare(i,folder,a.reserve_gib),a.retain)
+            verify(*prepare(i,folder,a.reserve_gib,a.native),a.retain)
     else:
         other = ROOT/f'worker-{a.first}-alternate'
         other.mkdir(exist_ok=True)
         with ThreadPoolExecutor(max_workers=1) as worker:
-            future = worker.submit(prepare,a.first,folder,a.reserve_gib)
+            future = worker.submit(prepare,a.first,folder,a.reserve_gib,a.native)
             for i in range(a.first,a.until):
                 row = future.result()
                 if i+1 < a.until:
                     folder,other = other,folder
-                    future = worker.submit(prepare,i+1,folder,a.reserve_gib)
+                    future = worker.submit(prepare,i+1,folder,a.reserve_gib,a.native)
                 verify(*row,a.retain)

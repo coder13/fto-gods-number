@@ -1403,7 +1403,7 @@ preparation of one row with kernel checking of the previous one.
 set -e
 LEAN_NUM_THREADS=1 lake env python3 -B ../upper/scan_rows.py --first 1 --until 3 >../data/upper/bitroute/run1.log
 LEAN_NUM_THREADS=1 lake env python3 -B ../upper/scan_rows.py --first 3 --until 11 --pipeline --reserve-gib 10 >../data/upper/bitroute/run3.log
-awk '{print $1,$2,$3,$4,$5}' ../data/upper/bitroute/run{1,3}.log | diff - ../upper/results/row-inputs.log
+awk '{print $1,$2,$3,$4,$5}' ../data/upper/bitroute/run{1,3}.log | diff - <(head -10 ../upper/results/row-inputs.log)
 ```
 
 The digest includes the four bit planes for the source row, then those
@@ -1416,6 +1416,25 @@ keeps the check logs. Add `--retain` to save the individual compiled
 row theorems for import. A row theorem applies to a table agreeing with
 the listed rank inputs. A list of successful checks alone does not
 provide a single global Lean theorem.
+
+#### Optional acceleration of input preparation
+
+To replace just the Python bit swaps, compile the native helper locally
+on a little-endian host. From the repository root:
+
+```sh
+mkdir -p data/upper/fast-prep
+cc -std=c11 -O3 -fPIC -shared upper/fast_prepare.c -o data/upper/fast-prep/route.so
+cd lean
+LEAN_NUM_THREADS=1 lake env python3 -B ../upper/scan_rows.py --first 63 --until 71 --pipeline --native
+```
+
+The source and destination rank planes still come from the same input.
+Each move still gets its own Lean kernel comparison. Preparation time
+also includes compiling any previously unseen neighbouring rank rows.
+The checked input digests for the first 70 rows are recorded in
+[row-inputs.log](results/row-inputs.log). For the ten-row reproduction
+above use just the first ten lines of that log.
 
 ### GPU primitive and relative table checks
 
