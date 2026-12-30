@@ -23,7 +23,10 @@ parts of the proof.
 1. **Some side has rank at most nine.** A decreasing move on every
    nonterminal slot reaches a target in at most nine turns. A 23-turn
    solution from every needed target then suffices. The reported 33 proof
-   supplies that second statement externally. Its large radius-one BFS and
+   supplies that second statement externally. The
+   [domain inclusion proof](../lean/Fto/Trapezoid.lean) checks that the
+   actual target representatives meet its entrance condition. The large
+   radius-one BFS and
    final exceptional solutions have not been reproduced here. The
    [nonzero-ring reduction](../lean/Fto/SkipZero.lean) and
    [finish theorem](../lean/Fto/ExtendedFinish.lean) give a route to

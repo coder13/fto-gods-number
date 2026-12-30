@@ -1,3 +1,4 @@
+import Fto.Trapezoid
 import Fto.MixedJoin
 import Fto.ShortPaired
 import Fto.DeepRows
@@ -359,3 +360,10 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.ProductGraph.BitDownhill.mask32
 #print axioms Fto.Physical.KeyBatch.MixedJoin.allSolved
 #print axioms Fto.Physical.KeyBatch.MixedJoin.allTails
+#print axioms Fto.Physical.Trapezoid.partition
+#print axioms Fto.Physical.Trapezoid.monochrome
+#print axioms Fto.Physical.Trapezoid.geometry
+#print axioms Fto.Physical.Trapezoid.seeds
+#print axioms Fto.Physical.Trapezoid.domain
+#print axioms Fto.Physical.Trapezoid.base
+#print axioms Fto.Physical.Trapezoid.finish

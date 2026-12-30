@@ -425,6 +425,12 @@ The [GPU primitive check](upper/results/audit-q8.log) and the
 [201 blocks](upper/results/checkpoint200.log) the external tally reaches
 533,927,302,464,821,760 difficult starts, with no unlisted residual.
 
+**Completed.** [Trapezoid domain inclusion](lean/Fto/Trapezoid.lean)
+passed the kernel build (5,365 jobs). The 27 labels, including all
+cyclic edge relabellings, meet the published entrance rule. The 23-turn
+bound itself remains external on this route. The [217-block checkpoint](upper/results/checkpoint216.log)
+has 7,110,655 successes and one listed residual.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

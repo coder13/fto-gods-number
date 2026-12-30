@@ -1,0 +1,8 @@
+info: Fto.lean:363:0: 'Fto.Physical.Trapezoid.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:364:0: 'Fto.Physical.Trapezoid.monochrome' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:365:0: 'Fto.Physical.Trapezoid.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:366:0: 'Fto.Physical.Trapezoid.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:367:0: 'Fto.Physical.Trapezoid.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:368:0: 'Fto.Physical.Trapezoid.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:369:0: 'Fto.Physical.Trapezoid.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5365 jobs).

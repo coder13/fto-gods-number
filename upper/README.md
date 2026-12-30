@@ -1888,3 +1888,31 @@ rely on the running code.
 533,927,302,464,821,760 of the 1,155,720,372,584,474,880 difficult
 starts under the external checks. The [comparison](results/deep200.log)
 matched all 360 complete rows with one listed residual.
+
+## Matching the published trapezoid condition
+
+[Trapezoid.lean](../lean/Fto/Trapezoid.lean) implements the entrance
+condition from [sections 2 and 5 of the 33-move proof](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
+The kernel checks that the four A hexagons partition the 24 relevant
+sites and are monochromatic when solved. Each B turn cuts three
+hexagons. On each cut, the three moving and three stationary sites
+must be separately monochromatic. The rule permits every A turn.
+
+All 27 representative words obey this rule. Prefixing independent A
+turns realises the 81 edge relabellings. The prefix preserves the A
+sticker colours, so each subsequent cut test has the same answer.
+The resulting words witness membership with exact edge identities
+and exact A-centre colours. Transport to a suitable frame and back
+uses the existing physical symmetry lemmas. This proves the direction
+of inclusion needed to use the published computation. No identification
+by cardinalities alone is needed.
+
+[The build](results/trapezoid-lean.log) checks the conditional theorem
+`Trapezoid.finish`. Its explicit `PhaseTwo` premise asks that every
+reachable framed configuration matching this domain have a solution
+of at most 23 moves. The solution may use unrestricted moves. The
+independent Lean route via `Finish26` is still under development.
+
+The [217-block checkpoint](results/checkpoint216.log) covers
+571,047,091,879,749,120 difficult starts under the external checks.
+[All 389 complete rows](results/deep216.log) agree with the rank file.
