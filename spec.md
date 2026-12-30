@@ -462,6 +462,13 @@ checked 638,337 gathers in the first two example files. Through
 [329 blocks](upper/results/checkpoint328.log) 10,780,670 slots passed
 and two listed cases were deferred. All 603 completed rows agree.
 
+**Completed.** [GroupedSieve](lean/Fto/GroupedSieve.lean) proves the
+eight-corner filter preserves both the exact hits and their count under
+the 960-column permutation. The [6,265-job build](upper/results/grouped-lean.log)
+passed. At [361 blocks](upper/results/checkpoint360.log) 11,829,245
+slots passed and three were deferred. All [664 complete rows](upper/results/deep360.log)
+matched with no other missing slots.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

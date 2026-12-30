@@ -2026,3 +2026,29 @@ At [329 blocks](results/checkpoint328.log) the cumulative external
 comparison accounts for 787,495,635,705,761,280 difficult starts.
 [All 603 complete rows](results/deep328.log) matched. Both outstanding
 slots are among the fifteen deferred rank-ten representatives.
+
+## Eight-corner summaries
+
+[FoldEight](../lean/Fto/FoldEight.lean) proves that a set bit in a
+32-bit mask leaves its byte marked in the summary. The summary remains
+marked after intersection if the same corner survives every gather.
+Thus the four-bit gate for that word cannot skip a survivor.
+[GroupedSieve](../lean/Fto/GroupedSieve.lean) proves bit equality and
+equality of survivor counts with the ungrouped scan after reordering.
+It also covers the unconditional exact scan of plans with up to eight
+gathers. The [column permutation](../lean/Fto/Q8Order.lean) comes from
+the CUDA source. To regenerate it from the repository root, run
+
+```sh
+python3 -B upper/q8_order.py >lean/Fto/Q8Order.lean
+```
+
+The [build](results/grouped-lean.log) checks the implication from
+a correct scatter and empty scan to the 32-turn bound for that fibre
+given its routes and complete-key certificates. Evaluating the actual
+intersection results still requires external computation.
+
+At [361 blocks](results/checkpoint360.log) the external comparison
+accounts for 839,631,607,847,470,080 difficult starts. The first
+[664 complete rows](results/deep360.log) matched the rank table with
+three deferred slots, all on the existing exception list.
