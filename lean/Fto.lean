@@ -1,3 +1,5 @@
+import Fto.ReturnBase
+import Fto.RemainingBound
 import Fto.ReturnShort
 import Fto.PairNine
 import Fto.CompletedKeys
@@ -178,3 +180,13 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ReturnShort.distinctKeys
 #print axioms Fto.Physical.KeyBatch.ReturnShort.everyShift
 #print axioms Fto.Physical.KeyBatch.ReturnShort.reduce32
+
+#print axioms Fto.Physical.KeyBatch.elevenBound
+#print axioms Fto.Physical.KeyBatch.Union.exceptionBound
+
+#print axioms Fto.Physical.KeyBatch.ManyMerge.noDuplicates
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.throughTwelve
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.reachedSize
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.primaryCoverage
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.firstCensus
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.firstBound

@@ -141,8 +141,16 @@ checks every shift for 79,725 internally distinct keys. The twelve-turn
 [PairNine](lean/Fto/PairNine.lean) proves a triple criterion conditional
 on a complete difference table. The full Lean build passed 2,039 jobs.
 
-**In progress.** Certify the four-way merge, extend the return-path
-intersections and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
+[ReturnBase](lean/Fto/ReturnBase.lean) checks 1,716,798 distinct keys
+in a four-way merge. All shifts solve on 1,263,509 keys. The other
+453,289 keys have at most 32 exceptional shifts each. [KeyBound](lean/Fto/KeyBound.lean)
+bounds the full short family by 4,065,600 and the possible exceptions
+by 2,802,091 after subtracting the census. The full build passed 2,461
+jobs. [External replay](upper/results/ret7-audit13.log) through 13 turns
+leaves 928,292 shifts on the fourth list.
+
+**In progress.** Certify additional pairs of return-path solutions
+and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

@@ -678,3 +678,16 @@ python3 "$u/return_pages.py" 11
 The optional limit in the tails command includes both ordinary paths
 and paths with first returns. The primary --returns mode emits only
 paths containing a return.
+
+For the four-way merge and alternate witnesses, continue in data/upper.
+
+```sh
+python3 "$u/return_pages.py" 12
+python3 "$u/return_merge.py" >return-merge.log
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.ReturnBase)
+(
+    cd returns7
+    ../key_search 13 1 11 --tails 7 >tails13.log
+    python3 "$u/audit_tails.py" --expected 453289 13 >audit13.log
+)
+```

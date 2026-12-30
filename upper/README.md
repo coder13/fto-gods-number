@@ -826,3 +826,21 @@ and all their shifts. For the 453,289 additional length-12 keys, the
 [alternate-word search](results/ret7-tails12.log) and [independent
 audit](results/ret7-audit12.log) find 144,351 complete keys with
 9,851,060 remaining shifts across the rest.
+
+[ManyMerge](../lean/Fto/ManyMerge.lean) accepts any number of input
+streams. Each packed output lane must select a live source from the
+same ring. Strict order across and within [155 output pages](results/return-merge.log)
+and equality of lengths then prove there were no duplicate inputs.
+The [combined census](../lean/Fto/ReturnBase.lean) now gives 1,263,509
+distinct balanced keys with a 22-move solution for every A shift.
+All 1,716,798 keys across the four input lists have at most 32 specified
+exceptions each. [KeyBound](../lean/Fto/KeyBound.lean) bounds the
+eleven-label key space by partitioning first by ring and then by the
+next colour. The kernel checks all 256 combinations of remaining quotas.
+In particular, a duplicate-free list of balanced short keys with an
+unsolved shift can have at most 2,802,091 entries.
+
+The [13-turn extension](results/ret7-tails13.log) of the return search
+and [replay](results/ret7-audit13.log) leave 928,292 shifts on 32,141
+keys of the fourth list. The remaining 421,148 keys pass the external
+intersection test.

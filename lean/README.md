@@ -301,3 +301,12 @@ of 79,725 internally distinct keys found using excursions. Its reduction
 skips both this list and the previous union. [PairNine](Fto/PairNine.lean)
 gives a triple certificate conditional on a complete table of differences
 between the 2,489 nine-turn misses.
+
+[ReturnBase](Fto/ReturnBase.lean) proves the four input lists jointly
+duplicate-free by a [generic merge checker](Fto/ManyMerge.lean).
+`ReturnUnion.firstCensus` covers all shifts on 1,263,509 keys and
+`primaryCoverage` gives a 32-exception guarantee across 1,716,798 keys.
+[KeyBound](Fto/KeyBound.lean) checks a multinomial recurrence and proves
+the upper limit of 4,065,600 distinct balanced keys on the eleven labels.
+[RemainingBound](Fto/RemainingBound.lean) subtracts any certified list
+of keys from this limit.
