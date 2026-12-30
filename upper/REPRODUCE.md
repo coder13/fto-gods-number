@@ -1223,3 +1223,28 @@ python3 -B "$u/two_anchor.py"
 python3 -B "$u/duo_census.py"
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.DuoCensus Fto)
 ```
+
+### Shallow descent audit
+
+Use cover.bin and mask0.bin from the projection run above. From the
+repository root run the C++ checker, then the CUDA scan on a
+little-endian host. The scan needs about 2.85 GB of available device
+memory. It writes a 2,063,846,400-byte ranks.bin in the working directory.
+
+```sh
+c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic upper/check_actions.cpp -o data/upper/check-actions
+data/upper/check-actions data/upper/cover.bin
+cp upper/results/targets.txt data/upper/
+nvcc -std=c++17 -O3 -arch=sm_86 upper/descent.cu -o data/upper/descent
+cd data/upper
+./descent
+sha256sum cover.bin mask0.bin targets.txt ranks.bin
+```
+
+The input tables are checked separately by check_actions.cpp. The scan
+then looks for one downhill move per shallow slot, including those
+initialized by CPU searches. It does not need shortest-path optimality
+or the label masks. The 32-bit word at row q packs eight slots 8q to
+8q+7 in increasing nibble order. Device memory and timings can vary.
+Compare the twelve layer counts, the three set checks, failures and
+hashes to [the recorded run](results/descent.log).

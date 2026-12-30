@@ -1441,3 +1441,48 @@ python3 -B upper/seed_graph.py > lean/Fto/SeedGraph.lean
 The small shuffle literal has a generator in
 [UnshuffleData](../lean/Fto/UnshuffleData.lean). These generators supply
 witnesses. Their correctness is unnecessary for the Lean theorems.
+
+## Eliminating target zero and auditing the shallow ranks
+
+[SkipZero](../lean/Fto/SkipZero.lean) proves that a path entering
+target zero from outside must meet target eight first. A start already
+at zero reaches eight in one turn. Keep all 27 descent seeds and demand
+23-turn finishes only for labels 1–26. No extra rank-ten work is needed.
+The correspondence from target labels to the two nonzero ranges of
+ring keys is checked in [Finish26](../lean/Fto/Finish26.lean).
+
+[Reduced32](../lean/Fto/Reduced32.lean) combines this shortcut with the
+concrete projection. Here is the kernel-checked breakdown for the
+23-turn obligation. The 22-turn checks used for rank ten are separate.
+
+| Rings | All shifts already covered | At most 32 shifts left per key | Other keys |
+| --- | ---: | ---: | ---: |
+| 1–11 | 1,758,015 | 1,135,646 | 1,171,939 |
+| 12–26 | 1,628,054 | 0 | 3,915,946 |
+
+[NonzeroKeys](../lean/Fto/NonzeroKeys.lean) retains 150 pages after
+dropping 24 pages of ring zero. This discards 273,786 already verified
+keys and removes the need to finish the other 95,814 on that ring.
+[Tail23](../lean/Fto/Tail23.lean) uses the 13-turn anchors and ten
+subgroup turns. There are at most 36,340,672 remaining individual
+shift tests on these anchored keys, compared to 933,120 shifts per
+key without the reduction. An extra list of keys solved in 23 can
+further reduce these obligations.
+
+The external [descent audit](results/descent.log) finds a strictly
+decreasing move on all 4,102,607,604 slots of ranks 1–9. It checks
+equality of the three remaining layers with the 27 targets, the
+25,085,166 slots of mask0.bin and the three exceptional slots. The
+[independent host check](results/check-actions.log) reconstructs all
+factors of the move calculation from the physical tables, including
+the order of the edge triples, reversal parity and frame orientations.
+Seven choices of normalizing frame differ by a symmetry of the
+destination centre pattern. Both choices map to the same projection
+class after the corresponding edge transformation. See
+[the reproduction steps](REPRODUCE.md#shallow-descent-audit).
+These are external audits. The Lean kernel has not checked the rank file.
+
+The [first scan](results/blocks032.log), [refinement](results/refine032.log)
+and [latest all-shape batch](results/all26-33.log) pass all 1,081,344
+consecutive slots through block 32. The [overlap-adjusted total](results/fullmass032.log)
+is 87,916,954,143,628,800 difficult starts under the external assumptions.

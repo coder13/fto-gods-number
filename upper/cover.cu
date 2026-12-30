@@ -144,15 +144,8 @@ __global__ void gather(const U *d, const B *mask, uint2 *out, U *n) {
                 out[h] = make_uint2(i, mask[i]);
         }
 }
-int main() {
-    setbuf(stdout, nullptr);
-    auto begin = std::chrono::steady_clock::now();
-    auto tick = [&](const char *msg, int a, int b) {
-        GPU(cudaGetLastError());
-        GPU(cudaDeviceSynchronize());
-        printf("%s %d %d time %.2f\n", msg, a, b,
-               std::chrono::duration<double>(std::chrono::steady_clock::now() - begin).count());
-    };
+constexpr U blocks = (N + 255) / 256, batch = 8192;
+template <class Tick> U *buildRanks(U *&t, size_t required, Tick tick) {
     std::vector<U> raw(TEST + 16384 * 17);
     FILE *f = fopen("cover.bin", "rb");
     CHECK(f);
@@ -168,14 +161,13 @@ int main() {
     size_t freeB, totalB;
     GPU(cudaMemGetInfo(&freeB, &totalB));
     printf("free %zu total %zu\n", freeB, totalB);
-    CHECK(freeB > 6800000000ULL);
-    auto t = alloc<U>(raw.size());
+    CHECK(freeB > required);
+    t = alloc<U>(raw.size());
     GPU(cudaMemcpy(t, raw.data(), 4 * raw.size(), cudaMemcpyHostToDevice));
     U *d = alloc<U>(N);
     GPU(cudaMemset(d, 255, 4ull * N));
     init<<<(SEEDS + 255) / 256, 256>>>(t, d, nullptr, 0);
     B *p = alloc<B>(N);
-    constexpr U blocks = (N + 255) / 256, batch = 8192;
     for (U k = 6; k <= 11; k++) {
         for (U a = 0; a < blocks; a += batch)
             advance<<<std::min(batch, blocks - a), 256>>>(t, d, p, k, a * 256);
@@ -197,6 +189,21 @@ int main() {
         CHECK(c[k] == slots[k] && c[16 + k] == weights[k]);
     }
     CHECK(c[15] == 0);
+    return d;
+}
+#ifndef FTO_COVER_LIBRARY
+int main() {
+    setbuf(stdout, nullptr);
+    auto begin = std::chrono::steady_clock::now();
+    auto tick = [&](const char *msg, int a, int b) {
+        GPU(cudaGetLastError());
+        GPU(cudaDeviceSynchronize());
+        printf("%s %d %d time %.2f\n", msg, a, b,
+               std::chrono::duration<double>(std::chrono::steady_clock::now() - begin).count());
+    };
+    U *t;
+    U *d = buildRanks(t, 6800000000ULL, tick);
+    FILE *f;
     B *mask = alloc<B>(8ull * N);
     uint2 *result = alloc<uint2>(TAIL);
     U *n = alloc<U>(1);
@@ -230,3 +237,4 @@ int main() {
         tick("saved", pass, h);
     }
 }
+#endif

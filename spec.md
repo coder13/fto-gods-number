@@ -338,11 +338,20 @@ the two-sided join for 18 exceptional slots. All 4,841 build jobs passed.
 [The first 26 blocks](upper/results/fullmass025.log) cover
 66,742,070,383,848,960 difficult starts under the external assumptions.
 
-**In progress.** Audit downhill moves, extend coverage over rank ten,
-and certify further anchors for the finish. The global bound is open.
+[Reduced32](lean/Fto/Reduced32.lean) eliminates target zero.
+All 4,851 Lean jobs passed. Of 9,609,600 nonzero ring keys, 3,386,069
+have a full finish in at most 23. A further 1,135,646 require at most
+32 individual shifts each. The external [scan](upper/results/descent.log)
+finds a descending move for every shallow nonterminal, and the
+[host checker](upper/results/check-actions.log) verifies the physical
+transition factors. The [first 33 blocks](upper/results/fullmass032.log)
+cover 87,916,954,143,628,800 difficult starts under the external checks.
 
-**Next.** Discharge the three premises in `downhill32`. These concern
-shallow descent, 23-turn targets and 32-turn nondeferred rank-ten fibres.
+**In progress.** Extend the rank-ten search and discharge further
+23-turn shifts with alternate witnesses. The global bound remains open.
+
+**Next.** Connect the audited ranks to the Lean descent premise, finish
+the nonzero keys and check all nondeferred rank-ten fibres.
 
 **Acceptance checks.** All seven CPU CTest cases passed after the directory
 change. For the upper-bound work, require the exact projection histogram,

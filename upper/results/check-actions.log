@@ -1,0 +1,11 @@
+Internal move order as (physical move, rotation) (7,0) (15,0) (9,0) (1,0) (13,0) (5,0) (3,0) (11,0) (8,11) (0,5) (6,7) (14,10) (4,6) (12,9) (10,8) (2,4)
+Witness differs at centre 325, Lean move 14, destination 768
+Witness differs at centre 523, Lean move 0, destination 627
+Witness differs at centre 624, Lean move 0, destination 768
+Witness differs at centre 627, Lean move 4, destination 627
+Witness differs at centre 627, Lean move 12, destination 627
+Witness differs at centre 768, Lean move 4, destination 768
+Witness differs at centre 768, Lean move 12, destination 768
+22329 CL entries use the exact CentreGraph witness; 7 differ by a centre stabilizer
+CL and CentreGraph verified for 22336 transitions, 1396 orbit weights and 288 witnesses
+Verified all 5913600 EM, 8870400 REL, 8870400 POS, 384 BIT and 369600 REF entries

@@ -168,4 +168,12 @@ theorem sixteenBound (xs : List Entry) (nd : xs.Nodup)
   exact fun x hx => ⟨(by decide : ∀ k : RingId, Family.required .eleven k = false →
     k.val ∈ [0,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]) x.1 (ok x hx).1,(ok x hx).2⟩
 
+theorem fifteenBound (xs : List Entry) (nd : xs.Nodup)
+    (ok : ∀ x ∈ xs, Family.required .fifteen x.1 = true ∧ balanced x.2) :
+    xs.length ≤ 5544000 := by
+  refine Nat.le_trans (ringBound [12,13,14,15,16,17,18,19,20,21,22,23,24,25,26] xs nd ?_)
+    (by decide)
+  exact fun x hx => ⟨(by decide : ∀ k : RingId, Family.required .fifteen k = true →
+    k.val ∈ [12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]) x.1 (ok x hx).1,(ok x hx).2⟩
+
 end Fto.Physical.KeyBatch
