@@ -1,3 +1,5 @@
+import Fto.Certified
+import Fto.Canonical
 import Fto.Mass
 import Fto.Sliced
 import Fto.Slots
@@ -69,3 +71,11 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 
 #print axioms Fto.Mass.fractional
 #print axioms Fto.Mass.incidence
+
+#print axioms Fto.Symmetry.orbit_iff
+#print axioms Fto.Symmetry.distinct
+#print axioms Fto.Canonical.exactly48
+#print axioms Fto.Canonical.orbit_iff
+#print axioms Fto.Certified.size
+#print axioms Fto.Certified.images
+#print axioms Fto.Certified.tenLabels

@@ -34,8 +34,12 @@ The native orbit check passed. Lean checks packed replay soundness and a
 [fractional counting bound](upper/MASS.md). The depth-16 GPU pass leaves
 7,981,643,887,461 positions unchecked on ten labels.
 
-**In progress.** Produce and check the direct words for this union. Missing or timed-out cases
-stay open. No global bound of 32 follows from the current calculations.
+Lean checked 157,254 explicit solutions in 39 packed batches and their
+symmetry images. [The independent check](upper/results/words.log) recovered
+the 7,476,480 fixed-corner positions from the committed proof inputs.
+
+**In progress.** Search for 22-turn finishes allowing a return through
+positions outside the original domain. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

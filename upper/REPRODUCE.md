@@ -236,3 +236,25 @@ Repeat with prefix depth 14 or 15 as needed. Preparing queries retains up
 to 24 routes per side and skips starters at simultaneous depth eleven.
 Repeated recovery never replaces an existing cache entry. Missing words
 need a separate search. None of these optimizations affect the Lean replay.
+
+## Verifying or rebuilding the packed certificates
+
+To audit the committed inputs directly, run `python3 upper/check_words.py`
+from the repository root. This replays each lane in the native model and
+counts disjoint orbits. Optionally pass `data/upper` to compare the starts
+and individual orbit sizes with extended.txt and remaining.txt generated
+by the combined closure check.
+
+To regenerate the split modules, use the data directory. First complete the
+extended search and any GPU recovery above. Give the solver a Unix cutoff
+for the remaining representatives. Run the generation commands from a
+separate checkout when comparing against the original solution choices.
+
+```sh
+"$bin/solve-list" remaining.txt "$CUTOFF_UNIX" 0 56714 --rescue 56714 2695680 >remaining.tsv
+cd "$root/lean"
+python3 "$u/sliced.py" ../data/upper/extended.txt --namespace Extended --split Fto/Words >Fto/Extended.lean
+python3 "$u/sliced.py" ../data/upper/remaining.txt --namespace Remaining --split Fto/Words >Fto/Remaining.lean
+LEAN_NUM_THREADS=2 lake build
+python3 "$u/check_words.py" ../data/upper
+```

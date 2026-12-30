@@ -80,7 +80,8 @@ weight 2,688. The minimum-weight choice uses labels
 6. The extended filter has 4,980 non-corner configurations in 100,540
    full-state orbits. [solve_list.rs](solve_list.rs) caches one solution per
    representative and verifies it. Any setup move on a retry counts toward
-   32. A timeout gives no certificate.
+   32. All 100,540 have now passed [native replay](results/extended-replay.log)
+   and [Lean verification](../lean/Fto/Extended.lean).
 
 ### Counting the unresolved positions
 
@@ -322,3 +323,22 @@ of the 2,695,680 positive-choice positions. At [depth 16](results/transfer16.log
 position can still have a short solution. [fibres.rs](fibres.rs) checks
 whether grouping B-colourings under the corner action would avoid this
 test. None of the 1,782 groups were wholly covered at [depth 16](results/fibres16.log).
+
+## Checked words for both lists
+
+The [GPU search](witness.cu) returns full prefixes for specific requests.
+[recover.rs](recover.rs) reconstructs the A-only suffix, changes frames and
+checks the moves on all 72 stickers. Prefix depth 12 yielded words for
+[143,864 representatives](results/recovery12.log) and depth 14 for
+[154,014](results/recovery14.log) of the 154,326 with ten-turn entrances.
+Separate direct searches and previously checked words completed both lists.
+Cache insert counts depend on timing.
+
+The [Lean proofs](../lean/Fto/Certified.lean) now cover every submitted word
+and its symmetry images. The [standalone audit](check_words.py) reads the
+committed bytes, replays the words and reconstructs the disjoint canonical
+orbits. It found [157,254 distinct representatives](results/words.log)
+spanning 7,476,480 fixed-corner positions. The maximum submitted length is
+32. The group action and 48-way canonicalization are proved in Lean. The
+distinct counts and the correspondence with the phase-one enumeration
+are checked externally. The universal 22-turn finish is still open.

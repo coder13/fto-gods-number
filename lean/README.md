@@ -2,8 +2,7 @@
 
 Use the version in [lean-toolchain](lean-toolchain). From this directory run
 `LEAN_NUM_THREADS=2 lake build`. No mathlib or external table files are
-needed to check the committed proofs. A first build checks 24 batches of
-explicit solutions. Use `lake build Fto.Reduction Fto.Counting` for just the
+needed to check the committed proofs. A first build checks both the original words and the 39 packed batches. Use `lake build Fto.Reduction Fto.Counting` for just the
 short reduction and counting arguments.
 
 ## What the kernel checks
@@ -144,3 +143,29 @@ It also gives an ordinary kernel checker for packed solution words with
 at most 32 turns. [Deepest.lean](Fto/Deepest.lean) checks two example
 solutions from the published computation. The examples' restricted layer
 numbers and optimality are outside the Lean claims.
+
+## Direct certificates for the ten-label reduction
+
+[Sliced.lean](Fto/Sliced.lean) proves that a column of packed bytes can
+replay up to 4,096 independent words in parallel. A lane has one byte per
+site. Masked arithmetic selects the move for that lane or leaves it alone.
+The proof shows this agrees with single-state replay for every lane.
+The 39 batches in [Words](Fto/Words/) use `decide +kernel`. Each proof
+checks the move limit, permutation updates and final frame.
+
+[Extended](Fto/Extended.lean) includes 100,540 lanes for the ten-label
+reduction. [Remaining](Fto/Remaining.lean) adds 56,714 lanes for starts
+with few certified ten-turn outcomes after removing duplicate orbits.
+[Certified.images](Fto/Certified.lean) gives the bound for each listed
+state and every symmetry image, independent of all search code.
+[Symmetry](Fto/Symmetry.lean) proves the six-generator action on bounded
+states is exactly the table of 12 rotations times 48 relabelings.
+[Canonical](Fto/Canonical.lean) proves that for legal representatives,
+one rotation per relabeling puts the first four sites in solved order.
+Different indices can yield the same image.
+
+The count of distinct positions is verified by
+[check_words.py](../upper/check_words.py) outside Lean. The table-to-puzzle
+comparison and both finish hypotheses in `Certified.tenLabels` remain
+open in Lean. A verified word gives an upper bound for its starting state.
+It need not be a shortest solution.

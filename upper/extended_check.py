@@ -55,6 +55,9 @@ def main():
     if mode=='combined':
         join('bases.txt','thin-bases.txt','combined-bases.txt',144)
         join('extended.txt','thin-reps.txt','combined.txt',2928)
+        extra=set(Path('thin-reps.txt').read_text().splitlines())-set(Path('extended.txt').read_text().splitlines())
+        assert len(extra)==56714
+        Path('remaining.txt').write_text(''.join(s+'\n' for s in sorted(extra)))
     infile,repfile,num,expected={
         'extended':('bases.txt','extended.txt',4980,100540),
         'thin':('thin-bases.txt','thin-reps.txt',2952,59642),

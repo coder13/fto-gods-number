@@ -1,0 +1,8 @@
+Extended 100540 canonical positions 4780800 orbit sizes [(1, 2), (3, 6), (6, 10), (8, 28), (12, 148), (16, 44), (24, 1520), (48, 98782)]
+lengths [(17, 1), (18, 7), (19, 29), (20, 224), (21, 1168), (22, 4828), (23, 12316), (24, 12467), (25, 4582), (26, 1937), (27, 4722), (28, 11035), (29, 19851), (30, 21145), (31, 6127), (32, 101)]
+sha256 of native starting rows in order eabd02d585940c60128fd164dc719a78ce6f0842d5da10c67e11b91d58699e0b
+Remaining 56714 canonical positions 2695680 orbit sizes [(6, 24), (12, 216), (24, 742), (48, 55732)]
+lengths [(19, 1), (20, 2), (21, 31), (22, 126), (23, 382), (24, 551), (25, 542), (26, 1140), (27, 3022), (28, 7468), (29, 14036), (30, 17064), (31, 8326), (32, 4023)]
+sha256 of native starting rows in order b11bbb9231dd82c9a4007f29992a823a1febd7c85ed59d644b07bc0bbf208962
+distinct representatives 157254 complete bases 7788 canonical positions 7476480
+sha256 of sorted 36-byte base rows 9ba08a9792a41c5753c3bfc2e7740d6c1c8a79686891dcda9f1546d9f9e86e0b
