@@ -978,3 +978,28 @@ cmp fold40-direct.log fold40-transport.log
 cmp fold40-direct-left.txt fold40-left.txt
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ExtendedRoutes Fto.LongFamily Fto)
 ```
+
+### Remaining shifts on the seven-turn return list
+
+Run from data/upper using the earlier reverse_run function with its
+original three input files. Keep the order of those files. The committed
+Lean pages can be verified separately without these search inputs.
+
+```sh
+(cd returns7 && python3 "$u/tail_requests.py" --depth 13 --native-only --expected 928292 >targets13.log)
+reverse_run 4 4 returns7/native13/targets.txt returns7/rev4
+reverse_run 6 5 returns7/rev4-left.txt returns7/rev6
+reverse_run 8 7 returns7/rev6-left.txt returns7/rev8
+reverse_run 10 7 returns7/rev8-left.txt returns7/rev10
+test ! -s returns7/rev10-left.txt
+for n in 4 6 8 10; do
+    cmp "returns7/rev$n.log" "$u/results/ret7-reverse$n.log"
+done
+(
+    cd returns7 || exit 1
+    python3 "$u/tail_pages.py" --returns >compact.log
+    python3 "$u/tail_pages.py" --returns rev4.tsv rev6.tsv rev8.tsv rev10.tsv >return-groups.log
+    cmp return-groups.log "$u/results/ret7-groups.log"
+)
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ReturnComplete Fto)
+```

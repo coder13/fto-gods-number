@@ -1,0 +1,4 @@
+anchors 6142294
+requests 15838 solved 15544 left 294 endpoints 36824619 tests 8583592
+solved 15544 left 294 lengths [(18, 6), (19, 37), (20, 354), (21, 2066), (22, 13081)]
+sha256 bcdda38d99fb3a3e81f829a4de0dc3dcf1b9bd5d40c9c3b1a27b271f906ea381

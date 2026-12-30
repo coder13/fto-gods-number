@@ -1,3 +1,4 @@
+import Fto.ReturnComplete
 import Fto.ExtendedRoutes
 import Fto.LongFamily
 import Fto.EntranceStep
@@ -233,3 +234,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.LongFamily.page
 #print axioms Fto.Physical.KeyBatch.LongFamily.remainingBound
 #print axioms Fto.Physical.KeyBatch.LongFamily.reduce32
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.completeCensus
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.remainingBound
+#print axioms Fto.Physical.KeyBatch.ReturnUnion.complete32

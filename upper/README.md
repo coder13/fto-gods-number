@@ -1121,3 +1121,21 @@ For a key on the latter labels, one verified twelve-turn word suffices.
 theorem for every shift of that key. The reduction needs a 23-turn proof
 for each unlisted long key, a 22-turn proof on the short family and the
 single entrance inclusion.
+
+## Every shift of the 1,716,798 short keys through twelve
+
+The 76,315 unmarked twelve-turn keys have 32 possible exceptions apiece.
+The depth-thirteen native solutions cover 1,513,788 of those 2,442,080
+shifts. Reverse search [recovered 912,454](results/ret7-reverse4.log)
+of the remaining 928,292 in the first pass. The next three passes found
+[15,544](results/ret7-reverse6.log), [291](results/ret7-reverse8.log)
+and [three](results/ret7-reverse10.log) more.
+
+[ReturnClosure](../lean/Fto/ReturnClosure.lean) connects each compacted
+row to its original key. The kernel checks all [274 packed groups](results/ret7-groups.log)
+through 46 bundles. [ReturnComplete](../lean/Fto/ReturnComplete.lean)
+combines these witnesses with the previous pair and subgroup proofs.
+Every shift of 1,716,798 distinct balanced keys now has a solution of at
+most 22 moves. Any list of distinct exceptional short keys therefore has
+length at most 2,348,802. The coverage theorem does not require the
+external search to have found every possible twelve-turn word.

@@ -52,22 +52,23 @@ def subgroup():
     return ids,words
 
 
-def sparse():
+def sparse(returns=False):
     for k in range(1,12):
         raw=Path(f'key{k}-12.bin').read_bytes()
         rec=[x for x in iter_unpack('<12sQQB',raw) if x[2]>>48==1]
         for j in range(0,len(rec),WIDTH):
             tag=f'{k:02}_{j//WIDTH}'
             page=rec[j:j+WIDTH]
-            text=(SRC/'Keys'/('U'+tag+'.lean')).read_text()
+            key=('W' if returns else 'U')+tag
+            text=(SRC/'Keys'/(key+'.lean')).read_text()
             cols=re.findall('0x([a-f0-9]+)',text)
             assert len(cols)==19
             flags=bytes.fromhex(cols[-5])[::-1]
             assert len(flags)==len(page) and max(flags)==1
-            yield k,tag,[i for i,m in enumerate(flags) if not m],page
+            yield k,('R' if returns else '')+tag,key,[i for i,m in enumerate(flags) if not m],page
 
 
-def scatter(k,tag,indices,page):
+def scatter(k,tag,key,indices,page):
     dense=[page[i] for i in indices]
     n=len(dense)
     steps=[]
@@ -86,9 +87,9 @@ def scatter(k,tag,indices,page):
         shift=bytes(A.index(m) for m in pad(unpack(a),12))
         pairs.append(bytes(x+16*y for x,y in zip(shift,unpack(w))))
     with changed(OUT/('S'+tag+'.lean')):
-        print('import Fto.Scatter\nimport Fto.Keys.U'+tag)
+        print('import Fto.Scatter\nimport Fto.Keys.'+key)
         print(HEADER)
-        print(f'def S{tag} : Scatter := ⟨U{tag},⟨{k},{n},#[')
+        print(f'def S{tag} : Scatter := ⟨{key},⟨{k},{n},#[')
         print(',\n'.join('  '+packed(c) for c in zip(*(x[0] for x in dense)))+'],')
         print('  '+packed(x[3] for x in dense)+', [')
         print(',\n'.join('  '+packed(c) for c in zip(*pairs))+']⟩, [')
@@ -97,21 +98,21 @@ def scatter(k,tag,indices,page):
         print(END)
 
 
-def compact():
+def compact(returns=False):
     OUT.mkdir(exist_ok=True)
     ns=[]
-    for k,tag,idx,page in sparse():
-        scatter(k,tag,idx,page)
+    for k,tag,key,idx,page in sparse(returns):
+        scatter(k,tag,key,idx,page)
         ns.append(len(idx))
-    assert sum(ns)==66385
+    assert sum(ns)==(76315 if returns else 66385)
     print('pages',len(ns),'min',min(ns),'max',max(ns),'total',sum(ns))
 
 
 
 
-def prefix_data(requested):
+def prefix_data(requested,depth):
     options={x:[] for x in requested}
-    data=Path('tails-14-1-11.bin').read_bytes()
+    data=Path(f'tails-{depth}-1-11.bin').read_bytes()
     for k,b,a,w,f,mask in iter_unpack('<B12sQQBI',data):
         if (k,b) in options:
             options[k,b].append((a,unpack(w),f,mask))
@@ -187,41 +188,56 @@ def bundle(tag,names):
         print(END)
 
 
-def catalogue(tags):
+def catalogue(tags,returns=False):
     names=['B'+t for t in tags]
-    with changed(SRC/'TailList.lean'):
-        print('import Fto.TripleList')
+    module='ReturnTailList' if returns else 'TailList'
+    source='ReturnPairList' if returns else 'TripleList'
+    namespace='ReturnTwelve' if returns else 'Sparse'
+    stages='pairs' if returns else 'triples'
+    with changed(SRC/(module+'.lean')):
+        print('import Fto.'+source)
         for part in names:
             print('import Fto.Tails.'+part)
         print(HEADER)
-        print('namespace Sparse')
+        print('namespace '+namespace)
         print('def bundles : List TailBundle := ['+', '.join(names)+']')
-        print('theorem connected : bundles.map TailBundle.stage = triples := by rfl')
+        print(f'theorem connected : bundles.map TailBundle.stage = {stages} := by rfl')
         print('theorem everyBundle : ∀ b ∈ bundles, b.Ready := by')
         print('  simp [bundles,')
         print('    '+', '.join(n+'OK' for n in names)+']')
-        print('end Sparse')
+        print('end '+namespace)
         print(END)
 
 
-def direct(folders,limit):
-    pages=list(sparse())[:limit]
-    options=prefix_data({(k,page[i][0]) for k,_,idx,page in pages for i in idx})
+def direct(folders,limit,returns=False):
+    pages=list(sparse(returns))[:limit]
+    options=prefix_data({(k,page[i][0]) for k,_,_,idx,page in pages for i in idx},
+                        13 if returns else 14)
     extra={}
-    if folders==['archive']:
-        from final_words import read
-        extra=read()
-        folders=[]
+    from final_words import read
     for folder in folders:
-        for key,v in answers(Path(folder)):
+        path=Path(folder)
+        if folder=='archive':
+            assert not returns
+            entries=read().items()
+        elif path.suffix=='.tsv':
+            entries=read(path).items()
+        else:
+            entries=answers(path)
+        for key,v in entries:
             assert key not in extra
             extra[key]=v
+    del entries
     print('extra',len(extra),'inputs',len(options),flush=True)
     ids,words=subgroup()
     n=missing=0
-    for k,tag,idx,page in pages:
+    for k,tag,_,idx,page in pages:
         cols=list(zip(*(solution_set(k,page[i],options,extra,ids,words) for i in idx)))
         stride=32 if len(idx)<=400 else 16 if len(idx)<=800 else 8
+        if returns and stride==32:
+            stride=8
+        if returns and len(idx)>1750:
+            stride=4
         group=[]
         complete=True
         for j in range(0,32,stride):
@@ -235,17 +251,19 @@ def direct(folders,limit):
             bundle(tag,group)
     if limit is None:
         if not missing:
-            catalogue([t for _,t,_,_ in pages])
-        assert not extra and n==2124320
+            catalogue([t for _,t,_,_,_ in pages],returns)
+        assert not extra and n==(2442080 if returns else 2124320)
     print('total',n,'missing',missing)
 
 
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--limit',type=int)
+    p.add_argument('--returns',action='store_true',
+                   help='use ReturnTwelve inputs from data/upper/returns7 as the working directory')
     p.add_argument('folders',nargs='*')
     args=p.parse_args()
     if args.folders:
-        direct(args.folders,args.limit)
+        direct(args.folders,args.limit,args.returns)
     else:
-        compact()
+        compact(args.returns)

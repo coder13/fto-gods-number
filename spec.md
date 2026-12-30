@@ -231,8 +231,14 @@ incidence inequality for arbitrary cutoffs. [LongFamily](lean/Fto/LongFamily.lea
 reduces the 23-move obligation to keys outside a verified list, with a
 5,913,600-key universe. The full build passed 2,845 jobs.
 
-**In progress.** Recover and certify the remaining return-path shifts,
-extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
+[ReturnComplete](lean/Fto/ReturnComplete.lean) verifies all shifts of
+1,716,798 distinct short keys, leaving at most 2,348,802 exceptional keys.
+The new [274 groups](upper/results/ret7-groups.log) cover all 2,442,080
+previous tail obligations. The full build passed 3,583 jobs. The new
+theorems depend only on propext, Classical.choice and Quot.sound.
+
+**In progress.** Extend the native 13-turn census, certify the long-family
+anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search
