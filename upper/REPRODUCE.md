@@ -849,3 +849,17 @@ cmp eight/audit-new13.log "$u/results/eight-audit-new13.log"
 )
 python3 "$u/check_census.py"
 ```
+
+### Nine-turn pair table
+
+Run from the repository root after generating the index and motions.
+
+```sh
+python3 upper/nine_buckets.py
+python3 upper/nine_routes.py
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto.NineComplete Fto)
+```
+
+The representative rows are sorted by the two twelve-bit tail indices.
+The kernel checks their membership, ordering, multiplicities and all
+corner transports. The root module prints the axioms of NineRoutes.checked.

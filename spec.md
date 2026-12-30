@@ -200,6 +200,12 @@ all shifts on 601,025 of the 1,234,702 new keys at thirteen. The second
 seven-turn comparison retains three native-only and six GPU-only keys.
 All recorded GPU histograms pass the census checks.
 
+[NineRoutes.checked](lean/Fto/NineComplete.lean) completes the
+nine-turn difference table. Lean checks the 255,965 stored pairs and
+their expansion to 6,195,121 ordered pairs across 11,520 corners. The
+full build passed 2,731 jobs. The completeness theorem uses only propext,
+Classical.choice and Quot.sound.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

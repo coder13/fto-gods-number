@@ -1022,3 +1022,13 @@ As a separate check, the [seven-turn depth-14 replay](results/ret7-audit14.log)
 on the existing 453,289 twelve-turn primaries tests 1,164,154 additional
 solutions. This leaves 44,675 of their 14,505,248 shift tests unresolved.
 The reverse search uses different solutions for those same keys.
+
+### Kernel verification of the nine-turn table
+
+[The complete table theorem](../lean/Fto/NineComplete.lean) discharges
+the premise of [NineTest.finish](../lean/Fto/NineTest.lean). The
+representative tables store 255,965 pairs across 27,135 buckets.
+The 11,520 corner transports account for every ordered pair of the
+2,489 exceptional shifts. This proves the lookup is sufficient to
+check any number of additional thirteen-turn solutions. Actual words
+for each covered key are separate inputs.

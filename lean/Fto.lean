@@ -1,3 +1,4 @@
+import Fto.NineComplete
 import Fto.NineTest
 import Fto.NineGenerators
 import Fto.SmallNine
@@ -213,3 +214,5 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.NineIndex.hd
 #print axioms Fto.NineMotion.symGood
 #print axioms Fto.NineTest.finish
+
+#print axioms Fto.NineRoutes.checked

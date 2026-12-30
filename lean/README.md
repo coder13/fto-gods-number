@@ -331,3 +331,12 @@ length at most five. [NineTest.finish](Fto/NineTest.lean) allows any
 number of additional thirteen-turn anchors. Each residual shift may have
 a different witness among these anchors. This theorem takes a complete
 table as an explicit input.
+
+[NineRoutes.checked](Fto/NineComplete.lean) supplies that table.
+The kernel checks a representative for each of 335 corner classes,
+including distinctness, edge differences and the defining corner
+relation for every stored pair. The 11,520 transports give a total
+weight of 6,195,121, exactly 2,489². The counting argument in
+[NineLookup](Fto/NineLookup.lean) rules out a missing ordered pair.
+Applying this result to a specific key still requires checked solution
+words and a coverage check for the resulting relative shifts.
