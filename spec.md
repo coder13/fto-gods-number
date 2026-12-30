@@ -115,6 +115,13 @@ reduced the [external transfer remainder](upper/results/merged-transfer.log)
 from 11,070 to 10,998 starts, all in the known direct set. Census checks
 and strict inclusion of the two residual lists passed.
 
+[Direct word recovery](upper/results/archive.log) solved all 40,479
+remaining length-14 tail targets in at most 22 turns, with unrestricted
+CPU solutions for the last three. The [word archive](upper/results/tail-words.tsv)
+passed native replay. The six CUDA search configurations compiled, and
+the Rust prefix-code test passed. The full second-list Lean replay is
+still in progress.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

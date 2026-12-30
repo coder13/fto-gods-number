@@ -34,9 +34,28 @@ HD void tryHit(const U *t, Lookup a, Pos x, U depth, Word raw) {
             if (depth + a.dist[81 * rc + subtractEdge(q.h / C, m & 255)] > 22)
                 continue;
             if (!word) {
-                word = Word(1) << (4 * depth);
-                for (U b = 0; b < 4 * depth; b += 4)
-                    word |= Word(t[3 + 16 * k + ((raw >> b) & 15)]) << b;
+                if (depth == 16) {
+                    // The marker and sixteen four-bit moves would take 65 bits.
+                    // Keep the first move and omit the previous move from each
+                    // subsequent alphabet. 16 * 15^15 fits below 2^63.
+                    U last = t[3 + 16 * k + (raw & 15)];
+                    Word value = last, place = 16;
+                    bool valid = true;
+                    for (U b = 4; b < 64; b += 4) {
+                        U m = t[3 + 16 * k + ((raw >> b) & 15)];
+                        valid &= m != last;
+                        value += place * (m - (m > last));
+                        place *= 15;
+                        last = m;
+                    }
+                    if (!valid)
+                        continue;
+                    word = value | (Word(1) << 63);
+                } else {
+                    word = Word(1) << (4 * depth);
+                    for (U b = 0; b < 4 * depth; b += 4)
+                        word |= Word(t[3 + 16 * k + ((raw >> b) & 15)]) << b;
+                }
             }
 #ifdef __CUDA_ARCH__
             atomicMin(a.result + q.id, word);
@@ -46,10 +65,15 @@ HD void tryHit(const U *t, Lookup a, Pos x, U depth, Word raw) {
         }
     }
 }
+#ifdef MIDDLE_RETURN
+constexpr U ROOT_DEPTH = 5;
+#else
+constexpr U ROOT_DEPTH = CUT;
+#endif
 void roots(const U *t, Lookup a, std::vector<Seed> &seeds, Pos x, U d, U stab, Word raw) {
     if (!d || ((t[1] >> x.last) & 1))
         tryHit(t, a, x, d, raw);
-    if (d == CUT) {
+    if (d == ROOT_DEPTH) {
         seeds.push_back({x, raw});
         return;
     }
@@ -87,14 +111,27 @@ __device__ __forceinline__ void visit(const U *t, Lookup a, Pos x, U d, Word raw
             visit<Rem - 1>(t, a, y, d + 1, w);
     }
 }
+#ifdef LONG_RETURN
+#include "long_returns.cuh"
+#endif
+#ifdef EARLY
+#include "early_returns.cuh"
+#endif
+#ifdef RETURNS
+#include "late_returns.cuh"
+#endif
 template <int R> __global__ void solve(const U *t, Lookup a, const Seed *seeds, U n) {
     U i = blockIdx.x * blockDim.x + threadIdx.x;
     if (i < n)
+#ifdef RETURNS
+        late<R>(t, a, seeds[i].pos, ROOT_DEPTH, seeds[i].word);
+#else
         visit<R>(t, a, seeds[i].pos, CUT, seeds[i].word);
+#endif
 }
 int main(int argc, char **argv) {
     int top = argc > 1 ? atoi(argv[1]) : 12;
-    OK(top >= 10 && top <= 15);
+    OK(top >= 10 && top <= 16);
     auto start = std::chrono::steady_clock::now();
     auto elapsed = [&]() {
         return std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
@@ -104,6 +141,13 @@ int main(int argc, char **argv) {
     OK(f && fread(host.data(), 4, END, f) == END && fgetc(f) == EOF && !fclose(f));
     OK(host[0] == 0x414e4331);
     Relative rel(host);
+#ifdef RETURNS
+    OK(top >= 11);
+    loadReturns(host);
+#ifdef LONG_RETURN
+    loadLong(host);
+#endif
+#endif
     f = fopen("queries.bin", "rb");
     OK(f && !fseek(f, 0, SEEK_END));
     long bytes = ftell(f);
@@ -125,13 +169,21 @@ int main(int argc, char **argv) {
             asks[cursor[input[i][0]]++] = {input[i][1], i};
     }
     std::vector<Word> result(n, ~0ull);
+#ifdef EARLY
+    OK(top >= 13);
+    crossing(host.data(), Pos{0, 0, host[2], 0, 16}, 0, (1u << 24) - 2, 0, false);
+#else
     std::vector<Seed> seeds;
     roots(host.data(),
           {index.data(), asks.data(), rel.corner.data(), rel.dist.data(), result.data()}, seeds,
           Pos{0, 0, host[2], 0, 16}, 0, (1u << 24) - 2, 0);
     fprintf(stderr, "seeds %zu at %.2fs\n", seeds.size(), elapsed());
+#endif
     Lookup a{upload(index), upload(asks), upload(rel.corner), upload(rel.dist), upload(result)};
     U *t = upload(host);
+#ifdef EARLY
+    earlyPass(t, a, top);
+#else
     Seed *s = upload(seeds);
     double last = 0;
     U batch = top <= 13 ? 65536 : 16384;
@@ -139,9 +191,9 @@ int main(int argc, char **argv) {
         U len = std::min(batch, U(seeds.size()) - k), blocks = (len + 127) / 128;
 #define WALK(d)                                                                                    \
     case d:                                                                                        \
-        solve<d - CUT><<<blocks, 128>>>(t, a, s + k, len);                                         \
+        solve<d - ROOT_DEPTH><<<blocks, 128>>>(t, a, s + k, len);                                  \
         break;
-        switch (top) { WALK(10) WALK(11) WALK(12) WALK(13) WALK(14) WALK(15) }
+        switch (top) { WALK(10) WALK(11) WALK(12) WALK(13) WALK(14) WALK(15) WALK(16) }
         GPU(cudaGetLastError());
         GPU(cudaDeviceSynchronize());
         if (elapsed() - last > 30) {
@@ -149,6 +201,7 @@ int main(int argc, char **argv) {
             fprintf(stderr, "%u/%zu %.1fs\n", k + len, seeds.size(), last);
         }
     }
+#endif
     GPU(cudaMemcpy(result.data(), a.result, bytes, cudaMemcpyDeviceToHost));
     U got = 0;
     for (auto &v : result) {

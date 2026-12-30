@@ -563,3 +563,58 @@ python3 "$u/rescue.py" merged-left.txt >merged-rescue.txt
 python3 -c "from pathlib import Path as P; a,b=[set(P(f).read_text().splitlines()) for f in ('repeat-left.txt','merged-left.txt')]; assert len(a)==11070 and len(b)==10998 and b<a"
 python3 "$u/check_census.py"
 ```
+
+### Direct tail words
+
+After generating and auditing the native depth-14 tail file, the CPU-only
+replay needs no GPU, pruning tables, or dependency on the search solver.
+
+```sh
+python3 "$u/final_words.py"
+```
+
+To repeat the discovery searches, start in the data directory with the
+same five GPU input tables as the breadth experiment. Run the following
+in Bash. If using a separate GPU host, leave the large shared tables there
+and copy queries.bin there and answers.bin back at each step. Paths in
+this recipe assume the two stages share the working directory.
+
+```bash
+python3 "$u/tail_requests.py"
+run_tail_search() {
+    local input=$1 output=$2 depth=$3
+    shift 3
+    nvcc -std=c++17 -arch=sm_86 -O3 "$@" "$u/witness.cu" -o witness
+    (
+        cd "$input" || exit 1
+        ln -sf ../{anchors,relative,near5,far5,long-jumps}.bin .
+        "$bin/anchors" --finish-requests targets.txt &&
+        ../witness "$depth" &&
+        "$bin/anchors" --recover
+    ) && python3 "$u/tail_requests.py" "$input" "$output"
+}
+run_tail_search tail14 tail15 15
+run_tail_search tail15 tailEarly 15 -DRETURNS=2
+run_tail_search tailEarly tailNext 15 -DRETURNS=2 -DEARLY
+run_tail_search tailNext tailFar 15 -DRETURNS=2 -DLONG_RETURN
+run_tail_search tailFar tailMiddle 15 -DRETURNS=2 -DLONG_RETURN -DEARLY
+run_tail_search tailMiddle tailFinal 15 -DRETURNS=2 -DLONG_RETURN -DMIDDLE_RETURN
+run_tail_search tailFinal tailAfter16 16 -DRETURNS=2 -DEARLY
+run_tail_search tailAfter16 tailCPU 16 -DRETURNS=2 -DLONG_RETURN -DEARLY
+cp "$u/results/tail-cpu.tsv" tailCPU/recovered.tsv
+python3 "$u/final_words.py" --collect
+```
+
+For these final three cases the committed file avoids timing-dependent
+retries. To search afresh, extract the first field of targets.txt and
+append a space and weight 1 to each line. Use solve-list with its absolute
+Unix cutoff, range 0 to 3, and `--finish 3 3` from a directory with
+local-tables and an independent exception-cache. The optional final
+`--pairs` starts with two-turn prefixes. A timeout leaves a case open.
+
+The GPU answer format reserves zero for missing words. Ordinary prefixes
+of at most 15 turns use low-nibble-first encoding terminated by 1.
+A set bit 63 instead marks exactly 16 moves. The low four bits give the
+first move and fifteen base-15 digits encode the rest in execution order,
+skipping the previous move in each alphabet. Recovered answers must
+still solve their original input.

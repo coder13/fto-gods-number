@@ -36,7 +36,10 @@ fn main() {
         .lines()
         .map(|line| line.split_once(' ').unwrap())
         .collect();
-    let rescue = args.get(5).map(String::as_str) == Some("--rescue");
+    let mode = args.get(5).map(String::as_str);
+    let finish = mode == Some("--finish");
+    let budget = if finish { 22 } else { 32 };
+    let rescue = finish || mode == Some("--rescue");
     let (expected, weight, workers) = if rescue {
         (
             args[6].parse::<usize>().unwrap(),
@@ -96,30 +99,59 @@ fn main() {
                     } else {
                         let mut found = None;
                         let initial = Cube::from_stickers(&s).unwrap();
-                        for trial in 0..=16 {
+                        let last = if finish { 16 + 16 * 14 } else { 16 };
+                        let first = if args.get(8).map(String::as_str) == Some("--pairs") && finish
+                        {
+                            17
+                        } else {
+                            0
+                        };
+                        for trial in first..=last {
                             if secs() + 15 >= cutoff {
                                 break;
                             }
                             let (mut cube, mut frame) = (initial, Frame::identity());
                             let mut word = Vec::new();
                             if trial != 0 {
-                                let k = (i + trial - 1) % 16;
+                                // After the single-turn setups, try all legal
+                                // two-turn prefixes in a deterministic shuffle.
+                                let rank = (73 * trial + 31 * i) % (16 * 14);
+                                let k = if trial <= 16 {
+                                    (i + trial - 1) % 16
+                                } else {
+                                    rank % 16
+                                };
                                 let setup = PhysMove::face(k % 8, k < 8);
                                 let (m, new_frame) = frame.to_internal(setup);
                                 cube = cube.apply(m);
                                 frame = new_frame;
                                 word.push(setup);
+                                if trial > 16 {
+                                    let b = rank / 16;
+                                    let u = b % 7 + usize::from(b % 7 >= k % 8);
+                                    let second = PhysMove::face(u, b < 7);
+                                    let (m, new_frame) = frame.to_internal(second);
+                                    cube = cube.apply(m);
+                                    frame = new_frame;
+                                    word.push(second);
+                                }
                             }
                             let limits = Limits {
-                                max_length: Some(32 - word.len()),
-                                time: Some(Duration::from_secs(if trial < 8 { 2 } else { 10 })),
+                                max_length: Some(budget - word.len()),
+                                time: Some(Duration::from_secs(
+                                    if trial < 8 || (finish && trial > 16) {
+                                        2
+                                    } else {
+                                        10
+                                    },
+                                )),
                                 ..Limits::default()
                             };
                             if let Some(suffix) = one
                                 .install(|| solve(&t, cube, frame, &limits, Report::Quiet).solution)
                             {
                                 word.extend(suffix);
-                                if word.len() <= 32 {
+                                if word.len() <= budget {
                                     if trial > 0 {
                                         eprintln!("retry {i} trial {trial} success");
                                     }
@@ -132,14 +164,16 @@ fn main() {
                             eprintln!("timeout {i}");
                             continue;
                         };
-                        assert!(sol.len() <= 32 && is_solved_physical(&apply_physical(&s, &sol)));
+                        assert!(
+                            sol.len() <= budget && is_solved_physical(&apply_physical(&s, &sol))
+                        );
                         std::fs::write(format!("{name}.part"), format_moves(&sol)).unwrap();
                         std::fs::rename(format!("{name}.part"), &name).unwrap();
                         sol
                     };
-                    assert!(sol.len() <= 32 && is_solved_physical(&apply_physical(&s, &sol)));
+                    assert!(sol.len() <= budget && is_solved_physical(&apply_physical(&s, &sol)));
                     let k = done.fetch_add(1, Ordering::Relaxed) + 1;
-                    if k % 250 == 0 {
+                    if finish || k % 250 == 0 {
                         eprintln!(
                             "{k}/{} checked in {:.1}s",
                             hi - lo,

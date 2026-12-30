@@ -1,0 +1,10 @@
+tail14 replayed 37251 remaining 3228
+tail15 replayed 2040 remaining 1188
+tailEarly replayed 850 remaining 338
+tailNext replayed 74 remaining 264
+tailFar replayed 218 remaining 46
+tailMiddle replayed 19 remaining 27
+tailFinal replayed 20 remaining 7
+tailAfter16 replayed 4 remaining 3
+tailCPU replayed 3 remaining 0
+lengths [(17, 4), (18, 56), (19, 281), (20, 1449), (21, 7403), (22, 31286)] sha256 87e177fe3ed0f60e60c710291a2de35ecf2eee443cb13ab801dd1f3ea412172a

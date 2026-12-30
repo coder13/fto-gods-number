@@ -28,6 +28,18 @@ fn encode(w: &[usize]) -> u64 {
     w.iter().rev().fold(1, |a, &m| (a << 4) | m as u64)
 }
 fn decode(mut v: u64) -> Vec<usize> {
+    if v >> 63 != 0 {
+        v &= (1 << 63) - 1;
+        let mut word = vec![(v % 16) as usize];
+        v /= 16;
+        for _ in 1..16 {
+            let x = (v % 15) as usize;
+            word.push(x + usize::from(x >= *word.last().unwrap()));
+            v /= 15;
+        }
+        assert_eq!(v, 0);
+        return word;
+    }
     let mut w = vec![];
     while v > 1 {
         w.push((v & 15) as usize);
@@ -36,13 +48,13 @@ fn decode(mut v: u64) -> Vec<usize> {
     assert_eq!(v, 1);
     w
 }
-pub fn prepare() {
+pub fn prepare(finish: bool) {
     let s = space();
     let t = Tables::new(s);
     let views = Views::new();
     let inv = transfer::corner_inverse(s);
     let ix = AeSym::new(true);
-    let d = Table2::load(Path::new("phase1.bin"), ix.size()).unwrap();
+    let d = (!finish).then(|| Table2::load(Path::new("phase1.bin"), ix.size()).unwrap());
     let mut sources = BufWriter::new(fs::File::create("sources.txt").unwrap());
     let mut queries = BufWriter::new(fs::File::create("queries.bin").unwrap());
     let mut keys = HashMap::new();
@@ -58,13 +70,18 @@ pub fn prepare() {
     for raw in &names {
         let x = Cube::from_stickers(&stickers(raw)).unwrap();
         let mut used = HashSet::new();
-        for side in 0..2 {
+        for side in 0..if finish { 1 } else { 2 } {
             let y = if side == 0 {
                 x
             } else {
                 x.conjugate(&SWAP_AB).unwrap()
             };
             let ways = routes.entry((y.ep, y.xa)).or_insert_with(|| {
+                if finish {
+                    // Already in the finish set, so there is no first-phase word.
+                    return vec![Vec::<usize>::new()];
+                }
+                let d = d.as_ref().unwrap();
                 let i = ix.index(&Coords::of(&y));
                 if d.get(i) == 2 {
                     assert!([4121835715, 4124943795, 4127405819].contains(&i));
@@ -72,7 +89,7 @@ pub fn prepare() {
                 }
                 assert_eq!(d.get(i), 1);
                 let mut result = vec![];
-                transfer::paths(&ix, &d, y, 10, &mut vec![], &mut result);
+                transfer::paths(&ix, d, y, 10, &mut vec![], &mut result);
                 let mut seen = HashSet::new();
                 result
                     .into_iter()
@@ -157,6 +174,8 @@ pub fn replay() {
     }
     let mut added = 0;
     let mut shifts = HashMap::new();
+    let exact = excursions::Exact::new(s);
+    let rotations = omelettehedron::geometry::rotation_group();
     for line in std::io::BufReader::new(fs::File::open("sources.txt").unwrap()).lines() {
         let line = line.unwrap();
         let mut fields = line.split_whitespace();
@@ -176,9 +195,9 @@ pub fn replay() {
         let mut prefix = decode(v);
         let h = u32::from_le_bytes(qs[i * 8 + 4..i * 8 + 8].try_into().unwrap()) as usize;
         let target = (h % N_C) * N_E + h / N_C;
-        let (mut q, mut c) = (0, 0);
+        let q = exact.endpoint(s, &prefix);
+        let mut c = 0;
         for &m in &prefix {
-            q = s.pat.next[q][m] as usize;
             c = s.corners.next[c][m] as usize;
         }
         let &(_, e) = t.norm[q].1.iter().find(|(j, _)| *j == 0).unwrap();
@@ -200,7 +219,26 @@ pub fn replay() {
         };
         let z = y.apply_seq(&w);
         let p = views.of_p2(&P2::of(&z).unwrap());
-        let end = views.to_fixed(&p, &back).unwrap();
+        let end = views.to_fixed(&p, &back).unwrap_or_else(|| {
+            // During a return excursion the intermediate pattern need not
+            // exist in P2. Track the full physical frame across these steps.
+            rotations
+                .iter()
+                .find_map(|&r| {
+                    let mut frame = Frame(r);
+                    let v: Vec<_> = back
+                        .iter()
+                        .map(|&m| {
+                            let pm = omelettehedron::chen::p2bfs::solve::phys_move(m);
+                            let (k, next) = frame.to_internal(pm);
+                            frame = next;
+                            k
+                        })
+                        .collect();
+                    (z.apply_seq(&v) == Cube::solved()).then_some(v)
+                })
+                .expect("no physical frame solves the requested position")
+        });
         w.extend(end);
         if side {
             for m in &mut w {
@@ -234,4 +272,35 @@ pub fn replay() {
         seen.len(),
         solved.len()
     );
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{decode, encode};
+
+    #[test]
+    fn prefix_encoding() {
+        for d in 0..=15 {
+            let word = (0..d).map(|i| (i * 7 + 3) % 16).collect::<Vec<_>>();
+            assert_eq!(decode(encode(&word)), word);
+        }
+        // Exercise the base-15 answer extension on every possible
+        // adjacent turn and at both endpoints of the encoded range.
+        for code in [0, 16 * 15u64.pow(15) - 1]
+            .into_iter()
+            .chain((0..16 * 15).map(|x| x * 15u64.pow(10) + 1234))
+            .chain(0..16 * 15)
+        {
+            let w = decode(code | 1u64 << 63);
+            assert_eq!(w.len(), 16);
+            let mut value = w[0] as u64;
+            let mut place = 16;
+            for pair in w.windows(2) {
+                assert!(pair[1] < 16 && pair[0] != pair[1]);
+                value += place * (pair[1] - usize::from(pair[1] > pair[0])) as u64;
+                place *= 15;
+            }
+            assert_eq!(value, code);
+        }
+    }
 }

@@ -719,3 +719,33 @@ on the bases with at most 32 signatures left 10,998 of 159,667,200
 eligible starts using whole-key coverage, down from 11,070. All these
 survivors belong to the previously checked direct set. This comparison
 does not change the global upper bound or add to the native key count.
+
+### Closing all 40,479 individual search cases
+
+The depth-14 intersection left 40,479 concrete positions across 3,501
+keys. [tail_requests.py](tail_requests.py) builds the 60-site positions
+from the original reference and exceptional offset, rotates to the fixed
+corner, and checks the conversion to 72 stickers by round trip. The
+[recovery code](recover.rs) takes an empty first-phase route. It verifies
+each solution on the physical puzzle even when intermediate moves leave
+the restricted region. Python then undoes the rotation and checks the
+word again on its original 60 sites.
+
+| Search added in order | Replayed | Remaining |
+| --- | ---: | ---: |
+| Prefix through 15 in the original region | 37,251 | 3,228 |
+| Three- to five-turn return from step 8 or later | 2,040 | 1,188 |
+| Same return beginning before step 8 | 850 | 338 |
+| Six- or seven-turn return beginning at or after step 8 | 74 | 264 |
+| Longer return beginning at steps 0–4 | 218 | 46 |
+| Longer return beginning at steps 5–7 | 19 | 27 |
+| Prefix through 16 with an early short return | 20 | 7 |
+| Prefix through 16 with an early long return | 4 | 3 |
+| Unrestricted CPU solutions | 3 | 0 |
+
+The [word archive](results/tail-words.tsv) has one row per position
+with ring, colours, offset index, solved frame and moves. Each hexadecimal
+digit of the final field is a native turn in execution order. The
+[archive audit](results/archive.log) reports lengths 17 through 22.
+This is an external check of the individual residuals of the second
+list. It does not certify unlisted keys or the entrance comparison.

@@ -29,6 +29,33 @@ fn action(p: &[usize]) -> State {
 fn step(s: State, m: State) -> State {
     (m.0.map(|i| s.0[i as usize]), m.1.map(|i| s.1[i as usize]))
 }
+/// Recompute the final pattern even if the prefix temporarily leaves T.
+pub(super) struct Exact {
+    moves: [State; 16],
+    index: HashMap<State, usize>,
+}
+impl Exact {
+    pub(super) fn new(s: &Space) -> Self {
+        let d = defs();
+        let moves = s
+            .pat
+            .pmove
+            .map(|x| action(&d.sm.face_turn((x / 2) as usize, x % 2 == 0)));
+        let index = s
+            .pat
+            .cfg
+            .iter()
+            .enumerate()
+            .map(|(q, &id)| (s.cfgs[id as usize], q))
+            .collect();
+        Self { moves, index }
+    }
+    pub(super) fn endpoint(&self, s: &Space, prefix: &[usize]) -> usize {
+        let start = s.cfgs[s.pat.cfg[0] as usize];
+        self.index[&prefix.iter().fold(start, |x, &m| step(x, self.moves[m]))]
+    }
+}
+
 // Edge triples of each A colour may be independently cyclically relabelled.
 // Record their parity when read in increasing position order.
 fn key(s: State) -> u64 {
