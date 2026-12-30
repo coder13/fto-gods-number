@@ -22,17 +22,21 @@ private theorem readShift (u : State) (e : Algebra.Edge) (j : Site) (hj : edge j
       Fin.ofNat 4 (n / 3) = f ∧ Fin.ofNat 3 n = i := by decide +kernel
   simp only [shift, hj, ↓reduceIte, h, (inv f i).1, (inv f i).2]
 
+section
+variable {ts : List Tile}
+variable (ranges : ∀ t ∈ ts, ∀ i, t.state i < 60)
+include ranges
+
 private theorem forward (k : Orbit.Generator) {s : State}
-    (h : matchesBase s) : matchesBase (Orbit.act k s) := by
+    (h : matchesRows ts s) : matchesRows ts (Orbit.act k s) := by
   obtain ⟨t,ht,a,ha⟩ := h
-  have small : ∀ t ∈ tiles, ∀ i, t.state i < 60 := by decide +kernel
   have stable : ∀ g j, 24 ≤ j.val → 24 ≤ (Orbit.pos g j).val := by decide +kernel
   refine ⟨t,ht,Symmetry.next a k,?_⟩
-  rw [Symmetry.next_act (small t ht)]
+  rw [Symmetry.next_act (ranges t ht)]
   exact fun i hi => congrArg _ (ha _ (stable k i hi))
 
 private theorem backward (k : Orbit.Generator) {s : State}
-    (hs : ∀ i, s i < 60) (h : matchesBase (Orbit.act k s)) : matchesBase s := by
+    (hs : ∀ i, s i < 60) (h : matchesRows ts (Orbit.act k s)) : matchesRows ts s := by
   have hp : ∀ g : Orbit.Generator, ∀ i, if g.val = 0 ∨ g.val = 2 then
       Orbit.pos g (Orbit.pos g (Orbit.pos g i)) = i else Orbit.pos g (Orbit.pos g i) = i := by
     decide +kernel
@@ -48,17 +52,17 @@ private theorem backward (k : Orbit.Generator) {s : State}
       unfold Orbit.act <;> rw [p] <;> exact c
   rw [← he]
   split
-  · exact forward k (forward k h)
-  · exact forward k h
+  · exact forward ranges k (forward ranges k h)
+  · exact forward ranges k h
 
 /-- A change of frame may send the solved state to a different solved
 orientation. Keep only the properties used by the joint filter. -/
-theorem normalizeFor (P : Projection.Class → Prop)
+theorem normalizeRows (P : Projection.Class → Prop)
     {s t : State} (hs : legal s) (hn : ¬ ∃ b, P (canon (b,s)))
     (ht : Orbit.From (· = s) t) :
     (∀ j, t j < 60) ∧
     (∀ j, edge j → ∃ i : Site, edge i ∧ t j = i.val) ∧
-    (¬ ∃ b, P (canon (b,t))) ∧ (matchesBase t → matchesBase s) := by
+    (¬ ∃ b, P (canon (b,t))) ∧ (matchesRows ts t → matchesRows ts s) := by
   induction ht with
   | start h =>
     subst_vars
@@ -68,7 +72,7 @@ theorem normalizeFor (P : Projection.Class → Prop)
     have range : ∀ g (j : Site), Orbit.col g j.val < 60 := by decide +kernel
     have edgeCol : ∀ g (i : Site), edge i →
         edge (Fin.ofNat 60 (Orbit.col g i.val)) := by decide +kernel
-    refine ⟨fun i => range k ⟨_,small (Orbit.pos k i)⟩,?_,?_,fun h => back (backward k small h)⟩
+    refine ⟨fun i => range k ⟨_,small (Orbit.pos k i)⟩,?_,?_,fun h => back (backward ranges k small h)⟩
     · intro j hj
       obtain ⟨i,hi,he⟩ := valid _ ((frames k false j).1.mpr hj)
       refine ⟨_,edgeCol k i hi,?_⟩
@@ -79,6 +83,17 @@ theorem normalizeFor (P : Projection.Class → Prop)
       have eq := sameClass.mpr (Related.frame k (exchange k b) v)
       rw [inv] at eq
       exact miss ⟨_,eq.symm ▸ hb⟩
+
+end
+
+theorem normalizeFor (P : Projection.Class → Prop)
+    {s t : State} (hs : legal s) (hn : ¬ ∃ b, P (canon (b,s)))
+    (ht : Orbit.From (· = s) t) :
+    (∀ j, t j < 60) ∧
+    (∀ j, edge j → ∃ i : Site, edge i ∧ t j = i.val) ∧
+    (¬ ∃ b, P (canon (b,t))) ∧ (matchesBase t → matchesBase s) := by
+  have small : ∀ t ∈ tiles, ∀ i, t.state i < 60 := by decide +kernel
+  exact normalizeRows small P hs hn ht
 
 theorem normalize {a : Atlas} (r : Slots.Map a) (choose : Label → Prop)
     {s t : State} (hs : legal s) (hn : ¬ Slots.entrance r choose s)

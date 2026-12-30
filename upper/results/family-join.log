@@ -1,0 +1,8 @@
+AE rows 4932 left classes 50 right buckets 3696 multiplicities [(1, 3396), (2, 192), (4, 48), (7, 36), (12, 12), (47, 12)]
+edge tests 4050 compatible rows 515 base types 121
+candidate counts per row [(0, 17), (1, 7), (2, 3), (3, 6), (12, 2), (21, 9), (26, 1), (49, 5)]
+maximum bucket length 62
+AE rows 648 left classes 11 right buckets 600 multiplicities [(1, 564), (2, 24), (3, 12)]
+edge tests 891 compatible rows 10 base types 5
+candidate counts per row [(0, 5), (1, 3), (2, 2), (3, 1)]
+maximum bucket length 8

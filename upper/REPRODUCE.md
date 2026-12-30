@@ -426,3 +426,47 @@ nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT "$u/long.cu" -o 
 for d in 12 13 14 15; do ./repeat2 "$d" >"repeat-$d.log"; done
 python3 "$u/check_census.py" .
 ```
+
+## Disjoint families
+
+Run in the data directory after the through-20 comparison. The two
+16-turn counts files are from the ordinary and one-excursion GPU runs.
+The external base files are needed only for the comparison option.
+
+```sh
+c++ -O3 -std=c++17 "$u/focus.cpp" -o focus
+./focus opt20/removed.txt
+python3 "$u/families.py" counts16-96.bin away-counts16-96.bin
+for tag in 11 15; do
+    if [ "$tag" = 11 ]; then mask=526334; count=28800000
+    else mask=133691392; count=391680; fi
+    ./optimize --restrict "$mask"
+    "$bin/exceptions" . --mask "$mask" "$count" --bases >"ring$tag-bases.txt"
+    "$bin/exceptions" . --mask "$mask" "$count" --ae >"ae$tag.txt"
+    "$bin/exceptions" . --mask "$mask" "$count" --exclude opt20/combined-bases.txt \
+        --enumerate --compact >"only$tag.txt"
+done
+python3 "$u/check_families.py" .
+python3 "$u/family_join.py"
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build)
+```
+
+The Lean tables are self-contained. To regenerate their words, use a
+remote GPU directory with witness, relative.bin and anchors.bin. Set
+HOST to the SSH host, REMOTE to the absolute directory and CUTOFF_UNIX
+to the stopping time. Use separate batch folders for different inputs.
+The CPU solver may return different valid words on another run.
+
+```sh
+python3 "$u/gather.py" "$HOST" "$REMOTE" split12 12 "$CUTOFF_UNIX" only11.txt only15.txt
+python3 "$u/gather.py" "$HOST" "$REMOTE" split14 14 "$CUTOFF_UNIX" split12/left.txt
+python3 "$u/family_words.py" || {
+    test -s family-missing.txt
+    n=$(wc -l <family-missing.txt | tr -d ' ')
+    w=$(awk '{a+=$2}END{print a}' family-missing.txt)
+    "$bin/solve-list" family-missing.txt "$CUTOFF_UNIX" 0 "$n" --rescue "$n" "$w"
+    python3 "$u/family_words.py"
+}
+python3 "$u/check_families.py" .
+python3 "$u/family_join.py"
+```

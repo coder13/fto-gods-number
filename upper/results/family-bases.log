@@ -1,0 +1,20 @@
+symmetries 576 (Lean table agrees with geometric generators)
+fixed-corner arrangements 960
+tiles tiles 38 orbit sizes [(12, 1), (72, 4), (96, 4), (144, 14), (192, 1), (288, 11), (576, 3)] bases 7788 fixed-corner starts 7476480
+tiles sha256 9ba08a9792a41c5753c3bfc2e7740d6c1c8a79686891dcda9f1546d9f9e86e0b
+wide tiles 12 orbit sizes [(144, 9), (288, 2), (576, 1)] bases 2448 fixed-corner starts 2350080
+wide sha256 288abf6747823fad0d9dd21cad1e577e26697cc64b917d86f1a96ecfab9afb2d
+extra11 tiles 104 orbit sizes [(72, 11), (96, 2), (144, 37), (288, 34), (576, 20)] bases 27624 fixed-corner starts 26519040
+extra11 sha256 7c78c51fc69c959dc39961aa3471ff2bb8321d1e1aa56b4b92a50edd1c9e4a90
+extra15 tiles 3 orbit sizes [(24, 2), (144, 1)] bases 192 fixed-corner starts 184320
+extra15 sha256 a5760dca30fd46bcab1d206a7ab3c92fe96679d036b089d22ad50698c366698f
+total tiles 157 orbit sizes [(12, 1), (24, 2), (72, 15), (96, 6), (144, 61), (192, 1), (288, 47), (576, 24)] bases 38052 fixed-corner starts 36529920
+sha256 of sorted 36-byte base rows 1ff0fec3603a7b8ac44b72755f56d6dba4e28066b8c9abcf9a063be1592117f4
+opt20/combined-bases.txt bases 10236 sha256 6c237724971f9ef0ffb548a7d101e31a6319066503ed302bbe358392133aaa7c
+ring11-bases.txt bases 30000 sha256 254448c46e4413f2cbcd5e67024253bb66bea7b99b03bb17152b21e86a182afa
+ring15-bases.txt bases 408 sha256 64e673c58710e4a07c604126ef1cbe76c920e34c75ba2e86af26c1e91150a7ce
+overlap opt20/combined-bases.txt ring11-bases.txt 2376
+overlap opt20/combined-bases.txt ring15-bases.txt 216
+overlap ring11-bases.txt ring15-bases.txt 144
+overlap across all three exports 144
+exception exports agree with each incremental Lean family and the full union

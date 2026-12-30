@@ -1,3 +1,4 @@
+import Fto.FamilyJoined
 import Fto.DeepOptimal
 import Fto.Twenty
 import Fto.ManyRoutes
@@ -123,3 +124,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Selection.Deep.residualOffsets
 #print axioms Fto.Selection.Deep.residualWeight
 #print axioms Fto.Selection.Deep.residualCount
+
+#print axioms Fto.Fibre.combinedCount
+#print axioms Fto.Fibre.directAll
+#print axioms Fto.Physical.Family.correspondence
+#print axioms Fto.Physical.Family.verifiedJoin
+#print axioms Fto.Physical.Family.joined32

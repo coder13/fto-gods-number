@@ -34,11 +34,19 @@ def group():
              m+bytes(240),r) for p,c,m,r in sorted(seen.values())]
 
 
+def inverse_maps(h, c, m):
+    src = bytes(h(bytes(range(24))))
+    return (itemgetter(*(src.index(i) for i in range(24))),
+            bytes(c.index(i) for i in range(60)) + bytes(196),
+            bytes(m.index(i) for i in range(16)) + bytes(240))
+
+
 def complete(sources=None, expected=(7788, 38)):
     corners = {x:i for i,x in enumerate(all_corners())}
     lookup = defaultdict(list)
     tables = {}
     g = group()
+    invs = {h:inverse_maps(h,c,m) for h,_,c,m,_ in g}
     if sources is None:
         sources = [unpack(name, with_word=True) for name in ('Extended', 'Remaining')]
     for source in sources:
@@ -54,12 +62,9 @@ def complete(sources=None, expected=(7788, 38)):
             # Index by preimage of the canonical base. Invert all actions so
             # that the move and frame maps take this state back to the base.
             for b,h,t,c,m,r in lookup[x]:
-                src = bytes(h(bytes(range(24))))
-                inv = bytes(src.index(i) for i in range(24))
-                colors = bytes(c.index(i) for i in range(60)) + bytes(196)
-                key = bytes(state[j] for j in inv).translate(colors)
+                inv, colors, moves = invs[h]
+                key = bytes(inv(state)).translate(colors)
                 index = corners[key]
-                moves = bytes(m.index(i) for i in range(16)) + bytes(240)
                 value = (word.translate(moves), r.index(frame))
                 old = tables[b][index]
                 if old is None or value < old:

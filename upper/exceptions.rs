@@ -27,7 +27,7 @@ fn main() {
         let mask = args[i + 1].parse::<u32>().unwrap();
         let size = args[i + 2].parse::<usize>().unwrap();
         assert!(!thin && mask > 0 && mask < 1 << 27 && mask & 1 == 0);
-        assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate"));
+        assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate" || x == "--ae"));
         (mask, size)
     });
     assert!(!added || through.is_some());
@@ -129,7 +129,13 @@ fn main() {
     let export = args.iter().any(|x| x == "--ae");
     if export {
         assert!(extra && !thin);
-        assert_eq!(ae.len(), 6660);
+        assert_eq!(ae.len(), count);
+        match selection.map(|s| s.0) {
+            None => assert_eq!(count, 6660),
+            Some(526334) => assert_eq!(count, 4932),
+            Some(133691392) => assert_eq!(count, 648),
+            Some(_) => (),
+        }
     }
     let tp = triple_pieces();
     let mut bases = BTreeSet::new();
@@ -249,7 +255,7 @@ fn main() {
         })
         .collect();
     if args.iter().any(|x| x == "--compact") {
-        // Only a bit per position. For each corner and each colour map there
+        // Only a byte per position. For each corner and each colour map there
         // is exactly one frame restoring the reference corner. The action on
         // non-corner stickers depends on that frame but not on the corner.
         use std::collections::HashMap;

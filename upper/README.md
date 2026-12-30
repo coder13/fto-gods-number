@@ -532,3 +532,39 @@ The [uncapped CPU check](results/repeat-cpu-13.log) agrees on the numbers
 of keys reached through 12 and 13 and leaves at most as many unresolved
 positions as the GPU. The independent mask replay in check_census.py
 applies to the new logs too. These are computational checks.
+
+## Two disjoint choices for the tenth move
+
+The labels fall into three groups under right A shifts. Label zero is
+unavailable at depth ten. The [two other groups](results/families.log)
+can each be used on their own. They cost more whole positions than the
+ten-label choice, but the 11-label group leaves fewer positions uncovered
+in the depth-16 experiment with one excursion.
+
+| Choice | Direct starts | Finish positions at budget 22 | Still unchecked in this search |
+| --- | ---: | ---: | ---: |
+| Ten labels | 4,780,800 | 51,387,291,648,000 | 4,006,948,627,063 |
+| [Eleven](results/ring11-opt.log) | 28,800,000 | 74,494,328,832,000 | 2,568,572,161,936 |
+| [Fifteen](results/ring15-opt.log) | 391,680 | 83,806,119,936,000 | 6,726,423,396,801 |
+
+These are alternative sufficient tests. The two finish sets are disjoint.
+The *starting* sets overlap by 138,240 positions. The
+[single-label counts](results/focus20.log) for the original ten-label rule
+count supports after intersection with that mask and remove the earlier
+direct solutions through 20 signatures.
+
+We kept the 50 existing corner tables. After removing their bases, the
+two groups required 559,666 new representative words. A 12-turn prefix
+search recovered 558,439, a 14-turn search recovered 1,223, and the
+remaining four were solved using the CPU solver and its cache. The
+[orbit census](results/family-bases.log) expands the combined 157 tables
+to 38,052 disjoint bases, each with 960 fixed-frame corner choices.
+
+The Lean [corner proof](../lean/Fto/FamilyCover.lean) checks all 1,808,640
+spatial words and all legal corner completions of the transformed bases.
+The [two compatibility checks](results/family-join.log) use 50 and 11
+representatives respectively, each with 81 exact edge arrangements.
+[Family.joined32](../lean/Fto/FamilyJoined.lean) now requires two one-sided
+comparisons for the chosen group and uniform finishes in 22 or 23.
+The count of starts and the assignment of every missing projection to
+the lists still depend on the external census.

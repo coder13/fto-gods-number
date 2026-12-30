@@ -1,5 +1,6 @@
 """Translate physical stickers and solver words to the native 60-site pullback convention."""
 from pathlib import Path
+from operator import itemgetter
 import re, sys
 from collections import Counter
 
@@ -7,6 +8,7 @@ data = (Path(__file__).resolve().parents[1] / "lean/Fto/Data.lean").read_text()
 initial, *rows = [int(x, 16).to_bytes(60, "little") for x in re.findall("0x[0-9a-f]+",data)]
 def apply(s, p):
     return bytes(s[j] for j in p)
+move_maps = [itemgetter(*p) for p in rows[:16]]
 frames = [apply(initial, p) for p in rows[16:]]
 faces = ["U","R","L","F","B","BR","BL","D"]
 native = [2,4,6,0,7,1,5,3]
@@ -35,7 +37,7 @@ def record(line):
     w = list(map(move,solution.split()))
     end = s
     for m in w:
-        end = apply(end,rows[m])
+        end = bytes(move_maps[m](end))
     assert len(w)<=32
     return int.from_bytes(s,'little'), w, frames.index(end)
 def lines(source):

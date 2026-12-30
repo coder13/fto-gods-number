@@ -77,21 +77,47 @@ private theorem foundMatch {ts : List Tile} {s : State} {a : Cert}
     have hp := of_decide_eq_true h
     exact ⟨x, List.mem_of_getElem? hx, hp⟩
 
-def check (r : Row) (e : Algebra.Edge) : Bool :=
+/-- A finite list of A projections and a hashed set of compatible B
+centres. Completeness of the lists is a separate premise. -/
+structure Index where
+  reps : List Row
+  data : Array Nat
+  depth : Nat
+
+namespace Index
+
+def find (d : Index) (k : Nat) := scan k d.depth (d.data.getD (k % 509) 0)
+def first (d : Index) (u : State) := ∃ r ∈ d.reps, u = readSite r.raw
+def second (d : Index) (t : State) :=
+  ∃ v ∈ d.find (key t), sameCentre true (readSite v) t
+
+def test (d : Index) (ts : List Tile) (r : Row) (e : Algebra.Edge) : Bool :=
   let u := readSite r.raw
   let z := shift u e
-  (lookup (key z)).all fun v =>
-    r.answers.any (accepts tiles (combine u z (readSite v)))
+  (d.find (key z)).all fun v =>
+    r.answers.any (accepts ts (combine u z (readSite v)))
 
-theorem sound (verified : ∀ r ∈ rows, ∀ e, check r e = true) :
-    ∀ u, left u → ∀ e, ∀ t, sameCentre false u t → sameEdges (shift u e) t →
-      right t → matchesBase t := by
+theorem correct {d : Index} {ts : List Tile}
+    (verified : ∀ r ∈ d.reps, ∀ e, d.test ts r e = true) :
+    ∀ u, d.first u → ∀ e, ∀ t, sameCentre false u t → sameEdges (shift u e) t →
+      d.second t → matchesRows ts t := by
   rintro _ ⟨r,hr,rfl⟩ e t ha he ⟨v,hv,hb⟩
   rw [← key_equal he] at hv
   have h := verified r hr e
-  unfold check at h
+  unfold test at h
   obtain ⟨a,_,hw⟩ := List.any_eq_true.mp (List.all_eq_true.mp h v hv)
   obtain ⟨x,hx,hmatch⟩ := foundMatch hw
   exact ⟨x, hx, a.2, fun j hj =>
     (recover ha he hb j hj).trans (hmatch j hj)⟩
+
+end Index
+
+def original : Index := ⟨rows,buckets,maxBucket⟩
+
+def check := original.test tiles
+
+theorem sound (verified : ∀ r ∈ rows, ∀ e, check r e = true) :
+    ∀ u, left u → ∀ e, ∀ t, sameCentre false u t → sameEdges (shift u e) t →
+      right t → matchesBase t :=
+  Index.correct (d := original) (ts := tiles) verified
 end Fto.Join

@@ -247,3 +247,14 @@ All three generated modules (Destinations, Stabilizers and RingTargets)
 supply definitions. The kernel checks the implications with these
 definitions. The remaining hypotheses do not assume any correspondence
 between native and GPU numbering.
+
+## Alternative families
+
+[Family](Fto/Family.lean) checks that the nonzero labels split into two
+families that retain the same 22 or 23 allowance under the ring reduction.
+[FamilyCover](Fto/FamilyCover.lean) verifies the combined 157 complete
+corner tables. [FamilyJoined](Fto/FamilyJoined.lean) checks both finite
+joins. Its theorem `Fto.Physical.Family.joined32` takes a family, one
+pair of one-sided projection comparisons and its two finish assumptions.
+The compatible pairs of the supplied lists need no external direct
+solution premise.

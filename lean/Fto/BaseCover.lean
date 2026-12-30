@@ -16,8 +16,10 @@ private theorem boundedBase : ∀ b, selected b → ∀ j, b j < 60 := by
 
 /-- Membership depends only on the 12 edges and 24 centres. The corner sites
     of the stored base are placeholders and need not describe a legal state. -/
-def matchesBase (s : State) : Prop :=
-  ∃ t ∈ tiles, ∃ a : Symmetry.Index, sameBase s (Symmetry.act a t.state)
+def matchesRows (ts : List Tile) (s : State) : Prop :=
+  ∃ t ∈ ts, ∃ a : Symmetry.Index, sameBase s (Symmetry.act a t.state)
+
+def matchesBase := matchesRows tiles
 
 /-- Every legal corner completion is covered. No enumeration of cases by
     the external program is assumed for this implication. -/
