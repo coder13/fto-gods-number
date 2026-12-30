@@ -1,0 +1,43 @@
+free 7660044288 total 8210939904
+depth 6 0 time 5.30
+depth 7 0 time 10.28
+depth 8 0 time 15.20
+depth 9 0 time 16.71
+depth 10 0 time 16.78
+depth 11 0 time 16.82
+level 0 slots 27 weight 5520
+level 1 slots 157 weight 41280
+level 2 slots 1821 weight 485568
+level 3 slots 19736 weight 5218560
+level 4 slots 214719 weight 57048840
+level 5 slots 2335758 weight 619174704
+level 6 slots 24990693 weight 6614267016
+level 7 slots 249435122 weight 66027701124
+level 8 slots 1697755845 weight 449491646892
+level 9 slots 2127853753 weight 563400143844
+level 10 slots 25085166 weight 6617546556
+level 11 slots 3 weight 96
+sweep 0 6 time 17.41
+sweep 0 7 time 19.98
+sweep 0 8 time 26.23
+sweep 0 9 time 34.29
+sweep 0 10 time 34.94
+saved 0 25085166 time 36.49
+sweep 1 6 time 37.05
+sweep 1 7 time 39.62
+sweep 1 8 time 45.86
+sweep 1 9 time 53.92
+sweep 1 10 time 54.57
+saved 1 25085166 time 55.77
+sweep 2 6 time 56.33
+sweep 2 7 time 58.90
+sweep 2 8 time 65.14
+sweep 2 9 time 73.20
+sweep 2 10 time 73.85
+saved 2 25085166 time 75.03
+sweep 3 6 time 75.59
+sweep 3 7 time 78.16
+sweep 3 8 time 84.40
+sweep 3 9 time 92.46
+sweep 3 10 time 93.11
+saved 3 25085166 time 94.31

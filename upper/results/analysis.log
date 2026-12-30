@@ -1,0 +1,54 @@
+total 6617546556 min 1
+popcount 1 576
+popcount 2 372
+popcount 3 2088
+popcount 4 6672
+popcount 5 14004
+popcount 6 29412
+popcount 7 62616
+popcount 8 152448
+popcount 9 398328
+popcount 10 1234008
+popcount 11 3751020
+popcount 12 11062236
+popcount 13 29613072
+popcount 14 71668416
+popcount 15 154118640
+popcount 16 294562872
+popcount 17 497827920
+popcount 18 744955032
+popcount 19 971803632
+popcount 20 1093681488
+popcount 21 1048650480
+popcount 22 831962160
+popcount 23 524659344
+popcount 24 248181768
+popcount 25 77329872
+popcount 26 11818080
+target 0 appears 0 sole 0 example 0
+target 1 appears 6026002128 sole 0 example 0
+target 2 appears 5744713140 sole 48 example 1854213833
+target 3 appears 6084998148 sole 0 example 0
+target 4 appears 5619134124 sole 0 example 0
+target 5 appears 3770665944 sole 0 example 0
+target 6 appears 5845705776 sole 0 example 0
+target 7 appears 5559123120 sole 0 example 0
+target 8 appears 3097543488 sole 72 example 1159230935
+target 9 appears 5915713140 sole 0 example 0
+target 10 appears 5944442028 sole 24 example 1847017
+target 11 appears 5015303028 sole 24 example 4118719788
+target 12 appears 6219661020 sole 36 example 1159230929
+target 13 appears 6107448828 sole 0 example 0
+target 14 appears 6110412600 sole 0 example 0
+target 15 appears 6188982552 sole 108 example 4124792515
+target 16 appears 6189127584 sole 0 example 0
+target 17 appears 5908716816 sole 72 example 707723398
+target 18 appears 5061017688 sole 12 example 746272
+target 19 appears 3632590812 sole 0 example 0
+target 20 appears 1714706712 sole 0 example 0
+target 21 appears 4192348272 sole 0 example 0
+target 22 appears 4633292364 sole 0 example 0
+target 23 appears 4480007604 sole 36 example 4127581811
+target 24 appears 5976595800 sole 48 example 2271421430
+target 25 appears 3178980552 sole 0 example 0
+target 26 appears 3186787596 sole 96 example 3351820003

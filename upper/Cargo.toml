@@ -1,0 +1,30 @@
+[package]
+name = "fto-upper"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+omelettehedron = { git = "https://github.com/ArhanChaudhary/omelettehedron", rev = "199a29026d4630cc1fa867d7e6246ef08ff68825" }
+rayon = "=1.12.0"
+
+[[bin]]
+name = "cover"
+path = "cover.rs"
+
+[[bin]]
+name = "joint"
+path = "joint.rs"
+
+[[bin]]
+name = "exceptions"
+path = "exceptions.rs"
+
+[[bin]]
+name = "solve-list"
+path = "solve_list.rs"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+panic = "abort"

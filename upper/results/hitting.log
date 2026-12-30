@@ -1,0 +1,148 @@
+minimum groups 16 max congestion 1201443
+weight 0 uncovered 6617546556 targets
+weight 36 uncovered 4902839844 targets 20
+weight 72 uncovered 3430758960 targets 26
+weight 96 uncovered 2846880612 targets 5
+weight 108 uncovered 2570838240 targets 20 26
+weight 132 uncovered 2128771404 targets 5 20
+weight 144 uncovered 1556528868 targets 18
+weight 168 uncovered 1468761948 targets 5 25
+weight 180 uncovered 1170167892 targets 18 20
+weight 204 uncovered 1111319676 targets 5 20 25
+weight 216 uncovered 801668148 targets 18 26
+weight 240 uncovered 708813204 targets 5 18
+weight 252 uncovered 608620740 targets 18 20 26
+weight 276 uncovered 536875452 targets 5 18 20
+weight 288 uncovered 397885536 targets 12
+weight 312 uncovered 363744528 targets 5 18 25
+weight 324 uncovered 303984960 targets 12 20
+weight 348 uncovered 278465448 targets 5 18 20 25
+weight 360 uncovered 204413808 targets 12 25
+weight 384 uncovered 190346316 targets 5 16
+weight 396 uncovered 157616124 targets 12 20 26
+weight 420 uncovered 146799300 targets 5 16 20
+weight 432 uncovered 107606964 targets 15 18
+weight 456 uncovered 98864952 targets 5 12 25
+weight 468 uncovered 83245788 targets 15 18 20
+weight 492 uncovered 76747704 targets 5 12 20 25
+weight 504 uncovered 56642460 targets 12 18 25
+weight 528 uncovered 50528856 targets 5 16 18
+weight 540 uncovered 44086668 targets 12 18 20 25
+weight 564 uncovered 39382224 targets 5 16 18 20
+weight 576 uncovered 28994808 targets 12 16
+weight 600 uncovered 28291308 targets 5 12 18 25
+weight 612 uncovered 22738416 targets 12 16 20
+weight 636 uncovered 22110780 targets 5 12 18 20 25
+weight 648 uncovered 16428024 targets 12 16 26
+weight 672 uncovered 14359032 targets 5 12 16
+weight 684 uncovered 12931272 targets 12 16 20 26
+weight 708 uncovered 11322288 targets 5 12 16 20
+weight 720 uncovered 8505036 targets 12 16 18
+weight 744 uncovered 8101056 targets 5 12 16 26
+weight 756 uncovered 6739620 targets 12 16 18 20
+weight 780 uncovered 6416544 targets 5 12 16 20 26
+weight 792 uncovered 4785660 targets 12 16 18 26
+weight 816 uncovered 4388556 targets 5 12 16 18
+weight 828 uncovered 3801732 targets 12 16 18 20 26
+weight 852 uncovered 3497892 targets 5 12 16 18 20
+weight 864 uncovered 2682792 targets 11 12 15 18
+weight 888 uncovered 2448492 targets 5 12 16 18 26
+weight 900 uncovered 2140320 targets 11 12 15 18 20
+weight 924 uncovered 1961172 targets 5 12 16 18 20 26
+weight 936 uncovered 1524600 targets 11 12 15 18 25
+weight 960 uncovered 1397268 targets 5 12 15 16
+weight 972 uncovered 1230552 targets 11 12 15 18 20 25
+weight 996 uncovered 1111740 targets 5 12 15 16 20
+weight 1008 uncovered 848760 targets 12 15 16 18
+weight 1032 uncovered 814224 targets 5 11 12 16 18 26
+weight 1044 uncovered 684120 targets 12 15 16 18 20
+weight 1068 uncovered 661860 targets 11 12 16 18 19 20 26
+weight 1080 uncovered 528612 targets 12 15 16 18 25
+weight 1104 uncovered 449904 targets 5 12 15 16 18
+weight 1116 uncovered 426684 targets 12 15 16 18 20 26
+weight 1140 uncovered 364560 targets 5 12 15 16 18 20
+weight 1152 uncovered 273216 targets 11 12 15 16 18
+weight 1188 uncovered 222480 targets 11 12 15 16 18 20
+weight 1212 uncovered 220644 targets 5 12 15 16 18 20 26
+weight 1224 uncovered 170196 targets 11 12 15 16 18 26
+weight 1248 uncovered 151692 targets 11 12 15 16 18 19
+weight 1260 uncovered 140556 targets 11 12 15 16 18 20 26
+weight 1284 uncovered 122844 targets 11 12 15 16 18 19 20
+weight 1296 uncovered 107964 targets 11 12 15 16 18 23
+weight 1320 uncovered 93372 targets 5 11 12 15 16 18 26
+weight 1332 uncovered 88572 targets 11 12 15 16 18 20 23
+weight 1344 uncovered 84924 targets 5 11 12 15 16 18 19
+weight 1356 uncovered 76692 targets 5 11 12 15 16 18 20 26
+weight 1368 uncovered 67632 targets 12 14 15 16 18 26
+weight 1392 uncovered 61332 targets 5 11 12 15 16 18 23
+weight 1404 uncovered 58176 targets 12 14 15 16 18 20 26
+weight 1416 uncovered 51312 targets 5 11 12 15 16 18 19 26
+weight 1428 uncovered 49428 targets 5 11 12 15 16 18 20 23
+weight 1440 uncovered 42828 targets 11 12 14 15 16 18
+weight 1464 uncovered 38664 targets 5 12 14 15 16 18 26
+weight 1476 uncovered 35916 targets 11 12 14 15 16 18 20
+weight 1488 uncovered 35688 targets 5 11 12 15 16 18 19 23
+weight 1500 uncovered 32328 targets 5 11 12 15 16 18 20 23 25
+weight 1512 uncovered 26304 targets 11 12 14 15 16 18 26
+weight 1536 uncovered 26004 targets 5 12 14 15 16 18 25 26
+weight 1548 uncovered 22200 targets 11 12 14 15 16 18 20 26
+weight 1560 uncovered 22188 targets 5 11 12 15 16 18 19 23 26
+weight 1572 uncovered 21888 targets 5 9 11 12 15 16 18 20
+weight 1584 uncovered 17100 targets 3 11 12 15 16 18 25 26
+weight 1608 uncovered 15960 targets 5 11 12 14 15 16 18 26
+weight 1620 uncovered 14040 targets 3 11 12 15 16 18 20 25 26
+weight 1644 uncovered 13380 targets 3 5 11 12 15 16 18 20 26
+weight 1656 uncovered 12420 targets 11 12 14 15 16 18 23 26
+weight 1680 uncovered 11028 targets 5 11 12 14 15 16 18 25 26
+weight 1692 uncovered 10332 targets 11 12 14 15 16 18 20 23 26
+weight 1704 uncovered 10116 targets 3 5 11 12 15 16 18 19 26
+weight 1716 uncovered 9288 targets 3 5 11 12 15 16 18 20 25 26
+weight 1728 uncovered 8856 targets 1 11 12 14 15 16 18
+weight 1740 uncovered 8496 targets 3 5 11 12 15 16 18 19 20 26
+weight 1752 uncovered 7128 targets 5 11 12 14 15 16 18 21 26
+weight 1776 uncovered 6900 targets 3 5 11 12 15 16 18 19 25 26
+weight 1788 uncovered 6516 targets 5 11 12 14 15 16 18 20 23 26
+weight 1800 uncovered 5196 targets 3 11 12 14 15 16 18 26
+weight 1824 uncovered 4788 targets 5 11 12 14 15 16 18 21 25 26
+weight 1836 uncovered 4440 targets 3 11 12 14 15 16 18 20 26
+weight 1860 uncovered 4428 targets 5 11 12 14 15 16 18 20 21 25 26
+weight 1872 uncovered 4008 targets 3 11 12 14 15 16 18 25 26
+weight 1884 uncovered 3972 targets 5 8 11 12 14 15 16 18 20 23 26
+weight 1896 uncovered 3648 targets 3 11 12 14 15 16 18 19 26
+weight 1908 uncovered 3396 targets 3 11 12 14 15 16 18 20 25 26
+weight 1932 uncovered 3324 targets 3 11 12 14 15 16 18 19 20 26
+weight 1968 uncovered 2472 targets 5 11 12 14 15 16 18 21 23 25 26
+weight 2004 uncovered 2388 targets 5 11 12 14 15 16 17 18 20 25 26
+weight 2040 uncovered 2196 targets 3 11 12 14 15 16 18 19 23 26
+weight 2052 uncovered 2112 targets 2 3 11 12 15 16 18 20 22 25 26
+weight 2064 uncovered 1944 targets 5 11 12 14 15 16 18 19 21 23 25 26
+weight 2076 uncovered 1872 targets 3 11 12 14 15 16 18 19 20 23 26
+weight 2100 uncovered 1848 targets 3 5 11 12 13 15 16 18 19 20 25 26
+weight 2112 uncovered 1740 targets 3 5 11 12 14 15 16 18 23 25 26
+weight 2124 uncovered 1512 targets 2 3 12 15 16 17 18 20 22 26
+weight 2136 uncovered 1452 targets 3 5 11 12 14 15 16 18 19 23 26
+weight 2148 uncovered 1344 targets 5 11 12 13 14 15 16 17 20 25 26
+weight 2184 uncovered 1260 targets 2 5 11 12 14 15 16 18 22 23 26
+weight 2196 uncovered 1200 targets 3 11 12 14 15 16 17 20 22 25 26
+weight 2208 uncovered 1164 targets 5 8 11 12 14 15 16 17 24 25 26
+weight 2220 uncovered 1056 targets 2 3 8 12 15 16 17 18 20 22 26
+weight 2232 uncovered 912 targets 2 3 11 12 15 16 17 18 22 25
+weight 2268 uncovered 816 targets 2 3 11 12 15 16 17 18 20 22 26
+weight 2304 uncovered 624 targets 2 3 11 12 15 16 17 18 22 25 26
+weight 2340 uncovered 588 targets 2 3 11 12 15 16 17 18 20 22 25 26
+weight 2388 uncovered 540 targets 2 5 8 11 14 15 16 17 18 20 22 23 25 26
+weight 2400 uncovered 504 targets 2 3 5 11 12 15 16 17 18 22 25 26
+weight 2424 uncovered 408 targets 2 5 8 11 12 14 15 16 17 24 26
+weight 2460 uncovered 372 targets 2 5 8 11 12 14 15 16 17 20 24 26
+weight 2532 uncovered 312 targets 2 5 8 11 12 14 15 16 18 20 21 22 23 25 26
+weight 2568 uncovered 252 targets 2 5 8 11 12 14 15 16 17 23 24 26
+weight 2604 uncovered 216 targets 2 5 8 11 12 14 15 16 17 20 23 24 26
+weight 2652 uncovered 180 targets 2 3 7 8 12 15 16 17 18 20 22 23 26
+weight 2676 uncovered 144 targets 2 5 8 11 12 14 15 16 17 18 20 22 23 25 26
+weight 2688 uncovered 132 targets 2 3 7 8 12 15 16 17 18 22 23 25 26
+weight 2724 uncovered 96 targets 2 3 7 8 12 15 16 17 18 20 22 23 25 26
+weight 2844 uncovered 72 targets 2 5 8 9 11 12 14 15 16 17 18 19 20 23 26
+weight 2892 uncovered 36 targets 2 5 8 11 12 14 15 16 17 18 20 22 23 24 26
+weight 2928 uncovered 24 targets 1 2 5 8 11 12 14 15 17 18 22 23 24 25 26
+weight 3144 uncovered 12 targets 2 5 8 10 11 12 14 15 16 17 18 22 23 24 26
+weight 3216 uncovered 0 targets 2 5 8 10 11 12 14 15 16 17 18 22 23 24 25 26

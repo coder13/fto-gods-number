@@ -1,0 +1,26 @@
+additional 333515520 lower 93116160 cost 1320 count 7 mask 67475488 targets 5 11 12 15 16 18 26
+additional 224582400 lower 69062400 cost 1356 count 8 mask 68524064 targets 5 11 12 15 16 18 20 26
+additional 195482880 lower 68578560 cost 1404 count 8 mask 70621184 targets 11 12 15 16 18 20 21 26
+additional 123471360 lower 63751680 cost 1416 count 8 mask 67999776 targets 5 11 12 15 16 18 19 26
+additional 98184960 lower 45792000 cost 1464 count 8 mask 69572640 targets 5 11 12 15 16 18 21 26
+additional 63878400 lower 35815680 cost 1500 count 9 mask 76912672 targets 5 11 12 15 16 18 20 23 26
+additional 57081600 lower 25701120 cost 1548 count 8 mask 68524036 targets 2 11 12 15 16 18 20 26
+additional 43764480 lower 21784320 cost 1584 count 8 mask 100956168 targets 3 11 12 13 14 18 25 26
+additional 34214400 lower 19284480 cost 1608 count 8 mask 33904680 targets 3 5 11 12 14 16 18 25
+additional 28224000 lower 18961920 cost 1620 count 9 mask 102078468 targets 2 11 12 15 16 18 20 25 26
+additional 18973440 lower 13029120 cost 1644 count 9 mask 68540672 targets 8 11 12 14 15 16 18 20 26
+additional 14446080 lower 11404800 cost 1680 count 9 mask 101029936 targets 4 5 11 12 15 16 18 25 26
+additional 12211200 lower 9446400 cost 1728 count 8 mask 100874242 targets 1 11 12 13 16 17 25 26
+additional 10033920 lower 8928000 cost 1740 count 10 mask 68540704 targets 5 8 11 12 14 15 16 18 20 26
+additional 4642560 lower 4642560 cost 1788 count 10 mask 76929280 targets 8 11 12 14 15 16 18 20 23 26
+additional 3893760 lower 3893760 cost 1860 count 10 mask 110342400 targets 8 12 13 15 16 17 20 23 25 26
+additional 3594240 lower 3317760 cost 1872 count 9 mask 109343240 targets 3 9 12 13 14 18 23 25 26
+additional 2522880 lower 2522880 cost 1884 count 11 mask 76929312 targets 5 8 11 12 14 15 16 18 20 23 26
+additional 2292480 lower 2292480 cost 1932 count 11 mask 79026432 targets 8 11 12 14 15 16 18 20 21 23 26
+additional 1958400 lower 1405440 cost 2004 count 10 mask 9755400 targets 3 8 9 11 12 14 15 18 20 23
+additional 1278720 lower 1278720 cost 2028 count 12 mask 79026464 targets 5 8 11 12 14 15 16 18 20 21 23 26
+additional 403200 lower 403200 cost 2076 count 11 mask 76929296 targets 4 8 11 12 14 15 16 18 20 23 26
+additional 207360 lower 207360 cost 2148 count 12 mask 110483728 targets 4 8 11 12 14 15 16 18 20 23 25 26
+additional 80640 lower 80640 cost 2328 count 11 mask 92657936 targets 4 8 11 12 14 15 16 18 23 24 26
+additional 11520 lower 11520 cost 2400 count 10 mask 25286932 targets 2 4 8 11 12 14 15 16 23 24
+additional 0 lower 0 cost 2448 count 12 mask 26138916 targets 2 5 8 11 12 14 15 17 18 19 23 24

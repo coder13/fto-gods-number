@@ -1,0 +1,107 @@
+# Reproducing the upper-bound work
+
+Start in the repository root. The Lean proofs need no GPU, Rust, solver
+tables or external certificate files.
+
+```sh
+(cd lean && LEAN_NUM_THREADS=2 lake build)
+```
+
+For the computational results, use Rust with Cargo, Python 3.10+, C++17
+and a CUDA GPU with about 7 GiB free for the single GPU step. These examples
+assume a little-endian 64-bit machine. Use an empty scratch directory for a
+fresh run and keep the original exception cache separate from the extended
+run until the original certificates are exported.
+
+```sh
+set -eu
+root="$PWD"
+mkdir -p data/upper
+u="$root/upper"
+bin="$u/target/release"
+cargo build --release --locked --manifest-path "$u/Cargo.toml"
+cd data/upper
+for name in analyze hitting optimize; do
+    c++ -O3 -std=c++17 "$u/$name.cpp" -o "$name"
+done
+"$bin/cover" --baseline >cover.log
+```
+
+The original run used the same Rust source built as examples in the
+[pinned solver checkout](https://github.com/ArhanChaudhary/omelettehedron/tree/199a29026d4630cc1fa867d7e6246ef08ff68825).
+The Cargo project here allows a standalone build. The CPU table is
+`phase1.bin`, the GPU input is `cover.bin`. On an RTX 3050 run the following,
+adjusting the architecture and host compiler as appropriate.
+
+```sh
+nvcc -O3 -std=c++17 -arch=sm_86 "$u/cover.cu" -o cover-gpu
+./cover-gpu >run.log
+```
+
+With separate machines, only `cover.bin` and the CUDA source are needed on
+the GPU machine. Bring `mask0.bin` through `mask3.bin` and `run.log` back.
+Then continue from the data directory.
+
+```sh
+./analyze >analysis.log
+./hitting <histogram.txt >hitting.log
+"$bin/joint" . >joint.log
+./optimize >optimize.log
+./optimize 11 >trade.log
+cmp joint-core.txt "$u/results/joint-core.txt"
+python3 "$u/clauses.py" joint-core.txt >clauses.lean
+"$bin/exceptions" >solutions.tsv
+python3 "$u/convert.py" exception-cache representatives.txt
+python3 "$u/convert.py" solutions.tsv canonical.txt
+python3 "$u/sym.py" representatives.txt canonical.txt
+```
+
+The log for `./optimize 11` reports a lower bound from pairs of small masks
+and the exact miss count for each printed choice. When those differ, no
+claim of optimality is made. The independent closure check should produce
+1,658,880 states and 138,240 canonical states. Compare deterministic artifacts
+with [SHA256SUMS](results/SHA256SUMS). Output from parallel searches may vary.
+
+## Extended calculation
+
+Generate the 100,540 representatives and their orbit sizes, then provide an
+explicit ISO timestamp for the machine's cutoff, including the UTC offset.
+The program stops at that wall-clock time or upon completion. Completed
+solutions are read back and verified on restart. A partial file alone does
+not count as a successful run.
+
+```sh
+"$bin/exceptions" . --enumerate >extended.txt
+python3 "$u/overnight.py" "$CUTOFF" >run-extended.log 2>&1
+```
+
+For a small test or a retry, pass a Unix cutoff and optional zero-based,
+half-open range to `"$bin/solve-list" extended.txt "$CUTOFF_UNIX" 0 10`.
+The full run requires exactly 100,540 records and a total orbit weight of
+4,780,800. The word replay checks the representatives, with the orbit action
+used for the rest. The extended calculation does not alter the 12-label
+conditional Lean theorem.
+
+## Regenerating the formal inputs
+
+Back at the repository root, compare the native move and symmetry data.
+
+```sh
+cd "$root"
+c++ -std=c++17 -O2 -Iinclude upper/export_moves.cpp src/move.cpp -o data/upper/export-moves
+data/upper/export-moves | diff - lean/Fto/Data.lean
+python3 upper/sym.py | diff - lean/Fto/Generators.lean
+```
+
+The optional command `python3 upper/batches.py data/upper/representatives.txt`
+rewrites the concrete proof inputs. It requires 2,928 distinct starts and
+words of length at most 26. Use it on a clean checkout, inspect any changes,
+then rebuild Lean. The printed `clauses.lean` fragment is the definition
+of `joint` in [Optimal.lean](../lean/Fto/Optimal.lean).
+
+## Other check
+
+[check-symmetric.cjs](check-symmetric.cjs) is an independent Node.js census
+of highly symmetric FTO states. It can optionally replay an existing public
+solution set. Its header identifies the exact input version. This is a
+different subset from the simultaneous depth-11 positions.

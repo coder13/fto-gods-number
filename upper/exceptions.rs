@@ -1,0 +1,239 @@
+// Default: all simultaneous d11 cases. With a mask directory: extended filter.
+use omelettehedron::{
+    coord::{corners, mset, triple_pieces, Coords},
+    cube::{Cube, MoveSet, SWAP_AB},
+    geometry::transpose,
+    notation::{apply_physical, format_moves, is_solved_physical, Frame},
+    search::{solve, Limits, Report},
+    sym::{edge_syms, syms},
+    tables::{AeIndex, AeSym, Tables},
+};
+use std::{collections::BTreeSet, io::Write, time::Instant};
+fn main() {
+    let start = Instant::now();
+    let ix = AeSym::new(true);
+    let mut ae = BTreeSet::new();
+    let args: Vec<_> = std::env::args().collect();
+    let mut ids = vec![4121835715, 4124943795, 4127405819];
+    let extra = args.len() > 1;
+    let goal = if extra { 4780800 } else { 138240 };
+    if extra {
+        let ds: Vec<_> = (0..4)
+            .map(|i| std::fs::read(format!("{}/mask{i}.bin", args[1])).unwrap())
+            .collect();
+        for (k, c) in ds[0].chunks_exact(5).enumerate() {
+            let m = u32::from_le_bytes([c[4], ds[1][k], ds[2][k], ds[3][k]]);
+            if m & 76929280 == 0 {
+                ids.push(u32::from_le_bytes(c[..4].try_into().unwrap()) as usize);
+            }
+        }
+    }
+    for id in ids {
+        let (a, e, b) = ix.decode(id);
+        for &(g, t) in &syms().pairs {
+            let (g, t) = (g as usize, t as usize);
+            let labels = syms().apply_a(g, t, &mset().unrank(a));
+            let (r, h) = edge_syms().apply_e(g, t, e, b);
+            ae.insert((labels, r, h));
+        }
+    }
+    eprintln!("uncovered AE states {}", ae.len());
+    if !extra {
+        assert_eq!(ae.len(), 96);
+    }
+    let mut byedge = std::collections::HashMap::new();
+    for &(x, r, h) in &ae {
+        byedge.entry((r, h)).or_insert_with(Vec::new).push(x);
+    }
+    let tp = triple_pieces();
+    let mut bases = BTreeSet::new();
+    for &(xa, e, b) in &ae {
+        let labels = mset().unrank(e);
+        for mut z in 0..81 {
+            let mut a = [0; 4];
+            for f in &mut a {
+                *f = z % 3;
+                z /= 3;
+            }
+            let ep = std::array::from_fn(|p| {
+                let h = labels[p] as usize;
+                let v = tp[h][a[h]];
+                a[h] = (a[h] + 1 + ((b >> h) & 1) as usize) % 3;
+                v
+            });
+            let c = Cube {
+                ep,
+                xa,
+                ..Cube::solved()
+            };
+            let y = c.conjugate(&SWAP_AB).unwrap();
+            let cy = Coords::of(&y);
+            if let Some(xs) = byedge.get(&(cy.e, cy.ebits)) {
+                for &x in xs {
+                    let xb = Cube { xa: x, ..y }
+                        .conjugate(&transpose(&SWAP_AB))
+                        .unwrap()
+                        .xb;
+                    bases.insert((ep, xa, xb));
+                }
+            }
+        }
+    }
+    eprintln!("uncovered bases {} {:?}", bases.len(), start.elapsed());
+    assert_eq!(bases.len() * 960, goal);
+    let t = Tables::load(
+        std::path::Path::new("local-tables"),
+        ix,
+        MoveSet::FACE,
+        false,
+    )
+    .unwrap();
+    let limits = Limits {
+        max_length: Some(30),
+        ..Limits::default()
+    };
+    use omelettehedron::{
+        cube::defs,
+        geometry::{
+            det, face_of_normal, mat_mul, mat_vec, octahedral_group, rotation_group, FACES,
+        },
+        notation::{parse_moves, PhysMove},
+    };
+
+    use std::sync::atomic::{AtomicUsize, Ordering};
+    let mut pending = BTreeSet::new();
+    for (ep, xa, xb) in bases {
+        for &(cp, co) in &corners().id_to_state {
+            let c = Cube { ep, xa, xb, cp, co };
+            pending.insert(c.to_stickers());
+        }
+    }
+    assert_eq!(pending.len(), goal);
+    let perms: Vec<_> = octahedral_group()
+        .iter()
+        .map(|g| {
+            let col = FACES.map(|v| face_of_normal(mat_vec(g, v)) as u8);
+            let pos: Vec<_> = rotation_group()
+                .iter()
+                .map(|r| {
+                    let u = mat_mul(r, g);
+                    (
+                        defs().sm.whole(&u),
+                        FACES.map(|v| face_of_normal(mat_vec(&u, v))),
+                        det(&u) < 0,
+                    )
+                })
+                .collect();
+            (col, pos)
+        })
+        .collect();
+    let mut reps = vec![];
+    while let Some(&s) = pending.first() {
+        let mut images = vec![];
+        for (col, per) in &perms {
+            let mut n = 0;
+            for (p, f, flip) in per {
+                let mut y = [0; 72];
+                for i in 0..72 {
+                    y[p[i]] = col[s[i] as usize];
+                }
+                let home = defs().corner_slots[0];
+                if home.iter().all(|&j| y[j] == (j / 9) as u8) {
+                    n += 1;
+                    if pending.remove(&y) {
+                        images.push((y, *f, *flip));
+                    } else {
+                        assert!(images.iter().any(|t| t.0 == y));
+                    }
+                }
+            }
+            assert_eq!(n, 1);
+        }
+        reps.push((s, images));
+    }
+    eprintln!("{} orbits {:?}", reps.len(), start.elapsed());
+    if args.iter().any(|a| a == "--enumerate") {
+        for (s, images) in &reps {
+            for v in s {
+                print!("{v}");
+            }
+            println!(" {}", images.len());
+        }
+        return;
+    }
+    let count = AtomicUsize::new(0);
+    std::fs::create_dir_all("exception-cache").unwrap();
+    let results = std::thread::scope(|scope| {
+        let mut workers = Vec::new();
+        for offset in 0..6 {
+            let sub = reps.iter().skip(offset).step_by(6);
+            let (t, limits, count) = (&t, &limits, &count);
+            workers.push(scope.spawn(move || {
+                let one = rayon::ThreadPoolBuilder::new()
+                    .num_threads(1)
+                    .stack_size(8 << 20)
+                    .build()
+                    .unwrap();
+                sub.map(|(s, images)| {
+                    let name = format!(
+                        "exception-cache/{}",
+                        s.iter().map(|v| char::from(b'0' + v)).collect::<String>()
+                    );
+                    let sol = if let Ok(line) = std::fs::read_to_string(&name) {
+                        parse_moves(&line).unwrap()
+                    } else {
+                        let sol = one.install(|| {
+                            solve(
+                                &t,
+                                Cube::from_stickers(s).unwrap(),
+                                Frame::identity(),
+                                &limits,
+                                Report::Quiet,
+                            )
+                            .solution
+                            .unwrap()
+                        });
+                        std::fs::write(format!("{name}.part"), format_moves(&sol)).unwrap();
+                        std::fs::rename(format!("{name}.part"), &name).unwrap();
+                        sol
+                    };
+                    assert!(sol.len() <= 30 && is_solved_physical(&apply_physical(s, &sol)));
+                    let n = count.fetch_add(1, Ordering::Relaxed) + 1;
+                    if n % 100 == 0 || n == 10 {
+                        eprintln!("orbits {n} {:?}", start.elapsed());
+                    }
+                    images
+                        .iter()
+                        .map(|(y, f, flip)| {
+                            let mapped: Vec<_> = sol
+                                .iter()
+                                .map(|m| PhysMove::face(f[m.face], m.cw ^ flip))
+                                .collect();
+                            assert!(is_solved_physical(&apply_physical(y, &mapped)));
+                            (*y, mapped)
+                        })
+                        .collect::<Vec<_>>()
+                })
+                .collect::<Vec<_>>()
+            }));
+        }
+        workers
+            .into_iter()
+            .flat_map(|w| w.join().unwrap())
+            .collect::<Vec<_>>()
+    });
+    let mut out = std::io::BufWriter::new(std::io::stdout());
+    let mut hist = [0; 33];
+    let mut num = 0;
+    for (s, sol) in results.into_iter().flatten() {
+        hist[sol.len()] += 1;
+        num += 1;
+        for v in s {
+            write!(out, "{v}").unwrap();
+        }
+        writeln!(out, "\t{}", format_moves(&sol)).unwrap();
+    }
+    assert_eq!(num, goal);
+    out.flush().unwrap();
+    eprintln!("solved {num} {:?} {hist:?}", start.elapsed());
+}

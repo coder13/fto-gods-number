@@ -1,0 +1,5 @@
+name = "fto"
+version = "0.1.0"
+defaultTargets = ["Fto"]
+[[lean_lib]]
+name = "Fto"

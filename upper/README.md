@@ -1,0 +1,120 @@
+# Searching for an upper bound of 32
+
+**Status.** The best verified reference we used is the [reported bound of
+33](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
+The [Lean reduction](../lean/Fto.lean) still has open premises. In particular,
+there is no proof here that every selected target admits a 22-turn finish.
+
+We use regular FTO, 16 directed outer face turns, indistinguishable centres
+of each colour and free whole-puzzle rotations. Physical names follow
+[Omelettehedron](https://github.com/ArhanChaudhary/omelettehedron/tree/199a29026d4630cc1fa867d7e6246ef08ff68825).
+The native engine numbers faces and turn directions differently.
+[convert.py](convert.py) translates both positions and words before replay.
+This directory contains new code. The solver is a pinned Cargo dependency.
+
+## The reduction
+
+A checkerboard of the faces gives two ways to apply Chen Shuang's trapezoid
+split. For one side, AE records its centre colours and the edge arrangement
+modulo independent cyclic relabelling of the three edges of each of four
+colours. There are 369,600 × 2,956,800 projections. The symmetry index uses
+4,127,692,800 slots. Counts of projections weight a slot by its centre-class
+size. The 27 terminal slots account for 5,520 projections. Each projection
+represents 81 × 960 × 369,600 = 28,740,096,000 positions in the fixed-corner
+description. The classes have unequal size.
+
+The reported 33 proof supplies the 23-turn finish for the full target.
+A state with either side at distance at most nine therefore fits in 32.
+For a side at distance ten, record every possible goal of a shortest route.
+For a side at eleven, use the empty mask. For a pair of sides both at least
+ten, a sufficient choice of labels intersects the union of the masks.
+The empty union requires a direct solution.
+
+| Rule | Labels | Weight / 5,520 | Direct cases | Positions in selected finish set per side |
+| --- | ---: | ---: | ---: | ---: |
+| Cover each depth-ten projection separately | 16 | 3,216 | 138,240 | 92,428,148,736,000 |
+| Minimum weight with both sides | 12 | 2,448 | 138,240 | 70,355,755,008,000 |
+| Smaller finish set, extra direct cases | 10 | 1,788 | 4,780,800 | 51,387,291,648,000 |
+
+The last column is the size of a sufficient finish set, with equivalent
+frames counted once. It is not a count of proven hard positions or a
+runtime estimate. The minimum-cardinality joint choice uses 11 labels of
+weight 2,688. The minimum-weight choice uses labels
+`2 5 8 11 12 14 15 17 18 19 23 24`. The extended choice uses
+`8 11 12 14 15 16 18 20 23 26`. These indices are [zero based](results/targets.txt).
+
+### What we computed
+
+1. [cover.rs](cover.rs) exports transitions and CPU depths zero to five.
+   [cover.cu](cover.cu) completes the BFS, then propagates terminal bits in
+   four sweeps. At depth d the bits are the union over adjacent slots of
+   depth d−1. Each of the 12 weighted layer counts is checked. The CUDA run
+   took about 94 seconds on an RTX 3050, excluding table generation.
+2. [analyze.cpp](analyze.cpp) and [hitting.cpp](hitting.cpp) aggregate
+   25,085,166 depth-ten slots, representing 6,617,546,556 projections. They
+   evaluate all subsets of the 26 reachable labels using subset sums.
+3. [joint.rs](joint.rs) verifies 25,359 masks by recursive CPU descent,
+   including every mask with at most four bits. It groups edge cosets into
+   10,568 orbits. For a fixed edge coset each possible mask has the same
+   multiplicity across its orbit, by the 288 matched colour and position
+   symmetries. Each representative has 81 edge arrangements. Exchanging
+   checkerboards maps those arrangements into orbits for side B. The
+   multiset is independent of the representative, since the exchange
+   conjugates the symmetry group into itself. For each arrangement the
+   centre choices on the two sides are independent, and there are 960
+   fixed-corner choices. The resulting count at depths ≥10 on both sides is
+   1,155,720,372,584,474,880 including 138,240 at (11,11).
+4. [optimize.cpp](optimize.cpp) starts with small joint constraints. When
+   a proposed selection fails on the full data, it adds counterexamples
+   and repeats. It checks the final selections against every orbit.
+   [Optimal.lean](../lean/Fto/Optimal.lean) proves both minima for the
+   55 retained constraints. Identifying the constraints with the physical
+   problem depends on the external enumeration.
+5. [exceptions.rs](exceptions.rs) constructs the original 144 non-corner
+   configurations and all 960 corner choices. It solves representatives,
+   conjugates their solutions and replays them on all 138,240 sticker states.
+   [The Lean certificates](../lean/Fto/Proofs) check 2,928 words of length
+   18 to 26. The [symmetry theorem](../lean/Fto/Orbit.lean) extends them to
+   their entire generated orbit. An external comparison matches 1,658,880
+   spatial states, exactly 138,240 in the canonical frame.
+6. The extended filter has 4,980 non-corner configurations in 100,540
+   full-state orbits. [solve_list.rs](solve_list.rs) caches one solution per
+   representative and verifies it. Any setup move on a retry counts toward
+   32. A timeout gives no certificate.
+
+### Counting the unresolved positions
+
+This separate conditional estimate does not assume that selected labels
+have 22-move solutions. Let H be the number of target positions that need
+more than 22 moves. The [published radius-one
+distribution](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
+implies H ≤ 307,366,026,849 + 91,479,353 + 3 = 307,457,506,205, since a
+restricted path of length 22 is also a legal path on the puzzle.
+
+Consider the spatial model with all 12 frames, dividing totals by 12 at the
+end. For each depth-ten projection x and reachable terminal label j, fix a
+word with endpoint y in j. The word injects the completions of x needing
+over 32 moves into the completions of y needing over 22. Average this
+inequality over the 288 symmetries of the projected graph. Each transformed
+word is again legal and gives an injection. This uses transitivity on each
+projection orbit and does not require the full-state hard set to be invariant
+under arbitrary relabellings. Multiplying the averages by 288 makes the loads
+integral. Each label is one orbit, as checked by the seed equivalence test.
+
+For any subset U, at most 1,201,443 times its weight in depth-ten projections
+have their entire mask inside U. This is the exhaustive subset calculation
+in `hitting.cpp`. At any threshold, projections whose average unresolved
+load exceeds the threshold must have their entire mask among labels whose
+average hard load exceeds it. Summing over thresholds gives the same
+factor for total loads. [Counting.lean](../lean/Fto/Counting.lean) checks
+this implication and the arithmetic. Counting all 96 depth-eleven fibres
+pessimistically, the conditional number of positions outside 32 is at most
+
+    1,201,443 × H + 96 × 28,740,096,000 ≤ 369,395,427,676,669,815.
+
+Thus at least 99.9988238% of ordinary positions fit in 32 under these inputs.
+This is a worst-case counting bound. The outstanding count could be zero.
+The layer and orbit inputs are computational, and their interpretation as
+the physical puzzle is not formalized in Lean.
+
+See [reproduction steps](REPRODUCE.md) and [small run records](results/).

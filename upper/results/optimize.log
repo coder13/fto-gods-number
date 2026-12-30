@@ -1,0 +1,9 @@
+clauses 81937 core 54
+cost 2448 count 12 mask 26138916 targets 2 5 8 11 12 14 15 17 18 19 23 24
+additional uncovered 0
+clauses 81937 core 54
+cost 2688 count 11 mask 25745438 targets 1 2 3 4 11 12 14 15 19 23 24
+additional uncovered 276480
+clauses 81938 core 55
+cost 2688 count 11 mask 25753628 targets 2 3 4 11 12 13 14 15 19 23 24
+additional uncovered 0
