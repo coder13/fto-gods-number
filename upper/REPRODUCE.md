@@ -1089,3 +1089,23 @@ python3 "$u/thirteen_pages.py" | diff - "$u/results/thirteen-pages.log"
 
 This regenerates the H pages and the T merge pages. The Lean proofs can
 also be checked from the committed certificates without regenerating them.
+
+### Spatial traversal
+
+Use the same directory and database as the minimum-layer audit.
+The compact join omits the 144 direct controls. Check the folded controls
+and the two previous transfers first.
+
+```sh
+for n in 32 eleven 48 min12 min13; do
+    name="rep$n"
+    "$bin/fold" reps "$n" deep0-bases.txt >"$name.txt" 2>"$name.log"
+    shasum -a 256 -c "$u/results/$name.sha256"
+    if [ "$n" = 48 ]; then continue; fi
+    "$bin/anchors" --spatial --left "$name-left.txt" "$name.txt" "$db" >"$name-transfer.log"
+    cmp "$name-transfer.log" "$u/results/$name-transfer.log"
+    "$bin/fold" expand "$name-left.txt" >"$name-expanded.txt" 2>"$name-expand.log"
+done
+python3 -B "$u/check_spatial.py" 13 | diff - "$u/results/spatial13.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Spatial Fto)
+```

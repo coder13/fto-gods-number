@@ -19,6 +19,7 @@ use std::{
 
 pub(super) fn run(args: &[String], ops: &[Motion]) {
     assert!((4..=5).contains(&args.len()));
+    let compact = args[1] == "reps";
     let mixed = args[2] == "eleven";
     let minimum = args[2].starts_with("min");
     let k: usize = if mixed {
@@ -262,8 +263,12 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
                 }
             } else {
                 reps += 1;
-                for g in &ops[..12] {
-                    assert!(out.insert(base(g.apply(&rep))));
+                if compact {
+                    assert!(out.insert(rep));
+                } else {
+                    for g in &ops[..12] {
+                        assert!(out.insert(base(g.apply(&rep))));
+                    }
                 }
             }
         }
@@ -271,7 +276,14 @@ pub(super) fn run(args: &[String], ops: &[Motion]) {
     assert_eq!(counts, expected);
     assert_eq!(counts[0], 960 * direct.len());
     assert!(direct.is_subset(&out));
-    assert_eq!(out.len(), 144 + 12 * reps);
+    assert_eq!(out.len(), 144 + if compact { reps } else { 12 * reps });
+    if compact {
+        // Controls at (11,11) have a separate proof and no ten-turn entrance.
+        for t in &direct {
+            assert!(out.remove(t));
+        }
+        assert_eq!(out.len(), reps);
+    }
     eprintln!(
         "bases {} direct 144 remaining orbits {reps} retained {}",
         counts.iter().sum::<usize>() / 960,

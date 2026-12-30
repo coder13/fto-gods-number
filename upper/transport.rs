@@ -100,6 +100,10 @@ impl Transport {
         }
     }
 
+    pub(super) fn product(&self, a: usize, b: usize) -> usize {
+        self.index[&perm(self.raw[a], self.raw[b])] as usize
+    }
+
     pub(super) fn corner_products(&self, pc0: usize) -> &[u16; FIXED] {
         &self.products[pc0]
     }

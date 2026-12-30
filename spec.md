@@ -263,7 +263,13 @@ anchor for 2,893,661 distinct short keys and bounds the complement by
 257 sorted pages. The kernel checks the 2,489-tail reduction for the
 1,176,863 new keys. The complete build passed 4,325 jobs.
 
-**In progress.** Share entrance searches across orientations, certify the long-family
+[Spatial.routing](lean/Fto/Spatial.lean) proves corner routing independent
+of the base. The [spatial comparison](upper/results/spatial13.log)
+reproduces the mixed and sum-32 residuals and finds no misses at minimum
+12 or 13. The audited union is 1,432,744,035,840 starts. The full Lean
+build passed 4,327 jobs. The search still uses external tables.
+
+**In progress.** Test whole depth-ten projections, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a

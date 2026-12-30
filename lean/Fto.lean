@@ -1,3 +1,4 @@
+import Fto.Spatial
 import Fto.ThirteenClosure
 import Fto.Mixed
 import Fto.Fold
@@ -248,3 +249,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Thirteen.census
 #print axioms Fto.Physical.KeyBatch.Thirteen.remainingBound
 #print axioms Fto.Physical.KeyBatch.Thirteen.complete32
+#print axioms Fto.Spatial.routing
+#print axioms Fto.Spatial.packedCover
+#print axioms Fto.Spatial.mixed32

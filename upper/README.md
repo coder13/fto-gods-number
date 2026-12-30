@@ -1231,3 +1231,28 @@ what still suffices. Each new anchor has at most 2,489 possible tail
 exceptions, compared with 933,120 possible shifts. The earlier 1,716,798
 keys already have complete shift proofs. The tail obligations, other
 short keys, long-family finish and entrance inclusion remain open.
+
+## One entrance search for all spatial corners
+
+A fixed edge and centre base admits 11,520 spatial corner states.
+[Spatial.routing](../lean/Fto/Spatial.lean) proves that every word
+induces a corner map independent of the rest of the state. A union of
+certified masks covering those rows suffices for the entire symmetry
+orbit by Spatial.packedCover.
+
+[The spatial traversal](spatial.rs) uses one base per orbit. For each
+of twelve rotations, apply the inverse rotation to a fixed corner row.
+The program checks all 11,520 resulting rows for distinctness and checks
+the rotation and checkerboard exchange on the corner stickers. At a
+leaf the initial corner multiplies the endpoint corner on the left.
+For the opposite side, conjugate the rotation before multiplying.
+A failed row is rotated back into the fixed frame for direct replay.
+
+The [comparison](results/spatial13.log) on the combined cutoff of 32
+and all mixed-depth starts gives the same partial counts and identical
+residual stickers as the earlier traversal. The mixed search visits
+543,034 endpoints instead of 4,371,956. The minimum-12 and minimum-13
+layers together required 22,045,144,320 spatial tests. All passed with
+complete keys. The union through 13 includes the direct, mixed and
+sum-48 cases, for 1,432,744,035,840 distinct starts. The external table
+and correspondence to the physical Lean masks remain unverified.

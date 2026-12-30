@@ -91,7 +91,7 @@ fn main() {
         }
     }
     let mut out = BTreeSet::new();
-    if args[1] == "join" {
+    if matches!(args[1].as_str(), "join" | "reps") {
         return fold_join::run(&args, &ops);
     }
     let input = fs::read_to_string(&args[2]).unwrap();

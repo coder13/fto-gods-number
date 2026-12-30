@@ -10,6 +10,8 @@ use std::{collections::HashSet, fs, path::Path};
 
 #[path = "partial.rs"]
 mod partial;
+#[path = "spatial.rs"]
+mod spatial;
 
 pub(super) fn corner_inverse(s: &Space) -> Vec<Perm> {
     let mut bp = vec![[255; 12]; N_C];
@@ -174,9 +176,10 @@ pub fn run() {
     let mut survivors = std::collections::BTreeSet::new();
     assert!(
         args.len() >= 4,
-        "anchors --transfer|--transport|--partial|--lazy [--left OUT.txt] BASES.txt counts.bin [...]"
+        "anchors --transfer|--transport|--partial|--lazy|--spatial [--left OUT.txt] BASES.txt counts.bin [...]"
     );
-    let lazy = args[1] == "--lazy";
+    let spatial = args[1] == "--spatial";
+    let lazy = spatial || args[1] == "--lazy";
     let wants_partial = lazy || args[1] == "--partial";
     let uses_transport = wants_partial || args[1] == "--transport";
     assert!(
@@ -240,6 +243,9 @@ pub fn run() {
         swap,
         db,
     };
+    if spatial {
+        return spatial::run(&x, &args[2], output);
+    }
     let mut prior = 0;
     let mut covered = vec![0u64; x.db.len()];
     let mut all = vec![0; x.db.len()];
