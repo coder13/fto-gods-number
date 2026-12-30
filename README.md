@@ -6,7 +6,9 @@ same-colour centres and free rotations. The argument uses Arhan Chaudhary’s
 [published 23-turn trapezoid result](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
 and an external computation. The exact diameter remains open.
 
-Read the [proof by cases](upper/STATUS.md), inspect the
+Read the full report in [Markdown](upper/FTO-32.md) or [PDF](upper/FTO-32.pdf).
+
+See the [proof by cases](upper/STATUS.md), inspect the
 [final census](upper/results/run32/reconcile-final.log), or
 [replay the published evidence](upper/REPRODUCE.md#checking-the-final-32-turn-result).
 [The Lean theorem](lean/Fto/Run32.lean) states the remaining hypotheses explicitly.

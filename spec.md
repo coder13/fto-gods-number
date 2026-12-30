@@ -565,6 +565,11 @@ The [compact checker](upper/reconcile32.py) reconciled 112,691 occurrences,
 including 2,330 duplicates, to all 110,361 distinct Lean starts and solutions.
 The focused [Run32 build](upper/results/run32/finallean.run) passed 692 jobs.
 
+**Publication.** The [report](upper/FTO-32.md) and [PDF](upper/FTO-32.pdf)
+include the full phase-one histogram, the attributed radius-one distribution,
+the individual solution lengths and the history through 32. The report
+distinguishes finite checks in Lean from claims about the external searches.
+
 **Verification before publication.** The [72-sticker replay](upper/results/stickers32.log)
 reconstructed the trapezoid target from geometry. Each of 110,361
 distinct positions reached it after ten turns and solved by turn 32.
