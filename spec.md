@@ -180,6 +180,12 @@ reproduces every intersection size. Lean proves the generic
 through twelve agree key by key. At thirteen the original jump pruning
 omits 32 native keys, all explained by the permutation test.
 
+[The nine-turn index](lean/Fto/NineIndex.lean) covers the 2,489 tails.
+Lean checked a left inverse on all 11,520 corner permutations, two
+actions on the tail indices and the composition rule for all 24
+symmetries. [NineTest](lean/Fto/NineTest.lean) allows a different
+extra anchor for each residual shift. Its table premise remains explicit.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

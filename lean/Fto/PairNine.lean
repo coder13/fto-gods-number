@@ -57,7 +57,7 @@ private theorem trits (d w : List Shift) (i : Fin 4) :
     rw [List.cons_append,eWord,eWord,offset_shift,offset_shift,← ih]
     exact (by decide : ∀ a b c : Fin 3, a + b - c = a - c + b) _ _ _
 
-private theorem tail {s : State} (hs : within s 13) (w : List Shift)
+theorem tail {s : State} (hs : within s 13) (w : List Shift)
     (bad : ¬within (run s (w.map move)) 22) :
     ∃ p ∈ Thin9.tails, cWord w = perm p.1 ∧ eWord w = p.2 := by
   obtain ⟨c,hc⟩ := represented HA.valid w
@@ -85,10 +85,11 @@ private theorem cancelEdge (d w : List Shift) :
     rw [back,List.append_assoc,List.cons_append,eWord,ih]
     exact unshift _ _
 
-theorem indexed (ok : Valid inv db) (hd : within (run s (d.map move)) 13)
+theorem otherTail (hd : within (run s (d.map move)) 13)
     {w : List Shift} (bad : ¬within (run s (w.map move)) 22)
-    {p : Coord} (hp : p ∈ Thin9.tails) (pcw : cWord w = perm p.1)
-    (pew : eWord w = p.2) : p ∈ db (key d) := by
+    {p : Coord} (pcw : cWord w = perm p.1) (pew : eWord w = p.2) :
+    ∃ q ∈ Thin9.tails, perm p.1 = cWord d ∘ perm q.1 ∧
+      (fun i => offset p.2 i - offset q.2 i) = offset (eWord d) := by
   let v := back d ++ w
   have eq : run s ((d ++ v).map move) = run s (w.map move) := by
     simp only [v,List.map_append,run_append,run_back]
@@ -99,14 +100,21 @@ theorem indexed (ok : Valid inv db) (hd : within (run s (d.map move)) 13)
   obtain ⟨q,hq,qc,qe⟩ := tail hd v (by
     rw [← run_append,← List.map_append,eq]
     exact bad)
+  refine ⟨q,hq,?_,?_⟩
+  · rw [← pc,c_append,qc]
+  · rw [← pe,← qe]
+    exact funext (trits d v)
+
+theorem indexed (ok : Valid inv db) (hd : within (run s (d.map move)) 13)
+    {w : List Shift} (bad : ¬within (run s (w.map move)) 22)
+    {p : Coord} (hp : p ∈ Thin9.tails) (pcw : cWord w = perm p.1)
+    (pew : eWord w = p.2) : p ∈ db (key d) := by
+  obtain ⟨q,hq,pc,he⟩ := otherTail hd bad (p := p) pcw pew
   have hi := of_decide_eq_true (List.all_eq_true.mp ok.inverse q hq)
   have hc : perm p.1 ∘ inv q.1 = cWord d := by
-    rw [← pc,c_append,qc]
+    rw [pc]
     funext i
     simp only [Function.comp_apply,hi]
-  have he : (fun i => offset p.2 i - offset q.2 i) = offset (eWord d) := by
-    rw [← pe,← qe]
-    exact funext (trits d v)
   have h := ok.pairs p hp q hq
   rw [difference,hc,he] at h
   exact h

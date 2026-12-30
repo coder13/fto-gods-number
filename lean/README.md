@@ -318,3 +318,16 @@ all-shift keys using one checked alternate word per marked lane.
 the complementary upper limit of 2,425,117. The sufficient theorem
 `reduce32` still requires the entrance comparison, unmarked tails, keys
 outside the four lists and long finishes.
+
+[NineIndex](Fto/NineIndex.lean) proves a checked decoder for the corner
+permutations and a random-access index for the 2,489 exceptional shifts.
+The nine-turn search can use the first five tip values for the decoder
+because `decode_perm` proves recovery for every one of the 11,520 rows.
+
+[NineMotion](Fto/NineMotion.lean) transports the action on tips and the
+pullback on edge differences under composition. [NineGenerators](Fto/NineGenerators.lean)
+uses just two generators, with all 24 actions represented by words of
+length at most five. [NineTest.finish](Fto/NineTest.lean) allows any
+number of additional thirteen-turn anchors. Each residual shift may have
+a different witness among these anchors. This theorem takes a complete
+table as an explicit input.

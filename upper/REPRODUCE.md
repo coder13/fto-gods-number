@@ -788,3 +788,14 @@ nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DSEVEN -DOPEN_J
 ./seven-open 13 >open-13.log
 python3 "$u/key_translate.py" open-seven-repeat-away-counts13-96.bin >open-translate.log
 ```
+
+### Nine-turn index and symmetry generators
+
+Run from the repository root. The generators consume the existing Lean
+subgroup data. No native or GPU binary output is used by these checks.
+
+```sh
+python3 upper/nine_index.py
+python3 upper/nine_motion.py
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto.NineTest Fto.NineGenerators)
+```

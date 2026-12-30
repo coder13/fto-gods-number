@@ -1,3 +1,5 @@
+import Fto.NineTest
+import Fto.NineGenerators
 import Fto.SmallNine
 import Fto.ThirteenBase
 import Fto.ReturnCensus
@@ -205,3 +207,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.SmallNine.pullback
 #print axioms Fto.Physical.KeyBatch.Thirteen.anyTail
 #print axioms Fto.Physical.KeyBatch.Thirteen.exceptionBound
+
+#print axioms Fto.NineIndex.covers
+#print axioms Fto.NineIndex.hc
+#print axioms Fto.NineIndex.hd
+#print axioms Fto.NineMotion.symGood
+#print axioms Fto.NineTest.finish
