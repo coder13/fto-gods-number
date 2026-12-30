@@ -1,3 +1,5 @@
+import Fto.SparseFinishes
+import Fto.NativeFinishes
 import Fto.FamilyJoined
 import Fto.DeepOptimal
 import Fto.Twenty
@@ -130,3 +132,13 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Family.correspondence
 #print axioms Fto.Physical.Family.verifiedJoin
 #print axioms Fto.Physical.Family.joined32
+
+#print axioms Fto.Physical.KeyBatch.count
+#print axioms Fto.Physical.KeyBatch.allShifts
+#print axioms Fto.Physical.KeyBatch.census
+#print axioms Fto.Physical.KeyBatch.native32
+
+#print axioms Fto.Physical.KeyBatch.Sparse.noDuplicates
+#print axioms Fto.Physical.KeyBatch.Sparse.tailCount
+#print axioms Fto.Physical.KeyBatch.Sparse.exceptions
+#print axioms Fto.Physical.KeyBatch.Sparse.sparse32

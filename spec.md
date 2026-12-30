@@ -82,8 +82,17 @@ the ten. Combining both traversal results through 32 signatures leaves
 11,070 known direct cases. The longer jump exporter checks all 160,832,952
 lifts through lengths six and seven.
 
-**In progress.** Certify short anchors in the native frame and test
-longer excursions for the 11-label family. No global bound of 32 follows from the current calculations.
+[NativeFinishes](lean/Fto/NativeFinishes.lean) verifies complete 22-turn
+solutions for all A shifts of 607,578 distinct balanced keys in the 11-label
+family. [SparseFinishes](lean/Fto/SparseFinishes.lean) verifies 576,206
+distinct keys with up to 32 exceptional shifts each. The full build passed
+795 jobs. The disjointness between the two lists is checked externally.
+[Independent replay](upper/results/audit13.log) of alternate witnesses
+through length 13 leaves 694,131 of 18,438,592 exceptions in the second
+list. This improvement remains outside the Lean kernel.
+
+**In progress.** Test longer excursions and turn the alternate solutions
+into smaller checked obligations. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

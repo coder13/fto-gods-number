@@ -590,3 +590,52 @@ The new [longer excursion table](results/long-jumps.log) groups six- and
 seven-turn first returns by cyclic relabelling of the edge pieces of each
 A colour. There are 1,985,592 quotient words. The exporter checks their
 160,832,952 lifted destinations against exact configurations.
+
+## Native finish certificates for the 11-label family
+
+[KeyBatch](../lean/Fto/KeyBatch.lean) checks words in the same spatial
+coordinates as the reduction. A key consists of a ring type and the
+colouring of the twelve opposite centres after undoing the corner action.
+An initial A-only word selects a position in its orbit. A second word
+solves that position. The initial word can have any length, since the
+proof can replace the difference between any two A shifts by at most
+eleven turns. The kernel enforces the A-only restriction even for
+malformed bytes.
+
+[The native search](key_search.cpp) reads only the 60-site moves, frames,
+symmetries and ring bases. It constructs the 37,260 reachable patterns
+within a single orientation, the 11,520 corner actions and the 933,120
+combined A actions. It replays each exported word. A second
+[converter](key_pages.py) checks each key and both words again after
+padding. For each of the two lists, a [packed order comparison](../lean/Fto/KeyOrder.lean)
+in Lean proves strict lexicographic order within each page and checks
+the page boundaries.
+
+| Length of second word | Keys | What the kernel checks |
+| --- | ---: | --- |
+| [Up to 11](results/native-keys.log) | 607,578 | All A shifts solve in 22. The keys are distinct, balanced and belong to the prescribed family. |
+| [12 additional](results/native-keys12.log) | 576,206 | Each key has at most 32 relative shifts still to check. The second list has no repetitions. |
+
+The converter verifies disjointness **between** the two lists. The first
+list accounts for 566,943,183,360 key and shift pairs. Weighting ring
+types by symmetry gives 11,181,360,476,160 physical target positions,
+the same total as the separate Rust census through depth eleven. These
+last counts use the external enumeration and orbit sizes.
+
+For the second list [SparseFinishes](../lean/Fto/SparseFinishes.lean)
+reduces the remaining work to at most 18,438,592 specified shift tests.
+The reference position for each test is determined by the packed word.
+[Alternate anchors](key_tails.hpp) solve more of those tests. The
+[independent checker](audit_tails.py) replays every useful word, composes
+the two corner permutations and consults the actual distance masks in
+Lean's ShellData file. The following improvements are still external.
+
+| Maximum length | Keys fully covered out of 576,206 | Unchecked shifts |
+| --- | ---: | ---: |
+| [12](results/audit12.log) | 346,491 | 7,309,617 |
+| [13](results/audit13.log) | 551,032 | 694,131 |
+
+These counts use the same reference words, and must not be added to the
+GPU census. The sufficient theorem still requires the two one-sided
+entrance comparisons, the unlisted short keys, the relative tails, and
+the 23-turn finishes for the other ring types.

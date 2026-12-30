@@ -338,7 +338,7 @@ private theorem byte_target {n i k : Nat} (hi : i < n) (hk : k ≤ 12)
 
 /-- A single packed instruction can advance different lanes by different moves.
 All codes 16 through 255 stand for a skipped step. -/
-private theorem advance {n i : Nat} (hi : i < n) (s : Rows) (w : Nat) :
+theorem advance {n i : Nat} (hi : i < n) (s : Rows) (w : Nat) :
     lane (turn n s w) i =
       if byte w i < 16 then step (lane s i) (Fin.ofNat 16 (byte w i)) else lane s i := by
   funext p
@@ -368,15 +368,22 @@ def good (b : Batch) : Bool :=
   decide (b.words.length ≤ 32) && decide (∀ p : Site,
     b.words.foldl (turn b.count) b.start p.val = target b.count b.frames p 12)
 
-theorem sound (b : Batch) (h : good b = true) (i : Fin b.count) :
-    within (lane b.start i.val) 32 := by
-  simp only [good, Bool.and_eq_true, decide_eq_true_eq] at h
-  obtain ⟨w, hw, he⟩ := replay i.isLt b.start b.words
-  refine ⟨w, Nat.le_trans hw h.1, ?_⟩
+/-- Reuse the same replay at a smaller budget, including a starting
+state obtained by a packed sequence of subgroup moves. -/
+theorem replayBound (b : Batch) (h : ∀ p : Site,
+    b.words.foldl (turn b.count) b.start p.val = target b.count b.frames p 12)
+    (i : Fin b.count) : within (lane b.start i.val) b.words.length := by
+  obtain ⟨w,hw,he⟩ := replay i.isLt b.start b.words
+  refine ⟨w, hw, ?_⟩
   rw [he]
   refine ⟨if byte b.frames i.val < 12 then Fin.ofNat 12 (byte b.frames i.val) else 0, ?_⟩
   funext p
   unfold lane
-  rw [h.2 p, byte_target i.isLt (by decide)]
+  rw [h p, byte_target i.isLt (by decide)]
   rfl
+
+theorem sound (b : Batch) (h : good b = true) (i : Fin b.count) :
+    within (lane b.start i.val) 32 := by
+  simp only [good, Bool.and_eq_true, decide_eq_true_eq] at h
+  exact weaken (replayBound b h.2 i) h.1
 end Fto.Sliced

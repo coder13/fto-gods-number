@@ -489,3 +489,31 @@ python3 -c "from pathlib import Path as P; a,b=[set(P(f).read_text().splitlines(
 The last command produces long-jumps.bin, checked on all edge lifts.
 It is an input for the longer-branch experiments and was not used in
 the repeated depth-16 record above.
+
+## Native short keys
+
+The inputs for this step already live in the repository. Run from the
+data directory defined above. C++ and Python read the same native moves,
+but independently compute the displacements and replay the words. Use
+`--lean` to regenerate the source pages, or omit it for the numerical
+audit. Use the same binary records for both passes.
+
+```sh
+python3 "$u/key_inputs.py"
+c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
+./key_search 11 >key11.log
+./key_search 12 >key12.log
+python3 "$u/key_pages.py" --lean >native-keys.log
+python3 "$u/key_pages.py" --top 12 --lean >native-keys12.log
+for n in 12 13; do
+    ./key_search "$n" 1 11 --tails >"tails$n.log"
+    python3 "$u/audit_tails.py" "$n" >"audit$n.log"
+done
+(cd "$root/lean" && LEAN_NUM_THREADS=2 lake build Fto.SparseFinishes)
+```
+
+Each key file contains little-endian records `<12sQQB` holding the twelve
+colours, the A word, the solution word, and the frame. A leading 1 nibble
+delimits a word, with its first move next to the delimiter. Each tail
+record `<B12sQQBI` adds a leading ring ID and trailing residual mask. The
+bits in that mask are ordered as in `Shell.tails`.

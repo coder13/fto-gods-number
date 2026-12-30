@@ -258,3 +258,16 @@ joins. Its theorem `Fto.Physical.Family.joined32` takes a family, one
 pair of one-sided projection comparisons and its two finish assumptions.
 The compatible pairs of the supplied lists need no external direct
 solution premise.
+
+## Checked finish keys
+
+[KeyBatch](Fto/KeyBatch.lean) proves an A-only setup followed by a short
+solution, using parallel column replay. [KeyOrder](Fto/KeyOrder.lean)
+proves the packed adjacent-key comparison sound. The theorem
+`Fto.Physical.KeyBatch.census` in [NativeFinishes](Fto/NativeFinishes.lean)
+checks 607,578 distinct balanced keys and arbitrary A shifts, all in the
+11-label group. [SparseFinishes](Fto/SparseFinishes.lean) checks a second
+list of 576,206 distinct keys, reduces each to at most 32 relative
+exceptions, and derives `sparse32` with explicit remaining premises.
+Disjointness between the lists and the extra tail recoveries are checked
+outside Lean.
