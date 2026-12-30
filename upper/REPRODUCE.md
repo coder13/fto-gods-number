@@ -168,3 +168,16 @@ to `near5.bin` and `far5.bin` in the current directory. Each 16-byte record
 has a start configuration, length, end configuration and zero as four
 little-endian u16 fields, then a u64 with the move indices, low nibble
 first. The CPU search generates its own lists directly in memory.
+
+Repeat the first-return commands with 13 in place of 12 for both CPU
+depth-13 passes. To check a range of cached direct solutions with the
+ordinary Lean checker, run from the data directory after building Lean.
+
+```sh
+python3 "$u/direct.py" 0 64 >direct-example.lean
+(cd "$root/lean" && lake env lean "$root/data/upper/direct-example.lean")
+```
+
+The range is half-open. The module proves the solution bound for the
+specific starts it lists. Matching those starts to the complete set left
+by the selection is a separate obligation.

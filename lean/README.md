@@ -119,3 +119,28 @@ concrete mixed-cost example. A base solved in 12 moves plus solutions in
 14 moves at native displacements `[13,2,13]` and `[0,1,0,1]` cover an orbit.
 Each single extra solution leaves 11 offsets from the original 32. The two
 lists of survivors are disjoint.
+
+## Physical projections and duplicate slots
+
+[Projection.lean](Fto/Projection.lean) defines the raw projection on either
+checkerboard on the native sites. It retains selected centre colours and
+edges up to cyclic changes of the names in each edge triple.
+`Projection.eightyOne` constructs the 81 legal edge arrangements for every
+legal raw class and proves exhaustivity and distinctness. Moves commute
+with the projection. The six changes of frame may rename a move or exchange
+checkerboards, and `Projection.liftClass` proves every quotient edge lifts
+from every representative.
+
+The computational index stores rectangular rows. A centre stabilizer can
+give several entries for one physical class. [Slots.lean](Fto/Slots.lean)
+uses a map from slots to physical classes. It needs one representative
+move per used edge and agreement of terminal labels with their physical
+classes. It does not require that two equal classes receive the same number.
+`Slots.reduce32` combines this with the descent, exception comparison and
+the 23/22 finish obligations. The map from the GPU file remains external.
+
+[Direct.lean](Fto/Direct.lean) spells out the separate ten-label plan.
+It also gives an ordinary kernel checker for packed solution words with
+at most 32 turns. [Deepest.lean](Fto/Deepest.lean) checks two example
+solutions from the published computation. The examples' restricted layer
+numbers and optimality are outside the Lean claims.

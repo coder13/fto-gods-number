@@ -1,3 +1,4 @@
+import Fto.Slots
 import Fto.Deepest
 import Fto.Multi
 import Fto.Coverage
@@ -55,3 +56,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Counting.refined
 #print axioms Fto.Deepest.lift
 #print axioms Fto.Deepest.extra
+
+#print axioms Fto.Projection.eightyOne
+#print axioms Fto.Projection.Matches.lifts
+#print axioms Fto.Direct.reduction
+#print axioms Fto.Direct.checked
+#print axioms Fto.Slots.reduce32

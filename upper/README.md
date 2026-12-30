@@ -270,3 +270,9 @@ The additional 4,154,252,508,300 positions in the last row could also
 have solutions with longer prefixes that stay within radius one. They
 are an improvement over the preceding row, with no claim that they are
 new relative to the published search.
+
+The [near](results/near-13.log) and [combined](results/away-13.log)
+13-turn prefix runs cover 81,143,942,696,246 and 86,847,024,400,278 positions
+respectively. Allowing the second kind of excursion gains 5,703,081,704,032
+at that prefix budget. The combined run leaves 26,296,291,028,310 in the
+ten selected labels. Its first pass reproduces the 12-turn results.

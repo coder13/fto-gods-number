@@ -96,6 +96,24 @@ The first-return generator checks all one-step transitions from all 37,260
 configurations and the endpoints of every lifted return. These additions
 do not prove the global 32-move result.
 
+## Physical quotient and ten-label reduction
+
+**Completed.** Verified the raw physical projection and the 81 edge lifts
+in Lean. [Slots.reduce32](lean/Fto/Slots.lean) permits duplicate storage
+slots for an orbit. The [ten-label theorem](lean/Fto/Direct.lean) and a
+32-move kernel replay checker are available. With one short excursion the
+13-turn CPU traversal covers 86,847,024,400,278 targets within 22.
+
+**In progress.** The 100,540 direct representative searches continue.
+The reduced-slot incidence data and the universal finish remain open.
+
+**Next.** Compare multi-anchor GPU counts with the CPU first-return
+experiments, and measure the cost of packed versus batched direct replay.
+
+**Acceptance checks.** All 125 Lean build tasks passed. The packed replay
+passed for the first 64 cached representatives. Compressed coordinate proofs
+do not validate the external lookup tables.
+
 ## Lower-bound status
 
 The solver foundation is working. One recorded result from the earlier campaign is:
