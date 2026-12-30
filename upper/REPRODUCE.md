@@ -941,3 +941,13 @@ cmp point16/partial14.log "$u/results/point16-partial14.log"
 
 The last two commands need the optional .partial file from the GPU.
 The native replay and the Lean certificates have no such dependency.
+
+### Single-checkerboard entrance theorem
+
+From the repository root, regenerate the finite B-index comparisons and
+build the reduction. The proofs refer directly to the 50 rows in JoinData11.
+
+```sh
+python3 upper/entrance_checks.py
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto.EntranceStep Fto)
+```

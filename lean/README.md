@@ -346,3 +346,11 @@ budget 22 and 4,230 starting words at budget 32. The theorem
 `SharedRoutes.via` covers any ten-turn entrance into the symmetry
 orbit of a listed terminal. Matching the lists to the route histogram
 is a separate computational step.
+
+[EntranceStep](Fto/EntranceStep.lean) eliminates the second independent
+comparison in the eleven-label reduction. The kernel checks the B-centre
+lookup on 50 representatives under 576 transformations each. The
+six-byte prefilter only rejects candidates. Each retained witness passes
+the exact centre equality check. The theorem `Family.one32` needs
+`OneEntrance` and the two finish bounds. Establishing the one-sided
+inclusion for every oriented position remains open.

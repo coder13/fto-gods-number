@@ -218,6 +218,11 @@ build passed 2,733 jobs. The [external comparison](upper/results/seven16-check.l
 found exactly these starts with both transfer methods. They are all
 members of the earlier 13,410 direct list.
 
+[EntranceStep](lean/Fto/EntranceStep.lean) reduces the two entrance
+comparisons to one inclusion on oriented positions. All 50 representative
+checks passed in all 576 frames. The full build passed 2,841 jobs.
+The single-checkerboard inclusion and both finish bounds remain premises.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 

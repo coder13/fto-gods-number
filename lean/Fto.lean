@@ -1,3 +1,4 @@
+import Fto.EntranceStep
 import Fto.SharedRoutes
 import Fto.NineComplete
 import Fto.NineTest
@@ -221,3 +222,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.SharedRoutes.finish22
 #print axioms Fto.SharedRoutes.start32
 #print axioms Fto.SharedRoutes.via
+
+#print axioms Fto.Physical.Family.missing_of_one
+#print axioms Fto.Physical.Family.one32
