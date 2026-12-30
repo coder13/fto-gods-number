@@ -1,3 +1,4 @@
+import Fto.Thin9
 import Fto.TripleFinishes
 import Fto.TwinFinishes
 import Fto.MarkedCount
@@ -160,3 +161,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Sparse.totalMarked
 #print axioms Fto.Physical.KeyBatch.Sparse.outstanding
 #print axioms Fto.Physical.KeyBatch.Sparse.triple32
+
+#print axioms Fto.Thin9.tailSize
+#print axioms Fto.Thin9.sparse

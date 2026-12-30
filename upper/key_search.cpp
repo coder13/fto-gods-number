@@ -233,8 +233,11 @@ U top = 11, lo = 1, hi = 11;
 W hits[15] = {};
 State applyWord(State s, W w);
 #include "key_tails.hpp"
+#include "key_thirteen.hpp"
 void hit(U r, U c, const Colours &b, U d, W raw) {
     ++hits[d];
+    if (thirteen::active && d != 13)
+        return;
     for (auto a : graph[r].images) {
         if (a.k < lo || a.k > hi)
             continue;
@@ -244,6 +247,10 @@ void hit(U r, U c, const Colours &b, U d, W raw) {
         for (U j = 0; j < 12; ++j) {
             auto s = g.p[bs[inverseB[t][j]]];
             y[j] = g.c[b[s < 51 ? s - 45 : s - 48]];
+        }
+        if (thirteen::active) {
+            thirteen::visit(a.k, y, t, a.d, g, raw);
+            continue;
         }
         if (tailMode) {
             if (d >= 12)
@@ -311,7 +318,12 @@ int main(int argc, char **argv) {
         hi = std::stoul(argv[3]);
     }
     tailMode = argc > 4 && std::string(argv[4]) == "--tails";
-    require((tailMode ? top >= 12 && top <= 14 : top <= 12) && lo <= hi && hi <= 26);
+    thirteen::active = argc > 4 && std::string(argv[4]) == "--new13";
+    require(argc <= 4 || tailMode || thirteen::active);
+    require((thirteen::active ? top == 13
+             : tailMode       ? top >= 12 && top <= 14
+                              : top <= 12) &&
+            lo <= hi && hi <= 26);
     std::ifstream in("native-key.bin", std::ios::binary);
     load(in, solved);
     load(in, moves);
@@ -327,6 +339,10 @@ int main(int argc, char **argv) {
               << tree.size() << std::endl;
     if (tailMode)
         prepareTails();
+    if (thirteen::active) {
+        prepareMetric();
+        thirteen::prepare();
+    }
     Colours start;
     for (U j = 0; j < 12; ++j)
         start[j] = solved[bs[j]];
@@ -335,6 +351,10 @@ int main(int argc, char **argv) {
     for (U i = 0; i <= top; ++i)
         std::cout << " " << hits[i];
     std::cout << std::endl;
+    if (thirteen::active) {
+        thirteen::report();
+        return 0;
+    }
     if (tailMode) {
         reportTails();
         return 0;

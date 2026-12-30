@@ -618,3 +618,19 @@ A set bit 63 instead marks exactly 16 moves. The low four bits give the
 first move and fifteen base-15 digits encode the rest in execution order,
 skipping the previous move in each alphabet. Recovered answers must
 still solve their original input.
+
+### Thirteen-turn primary solutions
+
+The new-key search consumes the native key inputs and the eleven
+key*-12.bin files. Its records use the same layout as the tail search,
+except that the final 32 bits store the remaining count after the
+solution instead of a bit mask.
+
+```sh
+python3 "$u/thin9.py"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Thin9)
+c++ -O3 -std=c++17 "$u/key_search.cpp" -o key_search
+./key_search 13 1 11 --new13 >new13.log
+python3 "$u/audit_new13.py" >audit-new13.log
+python3 "$u/pair13.py" >pair13.log
+```

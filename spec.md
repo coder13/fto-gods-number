@@ -122,6 +122,12 @@ passed native replay. The six CUDA search configurations compiled, and
 the Rust prefix-code test passed. The full second-list Lean replay is
 still in progress.
 
+[Thin9](lean/Fto/Thin9.lean) proves the 2,489-shift residual for one
+length-13 anchor. The build passed 1,111 jobs. The [independent audit](upper/results/audit-new13.log)
+replayed 1,543,006 words on 800,707 keys outside the first two lists.
+Of those, 296,475 have complete coverage in the external intersection
+test, with 885,757,370 shifts unchecked on the remaining keys.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

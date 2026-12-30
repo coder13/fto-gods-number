@@ -283,3 +283,7 @@ parallel relative lookup. [TripleFinishes](Fto/TripleFinishes.lean)
 checks the 509,821 cumulative marked lanes. The theorem `triple32`
 reduces the second-list premise to 2,124,320 relative shift tests, with
 the other three premises unchanged.
+
+[Thin9](Fto/Thin9.lean) gives the analogous single-anchor result at
+cost thirteen. The theorem `sparse` allows at most 2,489 specific shifts.
+It does not depend on the subsequent witness search.

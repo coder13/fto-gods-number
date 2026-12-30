@@ -25,7 +25,7 @@ U wordEdge(W a) {
         e = stepEdge(e, a & 15);
     return e;
 }
-void prepareTails() {
+void prepareMetric() {
     std::unordered_map<Colours, U, Hash> index;
     for (U i = 0; i < C; ++i)
         index.emplace(perms[i], i);
@@ -59,6 +59,9 @@ void prepareTails() {
     require(tailCount == 32);
     for (U j = 0; j < 32; ++j)
         require(cost[(j < 6 ? 0 : flipCorner[0]) * 81 + tailOffsets[j]] == 11);
+}
+void prepareTails() {
+    prepareMetric();
     for (U k = lo; k <= hi; ++k) {
         std::ifstream in("key" + std::to_string(k) + "-12.bin", std::ios::binary);
         require(bool(in));

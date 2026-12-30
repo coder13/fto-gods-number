@@ -749,3 +749,28 @@ digit of the final field is a native turn in execution order. The
 [archive audit](results/archive.log) reports lengths 17 through 22.
 This is an external check of the individual residuals of the second
 list. It does not certify unlisted keys or the entrance comparison.
+
+### Keys first seen at length thirteen
+
+[Thin9](../lean/Fto/Thin9.lean) proves that a single thirteen-turn
+solution leaves at most 2,489 specified shifts. The kernel checks both
+the length of the list and its sufficiency. The following search uses
+that list's counterpart in the external subgroup table.
+
+The [new search](key_thirteen.hpp) starts by excluding all keys in the
+two earlier lists. Write D for the 2,489 misses of the nine-turn subgroup
+ball, and u and v for two setup displacements. A shift x relative to the
+first setup survives both anchors precisely when x and v⁻¹ux are in D.
+Enumerating the 2,489² ordered pairs once builds a lookup table for every
+relative displacement. The [audit](pair13.py) finds that 63,732 of
+933,120 entries are empty. A third solution needs testing only on the
+remaining shifts. Sampling results in [the log](results/pair13.log) are
+diagnostics, never used for coverage.
+
+[Independent replay](results/audit-new13.log) checked all 1,543,006
+recorded words on 800,707 new keys. Intersections resolved every shift
+on 296,475 keys, including 22,555 settled with two solutions and 257,223
+with three. The other 504,232 keys have 885,757,370 unchecked shifts.
+Of those, 883,659,714 belong to the 355,026 keys with just one recorded
+solution. A further 2,081,109 of the 4,065,600 possible keys in this
+family are outside all three lists. The new search totals are external.
