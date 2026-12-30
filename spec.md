@@ -3,8 +3,8 @@
 Last updated 2026-12-30.
 
 This repository is a native C++17/CUDA research workbench for regular
-Face-Turning Octahedron (FTO) God's-number work. It is not a completed
-God's-number proof.
+Face-Turning Octahedron (FTO) God's-number work. The computer-assisted upper bound is 32.
+The exact value remains open.
 
 The current purpose is to build trustworthy machinery:
 
@@ -564,6 +564,15 @@ reference words passed. The 97 follow-up groups matched a second GPU kernel.
 The [compact checker](upper/reconcile32.py) reconciled 112,691 occurrences,
 including 2,330 duplicates, to all 110,361 distinct Lean starts and solutions.
 The focused [Run32 build](upper/results/run32/finallean.run) passed 692 jobs.
+
+**Verification before publication.** The [72-sticker replay](upper/results/stickers32.log)
+reconstructed the trapezoid target from geometry. Each of 110,361
+distinct positions reached it after ten turns and solved by turn 32.
+A second [raw partition check](upper/results/verify-archives32.log)
+matched the ranks, 863 plan sequences and all 5,663 file digests.
+Rebuilding the native descent checker locally gave a byte-for-byte
+match to the H200 result across all 1,396 rows. These checks share
+the reported GPU counts and the external 23-turn input.
 
 **In progress.** The [final theorem](lean/Fto/Run32.lean) makes the four
 external hypotheses explicit. An independent all-Lean proof remains open.
