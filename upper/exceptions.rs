@@ -16,8 +16,25 @@ fn main() {
     let args: Vec<_> = std::env::args().collect();
     let mut ids = vec![4121835715, 4124943795, 4127405819];
     let extra = args.len() > 1;
-    let goal = if extra { 4780800 } else { 138240 };
-    if extra {
+    let thin = args.iter().any(|x| x == "--thin");
+    let goal = if thin {
+        2833920
+    } else if extra {
+        4780800
+    } else {
+        138240
+    };
+    let mut costs = std::collections::HashMap::new();
+    if thin {
+        for line in std::fs::read_to_string("thin.txt").unwrap().lines() {
+            let (i, w) = line.split_once(' ').unwrap();
+            let slot = i.parse::<usize>().unwrap();
+            let count = w.parse::<usize>().unwrap();
+            assert!((1..=12).contains(&count));
+            assert_eq!(costs.insert(slot, count), None);
+            ids.push(slot);
+        }
+    } else if extra {
         let ds: Vec<_> = (0..4)
             .map(|i| std::fs::read(format!("{}/mask{i}.bin", args[1])).unwrap())
             .collect();
@@ -28,13 +45,20 @@ fn main() {
             }
         }
     }
+    let mut basecost = std::collections::HashMap::new();
     for id in ids {
+        let cost = costs.get(&id).copied().unwrap_or(0usize);
         let (a, e, b) = ix.decode(id);
         for &(g, t) in &syms().pairs {
             let (g, t) = (g as usize, t as usize);
             let labels = syms().apply_a(g, t, &mset().unrank(a));
             let (r, h) = edge_syms().apply_e(g, t, e, b);
             ae.insert((labels, r, h));
+            if thin {
+                if let Some(old) = basecost.insert((labels, r, h), cost) {
+                    assert_eq!(old, cost);
+                }
+            }
         }
     }
     eprintln!("uncovered AE states {}", ae.len());
@@ -70,6 +94,9 @@ fn main() {
             let cy = Coords::of(&y);
             if let Some(xs) = byedge.get(&(cy.e, cy.ebits)) {
                 for &x in xs {
+                    if thin && basecost[&(xa, e, b)] + basecost[&(x, cy.e, cy.ebits)] > 12 {
+                        continue;
+                    }
                     let xb = Cube { xa: x, ..y }
                         .conjugate(&transpose(&SWAP_AB))
                         .unwrap()
@@ -81,6 +108,24 @@ fn main() {
     }
     eprintln!("uncovered bases {} {:?}", bases.len(), start.elapsed());
     assert_eq!(bases.len() * 960, goal);
+    // Export the positions before the corner product and orbit reduction.
+    // The independent native check in extended_check.py rebuilds both.
+    if args.iter().any(|x| x == "--bases") {
+        assert!(extra);
+        for (ep, xa, xb) in bases {
+            let c = Cube {
+                ep,
+                xa,
+                xb,
+                ..Cube::solved()
+            };
+            for v in c.to_stickers() {
+                print!("{v}");
+            }
+            println!();
+        }
+        return;
+    }
     let t = Tables::load(
         std::path::Path::new("local-tables"),
         ix,

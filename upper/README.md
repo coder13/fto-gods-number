@@ -126,6 +126,10 @@ This is a worst-case counting bound. The outstanding count could be zero.
 The layer and orbit inputs are computational, and their interpretation as
 the physical puzzle is not formalized in Lean.
 
+The [fractional calculation](MASS.md) keeps the ratio 6,617,546,556 / 5,508
+until the final division and lowers the same conditional ceiling to
+369,350,705,749,287,063. It only needs label and mask-size marginals.
+
 See [reproduction steps](REPRODUCE.md) and [small run records](results/).
 
 ## Covering many positions from one solution
@@ -207,6 +211,7 @@ its exact index. For a corner row, [intersect.cuh](intersect.cuh) intersects
 | 13 | [68,249,382,907,631](results/single13.log) | [68,295,803,705,790](results/multi13.log) | 31,622,256,008,945 |
 | 14 | [100,713,764,795,036](results/single14.log) | [105,428,246,973,840](results/multi14.log) | 19,449,947,410,680 |
 | 15 | [109,559,627,437,532](results/single15.log) | [126,564,318,476,205](results/multi15.log) | 12,129,159,032,153 |
+| 16 | — | [138,326,399,345,688](results/multi16.log) | 7,981,643,887,461 |
 
 The uncapped CPU traversal covers 1,272,098 more positions at depth 12
 and 158,267,984 more at depth 13 than the 96-slot experiment. At depths
@@ -276,3 +281,44 @@ The [near](results/near-13.log) and [combined](results/away-13.log)
 respectively. Allowing the second kind of excursion gains 5,703,081,704,032
 at that prefix budget. The combined run leaves 26,296,291,028,310 in the
 ten selected labels. Its first pass reproduces the 12-turn results.
+
+## Starts with few ten-turn choices
+
+[multiplicity.cpp](multiplicity.cpp) counts each available label once per
+checkerboard. For every reduced slot with at most twelve labels,
+[routes.rs](routes.rs) checks the complete shortest-path mask and counts
+distinct terminal signatures. The [run](results/routes.log) checked
+6,142,844 words over 73,916 slots. A signature retains the corner action,
+the permutation of the twelve distinguishable edges and the selected
+centre colours. Dropping the other centre action can undercount choices.
+The two sides count separately throughout.
+
+| Number of certified outcomes | Fixed-corner starts |
+| ---: | ---: |
+| 0 | 138,240 |
+| 4 | 414,720 |
+| 8 | 898,560 |
+| 12 | 1,382,400 |
+
+All other starts with both sides at depth at least ten have at least 13
+side-tagged choices. This is a computational statement. Several choices
+can fail together. [Mass.lean](../lean/Fto/Mass.lean) explicitly charges
+collisions rather than multiplying success rates.
+
+The [ten-label exceptions](results/closure.log) and the
+[few-choice list](results/thin-closure.log) overlap in the depth-(11,11)
+cases. [extended_check.py](extended_check.py) independently projects the
+representatives to native sites and tests all 576 generated transformations.
+The [union](results/combined-closure.log) covers 7,788 non-corner bases times
+960 corner choices, with no overlaps between representatives. This verifies
+the orbit partition relative to the input lists. The identification of
+these lists using the depth table is still external.
+
+[transfer.rs](transfer.rs) tries every shortest entrance on the few-choice
+bases. It accepts an endpoint only when the entire corresponding right
+orbit was covered. At [depth 15](results/transfer15.log) this left 55,932
+of the 2,695,680 positive-choice positions. At [depth 16](results/transfer16.log)
+38,634 remained. These are skipped or partial orbits, so a remaining
+position can still have a short solution. [fibres.rs](fibres.rs) checks
+whether grouping B-colourings under the corner action would avoid this
+test. None of the 1,782 groups were wholly covered at [depth 16](results/fibres16.log).

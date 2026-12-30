@@ -1072,7 +1072,18 @@ impl Walk<'_> {
 }
 
 mod device_tables;
+mod recover;
+mod transfer;
 fn main() {
+    match std::env::args().nth(1).as_deref() {
+        Some("--requests") => return recover::prepare(),
+        Some("--recover") => return recover::replay(),
+        _ => {}
+    }
+    if std::env::args().nth(1).as_deref() == Some("--transfer") {
+        transfer::run();
+        return;
+    }
     if std::env::args().nth(1).as_deref() == Some("--export") {
         device_tables::write();
         return;

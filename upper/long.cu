@@ -86,13 +86,31 @@ HD void record(const U *t, U *out, Pos x, U depth) {
 #endif
     }
 }
-void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab) {
+#ifdef RETURNS
+#include "returns.cuh"
+#endif
+void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, bool used = false) {
+#ifdef RETURNS
+    if (used && d >= CUT) {
+        OK(d < crossed.size());
+        crossed[d].push_back(x);
+        return;
+    }
+#endif
     if (!d || (t[1] >> x.last & 1))
         record(t, out, x, d);
     if (d == CUT) {
         seeds.push_back(x);
         return;
     }
+#ifdef RETURNS
+    if (!used)
+        for (U i = t[INDEX + x.q]; i < t[INDEX + x.q + 1]; i++) {
+            Jump j = jump(t, i);
+            if (canStart(t, x, j.word & 15))
+                prefix(t, out, seeds, applyJump(t, x, j), d + j.cost, 0, true);
+        }
+#endif
     for (U s = pick(t, x); s;) {
         U m = lowBit(s);
         s &= s - 1;
@@ -106,7 +124,7 @@ void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab) {
         }
         U dst = t[PAT + 58 * x.q + 42 + m];
         OK(dst != ~0u);
-        prefix(t, out, seeds, moveTo(t, x, m, dst), d + 1, next);
+        prefix(t, out, seeds, moveTo(t, x, m, dst), d + 1, next, used);
     }
 }
 template <int Rem>
@@ -126,10 +144,17 @@ __device__ __forceinline__ void descend(const U *__restrict__ t, U *out, Pos x, 
             descend<Rem - 1>(t, out, y, depth + 1);
     }
 }
+#ifdef RETURNS
+#include "return_kernels.cuh"
+#endif
 template <int Rem> __global__ void launch(const U *t, U *out, const Pos *seeds, U len) {
     U id = blockIdx.x * blockDim.x + threadIdx.x;
     if (id < len)
+#ifdef RETURNS
+        withReturn<Rem>(t, out, seeds[id], CUT);
+#else
         descend<Rem>(t, out, seeds[id], CUT);
+#endif
 }
 template <class T> T *upload(const std::vector<T> &v) {
     T *p;
@@ -204,6 +229,7 @@ void census(const U *t, const std::vector<U> &out, int top) {
 #ifdef MULTI
 #include "intersect.cuh"
 #endif
+#ifndef WITNESS
 int main(int argc, char **argv) {
     int top = argc > 1 ? atoi(argv[1]) : 12;
     OK(top >= 10 && top <= 16);
@@ -217,16 +243,26 @@ int main(int argc, char **argv) {
     OK(fread(host.data(), 4, END, f) == END && fgetc(f) == EOF);
     fclose(f);
     OK(host[0] == 0x414e4331);
+#ifdef MULTI
+    Relative rel(host);
+#endif
+#ifdef RETURNS
+    OK(top >= 12);
+    loadReturns(host);
+#endif
     std::vector<Pos> a;
     prefix(host.data(), out.data(), a, Pos{0, 0, host[2], 0, 16}, 0, (1u << 24) - 2);
     fprintf(stderr, "seeds %zu at %.2fs\n", a.size(), elapsed());
 #ifdef MULTI
-    Relative rel(host);
     U *t = upload(host), *r;
     GPU(cudaMalloc(&r, size_t(N) * MULTI * sizeof(U)));
     GPU(cudaMemset(r, 255, size_t(N) * MULTI * sizeof(U)));
 #else
     U *t = upload(host), *r = upload(out);
+#endif
+#ifdef RETURNS
+    postprocess(t, r, top);
+    fprintf(stderr, "post-return pass done at %.2fs\n", elapsed());
 #endif
     Pos *s = upload(a);
     U batch = top <= 13 ? 131072 : top == 14 ? 65536 : 32768;
@@ -259,3 +295,4 @@ int main(int argc, char **argv) {
 #endif
     fprintf(stderr, "done %.2fs\n", elapsed());
 }
+#endif

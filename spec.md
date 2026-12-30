@@ -27,8 +27,14 @@ The joint filter reduces the sufficient finish set to weight 2,448 of 5,520,
 plus 138,240 cases solved directly in at most 26 moves. The [upper-bound
 report](upper/README.md) records the interpretation and limitations.
 
-**In progress.** A second filter of weight 1,788 leaves 4,780,800 direct
-cases in 100,540 orbits. Each needs a checked word. Missing or timed-out cases
+The [route count](upper/results/routes.log) isolates 2,833,920 cases with
+at most twelve certified side-tagged outcomes. Their union with the
+weight-1,788 filter exceptions has 7,476,480 positions in 157,254 orbits.
+The native orbit check passed. Lean checks packed replay soundness and a
+[fractional counting bound](upper/MASS.md). The depth-16 GPU pass leaves
+7,981,643,887,461 positions unchecked on ten labels.
+
+**In progress.** Produce and check the direct words for this union. Missing or timed-out cases
 stay open. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a

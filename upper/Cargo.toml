@@ -36,3 +36,11 @@ path = "anchors.rs"
 [[bin]]
 name = "probe"
 path = "probe.rs"
+
+[[bin]]
+name = "routes"
+path = "routes.rs"
+
+[[bin]]
+name = "fibres"
+path = "fibres.rs"

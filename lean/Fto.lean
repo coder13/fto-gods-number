@@ -1,3 +1,5 @@
+import Fto.Mass
+import Fto.Sliced
 import Fto.Slots
 import Fto.Deepest
 import Fto.Multi
@@ -62,3 +64,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Direct.reduction
 #print axioms Fto.Direct.checked
 #print axioms Fto.Slots.reduce32
+
+#print axioms Fto.Sliced.sound
+
+#print axioms Fto.Mass.fractional
+#print axioms Fto.Mass.incidence

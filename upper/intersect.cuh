@@ -232,6 +232,12 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
     for (U d = 0; d <= 17; d++) {
         seen += hist[d];
         complete += full[d];
+#ifdef RETURNS
+        if (d == 11)
+            OK(seen == (RETURNS == 1 ? 21508685ull : 23737223ull));
+        if (d == 12)
+            OK(seen == (RETURNS == 1 ? 47103860ull : 51555896ull));
+#else
         if (d == 10)
             OK(seen == 6858526);
         if (d == 11 && top >= 11)
@@ -240,15 +246,21 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
             OK(seen == 40159092);
         if (d == 13 && top >= 13)
             OK(seen == 73229997);
+#endif
         if (hist[d])
             printf("depth %u orbits %llu full %llu missed %llu\n", d, (unsigned long long)hist[d],
                    (unsigned long long)full[d], (unsigned long long)misses[d]);
     }
     OK(seen == 170016000);
+#ifdef RETURNS
+    if (top == 12)
+        OK(left[0] >= (RETURNS == 1 ? 114692157943872ull : 110537905435572ull));
+#else
     if (top == 12)
         OK(left[0] >= 121172373812532ull);
     if (top == 13)
         OK(left[0] >= 90349367946226ull);
+#endif
     printf("complete %llu partial %llu absent %llu\n", (unsigned long long)complete,
            (unsigned long long)(seen - complete - hist[17]), (unsigned long long)hist[17]);
     U sets[3] = {(1u << 27) - 1, SEL, EXT};
@@ -256,6 +268,9 @@ void combine(const std::vector<U> &host, const Relative &rel, const U *t, const 
         printf("mask %u total %llu covered %llu left %llu\n", sets[j], (unsigned long long)total[j],
                (unsigned long long)(total[j] - left[j]), (unsigned long long)left[j]);
     std::string name = "counts" + std::to_string(top) + "-" + std::to_string(MULTI) + ".bin";
+#ifdef RETURNS
+    name = (RETURNS == 1 ? "near-" : "away-") + name;
+#endif
     FILE *f = fopen(name.c_str(), "wb");
     OK(f && fwrite(vals.data(), sizeof(uint4), N, f) == N && fclose(f) == 0);
 }

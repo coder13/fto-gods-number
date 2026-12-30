@@ -1,0 +1,30 @@
+singleton 746272 label 18 words 24 endpoints 24
+singleton 1146350 label 10 words 12 endpoints 12
+singleton 1847017 label 10 words 12 endpoints 12
+singleton 707723398 label 17 words 12 endpoints 8
+singleton 1159230928 label 8 words 16 endpoints 12
+singleton 1159230929 label 12 words 8 endpoints 8
+singleton 1159230935 label 8 words 16 endpoints 12
+singleton 1854213833 label 2 words 12 endpoints 6
+singleton 2271421430 label 24 words 24 endpoints 18
+singleton 3335326915 label 15 words 4 endpoints 4
+singleton 3351820003 label 26 words 12 endpoints 9
+singleton 4115922115 label 11 words 48 endpoints 24
+singleton 4118719788 label 11 words 24 endpoints 24
+singleton 4124792515 label 15 words 16 endpoints 8
+singleton 4127581811 label 23 words 8 endpoints 8
+recomputed 73916 slots and 6142844 shortest words
+pairs by_labels by_endpoints endpoints_after_direct_filter
+0 138240 138240 0
+1 1382400 0 0
+2 1451520 0 0
+3 2764800 0 0
+4 9550080 414720 414720
+5 30574080 0 0
+6 53360640 0 0
+7 95293440 0 0
+8 215043840 898560 898560
+9 436078080 0 0
+10 798658560 0 0
+11 1625840640 0 0
+12 3254112000 1382400 1382400

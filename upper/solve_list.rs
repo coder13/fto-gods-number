@@ -36,7 +36,18 @@ fn main() {
         .lines()
         .map(|line| line.split_once(' ').unwrap())
         .collect();
-    assert_eq!(rows.len(), 100540);
+    let rescue = args.get(5).map(String::as_str) == Some("--rescue");
+    let (expected, weight, workers) = if rescue {
+        (
+            args[6].parse::<usize>().unwrap(),
+            args[7].parse::<usize>().unwrap(),
+            2,
+        )
+    } else {
+        (100540, 4780800, 6)
+    };
+    assert!(expected > 0 && weight >= expected);
+    assert_eq!(rows.len(), expected);
     assert_eq!(
         rows.iter()
             .map(|r| r.0)
@@ -48,7 +59,7 @@ fn main() {
         rows.iter()
             .map(|r| r.1.parse::<usize>().unwrap())
             .sum::<usize>(),
-        4780800
+        weight
     );
     let lo: usize = args.get(3).map(|s| s.parse().unwrap()).unwrap_or(0);
     let hi: usize = args
@@ -60,7 +71,7 @@ fn main() {
     let done = AtomicUsize::new(0);
     std::fs::create_dir_all("exception-cache").unwrap();
     std::thread::scope(|scope| {
-        for _ in 0..6 {
+        for _ in 0..workers {
             scope.spawn(|| {
                 let one = rayon::ThreadPoolBuilder::new()
                     .num_threads(1)

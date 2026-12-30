@@ -181,3 +181,58 @@ python3 "$u/direct.py" 0 64 >direct-example.lean
 The range is half-open. The module proves the solution bound for the
 specific starts it lists. Matching those starts to the complete set left
 by the selection is a separate obligation.
+
+## Endpoint counts, transfer and orbit closure
+
+Run in the directory containing phase1.bin, mask0.bin through mask3.bin
+and joint.bin. For the transfer checks, run the 96-slot multi job at
+depths 15 and 16 first.
+
+```sh
+c++ -O3 -std=c++17 "$u/multiplicity.cpp" -o multiplicity
+./multiplicity joint.bin >multiplicity.log
+"$bin/routes" >routes.log
+"$bin/exceptions" . --bases >bases.txt
+"$bin/exceptions" . --enumerate >extended.txt
+"$bin/exceptions" . --thin --bases >thin-bases.txt
+"$bin/exceptions" . --thin --enumerate >thin-reps.txt
+python3 "$u/extended_check.py"
+python3 "$u/extended_check.py" thin
+python3 "$u/extended_check.py" combined
+for d in 15 16; do
+    "$bin/fibres" "counts$d-96.bin"
+    "$bin/anchors" --transfer --left "left$d.txt" thin-bases.txt "counts$d-96.bin"
+    python3 "$u/rescue.py" "left$d.txt" >"rescue$d.txt"
+done
+```
+
+The combined check writes combined.txt. With checked words in
+exception-cache, the following command generates a standalone Lean
+certificate. Pass `--limit 4096` to test the first batch.
+
+```sh
+python3 "$u/sliced.py" combined.txt >combined.lean
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake env lean "$root/data/upper/combined.lean")
+```
+
+## Recovering physical words from GPU searches
+
+The list of inputs can be any subset of the two representative lists above.
+Use the same anchors.bin and relative.bin as the multi run. Queries and
+answers stay in the same order. The GPU returns a normalized prefix, or zero
+on a miss. The CPU recovers the subgroup suffix and reverses the frame and
+checkerboard changes. It replays every complete solution on physical stickers
+before publishing a cache entry. The second replay uses native site moves.
+
+```sh
+"$bin/anchors" --requests extended.txt thin-reps.txt >queries.log
+nvcc -std=c++17 -O3 -arch=sm_86 "$u/witness.cu" -o witness
+./witness 12 >witness12.log
+"$bin/anchors" --recover --cache >recovery12.log
+python3 "$u/convert.py" recovered.tsv recovered-native.txt
+```
+
+Repeat with prefix depth 14 or 15 as needed. Preparing queries retains up
+to 24 routes per side and skips starters at simultaneous depth eleven.
+Repeated recovery never replaces an existing cache entry. Missing words
+need a separate search. None of these optimizations affect the Lean replay.
