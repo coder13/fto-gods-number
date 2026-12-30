@@ -1,3 +1,5 @@
+import Fto.SecondCensus
+import Fto.SecondList
 import Fto.Reduced32
 import Fto.SkipZero
 import Fto.Downhill
@@ -310,3 +312,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Tail23.close
 #print axioms Fto.Physical.KeyBatch.Finish26.tailBound
 #print axioms Fto.Physical.KeyBatch.Finish26.reduced32
+#print axioms Fto.Physical.KeyBatch.Second23.covered
+#print axioms Fto.Physical.KeyBatch.Extended23.census
+#print axioms Fto.Physical.KeyBatch.Extended23.outstanding
+#print axioms Fto.Physical.KeyBatch.Extended23.finish32

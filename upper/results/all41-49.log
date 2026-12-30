@@ -1,0 +1,4 @@
+41-49 tried 41 fixed pairs 5973 lift tests 9043675 additional 40 passed 186 open 1 pairs sha256 a8e16208e556132b18ace769cdd84737e1cd4a823cf861590fa3a4011f0e46a3 refinement sha256 e11da03cdece3e262bc603196bf9cf5e8cad9f0aceaad436a7d322a21b2d966f
+plans 704c0e51a44d461bd659ae3e2371649c09ded5274efef68cef6bb3ddcdd6375a counts 9130e4b1a7f7c5e6edd8ba0ae3cc811f5a53d45427b6181bef8e2aa5db477d97
+residual 1 sha256 198e2bf0d3051e37ad12bb4a055952c7cf487ea3be580dfbac8e13cd642f3084 misses 0 finish sha256 992f147da450239e8d96a5c6ab14d5be7a1b873df1e2a85c31a03bfd65cccef2
+short 261957 all direct 146 all refined 40 pointwise 1 passed 262144 open 0 total 262144

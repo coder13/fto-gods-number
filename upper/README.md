@@ -1533,3 +1533,35 @@ left 1,637 slots for all-shape processing. In the [last batch](results/all33-41.
 one slot needed 37 pointwise checks, all successful. The
 [distinct count](results/fullmass040.log) after 1,343,488 consecutive
 slots is 112,265,564,338,275,840 difficult starts.
+
+## Verified 23-turn extension
+
+The kernel has now checked the 213,905 corner-separated keys above.
+[SecondList](../lean/Fto/SecondList.lean) replays the 107 pages and
+proves uniqueness. [SecondCensus](../lean/Fto/SecondCensus.lean)
+verifies their union with earlier certificates on the original
+thirteen-turn pages, counting each marked lane only once.
+The all-shift total is 1,971,920 on rings 1–11 and 1,628,054 on rings
+12–26, or **3,599,974 of 9,609,600**. On 921,741 further keys only
+the 32 exceptional offsets need checking, at most 29,495,712 individual
+tests. Another 5,087,885 keys still have a general finish obligation.
+The `finish32` theorem keeps descent and rank-ten coverage explicit.
+
+To regenerate from the existing seven/new13-1-11.bin in data/upper, run
+the following at the repository root. The input hashes and counts are
+[recorded separately](results/second13.log).
+
+```sh
+python3 -B upper/second13.py
+python3 -B upper/second_pages.py
+(cd data/upper && python3 -B ../../upper/second_census.py)
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto)
+```
+
+[The first 49 blocks](results/blocks048.log) cover 1,605,632 consecutive
+rank-ten slots after [refinement](results/refine048.log) and the
+[latest all-shape pass](results/all41-49.log). [Overlap accounting](results/fullmass048.log)
+gives 137,178,755,526,458,880 difficult starts, about 11.87%, conditional
+on the search checks. The [packed rank comparison](results/pack-ranks.log)
+matched the full CPU distance-modulo-three file using only its header
+and the CUDA rank values.

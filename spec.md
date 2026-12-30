@@ -353,6 +353,13 @@ two-anchor criterion for 23 passed Lean. Independent searches through
 [block 40](upper/results/fullmass040.log) cover 112,265,564,338,275,840
 difficult starts under the external assumptions.
 
+[SecondCensus](lean/Fto/SecondCensus.lean) checked 213,905 additional
+keys at 23, raising the nonzero all-shift count to 3,599,974. It limits
+the remaining tests on thirteen-turn anchors to 29,495,712 individual
+offsets. All 5,095 Lean jobs passed. Repacking the GPU ranks reproduced
+the CPU residues byte for byte. The [first 49 blocks](upper/results/fullmass048.log)
+cover 137,178,755,526,458,880 difficult starts under the external assumptions.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

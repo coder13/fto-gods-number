@@ -1248,3 +1248,16 @@ or the label masks. The 32-bit word at row q packs eight slots 8q to
 8q+7 in increasing nibble order. Device memory and timings can vary.
 Compare the twelve layer counts, the three set checks, failures and
 hashes to [the recorded run](results/descent.log).
+
+For an independent cross-check of all search residues, retain the
+128-byte header of the CPU phase1.bin and run the following from
+data/upper with a fresh destination. The header supplies the solver
+checksum and counts. The entire body is reconstructed from ranks.bin,
+with two bits per slot. The [comparison](results/pack-ranks.log)
+requires a SHA-256 match against the original complete CPU output.
+
+```sh
+head -c 128 phase1.bin >ranks.head
+python3 -B ../../upper/pack_ranks.py ranks.head ranks.bin reconstructed.bin
+cmp phase1.bin reconstructed.bin
+```
