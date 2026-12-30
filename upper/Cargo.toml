@@ -48,3 +48,7 @@ path = "fibres.rs"
 [[bin]]
 name = "destinations"
 path = "destinations.rs"
+
+[[bin]]
+name = "fold"
+path = "fold.rs"

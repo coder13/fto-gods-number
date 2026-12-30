@@ -951,3 +951,30 @@ build the reduction. The proofs refer directly to the 50 rows in JoinData11.
 python3 upper/entrance_checks.py
 (cd lean && LEAN_NUM_THREADS=1 lake build Fto.EntranceStep Fto)
 ```
+
+### Extended signatures and the noncorner symmetry reduction
+
+Rebuild the Rust binaries including fold. Run from data/upper after the
+32-signature and seven16 runs. Keep thin32.txt and routes32.log in place.
+
+```sh
+RAYON_NUM_THREADS=2 "$bin/routes" --extended 40 >routes40.log
+awk '$2<=32' thin40.txt | cmp - thin32.txt
+for n in 0 40; do
+    "$bin/exceptions" --extended 40 --through "$n" --bases >"deep$n-bases.txt"
+done
+shasum -a 256 -c "$u/results/routes40.sha256"
+for n in 32 40; do
+    "$bin/fold" bases "deep$n-bases.txt" deep0-bases.txt >"fold$n.txt" 2>"fold$n.log"
+    "$bin/fold" join "$n" deep0-bases.txt >"joined$n.txt"
+    cmp "joined$n.txt" "fold$n.txt"
+    "$bin/anchors" --transport --left "fold$n-left.txt" "fold$n.txt" seven-repeat-away-counts16-96.bin >"fold$n-transport.log"
+    "$bin/fold" expand "fold$n-left.txt" >"fold$n-expanded.txt" 2>"fold$n-expand.log"
+    python3 "$u/check_fold.py" "$n" >"fold$n-check.log"
+    cmp "fold$n-check.log" "$u/results/fold$n-check.log"
+done
+"$bin/anchors" --transfer --left fold40-direct-left.txt fold40.txt seven-repeat-away-counts16-96.bin >fold40-direct.log
+cmp fold40-direct.log fold40-transport.log
+cmp fold40-direct-left.txt fold40-left.txt
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ExtendedRoutes Fto.LongFamily Fto)
+```

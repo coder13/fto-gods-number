@@ -1,3 +1,5 @@
+import Fto.ExtendedRoutes
+import Fto.LongFamily
 import Fto.EntranceStep
 import Fto.SharedRoutes
 import Fto.NineComplete
@@ -225,3 +227,9 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 
 #print axioms Fto.Physical.Family.missing_of_one
 #print axioms Fto.Physical.Family.one32
+#print axioms Fto.ManyRoutes.fromShared
+#print axioms Fto.ManyRoutes.beyond
+#print axioms Fto.Physical.KeyBatch.sixteenBound
+#print axioms Fto.Physical.KeyBatch.LongFamily.page
+#print axioms Fto.Physical.KeyBatch.LongFamily.remainingBound
+#print axioms Fto.Physical.KeyBatch.LongFamily.reduce32

@@ -97,3 +97,17 @@ a 22-turn finish. The [transfer](results/deep32-transfer.log) and
 [direct checks](results/deep-check.log) provide evidence for this premise.
 A new congestion estimate is necessary for these inequalities to give a
 numerical improvement. The hard-terminal count and the census are external.
+
+## A variable cutoff
+
+[ManyRoutes.beyond](../lean/Fto/ExtendedRoutes.lean) permits a cutoff k.
+If each row of length at most k has a direct proof, a short route to a
+verified finish or membership in the shared start list, then
+
+    (k + 1) U ≤ 614,845,262,278 C + B.
+
+The theorem fromShared also accepts symmetry images of any of the 669
+verified shared finishes. At k = 40 the [transfer](results/fold40-check.log)
+provides external evidence for the short rows. The incoming counts,
+the hard-terminal bound and the link from the census to the short-row
+hypothesis still need independent justification.

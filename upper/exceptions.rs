@@ -20,23 +20,31 @@ fn main() {
         .iter()
         .position(|x| x == "--through")
         .map(|i| args[i + 1].parse::<usize>().unwrap());
+    let table = args.iter().position(|x| x == "--extended").map(|i| {
+        let k = args[i + 1].parse::<usize>().unwrap();
+        assert!(through.is_some() && (33..=64).contains(&k));
+        k
+    });
     let thin = through.is_some() || args.iter().any(|x| x == "--thin");
     let limit = through.unwrap_or(12);
+    let table_limit = table.unwrap_or(if through.is_some() { 32 } else { 12 });
     let added = args.iter().any(|x| x == "--new");
     let selection = args.iter().position(|x| x == "--mask").map(|i| {
         let mask = args[i + 1].parse::<u32>().unwrap();
         let size = args[i + 2].parse::<usize>().unwrap();
         assert!(!thin && mask > 0 && mask < 1 << 27 && mask & 1 == 0);
-        assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate" || x == "--ae"));
+        assert!(args
+            .iter()
+            .any(|x| x == "--bases" || x == "--enumerate" || x == "--ae"));
         (mask, size)
     });
     assert!(!added || through.is_some());
     let mut goal = if through.is_some() {
         // Compare the independent join of physical colourings to the
         // histogram before exporting any bases for transfer.
-        assert!((12..=32).contains(&limit));
+        assert!((if table.is_some() { 0 } else { 12 }..=table_limit).contains(&limit));
         assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate"));
-        let report = std::fs::read_to_string("routes32.log").unwrap();
+        let report = std::fs::read_to_string(format!("routes{}.log", table_limit)).unwrap();
         let mut it = report
             .lines()
             .skip_while(|s| !s.starts_with("pairs "))
@@ -65,15 +73,15 @@ fn main() {
     let mut costs = std::collections::HashMap::new();
     if thin {
         let name = if through.is_some() {
-            "thin32.txt"
+            format!("thin{}.txt", table_limit)
         } else {
-            "thin.txt"
+            "thin.txt".into()
         };
         for line in std::fs::read_to_string(name).unwrap().lines() {
             let (i, w) = line.split_once(' ').unwrap();
             let slot = i.parse::<usize>().unwrap();
             let count = w.parse::<usize>().unwrap();
-            assert!((1..=if through.is_some() { 32 } else { 12 }).contains(&count));
+            assert!((1..=table_limit).contains(&count));
             if count > limit {
                 continue;
             }

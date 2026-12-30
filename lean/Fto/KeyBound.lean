@@ -132,17 +132,12 @@ private theorem wordsBound (n a b c d : Nat) (ha : a ≤ 3) (hb : b ≤ 3) (hc :
         have vz := v z hz
         exact ⟨vz.1,vz.2.1.2,by omega,by omega,by omega,by omega⟩
 
-theorem elevenBound (xs : List Entry) (nd : xs.Nodup)
-    (ok : ∀ x ∈ xs, Family.required .eleven x.1 = true ∧ balanced x.2) :
-    xs.length ≤ 4065600 := by
-  apply Nat.le_trans (grouped (fun x : Entry => x.1.val)
-    (fun x => (List.finRange 12).map x.2) xs nd [1,2,3,4,5,6,7,8,9,10,11]
-    ?_ ?_ (fun _ => ways 3 3 3 3) ?_) (by decide)
-  · intro x hx
-    have h := (ok x hx).1
-    simp [Family.required] at h
-    simp
-    omega
+private theorem ringBound (tags : List Nat) (xs : List Entry) (nd : xs.Nodup)
+    (ok : ∀ x ∈ xs, x.1.val ∈ tags ∧ balanced x.2) :
+    xs.length ≤ (tags.map (fun _ => ways 3 3 3 3)).sum := by
+  refine grouped (fun x : Entry => x.1.val)
+    (fun x => (List.finRange 12).map x.2) xs nd tags
+    (fun x hx => (ok x hx).1) ?_ (fun _ => ways 3 3 3 3) ?_
   · intro x _ y _ e f
     exact Prod.ext (Fin.ext e) (funext fun i => List.map_inj_left.mp f i (List.mem_finRange i))
   · intro t _ ys ny ey
@@ -157,5 +152,20 @@ theorem elevenBound (xs : List Entry) (nd : xs.Nodup)
     have m := h.mem_iff.mp hj
     simp [palette] at m ⊢
     exact m
+
+theorem elevenBound (xs : List Entry) (nd : xs.Nodup)
+    (ok : ∀ x ∈ xs, Family.required .eleven x.1 = true ∧ balanced x.2) :
+    xs.length ≤ 4065600 := by
+  refine Nat.le_trans (ringBound [1,2,3,4,5,6,7,8,9,10,11] xs nd ?_) (by decide)
+  exact fun x hx => ⟨(by decide : ∀ k : RingId, Family.required .eleven k = true →
+    k.val ∈ [1,2,3,4,5,6,7,8,9,10,11]) x.1 (ok x hx).1,(ok x hx).2⟩
+
+theorem sixteenBound (xs : List Entry) (nd : xs.Nodup)
+    (ok : ∀ x ∈ xs, Family.required .eleven x.1 = false ∧ balanced x.2) :
+    xs.length ≤ 5913600 := by
+  refine Nat.le_trans (ringBound [0,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26] xs nd ?_)
+    (by decide)
+  exact fun x hx => ⟨(by decide : ∀ k : RingId, Family.required .eleven k = false →
+    k.val ∈ [0,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]) x.1 (ok x hx).1,(ok x hx).2⟩
 
 end Fto.Physical.KeyBatch

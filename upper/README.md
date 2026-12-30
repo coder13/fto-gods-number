@@ -1083,3 +1083,41 @@ fourteen leaves [4,182 starts](results/point16-partial14.log) when
 restricted to wholly covered keys. Testing the exact corner and edge
 shifts on incomplete keys brings this down to 438. These counts rely on
 the search table. They are separate from the replay proof above.
+
+## Starts with up to forty endpoint signatures
+
+The [extended histogram](results/routes40.log) has 1,882,575,360 such
+starts, including 138,240 simultaneous depth-eleven cases. If the sum of
+the side counts is at most 64, at least one side has count at most 32.
+The previous table gives its count exactly. On the other side, only
+slots with a compatible edge orbit and a sufficiently cheap partner need
+a new search. At cutoff 40 this took 73,444 searches over 4,541,485
+shortest words. The calculation reproduces all previous histogram rows.
+
+[fold.rs](fold.rs) groups the 1,961,016 edge and centre bases under
+48 colour symmetries and twelve rotations. A colour change can require
+different rotations for different corners. Keep all twelve orientations
+of each of 3,704 representatives and the original 144 direct bases,
+giving 44,592 rows. [fold_join.rs](fold_join.rs) obtains the identical
+file by lifting only the cheaper side and counting each orbit with its
+stabilizer. A [separate sticker check](results/fold40-check.log)
+regenerated every base from the retained rows.
+
+Using the seven-turn return table at depth sixteen, direct evaluation
+and [corner transport](results/fold40-transport.log) agree. The 472
+unresolved folded rows expand to exactly the same 4,230 starts as at
+cutoff 32, all with Lean replays. There are no extra misses among the
+1,722,769,920 additional starts. The census, correspondence and coverage
+table are external. [ExtendedRoutes](../lean/Fto/ExtendedRoutes.lean)
+formalizes the conditional counting step. The larger cutoff still treats
+only a small fraction of all starts.
+
+## Counting the other sixteen labels
+
+[KeyBound](../lean/Fto/KeyBound.lean) bounds distinct balanced keys by
+4,065,600 on the eleven short labels and 5,913,600 on their complement.
+For a key on the latter labels, one verified twelve-turn word suffices.
+[LongFamily](../lean/Fto/LongFamily.lean) uses the eleven-turn subgroup
+theorem for every shift of that key. The reduction needs a 23-turn proof
+for each unlisted long key, a 22-turn proof on the short family and the
+single entrance inclusion.

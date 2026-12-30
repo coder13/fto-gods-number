@@ -16,14 +16,15 @@ use omelettehedron::{
 };
 use rayon::prelude::*;
 use std::{
-    collections::HashSet,
+    collections::{HashMap, HashSet},
     fs,
     io::{BufReader, Read},
     path::Path,
 };
 const LIMIT: usize = 12;
 const DEEP: usize = 32;
-const DIM: usize = DEEP + 1;
+const DIM: usize = 2 * DEEP + 1;
+const ZERO: [usize; 3] = [4121835715, 4124943795, 4127405819];
 const TEN: u32 = 76929280;
 type Pair = (u16, u32, [u8; 12]);
 struct Reach {
@@ -51,7 +52,7 @@ impl Search<'_> {
             let y = move_tables().apply(&x, m);
             if self.t.get(self.ix.index(&y)) == (d - 1) % 3 {
                 self.visit(y, p.apply(m), d - 1, r);
-                if self.limit == DEEP && r.endpoints.len() > DEEP {
+                if self.limit != LIMIT && r.endpoints.len() > self.limit {
                     return;
                 }
             }
@@ -77,7 +78,7 @@ impl Search<'_> {
         };
         self.visit(x, p, 10, &mut r);
         assert_eq!(r.bits & !mask, 0);
-        if self.limit == LIMIT || r.endpoints.len() <= DEEP {
+        if self.limit == LIMIT || r.endpoints.len() <= self.limit {
             assert_eq!(r.bits, mask);
         }
         assert!(r.endpoints.len() >= mask.count_ones() as usize);
@@ -94,7 +95,13 @@ fn main() {
     // For --deep retain all short rows exactly. A longer row needs only
     // 33 distinct witnesses, so the remaining branches can be skipped.
     let deep = std::env::args().any(|a| a == "--deep");
-    let limit = if deep { DEEP } else { LIMIT };
+    let args: Vec<_> = std::env::args().collect();
+    let extended = args.iter().position(|a| a == "--extended").map(|i| {
+        let k = args[i + 1].parse::<usize>().unwrap();
+        assert!(!deep && (DEEP + 1..DIM).contains(&k));
+        k
+    });
+    let limit = extended.unwrap_or(if deep { DEEP } else { LIMIT });
     let ix = AeSym::new(true);
     let goals = relaxed_targets(&ix);
     let t = Table2::load(Path::new("phase1.bin"), ix.size()).unwrap();
@@ -150,6 +157,35 @@ fn main() {
         id += 1;
     }
     assert_eq!(n, id);
+    // Up to 2*DEEP, every feasible pair has at least one side in the
+    // original table (including the three distance-11 slots at cost 0).
+    let mut known = HashMap::new();
+    let mut caps = vec![limit; n];
+    if extended.is_some() {
+        let mut minima = vec![DEEP + 1; n];
+        for slot in ZERO {
+            minima[oid[slot % N_ECOSET]] = 0;
+        }
+        for line in fs::read_to_string("thin32.txt").unwrap().lines() {
+            let (slot, cost) = line.split_once(' ').unwrap();
+            let slot = slot.parse::<usize>().unwrap();
+            let cost = cost.parse::<usize>().unwrap();
+            assert!((1..=DEEP).contains(&cost));
+            assert!(known.insert(slot, cost).is_none());
+            let m = &mut minima[oid[slot % N_ECOSET]];
+            *m = (*m).min(cost);
+        }
+        assert_eq!(known.len(), 24623);
+        for (i, o) in orbits.iter().enumerate() {
+            // The same cap must apply when the two sides are reversed.
+            assert!(o.links.iter().all(|&j| orbits[j].links.contains(&i)));
+            caps[i] = limit - o.links.iter().map(|&j| minima[j]).min().unwrap();
+        }
+        eprintln!(
+            "{} eligible edge orbits",
+            caps.iter().filter(|&&c| c > DEEP).count()
+        );
+    }
     let mut weight = vec![0u64; ix.cls.rep.len()];
     for &c in ix.cls.sym.iter() {
         weight[(c & 65535) as usize] += 1;
@@ -159,6 +195,8 @@ fn main() {
         .collect();
     assert_eq!(data[0].len(), 5 * 25085166);
     let mut thin = String::new();
+    let mut reused = 0;
+    let mut searched = 0;
     let mut sampled = 0;
     let mut paths = 0;
     let clocks = std::time::Instant::now();
@@ -176,12 +214,29 @@ fn main() {
                     return None;
                 }
                 let slot = u32::from_le_bytes(row[..4].try_into().unwrap()) as usize;
-                let (len, w) = s.count(slot, mask);
+                let (len, w) = if extended.is_some() {
+                    let cap = caps[oid[slot % N_ECOSET]];
+                    if let Some(&cost) = known.get(&slot) {
+                        assert!(cost >= z);
+                        (cost, 0)
+                    } else if cap <= DEEP {
+                        (DIM, 0)
+                    } else {
+                        let (cost, words) = Search { limit: cap, ..s }.count(slot, mask);
+                        assert!(cost > DEEP);
+                        (if cost <= cap { cost } else { DIM }, words)
+                    }
+                } else {
+                    s.count(slot, mask)
+                };
                 Some((slot, mask, z, len, w))
             })
             .collect();
         for (slot, mask, z, len, w) in batch.into_iter().flatten() {
-            if z == 1 {
+            if extended.is_some() {
+                reused += usize::from(len <= DEEP);
+                searched += usize::from(w > 0);
+            } else if z == 1 {
                 println!(
                     "singleton {slot} label {} words {w} endpoints {len}",
                     mask.trailing_zeros()
@@ -198,20 +253,25 @@ fn main() {
             sampled += 1;
             paths += w;
         }
-        if deep {
+        if deep || extended.is_some() {
             eprintln!(
                 "{stop}/{size} slots in {:.1}s",
                 clocks.elapsed().as_secs_f64()
             );
         }
     }
-    for slot in [4121835715usize, 4124943795, 4127405819] {
+    for slot in ZERO {
         let o = &mut orbits[oid[slot % N_ECOSET]];
         for j in 0..2 {
             o.count[j][0][0] += weight[slot / N_ECOSET];
         }
     }
-    println!("recomputed {sampled} slots and {paths} shortest words");
+    if extended.is_some() {
+        assert_eq!(reused, known.len());
+        println!("scanned {sampled} reused {reused} recomputed {searched} slots and {paths} shortest words");
+    } else {
+        println!("recomputed {sampled} slots and {paths} shortest words");
+    }
     for o in &mut orbits {
         for x in o.count.iter_mut().flatten().flatten() {
             assert_eq!(*x % o.size, 0);
@@ -243,24 +303,47 @@ fn main() {
             }
         }
     }
+    let prior = extended.map(|_| fs::read_to_string("routes32.log").unwrap());
+    let mut rows = prior
+        .as_deref()
+        .unwrap_or("")
+        .lines()
+        .skip_while(|l| !l.starts_with("pairs "))
+        .skip(1);
     let mut count = [0; 2];
     println!("pairs by_labels by_endpoints endpoints_after_direct_filter");
     for i in 0..=limit {
         let a = total[0][0][i] + total[0][1][i];
         let b = total[1][0][i] + total[1][1][i];
         println!("{i} {a} {b} {}", total[1][1][i]);
+        if extended.is_some() && i <= DEEP {
+            assert_eq!(
+                rows.next().unwrap(),
+                format!("{i} {a} {b} {}", total[1][1][i])
+            );
+        }
         count[0] += a;
         count[1] += b;
         assert!(count[0] >= count[1]);
+        if i == DEEP {
+            assert_eq!(count[0], 24_218_827_997_126_400);
+        }
         if i == LIMIT {
             assert_eq!(count, [6524248320, 2833920]);
         }
     }
     assert_eq!(total[1][0][0], 138240);
-    if deep {
+    if deep || extended.is_some() {
         assert_eq!(sampled, 25085166);
-        assert_eq!(count[0], 24_218_827_997_126_400);
         println!("through {limit} by_endpoints {}", count[1]);
     }
-    fs::write(if deep { "thin32.txt" } else { "thin.txt" }, thin).unwrap();
+    fs::write(
+        if limit > LIMIT {
+            format!("thin{limit}.txt")
+        } else {
+            "thin.txt".into()
+        },
+        thin,
+    )
+    .unwrap();
 }

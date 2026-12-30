@@ -223,6 +223,14 @@ comparisons to one inclusion on oriented positions. All 50 representative
 checks passed in all 576 frames. The full build passed 2,841 jobs.
 The single-checkerboard inclusion and both finish bounds remain premises.
 
+[Forty signatures](upper/results/fold40-check.log) cover 1,882,575,360
+starts under the external transfer checks. The same 4,230 direct cases
+remain. The compressed join matches the expanded census at 32 and 40.
+[ManyRoutes.beyond](lean/Fto/ExtendedRoutes.lean) proves the conditional
+incidence inequality for arbitrary cutoffs. [LongFamily](lean/Fto/LongFamily.lean)
+reduces the 23-move obligation to keys outside a verified list, with a
+5,913,600-key universe. The full build passed 2,845 jobs.
+
 **In progress.** Recover and certify the remaining return-path shifts,
 extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
