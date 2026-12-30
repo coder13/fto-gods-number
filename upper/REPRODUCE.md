@@ -294,3 +294,38 @@ for mode in 1 2; do
 done
 python3 "$u/check_census.py" .
 ```
+
+## Optimizing after the direct comparisons
+
+From the data directory, after generating combined-bases.txt, rebuild
+the joint and optimize executables and run the following commands.
+
+```sh
+"$bin/joint" --removed >removed.txt
+./optimize --removed >remaining-opt.log
+cmp removed.txt "$u/results/removed.txt"
+cmp remaining-core.txt "$u/results/remaining-core.txt"
+python3 "$u/residual.py" >residual.lean
+cmp residual.lean "$root/lean/Fto/Residual.lean"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Residual)
+```
+
+Each subproof checks at most a small subtree. The branch theorem combines
+them without asking the kernel to expand the whole search at once.
+
+## Checking the joint exception filter
+
+Use the data directory containing the masks. The generator writes the
+finite inputs and split proofs in lean/Fto. Each check enumerates all 81
+edge lifts of one representative.
+
+```sh
+"$bin/exceptions" . --ae >single-ae.txt
+python3 "$u/join_data.py"
+python3 "$u/check_join.py"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Joined)
+```
+
+The audit checks the external single-side lists against the Lean inputs.
+The kernel establishes the implication for any physical state meeting
+the two single-side predicates.

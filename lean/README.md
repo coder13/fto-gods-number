@@ -190,3 +190,21 @@ They do not count as additional states. [Fibre](Fto/Fibre.lean) transfers
 the bound back through the generation of the orbit of a base. The
 `Fibre.ten` theorem still requires a verified entrance filter, a compatible
 slot map and the 23-turn and 22-turn finishes.
+
+## Checking both checkerboards
+
+[OneSide](Fto/OneSide.lean) normalizes one missing projection and transports
+the result back through symmetry. [Join](Fto/Join.lean) and
+[JoinProof](Fto/JoinProof.lean) compare every one of the 81 possible exact
+edge arrangements for each of 54 A representatives against a table of B
+projections. The hash selects a bucket. The full key determines which
+centre rows to test. Each match must have a witness among the 38 solved
+bases, checked on all 36 noncorner sites.
+
+[Join.reduce32](Fto/Joined.lean) uses these results to discharge the joint
+comparison. Its remaining `Join.Missing` hypotheses are single-side
+statements. They require inclusion of every projection lacking an entrance
+in the corresponding explicit table. The slot map, descent and two finish
+bounds also remain hypotheses. [Residual](Fto/Residual.lean) separately
+checks optimality on 55 constraints extracted after removing the proved
+direct cases. The source of those constraints is outside Lean.

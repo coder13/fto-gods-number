@@ -65,6 +65,11 @@ fn main() {
     if !extra {
         assert_eq!(ae.len(), 96);
     }
+    let export = args.iter().any(|x| x == "--ae");
+    if export {
+        assert!(extra && !thin);
+        assert_eq!(ae.len(), 6660);
+    }
     let mut byedge = std::collections::HashMap::new();
     for &(x, r, h) in &ae {
         byedge.entry((r, h)).or_insert_with(Vec::new).push(x);
@@ -90,6 +95,13 @@ fn main() {
                 xa,
                 ..Cube::solved()
             };
+            if export {
+                for v in c.to_stickers() {
+                    print!("{v}");
+                }
+                println!();
+                break;
+            }
             let y = c.conjugate(&SWAP_AB).unwrap();
             let cy = Coords::of(&y);
             if let Some(xs) = byedge.get(&(cy.e, cy.ebits)) {
@@ -105,6 +117,9 @@ fn main() {
                 }
             }
         }
+    }
+    if export {
+        return;
     }
     eprintln!("uncovered bases {} {:?}", bases.len(), start.elapsed());
     assert_eq!(bases.len() * 960, goal);

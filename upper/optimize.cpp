@@ -36,6 +36,7 @@ void check(bool b) {
         throw runtime_error("bad joint data");
 }
 set<U> clauses;
+map<U,W> removed;
 W visit(U choice, int limit) {
     vector<vector<pair<U, U>>> r(o.size());
     for (size_t i = 0; i < o.size(); ++i)
@@ -43,15 +44,34 @@ W visit(U choice, int limit) {
             if (!(m & choice) && pop(m) <= limit)
                 r[i].emplace_back(m, n);
     W miss = 0;
+    map<U,W> found;
     for (size_t i = 0; i < o.size(); ++i)
         if (!r[i].empty())
             for (U j : o[i].adj)
                 for (auto [a, b] : r[i])
                     for (auto [c, d] : r[j])
                         if (a | c) {
-                            miss += W(o[i].size) * 960 * b * d;
-                            clauses.insert(a | c);
+                            W weight = W(o[i].size) * 960 * b * d;
+                            if (removed.count(a | c))
+                                found[a | c] += weight;
+                            else {
+                                miss += weight;
+                                clauses.insert(a | c);
+                            }
                         }
+    // At a partial cutoff subtracting a complete bucket is conservative.
+    // In the final full pass the subtracted counts must all be present.
+    for (auto [mask, count] : removed) {
+        if (mask && !(mask & choice)) {
+            auto n = found[mask];
+            if (limit == 27)
+                check(n >= count);
+            if (n > count) {
+                clauses.insert(mask);
+                miss += n - count;
+            }
+        }
+    }
     return miss;
 }
 vector<U> core;
@@ -165,7 +185,17 @@ int main(int argc, char **argv) {
         }
     }
     check(f.peek() == EOF);
-    if (argc == 2) {
+    if (argc == 2 && string(argv[1]) == "--removed") {
+        ifstream file("removed.txt");
+        W count, sum = 0;
+        U m;
+        while (file >> m >> count) {
+            check(m < (1u << 27) && !(m & 1) && count && !removed.count(m));
+            removed[m] = count;
+            sum += count;
+        }
+        check(file.eof() && sum == 7476480 && removed.at(0) == 138240);
+    } else if (argc == 2) {
         frontier(stoi(argv[1]));
         return 0;
     }
@@ -184,7 +214,7 @@ int main(int argc, char **argv) {
         if (unit)
             break;
     }
-    ofstream out("joint-core.txt");
+    ofstream out(removed.empty() ? "joint-core.txt" : "remaining-core.txt");
     for (U m : core)
         out << m << "\n";
 }

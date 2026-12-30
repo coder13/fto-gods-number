@@ -1,3 +1,5 @@
+import Fto.Joined
+import Fto.Residual
 import Fto.BaseCover
 import Fto.Certified
 import Fto.Canonical
@@ -86,3 +88,11 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Fibre.complete
 #print axioms Fto.Fibre.allCorners
 #print axioms Fto.Fibre.ten
+
+#print axioms Fto.Selection.residualWeight
+#print axioms Fto.Selection.residualCount
+
+#print axioms Fto.OneSide.filter
+#print axioms Fto.Join.verified
+#print axioms Fto.Join.exceptions
+#print axioms Fto.Join.reduce32

@@ -41,6 +41,51 @@ fn main() {
     let ix = AeSym::new(true);
     let goals = relaxed_targets(&ix);
     let t = Table2::load(Path::new("phase1.bin"), ix.size()).unwrap();
+    if dir == "--removed" {
+        // Only the noncorner rows are needed. Recompute each endpoint
+        // mask independently of the packed GPU masks in the joint file.
+        use std::collections::{BTreeMap, BTreeSet, HashMap};
+        let mut seen = BTreeSet::new();
+        let mut cache = HashMap::new();
+        let mut hist = BTreeMap::new();
+        for line in fs::read_to_string("combined-bases.txt").unwrap().lines() {
+            let raw: [u8; 72] = line
+                .bytes()
+                .map(|v| v - b'0')
+                .collect::<Vec<_>>()
+                .try_into()
+                .unwrap();
+            let x = Cube::from_stickers(&raw).unwrap();
+            assert!(seen.insert((x.ep, x.xa, x.xb)));
+            let mut mask = 0;
+            for z in [x, x.conjugate(&SWAP_AB).unwrap()] {
+                let slot = ix.index(&Coords::of(&z));
+                if [4121835715usize, 4124943795, 4127405819].contains(&slot) {
+                    continue;
+                }
+                assert_eq!(t.get(slot), 1);
+                let m = *cache
+                    .entry(slot)
+                    .or_insert_with(|| recur(&ix, &t, &goals, slot, 10));
+                assert_ne!(m, 0);
+                mask |= m;
+            }
+            *hist.entry(mask).or_insert(0u64) += 960;
+        }
+        assert_eq!(seen.len(), 7788);
+        assert_eq!(hist[&0], 138240);
+        assert_eq!(
+            hist.iter()
+                .filter(|(m, _)| **m & 76929280 == 0)
+                .map(|(_, v)| v)
+                .sum::<u64>(),
+            4780800
+        );
+        for (m, n) in hist {
+            println!("{m} {n}");
+        }
+        return;
+    }
     let mut weight = vec![0u32; ix.cls.rep.len()];
     for c in ix.cls.sym.iter() {
         weight[(c & 65535) as usize] += 1;

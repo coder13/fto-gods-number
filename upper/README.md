@@ -376,3 +376,35 @@ as requiring 23 moves fall [outside the target on both
 checkerboards](results/known-labels.log) under the pinned solver's face
 convention. This tests membership only. It neither confirms optimality
 nor establishes that every target fits in 22.
+
+## Optimality after the direct proofs
+
+The [21 mask counts](results/removed.txt) are the unions of the two
+shortest-route masks on the covered bases, weighted by the 960 corner
+choices. [joint.rs](joint.rs) recomputes them by CPU descent. Subtracting
+those counts before optimizing leaves [343 minimal constraints](results/remaining-core.txt)
+in the search's reduced instance. Each retained constraint occurs for at
+least one position outside the covered bases. The full pass then checks the
+winning selections against all pairs.
+
+[Residual.lean](../lean/Fto/Residual.lean) uses just 55 of these necessary
+constraints. The ten-label set hits all 55 and has weight 1,788. The
+kernel proves a lower bound of ten labels and a lower bound of 1,788 on
+their total weight. Relating the constraints to actual starts still uses
+the computational census. The result applies when the direct exceptions
+are fixed, the same label set is used on both sides and only shortest
+entrances are used. It does not constrain state-dependent choices of
+individual terminal configurations inside a label.
+
+## From single-side misses to checked bases
+
+For the ten-label choice, there are 6,660 raw missing projections per
+checkerboard. The first list reduces to 54 symmetry representatives. The
+second is grouped by its exact cyclic edge key. [The data export](results/join-data.log)
+found 71 matching rows among the 4,374 arrangements of the first list.
+They use precisely the 23 relevant base classes.
+[The independent audit](results/join-check.log) compares the table against
+the original projection lists, including all 539,460 edge lifts on the B
+side. The [kernel proof](../lean/Fto/Joined.lean) checks that **every**
+match is covered, without using these counts. The outstanding search
+comparison is now entirely on single-side projections.
