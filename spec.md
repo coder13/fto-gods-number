@@ -237,6 +237,12 @@ The new [274 groups](upper/results/ret7-groups.log) cover all 2,442,080
 previous tail obligations. The full build passed 3,583 jobs. The new
 theorems depend only on propext, Classical.choice and Quot.sound.
 
+The [ten-turn table](upper/results/orbit-jumps10.log) adds 541,459,536
+first returns, stored in 30,250,410 entries. All earlier paths match the
+seven- and nine-turn tables. [Nine-turn depth fifteen](upper/results/orbit9-15-families.log)
+leaves 755,898,884,760 positions on eleven labels. The exact shift check
+leaves twelve of the 4,230 previously solved starts.
+
 **In progress.** Extend the native 13-turn census, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

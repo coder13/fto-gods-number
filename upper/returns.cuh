@@ -9,7 +9,7 @@ static_assert(RETURNS == 1 || RETURNS == 2);
 constexpr U INDEX = END + 24 * C, WORDS = INDEX + Q + 1;
 struct Jump {
     U cost, q;
-#if defined(ORBIT_LEN) && ORBIT_LEN == 9
+#if defined(ORBIT_LEN) && ORBIT_LEN >= 9
     W word;
 #else
     U word;

@@ -27,7 +27,7 @@ struct Jump {
 #include "orbit_returns.cuh"
 
 int main() {
-    constexpr U limit = ORBIT_LEN == 9 ? 8 : 7;
+    constexpr U limit = ORBIT_LEN >= 9 ? 8 : 7;
     std::vector<U> t(CODE);
     FILE *a = fopen("anchors.bin", "rb");
     OK(a && fread(t.data(), 4, 3 + 24 * 16, a) == 3 + 24 * 16 && !fclose(a));

@@ -75,6 +75,7 @@ fn key(s: State) -> u64 {
     v * 16 + p
 }
 struct Graph {
+    boundary: Option<(Vec<State>, HashMap<u64, u32>)>,
     next: Vec<[u32; 16]>,
     depth: Vec<u8>,
     outside: Vec<bool>,
@@ -84,7 +85,8 @@ struct Graph {
     exact: HashMap<State, u16>,
 }
 impl Graph {
-    fn build(s: &Space, r: u8) -> Self {
+    fn build(s: &Space, top: usize) -> Self {
+        let r = (top / 2).min(4) as u8;
         let d = defs();
         let moves = s
             .pat
@@ -183,6 +185,7 @@ impl Graph {
             );
         }
         Self {
+            boundary: (top == 10).then_some((states, index)),
             next,
             depth,
             outside,
@@ -208,6 +211,24 @@ impl Graph {
             choices &= choices - 1;
             let q = self.next[i][m];
             if q == NO {
+                // Leaving radius four and returning costs at least ten moves.
+                // Only step five can be missing. Step six must return to
+                // layer four, so no radius-five vertices need to be stored.
+                if top == 10 && n == 4 {
+                    let (states, index) = self.boundary.as_ref().unwrap();
+                    assert_eq!(self.depth[i], 4);
+                    let x = step(states[i], self.moves[m]);
+                    let mut second = self.allow[m];
+                    while second != 0 {
+                        let k = second.trailing_zeros() as usize;
+                        second &= second - 1;
+                        if let Some(&j) = index.get(&key(step(x, self.moves[k]))) {
+                            assert_eq!(self.depth[j as usize], 4);
+                            let w = word | (m as u64) << 16 | (k as u64) << 20;
+                            self.walk(j as usize, w, k, 6, true, top, paths);
+                        }
+                    }
+                }
                 continue;
             }
             let j = q as usize;
@@ -230,7 +251,7 @@ pub fn enumerate(top: usize, mut take: impl FnMut(u16, u16, u16, u64, bool)) {
     assert!((2..=8).contains(&top));
     let start = Instant::now();
     let s = space();
-    let g = Graph::build(s, (top / 2) as u8);
+    let g = Graph::build(s, top);
     eprintln!("built {:?}", start.elapsed());
     let mut count = [[0u64; 2]; 10];
     let mut totals = [0; 2];

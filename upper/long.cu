@@ -140,9 +140,19 @@ void prefix(const U *t, U *out, std::vector<Pos> &seeds, Pos x, U d, U stab, boo
     if (d >= 4)
         middle[d].push_back(x);
     else {
+#if defined(ORBIT_LEN) && ORBIT_LEN == 10
+        // Starting at depth two or three, the final ten-turn block has
+        // its own GPU pass to avoid materializing its endpoints on the host.
+        if (d >= 2)
+            middle[d].push_back(x);
+#endif
         U code = t[CODE + x.q], row = longRow(code);
         for (U i = t[OFF + row]; i < t[OFF + row + 1]; ++i) {
             auto j = liftedJump(t, code, i);
+#if defined(ORBIT_LEN) && ORBIT_LEN == 10
+            if (d >= 2 && j.cost == 10)
+                break;
+#endif
             if (canStart(t, x, j.word & 15))
                 prefix(t, out, seeds, applyJump(t, x, j), d + j.cost, 0, true);
         }

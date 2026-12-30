@@ -204,3 +204,5 @@ if __name__=='__main__':
         orig, compact = rows('orbit7-check.log')
         assert orig[0] == compact[0] and orig[1] != compact[1]
         check_lifted('orbit9','eight')
+    if (directory/'orbit10-12.log').exists():
+        check_lifted('orbit10','orbit9')

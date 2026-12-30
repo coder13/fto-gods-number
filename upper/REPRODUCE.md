@@ -868,7 +868,7 @@ corner transports. The root module prints the axioms of NineRoutes.checked.
 ### Compressed returns through nine turns
 
 Rebuild the Rust anchors binary. Run from data/upper using the same
-files as the eight-turn experiment. Include the old long-jumps.bin for
+files as the eight-turn experiment. Include long-jumps.bin and eight-jumps.bin for
 the host-side comparison. On the GPU host use the two new jump tables
 alongside the short jump and anchor data.
 
@@ -1002,4 +1002,27 @@ done
     cmp return-groups.log "$u/results/ret7-groups.log"
 )
 (cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ReturnComplete Fto)
+```
+
+### Ten-turn returns and the depth-fifteen comparison
+
+Run from data/upper after building the Rust binaries and producing the
+previous jump tables. The host comparison needs eight-jumps.bin from the
+eight-turn run. Use the same GPU inputs and compilation options as for
+orbit9, including KEEP_PARTIAL to reproduce the shift test.
+
+```sh
+"$bin/anchors" --orbit-jumps 10 >orbit-jumps10.log
+shasum -a 256 -c "$u/results/orbit-jumps10.sha256"
+python3 "$u/check_orbit_prefix.py" | diff - "$u/results/orbit10-prefix.log"
+for n in 9 10; do
+    c++ -std=c++17 -O3 -DORBIT_LEN="$n" "$u/orbit_compare.cpp" -o "orbit_compare$n"
+    "./orbit_compare$n"
+done >orbit10-compare.log
+cmp orbit10-compare.log "$u/results/orbit10-compare.log"
+nvcc -std=c++17 -arch=sm_86 -O3 -DMULTI=96 -DRETURNS=2 -DREPEAT -DORBIT_LEN=10 -DOPEN_JUMP -DKEEP_PARTIAL "$u/long.cu" -o orbit10
+./orbit9 15 >orbit9-15.log
+python3 "$u/families.py" open-orbit9-repeat-away-counts15-96.bin >orbit9-15-families.log
+python3 "$u/partial_check.py" point16 open-orbit9-repeat-away-counts15-96.bin | diff - "$u/results/point16-partial15.log"
+python3 "$u/check_census.py"
 ```

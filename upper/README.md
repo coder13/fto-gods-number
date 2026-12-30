@@ -1057,6 +1057,7 @@ resulting physical solutions.
 | [12](results/orbit9-12.log) | 98,463,562,865,534 | [40,242,800,951,760](results/orbit9-12-families.log) | 1,437,148 |
 | [13](results/orbit9-13.log) | 51,325,733,987,296 | [17,163,273,688,336](results/orbit9-13-families.log) | 2,459,998 |
 | [14](results/orbit9-14.log) | 16,762,162,302,516 | [3,778,612,369,184](results/orbit9-14-families.log) | 3,175,828 |
+| [15](results/orbit9-15.log) | 4,895,175,572,063 | [755,898,884,760](results/orbit9-15-families.log) | 3,563,140 |
 
 ### Shared finishes for unresolved starts
 
@@ -1139,3 +1140,26 @@ Every shift of 1,716,798 distinct balanced keys now has a solution of at
 most 22 moves. Any list of distinct exceptional short keys therefore has
 length at most 2,348,802. The coverage theorem does not require the
 external search to have found every possible twelve-turn word.
+
+## Ten-turn return table
+
+On a ten-turn walk leaving the stored radius-four graph, step five
+must leave it and step six must return. [Excursions](excursions.rs)
+computes those two steps together. This avoids storing layer five.
+The [new length](results/orbit-jumps10.log) contributes 541,459,536
+paths represented by 30,250,410 records. The generator checks 848,087,568
+conjugate replays over all stored lengths. A compressed record uses
+the upper header byte at bits 20 through 27 for moves nine and ten.
+
+All 5,086,572 earlier records agree [byte for byte](results/orbit10-prefix.log)
+with the nine-turn file. The [independent host check](results/orbit10-compare.log)
+also gives the same 1,129,899,456 lifted destinations through length eight.
+The new CUDA path handles ten-turn returns after two or three initial moves
+in a separate pass to bound host memory. These checks concern the table.
+GPU coverage using the new length needs its own tests.
+
+With nine-turn returns at prefix depth fifteen, [exact shift lookup](results/point16-partial15.log)
+uses 24,705,486 saved witnesses on 1,971,675 partial keys. Of the same
+4,230 starts, 3,408 remain when only complete keys count and twelve
+remain when partial keys count too. These starts have direct certificates
+independently of the comparison.

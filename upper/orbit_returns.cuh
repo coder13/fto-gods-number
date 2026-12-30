@@ -1,6 +1,6 @@
 // Factor each starting pattern into its representative, a symmetry of
 // solved and a cyclic edge renaming. Only the symmetry changes move names.
-static_assert(ORBIT_LEN >= 7 && ORBIT_LEN <= 9);
+static_assert(ORBIT_LEN >= 7 && ORBIT_LEN <= 10);
 constexpr U CODE = WORDS + 2 * 4708368, LIFT = CODE + Q, IMAGE = LIFT + 81 * Q,
             RENAME = IMAGE + 24 * Q, OFF = RENAME + 24 * 256, JUMPS = OFF + 28;
 
@@ -13,8 +13,8 @@ HD Jump liftedJump(const U *t, U code, U i) {
     const U *map = t + RENAME + 256 * s;
     U z = map[w & 255] | (map[(w >> 8) & 255] << 8) | (map[(w >> 16) & 255] << 16) |
           (map[w >> 24] << 24);
-#if ORBIT_LEN == 9
-    W full = W(z) | (W(t[3 + 16 * s + (h >> 20)]) << 32);
+#if ORBIT_LEN >= 9
+    W full = W(z) | (W(map[h >> 20]) << 32);
     return {len, q, full};
 #else
     return {len, q, z};
@@ -46,7 +46,7 @@ void loadLong(std::vector<U> &host) {
             OK(host[RENAME + 256 * s + b] ==
                host[3 + 16 * s + (b & 15)] + 16 * host[3 + 16 * s + (b >> 4)]);
     OK(!host[OFF] && host[OFF + 27] == h[1]);
-    std::array<W, 10> counts = {};
+    std::array<W, 11> counts = {};
     for (U r = 0; r < 27; ++r) {
         U a = host[OFF + r], b = host[OFF + r + 1], last = 6;
         OK(mult[r] && mult[r] % 81 == 0 && a <= b && b <= h[1]);
@@ -62,6 +62,8 @@ void loadLong(std::vector<U> &host) {
     OK(counts[6] == 270936 && counts[7] == 1714656);
     if (ORBIT_LEN >= 8)
         OK(counts[8] == 11963784);
-    if (ORBIT_LEN == 9)
+    if (ORBIT_LEN >= 9)
         OK(counts[9] == 77131176);
+    if (ORBIT_LEN == 10)
+        OK(counts[10] == 541459536);
 }

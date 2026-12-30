@@ -119,18 +119,59 @@ template <int Rem> __global__ void longCross(const U *t, U *r, const Pos *seeds,
             if (j.cost == 8)
                 withReturn<Rem - 8>(t, r, y, d + 8);
 #endif
-#if defined(ORBIT_LEN) && ORBIT_LEN == 9
+#if defined(ORBIT_LEN) && ORBIT_LEN >= 9
         if constexpr (Rem > 9)
             if (j.cost == 9)
                 withReturn<Rem - 9>(t, r, y, d + 9);
 #endif
+#if defined(ORBIT_LEN) && ORBIT_LEN == 10
+        if constexpr (Rem > 10)
+            if (j.cost == 10)
+                withReturn<Rem - 10>(t, r, y, d + 10);
+#endif
     }
 }
+
+#if defined(ORBIT_LEN) && ORBIT_LEN == 10
+// A small number of early starts, each with a long list. Split each
+// source across blocks. The host processed lengths six through nine.
+constexpr U stripes = 256;
+template <int After> __global__ void earlyTen(const U *t, U *r, const Pos *seeds, U d) {
+    Pos x = seeds[blockIdx.x / stripes];
+    U code = t[CODE + x.q], row = longRow(code);
+    U start = t[OFF + row] + (blockIdx.x % stripes) * blockDim.x + threadIdx.x;
+    for (U i = start; i < t[OFF + row + 1]; i += stripes * blockDim.x) {
+        auto j = liftedJump(t, code, i);
+        if (j.cost != 10 || !canStart(t, x, j.word & 15))
+            continue;
+        Pos y = applyJump(t, x, j);
+        record(t, r, y, d + 10);
+        if constexpr (After > 0)
+            withReturn<After>(t, r, y, d + 10);
+    }
+}
+#endif
 
 void midPass(const U *t, U *r, U top) {
     constexpr U batch = 2048;
     Pos *v;
     GPU(cudaMalloc(&v, batch * sizeof(Pos)));
+#if defined(ORBIT_LEN) && ORBIT_LEN == 10
+    for (U d = 2; d <= 3 && d + 10 <= top; ++d) {
+        auto &a = middle[d];
+        OK(!a.empty() && a.size() <= batch);
+        GPU(cudaMemcpy(v, a.data(), a.size() * sizeof(Pos), cudaMemcpyHostToDevice));
+        U blocks = a.size() * stripes;
+#define EARLY(n)                                                                                   \
+    case n:                                                                                        \
+        earlyTen<n><<<blocks, 128>>>(t, r, v, d);                                                  \
+        break;
+        switch (top - d - 10) { EARLY(0) EARLY(1) EARLY(2) EARLY(3) EARLY(4) default : OK(false); }
+#undef EARLY
+        GPU(cudaGetLastError());
+        GPU(cudaDeviceSynchronize());
+    }
+#endif
     for (U d = 4; d < CUT && d + 6 <= top; ++d) {
         auto &a = middle[d];
         fprintf(stderr, "long starts depth %u seeds %zu\n", d, a.size());
