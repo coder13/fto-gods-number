@@ -1261,3 +1261,23 @@ head -c 128 phase1.bin >ranks.head
 python3 -B ../../upper/pack_ranks.py ranks.head ranks.bin reconstructed.bin
 cmp phase1.bin reconstructed.bin
 ```
+
+### Score the same witnesses at 22 and 23
+
+Starting in data/upper, use the relative.bin and anchors.bin from the
+original search and the depth-16 files from the nine-turn return run.
+Retain the partial file next to its corresponding counts file. The input
+log from families.py supplies a separate check of the 22-turn totals.
+Use Python 3.10 or newer with assertions enabled.
+
+```sh
+u=../../upper
+shasum -a 256 -c "$u/results/orbit9-16.sha256"
+nvcc -O3 -std=c++17 -arch=sm_86 "$u/rescore.cu" -o rescore
+./rescore relative.bin anchors.bin open-orbit9-repeat-away-counts16-96.bin >rescore9.log
+cmp rescore9.log "$u/results/rescore9.log"
+python3 -B "$u/check_rescore.py" rescore9.log | diff - "$u/results/rescore9-check.log"
+```
+
+Depth 17 in this log denotes absence of a retained witness through 16.
+The scan can only test the at most 96 witnesses kept per key.

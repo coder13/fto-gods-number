@@ -1565,3 +1565,31 @@ gives 137,178,755,526,458,880 difficult starts, about 11.87%, conditional
 on the search checks. The [packed rank comparison](results/pack-ranks.log)
 matched the full CPU distance-modulo-three file using only its header
 and the CUDA rank values.
+
+## How far the retained witnesses reach at 23
+
+[Rescoring](rescore.cu) the nine-turn return search at depth 16
+reuses the same retained witnesses at both budgets. For each of the
+1,679,987 partially covered keys it first checks the three recorded
+22-turn counts against an intersection over the retained witnesses.
+It also computes the 23-turn intersection. A key with no witness
+remains completely open. A key already covered at 22 needs no further
+work. The [full log](results/rescore9.log) uses solver shape IDs.
+The [audited split](results/rescore9-check.log) groups these by family.
+
+| Nonzero labels | Keys | All shifts at 22 | All shifts at 23 | Open keys at 23 | Weighted starts left at 23 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1–11 | 4,065,600 | 3,692,138 | 4,023,168 | 42,432 | 8,244,898,456 |
+| 12–26 | 5,544,000 | 4,247,172 | 5,250,275 | 293,725 | 148,582,080,405 |
+| Total | 9,609,600 | 7,939,310 | 9,273,443 | 336,157 | 156,826,978,861 |
+
+The last column counts shifts with multiplicity from the projection
+weights, out of 158,300,448,768,000 nonzero starts. It measures gaps in
+the selected witnesses. It gives no lower bound on solution length.
+The rank-nine argument needs every start covered, even if only a small
+fraction is left. These GPU results remain outside Lean.
+
+In the separate rank-ten search all [first 57 blocks](results/blocks056.log)
+passed after [refinement](results/refine056.log) and the
+[all-shape pass](results/all49-57.log). The [two-sided tally](results/fullmass056.log)
+is 159,955,290,494,876,160 difficult starts under the external assumptions.

@@ -360,6 +360,12 @@ offsets. All 5,095 Lean jobs passed. Repacking the GPU ranks reproduced
 the CPU residues byte for byte. The [first 49 blocks](upper/results/fullmass048.log)
 cover 137,178,755,526,458,880 difficult starts under the external assumptions.
 
+[Rescoring 93,260,887 retained witnesses](upper/results/rescore9-check.log)
+reproduced the depth-16 partial counts at 22 and measured 9,273,443
+nonzero keys covered at 23 outside Lean. There are 336,157 open keys.
+The [first 57 blocks](upper/results/fullmass056.log) cover
+159,955,290,494,876,160 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
