@@ -1,3 +1,5 @@
+import Fto.ShortPaired
+import Fto.DeepRows
 import Fto.ExtendedFinish
 import Fto.FourteenTail
 import Fto.DeepUniform
@@ -349,3 +351,8 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.ExtendedFinish.Layer.bounds
 #print axioms Fto.Physical.KeyBatch.ExtendedFinish.base
 #print axioms Fto.Physical.KeyBatch.ExtendedFinish.finish
+#print axioms Fto.Physical.KeyBatch.ShortPaired.census
+#print axioms Fto.Physical.KeyBatch.ShortPaired.nonzero
+#print axioms Fto.Physical.KeyBatch.ShortPaired.tailBound
+#print axioms Fto.Physical.KeyBatch.ShortPaired.close
+#print axioms Fto.Physical.ProductGraph.BitDownhill.mask32

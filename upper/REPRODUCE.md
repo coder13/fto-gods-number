@@ -1330,3 +1330,27 @@ selected rows must round-trip through the packed representation.
 python3 -B ../../upper/plane_rows.py 0 135 | diff - ../../upper/results/edge-rows.log
 python3 -B ../../upper/row_witness.py 0 | diff - ../../upper/results/edge-row0.log
 ```
+
+### Short alternate pages and the rank-ten domain
+
+From the repository root, after recreating seven/new13-1-11.bin, run
+the short-page generator. The signed-off totals can also be checked by
+building the committed files directly.
+
+```sh
+python3 -B upper/short_paired.py
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto)
+```
+
+Use the existing files for the first 137 contiguous blocks, the two
+raw exception lists and ranks.bin. Run in data/upper. The first command
+reconstructs the stage ledgers. The second compares all completed rows,
+emitting only three examples for Lean. These files contain data and
+supply no assumptions to the kernel. The coverage proof for the given
+masks is separate from proving the solution attached to each set bit.
+
+```sh
+python3 -B ../../upper/rank_checkpoint.py --until 137 --recheck | diff - ../../upper/results/checkpoint136.log
+python3 -B ../../upper/deep_rows.py --until 137 --trial 0 135 239 | diff - ../../upper/results/deep136.log
+(cd ../../lean && LEAN_NUM_THREADS=1 lake env lean Trials/DeepRows.lean)
+```

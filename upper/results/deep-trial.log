@@ -1,0 +1,4 @@
+'Fto.Physical.ProductGraph.BitDownhill.Trial.cover0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Physical.ProductGraph.BitDownhill.Trial.cover135' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Physical.ProductGraph.BitDownhill.Trial.cover239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Physical.ProductGraph.BitDownhill.Trial.exception239' depends on axioms: [propext, Classical.choice, Quot.sound]

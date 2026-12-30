@@ -1792,3 +1792,34 @@ The [rank-ten checkpoint](results/checkpoint128.log) through block 128
 uses the original nine-turn return database. The [last group](results/all121-129.log)
 passed without pointwise checks. The tally is 4,227,072 slots and
 358,766,021,807,654,400 distinct difficult starts, or 31.04%.
+
+## The first deferred slot and the larger formal census
+
+[ShortPaired](../lean/Fto/ShortPaired.lean) now proves a 23-turn solution
+for every displacement of 2,484,990 distinct short-ring keys. Of these,
+1,716,798 have earlier certificates and 768,192 have two sufficiently
+different 13-turn witnesses. Combining the latter with the earlier
+short-range and long-range work raises the total to **4,113,044 of
+9,609,600** distinct nonzero keys, or 42.80%. This adds 513,070 keys
+to the previous proof. The 408,671 other short-ring 13-turn anchors
+require at most 13,077,472 individual shift tests. The full library
+passed 5,361 jobs.
+
+[Blocks 129–136](results/all129-137.log) left one slot above the capture
+limit. Slot 707723398 has eight routes after grouping by their action
+and 2,390,004 fixed pairs left by the all-shape sieve. This is the first
+entry of the existing [deferred list](../lean/Fto/RareSlots.lean).
+[DeepRows](../lean/Fto/DeepRows.lean) proves that the high bits of a row
+must be covered by the union of its certified single-side mask and that
+list. It still requires soundness of the single-side mask. In particular
+the proof does not classify the whole fibre of this slot as solved.
+
+The [three kernel trials](results/deep-trial.log) check coverage of the
+high lanes on rows 0, 135 and 239. They confirm the exceptional lane is
+absent from the row-239 mask. The [137-block tally](results/checkpoint136.log)
+and [rank comparison](results/deep136.log) cover 245 complete rows.
+The [next batch](results/all137-145.log) leaves no additional exceptions.
+In the [145-block tally](results/checkpoint144.log) 4,751,359 slots passed
+individually and one was deferred. The [260 complete rows](results/deep144.log)
+agree with the external ranks. Including earlier direct work, the total
+is 400,279,439,055,283,200 difficult starts, or 34.63%.

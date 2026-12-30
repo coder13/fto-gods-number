@@ -400,6 +400,13 @@ leaves 248,901 nonzero keys and 69,210,857,869 weighted starts at budget
 23. The separate [129-block tally](upper/results/checkpoint128.log)
 covers 358,766,021,807,654,400 difficult starts under the external checks.
 
+[ShortPaired](lean/Fto/ShortPaired.lean) raises the Lean census to
+4,113,044 distinct nonzero keys solved in 23 at all shifts. The main
+build passed 5,361 jobs. [DeepRows](lean/Fto/DeepRows.lean) checks
+the mask/exception split. The [145-block audit](upper/results/checkpoint144.log)
+leaves one listed exception and covers 400,279,439,055,283,200 difficult
+starts under the external assumptions.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 
