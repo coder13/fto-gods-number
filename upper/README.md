@@ -479,3 +479,38 @@ to the published 23-turn finish and depth table. The mask traversal, route
 enumeration, transfer and comparison with the certificate inputs remain
 outside Lean. [ManyRoutes](../lean/Fto/ManyRoutes.lean) separates the direct
 proofs from the conditional counting consequence.
+
+## Direct proof through twenty signatures
+
+The layers at 16, 18 and 20 add 2,350,080 starts on 2,448 noncorner
+bases. There are no other nonempty layers strictly between 12 and 21.
+The [49,428 representatives](results/new20-queries.log) produced 866,052
+endpoint requests. The [GPU-assisted replay](results/new20-recover14.log)
+recovered 49,408 words. Previously checked words covered sixteen more,
+and the CPU solver found the final four.
+
+[Twenty.lean](../lean/Fto/Twenty.lean) combines 12 new base orbits with
+the original 38. It checks every legal corner completion without relying
+on the transfer. [The independent audit](results/wide-bases.log) counts
+10,236 distinct bases and 9,826,560 fixed-corner positions in their union.
+The route-count classification remains external. The 13,410 survivor
+positions from the previous section overlap these sets.
+
+## Label count and exact edge costs
+
+Reoptimizing after the direct checks through 20 gives the same minimum
+label count and weight in the [external optimization](results/opt20-optimization.log).
+Granting the full transfer through 32 gives a [different minimum count](results/opt32-optimization.log).
+
+| Choice | Labels | Projection weight | Exact edge representatives |
+| --- | ---: | ---: | ---: |
+| 76929280 | 10 | 1,788 | 531 |
+| 25358340 | 8 | 2,160 | 612 |
+
+[DeepOptimal](../lean/Fto/DeepOptimal.lean) proves all three minima on
+62 necessary clauses extracted from the latter test, namely 8, 1,788
+and 531. The kernel derives the cost list from the stabilizer maps.
+The source of the clauses is computational. For a fixed choice of whole
+labels, neither the weight nor the number of exact edge representatives
+can decrease below the current values under these inputs. This leaves
+open the possibility of choosing endpoints according to the position.

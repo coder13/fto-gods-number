@@ -23,7 +23,34 @@ def input_bases(path):
     return bases
 
 
+def wide_bases(group,previous,root=None):
+    generated=(SRC/'WideList.lean').read_text()
+    names=re.search(r'def wide : List Tile := \[(.*)\]',generated)[1].split(', ')
+    assert len(names)==12
+    extra=set()
+    sizes=Counter()
+    for name in names:
+        data=(SRC/'Tiles'/(name+'.lean')).read_text()
+        raw=re.search('def '+name+r' : Tile := ⟨(0x[0-9a-f]+),',data)[1]
+        b=int(raw,16).to_bytes(60,'little')
+        assert b[:24]==bytes(24)
+        orbit={bytes(tail(b[24:])).translate(col) for _,tail,col in group}
+        assert b[24:]==min(orbit) and not (orbit & (previous | extra))
+        sizes[len(orbit)]+=1
+        extra.update(orbit)
+    assert len(extra)==2448
+    if root is not None:
+        assert extra==input_bases(root/'new20-bases.txt')
+    print('additional orbits',len(names),'sizes',sorted(sizes.items()))
+    combined=previous | extra
+    print('total bases',len(combined),'canonical positions',len(combined)*960)
+    print('sha256 of expanded base rows', sha256(b''.join(sorted(combined))).hexdigest())
+
+
 def main():
+    wide = '--wide' in sys.argv
+    if wide:
+        sys.argv.remove('--wide')
     group = transformations()
     names = re.search(r'def tiles : List Tile := \[(.*)\]', (SRC/'TileList.lean').read_text())[1].split(', ')
     assert len(names) == 38
@@ -56,6 +83,8 @@ def main():
     print('orbits',len(names),'sizes',sorted(sizes.items()))
     print('distinct bases',len(union),'canonical positions',len(union)*960)
     print('sha256 of sorted 36-byte base rows',sha256(b''.join(sorted(union))).hexdigest())
+    if wide:
+        wide_bases(group,union,root if len(sys.argv)>1 else None)
 
 
 if __name__ == '__main__':

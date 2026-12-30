@@ -185,7 +185,25 @@ int main(int argc, char **argv) {
         }
     }
     check(f.peek() == EOF);
-    if (argc == 2 && string(argv[1]) == "--removed") {
+    if (argc == 3 && string(argv[1]) == "--restrict") {
+        // Restrict the choice of labels before reducing the clauses.
+        // A row with no admissible label is always a direct case.
+        U allow = stoul(argv[2]);
+        check(allow && !(allow & 1) && allow < (1u << 27));
+        W count = 0;
+        vector<W> empty(o.size());
+        for (size_t i = 0; i < o.size(); ++i) {
+            map<U, U> aggregate;
+            for (auto [m, n] : o[i].rows)
+                aggregate[m & allow] += n;
+            empty[i] = aggregate[0];
+            o[i].rows.assign(aggregate.begin(), aggregate.end());
+        }
+        for (size_t i = 0; i < o.size(); ++i)
+            for (U j : o[i].adj)
+                count += W(o[i].size) * 960 * empty[i] * empty[j];
+        cout << "allowed " << allow << " direct " << count << endl;
+    } else if ((argc == 2 || argc == 3) && string(argv[1]) == "--removed") {
         ifstream file("removed.txt");
         W count, sum = 0;
         U m;
@@ -194,12 +212,13 @@ int main(int argc, char **argv) {
             removed[m] = count;
             sum += count;
         }
-        check(file.eof() && sum == 7476480 && removed.at(0) == 138240);
+        W expected = argc == 3 ? 960 * stoull(argv[2]) : 7476480;
+        check(file.eof() && sum == expected && removed.at(0) == 138240);
     } else if (argc == 2) {
         frontier(stoi(argv[1]));
         return 0;
     }
-    visit(0, 9);
+    visit(0, (argc == 3 && string(argv[1]) == "--restrict") ? 3 : 9);
     for (unit = false;; unit = true) {
         while (true) {
             trim();
@@ -214,6 +233,8 @@ int main(int argc, char **argv) {
         if (unit)
             break;
     }
+    if (argc == 3 && string(argv[1]) == "--restrict")
+        return 0;
     ofstream out(removed.empty() ? "joint-core.txt" : "remaining-core.txt");
     for (U m : core)
         out << m << "\n";

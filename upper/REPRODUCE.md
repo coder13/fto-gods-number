@@ -374,3 +374,43 @@ For a standalone audit run `python3 upper/check_deep.py` from the repository
 root. No local solver cache is needed. To recreate certificates with a
 different cache the words may vary. The physical input positions and the
 orbit sizes should agree.
+
+## Additional direct words and optimization
+
+In the data directory with the mask files and routes32.log, run
+
+```sh
+"$bin/exceptions" . --through 20 --new --bases >new20-bases.txt
+"$bin/exceptions" . --through 20 --new --enumerate >new20.txt
+"$bin/exceptions" . --through 20 --new --compact --enumerate >compact20.txt
+cmp new20.txt compact20.txt
+"$bin/anchors" --requests new20.txt
+./witness 14
+"$bin/anchors" --recover --cache
+"$bin/solve-list" new20.txt "$CUTOFF_UNIX" 0 49428 --rescue 49428 2350080
+python3 "$u/new_twenty.py" new20.txt
+python3 "$u/check_bases.py" --wide .
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.Twenty)
+```
+
+Rebuild joint and optimize first. The count passed to each executable is
+the number of distinct noncorner bases in that input. These comparisons
+assume the older combined-bases.txt and the new deep32-bases.txt.
+
+```sh
+for d in 20 32; do
+    mkdir -p "opt$d"
+    if [ "$d" = 20 ]; then base=new20-bases.txt; else base=deep32-bases.txt; fi
+    LC_ALL=C sort -u combined-bases.txt "$base" >"opt$d/combined-bases.txt"
+    (cd "opt$d"
+     ln -sf ../phase1.bin ../joint.bin .
+     n=$(awk 'END{print NR}' combined-bases.txt)
+     "$bin/joint" --removed "$n" >removed.txt
+     ../optimize --removed "$n" >optimization.log
+     for f in optimization.log removed.txt remaining-core.txt; do
+         cmp "$f" "$u/results/opt$d-$f"
+     done)
+done
+python3 "$u/residual.py" --deep | diff - "$root/lean/Fto/DeepOptimal.lean"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.DeepOptimal)
+```

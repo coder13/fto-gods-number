@@ -1,3 +1,5 @@
+import Fto.DeepOptimal
+import Fto.Twenty
 import Fto.ManyRoutes
 import Fto.ColourKeys
 import Fto.Joined
@@ -112,3 +114,12 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Mass.deepIncidence
 #print axioms Fto.ManyRoutes.direct
 #print axioms Fto.ManyRoutes.incidence
+
+#print axioms Fto.Fibre.directCount
+#print axioms Fto.Fibre.directTwenty
+
+#print axioms Fto.Selection.Deep.reflectOffsets
+#print axioms Fto.Selection.Deep.comparison
+#print axioms Fto.Selection.Deep.residualOffsets
+#print axioms Fto.Selection.Deep.residualWeight
+#print axioms Fto.Selection.Deep.residualCount

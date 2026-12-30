@@ -72,7 +72,12 @@ fn main() {
             }
             *hist.entry(mask).or_insert(0u64) += 960;
         }
-        assert_eq!(seen.len(), 7788);
+        // Older direct set, through 20 signatures, or through 32.
+        let expected = std::env::args()
+            .nth(2)
+            .map(|n| n.parse().unwrap())
+            .unwrap_or(7788);
+        assert_eq!(seen.len(), expected);
         assert_eq!(hist[&0], 138240);
         assert_eq!(
             hist.iter()

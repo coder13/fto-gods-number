@@ -23,8 +23,15 @@ fn main() {
     let thin = through.is_some() || args.iter().any(|x| x == "--thin");
     let limit = through.unwrap_or(12);
     let added = args.iter().any(|x| x == "--new");
+    let selection = args.iter().position(|x| x == "--mask").map(|i| {
+        let mask = args[i + 1].parse::<u32>().unwrap();
+        let size = args[i + 2].parse::<usize>().unwrap();
+        assert!(!thin && mask > 0 && mask < 1 << 27 && mask & 1 == 0);
+        assert!(args.iter().any(|x| x == "--bases" || x == "--enumerate"));
+        (mask, size)
+    });
     assert!(!added || through.is_some());
-    let goal = if through.is_some() {
+    let mut goal = if through.is_some() {
         // Compare the independent join of physical colourings to the
         // histogram before exporting any bases for transfer.
         assert!((12..=32).contains(&limit));
@@ -48,6 +55,8 @@ fn main() {
             .sum()
     } else if thin {
         2833920
+    } else if let Some((_, size)) = selection {
+        size
     } else if extra {
         4780800
     } else {
@@ -77,7 +86,7 @@ fn main() {
             .collect();
         for (k, c) in ds[0].chunks_exact(5).enumerate() {
             let m = u32::from_le_bytes([c[4], ds[1][k], ds[2][k], ds[3][k]]);
-            if m & 76929280 == 0 {
+            if m & selection.map_or(76929280, |x| x.0) == 0 {
                 ids.push(u32::from_le_bytes(c[..4].try_into().unwrap()) as usize);
             }
         }
@@ -178,6 +187,22 @@ fn main() {
     }
     eprintln!("uncovered bases {} {:?}", bases.len(), start.elapsed());
     assert_eq!(bases.len() * 960, goal);
+    if let Some(i) = args.iter().position(|s| s == "--exclude") {
+        assert!(selection.is_some());
+        for line in std::fs::read_to_string(&args[i + 1]).unwrap().lines() {
+            let raw: [u8; 72] = line
+                .bytes()
+                .map(|v| v - b'0')
+                .collect::<Vec<_>>()
+                .try_into()
+                .unwrap();
+            let c = Cube::from_stickers(&raw).unwrap();
+            if bases.remove(&(c.ep, c.xa, c.xb)) {
+                goal -= 960;
+            }
+        }
+        eprintln!("remaining bases {} positions {goal}", bases.len());
+    }
     // Export the positions before the corner product and orbit reduction.
     // The independent native check in extended_check.py rebuilds both.
     if args.iter().any(|x| x == "--bases") {
@@ -205,14 +230,6 @@ fn main() {
     };
 
     use std::sync::atomic::{AtomicUsize, Ordering};
-    let mut pending = BTreeSet::new();
-    for (ep, xa, xb) in bases {
-        for &(cp, co) in &corners().id_to_state {
-            let c = Cube { ep, xa, xb, cp, co };
-            pending.insert(c.to_stickers());
-        }
-    }
-    assert_eq!(pending.len(), goal);
     let perms: Vec<_> = octahedral_group()
         .iter()
         .map(|g| {
@@ -231,6 +248,132 @@ fn main() {
             (col, pos)
         })
         .collect();
+    if args.iter().any(|x| x == "--compact") {
+        // Only a bit per position. For each corner and each colour map there
+        // is exactly one frame restoring the reference corner. The action on
+        // non-corner stickers depends on that frame but not on the corner.
+        use std::collections::HashMap;
+        assert!(args.iter().any(|x| x == "--enumerate"));
+        let transforms: Vec<_> = perms
+            .iter()
+            .flat_map(|(col, ops)| ops.iter().map(move |(p, _, _)| (col, p)))
+            .collect();
+        let apply = |s: &[u8; 72], g: usize| {
+            let (col, p) = transforms[g];
+            let mut y = [0; 72];
+            for i in 0..72 {
+                y[p[i]] = col[s[i] as usize];
+            }
+            y
+        };
+        let fixed = defs().corner_slots;
+        let key = |s: &[u8; 72]| -> [u8; 24] { std::array::from_fn(|i| s[fixed[i / 4][i % 4]]) };
+        let clear = |mut s: [u8; 72]| {
+            for &j in fixed.iter().flatten() {
+                s[j] = 0;
+            }
+            s
+        };
+        let tips: Vec<_> = corners()
+            .id_to_state
+            .iter()
+            .map(|&(cp, co)| {
+                Cube {
+                    cp,
+                    co,
+                    ..Cube::solved()
+                }
+                .to_stickers()
+            })
+            .collect();
+        let ids: HashMap<_, _> = tips.iter().enumerate().map(|(i, t)| (key(t), i)).collect();
+        assert_eq!(ids.len(), 960);
+        let frames: Vec<_> = tips
+            .iter()
+            .map(|t| {
+                let mut ops = vec![];
+                for g in 0..576 {
+                    if let Some(&v) = ids.get(&key(&apply(t, g))) {
+                        ops.push((g, v));
+                    }
+                }
+                assert_eq!(ops.len(), 48);
+                assert!(ops.iter().enumerate().all(|(i, (g, _))| i == g / 12));
+                ops
+            })
+            .collect();
+        let base: Vec<_> = bases
+            .into_iter()
+            .map(|(ep, xa, xb)| {
+                clear(
+                    Cube {
+                        ep,
+                        xa,
+                        xb,
+                        ..Cube::solved()
+                    }
+                    .to_stickers(),
+                )
+            })
+            .collect();
+        let index: HashMap<_, _> = base
+            .iter()
+            .copied()
+            .enumerate()
+            .map(|(i, s)| (s, i))
+            .collect();
+        assert_eq!(index.len() * 960, goal);
+        let mut done = vec![false; goal];
+        let mut results = vec![];
+        for (j, s) in base.iter().enumerate() {
+            if done[960 * j..960 * j + 960].iter().all(|v| *v) {
+                continue;
+            }
+            let moved: Vec<_> = (0..576).map(|g| index[&clear(apply(s, g))]).collect();
+            for (c, ops) in frames.iter().enumerate() {
+                if done[960 * j + c] {
+                    continue;
+                }
+                let mut images = vec![];
+                let mut least = [255u8; 72];
+                for &(g, tip) in ops {
+                    let to = moved[g];
+                    let id = 960 * to + tip;
+                    if done[id] {
+                        assert!(images.contains(&id));
+                        continue;
+                    }
+                    images.push(id);
+                    done[id] = true;
+                    let mut y = base[to];
+                    for &k in fixed.iter().flatten() {
+                        y[k] = tips[tip][k];
+                    }
+                    least = least.min(y);
+                }
+                assert!(done[960 * j + c]);
+                results.push((least, images.len()));
+            }
+        }
+        assert!(done.iter().all(|x| *x));
+        results.sort_unstable();
+        eprintln!("{} orbits {:?}", results.len(), start.elapsed());
+        let mut out = std::io::BufWriter::new(std::io::stdout().lock());
+        for (s, n) in results {
+            out.write_all(&s.map(|v| b'0' + v)).unwrap();
+            writeln!(out, " {n}").unwrap();
+        }
+        out.flush().unwrap();
+        return;
+    }
+    let mut pending = BTreeSet::new();
+    for (ep, xa, xb) in bases {
+        for &(cp, co) in &corners().id_to_state {
+            let c = Cube { ep, xa, xb, cp, co };
+            pending.insert(c.to_stickers());
+        }
+    }
+    assert_eq!(pending.len(), goal);
     let mut reps = vec![];
     while let Some(&s) = pending.first() {
         let mut images = vec![];

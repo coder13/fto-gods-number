@@ -61,8 +61,14 @@ representatives. The build passed 289 jobs. Census and transfer remain
 external inputs. The ten-label finish still has 4,006,948,627,063
 unchecked positions in this GPU search.
 
-**In progress.** Produce direct solutions through 20 signatures and test
-repeated excursions. No global bound of 32 follows from the current calculations.
+[Fibre.directTwenty](lean/Fto/Twenty.lean) adds twelve classes, giving
+50 complete corner tables and an external count of 9,826,560 fixed-corner
+positions. [DeepOptimal](lean/Fto/DeepOptimal.lean) verifies minima for
+62 constraints after granting the transfer through 32 signatures. A full
+Lean build passed 319 jobs.
+
+**In progress.** Test repeated excursions and two disjoint families of
+target labels. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search
