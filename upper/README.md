@@ -1632,3 +1632,49 @@ rank-ten blocks respectively cover 184,282,450,488,599,040 and
 206,633,497,529,111,040 difficult starts with both ranks at least ten,
 under the external checks. In [blocks 65 through 72](results/all65-73.log)
 one slot needed 274 pointwise checks after refinement. All passed.
+
+## Twenty-one reusable permutations
+
+The centre graph uses sixteen face turns and five frame generators.
+[RouteCompose](../lean/Fto/RouteCompose.lean) proves that these
+**21 edge permutations** suffice for all 1,396 × 16 centre transitions.
+A frame word acts by a right fold on states, so the networks for reading
+successor ranks are concatenated in word order, followed by the face turn.
+This uses the exact correction chosen by the Lean centre graph, avoiding
+a dependence on tie-breaking in the external rank search.
+
+[ClippedRanks](../lean/Fto/ClippedRanks.lean) takes arbitrary four-bit
+values. Values greater than nine go to the deep check. The three fixed
+exceptions need values at least ten. Thus the proof does not require
+a trusted breadth-first search or an optimal distance for any slot.
+
+Two concrete checks serve different purposes.
+
+* The optional [one-transition proof](../lean/Trials/EdgeRoute.lean)
+  passed the [kernel](results/edge-direct.log). For centre zero and
+  internal move zero (physical move seven), it checks the choice of
+  destination centre 135 and the action on **all 2,956,800 edge indices**.
+  This includes all four cyclic-offset tests and a check that no output
+  bit comes from padding.
+* An external [first row](results/edge-row0.log) computed with the
+  21 networks finds one seed, 30,720 high slots and a decreasing move
+  for each of 2,926,079 other indices. [RowScan](../lean/Fto/RowScan.lean)
+  permits checking the sixteen output masks separately. The numerical
+  result alone does not prove the full row in Lean.
+
+The [primitive checker](../lean/Fto/BitPrimitive.lean) and
+[generator](edge_trials.py) separate binary inputs from the ordinary
+build. The untrusted importer produces natural number literals. Each
+input still has to pass the kernel comparisons. The [checksums](results/edge-route.sha256)
+identify the run. At this checkpoint the first four frame generators
+passed. Verifying the remaining networks and all rows is still in progress.
+
+The external rank-ten pipeline has cleared the first 97 blocks, with
+[initial counts](results/blocks096.log), [bounded refinement](results/refine096.log)
+and the [latest all-shape pass](results/all89-97.log). The cumulative
+two-sided counts under those assumptions are
+[227,090,194,614,858,240](results/fullmass080.log) through block 80,
+[248,583,661,525,808,640](results/fullmass088.log) through block 88 and
+[271,239,853,972,354,560](results/fullmass096.log) through block 96.
+The 3,178,496 slots in this prefix have different weights. The resulting
+23.47% measures difficult starts, not progress through the formal proof.

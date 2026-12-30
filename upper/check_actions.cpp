@@ -269,6 +269,10 @@ struct Masks {
     }
 };
 
+} // namespace
+
+#ifndef FTO_EDGE_CODEC_ONLY
+namespace {
 using Centre = Row<12>;
 
 Centre centre_step(const Centre &s, const Row<60> &pull, const Row<60> &rename) {
@@ -559,3 +563,4 @@ int main(int argc, const char *argv[]) {
         return 1;
     }
 }
+#endif // FTO_EDGE_CODEC_ONLY

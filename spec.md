@@ -374,6 +374,14 @@ with the concrete network and rank checks still outstanding. The
 [first 73 blocks](upper/results/fullmass072.log) cover
 206,633,497,529,111,040 difficult starts under the external checks.
 
+[RouteCompose](lean/Fto/RouteCompose.lean) reduces all 22,336 edge
+transitions to 21 primitive permutations. The [direct example](lean/Trials/EdgeRoute.lean)
+passed for the full 2,956,800-index row of one move. The first four
+primitive networks also passed. All 5,129 library jobs passed. The
+[external first row](upper/results/edge-row0.log) had no missing descent.
+The [first 97 blocks](upper/results/fullmass096.log) account for
+271,239,853,972,354,560 difficult starts under the external checks.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

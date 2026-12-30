@@ -34,6 +34,17 @@ private theorem lookup (k : Gen) (y x : Nat) (hy : y < 60) :
     rw [inv, ite_eq_right hx]
     omega
 
+def frame (p : Site → Nat → Nat) (k : Gen) (j : Site) (x : Nat) : Nat :=
+  p (Orbit.pos (gen k) j) (inv k x)
+
+theorem frame_read (p : Site → Nat → Nat)
+    (hp : ∀ (i : E) (j : Site) (x : Nat), (p j x).testBit i.val = decide (EdgeCodec.state i j = x))
+    (k : Gen) (i : E) (j : Site) (x : Nat) :
+    (frame p k j x).testBit i.val = decide (act k (EdgeCodec.state i) j = x) := by
+  rw [frame,hp]
+  simp only [lookup k _ x (EdgeCodec.small i (Orbit.pos (gen k) j))]
+  rfl
+
 private theorem small (w : List Gen) (s : State) (hs : Small s) : Small (transform w s) := by
   induction w with
   | nil => exact hs

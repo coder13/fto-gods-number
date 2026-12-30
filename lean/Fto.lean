@@ -1,3 +1,5 @@
+import Fto.ClippedRanks
+import Fto.FastMixed
 import Fto.BitPhysical
 import Fto.BitDownhill
 import Fto.MixedCheck
@@ -327,3 +329,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.BitRoute.source_lt
 #print axioms Fto.Physical.ProductGraph.BitDownhill.downhill
 #print axioms Fto.Physical.ProductGraph.BitDownhill.physical
+#print axioms Fto.Physical.ProductGraph.BitDownhill.combined_verified
+#print axioms Fto.Physical.ProductGraph.BitDownhill.finish
+#print axioms Fto.Physical.KeyBatch.FastMixed.allShifts

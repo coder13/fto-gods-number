@@ -1281,3 +1281,47 @@ python3 -B "$u/check_rescore.py" rescore9.log | diff - "$u/results/rescore9-chec
 
 Depth 17 in this log denotes absence of a retained witness through 16.
 The scan can only test the at most 96 witnesses kept per key.
+
+### Physical edge routing
+
+From the repository root, prepare the masks with C++17. The existing
+cover.bin and ranks.bin are needed for the direct example and the row
+check respectively. Generating the 21 primitives only needs the native
+tables in this repository. Allow roughly 500 MB for all 22 networks.
+
+```sh
+d=data/upper/bitroute
+mkdir -p "$d"
+c++ -O3 -std=c++17 upper/edge_route.cpp -o "$d/net"
+"$d/net" data/upper/cover.bin 0 0 "$d/c0m0.bin"
+for k in $(seq 0 4); do "$d/net" gen "$k" "$d/gen$k.bin"; done
+for m in $(seq 0 15); do "$d/net" turn "$m" "$d/turn$m.bin"; done
+(cd "$d" && shasum -a 256 -c ../../../upper/results/edge-route.sha256)
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto.BitPrimitive Fto.RouteInput Fto.RowScan)
+(cd lean && LEAN_NUM_THREADS=1 lake env lean Trials/EdgeRoute.lean)
+```
+
+Each file has 43 stages in forward application order, each a four-byte
+distance and 524,288 mask bytes, least significant byte first. All live
+lanes precede the padding to 2^22. A set bit marks the lower endpoint
+of a swap. The generator simulates the route on all 4,194,304 labels.
+The proof checks the masks and the physical action independently.
+
+To check the 21 reusable generators and deduce all centre-dependent
+transitions, build their optional modules in order. The script places
+compiled objects in data/upper/bitroute/lib. With --start use only an
+unchanged checkout and unchanged input files from the same run. A
+clean replay starts at zero.
+
+```sh
+(cd lean && LEAN_NUM_THREADS=1 lake env python3 -B ../upper/edge_trials.py)
+```
+
+To reproduce the external rank check for centre zero, start in data/upper.
+The rank file hash is in results/descent.log. Every byte of the two
+selected rows must round-trip through the packed representation.
+
+```sh
+python3 -B ../../upper/plane_rows.py 0 135 | diff - ../../upper/results/edge-rows.log
+python3 -B ../../upper/row_witness.py 0 | diff - ../../upper/results/edge-row0.log
+```
