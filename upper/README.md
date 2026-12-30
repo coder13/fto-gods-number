@@ -1996,3 +1996,33 @@ the 78,975 and 170,783 failure sets from the database flags. All
 [first 281 short plans and 36 all-shape batches](results/headers280.log)
 match those headers exactly. These tests do not establish the flags
 or the output of each GPU intersection.
+
+## Removing the 81-fold repetition in the entrance proofs
+
+[RouteClass.enters](../lean/Fto/RouteClass.lean) requires a projection
+trace to a selected template and the B-centre gather for one word.
+The trace remains valid after changing any of the four edge trits.
+To track which sites were read, replace all forgotten labels by a
+corner colour before normalizing. Every symmetry preserves its label
+type. No edge or selected centre of the result can have been read
+from a forgotten site. This forces a class-preserving normalization.
+[The tip lemma](../lean/Fto/RouteTips.lean) transports both corner
+stickers under these symmetries, including reflections.
+
+The [compact slot 31 proof](../lean/Fto/Fast31.lean) took 2.5 seconds
+after the 7.8-second common table, compared with 304 seconds for the
+explicit lift checks in the same session. Machine load varied.
+[Lean checked](results/compact.log) that the two plans and normalizer
+tables agree definitionally. Both methods still need finish and
+intersection certificates.
+
+A [standalone Rust checker](route_audit.rs) replays ten-turn words
+against a dictionary generated from the native move and symmetry
+tables. The [first replay](results/route-audit.log) checked 626,615
+short-route and 11,722 all-shape gathers. This covers the specified
+plan files only. See the [reproduction guide](REPRODUCE.md).
+
+At [329 blocks](results/checkpoint328.log) the cumulative external
+comparison accounts for 787,495,635,705,761,280 difficult starts.
+[All 603 complete rows](results/deep328.log) matched. Both outstanding
+slots are among the fifteen deferred rank-ten representatives.

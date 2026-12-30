@@ -455,6 +455,13 @@ The [6,249-job build](upper/results/route-full.log) includes the
 reflected corner pairing. [Header reconstruction](upper/results/headers280.log)
 matched both failure sets and the corner columns through block 280.
 
+**Completed.** [RouteClass](lean/Fto/RouteClass.lean) uses one projected
+trace per word for every lift. Both versions of the slot 31 plan agree
+in the [6,259-job build](upper/results/compact.log). Standalone replay
+checked 638,337 gathers in the first two example files. Through
+[329 blocks](upper/results/checkpoint328.log) 10,780,670 slots passed
+and two listed cases were deferred. All 603 completed rows agree.
+
 **In progress.** Extend the rank-ten search and discharge further
 23-turn shifts with alternate witnesses. The global bound remains open.
 

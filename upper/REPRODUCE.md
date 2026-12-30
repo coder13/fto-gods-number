@@ -1551,3 +1551,66 @@ matches each to exactly one action in the solver file. It compares
 the full set of failure words in rank order and the 960 inverse corner
 columns against the beginning of every plan. This is complementary to
 the block ledger, which checks the variable-size per-slot records.
+
+### One check per word
+
+Regenerate the compact version after the preceding slot 31 example.
+Run at the repository root:
+
+```sh
+python3 -B upper/compact_route.py --labels | diff - lean/Fto/RouteLabels.lean
+python3 -B upper/compact_route.py data/upper/route31.txt data/upper/uniform-runs/r0.plans | diff - lean/Fto/Fast31.lean
+(cd lean && LEAN_NUM_THREADS=1 lake build Fto.Fast31 Fto)
+```
+
+The theorem `Fto.Physical.sameEntrancePlan` checks equality with the
+original plan and label tables. Word generation can use the simpler
+test in the external verifier below. The compact generator intentionally
+keeps the earlier search order to allow an exact comparison.
+
+### Standalone replay of ten-turn words
+
+From the repository root, with the same release library as above:
+
+```sh
+set -e
+python3 -B upper/route_inputs.py
+cd upper
+rustc --edition=2021 -O route_audit.rs -o ../data/upper/route-audit
+rlib=$(ls target/release/deps/libomelettehedron-*.rlib | head -1)
+rustc --edition=2021 -O -C lto=fat -C panic=abort -C codegen-units=1 \
+  -L dependency=target/release/deps --extern omelettehedron="$rlib" \
+  find_routes.rs -o ../data/upper/find-routes
+cd ../data/upper
+RAYON_NUM_THREADS=1 ./find-routes 1 uniform-runs/a0-2.plans a0-2.routes uniform-runs/r0.plans r0.routes
+./route-audit uniform-runs/a0-2.plans a0-2.routes uniform-runs/r0.plans r0.routes
+```
+
+The finder creates new output files. The checking command is repeatable.
+From this directory, with all the inputs available on a Linux host,
+the queue can issue the same checks in batches. Use `--plans .` for the
+flat GPU layout, or set `--min-memory 0` on a non-Linux host.
+
+```sh
+python3 -B ../../upper/route_queue.py --plans uniform-runs --bin . --out route-certs --until 766
+```
+
+A route file stores five bytes per gather in plan order, high nibble
+first. Each nibble specifies one face turn and the rotation returning
+the reference corner to its initial orientation. Every move fixes this
+corner, and the net rotations are immaterial. The verifier composes
+the native pullbacks in lengths 4, 4, 2. It checks the projection on the
+24 relevant sites and independently reads the corner and B permutations.
+The first plan field stores the inverse of the first gather. Subsequent
+fields store the first inverse composed with the next gather.
+
+The native dictionary has exactly 447,120 entries. The generator expands
+27 target words under all 288 class-preserving symmetries and all cyclic
+edge labels. It compares this set with the inverse images of all 27
+normalized rings under the same symmetries and all 81 shifts. The short
+flag must agree at every entry. No corner, permutation table, phase-one
+database or search code from the solver is linked into the checker.
+The verifier assumes the header and slot lists are separately checked.
+It certifies only the gathers actually stored in the two plan types.
+The later pointwise and refinement searches and the GPU intersections
+are separate computations.
