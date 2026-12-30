@@ -91,6 +91,11 @@ distinct keys with up to 32 exceptional shifts each. The full build passed
 through length 13 leaves 694,131 of 18,438,592 exceptions in the second
 list. This improvement remains outside the Lean kernel.
 
+[Relative13](lean/Fto/Relative13.lean) proves that a compatible pair of
+solutions of lengths 12 and 13 settles the whole shift orbit. Lean checks
+9,582 passing relative corner indices among 11,520. The build passed 803
+jobs. Applying the test to specific alternate words is separate work.
+
 **In progress.** Test longer excursions and turn the alternate solutions
 into smaller checked obligations. No global bound of 32 follows from the current calculations.
 

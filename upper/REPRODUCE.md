@@ -517,3 +517,11 @@ colours, the A word, the solution word, and the frame. A leading 1 nibble
 delimits a word, with its first move next to the delimiter. Each tail
 record `<B12sQQBI` adds a leading ring ID and trailing residual mask. The
 bits in that mask are ordered as in `Shell.tails`.
+
+Regenerate the flip-partner indices and the partial sums for the
+relative thirteen-turn test from the committed shell rows.
+
+```sh
+python3 "$u/relative_map.py"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.FastCount)
+```

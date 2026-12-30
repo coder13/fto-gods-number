@@ -1,3 +1,4 @@
+import Fto.FastCount
 import Fto.SparseFinishes
 import Fto.NativeFinishes
 import Fto.FamilyJoined
@@ -142,3 +143,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.KeyBatch.Sparse.tailCount
 #print axioms Fto.Physical.KeyBatch.Sparse.exceptions
 #print axioms Fto.Physical.KeyBatch.Sparse.sparse32
+
+#print axioms Fto.Relative13.twoAnchors
+#print axioms Fto.Relative13.count

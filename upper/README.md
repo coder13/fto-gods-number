@@ -639,3 +639,19 @@ These counts use the same reference words, and must not be added to the
 GPU census. The sufficient theorem still requires the two one-sided
 entrance comparisons, the unlisted short keys, the relative tails, and
 the 23-turn finishes for the other ring types.
+
+### When the second solution costs thirteen turns
+
+[Relative13.twoAnchors](../lean/Fto/Relative13.lean) gives a sufficient
+test without checking 32 separate targets. Let the first and second
+A displacements be u and v, with solutions of length at most 12 and 13.
+View the first displacement from the second using the word v⁻¹u.
+The only possible exceptional corner permutations are then the relative
+permutation and that permutation composed with the fixed flip. If both
+rows have all 81 edge offsets within nine moves, every exceptional shift
+costs at most 9 + 13. All other shifts already cost at most 10 + 12.
+
+[The kernel count](../lean/Fto/FastCount.lean) accepts 9,582 of 11,520
+row indices. The [test](../lean/Fto/FastPair.lean) checks the supplied
+partner permutation and both complete masks. This is a sufficient test.
+Its acceptance rate is unrelated to the distribution of actual witnesses.
