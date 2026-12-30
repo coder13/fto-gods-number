@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated: 2026-05-23.
+Last updated 2026-12-29.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. It is not a completed
@@ -18,9 +18,32 @@ candidate search
 portable proof and handoff artifacts
 ```
 
-## Current Status
+## Progress ledger for the upper bound
 
-The solver foundation is working. The strongest durable result so far is:
+**Completed.** Separated the five lower-bound command sources from the upper
+search. Shared engine and executable names are unchanged. Reproduced the Chen
+depth distribution and computed shortest-route terminal sets on an RTX 3050.
+The joint filter reduces the sufficient finish set to weight 2,448 of 5,520,
+plus 138,240 cases solved directly in at most 26 moves. The [upper-bound
+report](upper/README.md) records the interpretation and limitations.
+
+**In progress.** A second filter of weight 1,788 leaves 4,780,800 direct
+cases in 100,540 orbits. Each needs a checked word. Missing or timed-out cases
+stay open. No global bound of 32 follows from the current calculations.
+
+**Next.** Verify the 22-move finish obligation or replace it with a
+state-dependent choice among several endpoints. Keep the external search
+hypotheses in the [Lean project](lean/) explicit.
+
+**Acceptance checks.** All seven CPU CTest cases passed after the directory
+change. For the upper-bound work, require the exact projection histogram,
+independent route and sticker checks, and a clean Lean build. The global
+milestone requires all premises of the reduction, including complete
+22-move coverage or a proved alternative.
+
+## Lower-bound status
+
+The solver foundation is working. One recorded result from the earlier campaign is:
 
 ```text
 lower_bound_gpu_beam_3050_20260505_183244_top01_lower21

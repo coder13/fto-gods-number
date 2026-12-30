@@ -1,7 +1,20 @@
-# Full FTO God's-Number Foundation
+# Face-Turning Octahedron God's number
 
-This is a proof-oriented native C++17/CUDA foundation for regular Face-Turning
-Octahedron work. It is intentionally not a full God's-number proof yet.
+We study regular FTO with interchangeable same-colour centres. The target of
+the upper-bound project is **32 face turns**. This is an open proof obligation.
+
+| Area | What lives here |
+| --- | --- |
+| [Lower bounds](lower/) | Candidate search, benchmarking, extraction and verification |
+| [Upper bounds](upper/) | Chen projection, GPU terminal sets, two-sided coverage, solution certificates |
+| [Lean proofs](lean/) | Move model, certificate replay, symmetry, selection and conditional bounds |
+| [Shared engine](src/) | Native moves, coordinates, pruning tables, CPU and CUDA search |
+| [Infrastructure](tools/) | Worker, facilitator, monitoring and artifact preparation |
+
+The [research ledger](spec.md) records what has been checked. All previous
+executable names are unchanged.
+
+## Native foundation
 
 The first milestone provides:
 

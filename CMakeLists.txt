@@ -58,15 +58,15 @@ add_executable(fto_tool tools/fto_tool.cpp)
 target_link_libraries(fto_tool PRIVATE fto_core)
 fto_set_cuda_architectures(fto_tool)
 
-add_executable(fto_verify_cases tools/fto_verify_cases.cpp)
+add_executable(fto_verify_cases lower/fto_verify_cases.cpp)
 target_link_libraries(fto_verify_cases PRIVATE fto_core)
 fto_set_cuda_architectures(fto_verify_cases)
 
-add_executable(fto_find_candidates tools/fto_find_candidates.cpp)
+add_executable(fto_find_candidates lower/fto_find_candidates.cpp)
 target_link_libraries(fto_find_candidates PRIVATE fto_core)
 fto_set_cuda_architectures(fto_find_candidates)
 
-add_executable(fto_benchmark_candidates tools/fto_benchmark_candidates.cpp)
+add_executable(fto_benchmark_candidates lower/fto_benchmark_candidates.cpp)
 target_link_libraries(fto_benchmark_candidates PRIVATE fto_core)
 fto_set_cuda_architectures(fto_benchmark_candidates)
 
@@ -78,11 +78,11 @@ add_executable(fto_handoff_manifest tools/fto_handoff_manifest.cpp)
 target_link_libraries(fto_handoff_manifest PRIVATE fto_core)
 fto_set_cuda_architectures(fto_handoff_manifest)
 
-add_executable(fto_mine_stabilizers tools/fto_mine_stabilizers.cpp)
+add_executable(fto_mine_stabilizers lower/fto_mine_stabilizers.cpp)
 target_link_libraries(fto_mine_stabilizers PRIVATE fto_core)
 fto_set_cuda_architectures(fto_mine_stabilizers)
 
-add_executable(fto_extract_cases tools/fto_extract_cases.cpp)
+add_executable(fto_extract_cases lower/fto_extract_cases.cpp)
 fto_set_cuda_architectures(fto_extract_cases)
 
 add_executable(fto_prepare_pdbs tools/fto_prepare_pdbs.cpp)
