@@ -37,6 +37,7 @@ struct Input<'a> {
     inv: Vec<Perm>,
     swap: Vec<usize>,
     db: Vec<Vec<bool>>,
+    fast: Option<transport::Transport>,
 }
 pub(super) fn paths(
     ix: &AeSym,
@@ -61,7 +62,7 @@ pub(super) fn paths(
     }
 }
 impl Input<'_> {
-    fn collect(&self, x: Cube, b: bool, solved: &mut [Vec<bool>]) -> usize {
+    fn collect(&self, x: Cube, b: bool, solved: &mut [Vec<bool>], live: &mut [u64; 15]) -> usize {
         let y = if b { x.conjugate(&SWAP_AB).unwrap() } else { x };
         let i = self.ix.index(&Coords::of(&y));
         // These files are generated only for positions at depth >=10
@@ -81,12 +82,27 @@ impl Input<'_> {
             if !unique.insert(z) {
                 continue;
             }
+            if self.fast.is_some() && *live == [0; 15] {
+                continue;
+            }
             let cfg = self.s.id(&z).unwrap();
             let q = self.s.pat.of_cfg[cfg as usize] as usize;
             let r = self.s.rot[cfg as usize] as usize;
             let mut padded = [0; 16];
             padded[..12].copy_from_slice(&z.xb);
             let xb: Perm = self.s.pattern_xb(cfg, &padded)[..12].try_into().unwrap();
+            if let Some(fast) = &self.fast {
+                let c = corners().id(&z) as usize;
+                let pc0 = self.s.corners.of_fixed[r * 960 + c] as usize;
+                fast.intersect(
+                    q,
+                    self.t.rank[pack(xb)] as usize,
+                    pc0,
+                    b.then_some(&self.swap[..]),
+                    live,
+                );
+                continue;
+            }
             let (shape, ways) = &self.t.norm[q];
             for a in 0..960 {
                 if solved.iter().all(|row| row[a]) {
@@ -141,7 +157,7 @@ pub fn run() {
         })
         .collect();
     assert_eq!(swap.iter().collect::<HashSet<_>>().len(), 960);
-    let db = args[3..]
+    let db: Vec<Vec<bool>> = args[3..]
         .iter()
         .map(|file| {
             let data = fs::read(file).unwrap();
@@ -161,12 +177,18 @@ pub fn run() {
             full
         })
         .collect();
+    let inv = corner_inverse(s);
+    let fast = (args[1] == "--transport").then(|| {
+        assert_eq!(db.len(), 1, "--transport requires a single counts file");
+        transport::Transport::new(s, &t, &inv, &db[0])
+    });
     let x = Input {
         s,
         t,
         ix,
         d,
-        inv: corner_inverse(s),
+        inv,
+        fast,
         swap,
         db,
     };
@@ -187,7 +209,13 @@ pub fn run() {
         assert_eq!((c.cp, c.co), (Cube::solved().cp, Cube::solved().co));
         assert!(seen.insert(c));
         let mut ok = vec![vec![false; 960]; x.db.len()];
-        let n = x.collect(c, false, &mut ok) + x.collect(c, true, &mut ok);
+        let mut live = [u64::MAX; 15];
+        let n = x.collect(c, false, &mut ok, &mut live) + x.collect(c, true, &mut ok, &mut live);
+        if x.fast.is_some() {
+            for (a, covered) in ok[0].iter_mut().enumerate() {
+                *covered = live[a / 64] >> (a % 64) & 1 == 0;
+            }
+        }
         if n == 0 {
             prior += 960;
             continue;

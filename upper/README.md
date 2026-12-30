@@ -920,3 +920,21 @@ last 17. [Python replay](reverse_check.py) independently checks the words
 and writes the exact remaining requests in input order. This replaces the
 individual recovery passes for these inputs. The existing Lean proof still
 uses its original archive and the census is unchanged.
+
+### Exact corner comparisons for alternate entrances
+
+The [transport routine](transport.rs) reuses a failure mask for every
+combination of 460 normalization lists and 66 B-colour representatives.
+Each mask has 11,520 bits. The masks occupy 43,718,400 bytes and the
+right-multiplication tables occupy another 22,118,400 bytes. A different
+route may succeed for each of the 960 fixed starting corners. Processing
+can stop as soon as no corner survives all failures.
+
+On the [166,464 bases](results/seven15-transport.log) selected by the
+32-signature filter, this method and the original direct computation
+produced [byte-identical lists](results/seven15-check.log) of 7,398
+unresolved positions at depth 15 with returns through seven. Earlier
+searches handled 192 of these. The joint residual is 7,206, all in
+the previously certified list of 13,410 direct cases. This tests the
+two transfer implementations on this subset. The global entrance and
+finish obligations remain open.

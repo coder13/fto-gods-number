@@ -1,0 +1,4 @@
+.log identical sha256 84f1ba4aab61ea47ea271e3ae1f340ed189ac6479426590b0b28a4475dfb2595
+-left.txt identical sha256 fbceee15ac6594f2eb34454879c5031e0beb08d4ac5451db7fe565389110cf91
+current 7398 older intersection 10998 only current misses 192 only older misses 3792
+joint residual 7206 outside direct list 0

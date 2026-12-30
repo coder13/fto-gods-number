@@ -746,3 +746,17 @@ test ! -s reverse8-left.txt
 cmp reverse5.log "$u/results/reverse5.log"
 cmp reverse8.log "$u/results/reverse8.log"
 ```
+
+### Corner transport versus direct evaluation
+
+Use the earlier deep32, repeat and merged residual lists and the
+single GPU counts file. Rebuild the anchors binary with Cargo.
+
+```sh
+for mode in transport transfer; do
+    "$bin/anchors" "--$mode" --left "seven15-$mode-left.txt" deep32-bases.txt \
+        seven-repeat-away-counts15-96.bin >"seven15-$mode.log"
+done
+python3 "$u/check_transport.py" seven15 >seven15-check.log
+cmp seven15-check.log "$u/results/seven15-check.log"
+```

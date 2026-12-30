@@ -1080,17 +1080,15 @@ impl Walk<'_> {
 mod device_tables;
 mod recover;
 mod transfer;
+mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
+        Some("--transfer" | "--transport") => return transfer::run(),
         Some("--requests") => return recover::prepare(false),
         Some("--finish-requests") => return recover::prepare(true),
         Some("--long-jumps") => return excursions::factor(),
         Some("--recover") => return recover::replay(),
         _ => {}
-    }
-    if std::env::args().nth(1).as_deref() == Some("--transfer") {
-        transfer::run();
-        return;
     }
     if std::env::args().nth(1).as_deref() == Some("--export") {
         device_tables::write();

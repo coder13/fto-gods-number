@@ -167,8 +167,13 @@ tail solutions with a 22-turn limit. The two passes solve 40,462 and
 17 requests respectively. Independent replay and a second deterministic
 run agree. These keys were already counted in the Lean census.
 
+[Exact corner transport](upper/results/seven15-check.log) agrees
+byte for byte with direct evaluation on the 166,464 deep32 bases.
+The intersection with earlier searches leaves 7,206 positions, all
+among the directly certified 13,410. This is an external comparison.
+
 **In progress.** Recover and certify the remaining return-path shifts,
-compare full corner masks and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
+extend the native 13-turn census and simplify the two-sided entrance comparison. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search
