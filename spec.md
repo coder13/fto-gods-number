@@ -257,6 +257,12 @@ searches including the direct controls. Every minimum layer had empty
 residuals. The union check replays the twelve earlier 32-turn solutions.
 The marginal counts and transfer results remain external.
 
+[Thirteen.census](lean/Fto/ThirteenClosure.lean) certifies at least one
+anchor for 2,893,661 distinct short keys and bounds the complement by
+1,171,939. The [five-stream union](upper/results/thirteen-pages.log) uses
+257 sorted pages. The kernel checks the 2,489-tail reduction for the
+1,176,863 new keys. The complete build passed 4,325 jobs.
+
 **In progress.** Share entrance searches across orientations, certify the long-family
 anchors and work on the single-checkerboard entrance inclusion. No global bound of 32 follows from the current calculations.
 

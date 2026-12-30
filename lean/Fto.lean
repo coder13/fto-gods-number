@@ -1,3 +1,4 @@
+import Fto.ThirteenClosure
 import Fto.Mixed
 import Fto.Fold
 import Fto.ReturnComplete
@@ -244,3 +245,6 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Mixed.hit
 #print axioms Fto.Mixed.mixed
 #print axioms Fto.Mixed.reduce32
+#print axioms Fto.Physical.KeyBatch.Thirteen.census
+#print axioms Fto.Physical.KeyBatch.Thirteen.remainingBound
+#print axioms Fto.Physical.KeyBatch.Thirteen.complete32

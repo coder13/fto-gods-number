@@ -1076,3 +1076,16 @@ for name in fold48 min4 min6 min8 min9 min11; do
 done
 python3 -B "$u/check_layers.py" | diff - "$u/results/layers.log"
 ```
+
+### Primary witnesses through thirteen
+
+From data/upper with the earlier key files, returns7 and
+seven/new13-1-11.bin in place, run
+
+```sh
+python3 "$u/thirteen_pages.py" | diff - "$u/results/thirteen-pages.log"
+(cd "$root/lean" && LEAN_NUM_THREADS=1 lake build Fto.ThirteenClosure Fto)
+```
+
+This regenerates the H pages and the T merge pages. The Lean proofs can
+also be checked from the committed certificates without regenerating them.

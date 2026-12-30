@@ -79,7 +79,7 @@ def write_page(k, name, records, top):
         print(',\n'.join('  '+packed(c) for c in zip(*(b for b,_,_ in records)))+'],')
         print('  '+packed(f for _,f,_ in records)+', [')
         print(',\n'.join('  '+packed(c) for c in zip(*(x for _,_,x in records)))+']⟩')
-        check='good' if top==11 else 'goodAt 12'
+        check='good' if top==11 else f'goodAt {top}'
         print(f'theorem {name}OK : {name}.{check} = true := by decide +kernel')
         print('end Fto.Physical.KeyBatch')
 

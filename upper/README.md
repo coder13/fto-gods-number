@@ -1216,3 +1216,18 @@ The [seven groups together](results/layers.log) account for
 379,425,600,000 starts including direct controls, after removing overlaps.
 These are external checks on about 0.000033% of the depth-at-least-ten
 intersection. The large minimum layers still require another argument.
+
+## Thirteen-turn anchors for 71.18% of the short keys
+
+The seven-turn return search supplied a primary witness for 1,176,863
+further keys. The Lean kernel checks those words on all native sites,
+and [a five-way merge](../lean/Fto/ThirteenMerge.lean) proves that the
+108 new pages and four earlier streams have disjoint entries. In total
+2,893,661 distinct balanced keys have at least one checked anchor through
+thirteen turns. At most 1,171,939 other short keys remain.
+
+[Thirteen.complete32](../lean/Fto/ThirteenClosure.lean) states exactly
+what still suffices. Each new anchor has at most 2,489 possible tail
+exceptions, compared with 933,120 possible shifts. The earlier 1,716,798
+keys already have complete shift proofs. The tail obligations, other
+short keys, long-family finish and entrance inclusion remain open.
