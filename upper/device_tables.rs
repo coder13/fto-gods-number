@@ -84,7 +84,8 @@ pub(super) fn write() {
     let rel = Relative::new(s);
     for a in 0..N_C {
         for b in 0..N_C {
-            r.write_all(&(rel.corner(a, b) as u16).to_le_bytes()).unwrap();
+            r.write_all(&(rel.corner(a, b) as u16).to_le_bytes())
+                .unwrap();
         }
     }
     r.write_all(&g.dist).unwrap();

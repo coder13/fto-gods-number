@@ -11,6 +11,8 @@
 //! Raw leaf counts and internal representations of partial cells can differ.
 //! The default depth-12 run preserves the original unpruned A-block log.
 //! Use 12 --tree for the same coverage with A-block pruning.
+//! The optional --near and --away variants also allow one excursion
+//! of at most five moves from the target before the final A suffix.
 //!
 //! These are counts of covered positions. Uncovered positions may have
 //! other short solutions, including paths outside the radius-zero domain.
@@ -751,7 +753,15 @@ fn tree(s: &Space, g: &Group, is_b: u16) -> Vec<TreeNode> {
     nodes
 }
 
+mod excursions;
+#[derive(Clone, Copy)]
+struct Return {
+    word: u32,
+    q: u16,
+    cost: u8,
+}
 struct Walk<'a> {
+    returns: Vec<Vec<Return>>,
     s: &'a Space,
     g: Group,
     t: Tables,
@@ -797,7 +807,16 @@ impl Walk<'_> {
     }
     // The third distinct axis necessarily fixes all 24-way ambiguity.
     // Track the prefix stabilizer explicitly so opposite pairs work too.
-    fn walk(&mut self, q: usize, c: usize, b: u32, d: u8, last: usize, stab: u32, run: usize) {
+    fn walk<const DETOUR: bool>(
+        &mut self,
+        q: usize,
+        c: usize,
+        b: u32,
+        d: u8,
+        last: usize,
+        stab: u32,
+        run: usize,
+    ) {
         if (self.top != 13 || d == 13) && (last == 16 || self.t.is_b >> last & 1 != 0) {
             self.hit(q, c, b, d);
         }
@@ -805,6 +824,41 @@ impl Walk<'_> {
             return;
         }
         let node = self.tree[run];
+        if DETOUR && d + 3 <= self.top {
+            for i in 0..self.returns[q].len() {
+                let a = self.returns[q][i];
+                if d + a.cost > self.top {
+                    break;
+                }
+                if self.top == 13
+                    && d + a.cost == 12
+                    && self.t.can[a.q as usize][((a.word >> ((a.cost - 1) * 4)) & 15) as usize]
+                        & self.t.is_b
+                        == 0
+                {
+                    continue;
+                }
+                let first = (a.word & 15) as usize;
+                if (node.allowed >> first) & 1 == 0 {
+                    continue;
+                }
+                if last < 16 {
+                    let f = self.s.pat.pmove[first] / 2;
+                    let g = self.s.pat.pmove[last] / 2;
+                    if f == g || f + g == 7 {
+                        continue;
+                    }
+                }
+                let (mut y, mut z) = (c, b);
+                let mut m = 0;
+                for j in 0..a.cost {
+                    m = ((a.word >> (j * 4)) & 15) as usize;
+                    z = self.g.cycles[y][m].apply(z);
+                    y = self.s.corners.next[y][m] as usize;
+                }
+                self.walk::<false>(a.q as usize, y, z, d + a.cost, m, 0, 0);
+            }
+        }
         let mut moves = self.t.can[q][last] & node.allowed;
         if d + 2 == self.top {
             if self.top == 13 {
@@ -832,7 +886,7 @@ impl Walk<'_> {
                 }
             }
             let q1 = self.s.pat.next[q][m] as usize;
-            self.walk(
+            self.walk::<DETOUR>(
                 q1,
                 self.s.corners.next[c][m] as usize,
                 self.g.cycles[c][m].apply(b),
@@ -903,9 +957,14 @@ impl Walk<'_> {
             }
         }
         assert_eq!(full + partial + none, 170016000);
-        assert_eq!(full, 51_399_107);
-        assert_eq!(partial, 21_830_890);
-        assert_eq!(left.iter().sum::<u64>(), 90_349_367_946_226);
+        if self.returns.iter().all(Vec::is_empty) {
+            assert_eq!(full, 51_399_107);
+            assert_eq!(partial, 21_830_890);
+            assert_eq!(left.iter().sum::<u64>(), 90_349_367_946_226);
+        } else {
+            assert!(full >= 51_399_107 && none <= 96_786_003);
+            assert!(left.iter().sum::<u64>() <= 90_349_367_946_226);
+        }
         println!(
             "length-13 anchors {} sparse cells {} sparse entries {}",
             self.n13,
@@ -1000,7 +1059,10 @@ impl Walk<'_> {
         assert_eq!(total, labels);
         assert_eq!(total.iter().sum::<u64>(), 158645329920000);
         assert_eq!(left11.iter().sum::<u64>(), (170016000 - short) * N_H as u64);
-        if self.top == 12 {
+        if self.top == 12 && self.returns.iter().any(|x| !x.is_empty()) {
+            assert!(short >= 18_958_765 && short + full12 >= 30_849_984);
+            assert!(left12.iter().sum::<u64>() <= 121_172_373_812_532);
+        } else if self.top == 12 {
             assert_eq!(short, 18_958_765);
             assert_eq!(full12, 11_891_219);
             assert_eq!(partial, 9_309_108);
@@ -1015,17 +1077,40 @@ fn main() {
         device_tables::write();
         return;
     }
+    if std::env::args().nth(1).as_deref() == Some("--excursions") {
+        excursions::export(std::env::args().nth(2).unwrap().parse().unwrap());
+        return;
+    }
     let start = Instant::now();
     let top = std::env::args().nth(1).map_or(12, |x| x.parse().unwrap());
     assert!(top <= 13);
     let s = space();
     let g = Group::new(s);
     let t = Tables::new(s);
+    let mut returns = vec![Vec::new(); N_Q];
+    let mut detour = false;
     let use_tree = match std::env::args().nth(2).as_deref() {
         None => top == 13,
         Some("--tree") => true,
         Some("--baseline") => false,
-        _ => panic!("usage: anchors [depth <= 13] [--tree|--baseline]"),
+        Some(flag @ ("--near" | "--away")) => {
+            detour = true;
+            excursions::enumerate(5, |q, n, q1, w, b| {
+                if !b || flag == "--away" {
+                    assert!(t.is_b >> (w & 15) & 1 != 0 && t.is_b >> (w >> (4 * (n - 1))) & 1 != 0);
+                    returns[q as usize].push(Return {
+                        word: w as u32,
+                        q: q1,
+                        cost: n as u8,
+                    });
+                }
+            });
+            for a in &mut returns {
+                a.sort_unstable_by_key(|x| (x.cost, x.word));
+            }
+            true
+        }
+        _ => panic!("usage: anchors [depth <= 13] [--tree|--baseline|--near|--away]"),
     };
     let tree = if use_tree {
         tree(s, &g, t.is_b)
@@ -1053,6 +1138,7 @@ fn main() {
         .collect();
     let cells = vec![Cell::default(); t.orbits.len() * N_MSET];
     let mut w = Walk {
+        returns,
         s,
         g,
         t,
@@ -1065,22 +1151,8 @@ fn main() {
         last2,
     };
     eprintln!("initialized in {:?}", start.elapsed());
-    w.walk(
-        0,
-        0,
-        pack(Cube::solved().xb) as u32,
-        0,
-        16,
-        (1 << 24) - 2,
-        0,
-    );
-    println!("anchors by depth {:?}", w.count);
-    w.report();
-    if top == 13 {
-        eprintln!("length-12 pass {:?}", start.elapsed());
-        w.top = 13;
-        w.extra = Some(Extra::new(s, &w.g));
-        w.walk(
+    if detour {
+        w.walk::<true>(
             0,
             0,
             pack(Cube::solved().xb) as u32,
@@ -1089,6 +1161,44 @@ fn main() {
             (1 << 24) - 2,
             0,
         );
+    } else {
+        w.walk::<false>(
+            0,
+            0,
+            pack(Cube::solved().xb) as u32,
+            0,
+            16,
+            (1 << 24) - 2,
+            0,
+        );
+    }
+    println!("anchors by depth {:?}", w.count);
+    w.report();
+    if top == 13 {
+        eprintln!("length-12 pass {:?}", start.elapsed());
+        w.top = 13;
+        w.extra = Some(Extra::new(s, &w.g));
+        if detour {
+            w.walk::<true>(
+                0,
+                0,
+                pack(Cube::solved().xb) as u32,
+                0,
+                16,
+                (1 << 24) - 2,
+                0,
+            );
+        } else {
+            w.walk::<false>(
+                0,
+                0,
+                pack(Cube::solved().xb) as u32,
+                0,
+                16,
+                (1 << 24) - 2,
+                0,
+            );
+        }
         w.report13();
     }
     eprintln!("total elapsed {:?}", start.elapsed());

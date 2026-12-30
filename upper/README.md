@@ -88,8 +88,14 @@ This separate conditional estimate does not assume that selected labels
 have 22-move solutions. Let H be the number of target positions that need
 more than 22 moves. The [published radius-one
 distribution](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
-implies H ≤ 307,366,026,849 + 91,479,353 + 3 = 307,457,506,205, since a
-restricted path of length 22 is also a legal path on the puzzle.
+and the certificate lengths in §6 imply
+H ≤ 307,366,026,849 + 56,604,290 = 307,422,631,139. Every restricted path
+of length 22 works on the actual puzzle. Among the depth-24 and depth-25
+targets, only the 56,604,290 positions given words of length 23 can still
+require more than 22. The [two worked examples](deepest.py) translate to
+[Lean replays](../lean/Fto/Deepest.lean) of length 22 and 21, including
+the three-element canonical orbit at restricted depth 25. The second
+example is outside T.
 
 Consider the spatial model with all 12 frames, dividing totals by 12 at the
 end. For each depth-ten projection x and reachable terminal label j, fix a
@@ -107,12 +113,15 @@ in `hitting.cpp`. At any threshold, projections whose average unresolved
 load exceeds the threshold must have their entire mask among labels whose
 average hard load exceeds it. Summing over thresholds gives the same
 factor for total loads. [Counting.lean](../lean/Fto/Counting.lean) checks
-this implication and the arithmetic. Counting all 96 depth-eleven fibres
-pessimistically, the conditional number of positions outside 32 is at most
+this implication and the arithmetic. When the first side is at depth eleven,
+a position outside 32 must be at depth ten on the other side. Depths up to
+nine admit the reported 23-turn finish and (11,11) has direct solutions.
+The [joint calculation](results/normalizer.log) counts 20,576,747,520 at
+(11,10) in that order. The conditional number outside 32 is at most
 
-    1,201,443 × H + 96 × 28,740,096,000 ≤ 369,395,427,676,669,815.
+    1,201,443 × H + 20,576,747,520 ≤ 369,350,788,800,281,097.
 
-Thus at least 99.9988238% of ordinary positions fit in 32 under these inputs.
+Thus at least 99.9988240% of ordinary positions fit in 32 under these inputs.
 This is a worst-case counting bound. The outstanding count could be zero.
 The layer and orbit inputs are computational, and their interpretation as
 the physical puzzle is not formalized in Lean.
@@ -235,3 +244,29 @@ favourable opposite-side multiplicities, the
 [union bound](results/normalizer.log) leaves at least
 903,277,422,530,991,360 positions outside those entrances. Neither test
 limits approaches that use the specific labelled action of a solution.
+
+## First returns outside the original target
+
+[excursions.rs](excursions.rs) builds the physical move graph on a projection
+that keeps A-centre colours, edge colours and four parity bits. It generates
+words that first return to the unrotated target in at most five moves, with
+the usual adjacent-turn pruning. A separate lookup over all twelve frames
+detects whether a word ever goes farther than one move from the full target.
+For example 54,000 length-five words counted with their starting projections
+cross that boundary. All 81 edge lifts of each return are replayed on the
+exact centre and edge arrangements before use.
+
+The CPU experiment permits at most one such excursion anywhere in a
+prefix from solved. The radius-zero traversal is still included. These
+are three searches at the same 12-turn prefix budget.
+
+| Allowed paths | Positions in T covered within 22 | Left in the ten labels |
+| --- | ---: | ---: |
+| [Stay in T](results/anchors12.log) | 37,472,956,107,468 | 41,500,588,930,560 |
+| [Permit a near excursion](results/near-12.log) | 43,953,171,976,128 | 39,563,686,572,072 |
+| [Permit either type](results/away-12.log) | 48,107,424,484,428 | 38,283,827,951,184 |
+
+The additional 4,154,252,508,300 positions in the last row could also
+have solutions with longer prefixes that stay within radius one. They
+are an improvement over the preceding row, with no claim that they are
+new relative to the published search.

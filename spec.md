@@ -78,6 +78,24 @@ pass `python3 upper/check_census.py`. CPU sample replays cover six
 orbits for each nontrivial minimum anchor length in each multi log.
 The 22-turn finish and the global 32-turn theorem remain open.
 
+## First returns and published examples
+
+**Completed.** Counting only reported 23-move certificates in the two
+deepest target layers and depth (11,10) on the exceptional side gives a
+conditional upper limit of 369,350,788,800,281,097 outside 32. Lean checks
+the inequality and two published example solutions. Short first returns
+now allow words that leave radius one in the 12-turn anchor experiment.
+
+**In progress.** Compare exactly matching word budgets at length 13.
+
+**Next.** Extend the excursion comparison to longer GPU prefixes.
+
+**Acceptance checks.** The Lean build passed 119 jobs. The native example
+translation agrees on both words and the respective orbits of 3 and 48.
+The first-return generator checks all one-step transitions from all 37,260
+configurations and the endpoints of every lifted return. These additions
+do not prove the global 32-move result.
+
 ## Lower-bound status
 
 The solver foundation is working. One recorded result from the earlier campaign is:

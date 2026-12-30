@@ -73,4 +73,16 @@ theorem residual (xs : List α) (ys : List β) (routes : α → List β)
     unresolved ≤ 369395427676669815 := by
   have := charge xs ys routes f g 1201443 hl inj
   omega
+-- Only the certificates of length 23 can still be hard in the last
+-- two layers. For the fixed side at depth 11 only opposite depth 10
+-- remains, given direct solutions at (11,11) and the base 23 finish.
+theorem refined (xs : List α) (ys : List β) (routes : α → List β)
+    (f : α → Nat) (g : β → Nat) (unresolved : Nat)
+    (hl : loadBound xs ys routes 1201443)
+    (inj : ∀ x ∈ xs, ∀ j ∈ routes x, f x ≤ g j)
+    (tail : (ys.map g).sum ≤ 288 * (307366026849 + 56604290))
+    (split : 288 * unresolved ≤ (xs.map f).sum + 288 * 20576747520) :
+    unresolved ≤ 369350788800281097 := by
+  have := charge xs ys routes f g 1201443 hl inj
+  omega
 end Fto.Counting

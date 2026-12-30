@@ -1,3 +1,4 @@
+import Fto.Deepest
 import Fto.Multi
 import Fto.Coverage
 import Fto.HA
@@ -50,3 +51,7 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Multi.masked
 #print axioms Fto.Multi.orbit
 #print axioms Fto.Multi.threeAnchors
+
+#print axioms Fto.Counting.refined
+#print axioms Fto.Deepest.lift
+#print axioms Fto.Deepest.extra

@@ -154,3 +154,17 @@ The comparison requires the CPU logs from the anchor section. With no
 argument, `check_census.py` reads the small logs in `upper/results`. Model
 checks, raw layer counts and total comparisons deliberately fail on a
 mismatch. Use standard Python with assertions enabled.
+
+## First returns and example replays
+
+```sh
+python3 "$u/deepest.py"
+"$bin/anchors" 12 --near >near-12.log
+"$bin/anchors" 12 --away >away-12.log
+```
+
+The optional `"$bin/anchors" --excursions 5` writes the two return lists
+to `near5.bin` and `far5.bin` in the current directory. Each 16-byte record
+has a start configuration, length, end configuration and zero as four
+little-endian u16 fields, then a u64 with the move indices, low nibble
+first. The CPU search generates its own lists directly in memory.

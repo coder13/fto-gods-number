@@ -95,7 +95,7 @@ def census():
 def residual(path, capacity):
     # Each row represents an edge orbit. Each of its 81 lifts determines
     # the opposite orbit. At fixed full edges all A and B choices pair freely.
-    weights, sizes, links = [], [], []
+    weights, sizes, links, last = [], [], [], []
     with open(path, 'rb') as f:
         def read(n):
             a = array('I')
@@ -108,10 +108,17 @@ def residual(path, capacity):
         for _ in range(orbit_count):
             size, n = read(2)
             sizes.append(size)
-            weights.append(sum(read(2*n)[1::2]))
+            row = read(2*n)
+            weights.append(sum(row[1::2]))
+            last.append(row[1] if n and row[0] == 0 else 0)
             links.append(read(81))
         assert not f.read(1)
     assert sum(sizes) == 2956800
+    assert sum(s*k for s,k in zip(sizes,last)) == 96
+    mixed = sum(960*s*k*sum(weights[j]-last[j] for j in adj)
+                for s,k,adj in zip(sizes,last,links))
+    print("depths 11 and 10 in that order", mixed)
+    assert mixed == 20576747520
     # Frequency of each possible number of opposite-side completions
     # per (A centres, full edges) record with A depth >=10.
     freq = Counter()
