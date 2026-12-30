@@ -329,3 +329,18 @@ python3 "$u/check_join.py"
 The audit checks the external single-side lists against the Lean inputs.
 The kernel establishes the implication for any physical state meeting
 the two single-side predicates.
+
+## Native finish templates
+
+Run from the repository root. The two --lean options regenerate
+the tracked symmetry and ring tables. Compare them before building.
+
+```sh
+cargo build --release --locked --manifest-path upper/Cargo.toml --bin destinations
+upper/target/release/destinations | sed 's/ *$//' | diff - upper/results/destinations.log
+python3 upper/destinations.py | diff - lean/Fto/Destinations.lean
+python3 upper/stabilize.py --lean | diff - upper/results/stabilize.log
+python3 upper/ring_targets.py --lean | diff - upper/results/ring_targets.log
+git diff --exit-code -- lean/Fto/Stabilizers.lean lean/Fto/RingTargets.lean
+(cd lean && LEAN_NUM_THREADS=1 lake build)
+```

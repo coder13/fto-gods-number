@@ -408,3 +408,28 @@ the original projection lists, including all 539,460 edge lifts on the B
 side. The [kernel proof](../lean/Fto/Joined.lean) checks that **every**
 match is covered, without using these counts. The outstanding search
 comparison is now entirely on single-side projections.
+
+## Native finish obligations
+
+[Physical.key32](../lean/Fto/ColourKeys.lean) reduces the physical problem
+to two hypotheses. The first is a pair of one-sided inclusions for the
+entrance failures. The second is a family of finish problems. Both use
+only native FTO positions. The [Lean guide](../lean/README.md#reduction-to-27-rings-and-balanced-opposite-centres)
+explains the proof chain.
+
+The [27 words](results/destinations.log) identify the target classes
+without solver slot IDs in the theorem. For each, fix the A-centre colours
+and choose one of the 81 exact edge arrangements. Conjugating by the
+[stabilizers](results/stabilize.log) of these projections leaves 531
+templates at cost 22 and 1,080 at cost 23. The kernel checks the maps and
+counts. No minimality of this partition is needed.
+
+[Regrouping by A shifts](results/ring_targets.log) lets these templates
+share solutions. There are 27 ring types, each with at most
+12! / (3!)⁴ = 369,600 choices for the remaining centres. Each of the
+9,979,200 resulting keys has up to 933,120 shifts to cover. Exactly 531
+type and edge-offset pairs use the 22-turn budget. The reduction includes
+some redundant 23-turn demands at unused offsets. This is a sufficient
+test. An uncovered key or a failure of the test alone cannot disprove 32.
+These rings use native coordinates. The GPU traversal uses its own
+representatives and still needs a verified link or native certificates.

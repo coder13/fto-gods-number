@@ -44,3 +44,7 @@ path = "routes.rs"
 [[bin]]
 name = "fibres"
 path = "fibres.rs"
+
+[[bin]]
+name = "destinations"
+path = "destinations.rs"

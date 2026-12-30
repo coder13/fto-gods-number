@@ -53,12 +53,12 @@ private theorem backward (k : Orbit.Generator) {s : State}
 
 /-- A change of frame may send the solved state to a different solved
 orientation. Keep only the properties used by the joint filter. -/
-theorem normalize {a : Atlas} (r : Slots.Map a) (choose : Label → Prop)
-    {s t : State} (hs : legal s) (hn : ¬ Slots.entrance r choose s)
+theorem normalizeFor (P : Projection.Class → Prop)
+    {s t : State} (hs : legal s) (hn : ¬ ∃ b, P (canon (b,s)))
     (ht : Orbit.From (· = s) t) :
     (∀ j, t j < 60) ∧
     (∀ j, edge j → ∃ i : Site, edge i ∧ t j = i.val) ∧
-    (¬ Slots.entrance r choose t) ∧ (matchesBase t → matchesBase s) := by
+    (¬ ∃ b, P (canon (b,t))) ∧ (matchesBase t → matchesBase s) := by
   induction ht with
   | start h =>
     subst_vars
@@ -74,11 +74,20 @@ theorem normalize {a : Atlas} (r : Slots.Map a) (choose : Label → Prop)
       refine ⟨_,edgeCol k i hi,?_⟩
       rw [Orbit.act,he]
       exact (Nat.mod_eq_of_lt (range k i)).symm
-    · rintro ⟨b,q,j,hq,hm,hb⟩
+    · rintro ⟨b,hb⟩
       have inv : ∀ g b, exchange g (exchange g b) = b := by decide +kernel
       have eq := sameClass.mpr (Related.frame k (exchange k b) v)
       rw [inv] at eq
-      exact miss ⟨_,q,j,eq.trans hq,hm,hb⟩
+      exact miss ⟨_,eq.symm ▸ hb⟩
+
+theorem normalize {a : Atlas} (r : Slots.Map a) (choose : Label → Prop)
+    {s t : State} (hs : legal s) (hn : ¬ Slots.entrance r choose s)
+    (ht : Orbit.From (· = s) t) :
+    (∀ j, t j < 60) ∧
+    (∀ j, edge j → ∃ i : Site, edge i ∧ t j = i.val) ∧
+    (¬ Slots.entrance r choose t) ∧ (matchesBase t → matchesBase s) := by
+  exact normalizeFor (fun p => ∃ q j, p = r.atSlot q ∧ a.marked q j ∧
+    (a.depth q ≤ 9 ∨ (a.depth q = 10 ∧ choose j))) hs hn ht
 
 theorem exactEdges {u t : State} (h : Same false u t)
     (valid : ∀ j, edge j → ∃ i : Site, edge i ∧ t j = i.val) :

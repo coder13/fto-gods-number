@@ -48,9 +48,13 @@ test in Lean using 54 representatives and 81 edge arrangements. The full
 build passed 263 jobs. The [post-exception optimization](lean/Fto/Residual.lean)
 proves both minima for its 55 necessary constraints under the census inputs.
 
-**In progress.** Extend the GPU traversal to depth 16 with excursions,
-count up to 33 distinct endpoints per projection and isolate the remaining
-physical projection hypotheses. No global bound of 32 follows from the current calculations.
+[Physical.key32](lean/Fto/ColourKeys.lean) reduces the two physical
+hypotheses to single-side entrance comparisons and balanced B-colour
+keys over 27 ring types. The kernel checks 531 short offsets and the
+symmetry and corner maps. The complete build passed 283 jobs.
+
+**In progress.** Extend the GPU traversal to depth 16 with excursions and
+count up to 33 distinct endpoints per projection. No global bound of 32 follows from the current calculations.
 
 **Next.** Verify the 22-move finish obligation or replace it with a
 state-dependent choice among several endpoints. Keep the external search

@@ -208,3 +208,42 @@ in the corresponding explicit table. The slot map, descent and two finish
 bounds also remain hypotheses. [Residual](Fto/Residual.lean) separately
 checks optimality on 55 constraints extracted after removing the proved
 direct cases. The source of those constraints is outside Lean.
+
+## Reduction to 27 rings and balanced opposite centres
+
+The most direct statement of the remaining problem is now
+[Physical.key32](Fto/ColourKeys.lean). It has exactly two hypotheses.
+
+* [Entrances](Fto/Physical.lean) concerns paths from one projected state
+  at a time. A target is named by a concrete word from solved. A path may
+  use ten moves for the ten selected labels, nine for the others.
+  Each side's failure list must contain all misses. The joint treatment
+  of those lists is already proved.
+* [KeyFinishes](Fto/ColourKeys.lean) concerns a finite set of positions
+  with solved corners, fixed edges and fixed A centres. Vary the remaining
+  twelve B centres over permutations of three each of four colours.
+  For each of the 27 ring representatives and each such colouring, cover
+  the A-only shifts in at most 22 or 23 moves according to their offsets.
+
+[RawOrbit](Fto/RawOrbit.lean) converts a quotient equivalence to an actual
+frame change and one raw edge equivalence, including the potentially
+ill-formed intermediate states of a quotient proof. [Templates](Fto/Templates.lean)
+then uses the 81 trit vectors. Its unconditional `eachCorner` theorem
+provides at least one choice of B colours for each legal corner assignment
+in each template. It does not specify the B colours in advance.
+
+[Representatives](Fto/Representatives.lean) checks the symmetry action on
+each constrained site and proves the counts of fixed representatives.
+[RingProof](Fto/RingProof.lean) checks a further change of frame and
+simultaneous cyclic offsets of the edge and centre rings. Neither step
+can read a free input site. [CornerKey](Fto/CornerKey.lean) strips the
+corner action without changing those prescribed offsets. This is a
+coordinate change. Its word length is not added to the solution.
+[ColourKeys](Fto/ColourKeys.lean) proves preservation of the B multiset,
+decodes each base and gives a per-key mask intersection theorem for
+verified anchors and direct proofs of the survivors.
+
+All three generated modules (Destinations, Stabilizers and RingTargets)
+supply definitions. The kernel checks the implications with these
+definitions. The remaining hypotheses do not assume any correspondence
+between native and GPU numbering.

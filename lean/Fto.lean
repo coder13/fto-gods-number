@@ -1,3 +1,4 @@
+import Fto.ColourKeys
 import Fto.Joined
 import Fto.Residual
 import Fto.BaseCover
@@ -96,3 +97,13 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Join.verified
 #print axioms Fto.Join.exceptions
 #print axioms Fto.Join.reduce32
+
+#print axioms Fto.RawOrbit.lift
+#print axioms Fto.Physical.reduce32
+#print axioms Fto.Physical.eachCorner
+#print axioms Fto.Physical.counts
+#print axioms Fto.Physical.strip
+#print axioms Fto.Physical.normalized
+#print axioms Fto.Physical.offsets
+#print axioms Fto.Physical.coverByMasks
+#print axioms Fto.Physical.key32
