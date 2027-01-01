@@ -1,6 +1,6 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated 2026-12-30.
+Last updated 2027-01-01.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. The computer-assisted upper bound is 32.
@@ -17,6 +17,29 @@ optimal verifier
 candidate search
 portable proof and handoff artifacts
 ```
+
+## Progress ledger for the 23-turn research history
+
+**Completed.** [The road to 23](docs/road-to-23/) connects the earlier
+solver and proof of 32 to the December distance-23 verification, shared
+searches, checkerboard certificates and the A40 measurements. The
+research snapshot includes results from separate worker archives. The
+older entries below describe the work at their respective milestones.
+
+**Acceptance checks.** The [replay guide](docs/road-to-23/evidence.md)
+provides two Python checks. The 12,514 CPU paths cover 11,516 corners
+with symmetry. The other four have 23-turn witnesses. The two-entry
+example covers all 933,120 members of one block. The timing audit
+rebuilds 9,072 edge assignments and reproduces 127.51 equivalent
+A40-days from 21.6771342 measured warm seconds.
+
+**In progress.** The exhaustive lower-bound search depends on the
+external computation. Global scheduling, deduplication across runs and
+completion of every residual case remain open for the upper bound.
+
+**Next.** Measure additional distinct solutions against a fixed starting
+inventory and charge for the unresolved cases. The panel extrapolation
+alone supplies no completion date or new upper bound.
 
 ## Lower-bound progress
 

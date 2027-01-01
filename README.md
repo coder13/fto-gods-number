@@ -8,6 +8,12 @@ and an external computation. The exact diameter remains open.
 
 Read the full report in [Markdown](upper/FTO-32.md) or [PDF](upper/FTO-32.pdf).
 
+**[The road to 23](docs/road-to-23/)** follows the distance-23 search and
+the attempt to solve every position in 23 turns. Try two scrambles that
+cover 933,120 positions and [replay the A40 estimates](docs/road-to-23/evidence.md).
+The four-month figure extrapolates from a selected batch. A complete
+23-turn cover remains open.
+
 See the [proof by cases](upper/STATUS.md), inspect the
 [final census](upper/results/run32/reconcile-final.log), or
 [replay the published evidence](upper/REPRODUCE.md#checking-the-final-32-turn-result).
