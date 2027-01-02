@@ -30,6 +30,6 @@ python3 -B followup/center_coverage.py
 python3 -B followup/center_shape.py
 ```
 
-[Action ledger](center-bridge.json) · [Coverage summary](center-coverage.json) · [Witnesses](center-coverage.tsv.gz) · [Run classification](center-shape.log)
+[Action ledger](center-bridge.json) · [Coverage summary](center-coverage.json) · [Witnesses · local file](../../research/local-data.tsv#L2) · [Run classification](center-shape.log)
 
 The four tab-separated columns give the comparison group, zero-based slice, native start and solving word in native hexadecimal order. Filter to new5_21 for the final 21-turn union. The groups overlap.

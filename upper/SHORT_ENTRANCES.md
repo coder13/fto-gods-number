@@ -93,7 +93,7 @@ Of those, 767,222 use exactly 29 turns. These are witness lengths and
 make no optimality claim. Every solution passed both geometric sticker
 and native [replay](results/repair/far-gen.log).
 
-The [compressed catalogue](results/repair/far29.tsv.gz) contains sorted
+The [compressed catalogue · local file](../docs/research/local-data.tsv#L3679) contains sorted
 physical starts with their solutions. The [generator](short_eleven.py)
 reconstructs 148 Lean pages. The [kernel checks](results/repair/far-lean.log)
 and [combined theorem](results/repair/far-proof.log) establish 29 turns
@@ -141,10 +141,10 @@ endpoints per side and depth. All solutions passed native replay.
 
 | Search | First entrance succeeded | Endpoints tried | Solved |
 |---|---:|---:|---:|
-| [10 + 19](results/repair/ten29.tsv.gz) | 10,241 | 105,734 | 27,734 |
-| [10 + 20](results/repair/ten30.tsv.gz) | 19,761 | 44,766 | 27,734 |
-| [10 + 21](results/repair/ten31.tsv.gz) | 26,812 | 29,134 | 27,734 |
-| [Flexible 29](results/repair/flex29.tsv.gz) | — | 59,520 | 27,734 |
+| [10 + 19 · local file](../docs/research/local-data.tsv#L3682) | 10,241 | 105,734 | 27,734 |
+| [10 + 20 · local file](../docs/research/local-data.tsv#L3683) | 19,761 | 44,766 | 27,734 |
+| [10 + 21 · local file](../docs/research/local-data.tsv#L3684) | 26,812 | 29,134 | 27,734 |
+| [Flexible 29 · local file](../docs/research/local-data.tsv#L3680) | — | 59,520 | 27,734 |
 
 The [trial log](results/repair/ten-more.log) records search order,
 lengths, checksums and replay results. Endpoint visits can repeat.
@@ -188,7 +188,7 @@ partition into solved and missed starts and replays the hits. Its last
 line exhibits a miss at 31 that the flexible solver solved in 28 turns.
 The fixed policy can fail even when ample shorter solutions exist.
 Nothing here bounds an optimal solution from below. The [flexible
-catalogue](results/repair/one29.tsv.gz) passed the [two replays](results/repair/one-gen.log)
+catalogue · local file](../docs/research/local-data.tsv#L3681) passed the [two replays](results/repair/one-gen.log)
 and [Lean checks](results/repair/one-proof.log). The theorem
 `Fto.Sliced.One29.union29` covers all symmetry images of both catalogues.
 

@@ -34,8 +34,8 @@ The test does not certify that the original gap masks were complete.
 
 ## Held-out results
 
-The [first snapshot](results/family-wave/shared-gaps.tsv.gz) has 1,389
-near-complete families and [1,815 complete bodies](results/family-wave/shared-completed.tsv.gz).
+The [first snapshot · local file](../../docs/research/local-data.tsv#L308) has 1,389
+near-complete families and [1,815 complete bodies · local file](../../docs/research/local-data.tsv#L307).
 At D = 3 the scheduler selected the one-turn neighbour of solved from
 366 training families and 23,364 missing representatives. There were
 22 distinct requests at budget 20. The held-out 360 families in this

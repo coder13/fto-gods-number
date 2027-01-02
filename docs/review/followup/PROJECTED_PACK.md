@@ -38,7 +38,7 @@ python3 -B followup/projected_match_check.py
 python3 -B followup/projected_check.py
 ```
 
-[Key representatives](projected-pack.tsv) · [Union by depth](projected-count.tsv) · [Independent checks](projected-check.log) · [Normalized counts](projected-match-check.log)
+[Key representatives · local file](../../research/local-data.tsv#L3) · [Union by depth](projected-count.tsv) · [Independent checks](projected-check.log) · [Normalized counts](projected-match-check.log)
 
 The three space-separated columns are the hexadecimal 12-nibble edge representative, the opposite center permutation, and the outward u word, with leading zeroes omitted in the first two fields. Independent checks recount the normalized words using different splits, recompute every signature, directly count visible intersections through head length seven, and replay sampled physical words in both models.
 

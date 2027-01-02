@@ -141,7 +141,7 @@ lake build Fto.Lower.GlobalRadius
 lake env python3 -B ../lower/h200/family_wave_batch.py
 ```
 
-This reads the [compressed solutions](results/family-wave/batch/hits.tsv.gz)
+This reads the [compressed solutions · local file](../../docs/research/local-data.tsv#L26)
 and five ledgers, checks hashes, replays solutions, regenerates each Lean
 theorem and checks its kernel proof and axiom list. Supply `--prior FILE`
 for a comparison against a list of canonical body keys, one per line.

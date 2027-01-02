@@ -1,0 +1,80 @@
+{
+  "scope": "All physical \u22649-turn solutions from the solved visible body to any goal, with arbitrary legal corners. Not labelled-site stabilizers.",
+  "native": [
+    "buckets 37665 nodes 7943244 matches 146577",
+    "0 661937 146577",
+    "1 661937 0",
+    "2 661937 0",
+    "3 661937 0",
+    "4 661937 0",
+    "5 661937 0",
+    "6 661937 0",
+    "7 661937 0",
+    "8 661937 0",
+    "9 661937 0",
+    "10 661937 0",
+    "11 661937 0"
+  ],
+  "by_goal": {
+    "0": {
+      "states": 17,
+      "costs": {
+        "0": 1,
+        "9": 16
+      }
+    },
+    "1": {
+      "states": 0,
+      "costs": {}
+    },
+    "2": {
+      "states": 0,
+      "costs": {}
+    },
+    "3": {
+      "states": 0,
+      "costs": {}
+    },
+    "4": {
+      "states": 0,
+      "costs": {}
+    },
+    "5": {
+      "states": 0,
+      "costs": {}
+    },
+    "6": {
+      "states": 0,
+      "costs": {}
+    },
+    "7": {
+      "states": 0,
+      "costs": {}
+    },
+    "8": {
+      "states": 0,
+      "costs": {}
+    },
+    "9": {
+      "states": 0,
+      "costs": {}
+    },
+    "10": {
+      "states": 0,
+      "costs": {}
+    },
+    "11": {
+      "states": 0,
+      "costs": {}
+    }
+  },
+  "distinct_frame0_corners": 17,
+  "pinned_bank_at_most_9": 17,
+  "frame0_outside_pinned_bank": 0,
+  "pinned_bank_missing_at_frame0": 0,
+  "rotation_transport_controls": 192,
+  "corner_domain_transport_checks": 138240,
+  "witness_sha256": "0c1d7748daf63454288c19fa18f21d803ccf233c556a164f40b41b17ee99a529",
+  "seconds": 1.508,
+  "dual_replayed": 17
+}

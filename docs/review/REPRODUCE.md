@@ -8,7 +8,7 @@ Start in `docs/review/` in a clean checkout. All commands start at the root of t
 python3 -B check_results.py
 ```
 
-The script checks the frozen model hash, moves, symmetry maps, 11,520 corner rows by BFS, all 455,252 panel solutions with the six-run restriction, the four 11,520-row ledgers, the older 8,739 records and all intersections reported in the review. It checks disjointness of the 518,400 lifted body images. The selected 192-row comparison also uses the committed Pi panel in `lower/h200/center-fibers-audit/`. Compare with [standalone.log](audit/standalone.log). This checks the 60-site words. The Lean theorems and geometric sticker replays are separate checks.
+The compact replay checks the model, 11,520 corner rows, four complete solution ledgers, 8,739 earlier records and the frozen six-run length table. If the optional [full witness ledger](../research/data.md) is present, it also replays all 455,252 six-run words, checks the run restriction and compares every length. The saved output below predates this split. It checks disjointness of the 518,400 lifted body images. The selected 192-row comparison also uses the committed Pi panel in `lower/h200/center-fibers-audit/`. Compare with [standalone.log](audit/standalone.log). This checks the 60-site words. The Lean theorems and geometric sticker replays are separate checks.
 
 The following use the included model, gradient data and search candidates. These scripts regenerate some reports in place.
 

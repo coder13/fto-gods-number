@@ -1,6 +1,6 @@
 # Runpod Secure A40 benchmark
 
-The [archive](benchmark.tar.gz) contains the matched 96 depth-22 shard
+The [archive · local file](../../../../docs/research/local-data.tsv#L711) contains the matched 96 depth-22 shard
 receipts, plans, timing log, patched CUDA source and reference data.
 The A40 had 45,490 MiB available before allocation. The engine reported
 43,674 MiB used after allocation and 1,815 MiB free.

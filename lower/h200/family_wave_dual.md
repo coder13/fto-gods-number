@@ -10,7 +10,7 @@ A slice here fixes the edge arrangement and the centre rows after
 undoing the B corner action. It contains 11,520 positions, one per
 corner action. Their displayed centre colours can differ. An ordinary
 family fixes the displayed centre colours. For example the [slice
-finished by switching classes](results/family-wave/dual/alternate.gz)
+finished by switching classes · local file](../../docs/research/local-data.tsv#L66)
 intersects 640 ordinary families. We have added no complete ordinary
 families to the ledger.
 

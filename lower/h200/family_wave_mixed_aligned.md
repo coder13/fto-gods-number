@@ -27,8 +27,8 @@ the [reference comparison](results/family-wave/mixed-aligned/overlap.log)
 11.12 s on the Mac. These times include setup, exclude compilation
 and input extraction, and do not predict GPU speed.
 
-The [receipts](results/family-wave/mixed-aligned/receipts.tsv) and
-[alignment scrambles](results/family-wave/mixed-aligned/receipts.tsv.paths)
+The [receipts · local file](../../docs/research/local-data.tsv#L82) and
+[alignment scrambles · local file](../../docs/research/local-data.tsv#L83)
 passed the native audit, including 33 full solving scrambles per block
 on the 72-sticker model. The native subgroup census and universal
 transfer remain external proof obligations. No GPU rental was started.

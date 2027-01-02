@@ -110,7 +110,7 @@ panels, not a 27.5-fold speedup on identical inputs.
 * For the first group, the extractor picks one solution for each of
   15,400 B partitions using first-appearance names and the original
   A naming. The driver reconstructs the bodies independently. Lean
-  checks the [15,400 explicit samples](results/family-wave/free/examples.gz)
+  checks the [15,400 explicit samples · local file](../../docs/research/local-data.tsv#L71)
   and 15,397 distinct selected reverse positions via `Fto.Sliced`.
   [Certificate manifest](results/family-wave/free/examples.json).
 * The partition indexing, conversion between native factors and Lean,

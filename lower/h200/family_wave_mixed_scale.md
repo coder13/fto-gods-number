@@ -29,8 +29,8 @@ remain external obligations for a formal proof.
 
 [Run](results/family-wave/mixed1024/run.log) ·
 [Audit](results/family-wave/mixed1024/audit.log) ·
-[Receipts](results/family-wave/mixed1024/receipts.tsv) ·
-[Alignment scrambles](results/family-wave/mixed1024/receipts.tsv.paths)
+[Receipts · local file](../../docs/research/local-data.tsv#L101) ·
+[Alignment scrambles · local file](../../docs/research/local-data.tsv#L102)
 
 The additional-block rate is about 729 per second including audit
 for this panel. Each block contains 933,120 positions before symmetry

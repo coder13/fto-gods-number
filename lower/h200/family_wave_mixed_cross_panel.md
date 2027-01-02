@@ -13,7 +13,7 @@ The exact union completed two, both already known. The median union
 covered 810 corners, the 95th percentile 5,381, and seven bodies
 reached 11,000. The two complete bodies each already had full B-side
 coverage. The run took 365.57 seconds on the Mac, including setup.
-The [all-row counts](results/family-wave/mixed-cross-panel/all.tsv.gz)
+The [all-row counts · local file](../../docs/research/local-data.tsv#L84)
 and [log](results/family-wave/mixed-cross-panel/panel.log) are retained.
 The [union experiment](family_wave_mixed_cross_union.md) separately tested
 all aligned pairs and symmetry lifts, finding no further complete bodies.

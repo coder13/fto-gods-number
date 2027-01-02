@@ -46,7 +46,7 @@ The same four lists at 256 evenly spaced tokens each gave 131,072
 entries, 123,904 distinct endpoints and 107,502 blocks. The A-only
 subset completed 4,337 blocks. The zero-edge rule plus short entries
 completed 7,982. Mixed-edge pairs completed another 7,583 distinct
-blocks. The two baselines overlap. The [saved receipts](results/family-wave/mixed/receipts.tsv)
+blocks. The two baselines overlap. The [saved receipts · local file](../../docs/research/local-data.tsv#L100)
 record the two source tokens, extension indices and full physical
 alignment for each added block. The [independent audit](family_wave_mixed_audit.cpp)
 replayed all 7,583, checked both input models, exact subgroup membership,

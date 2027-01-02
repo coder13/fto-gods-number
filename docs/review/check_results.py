@@ -51,17 +51,32 @@ for v in info('panel/manifest.json')['bodies']:
     assert len(orbit)==576 and not images&orbit
     images.update(orbit)
 assert len(bodies)==48
-ledger=raw('panel/witnesses.tsv.gz')
-assert sha(ledger)==summary['ledger']
-count={k:Counter() for k in bodies};prev=None;last=0
-for l in ledger.splitlines():
-    name,i,w=l.split();name=name.decode();i=int(i);w=decode(w.decode())
-    if name!=prev:
-        assert not count[name]
-        prev=name;last=-1
-    assert 11520>i>last and runcount(w)<=6
-    last=i;replay(corners[i]+bodies[name],w)
-    count[name][len(w)]+=1
+# One byte per corner in manifest order. Zero means the six-run ledger had no entry.
+# Replaying every six-run word requires the separate bulk file.
+prices = raw('panel/lengths.bin.gz')
+assert sha(prices) == "481b48299863de01d87c5f81aff4b61dde208f5a561476638d0473d1e5fb2124"
+assert len(prices) == len(bodies)*len(corners)
+six = {}
+count = {}
+for j, name in enumerate(bodies):
+    row = prices[j*11520:(j+1)*11520]
+    assert max(row) <= 23
+    count[name] = Counter(d for d in row if d)
+    six.update({(name,i): d for i,d in enumerate(row) if d})
+
+if (ROOT/'panel/witnesses.tsv.gz').is_file():
+    ledger = raw('panel/witnesses.tsv.gz')
+    assert sha(ledger) == summary['ledger']
+    remaining = six.copy()
+    for line in ledger.splitlines():
+        name, i, text = line.decode().split()
+        i, w = int(i), decode(text)
+        assert remaining.pop((name,i)) == len(w) and runcount(w) <= 6
+        replay(corners[i]+bodies[name],w)
+    assert not remaining
+    print('Replayed every six-run witness against the recorded lengths.')
+else:
+    print('Using six-run lengths only. Full six-run word replay skipped.')
 for v in summary['rows']:
     for d in (21,22,23):
         assert sum(n for k,n in count[v['body']].items() if k<=d)==v['le'+str(d)]
@@ -107,9 +122,8 @@ print('Previous union',len(prior))
 cost=prior.copy()
 def report():
     print('Panel union at 21, 22, 23',*(sum(x<=d for x in cost.values()) for d in (21,22,23)))
-for l in ledger.splitlines():
-    n,i,w=l.decode().split();key=(n,int(i))
-    cost[key]=min(cost.get(key,24),len(w))
+for key, length in six.items():
+    cost[key] = min(cost.get(key,24), length)
 report()
 for tag in ('6','23','4','20'):
     src=raw('certificates/slice'+tag+'/Slice'+tag+'Sample1.txt.gz')

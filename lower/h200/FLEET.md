@@ -70,7 +70,7 @@ Do not infer coverage from an index number alone.
 
 ## Fixed-corner screen
 
-The [fixed-row archive](results/fixed25.tar.gz) contains explicit solutions
+The [fixed-row archive · local file](../../docs/research/local-data.tsv#L314) contains explicit solutions
 of at most 25 turns for 14,388 positions from 1,344 additional families.
 These are just the corner rows fixed by every symmetry of the corresponding
 body. A 24- or 25-turn solution still leaves a possible distance of 24.
@@ -104,7 +104,7 @@ corner-shard witnesses. These took 104.631 and 15.640 seconds respectively.
 
 ## Moving from a large GPU to a smaller one
 
-The [catalogue](results/pilot24/catalogue.gz) has 1,407 additional bodies,
+The [catalogue · local file](../../docs/research/local-data.tsv#L704) has 1,407 additional bodies,
 numbered from 31. It contains the original 1,344, one additional body and
 62 order-12 bodies. Including the first 31 makes 1,438 families in this
 experiment. They cover only a subset of FTO. Even finding short solutions
@@ -196,7 +196,7 @@ covered 7,875,890 corner rows within those families, counting a row only
 once within each family. They do not count the earlier, longer partial
 searches handed to the first two compact jobs.
 
-The [fixed-row shortlist](results/pilot24/targets.tsv.gz) retains 7,898
+The [fixed-row shortlist · local file](../../docs/research/local-data.tsv#L707) retains 7,898
 starts, including 3,268 with a supplied 24-turn solution. These counts
 describe available solutions at handoff. A timeout is never an exclusion.
 Of the CPU follow-up words, 219 came from revisiting the earlier 1,292

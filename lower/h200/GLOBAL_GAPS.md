@@ -106,7 +106,7 @@ seconds. Future searches should try reuse before extending the radius.
 The [general Lean argument](../../lean/Fto/Lower/GlobalSplice.lean)
 proves the lookup rule and explains why only the intersection of two
 residual sets can remain open. The [audit](global_splice_audit.py)
-replays the [4,283 solutions](results/global-splice-answers.tsv) on 60
+replays the [4,283 solutions · local file](../../docs/research/local-data.tsv#L606) on 60
 sites and 72 stickers, then generates a packed Lean kernel check. It
 also rebuilds all 92,160 rows of the eight complete families for
 [separate Lean proofs](results/global-splice-proofs.jsonl). The
@@ -145,7 +145,7 @@ families cross into the range from below 99% coverage. The original
 
 For one body, all 11,520 corner assignments now have solutions in at
 most 21 turns. We obtained a second ledger for the same anchor found
-by the family search. The [packed certificate](results/global-refresh-anchor.gz)
+by the family search. The [packed certificate · local file](../../docs/research/local-data.tsv#L446)
 replays in the 60-site and 72-sticker models. The [Lean theorem](../../lean/Fto/Lower/GlobalRadius.lean)
 uses the checked corner table to cover all legal starts whose bodies
 can reach any symmetry image of that anchor within two turns.

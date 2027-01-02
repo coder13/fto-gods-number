@@ -135,7 +135,7 @@ gave identical output across 28,645,026 receipts. A one-bit change to
 a claimed starting index was rejected. The original colour assignment
 reproduced both previously saved 560-family receipt files exactly.
 
-The Lean kernel checks the [first template control](results/family-wave/colour/control.gz)
+The Lean kernel checks the [first template control · local file](../../docs/research/local-data.tsv#L59)
 and the reverse positions of those selected solutions in two batches
 using `Fto.Sliced`. These are positive upper bounds for explicit positions.
 The [manifest](results/family-wave/colour/control.json) records the
@@ -146,7 +146,7 @@ checks. There is no Lean proof of global coverage or shortest distance.
 
 Use the pinned Lean toolchain and Python 3.10+ with project dependencies.
 The default invocation rechecks the saved control in Lean and computes
-the summary from [one line per family](results/family-wave/colour/counts.gz).
+the summary from [one line per family · local file](../../docs/research/local-data.tsv#L60).
 The three columns give counts for the two groups and their union,
 in panel order then lexicographic permutation order for each palette.
 

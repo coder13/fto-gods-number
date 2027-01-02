@@ -308,7 +308,7 @@ The search found all **39,554** solutions. It switched sides for 1,890.
 These are observations about the chosen search order. The trials do not
 prove that either decision was necessary or that the unsampled positions
 are covered. See the [filter runs](results/repair/pairs.log), [29-turn
-run](results/repair/all29.log), [solutions](results/repair/all29.tsv.gz)
+run](results/repair/all29.log), [solutions · local file](../docs/research/local-data.tsv#L3678)
 and [native verification](results/repair/all29.native). To repeat the
 selection after building the solver, run from `data/upper`.
 

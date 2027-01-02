@@ -57,7 +57,7 @@ that solution and solve the second state. Frame changes preserve cost.
 
 The [meeting search](global_frontier_returns.cpp) uses halves of length
 at most six and seven. It retains successful paths only. After combining
-these [witnesses](results/global-frontier-returns.tsv.gz) with the
+these [witnesses · local file](../../docs/research/local-data.tsv#L444) with the
 [corner-only solutions](results/global-return-seeds.tsv), apply each
 of the 48 symmetries fixing solved. For the one-turn pattern, undo the
 turn before the supplied solution. Merge repeated faces, commuting an

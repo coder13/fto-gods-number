@@ -26,6 +26,14 @@ One promising shortcut reserves two turns to enter a smaller collection of posit
 
 [The road to 23](docs/road-to-23/README.md) explains how two scrambles can certify 933,120 positions together. The [research chronology](docs/GOD-NUMBER-RESEARCH-CHRONOLOGY.md) follows the later tests of overlap and cost. No reliable completion time is known.
 
+## Get the research without the bulk data
+
+Use a shallow clone to skip historical experiment datasets. The [data guide](docs/research/data.md) explains the optional inputs and their checksums.
+
+```sh
+git clone --depth 1 https://github.com/coder13/fto-gods-number.git
+```
+
 ## Check a result in minutes
 
 From the repository root with Python 3.10 or newer, run any of these independent checks. They use the standard library and require no GPU.

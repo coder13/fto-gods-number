@@ -196,7 +196,7 @@ most 23. Supply legal FTO bodies. The executable checks the prefix action.
 
 Each output row gives a zero-based query index, suffix, solved frame,
 60-byte start state and a flag for whether the join between prefix and
-suffix respects the normal ordering. The [stored archive](results/family-wave/names.tsv.gz)
+suffix respects the normal ordering. The [stored archive · local file](../../docs/research/local-data.tsv#L103)
 adds the zero-based permutation pair, normalized inverse start and inverse
 solution. Permutations use lexicographic order in each palette with the
 second palette varying fastest. The index is rebuilt once per invocation.

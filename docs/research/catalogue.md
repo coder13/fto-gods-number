@@ -6,16 +6,16 @@ This index lists the tracked Markdown reports, including historical checkpoints.
 
 Regenerate with `python3 docs/research/catalogue.py` after staging reports.
 
-- [Orientation and decisions](#topic-1) (8)
+- [Orientation and decisions](#topic-1) (9)
 - [Benchmark snapshots and research notes](#topic-2) (6)
 - [Candidate selection and pilot searches](#topic-3) (2)
 - [Centre fibres, boundary decisions and bypasses](#topic-4) (44)
 - [Checkerboard families and shared endings](#topic-5) (48)
-- [Constructions for 23](#topic-6) (139)
+- [Constructions for 23](#topic-6) (140)
 - [Corner coverage pilots](#topic-7) (22)
 - [Global search · centres and slices](#topic-8) (17)
 - [Global search · counting restrictions](#topic-9) (9)
-- [Global search · joins, routes and transfers](#topic-10) (129)
+- [Global search · joins, routes and transfers](#topic-10) (131)
 - [Implementation guides and earlier workflows](#topic-11) (16)
 - [Independent review and follow-ups](#topic-12) (14)
 - [Lower bounds, models and native search](#topic-13) (28)
@@ -33,6 +33,7 @@ Regenerate with `python3 docs/research/catalogue.py` after staging reports.
 ## Orientation and decisions
 
 - [Agent notes for regular FTO](../../agents.md) · `agents.md`
+- [Running the research without bulk datasets](../../docs/research/data.md) · `docs/research/data.md`
 - [What we tried](../../docs/research/experiments.md) · `docs/research/experiments.md`
 - [Open problems and deciding experiments](../../docs/research/open.md) · `docs/research/open.md`
 - [Research guide](../../docs/research/README.md) · `docs/research/README.md`
@@ -195,6 +196,7 @@ Regenerate with `python3 docs/research/catalogue.py` after staging reports.
 - [Constructive family snapshot 104 v1](../../upper/construct23/families/snapshots/104-v1/README.md) · `upper/construct23/families/snapshots/104-v1/README.md`
 - [Family 215 physical linkage](../../upper/construct23/family215-linkage.md) · `upper/construct23/family215-linkage.md`
 - [Slice 12 center-pair preflight](../../upper/construct23/Fiber12Preflight.md) · `upper/construct23/Fiber12Preflight.md`
+- [Transport of the slice-12 center fiber](../../upper/construct23/Fiber12Transport.md) · `upper/construct23/Fiber12Transport.md`
 - [Five-probe physical linkage](../../upper/construct23/FingerprintVerified.md) · `upper/construct23/FingerprintVerified.md`
 - [Fixed two-run templates](../../upper/construct23/FiniteTwoRunSupply.md) · `upper/construct23/FiniteTwoRunSupply.md`
 - [Fixed-body, multi-exit certificates](../../upper/construct23/FixedBodyPortfolio.md) · `upper/construct23/FixedBodyPortfolio.md`
@@ -373,6 +375,7 @@ Regenerate with `python3 docs/research/catalogue.py` after staging reports.
 ## Global search · joins, routes and transfers
 
 - [Target-first four-run membership](../../lower/h200/global-checker-adaptive-four-run.md) · `lower/h200/global-checker-adaptive-four-run.md`
+- [All physical nine-turn corner corrections](../../lower/h200/global-checker-all-nine-corrections.md) · `lower/h200/global-checker-all-nine-corrections.md`
 - [All pinned sources with a single prefix turn](../../lower/h200/global-checker-all-prefix-triple-gate.md) · `lower/h200/global-checker-all-prefix-triple-gate.md`
 - [Union obstruction for short alternating runs](../../lower/h200/global-checker-all-short.md) · `lower/h200/global-checker-all-short.md`
 - [Two ways into the same finishing block](../../lower/h200/global-checker-arrivals.md) · `lower/h200/global-checker-arrivals.md`
@@ -393,6 +396,7 @@ Regenerate with `python3 docs/research/catalogue.py` after staging reports.
 - [Edge-normalized search](../../lower/h200/global-checker-face-cosets.md) · `lower/h200/global-checker-face-cosets.md`
 - [Target-conditioned face-sequence gate](../../lower/h200/global-checker-face-skeleton.md) · `lower/h200/global-checker-face-skeleton.md`
 - [Index-12 face subgroups and the 23-turn budget](../../lower/h200/global-checker-face-transversal.md) · `lower/h200/global-checker-face-transversal.md`
+- [Four-block decision diagram diagnostic](../../lower/h200/global-checker-factor-mdd.md) · `lower/h200/global-checker-factor-mdd.md`
 - [Five-run target-first join and six-run control](../../lower/h200/global-checker-five-six-run.md) · `lower/h200/global-checker-five-six-run.md`
 - [Charged mixed-run schedule supply](../../lower/h200/global-checker-fixed-schedule-supply.md) · `lower/h200/global-checker-fixed-schedule-supply.md`
 - [Capacity of fixed 13 + checkerboard certificates](../../lower/h200/global-checker-fixed13.md) · `lower/h200/global-checker-fixed13.md`

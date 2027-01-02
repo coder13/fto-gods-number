@@ -204,7 +204,7 @@ the new triple pruning.
 The first benchmark runs below used the earlier reverse build.
 
 The full repository includes [the comparison log](results/compare.log)
-and [archived test receipts](results/evidence.tar.gz). To replay positive
+and [archived test receipts · local file](../../docs/research/local-data.tsv#L15). To replay positive
 hits and compare the covered rows, extract the archive into a fresh
 directory and pass the extracted directories to compare.py in this order:
 data/mixed, data/pair19, final/data/latest and data/pair20. The archive
@@ -265,7 +265,7 @@ solutions within 21. Of these, 288 were covered at 19, 1,836 more at
 This is a screening result and does not raise the record.
 
 [Comparison](results/compare21.log) and [orbit counts](results/screen.log)
-are backed by the [depth-21 receipts](results/compact21.tar.gz), including
+are backed by the [depth-21 receipts · local file](../../docs/research/local-data.tsv#L13), including
 the earlier engine source. To check the comparison in the full repository,
 extract both results archives together into a fresh directory and pass
 the extracted data/mixed, data/pair20 and final/data/d21 directories to

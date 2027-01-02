@@ -12,7 +12,7 @@
 | See why 32 works | [Report](../../upper/FTO-32.md) or [PDF](../../upper/FTO-32.pdf) | [Cases and premises](../../upper/STATUS.md) and [Lean statement](../../lean/Fto/Run32.lean) |
 | Learn the search strategy | [Illustrated progression](../road-to-23/README.md) | [Detailed review](../review/REVIEW.md) and [later results](experiments.md) |
 | Find an experiment by name | [Catalogue by topic](catalogue.md) | [112 rows of batch data](../road-to-23/lanes.csv) and [65 ideas with deciding tests](../research-evidence/research-map-2027-01-01.csv) |
-| Audit a result | [Checks and assumptions](verify.md) | [Native audit](../../lower/FTO-LOWER-VERIFICATION.md) or [formal scope](../../lower/LEAN.md) |
+| Audit a result | [Checks and assumptions](verify.md) | [Native audit](../../lower/FTO-LOWER-VERIFICATION.md), [formal scope](../../lower/LEAN.md) or [local data](data.md) |
 | Estimate compute costs | [Timing reconstruction](../road-to-23/evidence.md) | [Sustained test](../research-evidence/a40-sustained-report.md) and [limits of extrapolation](../research-evidence/overnight-2027-01-02.md) |
 | Start new work | [Shortlist of open problems](open.md) | [Negative results by idea number](../research-evidence/research-map-negative-results.md) |
 

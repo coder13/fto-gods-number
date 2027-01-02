@@ -85,7 +85,7 @@ solutions. The first two probes reached 129,700 and 134,888 bodies, with
 12,649 edge candidates. Of these, 754 paths matched all body sites.
 They yielded 350 distinct starts across the 48 bodies, with at most 79
 in any one. Taking every reverse result before deduplication gave 411
-distinct reverse starts. The [saved solutions](results/family-wave/product/verified.tsv.gz)
+distinct reverse starts. The [saved solutions · local file](../../docs/research/local-data.tsv#L104)
 are replayed in both models and one solution per distinct state in each
 direction is checked by the Lean kernel. The lengths are upper bounds.
 

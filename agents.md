@@ -7,7 +7,7 @@ Read the [research guide](docs/research/README.md), [experiment register](docs/r
 - Preserve the regular metric, the 12 solved frames and the distinction between fixed-frame counts and symmetry orbits. The current computer-assisted interval is 23–32.
 - Before starting an experiment, specify the population, maximum moves, baseline, allowed route and deciding test. Look for existing receipts. Reuse [read-only checks](docs/research/verify.md) before launching new work.
 - Report separate counts for supplied words, distinct full states, overlap and uncovered states. Label finite native computations, conditional Lean implications, selected samples and universal claims explicitly.
-- Keep generated tables under `data/`. Use [native](native/README.md) for shared code and [worker instructions](docs/worker.md) for operational commands. Preserve separate work by other researchers.
+- Keep generated tables under `data/`. See [local data](docs/research/data.md) before staging ledgers. Use [native](native/README.md) for shared code and [worker instructions](docs/worker.md) for operational commands. Preserve separate work by other researchers.
 - Put a new result next to its evidence. Update the register, open problems and ledger when it changes a decision. Stage the new reports, run `python3 docs/research/catalogue.py` and check with `python3 docs/research/catalogue.py --check`.
 
 ## Native solver background

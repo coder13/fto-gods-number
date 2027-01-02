@@ -30,7 +30,7 @@ Look for 766 blocks and 110,361 distinct starts. These checks reconcile the cens
 | --- | --- |
 | `python3 -B docs/road-to-23/block.py` | Two entries cover a block of 933,120. |
 | `python3 -B docs/road-to-23/check.py` | 11,516 rows within 22 after symmetry, four remaining. Rebuilds the timing calculations. |
-| `python3 -B docs/review/check_results.py` | Replays six-run and repaired witnesses. The combined panel gives 30,245 / 160,570 / 464,410 at 21 / 22 / 23. The 192 subset gives 64 / 123 / 192. |
+| `python3 -B docs/review/check_results.py` | Checks the six-run length table and replays the four repaired families. Full six-run word replay requires the [optional ledger](data.md). The combined panel gives 30,245 / 160,570 / 464,410 at 21 / 22 / 23. The 192 subset gives 64 / 123 / 192. |
 | `python3 -B docs/review/followup/uniform_center_floor.py lower/h200/overnight-guided-two-run/return-transports` | Rebuilds the 6,016,896 named targets in 10,476 orbits using the ten recorded eligible representatives. The native eligibility census remains a premise. |
 
 ### The B03 decision and bypass
@@ -47,14 +47,14 @@ The first two commands audit receipt accounting. Neither reimplements the full s
 ### Recount the two catalogues on one centre pair
 
 ```sh
-(cd docs/review && python3 -B followup/projected_fiber12.py)
+(cd docs/review && python3 -B followup/projected_pack.py && python3 -B followup/projected_fiber12.py)
 ```
 
-This regenerates [a small JSON report](../review/followup/projected-fiber12.json). Expect 7,219 blocks of 81, including all 162 pinned hits. See [the reconstruction](../review/followup/PROJECTED_PACK.md) for the distinction between sticker replay of each state and independent dual replay of selected witnesses.
+The first step needs C++17 and regenerates a local 8.6 MB index. The second regenerates [a small JSON report](../review/followup/projected-fiber12.json). Expect 7,219 blocks of 81, including all 162 pinned hits. See [the reconstruction](../review/followup/PROJECTED_PACK.md) for the distinction between sticker replay of each state and independent dual replay of selected witnesses.
 
 ## Which assumptions remain?
 
 - A legal scramble and a replayed word establish an upper bound for one position. Exact distance also needs exclusion of every shorter word in every allowed goal frame.
 - A complete negative search needs the full partition, all receipts and the justification for every pruning and symmetry rule. One missing shard leaves an unknown.
 - A [Lean build](../../lean/README.md) checks the theorems it imports. The lower-bound release has a separate Lean project. Many studies in `upper/construct23/` and `lower/h200/` have their own build instructions. Inspect the assumptions of each theorem before using it.
-- Some historical scripts expect large generated tables or independent experiment workspaces. The compact checks above use the files in this repository. For the original search recipes see [review reproduction](../review/REPRODUCE.md) and [native workflows](../workflows.md).
+- Some historical scripts expect large generated tables or independent experiment workspaces. See the [local data guide](data.md) for the default checks and optional replays. For the original search recipes see [review reproduction](../review/REPRODUCE.md) and [native workflows](../workflows.md).

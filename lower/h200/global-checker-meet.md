@@ -235,7 +235,7 @@ From `lower/h200`, the first command checks the [135 requested solutions](result
 and the exact source of their [Lean proof](../../lean/Fto/Lower/GlobalCheckerMeet.lean).
 The four columns are zero-based queue row, native state, solution in
 native hexadecimal moves and meeting-group ID. The second command
-checks the [compressed ledger](results/global-checker-demand-meet.tsv.gz)
+checks the [compressed ledger · local file](../../docs/research/local-data.tsv#L328)
 of canonical state and solution pairs, recomputes the overlap and emits
 eleven Lean files into a fresh directory. The [Lean run](results/global-checker-demand-meet-lean.txt)
 records the source hashes and the axioms used by each batch theorem.
