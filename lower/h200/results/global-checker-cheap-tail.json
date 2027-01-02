@@ -1,0 +1,745 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 6,
+      "extra_tuple_upper": 3432190997832328347648,
+      "union_upper": 6063710929754939740596,
+      "fraction_upper": 0.01608848377092565,
+      "missing_lower": 370833889620583620259404
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 7,
+      "extra_tuple_upper": 24545148952454722093056,
+      "union_upper": 27176668884377333486004,
+      "fraction_upper": 0.07210624011586832,
+      "missing_lower": 349720931665961226513996
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 8,
+      "extra_tuple_upper": 107671626294976233996288,
+      "union_upper": 110303146226898845389236,
+      "fraction_upper": 0.2926607812462492,
+      "missing_lower": 266594454323439714610764
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 9,
+      "extra_tuple_upper": 342742078391865752027136,
+      "union_upper": 345373598323788363420084,
+      "fraction_upper": 0.9163592387414526,
+      "missing_lower": 31524002226550196579916
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 6,
+      "extra_tuple_upper": 6749996713161504940032,
+      "union_upper": 9381516645084116332980,
+      "fraction_upper": 0.024891420458462477,
+      "missing_lower": 367516083905254443667020
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 7,
+      "extra_tuple_upper": 45179365558278712860672,
+      "union_upper": 47810885490201324253620,
+      "fraction_upper": 0.12685378049737858,
+      "missing_lower": 329086715060137235746380
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 8,
+      "extra_tuple_upper": 187726626025400526839808,
+      "union_upper": 190358145957323138232756,
+      "fraction_upper": 0.5050659534031681,
+      "missing_lower": 186539454593015421767244
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 9,
+      "extra_tuple_upper": 571219013253966562467840,
+      "union_upper": 573850533185889173860788,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 6,
+      "extra_tuple_upper": 9856205077290950713344,
+      "union_upper": 12487725009213562106292,
+      "fraction_upper": 0.033132938471826905,
+      "missing_lower": 364409875541124997893708
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 7,
+      "extra_tuple_upper": 62219041850335462858752,
+      "union_upper": 64850561782258074251700,
+      "fraction_upper": 0.1720641407309692,
+      "missing_lower": 312047038768080485748300
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 8,
+      "extra_tuple_upper": 246804140781594138550272,
+      "union_upper": 249435660713516749943220,
+      "fraction_upper": 0.6618128116212352,
+      "missing_lower": 127461939836821810056780
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 9,
+      "extra_tuple_upper": 723549094831809137123328,
+      "union_upper": 726180614763731748516276,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 6,
+      "extra_tuple_upper": 12661890340384973709312,
+      "union_upper": 15293410272307585102260,
+      "fraction_upper": 0.04057709640490267,
+      "missing_lower": 361604190278030974897740
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 7,
+      "extra_tuple_upper": 75924197235404015640576,
+      "union_upper": 78555717167326627033524,
+      "fraction_upper": 0.20842721485257823,
+      "missing_lower": 298341883383011932966476
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 8,
+      "extra_tuple_upper": 289530664492233347801088,
+      "union_upper": 292162184424155959194036,
+      "fraction_upper": 0.7751765572334406,
+      "missing_lower": 84735416126182600805964
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 9,
+      "extra_tuple_upper": 823493370055367707041792,
+      "union_upper": 826124889987290318434740,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 6,
+      "extra_tuple_upper": 110534269513740398542848,
+      "union_upper": 186886004923173774745380,
+      "fraction_upper": 0.49585352798820276,
+      "missing_lower": 190011595627164785254620
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 7,
+      "extra_tuple_upper": 1033943952229948544434176,
+      "union_upper": 1110295687639381920636708,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 8,
+      "extra_tuple_upper": 5682367251045314525577216,
+      "union_upper": 5758718986454747901779748,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 9,
+      "extra_tuple_upper": 21999142279838307533635584,
+      "union_upper": 22075494015247740909838116,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 6,
+      "extra_tuple_upper": 227755082463010022313984,
+      "union_upper": 304106817872443398516516,
+      "fraction_upper": 0.8068685431491007,
+      "missing_lower": 72790782677895161483484
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 7,
+      "extra_tuple_upper": 1976439024902889308835840,
+      "union_upper": 2052790760312322685038372,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 8,
+      "extra_tuple_upper": 10243858192361639058100224,
+      "union_upper": 10320209927771072434302756,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 9,
+      "extra_tuple_upper": 37819858175185433644781568,
+      "union_upper": 37896209910594867020984100,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 6,
+      "extra_tuple_upper": 347752628289132074913792,
+      "union_upper": 424104363698565451116324,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 7,
+      "extra_tuple_upper": 2818414089030062109315072,
+      "union_upper": 2894765824439495485517604,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 8,
+      "extra_tuple_upper": 13871480647736393631879168,
+      "union_upper": 13947832383145827008081700,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 9,
+      "extra_tuple_upper": 49183078603449865607663616,
+      "union_upper": 49259430338859298983866148,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 6,
+      "extra_tuple_upper": 466143974203189889224704,
+      "union_upper": 542495709612623265427236,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 7,
+      "extra_tuple_upper": 3551058646658239352623104,
+      "union_upper": 3627410382067672728825636,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 8,
+      "extra_tuple_upper": 16700552444309397857587200,
+      "union_upper": 16776904179718831233789732,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 9,
+      "extra_tuple_upper": 57222969265666588450443264,
+      "union_upper": 57299321001076021826645796,
+      "fraction_upper": 1,
+      "missing_lower": 0
+    }
+  ],
+  "long_head_rows": [
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 3,
+      "incremental_tuple_upper": 36816484172736,
+      "fraction_of_fixed_population": 9.768298901074798e-11
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 4,
+      "incremental_tuple_upper": 5431144625051262912,
+      "fraction_of_fixed_population": 1.4410133195649987e-05
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 5,
+      "incremental_tuple_upper": 283751176234962509760,
+      "fraction_of_fixed_population": 0.0007528601291720471
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 6,
+      "incremental_tuple_upper": 3713968352407493140416,
+      "fraction_of_fixed_population": 0.009854051463804568
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 7,
+      "incremental_tuple_upper": 24820116238331164155840,
+      "fraction_of_fixed_population": 0.0658537390582729
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 8,
+      "incremental_tuple_upper": 107930291976628573757376,
+      "fraction_of_fixed_population": 0.2863650281111656
+    },
+    {
+      "budget": 21,
+      "tail_cap": 1,
+      "max_runs": 9,
+      "incremental_tuple_upper": 342971785461561852878784,
+      "fraction_of_fixed_population": 0.9099866514426229
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 3,
+      "incremental_tuple_upper": 257685519766656,
+      "fraction_of_fixed_population": 6.8370167225896e-10
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 4,
+      "incremental_tuple_upper": 15081950157719707008,
+      "fraction_of_fixed_population": 4.001604185247488e-05
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 5,
+      "incremental_tuple_upper": 627310736102592706944,
+      "fraction_of_fixed_population": 0.0016644062875078157
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 6,
+      "incremental_tuple_upper": 7363566418144352655744,
+      "fraction_of_fixed_population": 0.019537313072283336
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 7,
+      "incremental_tuple_upper": 45745575854328668658048,
+      "fraction_of_fixed_population": 0.12137401720661492
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 8,
+      "incremental_tuple_upper": 188179529670697334249856,
+      "fraction_of_fixed_population": 0.49928556031113286
+    },
+    {
+      "budget": 21,
+      "tail_cap": 2,
+      "max_runs": 9,
+      "incremental_tuple_upper": 571470672505903265520000,
+      "fraction_of_fixed_population": 1.516249166010749
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 3,
+      "incremental_tuple_upper": 1577018225331840,
+      "fraction_of_fixed_population": 4.1842087161847374e-09
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 4,
+      "incremental_tuple_upper": 30066807401260064640,
+      "fraction_of_fixed_population": 7.97744728471529e-05
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 5,
+      "incremental_tuple_upper": 1014947606918608968576,
+      "fraction_of_fixed_population": 0.0026929001549402336
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 6,
+      "incremental_tuple_upper": 10786959837327809100672,
+      "fraction_of_fixed_population": 0.028620399338114385
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 7,
+      "incremental_tuple_upper": 62859763303950748580736,
+      "fraction_of_fixed_population": 0.16678207346548277
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 8,
+      "incremental_tuple_upper": 246751134462913134820224,
+      "fraction_of_fixed_population": 0.6546901176940684
+    },
+    {
+      "budget": 21,
+      "tail_cap": 3,
+      "max_runs": 9,
+      "incremental_tuple_upper": 722264061212011972361088,
+      "fraction_of_fixed_population": 1.9163403008068398
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 3,
+      "incremental_tuple_upper": 8247910982030976,
+      "fraction_of_fixed_population": 2.1883691936450473e-08
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 4,
+      "incremental_tuple_upper": 48314375033116823424,
+      "fraction_of_fixed_population": 0.00012818965937318018
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 5,
+      "incremental_tuple_upper": 1379071153424285182848,
+      "fraction_of_fixed_population": 0.0036590075166586158
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 6,
+      "incremental_tuple_upper": 13534057752355474770816,
+      "fraction_of_fixed_population": 0.03590911094311374
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 7,
+      "incremental_tuple_upper": 75050287956020859554688,
+      "fraction_of_fixed_population": 0.19912646789587912
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 8,
+      "incremental_tuple_upper": 284480500711295055874944,
+      "fraction_of_fixed_population": 0.7547952024526082
+    },
+    {
+      "budget": 21,
+      "tail_cap": 4,
+      "max_runs": 9,
+      "incremental_tuple_upper": 811026481526776914037632,
+      "fraction_of_fixed_population": 2.1518483544138562
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 3,
+      "incremental_tuple_upper": 36816514560960,
+      "fraction_of_fixed_population": 9.768306963801637e-11
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 4,
+      "incremental_tuple_upper": 39374539246262771136,
+      "fraction_of_fixed_population": 0.0001044701244814741
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 5,
+      "incremental_tuple_upper": 5777889283040669920704,
+      "fraction_of_fixed_population": 0.015330130185503723
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 6,
+      "incremental_tuple_upper": 116310184975121270746560,
+      "fraction_of_fixed_population": 0.3085989000866214
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 7,
+      "incremental_tuple_upper": 1039713057622630693907904,
+      "fraction_of_fixed_population": 2.758608853185751
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 8,
+      "incremental_tuple_upper": 5688120054833772572749248,
+      "fraction_of_fixed_population": 15.091950828363169
+    },
+    {
+      "budget": 23,
+      "tail_cap": 1,
+      "max_runs": 9,
+      "incremental_tuple_upper": 22004866125014809341898176,
+      "fraction_of_fixed_population": 58.38420327665586
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 3,
+      "incremental_tuple_upper": 257704944951552,
+      "fraction_of_fixed_population": 6.837532119473731e-10
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 4,
+      "incremental_tuple_upper": 135045327354404690304,
+      "fraction_of_fixed_population": 0.00035830773970758667
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 5,
+      "incremental_tuple_upper": 13647663091351644138624,
+      "fraction_of_fixed_population": 0.036210533236145814
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 6,
+      "incremental_tuple_upper": 241389004523241921461376,
+      "fraction_of_fixed_population": 0.6404630970607676
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 7,
+      "incremental_tuple_upper": 1990025587554188316064896,
+      "fraction_of_fixed_population": 5.280016600393294
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 8,
+      "incremental_tuple_upper": 10257331448362184916941952,
+      "fraction_of_fixed_population": 27.21516781583281
+    },
+    {
+      "budget": 23,
+      "tail_cap": 2,
+      "max_runs": 9,
+      "incremental_tuple_upper": 37833130186792619399265408,
+      "fraction_of_fixed_population": 100.3803954483908
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 3,
+      "incremental_tuple_upper": 1583013128805888,
+      "fraction_of_fixed_population": 4.200114637223487e-09
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 4,
+      "incremental_tuple_upper": 330552541462744181376,
+      "fraction_of_fixed_population": 0.0008770354095650325
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 5,
+      "incremental_tuple_upper": 23778558732295638777216,
+      "fraction_of_fixed_population": 0.06309023643975087
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 6,
+      "incremental_tuple_upper": 371446994174545963109760,
+      "fraction_of_fixed_population": 0.985538230097953
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 7,
+      "incremental_tuple_upper": 2841818421609054424845696,
+      "fraction_of_fixed_population": 7.540027894737155
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 8,
+      "incremental_tuple_upper": 13894191252543089657957760,
+      "fraction_of_fixed_population": 36.86463175211267
+    },
+    {
+      "budget": 23,
+      "tail_cap": 3,
+      "max_runs": 9,
+      "incremental_tuple_upper": 49204557180955445472710016,
+      "fraction_of_fixed_population": 130.5515267518496
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 2,
+      "incremental_tuple_upper": 0,
+      "fraction_of_fixed_population": 0.0
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 3,
+      "incremental_tuple_upper": 9534170540640768,
+      "fraction_of_fixed_population": 2.52964479654929e-08
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 4,
+      "incremental_tuple_upper": 677972768013398722176,
+      "fraction_of_fixed_population": 0.0017988248453251919
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 5,
+      "incremental_tuple_upper": 36110549693137540503936,
+      "fraction_of_fixed_population": 0.09580997501817368
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 6,
+      "incremental_tuple_upper": 501747620154873645607296,
+      "fraction_of_fixed_population": 1.3312571356841527
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 7,
+      "incremental_tuple_upper": 3584916215918569451858304,
+      "fraction_of_fixed_population": 9.511645101173222
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 8,
+      "incremental_tuple_upper": 16730233759068172820982144,
+      "fraction_of_fixed_population": 44.389334754689365
+    },
+    {
+      "budget": 23,
+      "tail_cap": 4,
+      "max_runs": 9,
+      "incremental_tuple_upper": 57245233855677710912760192,
+      "fraction_of_fixed_population": 151.88537621913574
+    }
+  ],
+  "seconds": 11.587,
+  "scope": "Union of unrestricted <=5-run routes and <=K-run routes whose final run costs <=C. Counts normalized labelled tuples with multiplicity, across both boards and 12 frames. Native subgroup prices and population are computational premises."
+}

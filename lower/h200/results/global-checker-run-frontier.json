@@ -1,0 +1,109 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "budget": 21,
+      "runs": 1,
+      "tuples_exact_runs": 22394856,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "budget": 21,
+      "runs": 2,
+      "tuples_exact_runs": 20897065611288,
+      "upper": 20897088006156,
+      "percent": 5.544500144241427e-09
+    },
+    {
+      "budget": 21,
+      "runs": 3,
+      "tuples_exact_runs": 1996400470456456872,
+      "upper": 1996421367544463028,
+      "percent": 0.0005296986143263654
+    },
+    {
+      "budget": 21,
+      "runs": 4,
+      "tuples_exact_runs": 162677387139981851136,
+      "upper": 164673808507526314164,
+      "percent": 0.04369192275755346
+    },
+    {
+      "budget": 21,
+      "runs": 5,
+      "tuples_exact_runs": 2466846123415085078784,
+      "upper": 2631519931922611392948,
+      "percent": 0.6982055412611057
+    },
+    {
+      "budget": 21,
+      "runs": 6,
+      "tuples_exact_runs": 16947884971569106005504,
+      "upper": 19579404903491717398452,
+      "percent": 5.194887119180979
+    },
+    {
+      "budget": 21,
+      "runs": 7,
+      "tuples_exact_runs": 69319477088388349556736,
+      "upper": 88898881991880066955188,
+      "percent": 23.587011926335336
+    },
+    {
+      "budget": 23,
+      "runs": 1,
+      "tuples_exact_runs": 22394856,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "budget": 23,
+      "runs": 2,
+      "tuples_exact_runs": 20897065635864,
+      "upper": 20897088030732,
+      "percent": 5.5445001507620315e-09
+    },
+    {
+      "budget": 23,
+      "runs": 3,
+      "tuples_exact_runs": 9784235890379756184,
+      "upper": 9784256787467786916,
+      "percent": 0.0025959986938576965
+    },
+    {
+      "budget": 23,
+      "runs": 4,
+      "tuples_exact_runs": 2976803463642042428928,
+      "upper": 2986587720429510215844,
+      "percent": 0.7924135669923482
+    },
+    {
+      "budget": 23,
+      "runs": 5,
+      "tuples_exact_runs": 73365147689003865986688,
+      "upper": 76351735409433376202532,
+      "percent": 20.257952106340305
+    },
+    {
+      "budget": 23,
+      "runs": 6,
+      "tuples_exact_runs": 702068281284109255326720,
+      "upper": 778420016693542631529252,
+      "percent": 206.53355594647164
+    },
+    {
+      "budget": 23,
+      "runs": 7,
+      "tuples_exact_runs": 3761980236642226938393600,
+      "upper": 4540400253335769569922852,
+      "percent": 1204.6774101787767
+    }
+  ],
+  "categories": [
+    196,
+    196
+  ],
+  "seconds": 11.052,
+  "scope": "Upper bound on fixed-frame states reached within budget using at most k alternating checkerboard runs, over all 12 goal frames. Counts tuples with multiplicity after a necessary sliding condition. Native labelled prices and legal-product census are computational premises."
+}

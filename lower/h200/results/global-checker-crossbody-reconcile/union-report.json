@@ -1,0 +1,28 @@
+{
+  "witness_sha256": "6b0458ec14f68b5d7f8a3134dd272d67019485de4f9e3d486fd20f102b4d6aa1",
+  "remaining_sha256": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+  "verified": 99,
+  "already_outside_residual": 97,
+  "remaining_before": 74,
+  "new_raw_targets": 2,
+  "remaining_after": 72,
+  "matches": [
+    {
+      "index": 2909,
+      "state": "010305070003010404020600060207050503000602040107181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b",
+      "solution": "2b58127256bea7b6df437c3"
+    },
+    {
+      "index": 2934,
+      "state": "010305070003010406020705060004020107020405030006181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b",
+      "solution": "24a79f0e9c1eb9213298589"
+    }
+  ],
+  "scope": "Exact raw-state intersection with the supplied residual snapshot. Other historical inventories and symmetry-equivalent targets are not counted.",
+  "additional_sources": [
+    {
+      "sha256": "a9eea9344c16ce40fa6bcf497039683be411ba3415ec771ce9627765df76eb07",
+      "rows": 99
+    }
+  ]
+}

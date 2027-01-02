@@ -1,0 +1,35 @@
+{
+  "caveat": "No upper is below the full-state population. This gives no 24-turn witness or exclusion and does not count distinct states.",
+  "legal_states": 376897600550338560000000,
+  "rows": [
+    {
+      "canonical_upper_per_orientation": "806032045817970548496384",
+      "raw_tuples_per_orientation": "867669486671738624278528",
+      "retained_fraction": "393570334872055931883/423666741538934875136",
+      "runs": 8,
+      "upper_all_goals_and_orientations": "19344769099631293163913216"
+    },
+    {
+      "canonical_upper_per_orientation": "2178227927522876024733696",
+      "raw_tuples_per_orientation": "2637835705741981371072512",
+      "retained_fraction": "12086225627679310329/14636428587435532288",
+      "runs": 9,
+      "upper_all_goals_and_orientations": "52277470260549024593608704"
+    },
+    {
+      "canonical_upper_per_orientation": "4680627939849945946816512",
+      "raw_tuples_per_orientation": "6200333311404021429305344",
+      "retained_fraction": "142841428828428526209/189219156231812177408",
+      "runs": 10,
+      "upper_all_goals_and_orientations": "112335070556398702723596288"
+    },
+    {
+      "canonical_upper_per_orientation": "7971648374611317710684160",
+      "raw_tuples_per_orientation": "11623419063203284025081856",
+      "retained_fraction": "3003400025397903145/4379241967171858432",
+      "runs": 11,
+      "upper_all_goals_and_orientations": "191319560990671625056419840"
+    }
+  ],
+  "scope": "Upper bounds on shortest-word representations with exactly 8\u201311 runs and \u226423 turns. Counts include collisions between full colored endpoints."
+}

@@ -1,0 +1,16 @@
+lane 0 starts 34271368 blocks 33665393 short 14300 multiple 490224 checked 485415 combined 6300 by_two 1464 masks 0 first1 32541 closed1 3632 single1 153914 first2 110651 closed2 2543 single2 2262098 first3 342223 closed3 125 single3 30749666 left 9137 right 11576 both 119 shared 6 shared8 0
+load 6.42237 compare 1.1934 elapsed 7.70784
+lane 1 starts 34271368 blocks 33664368 short 14290 multiple 491955 checked 485285 combined 5357 by_two 1557 masks 0 first1 39415 closed1 3263 single1 146979 first2 117342 closed2 2062 single2 2254281 first3 328528 closed3 32 single3 30763533 left 9045 right 10840 both 252 shared 14 shared8 0
+load 14.6028 compare 0.908833 elapsed 15.6242
+lane 2 starts 34271368 blocks 33718019 short 14307 multiple 444573 checked 437539 combined 5015 by_two 1376 masks 0 first1 28182 closed1 3099 single1 158754 first2 117614 closed2 1814 single2 2258468 first3 291743 closed3 102 single3 30848951 left 9311 right 10399 both 398 shared 10 shared8 0
+load 9.50207 compare 1.0699 elapsed 10.6786
+lane 3 starts 34271368 blocks 33751721 short 14346 multiple 451770 checked 446065 combined 4001 by_two 1563 masks 0 first1 31475 closed1 2546 single1 155519 first2 110201 closed2 1420 single2 2269732 first3 304389 closed3 35 single3 30866059 left 8355 right 10021 both 43 shared 14 shared8 0
+load 10.0041 compare 0.835821 elapsed 10.9452
+lane 4 starts 34271368 blocks 33775422 short 14327 multiple 433348 checked 428338 combined 2859 by_two 1239 masks 0 first1 27092 closed1 2071 single1 159958 first2 100276 closed2 766 single2 2279167 first3 300970 closed3 22 single3 30893632 left 8560 right 8815 both 201 shared 12 shared8 0
+load 6.54071 compare 0.545383 elapsed 7.19298
+lane 5 starts 34271368 blocks 33652432 short 14342 multiple 480336 checked 475006 combined 7452 by_two 1435 masks 0 first1 37001 closed1 4084 single1 149525 first2 113142 closed2 3222 single2 2261044 first3 324863 closed3 146 single3 30752515 left 10181 right 11660 both 58 shared 11 shared8 0
+load 6.08635 compare 1.09075 elapsed 7.26937
+lane 6 starts 34271368 blocks 33610876 short 14251 multiple 502113 checked 495188 combined 6898 by_two 1485 masks 0 first1 44412 closed1 3927 single1 141845 first2 124153 closed2 2856 single2 2243627 first3 326623 closed3 115 single3 30715965 left 10585 right 10847 both 297 shared 14 shared8 0
+load 6.94694 compare 1.1427 elapsed 8.18077
+lane 7 starts 34271368 blocks 33663488 short 14263 multiple 507938 checked 500876 combined 5811 by_two 1724 masks 0 first1 39572 closed1 3566 single1 146768 first2 122364 closed2 2210 single2 2248203 first3 338940 closed3 35 single3 30753378 left 8906 right 11292 both 136 shared 12 shared8 0
+load 6.64355 compare 0.66945 elapsed 7.40741

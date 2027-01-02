@@ -1,0 +1,46 @@
+Depth 10, limit 3, first pass
+Key collection
+draws 157254 all-file outside 157254 ranks {(10, 10): 83128, (10, 11): 71198, (11, 11): 2928}
+tested 712362 endpoints, solved 0/157254 lengths {}
+597595 keys1
+Search
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 157254 all-file outside 157254 ranks {(10, 10): 83128, (10, 11): 71198, (11, 11): 2928}
+ranks (10, 10) entrance 10 alternate solved 18882
+ranks (10, 10) entrance 10 first solved 56043
+ranks (10, 10) entrance 10 other side solved 7346
+ranks (10, 11) entrance 10 alternate solved 18764
+ranks (10, 11) entrance 10 first solved 46445
+tested 246582 endpoints, solved 147480/157254 lengths {20: 2, 21: 3, 22: 16, 23: 31, 24: 146, 25: 556, 26: 1858, 27: 5782, 28: 15826, 29: 37934, 30: 85326}
+
+Depth 11, limit 16, second pass
+Key collection
+draws 9774 all-file outside 9774 ranks {(10, 10): 857, (10, 11): 5989, (11, 11): 2928}
+tested 417956 endpoints, solved 0/9774 lengths {}
+337972 keys2
+Search
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 9774 all-file outside 9774 ranks {(10, 10): 857, (10, 11): 5989, (11, 11): 2928}
+ranks (10, 10) entrance 10 alternate solved 857
+ranks (10, 11) entrance 10 alternate solved 5706
+ranks (10, 11) entrance 11 alternate solved 233
+ranks (10, 11) entrance 11 first solved 35
+ranks (10, 11) entrance 11 other side solved 15
+ranks (11, 11) entrance 11 alternate solved 1947
+ranks (11, 11) entrance 11 first solved 907
+ranks (11, 11) entrance 11 other side solved 74
+tested 52127 endpoints, solved 9774/9774 lengths {23: 1, 24: 5, 25: 16, 26: 91, 27: 251, 28: 833, 29: 2385, 30: 6192}
+
+thirty.py verify --merged
+native starts 100540 eabd02d585940c60128fd164dc719a78ce6f0842d5da10c67e11b91d58699e0b
+native starts 56714 b11bbb9231dd82c9a4007f29992a823a1febd7c85ed59d644b07bc0bbf208962
+pass1.tsv 147480 sha256 b8c3f9dd1ff4f4d7e444c2630f9bf5cdd2a15d2d54a682238a34112167c389e5
+pass2.tsv 9774 sha256 9dd2dc47188e67b335dac28bb82aea50419acdb8cd26f56dba79ff34352f93e9
+verified 157254 lengths [(20, 2), (21, 3), (22, 16), (23, 32), (24, 151), (25, 572), (26, 1949), (27, 6033), (28, 16659), (29, 40319), (30, 91518)] missing 0
+thirty.tsv sha256 e6a3f649b03c89c3498a7f510b0eedf59e21f2b92eef8dd5dbc4afae2de84294
+check_probe31.py --original
+distinct 157254 lengths [(20, 2), (21, 3), (22, 16), (23, 32), (24, 151), (25, 572), (26, 1949), (27, 6033), (28, 16659), (29, 40319), (30, 91518)] sha256 e6a3f649b03c89c3498a7f510b0eedf59e21f2b92eef8dd5dbc4afae2de84294
+thirty_lean.py
+lanes 157254 refreshed 124486 reused 32768

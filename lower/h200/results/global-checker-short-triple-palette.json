@@ -1,0 +1,26 @@
+{
+  "target_frame": 3,
+  "selected_side": 0,
+  "palette_population": 369600,
+  "reachable_projected_palettes": 356347,
+  "unreachable_projected_palettes": 13253,
+  "minimum_triple_price_histogram": {
+    "3": 477,
+    "4": 5592,
+    "5": 46776,
+    "6": 187078,
+    "7": 116424
+  },
+  "projected_by_price": {
+    "3": 477,
+    "4": 6069,
+    "5": 52845,
+    "6": 239923,
+    "7": 356347
+  },
+  "native_log": "tuples=7060480 distinct_palettes=356347",
+  "witness_replays": 356347,
+  "masks_sha256": "f113ad657f95d36ebc45a8a61af53ead6297fdca12a7610e58d0cf040187c514",
+  "seconds": 46.803,
+  "scope": "Exact selected-center projection for a forced short triple followed by any B suffix, with fixed decoded target frame. B fixes the frame readings. Prices are triple costs only. Matching a palette does not establish the remaining centers, edges or corners, or a full-state solve."
+}

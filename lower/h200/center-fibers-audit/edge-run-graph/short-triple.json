@@ -1,0 +1,52 @@
+{
+  "cross_orientation_overlap": 112,
+  "cut_rule": "Any <=23-turn word with >=13 nonempty runs contains a triple with middle cost 1 and outer costs summing to <=5.",
+  "distinct_union": 814400,
+  "irreducible_minimum_cost_hist": {
+    "3": 576,
+    "4": 8064,
+    "5": 76032,
+    "6": 622080
+  },
+  "irreducible_union": 706752,
+  "minimum_turns_avoiding_short_triple": {
+    "12": 22,
+    "13": 24
+  },
+  "orientation_rows": [
+    {
+      "distinct": 407256,
+      "minimum_cost_hist": {
+        "3": 504,
+        "4": 5280,
+        "5": 45504,
+        "6": 355968
+      },
+      "multiplicity_hist": {
+        "1": 321424,
+        "2": 74600,
+        "3": 11232
+      },
+      "raw": 504320
+    },
+    {
+      "distinct": 407256,
+      "minimum_cost_hist": {
+        "3": 504,
+        "4": 5280,
+        "5": 45504,
+        "6": 355968
+      },
+      "multiplicity_hist": {
+        "1": 321424,
+        "2": 74600,
+        "3": 11232
+      },
+      "raw": 504320
+    }
+  ],
+  "reducible_union": 107648,
+  "scope": "Three runs, middle turn costs one, outer board costs sum to at most five.",
+  "singleton_intersection": 108,
+  "unrestricted_triple_actions_per_fixed_middle": 8062156800
+}

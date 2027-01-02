@@ -1,0 +1,78 @@
+{
+  "input_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "setup_seconds": 3.285,
+  "total_seconds": 30.39,
+  "bodies": [
+    {
+      "slice": 6,
+      "sample": 1,
+      "side": 0,
+      "orders": [
+        {
+          "start_side": 0,
+          "counts": {
+            "edge_tuples": 126,
+            "edge_price_pass": 126,
+            "both_edge_and_pair": 126,
+            "representation_upper_21": 39893,
+            "representation_upper_23": 980386
+          },
+          "max_tuple": {
+            "21": 13923,
+            "23": 209357
+          }
+        },
+        {
+          "start_side": 1,
+          "counts": {
+            "edge_tuples": 130,
+            "edge_price_pass": 130,
+            "both_edge_and_pair": 130,
+            "representation_upper_21": 131407,
+            "representation_upper_23": 3296912
+          },
+          "max_tuple": {
+            "21": 33673,
+            "23": 690708
+          }
+        }
+      ]
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "side": 0,
+      "orders": [
+        {
+          "start_side": 0,
+          "counts": {
+            "edge_tuples": 172,
+            "edge_price_pass": 172,
+            "both_edge_and_pair": 163,
+            "representation_upper_21": 174270,
+            "representation_upper_23": 3877955
+          },
+          "max_tuple": {
+            "21": 33908,
+            "23": 550579
+          }
+        },
+        {
+          "start_side": 1,
+          "counts": {
+            "edge_tuples": 187,
+            "edge_price_pass": 187,
+            "both_edge_and_pair": 187,
+            "representation_upper_21": 77492,
+            "representation_upper_23": 1897789
+          },
+          "max_tuple": {
+            "21": 12144,
+            "23": 196101
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Center-and-edge priced upper for five-run representations, using minimum price for the middle of three same-side cores. Corners ignored; no full-state witness claimed."
+}

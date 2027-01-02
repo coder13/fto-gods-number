@@ -1,0 +1,113 @@
+{
+  "prior": 215850923172,
+  "palette": 13996800,
+  "intersection": 8865612,
+  "union": 215856054360,
+  "per_anchor": [
+    {
+      "anchor": 0,
+      "matches": 933120,
+      "new": 0,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 1,
+      "matches": 795744,
+      "new": 137376,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 2,
+      "matches": 731997,
+      "new": 201123,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 3,
+      "matches": 731997,
+      "new": 201123,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 4,
+      "matches": 426546,
+      "new": 506574,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 5,
+      "matches": 731997,
+      "new": 201123,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 6,
+      "matches": 795744,
+      "new": 137376,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 7,
+      "matches": 426546,
+      "new": 506574,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 8,
+      "matches": 731997,
+      "new": 201123,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 9,
+      "matches": 426546,
+      "new": 506574,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 10,
+      "matches": 426546,
+      "new": 506574,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 11,
+      "matches": 426708,
+      "new": 506412,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 12,
+      "matches": 426708,
+      "new": 506412,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 13,
+      "matches": 426708,
+      "new": 506412,
+      "trits": 81,
+      "cosets": 1
+    },
+    {
+      "anchor": 14,
+      "matches": 426708,
+      "new": 506412,
+      "trits": 81,
+      "cosets": 1
+    }
+  ]
+}

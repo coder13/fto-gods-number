@@ -1,0 +1,52 @@
+{
+  "edge_orbits": 1296,
+  "counts": {
+    "starts": 479853664,
+    "blocks": 472822292,
+    "short": 152476,
+    "multiple": 5649092,
+    "checked": 5591332,
+    "combined": 60457,
+    "by_two": 16475,
+    "first1": 364096,
+    "closed1": 36203,
+    "single1": 1819056,
+    "first2": 1313067,
+    "closed2": 23246,
+    "single2": 30539739,
+    "first3": 3914169,
+    "closed3": 1008,
+    "single3": 434719689,
+    "left": 101505,
+    "right": 114676,
+    "both": 3376,
+    "shared": 128,
+    "shared8": 0
+  },
+  "full": 212933,
+  "full_orbits": 198692040960,
+  "min_orbits": 367094771703582,
+  "max_orbits": 367758391645917,
+  "limits": {
+    "raw": {
+      "min_pair": 183680268972,
+      "edge": "019845ab3267",
+      "under": 0,
+      "uncovered": 0
+    },
+    "charged": {
+      "least_whole": 49346926080,
+      "edge": "019845ab3267",
+      "charge_a": 98693852160,
+      "charge_b": 98693852160,
+      "total_ceiling": 1293804050132694556
+    },
+    "per_edge": 136604160000,
+    "all_edges": 2726400466944000000
+  },
+  "timing": {
+    "batch": 14.37933,
+    "direct": 121.30494,
+    "speedup": 8.436
+  }
+}

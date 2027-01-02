@@ -1,0 +1,6 @@
+{
+  "controls": 2,
+  "passed": true,
+  "native": "target_prefixes 5826 source_probes 265469 hash_hits 7",
+  "scope": "Planted exact intermediate and three-turn prefix matches, with charged suffix lengths."
+}

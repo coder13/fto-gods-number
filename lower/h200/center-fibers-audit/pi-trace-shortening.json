@@ -1,0 +1,22 @@
+{
+  "source_sha256": "f980a1817fb425dc00582b23aee1148495d0e0a7e753ad8651b5a7a1d89b95bc",
+  "targets": 192,
+  "controls": 41,
+  "before": {
+    "19": 1,
+    "20": 3,
+    "21": 21,
+    "22": 48,
+    "23": 116
+  },
+  "after": {
+    "19": 1,
+    "20": 3,
+    "21": 21,
+    "22": 48,
+    "23": 116
+  },
+  "improved": 0,
+  "improved_witnesses": [],
+  "scope": "Commuting-shuffle and checkerboard-run repricing only. Every new word is dual-replayed. Unknowns remain unknown. No full-state optimality claim."
+}

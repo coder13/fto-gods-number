@@ -1,0 +1,20 @@
+bound 29 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 651488 all-file outside 651488 ranks {(9, 9): 225056, (9, 10): 311040, (10, 10): 115392}
+ranks (9, 9) entrance 9 alternate solved 27363
+ranks (9, 9) entrance 9 first solved 132940
+ranks (9, 9) entrance 9 other side solved 40941
+ranks (9, 9) entrance 10 alternate solved 17506
+ranks (9, 9) entrance 10 first solved 6303
+ranks (9, 9) entrance 10 other side solved 2
+ranks (9, 9) entrance 11 alternate solved 1
+ranks (9, 10) entrance 9 alternate solved 22087
+ranks (9, 10) entrance 9 first solved 184937
+ranks (9, 10) entrance 10 alternate solved 75932
+ranks (9, 10) entrance 10 first solved 28047
+ranks (9, 10) entrance 10 other side solved 37
+ranks (10, 10) entrance 10 alternate solved 82416
+ranks (10, 10) entrance 10 first solved 32928
+ranks (10, 10) entrance 10 other side solved 48
+tested 2262912 endpoints, solved 651488/651488 lengths {20: 4, 21: 16, 22: 94, 23: 397, 24: 1550, 25: 5788, 26: 18742, 27: 55183, 28: 155181, 29: 414533}

@@ -1,0 +1,15 @@
+{
+  "raw_rows": 24937,
+  "baseline_raw": 8691,
+  "baseline_classes": 8691,
+  "canonical_classes": 24937,
+  "overlap": 0,
+  "fresh_classes": 24937,
+  "fresh_raw_mass": 14363712,
+  "stabilizers": {
+    "1": 24937
+  },
+  "controls": 56,
+  "seconds": 2.3025433340808377,
+  "scope": "Full 576-action quotient against body6576 baseline only; fresh witnesses dual-replayed. No global census completion."
+}

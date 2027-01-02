@@ -1,0 +1,19 @@
+{
+  "face_commutation_maps": 384,
+  "signed_pair_cycle_maps": 96,
+  "site_orbit_sizes": [
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "site_conjugators": 384,
+  "realised_move_maps": 48,
+  "physical_transforms": 576,
+  "known_transforms": 576,
+  "additional_transforms": 0,
+  "transported_dual_replays": 576,
+  "transforms_sha256": "0f6343f5e93fc1d41f363c6900e7bf32325a7b7939f7acfe40525b51b5ac26f5",
+  "scope": "Site permutations conjugating the 16 moves, combined with visible colour relabelings preserving the 12 goals. Does not rule out non-site graph automorphisms."
+}

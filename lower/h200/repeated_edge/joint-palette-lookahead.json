@@ -1,0 +1,168 @@
+{
+  "scope": "Necessary gates on frozen bodies at hypothetical remaining budgets; no solves or global coverage credited.",
+  "region_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "reference_mask_sha256": "ed9b640f6e465efc57200e23d725f4a23d7f9af2a79ef1e88aa174c96b563b16",
+  "bundle_manifest_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "selection": "every stride-th body in frozen manifest order",
+  "stride": 64,
+  "bodies": 128,
+  "positions": 1474560,
+  "setup_seconds": 25.48747354200168,
+  "scan_seconds": 46.57649645799938,
+  "total_seconds": 72.06397000000106,
+  "runs": [
+    {
+      "budget": 8,
+      "neither": 35,
+      "joint_only_pass": 9,
+      "baseline_only_pass": 1034513,
+      "both_pass": 440003,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 3.81379
+    },
+    {
+      "budget": 9,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 56040,
+      "both_pass": 1418520,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.968764
+    },
+    {
+      "budget": 10,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_pass": 1474559,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.946039
+    }
+  ],
+  "timed_modes": "0 baseline, 1 joint, 2 baseline then joint, 3 joint then baseline; budget 8",
+  "timed_runs": [
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 3.302,
+      "cpu_seconds": 3.08771
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.304849,
+      "cpu_seconds": 0.284684
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 4.24517,
+      "cpu_seconds": 3.7261
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 1.49327,
+      "cpu_seconds": 1.46142
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 1.5186,
+      "cpu_seconds": 1.47447
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 3.88001,
+      "cpu_seconds": 3.82395
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.310001,
+      "cpu_seconds": 0.296569
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 3.60149,
+      "cpu_seconds": 3.23891
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 3.7644,
+      "cpu_seconds": 3.34514
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.359084,
+      "cpu_seconds": 0.337932
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 4.04263,
+      "cpu_seconds": 3.74201
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 1.54194,
+      "cpu_seconds": 1.37728
+    }
+  ],
+  "median_seconds": {
+    "0": 3.60149,
+    "1": 0.310001,
+    "2": 4.04263,
+    "3": 1.5186
+  },
+  "lookahead": [
+    {
+      "budget": 7,
+      "baseline": 461360,
+      "joint": 18142,
+      "both": 8864,
+      "look_joint": 3255,
+      "look_both": 1726,
+      "child_checks": 263172,
+      "seconds": 1.979
+    },
+    {
+      "budget": 8,
+      "baseline": 1474516,
+      "joint": 440012,
+      "both": 440003,
+      "look_joint": 174062,
+      "look_both": 174059,
+      "child_checks": 5511042,
+      "seconds": 6.13076
+    },
+    {
+      "budget": 9,
+      "baseline": 1474560,
+      "joint": 1418520,
+      "both": 1418520,
+      "look_joint": 1318716,
+      "look_both": 1318716,
+      "child_checks": 6577779,
+      "seconds": 3.39236
+    }
+  ],
+  "planted_lookahead_controls": 192
+}

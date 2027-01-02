@@ -1,0 +1,82 @@
+[
+  {
+    "first": "f",
+    "direction": "forward",
+    "routes": 1570,
+    "products": 823826456,
+    "probes": 9379575,
+    "allocations": 42300,
+    "over_budget": 8414,
+    "sha256": "222c31ab0c9f28f9ab6c83a0142ff5124b509bb1c408ba23d351114cd18e9739"
+  },
+  {
+    "first": "b",
+    "direction": "forward",
+    "routes": 1423,
+    "products": 919026913,
+    "probes": 9390245,
+    "allocations": 38223,
+    "over_budget": 6771,
+    "sha256": "0028803d99259504cf738e3eb06fd2fe7e9e15144c94b18e092d355614932e95"
+  },
+  {
+    "first": "5",
+    "direction": "forward",
+    "routes": 1555,
+    "products": 838803055,
+    "probes": 9929726,
+    "allocations": 41949,
+    "over_budget": 6678,
+    "sha256": "fb64941ddc67bc7abaa19a2931243358c4e50b05af4f6f08d560ab7689876579"
+  },
+  {
+    "first": "e",
+    "direction": "forward",
+    "routes": 1434,
+    "products": 1042452175,
+    "probes": 9930590,
+    "allocations": 38592,
+    "over_budget": 6380,
+    "sha256": "1e6dacd2d0be16eb6d072df5edc192459a38149a9d6c9e31f105c9b06a20e891"
+  },
+  {
+    "first": "a",
+    "direction": "forward",
+    "routes": 1989,
+    "products": 1119422932,
+    "probes": 12465060,
+    "allocations": 53523,
+    "over_budget": 8956,
+    "sha256": "9fa75a8c4926823d86876feb3063a5c634f914c428a978ac7abf36ade550e058"
+  },
+  {
+    "first": "9",
+    "direction": "forward",
+    "routes": 2085,
+    "products": 1213373368,
+    "probes": 13335689,
+    "allocations": 56241,
+    "over_budget": 9258,
+    "sha256": "bf3ab41da0fb76073e20cadf652bb6500b6821db54ae53303b16ffbf3a4e4780"
+  },
+  {
+    "first": "d",
+    "direction": "forward",
+    "routes": 2155,
+    "products": 1343779352,
+    "probes": 13909445,
+    "allocations": 57951,
+    "over_budget": 10339,
+    "sha256": "4b0f5106ce4011e338568d8c423c42f57a7643dd03e530ee060fd454feb5fbcb"
+  },
+  {
+    "first": "c",
+    "direction": "forward",
+    "routes": 2142,
+    "products": 1357237874,
+    "probes": 13936670,
+    "allocations": 57582,
+    "over_budget": 10123,
+    "sha256": "0c7ae9a485613dce4d43339693baa1b04bba008ab9cab3f3ac4688da0396db4d"
+  }
+]

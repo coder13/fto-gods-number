@@ -1,0 +1,33 @@
+{
+  "paths_by_length": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872,
+    58600166661292032,
+    757594863925198848,
+    9794340367037890560,
+    126623222771557072896,
+    1637010757663139561472,
+    21163607765216359612416,
+    273607422274553990086656,
+    3537252360477244196388864,
+    45730317393021578237706240
+  ],
+  "fixed_frame_upper": 116776729649629109781,
+  "domain": 376897600550338560000000,
+  "twelve_frame_fraction": 0.0037180410640698376,
+  "previous_same_face_bound": 274195737287563287845,
+  "scope": "One short inventoried center action, with arbitrary surrounding scrambles normalized by the certified adjacent rules. The kernel inventory and legal-product domain remain computational inputs. This does not bound unrestricted 23-turn coverage."
+}

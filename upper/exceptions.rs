@@ -39,7 +39,16 @@ fn main() {
         (mask, size)
     });
     assert!(!added || through.is_some());
-    let mut goal = if through.is_some() {
+    // Both projections need eleven moves even with unrestricted approaches
+    // to the short family. Count independently of uniform_mass's orbit join.
+    let single = args.get(1).map(String::as_str) == Some("--short-one");
+    let far = single || args.get(1).map(String::as_str) == Some("--short-eleven");
+    let mut eleven = BTreeSet::new();
+    let mut goal = if far {
+        assert!(!thin && selection.is_none() && !args.iter().any(|x| x == "--exclude"));
+        assert!(args.iter().any(|x| x == "--bases" || x == "--compact" || x == "--ae"));
+        if single { 88_807_680 } else { 57_565_440 }
+    } else if through.is_some() {
         // Compare the independent join of physical colourings to the
         // histogram before exporting any bases for transfer.
         assert!((if table.is_some() { 0 } else { 12 }..=table_limit).contains(&limit));
@@ -71,7 +80,37 @@ fn main() {
         138240
     };
     let mut costs = std::collections::HashMap::new();
-    if thin {
+    if far {
+        let ranks = std::fs::read(&args[2]).unwrap();
+        let paths = if single { std::fs::read(&args[3]).unwrap() } else { Vec::new() };
+        let mut at = 0;
+        assert_eq!(ranks.len() * 2, ix.size());
+        let original = std::mem::take(&mut ids);
+        for (i, &x) in ranks.iter().enumerate() {
+            for k in 0..2 {
+                let d = (x >> (4 * k)) & 15;
+                assert!(d <= 11);
+                if d == 11 {
+                    ids.push(2 * i + k);
+                    eleven.insert(2 * i + k);
+                } else if single && d == 10 {
+                    assert_ne!(paths[at], 0);
+                    if paths[at] == 1 {
+                        ids.push(2 * i + k);
+                    }
+                    at += 1;
+                }
+            }
+        }
+        assert_eq!(at, paths.len());
+        assert!(original.iter().all(|i| eleven.contains(i)));
+        assert_eq!(eleven.len(), 125);
+        for &id in &ids {
+            let mut equivalents = Vec::new();
+            ix.equivalents(id, &mut equivalents);
+            assert!(equivalents.iter().all(|j| ids.contains(j)));
+        }
+    } else if thin {
         let name = if through.is_some() {
             format!("thin{}.txt", table_limit)
         } else {
@@ -101,7 +140,7 @@ fn main() {
     }
     let mut basecost = std::collections::HashMap::new();
     let mut byedge = std::collections::HashMap::new();
-    for id in ids {
+    for &id in &ids {
         let cost = costs.get(&id).copied().unwrap_or(0usize);
         let (a, e, b) = ix.decode(id);
         for &(g, t) in &syms().pairs {
@@ -131,6 +170,14 @@ fn main() {
     }
     let count: usize = byedge.values().map(Vec::len).sum();
     eprintln!("uncovered AE states {count}");
+    if far {
+        assert_eq!(count, if single { 24072 } else { 9384 });
+        assert_eq!(ae.len(), count);
+        for &(xa, e, ebits) in &ae {
+            let a = mset().rank(&xa);
+            assert!(ids.contains(&ix.index(&Coords { a, e, ebits, c: 0, b: 0 })));
+        }
+    }
     if !extra {
         assert_eq!(ae.len(), 96);
     }
@@ -139,6 +186,7 @@ fn main() {
         assert!(extra && !thin);
         assert_eq!(ae.len(), count);
         match selection.map(|s| s.0) {
+            None if far => assert_eq!(count, if single { 24072 } else { 9384 }),
             None => assert_eq!(count, 6660),
             Some(526334) => assert_eq!(count, 4932),
             Some(133691392) => assert_eq!(count, 648),
@@ -201,6 +249,18 @@ fn main() {
     }
     eprintln!("uncovered bases {} {:?}", bases.len(), start.elapsed());
     assert_eq!(bases.len() * 960, goal);
+    if single {
+        // Remove precisely the previously checked double-eleven cases.
+        bases.retain(|&(ep, xa, xb)| {
+            let x = Cube { ep, xa, xb, ..Cube::solved() };
+            [x, x.conjugate(&SWAP_AB).unwrap()].iter().any(|z| {
+                !eleven.contains(&ix.index(&Coords::of(z)))
+            })
+        });
+        goal -= 57_565_440;
+        assert_eq!(bases.len() * 960, goal);
+        eprintln!("single-path bases {} positions {goal}", bases.len());
+    }
     if let Some(i) = args.iter().position(|s| s == "--exclude") {
         assert!(selection.is_some());
         for line in std::fs::read_to_string(&args[i + 1]).unwrap().lines() {

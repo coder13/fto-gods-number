@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "bags.json": "953d8e74453101f41a94d8735820433fbac1bd8647c82889157c6f4e3cb167df",
+    "heads.json": "41270c46a765d7891b8c7da937b7b5d6441aa5c0af7e1389ca0391cc398f392a",
+    "repairs.tsv": "e7eefe7d2e7f802cab7a5985293b6e38e57af2db6fff064535c498a98433a7bc",
+    "certificates.json": "6ddcab400809b105d6f45c8720d1a46b32d41d704c9cb488e277bfd9b78b0f5d"
+  },
+  "families": 16,
+  "full_prefixed_repairs": 128,
+  "word_equalities": 2176,
+  "cost_histogram": {
+    "13": 240,
+    "14": 1904,
+    "15": 32
+  },
+  "scope": "native full-site word equality and supplied cost; hole sets from Pi177"
+}

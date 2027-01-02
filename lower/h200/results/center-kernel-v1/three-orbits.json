@@ -1,0 +1,117 @@
+{
+  "pure_cycles": 880,
+  "orbits": [
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "f17a149c29"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "71a41c92f9"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "17a149c29f"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "3820bada52"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "1ab8a03292"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "ad25238a0b"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "9b13d179f5"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "a1ab820329"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "d71f95b931"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "8107a02f89"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "a068e28c04"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "d230a8ba52"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "8a032921ba"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "25ab9a132d"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "4a068e28c0"
+    },
+    {
+      "size": 48,
+      "cost": 10,
+      "scramble": "5fd2ed65a7"
+    },
+    {
+      "size": 16,
+      "cost": 11,
+      "scramble": "18f50d70181"
+    },
+    {
+      "size": 48,
+      "cost": 11,
+      "scramble": "1f59b13d171"
+    },
+    {
+      "size": 16,
+      "cost": 12,
+      "scramble": "92cd8d054a51"
+    },
+    {
+      "size": 16,
+      "cost": 12,
+      "scramble": "c6a57df2de54"
+    },
+    {
+      "size": 16,
+      "cost": 12,
+      "scramble": "cd65a75fd2e4"
+    }
+  ],
+  "orbit_cost_histogram": {
+    "10": 16,
+    "11": 2,
+    "12": 3
+  },
+  "checked_conjugates": 12096,
+  "scope": "Each pure 3-cycle on either centre palette has a <=12-turn scramble fixing all other labelled sites. Geometric conjugation preserves turn count. Products add costs."
+}

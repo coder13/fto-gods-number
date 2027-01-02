@@ -1,0 +1,32 @@
+{
+  "oriented_states": 5069,
+  "distinct_full_state_orbits": 5069,
+  "overlap_frozen_index": 0,
+  "overlap_frozen_panels": 0,
+  "overlap_frozen_global": 0,
+  "scope": "Frozen residual23 inventories only; other workers\u2019 changing coverage excluded.",
+  "lean_compiled": true,
+  "lean_seconds": {
+    "Neighbor6576Rank2Part0": 8.521,
+    "Neighbor6576Rank2Part1": 8.608,
+    "Neighbor6576Rank2Part2": 8.273,
+    "Neighbor6576Rank2Part3": 8.639,
+    "Neighbor6576Rank2Part4": 8.534,
+    "Neighbor6576Rank2Part5": 8.532,
+    "Neighbor6576Rank2Part6": 9.612,
+    "Neighbor6576Rank2Part7": 9.476,
+    "Neighbor6576Rank2Part8": 9.496,
+    "Neighbor6576Rank2Part9": 9.308,
+    "Neighbor6576Rank2Part10": 9.274,
+    "Neighbor6576Rank2Part11": 8.813,
+    "Neighbor6576Rank2Part12": 8.151,
+    "Neighbor6576Rank2Part13": 8.367,
+    "Neighbor6576Rank2Part14": 8.144,
+    "Neighbor6576Rank2Part15": 7.933,
+    "Neighbor6576Rank2Part16": 8.502,
+    "Neighbor6576Rank2Part17": 9.395,
+    "Neighbor6576Rank2Part18": 9.169,
+    "Neighbor6576Rank2Part19": 8.195
+  },
+  "seconds": 181.395
+}

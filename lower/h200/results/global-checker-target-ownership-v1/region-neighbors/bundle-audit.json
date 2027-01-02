@@ -1,0 +1,7 @@
+{
+  "seed_targets": 64,
+  "prior_faster_mask_overlap": 0,
+  "seed_new_vs_faster_mask": 64,
+  "lean_sources_match": true,
+  "scope": "Source linkage and bitmap audit. Kernel compilation is a separate check."
+}

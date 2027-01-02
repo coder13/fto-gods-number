@@ -1,0 +1,242 @@
+{
+  "scope": "Nearest center-only route from any symmetry image of the 23-turn control. The distance lower bound for the resulting full state depends on the native A22 exclusion.",
+  "distinct_root_palettes": 12,
+  "visited": 356038,
+  "rows": [
+    {
+      "target_index": 0,
+      "palette": "27282a272b282a272b2a2b28",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 1,
+      "control_to_slice": "48a17",
+      "state": "0006050305060207070103050301040002040107000402061e1b18211d231c2019221f1a26242924252924252627282a272b282529262a272b2a2b28"
+    },
+    {
+      "target_index": 1,
+      "palette": "27282b272a282b272a2b2a28",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 1,
+      "control_to_slice": "ae09d",
+      "state": "0507010302070506030006050301040000040206020401071e18211b1a2023221c191d1f25292424292626262427282b272a282925252b272a2b2a28"
+    },
+    {
+      "target_index": 2,
+      "palette": "27282a272a2b27282b2b2a28",
+      "distance_from_control": 4,
+      "conditional_max_distance_lower_bound": 19,
+      "symmetry": 0,
+      "control_to_slice": "6ae2",
+      "state": "0006050305070103040206000400030102040107020705061e1d221f18191a1b20211c2324252925242625262627282a272a2b29242927282b2b2a28"
+    },
+    {
+      "target_index": 3,
+      "palette": "27282b272b2a27282a2a2b28",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 7,
+      "control_to_slice": "48c95",
+      "state": "0104000300060503070103050702040100040206050602071e1920221a21181f1c231b1d24242625292925262927282b272b2a24262527282a2a2b28"
+    },
+    {
+      "target_index": 4,
+      "palette": "2727282a2b282a2b272a2b28",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "14d715",
+      "state": "0503000600040206060207050701030501040003020401071f1d1e1821201a1c1b1922232425252929262926262727282a2b282425242a2b272a2b28"
+    },
+    {
+      "target_index": 5,
+      "palette": "2727282b2a282b2a272b2a28",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 3,
+      "control_to_slice": "214db",
+      "state": "0103050700060503070506020402060001040003010702041a19211c1e221d23181b1f202925252926252429242727282b2a282626242b2a272b2a28"
+    },
+    {
+      "target_index": 6,
+      "palette": "27272728282a282b2b2b2a2a",
+      "distance_from_control": 4,
+      "conditional_max_distance_lower_bound": 19,
+      "symmetry": 7,
+      "control_to_slice": "72c9",
+      "state": "0003010401070204060004020701030505060207000605031d1a1f20221b1c211e23181925292426242426252927272728282a292526282b2b2b2a2a"
+    },
+    {
+      "target_index": 7,
+      "palette": "27272728282b282a2a2a2b2b",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 1,
+      "control_to_slice": "adade",
+      "state": "0104000300060503070204010602070500040206050701031c232118221d1f19201a1e1b25292526242926292427272728282b242526282a2a2a2b2b"
+    },
+    {
+      "target_index": 8,
+      "palette": "2727282a282b2a2b272b282a",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "347949",
+      "state": "010400030107020406050300070103050206000402070506211d1e231f1b201c181a22192429292629262425262727282a282b2525242a2b272b282a"
+    },
+    {
+      "target_index": 9,
+      "palette": "2727282b282a2b2a272a282b",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "1398f",
+      "state": "0207050601070204040003010605030005070103020600041c191e1d2021181b1a23221f2926242925292624242727282b282a2526252b2a272a282b"
+    },
+    {
+      "target_index": 10,
+      "palette": "272728282a2a272b2b2a2b28",
+      "distance_from_control": 4,
+      "conditional_max_distance_lower_bound": 19,
+      "symmetry": 8,
+      "control_to_slice": "305b",
+      "state": "00030104050701030705060206050300020401070206000423191d2021221e1c1f1b181a252429252626252924272728282a2a262924272b2b2a2b28"
+    },
+    {
+      "target_index": 11,
+      "palette": "272728282b2b272a2a2b2a28",
+      "distance_from_control": 4,
+      "conditional_max_distance_lower_bound": 19,
+      "symmetry": 0,
+      "control_to_slice": "8460",
+      "state": "0503000605070103040107020400030102070506020600041d21221f18191a1b201c231e242524252629242526272728282b2b292629272a2a2b2a28"
+    },
+    {
+      "target_index": 12,
+      "palette": "27272827282a282b2a2a2b2b",
+      "distance_from_control": 2,
+      "conditional_max_distance_lower_bound": 21,
+      "symmetry": 3,
+      "control_to_slice": "09",
+      "state": "010400030006050307020401070103050207050602060004181a1b22201d1f1c211e231924292629252625242627272827282a242529282b2a2a2b2b"
+    },
+    {
+      "target_index": 13,
+      "palette": "27272827282b282a2b2b2a2a",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 8,
+      "control_to_slice": "2103c",
+      "state": "00060503010400030402060007010305050602070107020421191f1d181b1c22231a1e2025292424252924262927272827282b262526282a2b2b2a2a"
+    },
+    {
+      "target_index": 14,
+      "palette": "2727282a2a2b27282b282b2a",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 8,
+      "control_to_slice": "de03c",
+      "state": "0207050600060503040206000400030102040107050701031b1922232118201c1f1a1d1e2925242924292626262727282a2a2b25242527282b282b2a"
+    },
+    {
+      "target_index": 15,
+      "palette": "2727282b2b2a27282a282a2b",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "0ac90",
+      "state": "01030507020401070605030004000301020705060206000421201c1d23191a181e1b221f2925242529252426262727282b2b2a29262427282a282a2b"
+    },
+    {
+      "target_index": 16,
+      "palette": "2727282a282b2b27282b2a2a",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "2d6209",
+      "state": "0207050605070103030104000300060502060004010702041a1f1c23212219181e1b1d202929252426252429262727282a282b2624252b27282b2a2a"
+    },
+    {
+      "target_index": 17,
+      "palette": "2727282b282a2a27282a2b2b",
+      "distance_from_control": 4,
+      "conditional_max_distance_lower_bound": 19,
+      "symmetry": 2,
+      "control_to_slice": "6560",
+      "state": "050602070006050307020401070103050206000400030104191b1c211d1e181f22231a202629252425292526262727282b282a2424292a27282a2b2b"
+    },
+    {
+      "target_index": 18,
+      "palette": "272728272a2b2a2b2a28282b",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 1,
+      "control_to_slice": "14ded",
+      "state": "020600040507010303000605030104000207050601070204181d2122191c1f1a1e20231b242526292925262424272728272a2b2625292a2b2a28282b"
+    },
+    {
+      "target_index": 19,
+      "palette": "272728272b2a2b2a2b28282a",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "9a59a",
+      "state": "0507010301040003040107020605030005060207020600041e1d201f1b1a22211c181923242529262524252629272728272b2a2429262b2a2b28282a"
+    },
+    {
+      "target_index": 20,
+      "palette": "2727282a282b27282b2a2a2b",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 9,
+      "control_to_slice": "c142c",
+      "state": "0206000400060503070204010400030102070506050701031f201b181d22191c21231a1e2425252925262924262727282a282b26242927282b2a2a2b"
+    },
+    {
+      "target_index": 21,
+      "palette": "2727282b282a27282a2b2b2a",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 3,
+      "control_to_slice": "4b947",
+      "state": "02040107020705060701030506050300000301040206000420191b1d1f22211c181a231e2524242926292625242727282b282a26292527282a2b2b2a"
+    },
+    {
+      "target_index": 22,
+      "palette": "2727282a2b282b272b282a2a",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "3c1a9e",
+      "state": "05070103010400030401070203000605050602070004020620221d1c181b1a231e1f21192524262926242925292727282a2b282624252b272b282a2a"
+    },
+    {
+      "target_index": 23,
+      "palette": "2727282b2a282a272a282b2b",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "29036d",
+      "state": "0006050305070103070506020402060001070204000301041e202223211f181d1c1b1a192925262526242426242727282b2a282929252a272a282b2b"
+    },
+    {
+      "target_index": 24,
+      "palette": "2b282b2b2a272a2a28282727",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "46297e",
+      "state": "050602070004020603010400060503000107020401030507221d1e211a191f181c1b20232624242529252926252b282b2b2a272429262a2a28282727"
+    },
+    {
+      "target_index": 25,
+      "palette": "2a282a2a2b272b2b28282727",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "2cefd",
+      "state": "01070204050300060600040207010305020705060003010421221d1e1c20191b1a1f18232624252626242524292a282a2a2b272925292b2b28282727"
+    }
+  ],
+  "seconds": 3.2908621249989665
+}

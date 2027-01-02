@@ -1,0 +1,4 @@
+{"arm": "--distinct", "heads": {"possible": 471266, "retained": 9349, "occupied": 807, "weight": 23586, "skipped": 667}}
+{"tails": 35}
+{"stats": {"bridges": 228460, "products": 3474088, "screen": 834052, "usable": 70764, "archived": 4366}, "setup": 2.8495492920046672, "reverse": 0.9154209580010502, "join": 1.2280938749972847}
+{"cuts": 309930, "prepare": 2.5144229580037063, "scan": 1.350990457998705, "replay": 0.5430817919987021, "dedup": 0.2035905829980038, "products": "2162997 639637 0 645 0.486845", "gross": 595, "prior": 85, "rejected": 0, "delta": 476, "bodies": 476}

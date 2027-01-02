@@ -1,0 +1,12 @@
+{
+  "routes": 110592,
+  "moves": 16,
+  "targets": 24,
+  "actions": 4608,
+  "edge_buckets": 4608,
+  "source_body_routes": 0,
+  "six_run_panel_matching_body_images": 0,
+  "unique_target_bodies": 110592,
+  "seconds": 4.014520374999847,
+  "scope": "All named palette stabilizers are 1. After any single move the fixed side is outside all named orbits, so each output has exactly one named side and one representative."
+}

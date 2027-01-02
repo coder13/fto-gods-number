@@ -1,0 +1,90 @@
+{
+  "scope": "CPU dual replay on identical frozen serial witnesses. Includes process and chunk table setup. Excludes search, GPU, and archive preparation from run times.",
+  "source_sha256": "d3d06a4bc2981b13154aa6f77dfd50e6afbc9901dd95fe911b01dda762aca167",
+  "records_sha256": "62703a7c6df570e3940ad87fef791d910d25456ef112d678e5529030ab4cd4c4",
+  "records": 502263,
+  "preparation_s": 2.970882707973942,
+  "compile_s": {
+    "scalar": 1.6792169590480626,
+    "chunk": 0.6510334169724956
+  },
+  "geometric_python_checks": 65,
+  "corruption_controls": 3,
+  "runs": [
+    {
+      "round": 0,
+      "variant": "scalar",
+      "seconds": 0.7847232499625534
+    },
+    {
+      "round": 0,
+      "variant": "chunk1",
+      "seconds": 1.125848124967888
+    },
+    {
+      "round": 0,
+      "variant": "chunk2",
+      "seconds": 0.5896555409999564
+    },
+    {
+      "round": 0,
+      "variant": "chunk3",
+      "seconds": 0.4330697909463197
+    },
+    {
+      "round": 0,
+      "variant": "chunk4",
+      "seconds": 0.5368834999389946
+    },
+    {
+      "round": 1,
+      "variant": "chunk4",
+      "seconds": 0.45205420802813023
+    },
+    {
+      "round": 1,
+      "variant": "chunk3",
+      "seconds": 0.36021395795978606
+    },
+    {
+      "round": 1,
+      "variant": "chunk2",
+      "seconds": 0.4610725410748273
+    },
+    {
+      "round": 1,
+      "variant": "chunk1",
+      "seconds": 0.8438884998904541
+    },
+    {
+      "round": 1,
+      "variant": "scalar",
+      "seconds": 0.8652586670359597
+    },
+    {
+      "round": 2,
+      "variant": "scalar",
+      "seconds": 0.8677872919943184
+    },
+    {
+      "round": 2,
+      "variant": "chunk1",
+      "seconds": 0.8702942499658093
+    },
+    {
+      "round": 2,
+      "variant": "chunk2",
+      "seconds": 0.4541320410789922
+    },
+    {
+      "round": 2,
+      "variant": "chunk3",
+      "seconds": 0.3601920420769602
+    },
+    {
+      "round": 2,
+      "variant": "chunk4",
+      "seconds": 0.471957000088878
+    }
+  ]
+}

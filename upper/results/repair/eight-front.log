@@ -1,0 +1,24 @@
+label 8 check_zero 0 threads 11
+offsets 1 0=1 3=169 6=170
+shape 1 weight 8 positive 13788 all 118901155 selected 5000165 elapsed 4.98213
+offsets 2 0=17 3=665 6=666
+shape 2 weight 24 positive 24028 all 452018682 selected 18071605 elapsed 11.605
+offsets 3 0=18 3=670 6=671
+shape 3 weight 24 positive 23574 all 446446354 selected 17865596 elapsed 17.7793
+offsets 4 0=61 3=2715 6=2716
+shape 4 weight 24 positive 36124 all 978010031 selected 38172957 elapsed 28.7015
+offsets 5 0=62 3=2721 6=2722
+shape 5 weight 24 positive 36743 all 1029661779 selected 40301395 elapsed 40.233
+offsets 6 0=65 3=2904 6=2905
+shape 6 weight 24 positive 36049 all 980328428 selected 38335835 elapsed 49.1559
+offsets 7 0=67 1=2913 2=2914
+shape 7 weight 24 positive 31311 all 765316091 selected 29795415 elapsed 57.2817
+offsets 8 16=1109 43=2365 70=4154
+shape 8 weight 24 positive 39047 all 978285894 selected 37434493 elapsed 76.1961
+offsets 10 0=418 27=1247 54=1444
+shape 10 weight 8 positive 47240 all 1488326696 selected 57501877 elapsed 94.4948
+offsets 11 0=424 27=1253 54=1450
+shape 11 weight 24 positive 40082 all 1063540834 selected 40887418 elapsed 110.053
+offsets 19 1=4861 28=3619 55=9976
+shape 19 weight 8 positive 45476 all 1321815173 selected 50898829 elapsed 135.177
+label 8 offsets 648 entries 2759049216000 weighted 7167960104

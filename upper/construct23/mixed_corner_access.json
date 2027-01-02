@@ -1,0 +1,13 @@
+{
+  "source_sha256": "f01247c93fdc2dbbc9f4ffcf42c782567c541d12ff60163d5c4bddd22daa10d3",
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "tested_words": 3456,
+  "by_cost": {
+    "(8, 10)": 192,
+    "(8, 11)": 3072,
+    "(9, 11)": 192
+  },
+  "matching_words": 0,
+  "distinct_matching_states": 0,
+  "scope": "Six fixed cost-8/9 anchors, all B-then-A two-turn middles, at most one turn on each end, total charged cost <=11. The checked nonidentity corner bank starts at 12, so this is the access range for attaching it within 23. No normalization, cancellation, other anchors, or longer routes tested."
+}

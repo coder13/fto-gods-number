@@ -1,0 +1,19 @@
+{
+  "source_rows": [
+    14,
+    199,
+    455,
+    659
+  ],
+  "source_entrances": 896,
+  "canonical_targets": 667,
+  "targets_with_multiple_alignments": 146,
+  "pooled_alignments": 466,
+  "improved_targets": 13,
+  "additional_corner_slots_vs_best_single": 3809,
+  "complete_targets": 2,
+  "prepare_seconds": 1.041,
+  "indexing_seconds": 1.377,
+  "pooling_seconds": 11.296,
+  "scope": "Conditional positive-only prefix transfers on four sources. Corner slots are per canonical target; no global unique credit or new family proof."
+}

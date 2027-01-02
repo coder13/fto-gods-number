@@ -1,0 +1,35 @@
+Wed Dec 30 11:46:23 MST 2026
+verified 16 physical moves and 288 frame words on 2956800 edge indices each
+checked row 0
+checked row 100
+checked row 200
+checked row 300
+checked row 400
+checked row 500
+checked row 600
+checked row 700
+checked row 800
+checked row 900
+checked row 1000
+checked row 1100
+checked row 1200
+checked row 1300
+rank 0 slots 11
+rank 1 slots 81
+rank 2 slots 873
+rank 3 slots 9301
+rank 4 slots 101361
+rank 5 slots 1105719
+rank 6 slots 11878270
+rank 7 slots 122483721
+rank 8 slots 1012536361
+rank 9 slots 2700223703
+rank 10 slots 279353274
+rank 11 slots 125
+rank 12 slots 0
+rank 13 slots 0
+rank 14 slots 0
+mask 526334 slots 4127692800 arcs 66043084800 exact distances, failures 0
+./verify-short /tmp/fto32-audit-OMJSXf/short.bin 10 526334  359.82s user 0.66s system 804% cpu 44.810 total
+rc=0
+Wed Dec 30 11:47:08 MST 2026

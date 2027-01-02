@@ -1,0 +1,11 @@
+{
+  "base_rows": 8691,
+  "generators": 460,
+  "targets": 74,
+  "endpoint_matches": 25497,
+  "eligible_paths": 0,
+  "verified_hits": 0,
+  "setup_s": 0.2739728750893846,
+  "total_s": 1.3729758330155164,
+  "scope": "One solved-body loop appended to each supplied solution, with exact commuting/same-face reduction; positive hits dual-replayed. No complete search claim."
+}

@@ -1,0 +1,15 @@
+Wed Dec 30 11:50:19 MST 2026
+pages 16 distinct 131072
+pages 32 distinct 262144
+pages 48 distinct 393216
+pages 64 distinct 524288
+pages 80 distinct 655360
+pages 96 distinct 786432
+pages 112 distinct 917504
+pages 128 distinct 1048576
+matched input weights 57565440
+pages 144 distinct 1179648
+geometric and native replay 1206466 lengths [(19, 3), (20, 1), (21, 34), (22, 168), (23, 792), (24, 3285), (25, 11470), (26, 36017), (27, 103116), (28, 284358), (29, 767222)]
+uncompressed SHA256 91e725ecb62ce94a79e9d5dfe93f9791ae30d2e37a811daf7fd76edc5513b5e3
+python3 -B thirty.xMC65BfZ/upper/short_eleven.py "$p"/far29.tsv.gz --jobs 9    3.56s user 0.40s system 30% cpu 12.961 total
+Wed Dec 30 11:50:32 MST 2026

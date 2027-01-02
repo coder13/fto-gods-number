@@ -1,0 +1,93 @@
+{
+  "baseline_sha256": "24f9718c2e58044b4be5de03159e270590c42a8a5984e337c0fd58fa37b2fb55",
+  "prior_delta_sha256": [
+    "7a4cbd4afd31f7585c4448b755da9e68090435c1057c534a7127a16c0e900318",
+    "4f78ae8d468b42618785897da26235974a885c148f050dd12c1ef4e2c8f6a924",
+    "933c258265abb7cf4edd8b5f6537024f5714b9635d68d6637300c60642b2cd5f"
+  ],
+  "trial_sha256": "708fca6194544ef49b47633e92defbc2edfa37e625dcd1e48580e3c49b0c0894",
+  "counts": {
+    "rows": 92158,
+    "baseline_rows": 92151,
+    "geometric_replays": 7,
+    "new_native_replays": 7
+  },
+  "errors": [],
+  "per_task": [
+    {
+      "task": 0,
+      "before": 11520,
+      "added": 0,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 1,
+      "before": 11519,
+      "added": 1,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 2,
+      "before": 11520,
+      "added": 0,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 3,
+      "before": 11519,
+      "added": 1,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 4,
+      "before": 11520,
+      "added": 0,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 5,
+      "before": 11519,
+      "added": 1,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 6,
+      "before": 11518,
+      "added": 0,
+      "after": 11518,
+      "remaining": 2
+    },
+    {
+      "task": 7,
+      "before": 11516,
+      "added": 4,
+      "after": 11520,
+      "remaining": 0
+    }
+  ],
+  "before": 92151,
+  "added": 7,
+  "after": 92158,
+  "remaining": 2,
+  "new_tsv_sha256": "6feaa946fc12949462d02913bcdf90e7ee09ad376f6af691b326a2b6bdeb619b",
+  "lean_sources_emitted": true,
+  "scope": "Exact full physical states in the eight fixed frames. Existing keys are counted as overlaps without rechecking their trial words. New words all native-replayed; geometric sampling only. No symmetry or global novelty credit.",
+  "source_json_sha256": "922fdf0338332d20feae987b5ff36ec6f4ddf1f7613f8d4c72e1ef0f0174bfb0",
+  "kernel_checked_individual": 7,
+  "kernel_axioms_individual": [
+    "propext",
+    "Quot.sound"
+  ],
+  "primary_panel_sha256": "a652fdf115975fdfd660f83c8256c66ee7cf175caf5251835aab0216690a23d8",
+  "primary_scope": "All 46,080 primary full states replay natively. Task 0 proof source previously checked by coordinator. Three packed validity computations remain pending. Surrounding theorem typechecked only with temporary abstract validity proofs.",
+  "lean_sha256": {
+    "Part0.lean": "0c271a520c52b3cea72731acff357eac19cb91c542c38b6f7b586491ccd861b9",
+    "Part1.lean": "c7ef8449839e48ac626d5e44f41cb20aaae12f754374ce75816ca827adf2d86a"
+  }
+}

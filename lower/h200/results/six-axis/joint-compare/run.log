@@ -1,0 +1,41 @@
+K0 graph 208696 fixed 864 setup_s 4.16324
+shell 1 rows 2 elapsed_s 4.1718
+shell 2 rows 11 elapsed_s 4.17948
+shell 3 rows 112 elapsed_s 4.18769
+shell 4 rows 1450 elapsed_s 4.19576
+shell 5 rows 18682 elapsed_s 4.20434
+shell 6 rows 240543 elapsed_s 4.21664
+shell 7 rows 3091712 elapsed_s 4.26347
+shell 8 rows 39702508 elapsed_s 4.64948
+shell 1 rows 2 elapsed_s 4.65898
+shell 2 rows 11 elapsed_s 4.66828
+shell 3 rows 112 elapsed_s 4.67759
+shell 4 rows 1450 elapsed_s 4.68801
+shell 5 rows 18682 elapsed_s 4.69768
+shell 6 rows 240543 elapsed_s 4.7128
+shell 7 rows 3091712 elapsed_s 4.77499
+shell 8 rows 39702508 elapsed_s 5.21426
+shared center rows 39750158 elapsed_s 5.73327
+through 15 group 0 checks 33468708 elapsed_s 6.30902
+through 15 group 1 checks 33468708 elapsed_s 6.85852
+inward single 36831434 double 2874873 unknown 43851 elapsed_s 11.7894
+axis components 92688 fixed 0 paired 46344
+covered edge-axis cells 834784
+extensions 2..3 tasks 46344 visits 346666670488 shorter 24908871370 longer 321757799118 smaller_side 148869675680 plans 1812423213
+visit quantiles 0%=3513720 10%=6018455 25%=6482662 50%=7133022 75%=7999261 90%=9166768 99%=13462129 100%=121009470
+control task 635895 rank 45516 size 12177822
+control task 28008 rank 46276 size 21027194
+control task 169498 rank 44599 size 10743516
+control task 9304 rank 46034 size 14289977
+planted comparisons 2916
+candidate 1 task 635895 elapsed_s 12.5077
+candidate 0 task 28008 elapsed_s 12.6919
+candidate 3 task 169498 elapsed_s 12.7894
+candidate 2 task 9304 elapsed_s 12.9031
+jobs 4 chunks 4 builds 30063668 skipped_build 11796614 skipped_probe 3283268 preview 13094959 table_inputs 843719 probes 13094959 filter 82182 exact_center 558 phase 336 base 1 flip 1 other 1 other_flip 1 kernel_s 0.571309 elapsed_s 12.9307
+mode sparse inward 1 ranked 0 offset 0 count 128 seed 73 threads 2
+jobs 128 chunks 128 builds 434167293 skipped_build 111837581 skipped_probe 74163767 preview 333347337 table_inputs 8718658 probes 333347337 filter 717234 exact_center 5415 phase 3229 base 1 flip 0 other 0 other_flip 0 kernel_s 6.28192 elapsed_s 19.213
+mode dense inward 1 ranked 0 offset 0 count 128 seed 73 threads 2
+jobs 128 chunks 128 builds 333347337 skipped_build 74163767 skipped_probe 111837581 preview 0 table_inputs 333347337 probes 434167293 filter 8718658 exact_center 5415 phase 3229 base 1 flip 0 other 0 other_flip 0 kernel_s 12.6096 elapsed_s 31.8226
+per-task comparison passed 128
+maxrss 1414316032

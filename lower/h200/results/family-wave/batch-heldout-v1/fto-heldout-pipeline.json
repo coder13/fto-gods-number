@@ -1,0 +1,117 @@
+{
+  "cpu_only": true,
+  "pairs": [
+    0,
+    1,
+    38
+  ],
+  "seed_offset": 1000000,
+  "tokens_per_source": 100000,
+  "source_count": 6,
+  "source_check_and_prefix_copy_s": 0.37870933301746845,
+  "runs": [
+    {
+      "mode": "serial",
+      "stage_s": 0.1418588749365881,
+      "scan_s": 0.7329131670994684,
+      "verify_s": 0.26054945902433246,
+      "total_s": 1.1353240419412032,
+      "unique": 151,
+      "fresh_vs_body6576": 151,
+      "union_sha256": "afc4c37a51a43cc71abeafb688e155e077a723f599cd96051e0cd7f2ab9d6512",
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 0.07271137495990843,
+          "replay_s": 0.05132308299653232,
+          "export_dedup_s": 0.021388750057667494,
+          "positions": 30,
+          "fresh": 30,
+          "overlap": 0,
+          "mask_sha256": [
+            "0424499025528daafc6c85d296b134d6122e22235ac7993159e3feb27c623c34",
+            "dba3c0b2ebb603e49fe1bae34b157e89262b84c8b5ef9ff673dbd09f50aa8edb"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.0932036250596866,
+          "replay_s": 0.07154083310160786,
+          "export_dedup_s": 0.02166329196188599,
+          "positions": 80,
+          "fresh": 80,
+          "overlap": 0,
+          "mask_sha256": [
+            "b4b3a7a95a1da5cc66be5da739d88ac3d8c3f0f25b955ba2aad2cb3cd096634e",
+            "633b60c5bda9d49edfdedd7ca66869f9406b20a528365daece0d81b01c00dc0f"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.07480087492149323,
+          "replay_s": 0.05275345896370709,
+          "export_dedup_s": 0.022047874983400106,
+          "positions": 41,
+          "fresh": 41,
+          "overlap": 0,
+          "mask_sha256": [
+            "ce8fa15e51092fa923aee224a9d89149a83d49cbc6f24e80c487851116ef4248",
+            "05576b5d63578596f55bb7b169a8e484685261da57afa7dd10de07f5967b54a3"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "batch",
+      "stage_s": 0.14563595794606954,
+      "scan_s": 0.6817623750539497,
+      "verify_s": 0.26476654096040875,
+      "total_s": 1.0921674160053954,
+      "unique": 151,
+      "fresh_vs_body6576": 151,
+      "union_sha256": "afc4c37a51a43cc71abeafb688e155e077a723f599cd96051e0cd7f2ab9d6512",
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 0.07516441703774035,
+          "replay_s": 0.0530258750077337,
+          "export_dedup_s": 0.02213883399963379,
+          "positions": 30,
+          "fresh": 30,
+          "overlap": 0,
+          "mask_sha256": [
+            "0424499025528daafc6c85d296b134d6122e22235ac7993159e3feb27c623c34",
+            "dba3c0b2ebb603e49fe1bae34b157e89262b84c8b5ef9ff673dbd09f50aa8edb"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.09723424992989749,
+          "replay_s": 0.07552445796318352,
+          "export_dedup_s": 0.021710083005018532,
+          "positions": 80,
+          "fresh": 80,
+          "overlap": 0,
+          "mask_sha256": [
+            "b4b3a7a95a1da5cc66be5da739d88ac3d8c3f0f25b955ba2aad2cb3cd096634e",
+            "633b60c5bda9d49edfdedd7ca66869f9406b20a528365daece0d81b01c00dc0f"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.07274312502704561,
+          "replay_s": 0.05138449999503791,
+          "export_dedup_s": 0.02135895797982812,
+          "positions": 41,
+          "fresh": 41,
+          "overlap": 0,
+          "mask_sha256": [
+            "ce8fa15e51092fa923aee224a9d89149a83d49cbc6f24e80c487851116ef4248",
+            "05576b5d63578596f55bb7b169a8e484685261da57afa7dd10de07f5967b54a3"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Real paired inputs with bounded archived token prefixes. Includes staging, scanning, dual replay and scoped union. Source generation and compilation excluded. No GPU or global novelty claim."
+}

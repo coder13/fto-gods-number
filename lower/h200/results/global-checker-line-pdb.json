@@ -1,0 +1,36 @@
+{
+  "format": "corner-palette-v1",
+  "sites": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    51,
+    52,
+    53
+  ],
+  "colours": [
+    36,
+    37,
+    38,
+    41
+  ],
+  "corner_count": 11520,
+  "palette_count": 369600,
+  "symmetry_count": 288,
+  "layout": "distance[rank(min corner image)*369600 + min palette rank among corner minimizers]; corner ranks are indices in corners.bin",
+  "sha256": {
+    "corners.bin": "aece1f6c4484766fca74ecf7ceae37877fa2a741792b4ffa0f7abe0b14f89f5c",
+    "corner-sym-u16le.bin": "de81ae32d63684bf972ef1ee2fe377d67f95c3a7b2ad3e1c789d1c7b4e9a2f79",
+    "side-corner-u16le.bin": "36f52a15b90519348c14a1b2a571dd636ee851574e72eb41f270de5da02127fd",
+    "distance-u8.bin": "286ddbc0079195eefc408a53684b452e27c56cbef0eb903e564944a137b9689b",
+    "palette-site-u8.bin": "fb0b69b54e2d87095022ab8ebc9bb8cf3cf927ad0da96902a207c8c2d19d2690",
+    "palette-colour-u8.bin": "63e6b3d3c6bee44d37efaf4cc5489324686c3427c1ce42a83120371a9b4a99d1",
+    "side-action-u8.bin": "b11fb54f49d842a2808c0bdb63eb326258353b863eb3ccd23c2c9dd75f124091"
+  }
+}

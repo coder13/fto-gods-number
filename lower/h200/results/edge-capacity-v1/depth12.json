@@ -1,0 +1,26 @@
+{
+  "halves": 6295329,
+  "buckets": 748965,
+  "pair_cost_hist": [
+    1,
+    0,
+    16,
+    0,
+    688,
+    960,
+    29184,
+    80640,
+    877248,
+    3056256,
+    22382784,
+    80647296,
+    349126944
+  ],
+  "half_depth": 6,
+  "short_middle_capacity_upper": 109191865458831920,
+  "extra_center_bank_capacity_upper": 179289333199886,
+  "combined_capacity_upper": 109371154792031806,
+  "legal_fixed_frame_states": 376897600550338560000000,
+  "fraction_upper": 2.9018798377153417e-07,
+  "scope": "Upper bound for one chosen shortest outer edge path per edge, one edge-fixing middle path of length <=12 or a member of the specified center-conjugate bank, and one of 225 corner paths. Half-pair and bank overlaps are deliberately overcounted. This is not a bound on unrestricted 23-turn reachability."
+}

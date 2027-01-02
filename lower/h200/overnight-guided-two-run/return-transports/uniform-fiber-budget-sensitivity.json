@@ -1,0 +1,116 @@
+{
+  "scope": "Exact minimum within uniform two-turn routing for assumed per-orbit costs. Tuple order is budget 23, 22, 21. These prices are hypothetical and do not measure proof generation or establish a runtime.",
+  "scenarios": [
+    {
+      "prices_by_tail": [
+        4,
+        4,
+        4
+      ],
+      "effort_units": 6621718172663808,
+      "effort_in_23_units": 1655429543165952.0,
+      "source_fibers": 616,
+      "orbits_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "remaining_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "matching_states": 591783
+    },
+    {
+      "prices_by_tail": [
+        4,
+        4,
+        5
+      ],
+      "effort_units": 7350107179253760,
+      "effort_in_23_units": 1837526794813440.0,
+      "source_fibers": 616,
+      "orbits_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "remaining_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "matching_states": 591783
+    },
+    {
+      "prices_by_tail": [
+        4,
+        4,
+        6
+      ],
+      "effort_units": 8078496185843712,
+      "effort_in_23_units": 2019624046460928.0,
+      "source_fibers": 616,
+      "orbits_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "remaining_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "matching_states": 591783
+    },
+    {
+      "prices_by_tail": [
+        4,
+        4,
+        7
+      ],
+      "effort_units": 8806885192433664,
+      "effort_in_23_units": 2201721298108416.0,
+      "source_fibers": 616,
+      "orbits_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "remaining_by_budget": {
+        "21": 728389006589952,
+        "23": 927040536576000
+      },
+      "matching_states": 591783
+    },
+    {
+      "prices_by_tail": [
+        4,
+        4,
+        8
+      ],
+      "effort_units": 9535274090496000,
+      "effort_in_23_units": 2383818522624000.0,
+      "source_fibers": 864,
+      "orbits_by_budget": {
+        "23": 2383818522624000
+      },
+      "remaining_by_budget": {
+        "23": 2383818522624000
+      },
+      "matching_states": 591783
+    },
+    {
+      "prices_by_tail": [
+        4,
+        6,
+        10
+      ],
+      "effort_units": 9535274090496000,
+      "effort_in_23_units": 2383818522624000.0,
+      "source_fibers": 864,
+      "orbits_by_budget": {
+        "23": 2383818522624000
+      },
+      "remaining_by_budget": {
+        "23": 2383818522624000
+      },
+      "matching_states": 591783
+    }
+  ],
+  "seconds": 39.624794458002725
+}

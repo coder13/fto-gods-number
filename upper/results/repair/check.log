@@ -1,0 +1,16 @@
+Wed Dec 30 10:50:42 MST 2026
+ring 1 keys [0,369600) budget 22 partial or empty 13788 expected shifts 118901155
+matched 118901155 open shifts of 344881152000
+./jump/front jump/words.bin open-orbit9-repeat-away-counts16-96.bin 22 1 0    16.79s user 0.93s system 99% cpu 17.783 total
+front-matched
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 118901155
+depth 0 covered 37158609 open 81742546 possible 118901155 cpu_checked 1296 seconds 1.33104
+depth 1 covered 23187741 open 58554805 possible 58649406 cpu_checked 480 seconds 0.371298
+depth 2 covered 36680514 open 21874291 possible 254788764 cpu_checked 1296 seconds 3.43146
+depth 3 covered 15872978 open 6001313 possible 699191154 cpu_checked 1296 seconds 10.2742
+depth 4 covered 4480937 open 1520376 possible 1207285116 cpu_checked 1296 seconds 19.0603
+depth 5 covered 1268235 open 252141 possible 2194050906 cpu_checked 1296 seconds 49.2274
+./jump/factor jump/words.bin jump/ring1.brf 0 5 jump/check5.brf 16  84.89s user 1.17s system 99% cpu 1:26.27 total
+depth5-matched
+Wed Dec 30 10:52:26 MST 2026

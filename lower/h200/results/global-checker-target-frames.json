@@ -1,0 +1,194 @@
+{
+  "target": "01030507010702040300060506020705000402060104000318231a191c221d1f20211e1b29252625292424262527272827282a262429282b2a2a2b2b",
+  "prefix_depth": 3,
+  "results": [
+    {
+      "frame": 0,
+      "side": 0,
+      "compatible": true,
+      "counts": {
+        "edge_pairs": 399,
+        "full_matches": 1
+      },
+      "minimum": 24
+    },
+    {
+      "frame": 0,
+      "side": 1,
+      "compatible": true,
+      "counts": {
+        "edge_pairs": 1542
+      },
+      "minimum": null
+    },
+    {
+      "frame": 1,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 1,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 2,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 2,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 3,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 3,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 4,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 4,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 5,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 5,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 6,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 6,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 7,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 7,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 8,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 8,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 9,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 9,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 10,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 10,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 11,
+      "side": 0,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    },
+    {
+      "frame": 11,
+      "side": 1,
+      "compatible": true,
+      "counts": {},
+      "minimum": null
+    }
+  ],
+  "best": {
+    "cost": 24,
+    "frame": 0,
+    "side": 0,
+    "solution": "cfc7bc7bfb8b1d28958a8358"
+  },
+  "planted_control": {
+    "known_cost": 22,
+    "found_cost": 20,
+    "frame": 5,
+    "side": 1
+  },
+  "setup_seconds": 3.602,
+  "total_seconds": 4.012,
+  "scope": "All 12 goal frames and both orders, prefixes through three, empty seam or the fixed opposite-side two-turn seam. This is a restricted-route decision for one target."
+}

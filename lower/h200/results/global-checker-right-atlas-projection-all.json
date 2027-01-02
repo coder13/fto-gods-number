@@ -1,0 +1,4064 @@
+{
+  "source_minimum": 8,
+  "reports": [
+    {
+      "slice": 0,
+      "upper": 100497180768289,
+      "uniform_upper": 101440776731706,
+      "population": 1019744590233600000,
+      "fraction": 9.855132523455448e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 2,
+          "swapping_words_max": 37,
+          "preserving_words_max": 37,
+          "uniform_upper": 8732124024,
+          "upper": 4602065364
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 37,
+          "swapping_words_max": 248,
+          "preserving_words_max": 248,
+          "uniform_upper": 58528831296,
+          "upper": 33630477660
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 319,
+          "swapping_words_max": 1369,
+          "preserving_words_max": 1369,
+          "uniform_upper": 323088588888,
+          "upper": 199186829088
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4449,
+          "swapping_words_max": 12256,
+          "preserving_words_max": 12256,
+          "uniform_upper": 1737974336,
+          "upper": 1184434615
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 58161,
+          "swapping_words_max": 104028,
+          "preserving_words_max": 104028,
+          "uniform_upper": 7133199960,
+          "upper": 5560649865
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 748129,
+          "swapping_words_max": 1121952,
+          "preserving_words_max": 1121952,
+          "uniform_upper": 25109285760,
+          "upper": 20926206390
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9678560,
+          "swapping_words_max": 12084072,
+          "preserving_words_max": 12084072,
+          "uniform_upper": 73978688784,
+          "upper": 66615416552
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 125317850,
+          "swapping_words_max": 143961328,
+          "preserving_words_max": 143961328,
+          "uniform_upper": 151447317056,
+          "upper": 141640847628
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1623897826,
+          "swapping_words_max": 1755135204,
+          "preserving_words_max": 1755135204,
+          "uniform_upper": 530050831608,
+          "upper": 510233987530
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21024576784,
+          "swapping_words_max": 22046751025,
+          "preserving_words_max": 22046751025,
+          "uniform_upper": 44093502050,
+          "upper": 43071327809
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 272169562121,
+          "swapping_words_max": 280906079184,
+          "preserving_words_max": 280906079184,
+          "uniform_upper": 561812158368,
+          "upper": 553075641305
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3522037572410,
+          "swapping_words_max": 3597548330124,
+          "preserving_words_max": 3597548330124,
+          "uniform_upper": 7195096660248,
+          "upper": 7119585902534
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45567883197285,
+          "swapping_words_max": 46228331761200,
+          "preserving_words_max": 46228331761200,
+          "uniform_upper": 92456663522400,
+          "upper": 91796214958485
+        }
+      ]
+    },
+    {
+      "slice": 1,
+      "upper": 100418705777836,
+      "uniform_upper": 101440776731706,
+      "population": 1019744590233600000,
+      "fraction": 9.847436969960526e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 37,
+          "preserving_words_max": 37,
+          "uniform_upper": 8732124024,
+          "upper": 4366062012
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 13,
+          "swapping_words_max": 248,
+          "preserving_words_max": 248,
+          "uniform_upper": 58528831296,
+          "upper": 30798437436
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 302,
+          "swapping_words_max": 1369,
+          "preserving_words_max": 1369,
+          "uniform_upper": 323088588888,
+          "upper": 197180800596
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3989,
+          "swapping_words_max": 12256,
+          "preserving_words_max": 12256,
+          "uniform_upper": 1737974336,
+          "upper": 1151819235
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 53691,
+          "swapping_words_max": 104028,
+          "preserving_words_max": 104028,
+          "uniform_upper": 7133199960,
+          "upper": 5407395915
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 721455,
+          "swapping_words_max": 1121952,
+          "preserving_words_max": 1121952,
+          "uniform_upper": 25109285760,
+          "upper": 20627724330
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9459635,
+          "swapping_words_max": 12084072,
+          "preserving_words_max": 12084072,
+          "uniform_upper": 73978688784,
+          "upper": 65945287127
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 123713631,
+          "swapping_words_max": 143961328,
+          "preserving_words_max": 143961328,
+          "uniform_upper": 151447317056,
+          "upper": 140797028434
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1609880760,
+          "swapping_words_max": 1755135204,
+          "preserving_words_max": 1755135204,
+          "uniform_upper": 530050831608,
+          "upper": 508117410564
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20916808337,
+          "swapping_words_max": 22046751025,
+          "preserving_words_max": 22046751025,
+          "uniform_upper": 44093502050,
+          "upper": 42963559362
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 271253873774,
+          "swapping_words_max": 280906079184,
+          "preserving_words_max": 280906079184,
+          "uniform_upper": 561812158368,
+          "upper": 552159952958
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3514711453833,
+          "swapping_words_max": 3597548330124,
+          "preserving_words_max": 3597548330124,
+          "uniform_upper": 7195096660248,
+          "upper": 7112259783957
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45506946731246,
+          "swapping_words_max": 46228331761200,
+          "preserving_words_max": 46228331761200,
+          "uniform_upper": 92456663522400,
+          "upper": 91735278492446
+        }
+      ]
+    },
+    {
+      "slice": 2,
+      "upper": 101319624337613,
+      "uniform_upper": 103923043954336,
+      "population": 1019744590233600000,
+      "fraction": 9.935784441318096e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 45,
+          "preserving_words_max": 45,
+          "uniform_upper": 10620150840,
+          "upper": 5428077096
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 31,
+          "swapping_words_max": 290,
+          "preserving_words_max": 290,
+          "uniform_upper": 68440972080,
+          "upper": 37878537996
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 239,
+          "swapping_words_max": 1836,
+          "preserving_words_max": 1836,
+          "uniform_upper": 433302154272,
+          "upper": 244853477700
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4021,
+          "swapping_words_max": 14861,
+          "preserving_words_max": 14861,
+          "uniform_upper": 2107378966,
+          "upper": 1338790446
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 49883,
+          "swapping_words_max": 127908,
+          "preserving_words_max": 127908,
+          "uniform_upper": 8770651560,
+          "upper": 6095564435
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 683377,
+          "swapping_words_max": 1288427,
+          "preserving_words_max": 1288427,
+          "uniform_upper": 28834996260,
+          "upper": 22064486760
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9003328,
+          "swapping_words_max": 13790796,
+          "preserving_words_max": 13790796,
+          "uniform_upper": 84427253112,
+          "upper": 69772813564
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 119522139,
+          "swapping_words_max": 158515203,
+          "preserving_words_max": 158515203,
+          "uniform_upper": 166757993556,
+          "upper": 146247641892
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1569227279,
+          "swapping_words_max": 1891877895,
+          "preserving_words_max": 1891877895,
+          "uniform_upper": 571347124290,
+          "upper": 522626881274
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20541006268,
+          "swapping_words_max": 23387288561,
+          "preserving_words_max": 23387288561,
+          "uniform_upper": 46774577122,
+          "upper": 43928294829
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 267783764949,
+          "swapping_words_max": 293168208260,
+          "preserving_words_max": 293168208260,
+          "uniform_upper": 586336416520,
+          "upper": 560951973209
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3483000651481,
+          "swapping_words_max": 3709470008636,
+          "preserving_words_max": 3709470008636,
+          "uniform_upper": 7418940017272,
+          "upper": 7192470660117
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45217775004052,
+          "swapping_words_max": 47246304107427,
+          "preserving_words_max": 47246304107427,
+          "uniform_upper": 94492608214854,
+          "upper": 92464079111479
+        }
+      ]
+    },
+    {
+      "slice": 3,
+      "upper": 101234632136293,
+      "uniform_upper": 103923043954336,
+      "population": 1019744590233600000,
+      "fraction": 9.927449785548995e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 45,
+          "preserving_words_max": 45,
+          "uniform_upper": 10620150840,
+          "upper": 5310075420
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 4,
+          "swapping_words_max": 290,
+          "preserving_words_max": 290,
+          "uniform_upper": 68440972080,
+          "upper": 34692492744
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 137,
+          "swapping_words_max": 1836,
+          "preserving_words_max": 1836,
+          "uniform_upper": 433302154272,
+          "upper": 232817306748
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 2861,
+          "swapping_words_max": 14861,
+          "preserving_words_max": 14861,
+          "uniform_upper": 2107378966,
+          "upper": 1256542966
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 43023,
+          "swapping_words_max": 127908,
+          "preserving_words_max": 127908,
+          "uniform_upper": 8770651560,
+          "upper": 5860369335
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 626564,
+          "swapping_words_max": 1288427,
+          "preserving_words_max": 1288427,
+          "uniform_upper": 28834996260,
+          "upper": 21428749290
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 8640382,
+          "swapping_words_max": 13790796,
+          "preserving_words_max": 13790796,
+          "uniform_upper": 84427253112,
+          "upper": 68661835858
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 116649918,
+          "swapping_words_max": 158515203,
+          "preserving_words_max": 158515203,
+          "uniform_upper": 166757993556,
+          "upper": 144736853646
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1549612168,
+          "swapping_words_max": 1891877895,
+          "preserving_words_max": 1891877895,
+          "uniform_upper": 571347124290,
+          "upper": 519664999513
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20394073211,
+          "swapping_words_max": 23387288561,
+          "preserving_words_max": 23387288561,
+          "uniform_upper": 46774577122,
+          "upper": 43781361772
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 266747367181,
+          "swapping_words_max": 293168208260,
+          "preserving_words_max": 293168208260,
+          "uniform_upper": 586336416520,
+          "upper": 559915575441
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3475398339812,
+          "swapping_words_max": 3709470008636,
+          "preserving_words_max": 3709470008636,
+          "uniform_upper": 7418940017272,
+          "upper": 7184868348448
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45163445490869,
+          "swapping_words_max": 47246304107427,
+          "preserving_words_max": 47246304107427,
+          "uniform_upper": 94492608214854,
+          "upper": 92409749598296
+        }
+      ]
+    },
+    {
+      "slice": 4,
+      "upper": 100879810867287,
+      "uniform_upper": 102802597168514,
+      "population": 1019744590233600000,
+      "fraction": 9.892654673870617e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 5,
+          "preserving_words_max": 5,
+          "uniform_upper": 1180016760,
+          "upper": 590008380
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 2832040224
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 14,
+          "swapping_words_max": 174,
+          "preserving_words_max": 174,
+          "uniform_upper": 41064583248,
+          "upper": 22184315088
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 246,
+          "swapping_words_max": 1041,
+          "preserving_words_max": 1041,
+          "uniform_upper": 245679489432,
+          "upper": 151868157012
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3751,
+          "swapping_words_max": 9980,
+          "preserving_words_max": 9980,
+          "uniform_upper": 1415223880,
+          "upper": 973569093
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 51066,
+          "swapping_words_max": 93405,
+          "preserving_words_max": 93405,
+          "uniform_upper": 6404780850,
+          "upper": 4953188235
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 688729,
+          "swapping_words_max": 1040747,
+          "preserving_words_max": 1040747,
+          "uniform_upper": 23291917860,
+          "upper": 19352836440
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9153054,
+          "swapping_words_max": 12178026,
+          "preserving_words_max": 12178026,
+          "uniform_upper": 74553875172,
+          "upper": 65294435880
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 120828888,
+          "swapping_words_max": 147279332,
+          "preserving_words_max": 147279332,
+          "uniform_upper": 154937857264,
+          "upper": 141024923720
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1583421563,
+          "swapping_words_max": 1822781592,
+          "preserving_words_max": 1822781592,
+          "uniform_upper": 550480040784,
+          "upper": 514336676405
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20670460948,
+          "swapping_words_max": 22802404640,
+          "preserving_words_max": 22802404640,
+          "uniform_upper": 45604809280,
+          "upper": 43472865588
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 269023380266,
+          "swapping_words_max": 288214999892,
+          "preserving_words_max": 288214999892,
+          "uniform_upper": 576429999784,
+          "upper": 557238380158
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3494389586774,
+          "swapping_words_max": 3666421863480,
+          "preserving_words_max": 3666421863480,
+          "uniform_upper": 7332843726960,
+          "upper": 7160811450254
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45323354637414,
+          "swapping_words_max": 46871287380044,
+          "preserving_words_max": 46871287380044,
+          "uniform_upper": 93742574760088,
+          "upper": 92194642017458
+        }
+      ]
+    },
+    {
+      "slice": 5,
+      "upper": 100899403843959,
+      "uniform_upper": 102802597168514,
+      "population": 1019744590233600000,
+      "fraction": 9.894576035048666e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 5,
+          "preserving_words_max": 5,
+          "uniform_upper": 1180016760,
+          "upper": 590008380
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 2832040224
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 21,
+          "swapping_words_max": 174,
+          "preserving_words_max": 174,
+          "uniform_upper": 41064583248,
+          "upper": 23010326820
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 273,
+          "swapping_words_max": 1041,
+          "preserving_words_max": 1041,
+          "uniform_upper": 245679489432,
+          "upper": 155054202264
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4000,
+          "swapping_words_max": 9980,
+          "preserving_words_max": 9980,
+          "uniform_upper": 1415223880,
+          "upper": 991223940
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 52304,
+          "swapping_words_max": 93405,
+          "preserving_words_max": 93405,
+          "uniform_upper": 6404780850,
+          "upper": 4995633065
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 702736,
+          "swapping_words_max": 1040747,
+          "preserving_words_max": 1040747,
+          "uniform_upper": 23291917860,
+          "upper": 19509574770
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9238907,
+          "swapping_words_max": 12178026,
+          "preserving_words_max": 12178026,
+          "uniform_upper": 74553875172,
+          "upper": 65557231913
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 121497274,
+          "swapping_words_max": 147279332,
+          "preserving_words_max": 147279332,
+          "uniform_upper": 154937857264,
+          "upper": 141376494756
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1587713149,
+          "swapping_words_max": 1822781592,
+          "preserving_words_max": 1822781592,
+          "uniform_upper": 550480040784,
+          "upper": 514984705891
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20704935258,
+          "swapping_words_max": 22802404640,
+          "preserving_words_max": 22802404640,
+          "uniform_upper": 45604809280,
+          "upper": 43507339898
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 269256607251,
+          "swapping_words_max": 288214999892,
+          "preserving_words_max": 288214999892,
+          "uniform_upper": 576429999784,
+          "upper": 557471607143
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3496121171662,
+          "swapping_words_max": 3666421863480,
+          "preserving_words_max": 3666421863480,
+          "uniform_upper": 7332843726960,
+          "upper": 7162543035142
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45335457036357,
+          "swapping_words_max": 46871287380044,
+          "preserving_words_max": 46871287380044,
+          "uniform_upper": 93742574760088,
+          "upper": 92206744416401
+        }
+      ]
+    },
+    {
+      "slice": 6,
+      "upper": 110981657201782,
+      "uniform_upper": 121842187499088,
+      "population": 1019744590233600000,
+      "fraction": 0.00010883279819739829,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 2950041900
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 240,
+          "preserving_words_max": 240,
+          "uniform_upper": 56640804480,
+          "upper": 28674407268
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 34,
+          "swapping_words_max": 1728,
+          "preserving_words_max": 1728,
+          "uniform_upper": 407813792256,
+          "upper": 207918953112
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 392,
+          "swapping_words_max": 12432,
+          "preserving_words_max": 12432,
+          "uniform_upper": 2933993672064,
+          "upper": 1513253493024
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4963,
+          "swapping_words_max": 91512,
+          "preserving_words_max": 91512,
+          "uniform_upper": 12976950672,
+          "upper": 6840366925
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 60557,
+          "swapping_words_max": 688416,
+          "preserving_words_max": 688416,
+          "uniform_upper": 47204685120,
+          "upper": 25678539305
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 776302,
+          "swapping_words_max": 5391600,
+          "preserving_words_max": 5391600,
+          "uniform_upper": 120664008000,
+          "upper": 69018823380
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9943680,
+          "swapping_words_max": 44291808,
+          "preserving_words_max": 44291808,
+          "uniform_upper": 271154448576,
+          "upper": 166014828768
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 128078380,
+          "swapping_words_max": 386625768,
+          "preserving_words_max": 386625768,
+          "uniform_upper": 406730307936,
+          "upper": 270734381848
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1650225513,
+          "swapping_words_max": 3620246040,
+          "preserving_words_max": 3620246040,
+          "uniform_upper": 1093314304080,
+          "upper": 795841204503
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21288131823,
+          "swapping_words_max": 36491334000,
+          "preserving_words_max": 36491334000,
+          "uniform_upper": 72982668000,
+          "upper": 57779465823
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 274726717701,
+          "swapping_words_max": 393528235176,
+          "preserving_words_max": 393528235176,
+          "uniform_upper": 787056470352,
+          "upper": 668254952877
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3547019931110,
+          "swapping_words_max": 4486673116104,
+          "preserving_words_max": 4486673116104,
+          "uniform_upper": 8973346232208,
+          "upper": 8033693047214
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45808682158387,
+          "swapping_words_max": 53325850530744,
+          "preserving_words_max": 53325850530744,
+          "uniform_upper": 106651701061488,
+          "upper": 99134532689131
+        }
+      ]
+    },
+    {
+      "slice": 7,
+      "upper": 111189953590242,
+      "uniform_upper": 121842187499088,
+      "population": 1019744590233600000,
+      "fraction": 0.00010903706149082971,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 2832040224
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 240,
+          "preserving_words_max": 240,
+          "uniform_upper": 56640804480,
+          "upper": 28320402240
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 36,
+          "swapping_words_max": 1728,
+          "preserving_words_max": 1728,
+          "uniform_upper": 407813792256,
+          "upper": 208154956464
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 405,
+          "swapping_words_max": 12432,
+          "preserving_words_max": 12432,
+          "uniform_upper": 2933993672064,
+          "upper": 1514787514812
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4806,
+          "swapping_words_max": 91512,
+          "preserving_words_max": 91512,
+          "uniform_upper": 12976950672,
+          "upper": 6829235154
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 62772,
+          "swapping_words_max": 688416,
+          "preserving_words_max": 688416,
+          "uniform_upper": 47204685120,
+          "upper": 25754480580
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 805318,
+          "swapping_words_max": 5391600,
+          "preserving_words_max": 5391600,
+          "uniform_upper": 120664008000,
+          "upper": 69343512420
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 10249012,
+          "swapping_words_max": 44291808,
+          "preserving_words_max": 44291808,
+          "uniform_upper": 271154448576,
+          "upper": 166949450020
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 131001165,
+          "swapping_words_max": 386625768,
+          "preserving_words_max": 386625768,
+          "uniform_upper": 406730307936,
+          "upper": 272271766758
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1678235952,
+          "swapping_words_max": 3620246040,
+          "preserving_words_max": 3620246040,
+          "uniform_upper": 1093314304080,
+          "upper": 800070780792
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21543292149,
+          "swapping_words_max": 36491334000,
+          "preserving_words_max": 36491334000,
+          "uniform_upper": 72982668000,
+          "upper": 58034626149
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 277020296326,
+          "swapping_words_max": 393528235176,
+          "preserving_words_max": 393528235176,
+          "uniform_upper": 787056470352,
+          "upper": 670548531502
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3567274849975,
+          "swapping_words_max": 4486673116104,
+          "preserving_words_max": 4486673116104,
+          "uniform_upper": 8973346232208,
+          "upper": 8053947966079
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45985785789600,
+          "swapping_words_max": 53325850530744,
+          "preserving_words_max": 53325850530744,
+          "uniform_upper": 106651701061488,
+          "upper": 99311636320344
+        }
+      ]
+    },
+    {
+      "slice": 8,
+      "upper": 100528559364777,
+      "uniform_upper": 101900156054772,
+      "population": 1019744590233600000,
+      "fraction": 9.858209626956513e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 472006704
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 18,
+          "preserving_words_max": 18,
+          "uniform_upper": 4248060336,
+          "upper": 2124030168
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 136,
+          "preserving_words_max": 136,
+          "uniform_upper": 32096455872,
+          "upper": 16166229612
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 193,
+          "swapping_words_max": 820,
+          "preserving_words_max": 820,
+          "uniform_upper": 193522748640,
+          "upper": 119535697788
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3601,
+          "swapping_words_max": 8106,
+          "preserving_words_max": 8106,
+          "uniform_upper": 1149479436,
+          "upper": 830061421
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 50080,
+          "swapping_words_max": 84998,
+          "preserving_words_max": 84998,
+          "uniform_upper": 5828312860,
+          "upper": 4631149230
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 694818,
+          "swapping_words_max": 972362,
+          "preserving_words_max": 972362,
+          "uniform_upper": 21761461560,
+          "upper": 18655744200
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9221712,
+          "swapping_words_max": 11552794,
+          "preserving_words_max": 11552794,
+          "uniform_upper": 70726204868,
+          "upper": 63590762866
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 121852950,
+          "swapping_words_max": 141245900,
+          "preserving_words_max": 141245900,
+          "uniform_upper": 148590686800,
+          "upper": 138389995100
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1594035050,
+          "swapping_words_max": 1764927040,
+          "preserving_words_max": 1764927040,
+          "uniform_upper": 533007966080,
+          "upper": 507203275590
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20782835678,
+          "swapping_words_max": 22292525684,
+          "preserving_words_max": 22292525684,
+          "uniform_upper": 44585051368,
+          "upper": 43075361362
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 270093146166,
+          "swapping_words_max": 283668375576,
+          "preserving_words_max": 283668375576,
+          "uniform_upper": 567336751152,
+          "upper": 553761521742
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3504579302512,
+          "swapping_words_max": 3626405403348,
+          "preserving_words_max": 3626405403348,
+          "uniform_upper": 7252810806696,
+          "upper": 7130984705860
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45417364795286,
+          "swapping_words_max": 46511420022820,
+          "preserving_words_max": 46511420022820,
+          "uniform_upper": 93022840045640,
+          "upper": 91928784818106
+        }
+      ]
+    },
+    {
+      "slice": 9,
+      "upper": 100584181279703,
+      "uniform_upper": 101900156054772,
+      "population": 1019744590233600000,
+      "fraction": 9.863664121685753e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 472006704
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 18,
+          "preserving_words_max": 18,
+          "uniform_upper": 4248060336,
+          "upper": 2242031844
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 17,
+          "swapping_words_max": 136,
+          "preserving_words_max": 136,
+          "uniform_upper": 32096455872,
+          "upper": 18054256428
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 304,
+          "swapping_words_max": 820,
+          "preserving_words_max": 820,
+          "uniform_upper": 193522748640,
+          "upper": 132633883824
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3943,
+          "swapping_words_max": 8106,
+          "preserving_words_max": 8106,
+          "uniform_upper": 1149479436,
+          "upper": 854310247
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 54799,
+          "swapping_words_max": 84998,
+          "preserving_words_max": 84998,
+          "uniform_upper": 5828312860,
+          "upper": 4792940145
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 715134,
+          "swapping_words_max": 972362,
+          "preserving_words_max": 972362,
+          "uniform_upper": 21761461560,
+          "upper": 18883080240
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9460835,
+          "swapping_words_max": 11552794,
+          "preserving_words_max": 11552794,
+          "uniform_upper": 70726204868,
+          "upper": 64322718369
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 123154938,
+          "swapping_words_max": 141245900,
+          "preserving_words_max": 141245900,
+          "uniform_upper": 148590686800,
+          "upper": 139074840788
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1605671178,
+          "swapping_words_max": 1764927040,
+          "preserving_words_max": 1764927040,
+          "uniform_upper": 533007966080,
+          "upper": 508960330918
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20855805454,
+          "swapping_words_max": 22292525684,
+          "preserving_words_max": 22292525684,
+          "uniform_upper": 44585051368,
+          "upper": 43148331138
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 270695015663,
+          "swapping_words_max": 283668375576,
+          "preserving_words_max": 283668375576,
+          "uniform_upper": 567336751152,
+          "upper": 554363391239
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3508657847260,
+          "swapping_words_max": 3626405403348,
+          "preserving_words_max": 3626405403348,
+          "uniform_upper": 7252810806696,
+          "upper": 7135063250608
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45449541879363,
+          "swapping_words_max": 46511420022820,
+          "preserving_words_max": 46511420022820,
+          "uniform_upper": 93022840045640,
+          "upper": 91960961902183
+        }
+      ]
+    },
+    {
+      "slice": 10,
+      "upper": 105178858167569,
+      "uniform_upper": 109129205006892,
+      "population": 1019744590233600000,
+      "fraction": 0.00010314235463948374,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1534021788
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 50,
+          "preserving_words_max": 50,
+          "uniform_upper": 11800167600,
+          "upper": 6254088828
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 64,
+          "swapping_words_max": 310,
+          "preserving_words_max": 310,
+          "uniform_upper": 73161039120,
+          "upper": 44132626824
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 658,
+          "swapping_words_max": 2500,
+          "preserving_words_max": 2500,
+          "uniform_upper": 590008380000,
+          "upper": 372649292808
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 7437,
+          "swapping_words_max": 20398,
+          "preserving_words_max": 20398,
+          "uniform_upper": 2892558788,
+          "upper": 1973585005
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 80818,
+          "swapping_words_max": 177956,
+          "preserving_words_max": 177956,
+          "uniform_upper": 12202442920,
+          "upper": 8872066590
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 953977,
+          "swapping_words_max": 1758984,
+          "preserving_words_max": 1758984,
+          "uniform_upper": 39366061920,
+          "upper": 30358033590
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 11390259,
+          "swapping_words_max": 18756696,
+          "preserving_words_max": 18756696,
+          "uniform_upper": 114828492912,
+          "upper": 92279829255
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 140193013,
+          "swapping_words_max": 205041408,
+          "preserving_words_max": 205041408,
+          "uniform_upper": 215703561216,
+          "upper": 181593305446
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1748649036,
+          "swapping_words_max": 2317000008,
+          "preserving_words_max": 2317000008,
+          "uniform_upper": 699734002416,
+          "upper": 613913005644
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 22096102166,
+          "swapping_words_max": 27010344936,
+          "preserving_words_max": 27010344936,
+          "uniform_upper": 54020689872,
+          "upper": 49106447102
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 281279653153,
+          "swapping_words_max": 323683633344,
+          "preserving_words_max": 323683633344,
+          "uniform_upper": 647367266688,
+          "upper": 604963286497
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3600240122361,
+          "swapping_words_max": 3964549986360,
+          "preserving_words_max": 3964549986360,
+          "uniform_upper": 7929099972720,
+          "upper": 7564790108721
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 46238344304223,
+          "swapping_words_max": 49367622158544,
+          "preserving_words_max": 49367622158544,
+          "uniform_upper": 98735244317088,
+          "upper": 95605966462767
+        }
+      ]
+    },
+    {
+      "slice": 11,
+      "upper": 104538809567379,
+      "uniform_upper": 109129205006892,
+      "population": 1019744590233600000,
+      "fraction": 0.00010251469884574878,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 50,
+          "preserving_words_max": 50,
+          "uniform_upper": 11800167600,
+          "upper": 5900083800
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 29,
+          "swapping_words_max": 310,
+          "preserving_words_max": 310,
+          "uniform_upper": 73161039120,
+          "upper": 40002568164
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 347,
+          "swapping_words_max": 2500,
+          "preserving_words_max": 2500,
+          "uniform_upper": 590008380000,
+          "upper": 335950771572
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 5202,
+          "swapping_words_max": 20398,
+          "preserving_words_max": 20398,
+          "uniform_upper": 2892558788,
+          "upper": 1815116800
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 60194,
+          "swapping_words_max": 177956,
+          "preserving_words_max": 177956,
+          "uniform_upper": 12202442920,
+          "upper": 8164972750
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 776418,
+          "swapping_words_max": 1758984,
+          "preserving_words_max": 1758984,
+          "uniform_upper": 39366061920,
+          "upper": 28371148380
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9897439,
+          "swapping_words_max": 18756696,
+          "preserving_words_max": 18756696,
+          "uniform_upper": 114828492912,
+          "upper": 87710307235
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 127578768,
+          "swapping_words_max": 205041408,
+          "preserving_words_max": 205041408,
+          "uniform_upper": 215703561216,
+          "upper": 174958212576
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1642819565,
+          "swapping_words_max": 2317000008,
+          "preserving_words_max": 2317000008,
+          "uniform_upper": 699734002416,
+          "upper": 597932755523
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21212671196,
+          "swapping_words_max": 27010344936,
+          "preserving_words_max": 27010344936,
+          "uniform_upper": 54020689872,
+          "upper": 48223016132
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 273948855423,
+          "swapping_words_max": 323683633344,
+          "preserving_words_max": 323683633344,
+          "uniform_upper": 647367266688,
+          "upper": 597632488767
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3539589985846,
+          "swapping_words_max": 3964549986360,
+          "preserving_words_max": 3964549986360,
+          "uniform_upper": 7929099972720,
+          "upper": 7504139972206
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45738497968114,
+          "swapping_words_max": 49367622158544,
+          "preserving_words_max": 49367622158544,
+          "uniform_upper": 98735244317088,
+          "upper": 95106120126658
+        }
+      ]
+    },
+    {
+      "slice": 12,
+      "upper": 103229339568576,
+      "uniform_upper": 104973869565954,
+      "population": 1019744590233600000,
+      "fraction": 0.0001012305831844899,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 236003352
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 48,
+          "preserving_words_max": 48,
+          "uniform_upper": 11328160896,
+          "upper": 6018085476
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 14,
+          "swapping_words_max": 108,
+          "preserving_words_max": 108,
+          "uniform_upper": 25488362016,
+          "upper": 14396204472
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 267,
+          "swapping_words_max": 720,
+          "preserving_words_max": 720,
+          "uniform_upper": 169922413440,
+          "upper": 116467654212
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 1070,
+          "swapping_words_max": 3132,
+          "preserving_words_max": 3132,
+          "uniform_upper": 739162498464,
+          "upper": 495843042552
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 12824,
+          "swapping_words_max": 33480,
+          "preserving_words_max": 33480,
+          "uniform_upper": 4747664880,
+          "upper": 3283092512
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 102516,
+          "swapping_words_max": 180357,
+          "preserving_words_max": 180357,
+          "uniform_upper": 12367079490,
+          "upper": 9698300805
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 1159666,
+          "swapping_words_max": 1951512,
+          "preserving_words_max": 1951512,
+          "uniform_upper": 43674838560,
+          "upper": 34814081820
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 12415130,
+          "swapping_words_max": 16584144,
+          "preserving_words_max": 16584144,
+          "uniform_upper": 101528129568,
+          "upper": 88766777714
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 148083611,
+          "swapping_words_max": 184024272,
+          "preserving_words_max": 184024272,
+          "uniform_upper": 193593534144,
+          "upper": 174688746458
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1790878670,
+          "swapping_words_max": 2011512168,
+          "preserving_words_max": 2011512168,
+          "uniform_upper": 607476674736,
+          "upper": 574161016538
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 22383239020,
+          "swapping_words_max": 24189900648,
+          "preserving_words_max": 24189900648,
+          "uniform_upper": 48379801296,
+          "upper": 46573139668
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 282740837459,
+          "swapping_words_max": 298622363904,
+          "preserving_words_max": 298622363904,
+          "uniform_upper": 597244727808,
+          "upper": 581363201363
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3608378618854,
+          "swapping_words_max": 3745284835800,
+          "preserving_words_max": 3745284835800,
+          "uniform_upper": 7490569671600,
+          "upper": 7353663454654
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 46265291764128,
+          "swapping_words_max": 47463720997824,
+          "preserving_words_max": 47463720997824,
+          "uniform_upper": 94927441995648,
+          "upper": 93729012761952
+        }
+      ]
+    },
+    {
+      "slice": 13,
+      "upper": 102411504213959,
+      "uniform_upper": 104973869565954,
+      "population": 1019744590233600000,
+      "fraction": 0.000100428582994982,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 48,
+          "preserving_words_max": 48,
+          "uniform_upper": 11328160896,
+          "upper": 5664080448
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 108,
+          "preserving_words_max": 108,
+          "uniform_upper": 25488362016,
+          "upper": 12744181008
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 26,
+          "swapping_words_max": 720,
+          "preserving_words_max": 720,
+          "uniform_upper": 169922413440,
+          "upper": 88029250296
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 342,
+          "swapping_words_max": 3132,
+          "preserving_words_max": 3132,
+          "uniform_upper": 739162498464,
+          "upper": 409937822424
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4266,
+          "swapping_words_max": 33480,
+          "preserving_words_max": 33480,
+          "uniform_upper": 4747664880,
+          "upper": 2676304638
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 56424,
+          "swapping_words_max": 180357,
+          "preserving_words_max": 180357,
+          "uniform_upper": 12367079490,
+          "upper": 8118036585
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 743104,
+          "swapping_words_max": 1951512,
+          "preserving_words_max": 1951512,
+          "uniform_upper": 43674838560,
+          "upper": 30152753040
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9665384,
+          "swapping_words_max": 16584144,
+          "preserving_words_max": 16584144,
+          "uniform_upper": 101528129568,
+          "upper": 80349805208
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 125736940,
+          "swapping_words_max": 184024272,
+          "preserving_words_max": 184024272,
+          "uniform_upper": 193593534144,
+          "upper": 162934397512
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1630361748,
+          "swapping_words_max": 2011512168,
+          "preserving_words_max": 2011512168,
+          "uniform_upper": 607476674736,
+          "upper": 549922961316
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21122817226,
+          "swapping_words_max": 24189900648,
+          "preserving_words_max": 24189900648,
+          "uniform_upper": 48379801296,
+          "upper": 45312717874
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 273289594956,
+          "swapping_words_max": 298622363904,
+          "preserving_words_max": 298622363904,
+          "uniform_upper": 597244727808,
+          "upper": 571911958860
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3534657356838,
+          "swapping_words_max": 3745284835800,
+          "preserving_words_max": 3745284835800,
+          "uniform_upper": 7490569671600,
+          "upper": 7279942192638
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45699614747584,
+          "swapping_words_max": 47463720997824,
+          "preserving_words_max": 47463720997824,
+          "uniform_upper": 94927441995648,
+          "upper": 93163335745408
+        }
+      ]
+    },
+    {
+      "slice": 14,
+      "upper": 101390483685710,
+      "uniform_upper": 102963223486332,
+      "population": 1019744590233600000,
+      "fraction": 9.942733176204815e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 472006704
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 2832040224
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 12,
+          "swapping_words_max": 108,
+          "preserving_words_max": 108,
+          "uniform_upper": 25488362016,
+          "upper": 14160201120
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 243,
+          "swapping_words_max": 918,
+          "preserving_words_max": 918,
+          "uniform_upper": 216651077136,
+          "upper": 136999945836
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3784,
+          "swapping_words_max": 9174,
+          "preserving_words_max": 9174,
+          "uniform_upper": 1300928244,
+          "upper": 918761074
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 54229,
+          "swapping_words_max": 95208,
+          "preserving_words_max": 95208,
+          "uniform_upper": 6528412560,
+          "upper": 5123447545
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 722384,
+          "swapping_words_max": 1079160,
+          "preserving_words_max": 1079160,
+          "uniform_upper": 24151600800,
+          "upper": 20159277360
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9577938,
+          "swapping_words_max": 12655296,
+          "preserving_words_max": 12655296,
+          "uniform_upper": 77475722112,
+          "upper": 68055929274
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 125058324,
+          "swapping_words_max": 151700664,
+          "preserving_words_max": 151700664,
+          "uniform_upper": 159589098528,
+          "upper": 145575227688
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1627693289,
+          "swapping_words_max": 1855258488,
+          "preserving_words_max": 1855258488,
+          "uniform_upper": 560288063376,
+          "upper": 525925718327
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21100729010,
+          "swapping_words_max": 23054005824,
+          "preserving_words_max": 23054005824,
+          "uniform_upper": 46108011648,
+          "upper": 44154734834
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 273220899406,
+          "swapping_words_max": 289976515416,
+          "preserving_words_max": 289976515416,
+          "uniform_upper": 579953030832,
+          "upper": 563197414822
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3534139873639,
+          "swapping_words_max": 3678781622016,
+          "preserving_words_max": 3678781622016,
+          "uniform_upper": 7357563244032,
+          "upper": 7212921495655
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45699228564651,
+          "swapping_words_max": 46950404915568,
+          "preserving_words_max": 46950404915568,
+          "uniform_upper": 93900809831136,
+          "upper": 92649633480219
+        }
+      ]
+    },
+    {
+      "slice": 15,
+      "upper": 101647643504712,
+      "uniform_upper": 102963223486332,
+      "population": 1019744590233600000,
+      "fraction": 9.967951237812095e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 472006704
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 24,
+          "preserving_words_max": 24,
+          "uniform_upper": 5664080448,
+          "upper": 3186045252
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 25,
+          "swapping_words_max": 108,
+          "preserving_words_max": 108,
+          "uniform_upper": 25488362016,
+          "upper": 15694222908
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 438,
+          "swapping_words_max": 918,
+          "preserving_words_max": 918,
+          "uniform_upper": 216651077136,
+          "upper": 160010272656
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 5082,
+          "swapping_words_max": 9174,
+          "preserving_words_max": 9174,
+          "uniform_upper": 1300928244,
+          "upper": 1010793168
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 64945,
+          "swapping_words_max": 95208,
+          "preserving_words_max": 95208,
+          "uniform_upper": 6528412560,
+          "upper": 5490845605
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 807376,
+          "swapping_words_max": 1079160,
+          "preserving_words_max": 1079160,
+          "uniform_upper": 24151600800,
+          "upper": 21110337840
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 10290481,
+          "swapping_words_max": 12655296,
+          "preserving_words_max": 12655296,
+          "uniform_upper": 77475722112,
+          "upper": 70237023397
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 130746911,
+          "swapping_words_max": 151700664,
+          "preserving_words_max": 151700664,
+          "uniform_upper": 159589098528,
+          "upper": 148567424450
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1673962410,
+          "swapping_words_max": 1855258488,
+          "preserving_words_max": 1855258488,
+          "uniform_upper": 560288063376,
+          "upper": 532912355598
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21471463657,
+          "swapping_words_max": 23054005824,
+          "preserving_words_max": 23054005824,
+          "uniform_upper": 46108011648,
+          "upper": 44525469481
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 276206457046,
+          "swapping_words_max": 289976515416,
+          "preserving_words_max": 289976515416,
+          "uniform_upper": 579953030832,
+          "upper": 566182972462
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3558058340134,
+          "swapping_words_max": 3678781622016,
+          "preserving_words_max": 3678781622016,
+          "uniform_upper": 7357563244032,
+          "upper": 7236839962150
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45890644852445,
+          "swapping_words_max": 46950404915568,
+          "preserving_words_max": 46950404915568,
+          "uniform_upper": 93900809831136,
+          "upper": 92841049768013
+        }
+      ]
+    },
+    {
+      "slice": 16,
+      "upper": 100904966369713,
+      "uniform_upper": 102101466261344,
+      "population": 1019744590233600000,
+      "fraction": 9.895121517300522e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 472006704
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 20,
+          "preserving_words_max": 20,
+          "uniform_upper": 4720067040,
+          "upper": 2360033520
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 17,
+          "swapping_words_max": 145,
+          "preserving_words_max": 145,
+          "uniform_upper": 34220486040,
+          "upper": 19116271512
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 221,
+          "swapping_words_max": 872,
+          "preserving_words_max": 872,
+          "uniform_upper": 205794922944,
+          "upper": 128975831868
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3994,
+          "swapping_words_max": 7781,
+          "preserving_words_max": 7781,
+          "uniform_upper": 1103392486,
+          "upper": 834882825
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 53338,
+          "swapping_words_max": 76019,
+          "preserving_words_max": 76019,
+          "uniform_upper": 5212622830,
+          "upper": 4435004745
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 728759,
+          "swapping_words_max": 902451,
+          "preserving_words_max": 902451,
+          "uniform_upper": 20196853380,
+          "upper": 18253239900
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9571019,
+          "swapping_words_max": 11199576,
+          "preserving_words_max": 11199576,
+          "uniform_upper": 68563804272,
+          "upper": 63578791295
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 125223439,
+          "swapping_words_max": 140554320,
+          "preserving_words_max": 140554320,
+          "uniform_upper": 147863144640,
+          "upper": 139799101234
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1626098892,
+          "swapping_words_max": 1770337608,
+          "preserving_words_max": 1770337608,
+          "uniform_upper": 534641957616,
+          "upper": 512861911500
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21082387386,
+          "swapping_words_max": 22402024464,
+          "preserving_words_max": 22402024464,
+          "uniform_upper": 44804048928,
+          "upper": 43484411850
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 272874503070,
+          "swapping_words_max": 284830997856,
+          "preserving_words_max": 284830997856,
+          "uniform_upper": 569661995712,
+          "upper": 557705500926
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3530133302931,
+          "swapping_words_max": 3636755944512,
+          "preserving_words_max": 3636755944512,
+          "uniform_upper": 7273511889024,
+          "upper": 7166889247443
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45651086602879,
+          "swapping_words_max": 46594877528160,
+          "preserving_words_max": 46594877528160,
+          "uniform_upper": 93189755056320,
+          "upper": 92245964131039
+        }
+      ]
+    },
+    {
+      "slice": 17,
+      "upper": 100991326413504,
+      "uniform_upper": 102101466261344,
+      "population": 1019744590233600000,
+      "fraction": 9.903590308860497e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 4,
+          "preserving_words_max": 4,
+          "uniform_upper": 944013408,
+          "upper": 590008380
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 20,
+          "preserving_words_max": 20,
+          "uniform_upper": 4720067040,
+          "upper": 2478035196
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 46,
+          "swapping_words_max": 145,
+          "preserving_words_max": 145,
+          "uniform_upper": 34220486040,
+          "upper": 22538320116
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 391,
+          "swapping_words_max": 872,
+          "preserving_words_max": 872,
+          "uniform_upper": 205794922944,
+          "upper": 149036116788
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 5369,
+          "swapping_words_max": 7781,
+          "preserving_words_max": 7781,
+          "uniform_upper": 1103392486,
+          "upper": 932374450
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 61126,
+          "swapping_words_max": 76019,
+          "preserving_words_max": 76019,
+          "uniform_upper": 5212622830,
+          "upper": 4702016325
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 793198,
+          "swapping_words_max": 902451,
+          "preserving_words_max": 902451,
+          "uniform_upper": 20196853380,
+          "upper": 18974312310
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9938225,
+          "swapping_words_max": 11199576,
+          "preserving_words_max": 11199576,
+          "uniform_upper": 68563804272,
+          "upper": 64702808861
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 128164560,
+          "swapping_words_max": 140554320,
+          "preserving_words_max": 140554320,
+          "uniform_upper": 147863144640,
+          "upper": 141346130880
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1644478635,
+          "swapping_words_max": 1770337608,
+          "preserving_words_max": 1770337608,
+          "uniform_upper": 534641957616,
+          "upper": 515637252693
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21221557650,
+          "swapping_words_max": 22402024464,
+          "preserving_words_max": 22402024464,
+          "uniform_upper": 44804048928,
+          "upper": 43623582114
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 273801007161,
+          "swapping_words_max": 284830997856,
+          "preserving_words_max": 284830997856,
+          "uniform_upper": 569661995712,
+          "upper": 558632005017
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3537028425595,
+          "swapping_words_max": 3636755944512,
+          "preserving_words_max": 3636755944512,
+          "uniform_upper": 7273511889024,
+          "upper": 7173784370107
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45699235548755,
+          "swapping_words_max": 46594877528160,
+          "preserving_words_max": 46594877528160,
+          "uniform_upper": 93189755056320,
+          "upper": 92294113076915
+        }
+      ]
+    },
+    {
+      "slice": 18,
+      "upper": 103206207469603,
+      "uniform_upper": 106401942315168,
+      "population": 1019744590233600000,
+      "fraction": 0.00010120789897591988,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 26,
+          "preserving_words_max": 26,
+          "uniform_upper": 6136087152,
+          "upper": 3422048604
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 28,
+          "swapping_words_max": 202,
+          "preserving_words_max": 202,
+          "uniform_upper": 47672677104,
+          "upper": 27140385480
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 361,
+          "swapping_words_max": 1860,
+          "preserving_words_max": 1860,
+          "uniform_upper": 438966234720,
+          "upper": 262081722396
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4714,
+          "swapping_words_max": 13254,
+          "preserving_words_max": 13254,
+          "uniform_upper": 1879496724,
+          "upper": 1273985104
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 61281,
+          "swapping_words_max": 132996,
+          "preserving_words_max": 132996,
+          "uniform_upper": 9119535720,
+          "upper": 6660786945
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 771907,
+          "swapping_words_max": 1294131,
+          "preserving_words_max": 1294131,
+          "uniform_upper": 28962651780,
+          "upper": 23118965220
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9939014,
+          "swapping_words_max": 14791848,
+          "preserving_words_max": 14791848,
+          "uniform_upper": 90555693456,
+          "upper": 75701168582
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 127646780,
+          "swapping_words_max": 173149128,
+          "preserving_words_max": 173149128,
+          "uniform_upper": 182152882656,
+          "upper": 158218647608
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1646708358,
+          "swapping_words_max": 2059499472,
+          "preserving_words_max": 2059499472,
+          "uniform_upper": 621968840544,
+          "upper": 559637382330
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21239818895,
+          "swapping_words_max": 24956074560,
+          "preserving_words_max": 24956074560,
+          "uniform_upper": 49912149120,
+          "upper": 46195893455
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 274273485067,
+          "swapping_words_max": 307261283496,
+          "preserving_words_max": 307261283496,
+          "uniform_upper": 614522566992,
+          "upper": 581534768563
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3542252224874,
+          "swapping_words_max": 3833578227504,
+          "preserving_words_max": 3833578227504,
+          "uniform_upper": 7667156455008,
+          "upper": 7375830452378
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45763922740842,
+          "swapping_words_max": 48319580495280,
+          "preserving_words_max": 48319580495280,
+          "uniform_upper": 96639160990560,
+          "upper": 94083503236122
+        }
+      ]
+    },
+    {
+      "slice": 19,
+      "upper": 103813577081897,
+      "uniform_upper": 106401942315168,
+      "population": 1019744590233600000,
+      "fraction": 0.00010180350852179142,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 12,
+          "preserving_words_max": 12,
+          "uniform_upper": 2832040224,
+          "upper": 1416020112
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 10,
+          "swapping_words_max": 26,
+          "preserving_words_max": 26,
+          "uniform_upper": 6136087152,
+          "upper": 4248060336
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 68,
+          "swapping_words_max": 202,
+          "preserving_words_max": 202,
+          "uniform_upper": 47672677104,
+          "upper": 31860452520
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 742,
+          "swapping_words_max": 1860,
+          "preserving_words_max": 1860,
+          "uniform_upper": 438966234720,
+          "upper": 307040360952
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 7211,
+          "swapping_words_max": 13254,
+          "preserving_words_max": 13254,
+          "uniform_upper": 1879496724,
+          "upper": 1451029895
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 82886,
+          "swapping_words_max": 132996,
+          "preserving_words_max": 132996,
+          "uniform_upper": 9119535720,
+          "upper": 7401514370
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 945684,
+          "swapping_words_max": 1294131,
+          "preserving_words_max": 1294131,
+          "uniform_upper": 28962651780,
+          "upper": 25063529850
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 11415340,
+          "swapping_words_max": 14791848,
+          "preserving_words_max": 14791848,
+          "uniform_upper": 90555693456,
+          "upper": 80220202468
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 139739835,
+          "swapping_words_max": 173149128,
+          "preserving_words_max": 173149128,
+          "uniform_upper": 182152882656,
+          "upper": 164579594538
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1747097293,
+          "swapping_words_max": 2059499472,
+          "preserving_words_max": 2059499472,
+          "uniform_upper": 621968840544,
+          "upper": 574796111515
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 22068988023,
+          "swapping_words_max": 24956074560,
+          "preserving_words_max": 24956074560,
+          "uniform_upper": 49912149120,
+          "upper": 47025062583
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 281121008196,
+          "swapping_words_max": 307261283496,
+          "preserving_words_max": 307261283496,
+          "uniform_upper": 614522566992,
+          "upper": 588382291692
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3598667466975,
+          "swapping_words_max": 3833578227504,
+          "preserving_words_max": 3833578227504,
+          "uniform_upper": 7667156455008,
+          "upper": 7432245694479
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 46227794654603,
+          "swapping_words_max": 48319580495280,
+          "preserving_words_max": 48319580495280,
+          "uniform_upper": 96639160990560,
+          "upper": 94547375149883
+        }
+      ]
+    },
+    {
+      "slice": 20,
+      "upper": 100406595148698,
+      "uniform_upper": 100967578759728,
+      "population": 1019744590233600000,
+      "fraction": 9.846249355997777e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 8,
+          "preserving_words_max": 8,
+          "uniform_upper": 1888026816,
+          "upper": 944013408
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 48,
+          "preserving_words_max": 48,
+          "uniform_upper": 11328160896,
+          "upper": 5664080448
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 17,
+          "swapping_words_max": 252,
+          "preserving_words_max": 252,
+          "uniform_upper": 59472844704,
+          "upper": 31742450844
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 276,
+          "swapping_words_max": 1680,
+          "preserving_words_max": 1680,
+          "uniform_upper": 396485631360,
+          "upper": 230811278256
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3981,
+          "swapping_words_max": 13776,
+          "preserving_words_max": 13776,
+          "uniform_upper": 1953519456,
+          "upper": 1259024571
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 55881,
+          "swapping_words_max": 117312,
+          "preserving_words_max": 117312,
+          "uniform_upper": 8044083840,
+          "upper": 5937922005
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 743907,
+          "swapping_words_max": 1140840,
+          "preserving_words_max": 1140840,
+          "uniform_upper": 25531999200,
+          "upper": 21090318930
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9727321,
+          "swapping_words_max": 12267504,
+          "preserving_words_max": 12267504,
+          "uniform_upper": 75101659488,
+          "upper": 67326159325
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 126309289,
+          "swapping_words_max": 142691910,
+          "preserving_words_max": 142691910,
+          "uniform_upper": 150111889320,
+          "upper": 141494630674
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1636239718,
+          "swapping_words_max": 1740668970,
+          "preserving_words_max": 1740668970,
+          "uniform_upper": 525682028940,
+          "upper": 509913211888
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21163672795,
+          "swapping_words_max": 21849698808,
+          "preserving_words_max": 21849698808,
+          "uniform_upper": 43699397616,
+          "upper": 43013371603
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 273589452223,
+          "swapping_words_max": 278228941164,
+          "preserving_words_max": 278228941164,
+          "uniform_upper": 556457882328,
+          "upper": 551818393387
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3536145604089,
+          "swapping_words_max": 3570673344669,
+          "preserving_words_max": 3570673344669,
+          "uniform_upper": 7141346689338,
+          "upper": 7106818948758
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45703523871388,
+          "swapping_words_max": 45984883468185,
+          "preserving_words_max": 45984883468185,
+          "uniform_upper": 91969766936370,
+          "upper": 91688407339573
+        }
+      ]
+    },
+    {
+      "slice": 21,
+      "upper": 100311538512803,
+      "uniform_upper": 100967578759728,
+      "population": 1019744590233600000,
+      "fraction": 9.836927743821023e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 8,
+          "preserving_words_max": 8,
+          "uniform_upper": 1888026816,
+          "upper": 944013408
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 48,
+          "preserving_words_max": 48,
+          "uniform_upper": 11328160896,
+          "upper": 5664080448
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 21,
+          "swapping_words_max": 252,
+          "preserving_words_max": 252,
+          "uniform_upper": 59472844704,
+          "upper": 32214457548
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 285,
+          "swapping_words_max": 1680,
+          "preserving_words_max": 1680,
+          "uniform_upper": 396485631360,
+          "upper": 231873293340
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4103,
+          "swapping_words_max": 13776,
+          "preserving_words_max": 13776,
+          "uniform_upper": 1953519456,
+          "upper": 1267674737
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 54797,
+          "swapping_words_max": 117312,
+          "preserving_words_max": 117312,
+          "uniform_upper": 8044083840,
+          "upper": 5900757065
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 728554,
+          "swapping_words_max": 1140840,
+          "preserving_words_max": 1140840,
+          "uniform_upper": 25531999200,
+          "upper": 20918518860
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9556581,
+          "swapping_words_max": 12267504,
+          "preserving_words_max": 12267504,
+          "uniform_upper": 75101659488,
+          "upper": 66803524185
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 124680256,
+          "swapping_words_max": 142691910,
+          "preserving_words_max": 142691910,
+          "uniform_upper": 150111889320,
+          "upper": 140637759316
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1621193464,
+          "swapping_words_max": 1740668970,
+          "preserving_words_max": 1740668970,
+          "uniform_upper": 525682028940,
+          "upper": 507641227534
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 21031301210,
+          "swapping_words_max": 21849698808,
+          "preserving_words_max": 21849698808,
+          "uniform_upper": 43699397616,
+          "upper": 42881000018
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 272442346945,
+          "swapping_words_max": 278228941164,
+          "preserving_words_max": 278228941164,
+          "uniform_upper": 556457882328,
+          "upper": 550671288109
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3526397358846,
+          "swapping_words_max": 3570673344669,
+          "preserving_words_max": 3570673344669,
+          "uniform_upper": 7141346689338,
+          "upper": 7097070703515
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45621812741507,
+          "swapping_words_max": 45984883468185,
+          "preserving_words_max": 45984883468185,
+          "uniform_upper": 91969766936370,
+          "upper": 91606696209692
+        }
+      ]
+    },
+    {
+      "slice": 22,
+      "upper": 100070019039570,
+      "uniform_upper": 100828334499646,
+      "population": 1019744590233600000,
+      "fraction": 9.813243433499977e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 6,
+          "preserving_words_max": 6,
+          "uniform_upper": 1416020112,
+          "upper": 708010056
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 19,
+          "preserving_words_max": 19,
+          "uniform_upper": 4484063688,
+          "upper": 2242031844
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 19,
+          "swapping_words_max": 159,
+          "preserving_words_max": 159,
+          "uniform_upper": 37524532968,
+          "upper": 21004298328
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 193,
+          "swapping_words_max": 997,
+          "preserving_words_max": 997,
+          "uniform_upper": 235295341944,
+          "upper": 140421994440
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 3760,
+          "swapping_words_max": 8987,
+          "preserving_words_max": 8987,
+          "uniform_upper": 1274410522,
+          "upper": 903800541
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 49532,
+          "swapping_words_max": 82812,
+          "preserving_words_max": 82812,
+          "uniform_upper": 5678418840,
+          "upper": 4537414040
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 697385,
+          "swapping_words_max": 937725,
+          "preserving_words_max": 937725,
+          "uniform_upper": 20986285500,
+          "upper": 18296880900
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9215387,
+          "swapping_words_max": 10894404,
+          "preserving_words_max": 10894404,
+          "uniform_upper": 66695541288,
+          "upper": 61556070251
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 122276606,
+          "swapping_words_max": 135383734,
+          "preserving_words_max": 135383734,
+          "uniform_upper": 142423688168,
+          "upper": 135529338840
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1597768091,
+          "swapping_words_max": 1700663122,
+          "preserving_words_max": 1700663122,
+          "uniform_upper": 513600262844,
+          "upper": 498063113163
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20840033690,
+          "swapping_words_max": 21698658992,
+          "preserving_words_max": 21698658992,
+          "uniform_upper": 43397317984,
+          "upper": 42538692682
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 270685581847,
+          "swapping_words_max": 278071500568,
+          "preserving_words_max": 278071500568,
+          "uniform_upper": 556143001136,
+          "upper": 548757082415
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3511242821018,
+          "swapping_words_max": 3573966471062,
+          "preserving_words_max": 3573966471062,
+          "uniform_upper": 7147932942124,
+          "upper": 7085209292080
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45484509683726,
+          "swapping_words_max": 46025387331236,
+          "preserving_words_max": 46025387331236,
+          "uniform_upper": 92050774662472,
+          "upper": 91509897014962
+        }
+      ]
+    },
+    {
+      "slice": 23,
+      "upper": 100097313471473,
+      "uniform_upper": 100828334499646,
+      "population": 1019744590233600000,
+      "fraction": 9.815920028420354e-05,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 118001676
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 2,
+          "preserving_words_max": 2,
+          "uniform_upper": 472006704,
+          "upper": 236003352
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 6,
+          "preserving_words_max": 6,
+          "uniform_upper": 1416020112,
+          "upper": 708010056
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 19,
+          "preserving_words_max": 19,
+          "uniform_upper": 4484063688,
+          "upper": 2242031844
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 23,
+          "swapping_words_max": 159,
+          "preserving_words_max": 159,
+          "uniform_upper": 37524532968,
+          "upper": 21476305032
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 252,
+          "swapping_words_max": 997,
+          "preserving_words_max": 997,
+          "uniform_upper": 235295341944,
+          "upper": 147384093324
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 4072,
+          "swapping_words_max": 8987,
+          "preserving_words_max": 8987,
+          "uniform_upper": 1274410522,
+          "upper": 925922277
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 51619,
+          "swapping_words_max": 82812,
+          "preserving_words_max": 82812,
+          "uniform_upper": 5678418840,
+          "upper": 4608966835
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 712179,
+          "swapping_words_max": 937725,
+          "preserving_words_max": 937725,
+          "uniform_upper": 20986285500,
+          "upper": 18462425760
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 9349153,
+          "swapping_words_max": 10894404,
+          "preserving_words_max": 10894404,
+          "uniform_upper": 66695541288,
+          "upper": 61965527977
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 123027143,
+          "swapping_words_max": 135383734,
+          "preserving_words_max": 135383734,
+          "uniform_upper": 142423688168,
+          "upper": 135924121302
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1603843467,
+          "swapping_words_max": 1700663122,
+          "preserving_words_max": 1700663122,
+          "uniform_upper": 513600262844,
+          "upper": 498980494939
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 20878958677,
+          "swapping_words_max": 21698658992,
+          "preserving_words_max": 21698658992,
+          "uniform_upper": 43397317984,
+          "upper": 42577617669
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 270987660922,
+          "swapping_words_max": 278071500568,
+          "preserving_words_max": 278071500568,
+          "uniform_upper": 556143001136,
+          "upper": 549059161490
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3513257051680,
+          "swapping_words_max": 3573966471062,
+          "preserving_words_max": 3573966471062,
+          "uniform_upper": 7147932942124,
+          "upper": 7087223522742
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 45500033933962,
+          "swapping_words_max": 46025387331236,
+          "preserving_words_max": 46025387331236,
+          "uniform_upper": 92050774662472,
+          "upper": 91525421265198
+        }
+      ]
+    }
+  ],
+  "native_seconds": 13.637,
+  "total_seconds": 14.073,
+  "scope": "One frozen frame-zero diagonal source; arbitrary additive right suffix and any paired symmetry. All side-swapping inputs relaxed to the most favorable balanced palette separately at each length. No seam discount or other source atlas."
+}

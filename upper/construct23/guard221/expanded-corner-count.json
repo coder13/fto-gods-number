@@ -1,0 +1,13 @@
+{
+  "literal_states": 322,
+  "image_counts": [
+    92736,
+    92736
+  ],
+  "image_overlap": 0,
+  "distinct_full_states": 185472,
+  "stabilizer_histogram": {
+    "1": 322
+  },
+  "sha256_sorted_states": "8dc48dd38983c262655b635bd6bc6548963fe01293ac2e2d14f56f3159a17937"
+}

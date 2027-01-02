@@ -1,0 +1,13 @@
+{
+  "table_sha256": "bf7fb05d69c5271d69bf2b13199d112e25246efdae061602617ce1b4e9b5f58a",
+  "distinct_replayed_scores": 28786,
+  "head_lengths": {
+    "5": 2780,
+    "6": 9043,
+    "7": 11499,
+    "8": 5464
+  },
+  "fixed_frame_states": 26860792320,
+  "excluded": "named archive, all <=4-turn and all A<=4/B/A/B scores",
+  "scope": "native replay; no symmetry or longer-family overlap claim"
+}

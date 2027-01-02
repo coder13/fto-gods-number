@@ -1,0 +1,136 @@
+{
+  "0": {
+    "full_zero": 33100,
+    "full_mixed": 30236,
+    "matched_pipeline_overlap": 918,
+    "modes": {
+      "full": {
+        "blocks": 63336,
+        "missing_vs_full": 0,
+        "missing_zero": 0,
+        "missing_mixed": 0,
+        "mixed_after_full_zero_and_matched_pipeline": 29318,
+        "missing_mixed_after_matched_pipeline": 0,
+        "generation_seconds": 55.93,
+        "mixed_audit_seconds": 7.6
+      },
+      "short": {
+        "blocks": 35281,
+        "missing_vs_full": 28055,
+        "missing_zero": 28038,
+        "missing_mixed": 17,
+        "mixed_after_full_zero_and_matched_pipeline": 29302,
+        "missing_mixed_after_matched_pipeline": 16,
+        "generation_seconds": 12.86,
+        "mixed_audit_seconds": 6.01
+      },
+      "degree": {
+        "blocks": 32752,
+        "missing_vs_full": 30584,
+        "missing_zero": 30558,
+        "missing_mixed": 26,
+        "mixed_after_full_zero_and_matched_pipeline": 29296,
+        "missing_mixed_after_matched_pipeline": 22,
+        "generation_seconds": 6.54,
+        "mixed_audit_seconds": 4.72
+      },
+      "aa-plus": {
+        "blocks": 50087,
+        "missing_vs_full": 13249,
+        "missing_zero": 13234,
+        "missing_mixed": 15,
+        "mixed_after_full_zero_and_matched_pipeline": 29303,
+        "missing_mixed_after_matched_pipeline": 15,
+        "generation_seconds": 20.72,
+        "mixed_audit_seconds": 5.05
+      },
+      "depth": {
+        "blocks": 63307,
+        "missing_vs_full": 29,
+        "missing_zero": 12,
+        "missing_mixed": 17,
+        "mixed_after_full_zero_and_matched_pipeline": 29302,
+        "missing_mixed_after_matched_pipeline": 16,
+        "generation_seconds": 11.71,
+        "mixed_audit_seconds": 5.05
+      },
+      "depth-degree": {
+        "blocks": 63295,
+        "missing_vs_full": 41,
+        "missing_zero": 15,
+        "missing_mixed": 26,
+        "mixed_after_full_zero_and_matched_pipeline": 29296,
+        "missing_mixed_after_matched_pipeline": 22,
+        "generation_seconds": 15.15,
+        "mixed_audit_seconds": 10.97
+      }
+    }
+  },
+  "1": {
+    "full_zero": 31951,
+    "full_mixed": 30317,
+    "matched_pipeline_overlap": 948,
+    "modes": {
+      "full": {
+        "blocks": 62268,
+        "missing_vs_full": 0,
+        "missing_zero": 0,
+        "missing_mixed": 0,
+        "mixed_after_full_zero_and_matched_pipeline": 29369,
+        "missing_mixed_after_matched_pipeline": 0,
+        "generation_seconds": 36.83,
+        "mixed_audit_seconds": 4.1
+      },
+      "short": {
+        "blocks": 35196,
+        "missing_vs_full": 27072,
+        "missing_zero": 27061,
+        "missing_mixed": 11,
+        "mixed_after_full_zero_and_matched_pipeline": 29358,
+        "missing_mixed_after_matched_pipeline": 11,
+        "generation_seconds": 7.57,
+        "mixed_audit_seconds": 4.58
+      },
+      "degree": {
+        "blocks": 32754,
+        "missing_vs_full": 29514,
+        "missing_zero": 29491,
+        "missing_mixed": 23,
+        "mixed_after_full_zero_and_matched_pipeline": 29346,
+        "missing_mixed_after_matched_pipeline": 23,
+        "generation_seconds": 7.78,
+        "mixed_audit_seconds": 5.16
+      },
+      "aa-plus": {
+        "blocks": 49489,
+        "missing_vs_full": 12779,
+        "missing_zero": 12768,
+        "missing_mixed": 11,
+        "mixed_after_full_zero_and_matched_pipeline": 29358,
+        "missing_mixed_after_matched_pipeline": 11,
+        "generation_seconds": 24.32,
+        "mixed_audit_seconds": 5.17
+      },
+      "depth": {
+        "blocks": 62236,
+        "missing_vs_full": 32,
+        "missing_zero": 21,
+        "missing_mixed": 11,
+        "mixed_after_full_zero_and_matched_pipeline": 29358,
+        "missing_mixed_after_matched_pipeline": 11,
+        "generation_seconds": 11.26,
+        "mixed_audit_seconds": 5.18
+      },
+      "depth-degree": {
+        "blocks": 62220,
+        "missing_vs_full": 48,
+        "missing_zero": 25,
+        "missing_mixed": 23,
+        "mixed_after_full_zero_and_matched_pipeline": 29346,
+        "missing_mixed_after_matched_pipeline": 23,
+        "generation_seconds": 14.21,
+        "mixed_audit_seconds": 5.98
+      }
+    }
+  }
+}

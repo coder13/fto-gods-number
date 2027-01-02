@@ -1,0 +1,32 @@
+{
+  "replay": [
+    {
+      "slice": 6,
+      "replayed": 2,
+      "overlap": 2,
+      "new23": 0,
+      "new21": 0
+    },
+    {
+      "slice": 23,
+      "replayed": 1,
+      "overlap": 0,
+      "new23": 1,
+      "new21": 0
+    }
+  ],
+  "planted_controls": [
+    {
+      "side": 0,
+      "known": 10,
+      "recovered": 10
+    },
+    {
+      "side": 1,
+      "known": 10,
+      "recovered": 10
+    }
+  ],
+  "seconds": 4.078,
+  "scope": "Independent physical replay and overlap audit. Planted positives check the chosen tuple join, not completeness across six-run tuples."
+}

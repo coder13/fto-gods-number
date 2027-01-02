@@ -1,0 +1,6055 @@
+{
+  "slice_population": 1019744590233600000,
+  "rows": [
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 58097139045
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 256422127823702
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7833640466714307
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82879463027963483
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 491323858948547782
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1968137223420364168
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5827373026552993539
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13548135414015514521
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25692080387371880965
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41027211869366326426
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56676262773462626654
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69625163944554157112
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78257033062595236062
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82841206150613785535
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84737499954129162681
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85327667940222605517
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85457676579181718814
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85475770983473906456
+    },
+    {
+      "slice": 0,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85476966854628605106
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 66576318628
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3606414701228867
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 202325366001743946
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3009590863812900337
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23106303051099963347
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114909135883633748702
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412542774328078523341
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1144656259778046762796
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2560047046181299612280
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4766968867936579037028
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7578365227374256051211
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10530105178312629373310
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13087348929474526989199
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14911260287046124311855
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15972747349475263316637
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16469737367372155272712
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16652542961058566758885
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16703476205682245212865
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16713583710419059102903
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16714857481164911211643
+    },
+    {
+      "slice": 0,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16714934085635827766585
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 58097139045
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 256422127823702
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7833640466714307
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82879463027963483
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 491323858948547782
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1968137223420364168
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5827373026552993539
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13548135414015514521
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25692080387371880965
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41027211869366326426
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56676262773462626654
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69625163944554157112
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78257033062595236062
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82841206150613785535
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84737499954129162681
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85327667940222605517
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85457676579181718814
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85475770983473906456
+    },
+    {
+      "slice": 1,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85476966854628605106
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 66576318628
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3606414701228867
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 202325366001743946
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3009590863812900337
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23106303051099963347
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114909135883633748702
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412542774328078523341
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1144656259778046762796
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2560047046181299612280
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4766968867936579037028
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7578365227374256051211
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10530105178312629373310
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13087348929474526989199
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14911260287046124311855
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15972747349475263316637
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16469737367372155272712
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16652542961058566758885
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16703476205682245212865
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16713583710419059102903
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16714857481164911211643
+    },
+    {
+      "slice": 1,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16714934085635827766585
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 20102162857
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 243409609809038
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7724217522082496
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 81788027156007001
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 487659258848645486
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1953180359735652682
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5797548351713082740
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13480607667505189473
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25591027342197096988
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40874925480023994591
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56489671525301387123
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69404321517685169602
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78019369423729742204
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82592732349694766893
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84485281171347778966
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85074021213578132045
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85203738976058982253
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85221783300726486536
+    },
+    {
+      "slice": 2,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85222975850893340893
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 23196212263
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3432163759245494
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 199376639417581242
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2986785104280238333
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23009960922362522751
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114375863133333571193
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 411348807729464988394
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1141304668106512047032
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2554489824142136772804
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4757134581127755158175
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7565229029349582282238
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10512734284532501014631
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13067486016495965859843
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14889242292864770815904
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15949768501341817194529
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16446208994464725803077
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16628842685397265776315
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16679716858062978239558
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16689813353175483416623
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16691085395364617980615
+    },
+    {
+      "slice": 2,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16691161894287756606540
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 20102162857
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 243409609809038
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7724217522082496
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 81788027156007001
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 487659258848645486
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1953180359735652682
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5797548351713082740
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13480607667505189473
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25591027342197096988
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40874925480023994591
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56489671525301387123
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69404321517685169602
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78019369423729742204
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82592732349694766893
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84485281171347778966
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85074021213578132045
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85203738976058982253
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85221783300726486536
+    },
+    {
+      "slice": 3,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85222975850893340893
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 23196212263
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3432163759245494
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 199376639417581242
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2986785104280238333
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23009960922362522751
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114375863133333571193
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 411348807729464988394
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1141304668106512047032
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2554489824142136772804
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4757134581127755158175
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7565229029349582282238
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10512734284532501014631
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13067486016495965859843
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14889242292864770815904
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15949768501341817194529
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16446208994464725803077
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16628842685397265776315
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16679716858062978239558
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16689813353175483416623
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16691085395364617980615
+    },
+    {
+      "slice": 3,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16691161894287756606540
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 48400253332
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 280546266219558
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7847659520241603
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82268785533847241
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 490445385151047725
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1959432634552285405
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5814661085124961664
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13510162908102302412
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25642649515701777484
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40943860077641532295
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56579642860381901212
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69506601620296796764
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78131457119473504099
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82709005459484524521
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84603697559671328573
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85193029213604301041
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85322913096679684923
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85340980910566125118
+    },
+    {
+      "slice": 4,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85342175394123917618
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 56018103093
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3924800552030025
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201936778940751447
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2996333593293667109
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23090153497947826537
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114585586409945211756
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412058857552902401271
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1142680644048870459208
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2557348759313621349052
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4761339677063993867555
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7571466970026284994638
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10520380880368918361401
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13076572113382715390725
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14899082928526261188116
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15960142404277448768615
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16456786398966258648967
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16639513083331677170028
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16690410967144307904405
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16700513421642989434045
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16701786199117192028530
+    },
+    {
+      "slice": 4,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16701862756484350658745
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 48400253332
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 280546266219558
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7847659520241603
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82268785533847241
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 490445385151047725
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1959432634552285405
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5814661085124961664
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13510162908102302412
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25642649515701777484
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40943860077641532295
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56579642860381901212
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69506601620296796764
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78131457119473504099
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82709005459484524521
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84603697559671328573
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85193029213604301041
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85322913096679684923
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85340980910566125118
+    },
+    {
+      "slice": 5,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85342175394123917618
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 56018103093
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3924800552030025
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201936778940751447
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2996333593293667109
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23090153497947826537
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114585586409945211756
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412058857552902401271
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1142680644048870459208
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2557348759313621349052
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4761339677063993867555
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7571466970026284994638
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10520380880368918361401
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13076572113382715390725
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14899082928526261188116
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15960142404277448768615
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16456786398966258648967
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16639513083331677170028
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16690410967144307904405
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16700513421642989434045
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16701786199117192028530
+    },
+    {
+      "slice": 5,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16701862756484350658745
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 50565032694
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 257270719499859
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8024720885673349
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83761859465259416
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 498766517095664045
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1986091950681756876
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5880958449086745359
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13640351947013603849
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25859119333587343997
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41251848942955815914
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56970965130809407612
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69961380849596522423
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78626813507497437584
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83225225979439797172
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85128804700585168218
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85721088083939173890
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85851694429978391279
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85869872533628331135
+    },
+    {
+      "slice": 6,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85871075670736147349
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 59559298015
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3589201298870075
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204678812292927583
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3025947404852288539
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23316001517198570120
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115480407383342302474
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414756612282255078439
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148875075885341969281
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2569182921727004917958
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4780461228756423532799
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7598560771835375874520
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10554896794548608162597
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13116932323274567883298
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14943338082890693930928
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16006584417043743852714
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16504259996075276007023
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16687378781554317235484
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16738392408551173564462
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16748520210294914572889
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16749796649667058430297
+    },
+    {
+      "slice": 6,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16749873464079800432877
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 50565032694
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 257270719499859
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8024720885673349
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83761859465259416
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 498766517095664045
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1986091950681756876
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5880958449086745359
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13640351947013603849
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25859119333587343997
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41251848942955815914
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56970965130809407612
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69961380849596522423
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78626813507497437584
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83225225979439797172
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85128804700585168218
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85721088083939173890
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85851694429978391279
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85869872533628331135
+    },
+    {
+      "slice": 7,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85871075670736147349
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 59559298015
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3589201298870075
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204678812292927583
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3025947404852288539
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23316001517198570120
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115480407383342302474
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414756612282255078439
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148875075885341969281
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2569182921727004917958
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4780461228756423532799
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7598560771835375874520
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10554896794548608162597
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13116932323274567883298
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14943338082890693930928
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16006584417043743852714
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16504259996075276007023
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16687378781554317235484
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16738392408551173564462
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16748520210294914572889
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16749796649667058430297
+    },
+    {
+      "slice": 7,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16749873464079800432877
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 41922945392
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 254991665008381
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7765595915265854
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82230725084075488
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 490274593485893236
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1961195711961932934
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5817899466255416121
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13521438354503425197
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25658330422822056773
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40970915235974868239
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56611778474485801918
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69546230359036286645
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78173527891083796234
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82753239450573214621
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84648434364426250242
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85238015154173085006
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85367929470887265294
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85386003514276267560
+    },
+    {
+      "slice": 8,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85387198235812948868
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 48330910575
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3602837400993722
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 200554639840049137
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2994906769169137938
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23084679966429317294
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114658759622267025607
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412208147527688019188
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1143326597054335834598
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2558334869363088321656
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4763367726932977274997
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7574072745345522748081
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10524028562347935365589
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13080670603382952383322
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14903700149890955612104
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15964933828952567530715
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16461703743713959879105
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16644459719639318233384
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16695369655339115362976
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16705473779818131685648
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16706746862182964247522
+    },
+    {
+      "slice": 8,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16706823431910570737043
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 41922945392
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 254991665008381
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7765595915265854
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82230725084075488
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 490274593485893236
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1961195711961932934
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5817899466255416121
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13521438354503425197
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25658330422822056773
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 40970915235974868239
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56611778474485801918
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69546230359036286645
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78173527891083796234
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82753239450573214621
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84648434364426250242
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85238015154173085006
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85367929470887265294
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85386003514276267560
+    },
+    {
+      "slice": 9,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85387198235812948868
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 48330910575
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3602837400993722
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 200554639840049137
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2994906769169137938
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23084679966429317294
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114658759622267025607
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412208147527688019188
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1143326597054335834598
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2558334869363088321656
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4763367726932977274997
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7574072745345522748081
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10524028562347935365589
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13080670603382952383322
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14903700149890955612104
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15964933828952567530715
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16461703743713959879105
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16644459719639318233384
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16695369655339115362976
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16705473779818131685648
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16706746862182964247522
+    },
+    {
+      "slice": 9,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16706823431910570737043
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 50984428281
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 270750100400419
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8011119399905447
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 84178257171622736
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 497181487170217850
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1985944593036607531
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5871500589408715803
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13632818890077505043
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25832295693565461774
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41225164680485446047
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56928295755025325517
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69917302217845285403
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78574999319130940466
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83172461274217349374
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85074432290595898721
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85666473959850531112
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85796933401176463500
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85815098595008783442
+    },
+    {
+      "slice": 10,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85816299881382013517
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 58283805417
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3746537971770008
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204608802913552711
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3038811565047580308
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23275003497936368493
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115516805647148387725
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414375345524365786251
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148692624974513462984
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2567822320595176912258
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4779305659949792536607
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7595975726482133149617
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10552377526348507449327
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13113435451681816936680
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14939807307901583871955
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16002719873208327326080
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16500363589645377299891
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16683421349972690528200
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16734428489226918415985
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16744552250494981740707
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16745828338845249959562
+    },
+    {
+      "slice": 10,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16745905104354661783503
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 50984428281
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 270750100400419
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8011119399905447
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 84178257171622736
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 497181487170217850
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1985944593036607531
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5871500589408715803
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13632818890077505043
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25832295693565461774
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41225164680485446047
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56928295755025325517
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69917302217845285403
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78574999319130940466
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83172461274217349374
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85074432290595898721
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85666473959850531112
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85796933401176463500
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85815098595008783442
+    },
+    {
+      "slice": 11,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85816299881382013517
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 58283805417
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3746537971770008
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204608802913552711
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3038811565047580308
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23275003497936368493
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115516805647148387725
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414375345524365786251
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148692624974513462984
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2567822320595176912258
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4779305659949792536607
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7595975726482133149617
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10552377526348507449327
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13113435451681816936680
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14939807307901583871955
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16002719873208327326080
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16500363589645377299891
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16683421349972690528200
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16734428489226918415985
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16744552250494981740707
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16745828338845249959562
+    },
+    {
+      "slice": 11,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16745905104354661783503
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 72412609551
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 295397921811572
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8012415499295527
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 84112663506874888
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 496454250925488188
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1983353481408054146
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5864381774533569741
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13618469398118831825
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25807430163371137486
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41189594062094704137
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56882525529307528479
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69863545658194348516
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78516092509531190830
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83110814221425119293
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85011602012503101134
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85603201883076382017
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85733555997961937362
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85751703428434654557
+    },
+    {
+      "slice": 12,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85752903298576644437
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 85954671743
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 4114395026821272
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204815506942043005
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3037272680591774201
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23252141981005295902
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115434180683284752929
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414075804999058594740
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148033573692897925794
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2566463900060153630296
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4777156935495503920373
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7592849101013822995242
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10548409160130930470270
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13108744045240990630974
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14934660206386269125551
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15997299451157185828171
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16494812990437816704405
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16677819745116785765258
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16728811245680548699746
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16738931480639588553378
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16740207001568565063392
+    },
+    {
+      "slice": 12,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16740283727925978894467
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 72412609551
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 295397921811572
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8012415499295527
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 84112663506874888
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 496454250925488188
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1983353481408054146
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5864381774533569741
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13618469398118831825
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25807430163371137486
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41189594062094704137
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56882525529307528479
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69863545658194348516
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78516092509531190830
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83110814221425119293
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85011602012503101134
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85603201883076382017
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85733555997961937362
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85751703428434654557
+    },
+    {
+      "slice": 13,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85752903298576644437
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 85954671743
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 4114395026821272
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204815506942043005
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3037272680591774201
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23252141981005295902
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115434180683284752929
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414075804999058594740
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148033573692897925794
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2566463900060153630296
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4777156935495503920373
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7592849101013822995242
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10548409160130930470270
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13108744045240990630974
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14934660206386269125551
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15997299451157185828171
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16494812990437816704405
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16677819745116785765258
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16728811245680548699746
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16738931480639588553378
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16740207001568565063392
+    },
+    {
+      "slice": 13,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16740283727925978894467
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 34722820713
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 262769477050650
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7851630093873061
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83674825362845231
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 494627305552446831
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1980429293310884079
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5856649884690764180
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13607169773725489657
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25787863919365222302
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41165664453918350958
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56851127027587972813
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69828839262527823802
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78478164948597545755
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83071853625534948737
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84971996867913087530
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85563466361476353613
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85693779315164904791
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85711923049683754997
+    },
+    {
+      "slice": 14,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85713122620125691409
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 40012557805
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3684243440008036
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201670349266602004
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3026881163666576689
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23196653649607890866
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115331277935725900494
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413742110973312547275
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1147523792488233478840
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2565370195659542963307
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4775736735170107298451
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7590668729753712315635
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10545861373317567145750
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13105682918884996863925
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14931404279165197374655
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15993860692306548437517
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16491322082741454345952
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16674299593574593538293
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16725285718320419661270
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16735404343217475827254
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16736679730471266279906
+    },
+    {
+      "slice": 14,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16736756444119956226695
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 34722820713
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 262769477050650
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7851630093873061
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83674825362845231
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 494627305552446831
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1980429293310884079
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5856649884690764180
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13607169773725489657
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25787863919365222302
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41165664453918350958
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56851127027587972813
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69828839262527823802
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78478164948597545755
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83071853625534948737
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84971996867913087530
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85563466361476353613
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85693779315164904791
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85711923049683754997
+    },
+    {
+      "slice": 15,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85713122620125691409
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 40012557805
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3684243440008036
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201670349266602004
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3026881163666576689
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23196653649607890866
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115331277935725900494
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413742110973312547275
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1147523792488233478840
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2565370195659542963307
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4775736735170107298451
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7590668729753712315635
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10545861373317567145750
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13105682918884996863925
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14931404279165197374655
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15993860692306548437517
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16491322082741454345952
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16674299593574593538293
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16725285718320419661270
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16735404343217475827254
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16736679730471266279906
+    },
+    {
+      "slice": 15,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16736756444119956226695
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 36110689060
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 255898474358551
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7867255945046158
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83087485003798391
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 493511349368803768
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1973069806282855293
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5843595577194968790
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13574792566562459389
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25741218927587426874
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41092398970170098458
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56762545764912944938
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69722790402833360802
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78364285441512264808
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82952338606222841145
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84850654395348658202
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85441364532240174638
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85571525105403618168
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85589640166074324069
+    },
+    {
+      "slice": 16,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85590837764669845920
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 41844767333
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3593371620161474
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 202047008410062996
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3013565676291898456
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23173198214393371658
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115076092205123872798
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413253309963198348920
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1145944515101355827951
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2562908177389625656492
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4771107644325869964794
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7584643743595238839554
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10537727433349482433224
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13096458644086970050045
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14921101218992982073741
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15983124828255215276260
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16480310853037081906267
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16663207790905870753152
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16714163496625494066131
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16724276656373735922129
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16725551120116022977544
+    },
+    {
+      "slice": 16,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16725627777783067302234
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 36110689060
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 255898474358551
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7867255945046158
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83087485003798391
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 493511349368803768
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1973069806282855293
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5843595577194968790
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13574792566562459389
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25741218927587426874
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41092398970170098458
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56762545764912944938
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69722790402833360802
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78364285441512264808
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82952338606222841145
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84850654395348658202
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85441364532240174638
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85571525105403618168
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85589640166074324069
+    },
+    {
+      "slice": 17,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85590837764669845920
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 41844767333
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3593371620161474
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 202047008410062996
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3013565676291898456
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23173198214393371658
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115076092205123872798
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413253309963198348920
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1145944515101355827951
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2562908177389625656492
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4771107644325869964794
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7584643743595238839554
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10537727433349482433224
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13096458644086970050045
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14921101218992982073741
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15983124828255215276260
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16480310853037081906267
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16663207790905870753152
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16714163496625494066131
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16724276656373735922129
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16725551120116022977544
+    },
+    {
+      "slice": 17,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16725627777783067302234
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 62692457939
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 288599099570526
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8019600878533282
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83983514788017965
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 497262219243875537
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1984433500248644845
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5870840432792531710
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13627322916162834519
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25827543524173886205
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41213818670440046671
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56916987744045824585
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69901502806951933118
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78558757580273361791
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83154641602498227233
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85056385712633956850
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85648169321613105241
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85778595061056214129
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85796748672530501706
+    },
+    {
+      "slice": 18,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85797949303658966888
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 72593054020
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 4062663190636706
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204675912767851103
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3033671378905559545
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23280897515618705425
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115481055004900641345
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414396804249771687967
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148517930673348847198
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2567769421704951000113
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4778876788202003322776
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7595669694013363594115
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10551716202699810293825
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13112820876089503057072
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14939005436401068127016
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16001918208445007541285
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16499508139475250926825
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16682561307980471737267
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16733561378004951361002
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16743684422396094049300
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16744960230623579967136
+    },
+    {
+      "slice": 18,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16745036983321684334181
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 62692457939
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 288599099570526
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 8019600878533282
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83983514788017965
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 497262219243875537
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1984433500248644845
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5870840432792531710
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13627322916162834519
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25827543524173886205
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41213818670440046671
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56916987744045824585
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69901502806951933118
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78558757580273361791
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 83154641602498227233
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 85056385712633956850
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85648169321613105241
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85778595061056214129
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85796748672530501706
+    },
+    {
+      "slice": 19,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85797949303658966888
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 72593054020
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 4062663190636706
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 204675912767851103
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3033671378905559545
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23280897515618705425
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115481055004900641345
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 414396804249771687967
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1148517930673348847198
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2567769421704951000113
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4778876788202003322776
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7595669694013363594115
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10551716202699810293825
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13112820876089503057072
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14939005436401068127016
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 16001918208445007541285
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16499508139475250926825
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16682561307980471737267
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16733561378004951361002
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16743684422396094049300
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16744960230623579967136
+    },
+    {
+      "slice": 19,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16745036983321684334181
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 36037206120
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 258014733658644
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7853578443815306
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83082988033141900
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 493489057618284614
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1974040338181824029
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5845550082710469097
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13579825475494710199
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25748298353574668131
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41103297969046345325
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56775520228401495998
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69737951652324612968
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78380296388032176558
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82968896394538726772
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84867368951279146943
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85458134965048636633
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85588304323297067416
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85606420498477862523
+    },
+    {
+      "slice": 20,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85607618177168985429
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 41665886474
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3625330902067083
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201589672347618859
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3012588314193338851
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23171206736897745053
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115115195033464318483
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413337004040527099914
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1146227907617053966181
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2563344555401262786419
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4771922405892820611020
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7585691505903676318753
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10539109923428004827560
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13098000836043754384234
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14922793659767424211060
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15984873366728598898799
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16482092841148461351436
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16664998529805148902480
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16715957201276631997582
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16726070853062925798509
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16727345391686223016439
+    },
+    {
+      "slice": 20,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16727422053308170640627
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 36037206120
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 258014733658644
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7853578443815306
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 83082988033141900
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 493489057618284614
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1974040338181824029
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5845550082710469097
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13579825475494710199
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25748298353574668131
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41103297969046345325
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56775520228401495998
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69737951652324612968
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78380296388032176558
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82968896394538726772
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84867368951279146943
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85458134965048636633
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85588304323297067416
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85606420498477862523
+    },
+    {
+      "slice": 21,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85607618177168985429
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 41665886474
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3625330902067083
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 201589672347618859
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 3012588314193338851
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23171206736897745053
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 115115195033464318483
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 413337004040527099914
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1146227907617053966181
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2563344555401262786419
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4771922405892820611020
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7585691505903676318753
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10539109923428004827560
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13098000836043754384234
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14922793659767424211060
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15984873366728598898799
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16482092841148461351436
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16664998529805148902480
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16715957201276631997582
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16726070853062925798509
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16727345391686223016439
+    },
+    {
+      "slice": 21,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16727422053308170640627
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 33076858508
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 252598429476767
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7790622916726903
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82496630901814469
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 491909223443083403
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1966664880103394135
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5832276200366366481
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13548999580791792123
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25705468847668258790
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41036746501994109259
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56696383731482454971
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69643924339164910229
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78280166603486867580
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82864228577134651364
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84761388219272420243
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85351593251894327938
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85481664466484937068
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85499762703328866690
+    },
+    {
+      "slice": 22,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85500959378289151802
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 38141546703
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3540265513823077
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 200704538701308045
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2998660379042134348
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23125911257202766619
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114837313682283601469
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412788806964684024333
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1144602792599096517778
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2560882173582141908696
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4767359363566405952088
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7579826398325696214356
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10531255276399631700713
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13089159840149834910611
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14912962031614112845010
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15974662330568395760213
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16471639092771525621942
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16654477595522993499899
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16705411241983273281857
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16715520772676711071463
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16716794613236398135954
+    },
+    {
+      "slice": 22,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16716871236942104341675
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 3,
+      "upper": 33076858508
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 4,
+      "upper": 252598429476767
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 5,
+      "upper": 7790622916726903
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 6,
+      "upper": 82496630901814469
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 7,
+      "upper": 491909223443083403
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 8,
+      "upper": 1966664880103394135
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 9,
+      "upper": 5832276200366366481
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 10,
+      "upper": 13548999580791792123
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 11,
+      "upper": 25705468847668258790
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 12,
+      "upper": 41036746501994109259
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 13,
+      "upper": 56696383731482454971
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 14,
+      "upper": 69643924339164910229
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 15,
+      "upper": 78280166603486867580
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 16,
+      "upper": 82864228577134651364
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 17,
+      "upper": 84761388219272420243
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 18,
+      "upper": 85351593251894327938
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 19,
+      "upper": 85481664466484937068
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 20,
+      "upper": 85499762703328866690
+    },
+    {
+      "slice": 23,
+      "budget": 21,
+      "max_runs": 21,
+      "upper": 85500959378289151802
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 2,
+      "upper": 0
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 3,
+      "upper": 38141546703
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 4,
+      "upper": 3540265513823077
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 5,
+      "upper": 200704538701308045
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 6,
+      "upper": 2998660379042134348
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 7,
+      "upper": 23125911257202766619
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 8,
+      "upper": 114837313682283601469
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 9,
+      "upper": 412788806964684024333
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 10,
+      "upper": 1144602792599096517778
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 11,
+      "upper": 2560882173582141908696
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 12,
+      "upper": 4767359363566405952088
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 13,
+      "upper": 7579826398325696214356
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 14,
+      "upper": 10531255276399631700713
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 15,
+      "upper": 13089159840149834910611
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 16,
+      "upper": 14912962031614112845010
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 17,
+      "upper": 15974662330568395760213
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 18,
+      "upper": 16471639092771525621942
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 19,
+      "upper": 16654477595522993499899
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 20,
+      "upper": 16705411241983273281857
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 21,
+      "upper": 16715520772676711071463
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 22,
+      "upper": 16716794613236398135954
+    },
+    {
+      "slice": 23,
+      "budget": 23,
+      "max_runs": 23,
+      "upper": 16716871236942104341675
+    }
+  ],
+  "seconds": 8.412,
+  "scope": "Tuple upper bound for head price >=17, final price 1..4, at most max_runs alternating runs, both orders and all frames. Prices 1..2 reuse the previous saved bound; 3 and 4 counted separately. Named orbit division and native premises as in long-head projection."
+}

@@ -1,0 +1,26 @@
+{
+  "stage": 258,
+  "parents": [
+    "430",
+    "425",
+    "58",
+    "256",
+    "296",
+    "227",
+    "106",
+    "264"
+  ],
+  "limit": 64,
+  "previous_sha256": "2dbab3b20ae59d14a390f049d0fcb720cb45a9f6ef5661432ffafc484674253f",
+  "source_hashes": {
+    "430": "d9d0b2e3a75fb4ebbc969321f9583925d6f4965f5047c60f91c2caca9a5d5187",
+    "425": "f905359b76c9067f4171a187ec620e717adde17d1df0f277e0b846f29a7c5386",
+    "58": "600a8e3012ff7a4679d09ae3494275201e3761ccd9be3b4c194992938c0e78a2",
+    "256": "a2c2ed8795b39b464d3e4f39109efcff7a48d4f41a081b3341b4912a6ebc26f6",
+    "296": "c2b0f9a053d1dc80663da7454e52c04fea99f87158848d78da49bef69dcc358b",
+    "227": "398ccc926e7c34ed422313e595be6bf1265f89c869a8c8ac1e1710d3c763dbcc",
+    "106": "2274931a1b99880dfae67c099f88a53acefa31ed4884499ef693d1956e91c0ca",
+    "264": "89bb8bfc69c06b144837ffd95dff147bc0ad79aed5b5da074df36c0851896286"
+  },
+  "selection": "Lowest SHA256 of tagged body bytes, before inspecting words."
+}

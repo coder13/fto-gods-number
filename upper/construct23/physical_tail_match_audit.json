@@ -1,0 +1,6 @@
+{
+  "positive_replayed": 32,
+  "score_mismatch_controls": 32,
+  "exhaustive_radius_0_2_comparisons": 1880,
+  "scope": "native positive certificate producer; no negative completeness claim"
+}

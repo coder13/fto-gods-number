@@ -1,0 +1,1263 @@
+{
+  "source": "global-checker-shared-six-8x32",
+  "source_sha256": "40a508b21677f0423f3398d4a84839ab138fb96fc9cbddfbe468a6be3f2209fa",
+  "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "queries": 36,
+  "sample_queries": 32,
+  "nonfree_controls": 4,
+  "baseline": {
+    "sample": {
+      "21": 12791,
+      "23": 118552
+    },
+    "nonfree_controls": {
+      "21": 3667,
+      "23": 18027
+    }
+  },
+  "reports": [
+    {
+      "frame": 1,
+      "edge_tuples": 1324,
+      "selected_tuples": [
+        [
+          0,
+          30,
+          17,
+          10,
+          24,
+          30
+        ],
+        [
+          19,
+          14,
+          30,
+          25,
+          15,
+          14
+        ],
+        [
+          24,
+          15,
+          12,
+          31,
+          27,
+          15
+        ],
+        [
+          25,
+          25,
+          15,
+          14,
+          30,
+          25
+        ],
+        [
+          0,
+          11,
+          54,
+          54,
+          20,
+          37
+        ],
+        [
+          0,
+          40,
+          21,
+          58,
+          58,
+          28
+        ],
+        [
+          1,
+          11,
+          54,
+          30,
+          20,
+          37
+        ],
+        [
+          1,
+          29,
+          7,
+          13,
+          42,
+          70
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 15,
+            "prior": 1,
+            "new": 14,
+            "earlier_frames": 0,
+            "fresh": 14
+          },
+          "23": {
+            "total": 639,
+            "prior": 300,
+            "new": 339,
+            "earlier_frames": 0,
+            "fresh": 339
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 0,
+            "prior": 0,
+            "new": 0,
+            "earlier_frames": 0,
+            "fresh": 0
+          },
+          "23": {
+            "total": 95,
+            "prior": 43,
+            "new": 52,
+            "earlier_frames": 0,
+            "fresh": 52
+          }
+        }
+      },
+      "recorded_prefixes": 724,
+      "dual_replays": 8,
+      "native_seconds": 0.24,
+      "native_log": "tuples=8 used=8 fixed_hits=342 queries=288 products=755 fixed=0.004081 query=0.010310 total=0.095133 pairs=406229"
+    },
+    {
+      "frame": 2,
+      "edge_tuples": 1324,
+      "selected_tuples": [
+        [
+          15,
+          15,
+          19,
+          30,
+          22,
+          15
+        ],
+        [
+          19,
+          24,
+          15,
+          17,
+          31,
+          24
+        ],
+        [
+          25,
+          27,
+          30,
+          12,
+          10,
+          27
+        ],
+        [
+          30,
+          10,
+          25,
+          31,
+          14,
+          10
+        ],
+        [
+          1,
+          20,
+          18,
+          21,
+          65,
+          21
+        ],
+        [
+          1,
+          20,
+          23,
+          65,
+          23,
+          20
+        ],
+        [
+          1,
+          21,
+          23,
+          21,
+          18,
+          80
+        ],
+        [
+          1,
+          21,
+          35,
+          21,
+          18,
+          52
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 12,
+            "prior": 1,
+            "new": 11,
+            "earlier_frames": 0,
+            "fresh": 11
+          },
+          "23": {
+            "total": 444,
+            "prior": 121,
+            "new": 323,
+            "earlier_frames": 1,
+            "fresh": 322
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 1,
+            "prior": 0,
+            "new": 1,
+            "earlier_frames": 0,
+            "fresh": 1
+          },
+          "23": {
+            "total": 43,
+            "prior": 23,
+            "new": 20,
+            "earlier_frames": 0,
+            "fresh": 20
+          }
+        }
+      },
+      "recorded_prefixes": 485,
+      "dual_replays": 8,
+      "native_seconds": 0.097,
+      "native_log": "tuples=8 used=8 fixed_hits=213 queries=288 products=504 fixed=0.003340 query=0.010208 total=0.091762 pairs=410661"
+    },
+    {
+      "frame": 3,
+      "edge_tuples": 1324,
+      "selected_tuples": [
+        [
+          0,
+          12,
+          17,
+          24,
+          27,
+          12
+        ],
+        [
+          15,
+          22,
+          25,
+          14,
+          19,
+          22
+        ],
+        [
+          27,
+          27,
+          12,
+          17,
+          24,
+          27
+        ],
+        [
+          30,
+          14,
+          19,
+          22,
+          25,
+          14
+        ],
+        [
+          0,
+          32,
+          53,
+          43,
+          29,
+          60
+        ],
+        [
+          0,
+          36,
+          16,
+          38,
+          51,
+          9
+        ],
+        [
+          1,
+          6,
+          11,
+          40,
+          51,
+          38
+        ],
+        [
+          1,
+          26,
+          5,
+          40,
+          47,
+          34
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 9,
+            "prior": 0,
+            "new": 9,
+            "earlier_frames": 0,
+            "fresh": 9
+          },
+          "23": {
+            "total": 742,
+            "prior": 225,
+            "new": 517,
+            "earlier_frames": 1,
+            "fresh": 516
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 1,
+            "prior": 0,
+            "new": 1,
+            "earlier_frames": 0,
+            "fresh": 1
+          },
+          "23": {
+            "total": 97,
+            "prior": 45,
+            "new": 52,
+            "earlier_frames": 0,
+            "fresh": 52
+          }
+        }
+      },
+      "recorded_prefixes": 807,
+      "dual_replays": 8,
+      "native_seconds": 0.098,
+      "native_log": "tuples=8 used=8 fixed_hits=200 queries=288 products=843 fixed=0.002967 query=0.010000 total=0.092090 pairs=425720"
+    },
+    {
+      "frame": 4,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          13,
+          11,
+          12,
+          26,
+          20
+        ],
+        [
+          0,
+          16,
+          26,
+          12,
+          29,
+          9
+        ],
+        [
+          5,
+          10,
+          11,
+          13,
+          25,
+          18
+        ],
+        [
+          5,
+          18,
+          25,
+          9,
+          29,
+          14
+        ],
+        [
+          8,
+          9,
+          17,
+          20,
+          32,
+          10
+        ],
+        [
+          8,
+          14,
+          18,
+          16,
+          30,
+          13
+        ],
+        [
+          16,
+          1,
+          52,
+          1,
+          52,
+          1
+        ],
+        [
+          8,
+          24,
+          31,
+          22,
+          29,
+          35
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 42,
+            "prior": 1,
+            "new": 41,
+            "earlier_frames": 0,
+            "fresh": 41
+          },
+          "23": {
+            "total": 1462,
+            "prior": 523,
+            "new": 939,
+            "earlier_frames": 3,
+            "fresh": 936
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 54,
+            "prior": 14,
+            "new": 40,
+            "earlier_frames": 0,
+            "fresh": 40
+          },
+          "23": {
+            "total": 615,
+            "prior": 347,
+            "new": 268,
+            "earlier_frames": 2,
+            "fresh": 266
+          }
+        }
+      },
+      "recorded_prefixes": 1942,
+      "dual_replays": 8,
+      "native_seconds": 0.116,
+      "native_log": "tuples=8 used=8 fixed_hits=819 queries=288 products=2267 fixed=0.007711 query=0.018300 total=0.110423 pairs=714670"
+    },
+    {
+      "frame": 5,
+      "edge_tuples": 2384,
+      "selected_tuples": [
+        [
+          0,
+          25,
+          9,
+          41,
+          11,
+          10
+        ],
+        [
+          2,
+          19,
+          18,
+          32,
+          10,
+          13
+        ],
+        [
+          2,
+          29,
+          12,
+          20,
+          16,
+          31
+        ],
+        [
+          3,
+          28,
+          14,
+          29,
+          9,
+          19
+        ],
+        [
+          3,
+          31,
+          11,
+          13,
+          14,
+          28
+        ],
+        [
+          0,
+          0,
+          29,
+          50,
+          73,
+          50
+        ],
+        [
+          0,
+          50,
+          73,
+          50,
+          23,
+          0
+        ],
+        [
+          2,
+          17,
+          15,
+          25,
+          9,
+          41
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 291,
+            "prior": 9,
+            "new": 282,
+            "earlier_frames": 0,
+            "fresh": 282
+          },
+          "23": {
+            "total": 7998,
+            "prior": 2861,
+            "new": 5137,
+            "earlier_frames": 42,
+            "fresh": 5095
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 65,
+            "prior": 3,
+            "new": 62,
+            "earlier_frames": 0,
+            "fresh": 62
+          },
+          "23": {
+            "total": 1198,
+            "prior": 515,
+            "new": 683,
+            "earlier_frames": 13,
+            "fresh": 670
+          }
+        }
+      },
+      "recorded_prefixes": 8317,
+      "dual_replays": 8,
+      "native_seconds": 0.171,
+      "native_log": "tuples=8 used=8 fixed_hits=287 queries=288 products=9501 fixed=0.003784 query=0.062036 total=0.164649 pairs=2356232"
+    },
+    {
+      "frame": 6,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          23,
+          41,
+          9,
+          25,
+          10
+        ],
+        [
+          0,
+          3,
+          62,
+          18,
+          66,
+          20
+        ],
+        [
+          8,
+          3,
+          25,
+          18,
+          66,
+          20
+        ],
+        [
+          12,
+          3,
+          50,
+          3,
+          79,
+          3
+        ],
+        [
+          12,
+          3,
+          79,
+          3,
+          50,
+          3
+        ],
+        [
+          19,
+          23,
+          13,
+          15,
+          32,
+          28
+        ],
+        [
+          19,
+          26,
+          32,
+          15,
+          23,
+          21
+        ],
+        [
+          20,
+          16,
+          31,
+          21,
+          23,
+          24
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 49,
+            "prior": 4,
+            "new": 45,
+            "earlier_frames": 0,
+            "fresh": 45
+          },
+          "23": {
+            "total": 1261,
+            "prior": 496,
+            "new": 765,
+            "earlier_frames": 33,
+            "fresh": 732
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 0,
+            "prior": 0,
+            "new": 0,
+            "earlier_frames": 0,
+            "fresh": 0
+          },
+          "23": {
+            "total": 77,
+            "prior": 36,
+            "new": 41,
+            "earlier_frames": 1,
+            "fresh": 40
+          }
+        }
+      },
+      "recorded_prefixes": 1321,
+      "dual_replays": 8,
+      "native_seconds": 0.106,
+      "native_log": "tuples=8 used=8 fixed_hits=751 queries=288 products=1547 fixed=0.006087 query=0.011637 total=0.099939 pairs=507342"
+    },
+    {
+      "frame": 7,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          22,
+          19,
+          21,
+          57,
+          11
+        ],
+        [
+          0,
+          16,
+          69,
+          28,
+          51,
+          5
+        ],
+        [
+          4,
+          16,
+          69,
+          28,
+          19,
+          5
+        ],
+        [
+          12,
+          5,
+          41,
+          5,
+          65,
+          5
+        ],
+        [
+          12,
+          5,
+          65,
+          5,
+          41,
+          5
+        ],
+        [
+          19,
+          5,
+          56,
+          5,
+          76,
+          5
+        ],
+        [
+          19,
+          5,
+          76,
+          5,
+          56,
+          5
+        ],
+        [
+          21,
+          17,
+          26,
+          26,
+          24,
+          11
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 1,
+            "prior": 0,
+            "new": 1,
+            "earlier_frames": 0,
+            "fresh": 1
+          },
+          "23": {
+            "total": 402,
+            "prior": 142,
+            "new": 260,
+            "earlier_frames": 12,
+            "fresh": 248
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 0,
+            "prior": 0,
+            "new": 0,
+            "earlier_frames": 0,
+            "fresh": 0
+          },
+          "23": {
+            "total": 102,
+            "prior": 62,
+            "new": 40,
+            "earlier_frames": 3,
+            "fresh": 37
+          }
+        }
+      },
+      "recorded_prefixes": 483,
+      "dual_replays": 8,
+      "native_seconds": 0.098,
+      "native_log": "tuples=8 used=8 fixed_hits=121 queries=288 products=551 fixed=0.002917 query=0.009729 total=0.091913 pairs=352332"
+    },
+    {
+      "frame": 8,
+      "edge_tuples": 2384,
+      "selected_tuples": [
+        [
+          0,
+          22,
+          26,
+          56,
+          18,
+          24
+        ],
+        [
+          4,
+          9,
+          31,
+          18,
+          26,
+          19
+        ],
+        [
+          4,
+          17,
+          18,
+          20,
+          31,
+          9
+        ],
+        [
+          5,
+          18,
+          12,
+          13,
+          21,
+          17
+        ],
+        [
+          5,
+          19,
+          11,
+          11,
+          22,
+          20
+        ],
+        [
+          0,
+          0,
+          20,
+          57,
+          78,
+          57
+        ],
+        [
+          0,
+          57,
+          78,
+          57,
+          28,
+          0
+        ],
+        [
+          1,
+          29,
+          78,
+          21,
+          27,
+          2
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 13,
+            "prior": 1,
+            "new": 12,
+            "earlier_frames": 0,
+            "fresh": 12
+          },
+          "23": {
+            "total": 952,
+            "prior": 345,
+            "new": 607,
+            "earlier_frames": 19,
+            "fresh": 588
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 4,
+            "prior": 0,
+            "new": 4,
+            "earlier_frames": 0,
+            "fresh": 4
+          },
+          "23": {
+            "total": 187,
+            "prior": 69,
+            "new": 118,
+            "earlier_frames": 12,
+            "fresh": 106
+          }
+        }
+      },
+      "recorded_prefixes": 1073,
+      "dual_replays": 8,
+      "native_seconds": 0.106,
+      "native_log": "tuples=8 used=8 fixed_hits=210 queries=288 products=1167 fixed=0.003211 query=0.014155 total=0.099354 pairs=516546"
+    },
+    {
+      "frame": 9,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          16,
+          56,
+          28,
+          15,
+          24
+        ],
+        [
+          0,
+          4,
+          47,
+          29,
+          79,
+          13
+        ],
+        [
+          7,
+          4,
+          15,
+          29,
+          79,
+          13
+        ],
+        [
+          12,
+          4,
+          33,
+          4,
+          66,
+          4
+        ],
+        [
+          12,
+          4,
+          66,
+          4,
+          33,
+          4
+        ],
+        [
+          15,
+          4,
+          50,
+          4,
+          80,
+          4
+        ],
+        [
+          15,
+          4,
+          80,
+          4,
+          50,
+          4
+        ],
+        [
+          24,
+          16,
+          12,
+          15,
+          22,
+          16
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 39,
+            "prior": 1,
+            "new": 38,
+            "earlier_frames": 0,
+            "fresh": 38
+          },
+          "23": {
+            "total": 1269,
+            "prior": 344,
+            "new": 925,
+            "earlier_frames": 32,
+            "fresh": 893
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 0,
+            "prior": 0,
+            "new": 0,
+            "earlier_frames": 0,
+            "fresh": 0
+          },
+          "23": {
+            "total": 75,
+            "prior": 27,
+            "new": 48,
+            "earlier_frames": 3,
+            "fresh": 45
+          }
+        }
+      },
+      "recorded_prefixes": 1330,
+      "dual_replays": 8,
+      "native_seconds": 0.109,
+      "native_log": "tuples=8 used=8 fixed_hits=1483 queries=288 products=2021 fixed=0.011674 query=0.012500 total=0.103152 pairs=728492"
+    },
+    {
+      "frame": 10,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          25,
+          30,
+          26,
+          52,
+          32
+        ],
+        [
+          0,
+          23,
+          76,
+          9,
+          58,
+          6
+        ],
+        [
+          3,
+          23,
+          76,
+          9,
+          30,
+          6
+        ],
+        [
+          10,
+          32,
+          17,
+          30,
+          19,
+          32
+        ],
+        [
+          12,
+          6,
+          56,
+          6,
+          80,
+          6
+        ],
+        [
+          12,
+          6,
+          80,
+          6,
+          56,
+          6
+        ],
+        [
+          16,
+          26,
+          10,
+          29,
+          23,
+          22
+        ],
+        [
+          16,
+          31,
+          9,
+          21,
+          27,
+          32
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 21,
+            "prior": 2,
+            "new": 19,
+            "earlier_frames": 0,
+            "fresh": 19
+          },
+          "23": {
+            "total": 837,
+            "prior": 289,
+            "new": 548,
+            "earlier_frames": 26,
+            "fresh": 522
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 26,
+            "prior": 0,
+            "new": 26,
+            "earlier_frames": 0,
+            "fresh": 26
+          },
+          "23": {
+            "total": 420,
+            "prior": 159,
+            "new": 261,
+            "earlier_frames": 10,
+            "fresh": 251
+          }
+        }
+      },
+      "recorded_prefixes": 1222,
+      "dual_replays": 8,
+      "native_seconds": 0.101,
+      "native_log": "tuples=8 used=7 fixed_hits=466 queries=288 products=1364 fixed=0.004758 query=0.009749 total=0.094450 pairs=425222"
+    },
+    {
+      "frame": 11,
+      "edge_tuples": 2385,
+      "selected_tuples": [
+        [
+          0,
+          20,
+          18,
+          30,
+          9,
+          13
+        ],
+        [
+          0,
+          23,
+          9,
+          30,
+          20,
+          28
+        ],
+        [
+          2,
+          24,
+          18,
+          20,
+          15,
+          29
+        ],
+        [
+          2,
+          29,
+          15,
+          28,
+          20,
+          14
+        ],
+        [
+          7,
+          14,
+          11,
+          23,
+          19,
+          20
+        ],
+        [
+          7,
+          28,
+          17,
+          13,
+          13,
+          24
+        ],
+        [
+          21,
+          8,
+          57,
+          8,
+          57,
+          8
+        ],
+        [
+          7,
+          10,
+          14,
+          25,
+          20,
+          52
+        ]
+      ],
+      "budgets": {
+        "sample": {
+          "21": {
+            "total": 84,
+            "prior": 5,
+            "new": 79,
+            "earlier_frames": 0,
+            "fresh": 79
+          },
+          "23": {
+            "total": 2615,
+            "prior": 1141,
+            "new": 1474,
+            "earlier_frames": 63,
+            "fresh": 1411
+          }
+        },
+        "nonfree_controls": {
+          "21": {
+            "total": 9,
+            "prior": 0,
+            "new": 9,
+            "earlier_frames": 0,
+            "fresh": 9
+          },
+          "23": {
+            "total": 452,
+            "prior": 206,
+            "new": 246,
+            "earlier_frames": 13,
+            "fresh": 233
+          }
+        }
+      },
+      "recorded_prefixes": 2905,
+      "dual_replays": 8,
+      "native_seconds": 0.115,
+      "native_log": "tuples=8 used=6 fixed_hits=487 queries=288 products=3238 fixed=0.005069 query=0.025648 total=0.109268 pairs=1072828"
+    }
+  ],
+  "union": {
+    "sample": {
+      "21": 13342,
+      "23": 130154
+    },
+    "nonfree_controls": {
+      "21": 3810,
+      "23": 19799
+    }
+  },
+  "diagonal": {
+    "states": {
+      "21": 16817652,
+      "23": 130045874
+    },
+    "added_at": {
+      "21": 960985,
+      "23": 12044198
+    },
+    "normalized_keys": 93808,
+    "new_or_cheaper_recipes": 20424,
+    "group_translations_bound": 78180709,
+    "native_seconds": 2.711,
+    "native_log": "shift_masks=98077 translations=78180709 source_checks=21426",
+    "endpoints_checked": 21426,
+    "dual_replays": 24,
+    "direct_core_audit_keys": 16,
+    "nonfree_audit_candidates": 11148,
+    "complete_normalized_keys": {
+      "21": 3,
+      "23": 443
+    },
+    "counts_file": "global-checker-six-frames-diagonal-counts.tsv.gz",
+    "counts_sha256": "b08f5ea7d0ea0ffe9bcdfe470300ecc64a33174d199db1e36f63ded8fbb022d6",
+    "recipes_file": "global-checker-six-frames-recipes.tsv.gz",
+    "recipes_sha256": "125cbf313b2dee56f3be83415cf13a1efad1d633ac43eba41d840ca686f0b6e7"
+  },
+  "fresh_ledger": "global-checker-six-frames-fresh.tsv.gz",
+  "fresh_sha256": "935243bae291148c25ac1f7f34385167f59546ea35b5afa15f59a3071efe631a",
+  "improved_price_rows": 14453,
+  "total_seconds": 18.572,
+  "scope": "All goal frames, eight lowest edge-price tuples each. Exact union vs full recorded frame-zero diagonal atlas and preceding frames on the same 36 palettes. No comparison with other historical inventories; no full slice claim."
+}

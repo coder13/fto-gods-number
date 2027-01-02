@@ -1,0 +1,99 @@
+{
+  "native": {
+    "sha256": "a5d2a8afbde129e2b61484e939e780bd6c95933d24b06b26a6cb0fefe7edc560",
+    "blocks": 17754,
+    "expanded_middles": 192102723,
+    "lookups": 17692266528,
+    "direct_checks": 12
+  },
+  "model_sha256": "fbb3f7f93c176726957b34cb1f9c3e19021a3de2540987b26852b12b9ff523a4",
+  "budget": 23,
+  "keys": 2123931843684,
+  "levels": [
+    {
+      "depth": 0,
+      "middles": 1,
+      "new_keys": 11520,
+      "cutoff": 75582720,
+      "deficit_per_middle": 0,
+      "additional": 870712934400,
+      "positions": 870712934400
+    },
+    {
+      "depth": 1,
+      "middles": 0,
+      "new_keys": 0,
+      "cutoff": 75582720,
+      "deficit_per_middle": 0,
+      "additional": 0,
+      "positions": 870712934400
+    },
+    {
+      "depth": 2,
+      "middles": 48,
+      "new_keys": 552960,
+      "cutoff": 75582720,
+      "deficit_per_middle": 1024,
+      "additional": 41794220802048,
+      "positions": 42664933736448
+    },
+    {
+      "depth": 3,
+      "middles": 576,
+      "new_keys": 6587136,
+      "cutoff": 75582720,
+      "deficit_per_middle": 158272,
+      "additional": 497873564725248,
+      "positions": 540538498461696
+    },
+    {
+      "depth": 4,
+      "middles": 7092,
+      "new_keys": 80352720,
+      "cutoff": 75582560,
+      "deficit_per_middle": 15000497,
+      "additional": 6073157897038476,
+      "positions": 6613696395500172
+    },
+    {
+      "depth": 5,
+      "middles": 86616,
+      "new_keys": 974880960,
+      "cutoff": 75566250,
+      "deficit_per_middle": 676114969,
+      "additional": 73609535969445096,
+      "positions": 80223232364945268
+    },
+    {
+      "depth": 6,
+      "middles": 1086264,
+      "new_keys": 12224761632,
+      "cutoff": 74449954,
+      "deficit_per_middle": 17918067999,
+      "additional": 890669188946499192,
+      "positions": 970892421311444460
+    },
+    {
+      "depth": 7,
+      "middles": 13884059,
+      "new_keys": 155946789108,
+      "cutoff": 64012189,
+      "deficit_per_middle": 58619784773,
+      "additional": 9168614787968803805,
+      "positions": 10139507209280248265
+    },
+    {
+      "depth": 8,
+      "middles": 177038067,
+      "new_keys": 1954697907648,
+      "cutoff": 36688408,
+      "deficit_per_middle": 48473955604,
+      "additional": 63133018952560166916,
+      "positions": 73272526161840415181
+    }
+  ],
+  "distinct_positions_at_least": 73272526161840415181,
+  "all_positions": 31408133379194880000000,
+  "coverage_percent_at_least": 0.23329156584127667,
+  "outside_at_most": 31334860853033039584819
+}

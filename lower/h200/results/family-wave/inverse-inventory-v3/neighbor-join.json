@@ -1,0 +1,15 @@
+{
+  "bank_rows": {
+    "original": 502263,
+    "inverse": 477326
+  },
+  "bank_classes": 979562,
+  "eligible_one_turn_bank_classes": 859973,
+  "targets": 5206,
+  "queries": 88502,
+  "verified_hits": 0,
+  "positive_controls": 3,
+  "setup_s": 4.438175790943205,
+  "total_s": 5.200124165974557,
+  "scope": "One-turn extensions of the frozen original and inverse witness banks; positive hits dual-replayed only."
+}

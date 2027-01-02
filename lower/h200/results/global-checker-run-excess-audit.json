@@ -1,0 +1,36 @@
+{
+  "depth": 4,
+  "results": [
+    {
+      "short_cap": 1,
+      "excess_budget": 0,
+      "endpoints": 8289,
+      "checks": 4416
+    },
+    {
+      "short_cap": 1,
+      "excess_budget": 1,
+      "endpoints": 23265,
+      "checks": 3456
+    },
+    {
+      "short_cap": 2,
+      "excess_budget": 1,
+      "endpoints": 34209,
+      "checks": 0
+    },
+    {
+      "short_cap": 2,
+      "excess_budget": 2,
+      "endpoints": 37665,
+      "checks": 0
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "endpoints": 37665,
+      "checks": 0
+    }
+  ],
+  "scope": "Shallow labelled-action check of safe slide conditions; not a depth-23 census."
+}

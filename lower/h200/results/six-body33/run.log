@@ -1,0 +1,20 @@
+corner orbits 1960 by size Counter({6: 1886, 3: 62, 2: 6, 1: 6})
+shell 1 rows 1 elapsed_s 0.791492
+shell 2 rows 6 elapsed_s 0.799506
+shell 3 rows 56 elapsed_s 0.806947
+shell 4 rows 726 elapsed_s 0.814857
+shell 5 rows 9341 elapsed_s 0.823365
+shell 6 rows 120275 elapsed_s 0.832667
+shell 7 rows 1545862 elapsed_s 0.852087
+shell 8 rows 19851275 elapsed_s 0.954058
+shell 9 rows 254942326 elapsed_s 1.99781
+positive sample only, available 413964 start 0 take 512
+peak table capacity per worker bytes 268435456
+completed 128 elapsed_s 17.0997
+completed 256 elapsed_s 25.9294
+completed 384 elapsed_s 31.4331
+completed 512 elapsed_s 36.3771
+distinct corner orbits 1918
+sample jobs 512 builds 1292141888 probes 8296950115 qualified 28500604 exact center hits 13609 elapsed_s 36.3773
+verified 1918
+covered 11314 of 11520 missing classes 42

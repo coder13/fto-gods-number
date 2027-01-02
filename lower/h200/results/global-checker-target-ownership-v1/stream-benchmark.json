@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "rows": 64,
+      "unique": 64,
+      "reference_seconds": 0.0028379580471664667,
+      "stream_seconds": 0.005805124994367361,
+      "cache": {
+        "hits": 0,
+        "misses": 64,
+        "maxsize": 65536,
+        "currsize": 64
+      }
+    },
+    {
+      "rows": 4096,
+      "unique": 64,
+      "reference_seconds": 0.11410550004802644,
+      "stream_seconds": 0.014373417012393475,
+      "cache": {
+        "hits": 4032,
+        "misses": 64,
+        "maxsize": 65536,
+        "currsize": 64
+      }
+    }
+  ],
+  "scope": "Synthetic witnesses; excludes region construction and startup."
+}

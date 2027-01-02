@@ -1,0 +1,19 @@
+{
+  "base": 2020,
+  "added": 241,
+  "frozen_overlap": {
+    "indexed": 0,
+    "complete_body": 0,
+    "global_universe": 0,
+    "any": 0
+  },
+  "fresh_against_frozen": 241,
+  "by_round": {
+    "1": 213,
+    "2": 24,
+    "3": 4
+  },
+  "covered": 2261,
+  "seconds": 0.5157978748902678,
+  "scope": "Dual-model replay and exact source/window provenance; no global credit."
+}

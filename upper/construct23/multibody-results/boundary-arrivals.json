@@ -1,0 +1,153 @@
+{
+  "source_sha256": "d4185215feaf41a6d7224aa86c5e2641353e1edfa96f1ec6a68b102c7817feb5",
+  "long_corrections": 262,
+  "nonempty_middles": 96,
+  "by_depth": {
+    "2": {
+      "tails": 160,
+      "required_saving": 1,
+      "savings_histogram": {
+        "0": 3078144,
+        "1": 443136,
+        "2": 458112,
+        "3": 29952,
+        "4": 14976
+      },
+      "additional_fixed_frame_states": 946176
+    },
+    "3": {
+      "tails": 1408,
+      "required_saving": 2,
+      "savings_histogram": {
+        "0": 27082888,
+        "1": 3904376,
+        "2": 4034970,
+        "3": 261188,
+        "4": 130594
+      },
+      "additional_fixed_frame_states": 4426752
+    }
+  },
+  "geometric_witnesses": [
+    {
+      "depth": 2,
+      "correction": [
+        0,
+        3,
+        0,
+        2,
+        8,
+        11,
+        0,
+        10,
+        0,
+        0,
+        4,
+        0,
+        5,
+        8,
+        12,
+        0,
+        13,
+        0
+      ],
+      "middle": [
+        0,
+        1,
+        8,
+        9
+      ],
+      "arrival": [
+        11,
+        5
+      ],
+      "reduced": [
+        0,
+        3,
+        0,
+        2,
+        8,
+        11,
+        0,
+        10,
+        0,
+        0,
+        4,
+        0,
+        5,
+        8,
+        12,
+        0,
+        13,
+        8,
+        1,
+        8,
+        9,
+        11,
+        5
+      ]
+    },
+    {
+      "depth": 3,
+      "correction": [
+        0,
+        3,
+        0,
+        2,
+        8,
+        11,
+        0,
+        10,
+        0,
+        0,
+        4,
+        0,
+        5,
+        8,
+        12,
+        0,
+        13,
+        0
+      ],
+      "middle": [
+        4,
+        7,
+        12,
+        15
+      ],
+      "arrival": [
+        7,
+        9,
+        13
+      ],
+      "reduced": [
+        0,
+        3,
+        0,
+        2,
+        8,
+        11,
+        0,
+        10,
+        0,
+        0,
+        4,
+        0,
+        5,
+        8,
+        12,
+        0,
+        13,
+        0,
+        4,
+        7,
+        12,
+        9,
+        13
+      ]
+    }
+  ],
+  "additional_fixed_frame_states": 5372928,
+  "seconds": 0.152,
+  "scope": "Exact count for the two independent same-face boundary fusions, relative to the earlier wide, depth-three and reordered banks. Distinct tail edges, middle bodies and correction endpoints separate the states. Other inventories and symmetry not reconciled."
+}

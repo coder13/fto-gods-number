@@ -1,0 +1,31 @@
+{
+  "target_body": "18191a1b1c1e221f20211d2324242425252526262627272b2a2a2a292929282b2b282728",
+  "parents": [
+    "57",
+    "69",
+    "73",
+    "130",
+    "135",
+    "140",
+    "195",
+    "196",
+    "204",
+    "237",
+    "238",
+    "254",
+    "645",
+    "652"
+  ],
+  "degree": 14,
+  "candidate_bodies": 1274,
+  "degree_histogram": {
+    "1": 1187,
+    "2": 80,
+    "4": 3,
+    "10": 1,
+    "12": 1,
+    "14": 2
+  },
+  "manifest_sha256": "f899deb15e3f053972cb461463433e7e509c07f64ad93db9e6cd4a26870319c9",
+  "selection": "Maximum distinct one-turn archived parent orbits; tie by SHA256(multi-parent-v1: || canonical body). No words inspected."
+}

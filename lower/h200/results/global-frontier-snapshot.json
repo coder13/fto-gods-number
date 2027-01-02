@@ -1,0 +1,45 @@
+{
+  "keys_sha256": "b23e634bd553a3837b992296b03ad4cd809538a2d1129ce32d0ca29a5262415c",
+  "input_family_count": 3213,
+  "five_turn_shells": [
+    1,
+    1,
+    6,
+    56,
+    726,
+    9338
+  ],
+  "five_turn_count": 10128,
+  "overlap_with_inputs": 1462,
+  "before_batch": 11879,
+  "batch": 5,
+  "added_from_batch": 5,
+  "completed": 11884,
+  "total": 56800010473823856,
+  "remaining": 56800010473811972,
+  "orders": {
+    "1": 10288,
+    "2": 15,
+    "3": 137,
+    "4": 1,
+    "6": 5,
+    "8": 1334,
+    "12": 62,
+    "16": 28,
+    "24": 10,
+    "48": 4
+  },
+  "weak_orbit": [
+    167442110,
+    168687187,
+    188972464,
+    202875106,
+    203108454,
+    221079353
+  ],
+  "weak_orders": {
+    "8": 32
+  },
+  "weak_positions": 2211840,
+  "positions_in_completed_families": 5815157760
+}

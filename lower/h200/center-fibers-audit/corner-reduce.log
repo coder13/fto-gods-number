@@ -1,0 +1,29 @@
+{
+  "initial_macros": 1885,
+  "expanded_macros": 11295,
+  "improved_or_new": 9410,
+  "before_lift": 11296,
+  "extra_lifted": 0,
+  "before_symmetry": 11296,
+  "before_conjugation": 11324,
+  "before_targeted": 11357,
+  "states_within_23": 11357,
+  "upper_bound_histogram": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354,
+    "14": 1071,
+    "15": 918,
+    "16": 756,
+    "17": 864,
+    "18": 1768,
+    "19": 1536,
+    "20": 1580,
+    "21": 1748,
+    "22": 219,
+    "23": 82
+  },
+  "scope": "Constructive corner-only certificates, edges and centers solved. No lower bound on other states."
+}

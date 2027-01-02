@@ -1,0 +1,177 @@
+{
+  "complete_native": 1752,
+  "incomplete": 56800010473822104,
+  "total_families": 56800010473823856,
+  "partially_covered": 2032079,
+  "untouched": 56800010471790025,
+  "positions_within_23": 43194092804,
+  "unknown_positions": 31408133379151685907196,
+  "covered_state_orbits": 900051516,
+  "unknown_state_orbits": 654336112125791122788,
+  "added_since_splice": 4773347480,
+  "symmetry_thresholds": {
+    "3": {
+      "remaining_orbits": 37146844,
+      "remaining_families": 2098678
+    },
+    "4": {
+      "remaining_orbits": 3148489,
+      "remaining_families": 210350
+    },
+    "6": {
+      "remaining_orbits": 10808,
+      "remaining_families": 2101
+    },
+    "8": {
+      "remaining_orbits": 0,
+      "remaining_families": 0
+    }
+  },
+  "tracked_pending": [
+    "gap2",
+    "gap10",
+    "gap11",
+    "gap13",
+    "gap23",
+    "gap79",
+    "gap80",
+    "gap103",
+    "gap107",
+    "gap108",
+    "gap111",
+    "gap113",
+    "gap122",
+    "gap124",
+    "gap132",
+    "gap137",
+    "gap143",
+    "gap160",
+    "gap162",
+    "gap168",
+    "gap175",
+    "gap177",
+    "gap211",
+    "gap212",
+    "gap228",
+    "gap230",
+    "gap245",
+    "gap246",
+    "gap361",
+    "gap362",
+    "gap363",
+    "gap366",
+    "gap367",
+    "gap371"
+  ],
+  "near_complete_families": 657,
+  "near_complete_gaps": 34103,
+  "anchor": {
+    "body": "18191a1b1c1d1e1f2021222324242426292526292527282a27282a26292527282a2b2b2b",
+    "ledger_sha256": "6d0b314251d2f9086935c4f1dd44b78095f9c76c958014abd619c05b3ef10690",
+    "lean_sha256": "52010808e4bd8a4f85c7330e007f7fa0fc3414cbe59d434f32023b5e542fa661",
+    "lengths": {
+      "17": 36,
+      "18": 342,
+      "19": 2301,
+      "20": 6894,
+      "21": 1947
+    },
+    "levels": [
+      {
+        "radius": 0,
+        "bodies": 1,
+        "positions": 46080
+      },
+      {
+        "radius": 1,
+        "bodies": 3,
+        "positions": 783360
+      },
+      {
+        "radius": 2,
+        "bodies": 23,
+        "positions": 10368000
+      }
+    ]
+  },
+  "ball_only_schedule": {
+    "0": {
+      "required_anchor_bound": 23,
+      "normal_prefixes": 1,
+      "minimum_anchors": 56800009727921886,
+      "ms_per_anchor_in_720h": 4.563379500137336e-08
+    },
+    "1": {
+      "required_anchor_bound": 22,
+      "normal_prefixes": 17,
+      "minimum_anchors": 3341177042818935,
+      "ms_per_anchor_in_720h": 7.75774515023347e-07
+    },
+    "2": {
+      "required_anchor_bound": 21,
+      "normal_prefixes": 225,
+      "minimum_anchors": 252444487679653,
+      "ms_per_anchor_in_720h": 1.0267603875308999e-05
+    },
+    "3": {
+      "required_anchor_bound": 20,
+      "normal_prefixes": 2913,
+      "minimum_anchors": 19498801829016,
+      "ms_per_anchor_in_720h": 0.00013293124483899658
+    },
+    "4": {
+      "required_anchor_bound": 19,
+      "normal_prefixes": 37665,
+      "minimum_anchors": 1508031587095,
+      "ms_per_anchor_in_720h": 0.001718796888726386
+    },
+    "5": {
+      "required_anchor_bound": 18,
+      "normal_prefixes": 486945,
+      "minimum_anchors": 116645637039,
+      "ms_per_anchor_in_720h": 0.022221148306930463
+    },
+    "6": {
+      "required_anchor_bound": 17,
+      "normal_prefixes": 6295329,
+      "minimum_anchors": 9022564147,
+      "ms_per_anchor_in_720h": 0.2872797530469029
+    },
+    "7": {
+      "required_anchor_bound": 16,
+      "normal_prefixes": 81387297,
+      "minimum_anchors": 697897729,
+      "ms_per_anchor_in_720h": 3.7140112258482505
+    },
+    "8": {
+      "required_anchor_bound": 15,
+      "normal_prefixes": 1052191521,
+      "minimum_anchors": 53982577,
+      "ms_per_anchor_in_720h": 48.015492109611586
+    },
+    "9": {
+      "required_anchor_bound": 14,
+      "normal_prefixes": 13602945825,
+      "minimum_anchors": 4175567,
+      "ms_per_anchor_in_720h": 620.754019753485
+    },
+    "10": {
+      "required_anchor_bound": 13,
+      "normal_prefixes": 175861648161,
+      "minimum_anchors": 322982,
+      "ms_per_anchor_in_720h": 8025.215027462831
+    },
+    "11": {
+      "required_anchor_bound": 12,
+      "normal_prefixes": 2273575127841,
+      "minimum_anchors": 24983,
+      "ms_per_anchor_in_720h": 103750.5503742545
+    },
+    "12": {
+      "required_anchor_bound": 11,
+      "normal_prefixes": 29393241312033,
+      "minimum_anchors": 1933,
+      "ms_per_anchor_in_720h": 1340920.8484221417
+    }
+  }
+}

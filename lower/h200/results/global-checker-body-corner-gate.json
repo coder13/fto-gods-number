@@ -1,0 +1,67 @@
+{
+  "scope": "One B04 physical edge+center body; all corners. All <=10 body alignments to 12 goals, then pinned corner-only bank, additive <=21. No unrestricted-distance or whole-slice claim.",
+  "target_label": "B04",
+  "target_id": "04",
+  "target_body": "201e1f2219181b1a231d211c2426262924252925292b28272a282b252426272a2b27282a",
+  "target_sha256": "4b5dd67eb3ed3ed017d5bbea42d14856c1457a121bb7920041fbd48c48c7724a",
+  "bank_sha256": "8510e1d90f360976b8a6c84762eccccc4958759f26fe4f27b259d1be0da01891",
+  "corner_population": 11520,
+  "half_depth": 5,
+  "shallow_literal_control_keys": 1,
+  "planted_ten_turn_alignment_recovered": true,
+  "independent_sorted_meet_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "native_join": "left_keys 485354 right_nodes 5843340 matches 0",
+  "alignment_pairs": 0,
+  "distinct_corner_actions_by_goal": 0,
+  "accepted_products": 0,
+  "covered": 0,
+  "uncovered": 11520,
+  "bank_cost_histogram": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354,
+    "14": 1071,
+    "15": 918,
+    "16": 756,
+    "17": 864,
+    "18": 1768,
+    "19": 1536,
+    "20": 1580,
+    "21": 1748,
+    "22": 219,
+    "23": 82,
+    "24": 162,
+    "30": 1
+  },
+  "full_fiber_necessary_alignment_capacity": {
+    "21": {
+      "max_corners_per_alignment": 17,
+      "alignments_needed_for_full_fiber": 678
+    },
+    "23": {
+      "max_corners_per_alignment": 461,
+      "alignments_needed_for_full_fiber": 25
+    }
+  },
+  "witnessed_costs": {},
+  "known_target_in_union": false,
+  "setup_seconds": 4.749,
+  "join_and_controls_seconds": 4.187,
+  "total_seconds": 8.937,
+  "witness_sha256": "5e468410f463e44bea02acf3fa0e30ad23cc4c9e5994c448d2989149fdc7e9c0"
+}

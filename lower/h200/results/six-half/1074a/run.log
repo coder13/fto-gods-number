@@ -1,0 +1,14 @@
+K0 graph 208696 fixed 960 setup_s 3.20635
+shell 1 rows 2 elapsed_s 3.21302
+shell 2 rows 11 elapsed_s 3.21957
+shell 3 rows 112 elapsed_s 3.22622
+shell 4 rows 1450 elapsed_s 3.23299
+shell 5 rows 18682 elapsed_s 3.24041
+shell 6 rows 240543 elapsed_s 3.25103
+shell 7 rows 3091712 elapsed_s 3.28736
+shell 8 rows 39702508 elapsed_s 3.57608
+positive samples 224 of 207151 offset 0
+done 64 elapsed_s 14.7222
+done 128 elapsed_s 25.7903
+done 192 elapsed_s 31.4901
+tasks 224 builds 1000579313 probes 3026533153 qualified 15454912 elapsed_s 34.0429

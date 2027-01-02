@@ -1,0 +1,15 @@
+{
+  "status": "dual_replayed_witness",
+  "original": "0104000300060503070204010701030502070506020600041e1a20221d1b1f1c2123181924292629252625242627272827282a242529282b2a2a2b2b",
+  "transported_target": "0207050602040107060503000701030501040003000402061c1f1e23181b1a1d202122192929262524242629252b272a2a27282625242b28272b2a28",
+  "transport": 143,
+  "solution": "da0b857dc356739349638",
+  "turns": 21,
+  "goal_frame": 6,
+  "within_original_palette_image_counts": [
+    1,
+    2
+  ],
+  "input_sha256": "ebd5d0e890f9410ae2dc7505c178f939c741f9e4a8e0f9b70070832d85aaa149",
+  "scope": "Positive 21-turn witness for boundary1 only. Exact distance 21 is conditional on the separate native A22 exclusion and two-turn link."
+}

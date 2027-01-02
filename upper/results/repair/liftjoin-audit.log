@@ -1,0 +1,14 @@
+exchange normalizes 288 distinct frames
+seed 1 lifts 3 30 57
+seed 2 lifts 0 27 54
+seed 3 lifts 6 33 60
+seed 4 lifts 18 45 72
+seed 5 lifts 24 51 78
+seed 6 lifts 22 49 76
+seed 7 lifts 19 46 73
+seed 8 lifts 12 39 66
+seed 9 lifts 9 36 63
+seed 10 lifts 19 46 73
+seed 19 lifts 25 52 79
+matched 7776 patterns across 288 frames
+verified 1809216 labelled moves, 2412288 line preimages and 117934080 ordered triples

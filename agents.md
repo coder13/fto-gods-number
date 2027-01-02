@@ -1,10 +1,16 @@
-# Agent Notes
+# Agent notes for regular FTO
 
-This repository is a proof-oriented C++17/CUDA foundation for regular
-Face-Turning Octahedron (FTO) God's-number work. It is not a completed
-God's-number proof. Treat it as a solver and proof-system workbench.
+Read the [research guide](docs/research/README.md), [experiment register](docs/research/experiments.md) and [open problems](docs/research/open.md) first. Use the [catalogue](docs/research/catalogue.md) to find prior approaches. The [ledger](spec.md) includes historical entries that may have been superseded.
 
-## Project Intent
+## Working agreement
+
+- Preserve the regular metric, the 12 solved frames and the distinction between fixed-frame counts and symmetry orbits. The current computer-assisted interval is 23–32.
+- Before starting an experiment, specify the population, maximum moves, baseline, allowed route and deciding test. Look for existing receipts. Reuse [read-only checks](docs/research/verify.md) before launching new work.
+- Report separate counts for supplied words, distinct full states, overlap and uncovered states. Label finite native computations, conditional Lean implications, selected samples and universal claims explicitly.
+- Keep generated tables under `data/`. Use [native](native/README.md) for shared code and [worker instructions](docs/worker.md) for operational commands. Preserve separate work by other researchers.
+- Put a new result next to its evidence. Update the register, open problems and ledger when it changes a decision. Stage the new reports, run `python3 docs/research/catalogue.py` and check with `python3 docs/research/catalogue.py --check`.
+
+## Native solver background
 
 The right long-term approach is not to brute-force the full FTO state space.
 Regular FTO has about:
@@ -25,7 +31,7 @@ References:
 - Jaap's FTO count and background: https://www.jaapsch.net/puzzles/octaface.htm
 - Public FTO hard-position discussion: https://www.speedsolving.com/threads/some-hard-positions-for-face-turning-octahedron-puzzle.95216/
 
-## Current Status
+## Native components
 
 The repo currently implements solver foundations and proof artifacts, not a
 full coset upper-bound proof.
@@ -56,11 +62,11 @@ Implemented pieces include:
 - Candidate search for random/harder-state hunting.
 - Handoff manifests for moving artifacts between machines.
 
-## Current Non-Goals
+## Limits of the original solver
 
 Do not describe the project as already proving regular FTO God's number.
 
-Not implemented yet:
+The original fixed-goal CLI alone does not provide these results:
 
 - A full regular FTO upper-bound proof.
 - A real coset or bucket partition of the full state space.
@@ -177,9 +183,9 @@ what checksum identifies it?
 was validation run?
 ```
 
-## Current Workflow Pipeline
+## Historical workflow on two GPUs
 
-The intended 3050-to-4090 workflow is now:
+The 3050-to-4090 workflow used these steps:
 
 ```text
 1. Generate or resume PDBs on the 3050.
@@ -219,9 +225,9 @@ Acceptance Checks
 Do this even for small phases. The project is researchy enough that a stale
 mental model becomes expensive quickly.
 
-## Suggested Milestones
+## Original milestones
 
-Current and near-term path:
+For status see the register above. The original plan was:
 
 ```text
 Milestone 1: full FTO state model works

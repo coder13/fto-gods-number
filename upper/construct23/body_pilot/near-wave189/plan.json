@@ -1,0 +1,53 @@
+{
+  "round": 189,
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "targets_sha256": "50e4f334c548da4d290e79e44a0553fef27bfb29db3dfaba6cced07870fa8a02",
+  "rows": [
+    {
+      "row": 137,
+      "body": "18191a1b1c1e222320211f1d2625262924252429252b2b272828282426292a27272a2b2a",
+      "pending": [
+        1626
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 143,
+      "body": "18191a1b1c1e222320211f1d2924252529262524292b2b272828282624262a27272a2b2a",
+      "pending": [
+        7351
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 191,
+      "body": "18191a1b1e1f20231c21221d2524242626292924262727272828282925252a2a2a2b2b2b",
+      "pending": [
+        1271
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 200,
+      "body": "18191a1b1e1f20231c21221d2625262426252429242727272828282529292a2a2a2b2b2b",
+      "pending": [
+        1742
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 244,
+      "body": "18191a1b1e23201d1c21221f2529252426242924262727272828282926252a2a2a2b2b2b",
+      "pending": [
+        1647
+      ],
+      "stabilizer": 1,
+      "score": 1
+    }
+  ],
+  "selection": "Singletons from the ranked frozen plan."
+}

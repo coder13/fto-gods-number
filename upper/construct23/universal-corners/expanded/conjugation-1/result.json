@@ -1,0 +1,17 @@
+{
+  "initial": 725,
+  "conjugators": 241,
+  "tested": 174725,
+  "within_23": 44221,
+  "actions": 1966,
+  "additional": 1241,
+  "costs": {
+    "0": 1,
+    "16": 98,
+    "17": 53,
+    "18": 9,
+    "22": 1387,
+    "23": 418
+  },
+  "scope": "One conjugation pass on the frozen bank, with sound commuting and same-face reduction. Every output word dual-replayed. No claim of shortest costs or global coverage."
+}

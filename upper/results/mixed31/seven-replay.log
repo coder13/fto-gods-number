@@ -1,0 +1,458 @@
+batch 1
+shape 1 from 0 through 5 rows 12497335
+depth 0 covered 3922300 open 8575035 probes 12497335 elapsed 3.77568
+depth 1 covered 6587208 open 1987827 probes 11872380 elapsed 4.97515
+depth 2 covered 1312446 open 675381 probes 7920451 elapsed 6.38024
+depth 3 covered 417348 open 258033 probes 13370065 elapsed 8.75114
+depth 4 covered 172743 open 85290 probes 31933710 elapsed 22.8387
+depth 5 covered 69933 open 15357 probes 64595999 elapsed 55.3797
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 2769145 pending 3235
+groups 61 checked 4165723 pending 5119
+groups 71 checked 6932604 pending 8354
+groups 81 checked 12497335 pending 15357
+initial 12497335 verified 12481978 remaining 15357 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 28, 433, 4853, 46445, 338829, 2011259, 10080130]
+shape 1 initial 12497335 after5 15357 traced 0 remaining 15357
+ee86445caafcf1a73e17bd70cf54f688f67f369843bd218e04772c7529fbe7ad  s1.brf
+bc983a1de9a238df412bc94b99050c084e36f4b1bc3624ee7cba4e9aa89fe000  s1.bin
+0093da5fbee6e5090a73a991ff7f2a9c6035e8ad68881f82c3ce37888f46b597  s1.end
+batch 2
+matched 132710400 relative corners
+ring 2 keys [0,369600) budget 22 input 48520319
+depth 0 covered 0 open 48520319 possible 48520319 cpu_checked 9 hits_replayed 0 seconds 0.401569
+depth 1 covered 38077478 open 10442841 possible 97040638 cpu_checked 9 hits_replayed 9 seconds 0.71189
+depth 2 covered 7149638 open 3293203 possible 62657046 cpu_checked 9 hits_replayed 8 seconds 0.556466
+depth 3 covered 2101064 open 1192139 possible 98796090 cpu_checked 9 hits_replayed 4 seconds 1.3296
+depth 4 covered 813380 open 378759 possible 240812078 cpu_checked 9 hits_replayed 7 seconds 3.7132
+depth 5 covered 300576 open 78183 possible 578743752 cpu_checked 9 hits_replayed 9 seconds 8.43926
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 10812880 pending 18392
+groups 61 checked 16205834 pending 27675
+groups 71 checked 26956740 pending 45664
+groups 81 checked 48520319 pending 78183
+initial 48520319 verified 48442136 remaining 78183 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 55, 2477, 28138, 219434, 1460589, 8206976, 38524466]
+shape 2 initial 48520319 after5 78183 traced 0 remaining 78183
+49cf0fa4c7fc214ce3384cce683c129566e9087b5d79d9e7b5829cc630693fad  s2.brf
+f6e42f993f12100820d4180ce79c07e043e11532c9f12024fa205574b5970b24  s2.gbin
+7dbd48821d44a58279f65f09462637e2da5291b86b29002bf417a218b7abce7b  s2.gend
+shape 2 from 6 through 6 rows 78183
+depth 6 covered 62969 open 15214 probes 442113902 elapsed 132.687
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 18392 pending 3544
+groups 61 checked 27675 pending 5332
+groups 71 checked 45664 pending 8940
+groups 81 checked 78183 pending 15214
+initial 78183 verified 62969 remaining 15214 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 286, 4079, 58586]
+7dbd48821d44a58279f65f09462637e2da5291b86b29002bf417a218b7abce7b  s2.cut
+4b0c1f83ffce6141c3cab4efd825a6f44b83e7632e8601fd7bca3efd62814731  s2.b6
+cd40d6760cdd49013d37f22b48ef6fa5e2f01416c315acdf7e330672b636a7f1  s2.c6
+batch 3
+matched 132710400 relative corners
+ring 3 keys [0,369600) budget 22 input 47891787
+depth 0 covered 0 open 47891787 possible 47891787 cpu_checked 9 hits_replayed 0 seconds 0.287608
+depth 1 covered 37532052 open 10359735 possible 95783574 cpu_checked 9 hits_replayed 9 seconds 0.605585
+depth 2 covered 7094005 open 3265730 possible 62158410 cpu_checked 9 hits_replayed 8 seconds 0.523013
+depth 3 covered 2097859 open 1167871 possible 97971900 cpu_checked 9 hits_replayed 8 seconds 1.26258
+depth 4 covered 798649 open 369222 possible 235909942 cpu_checked 9 hits_replayed 8 seconds 3.52144
+depth 5 covered 292424 open 76798 possible 564171216 cpu_checked 9 hits_replayed 9 seconds 8.16062
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 5335929 pending 8421
+groups 51 checked 26614189 pending 44609
+groups 61 checked 31936056 pending 54013
+groups 71 checked 47891787 pending 76798
+groups 81 checked 47891787 pending 76798
+initial 47891787 verified 47814989 remaining 76798 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 1957, 22582, 185714, 1303846, 7728351, 38572530]
+shape 3 initial 47891787 after5 76798 traced 0 remaining 76798
+9b903c0e36a6cc8b4a81f6822fa7fd3e2dbf34555bf15c4885c42048f446de7a  s3.brf
+8092aba1bd36de0959d52cbc2aa1bb909796e8e3afc6fb27f4641fa78e65ab17  s3.gbin
+acb69c07b523abc84a9ae127c70235c364df986feb1bc604986bcbbb707832bc  s3.gend
+shape 3 from 6 through 6 rows 76798
+depth 6 covered 61842 open 14956 probes 436489411 elapsed 132.168
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 8421 pending 1575
+groups 51 checked 44609 pending 8628
+groups 61 checked 54013 pending 10548
+groups 71 checked 76798 pending 14956
+groups 81 checked 76798 pending 14956
+initial 76798 verified 61842 remaining 14956 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 296, 4079, 57451]
+acb69c07b523abc84a9ae127c70235c364df986feb1bc604986bcbbb707832bc  s3.cut
+9394824eaf63c03ad622b323b145f536e38c366ba19411f76d266dfda039f235  s3.b6
+64aa3fbee3d5a77634afcf062a2f686140f24aa10f27cbb119b4448f840c99bd  s3.c6
+batch 4
+matched 132710400 relative corners
+ring 4 keys [0,369600) budget 22 input 106163614
+depth 0 covered 0 open 106163614 possible 106163614 cpu_checked 9 hits_replayed 0 seconds 0.616572
+depth 1 covered 85065197 open 21098417 possible 212327228 cpu_checked 9 hits_replayed 8 seconds 1.20446
+depth 2 covered 14850787 open 6247630 possible 126590502 cpu_checked 9 hits_replayed 7 seconds 1.00257
+depth 3 covered 4086598 open 2161032 possible 187428900 cpu_checked 9 hits_replayed 7 seconds 2.19537
+depth 4 covered 1485082 open 675950 possible 436528464 cpu_checked 9 hits_replayed 6 seconds 6.73912
+depth 5 covered 520479 open 155471 possible 1032851600 cpu_checked 9 hits_replayed 9 seconds 15.4035
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 23567281 pending 32799
+groups 61 checked 35386158 pending 50403
+groups 71 checked 58981261 pending 81744
+groups 81 checked 106163614 pending 155471
+initial 106163614 verified 106008143 remaining 155471 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 112, 6719, 72953, 546217, 3492885, 18652819, 83236436]
+shape 4 initial 106163614 after5 155471 traced 0 remaining 155471
+b3e6194362c0bded0b40b2739fac7e1090772875548d369161e19166df17a77c  s4.brf
+84c16080d07eb60bfbadd84d1a0f0faa29ce2ca4421dba59fa5998b2e52a4d28  s4.gbin
+86f5c0c19b88cf3010b4032e7a3d2da899070b9c4338cdaa7cc2b832bbdd6c0d  s4.gend
+shape 4 from 6 through 6 rows 155471
+depth 6 covered 119476 open 35995 probes 939305716 elapsed 273.825
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 32799 pending 7601
+groups 61 checked 50403 pending 11766
+groups 71 checked 81744 pending 18875
+groups 81 checked 155471 pending 35995
+initial 155471 verified 119476 remaining 35995 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 23, 531, 7496, 111426]
+86f5c0c19b88cf3010b4032e7a3d2da899070b9c4338cdaa7cc2b832bbdd6c0d  s4.cut
+09d188165aabd72cd547bdc662c4b6402b71a10773a3c15aa14d9d828c42661e  s4.b6
+9f42c2fd4f55b277d9801dc85ccdfbdc6aafde61f7aa30d432e7ae45b32463b1  s4.c6
+batch 5
+matched 132710400 relative corners
+ring 5 keys [0,369600) budget 22 input 111608434
+depth 0 covered 0 open 111608434 possible 111608434 cpu_checked 9 hits_replayed 0 seconds 0.638919
+depth 1 covered 89358143 open 22250291 possible 223216868 cpu_checked 9 hits_replayed 8 seconds 1.4077
+depth 2 covered 15650501 open 6599790 possible 133501746 cpu_checked 9 hits_replayed 7 seconds 1.05012
+depth 3 covered 4331601 open 2268189 possible 197993700 cpu_checked 9 hits_replayed 6 seconds 2.24478
+depth 4 covered 1556410 open 711779 possible 458174178 cpu_checked 9 hits_replayed 8 seconds 6.89971
+depth 5 covered 543419 open 168360 possible 1087598312 cpu_checked 9 hits_replayed 9 seconds 16.2635
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 12385494 pending 18223
+groups 51 checked 62032506 pending 91041
+groups 61 checked 74473461 pending 107033
+groups 71 checked 111608434 pending 168360
+groups 81 checked 111608434 pending 168360
+initial 111608434 verified 111440074 remaining 168360 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 4674, 57600, 468550, 3208392, 18504226, 89196598]
+shape 5 initial 111608434 after5 168360 traced 0 remaining 168360
+590fcc560ca1661550155fe62a98bce375d96798aadbd0da1c292e86ab409561  s5.brf
+8da7f8d0c5a5fc366ca92f8fd842547719a4db12b93da349550c3c3ae410e782  s5.gbin
+242c91e9fd146b92cab82a1b5d07ec4cb36f8331cf9d67fc786bcedaf641dac2  s5.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 5 keys [0,369600) budget 22 input 168360
+depth 6 covered 127933 open 40427 possible 1906508640 cpu_checked 9 hits_replayed 9 seconds 30.9522
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 18223 pending 4267
+groups 51 checked 91041 pending 21843
+groups 61 checked 107033 pending 25628
+groups 71 checked 168360 pending 40427
+groups 81 checked 168360 pending 40427
+initial 168360 verified 127933 remaining 40427 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 25, 591, 8183, 119131]
+242c91e9fd146b92cab82a1b5d07ec4cb36f8331cf9d67fc786bcedaf641dac2  s5.cut
+5bbfb4e2ada9d37acb572375ffb9bb9f3418d6b5335bea1368acf5a0cea0414a  s5.b6
+fb1275866ca27c9a32043d6030f9fee43cae74316bfddb19afbcdf46eaa84fdc  s5.c6
+batch 6
+matched 132710400 relative corners
+ring 6 keys [0,369600) budget 22 input 106280881
+depth 0 covered 0 open 106280881 possible 106280881 cpu_checked 9 hits_replayed 0 seconds 0.624554
+depth 1 covered 84802424 open 21478457 possible 212561762 cpu_checked 9 hits_replayed 9 seconds 1.27274
+depth 2 covered 15015418 open 6463039 possible 128870742 cpu_checked 9 hits_replayed 5 seconds 1.26849
+depth 3 covered 4218721 open 2244318 possible 193891170 cpu_checked 9 hits_replayed 7 seconds 2.6008
+depth 4 covered 1539066 open 705252 possible 453352236 cpu_checked 9 hits_replayed 5 seconds 9.6409
+depth 5 covered 540175 open 165077 possible 1077625056 cpu_checked 9 hits_replayed 7 seconds 21.7462
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 23600174 pending 36717
+groups 61 checked 35430953 pending 57189
+groups 71 checked 58973189 pending 92421
+groups 81 checked 106280881 pending 165077
+initial 106280881 verified 106115804 remaining 165077 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 108, 6294, 71024, 544317, 3484392, 18669194, 83340475]
+shape 6 initial 106280881 after5 165077 traced 0 remaining 165077
+70897c690ea86d9df1bee98b2ebc6431ec06a3725810e540891131981be7c374  s6.brf
+dc14134dae7e7e4823581919242be2627b3a91c5793bacf3fe86066be2a7c916  s6.gbin
+cfe0dd149bb1c7710662e4f48039d44e9d8e8a04f500eb3f3584dec58c9ebd9c  s6.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 6 keys [0,369600) budget 22 input 165077
+depth 6 covered 126314 open 38763 possible 1869331948 cpu_checked 9 hits_replayed 8 seconds 31.3228
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 36717 pending 8328
+groups 61 checked 57189 pending 13331
+groups 71 checked 92421 pending 21670
+groups 81 checked 165077 pending 38763
+initial 165077 verified 126314 remaining 38763 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 27, 581, 7839, 117865]
+cfe0dd149bb1c7710662e4f48039d44e9d8e8a04f500eb3f3584dec58c9ebd9c  s6.cut
+fc931256513708919670306585042bd56716c99267907b878d44b4c247c8e95c  s6.b6
+12368992c1b28600112a09322fd93025de127e4c1ff07243b9834600a000f7c3  s6.c6
+batch 7
+matched 132710400 relative corners
+ring 7 keys [0,369600) budget 22 input 83086949
+depth 0 covered 0 open 83086949 possible 83086949 cpu_checked 9 hits_replayed 0 seconds 0.506786
+depth 1 covered 67563502 open 15523447 possible 166173898 cpu_checked 9 hits_replayed 9 seconds 1.04133
+depth 2 covered 11216598 open 4306849 possible 93140682 cpu_checked 9 hits_replayed 8 seconds 0.945927
+depth 3 covered 2906800 open 1400049 possible 129205470 cpu_checked 9 hits_replayed 8 seconds 1.93236
+depth 4 covered 988792 open 411257 possible 282809898 cpu_checked 9 hits_replayed 9 seconds 4.92445
+depth 5 covered 321072 open 90185 possible 628400696 cpu_checked 9 hits_replayed 8 seconds 10.8118
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 0 pending 0
+groups 61 checked 27707543 pending 31980
+groups 71 checked 46253794 pending 44430
+groups 81 checked 83086949 pending 90185
+initial 83086949 verified 82996764 remaining 90185 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 121, 6550, 66867, 475725, 2873141, 14792752, 64781608]
+shape 7 initial 83086949 after5 90185 traced 0 remaining 90185
+d7ad17543663c2a55313e0934d19b755c0b73e2c957dc137d364d623616b6499  s7.brf
+be3fa0d1dcca04deec249552c926e0b153421f0e1dca15fe93842b57df2c8346  s7.gbin
+9204860432d28509f2171b228fc1b573b28af7fabca882773bedc06ee7d223eb  s7.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 7 keys [0,369600) budget 22 input 90185
+depth 6 covered 69957 open 20228 possible 1021254940 cpu_checked 9 hits_replayed 69957 seconds 16.7395
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 0 pending 0
+groups 31 checked 0 pending 0
+groups 41 checked 0 pending 0
+groups 51 checked 0 pending 0
+groups 61 checked 31980 pending 7193
+groups 71 checked 44430 pending 9848
+groups 81 checked 90185 pending 20228
+initial 90185 verified 69957 remaining 20228 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 19, 309, 4364, 65264]
+9204860432d28509f2171b228fc1b573b28af7fabca882773bedc06ee7d223eb  s7.cut
+0c39aefe2812129eada78a1e6652b838fd9949aa396876ac81b13c6dbedb82c9  s7.b6
+e8a02ee6fc345cf5e9ae60eced579b51aa6d5122af79f4670d192894ef9ae824  s7.c6
+batch 8
+matched 132710400 relative corners
+ring 8 keys [0,369600) budget 22 input 106908996
+depth 0 covered 0 open 106908996 possible 106908996 cpu_checked 9 hits_replayed 0 seconds 0.652215
+depth 1 covered 89208333 open 17700663 possible 213817992 cpu_checked 9 hits_replayed 7 seconds 1.40201
+depth 2 covered 13235396 open 4465267 possible 106203978 cpu_checked 9 hits_replayed 8 seconds 0.960178
+depth 3 covered 3086035 open 1379232 possible 133958010 cpu_checked 9 hits_replayed 6 seconds 1.91783
+depth 4 covered 984535 open 394697 possible 278604864 cpu_checked 9 hits_replayed 8 seconds 4.53487
+depth 5 covered 308067 open 86630 possible 603097016 cpu_checked 9 hits_replayed 9 seconds 10.0743
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 12074542 pending 5296
+groups 21 checked 24022081 pending 15915
+groups 31 checked 47752460 pending 33362
+groups 41 checked 47752460 pending 33362
+groups 51 checked 71322129 pending 55952
+groups 61 checked 83286935 pending 62834
+groups 71 checked 83286935 pending 62834
+groups 81 checked 106908996 pending 86630
+initial 106908996 verified 106822366 remaining 86630 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30, 6679, 72793, 541321, 3428207, 18381346, 84391990]
+shape 8 initial 106908996 after5 86630 traced 0 remaining 86630
+4ffa59fc6b9c774e11d9072e9d8541854774723cca268eb47c2cee9a5b999493  s8.brf
+17c18d8511841cb42bc526c16a25f4d5974bf620cc0b0b40f407891f7c8c8277  s8.gbin
+60318a5b5cdd2b51b8aa5633f265589ee39c744d4061c21cf156e1eb6f4a97b4  s8.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 8 keys [0,369600) budget 22 input 86630
+depth 6 covered 67367 open 19263 possible 980998120 cpu_checked 9 hits_replayed 67367 seconds 15.9699
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 5296 pending 1127
+groups 21 checked 15915 pending 3437
+groups 31 checked 33362 pending 7356
+groups 41 checked 33362 pending 7356
+groups 51 checked 55952 pending 12422
+groups 61 checked 62834 pending 13906
+groups 71 checked 62834 pending 13906
+groups 81 checked 86630 pending 19263
+initial 86630 verified 67367 remaining 19263 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 14, 320, 4180, 62851]
+60318a5b5cdd2b51b8aa5633f265589ee39c744d4061c21cf156e1eb6f4a97b4  s8.cut
+8e271894fe0501bbd4ef090d21903cb8cb3f9a70afe24d63151541d72ddabf07  s8.b6
+05b584ad548fd19327c5a019fe25414bebda80ad334938f8752b92dad9821b50  s8.c6
+batch 10
+matched 132710400 relative corners
+ring 10 keys [0,369600) budget 22 input 162042407
+depth 0 covered 19847531 open 142194876 possible 162042407 cpu_checked 9 hits_replayed 9 seconds 1.39667
+depth 1 covered 116204958 open 25989918 possible 284389752 cpu_checked 9 hits_replayed 9 seconds 1.64958
+depth 2 covered 18787542 open 7202376 possible 155939508 cpu_checked 9 hits_replayed 6 seconds 1.09819
+depth 3 covered 4803783 open 2398593 possible 216071280 cpu_checked 9 hits_replayed 7 seconds 2.79657
+depth 4 covered 1661967 open 736626 possible 484515786 cpu_checked 9 hits_replayed 9 seconds 7.33589
+depth 5 covered 558636 open 177990 possible 1125564528 cpu_checked 9 hits_replayed 7 seconds 18.7656
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 35950532 pending 37962
+groups 31 checked 53923463 pending 56943
+groups 41 checked 53923463 pending 56943
+groups 51 checked 107874092 pending 123924
+groups 61 checked 107874092 pending 123924
+groups 71 checked 143986391 pending 159968
+groups 81 checked 162042407 pending 177990
+initial 162042407 verified 161864417 remaining 177990 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 266, 8153, 88740, 716636, 4863460, 27341249, 128845913]
+shape 10 initial 162042407 after5 177990 traced 0 remaining 177990
+97ffbce25779c309f14c87850100c6bfbd93d0ffdb080f8e72cb91b27c25d6d8  s10.brf
+fdb6a07f83d958845dff5af85ea16f1dedae70eaf7736909675a53995e46327d  s10.gbin
+80634329e5b4edb12c5cc1672be4312a76dfae0bfd78520f8dc09ce4c745abcc  s10.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 10 keys [0,369600) budget 22 input 177990
+depth 6 covered 132924 open 45066 possible 2015558760 cpu_checked 9 hits_replayed 7 seconds 33.0689
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 37962 pending 9346
+groups 31 checked 56943 pending 14019
+groups 41 checked 56943 pending 14019
+groups 51 checked 123924 pending 31449
+groups 61 checked 123924 pending 31449
+groups 71 checked 159968 pending 40527
+groups 81 checked 177990 pending 45066
+initial 177990 verified 132924 remaining 45066 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 38, 605, 8185, 124092]
+80634329e5b4edb12c5cc1672be4312a76dfae0bfd78520f8dc09ce4c745abcc  s10.cut
+37f146f52e8127ec22143b111d26213f435c266e186f96cee2958506fced232a  s10.b6
+45404a17102e4efd5dc9fbc837c987c88302cab9d1927857205e861f7e07ab03  s10.c6
+batch 11
+matched 132710400 relative corners
+ring 11 keys [0,369600) budget 22 input 115971902
+depth 0 covered 0 open 115971902 possible 115971902 cpu_checked 9 hits_replayed 0 seconds 0.679735
+depth 1 covered 96834766 open 19137136 possible 231943804 cpu_checked 9 hits_replayed 9 seconds 1.48059
+depth 2 covered 14333977 open 4803159 possible 114822816 cpu_checked 9 hits_replayed 9 seconds 1.02282
+depth 3 covered 3328933 open 1474226 possible 144094770 cpu_checked 9 hits_replayed 6 seconds 1.92518
+depth 4 covered 1055583 open 418643 possible 297793652 cpu_checked 9 hits_replayed 7 seconds 4.8733
+depth 5 covered 325247 open 93396 possible 639686504 cpu_checked 9 hits_replayed 8 seconds 10.7593
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 25820326 pending 17826
+groups 31 checked 38618701 pending 31420
+groups 41 checked 38618701 pending 31420
+groups 51 checked 77238486 pending 65154
+groups 61 checked 77238486 pending 65154
+groups 71 checked 103148820 pending 79995
+groups 81 checked 115971902 pending 93396
+initial 115971902 verified 115878506 remaining 93396 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 7087, 77616, 583150, 3698924, 19953846, 91557852]
+shape 11 initial 115971902 after5 93396 traced 0 remaining 93396
+0f4641e55516160766dcbeca28d703850c033653217680089ea06ae091f0807a  s11.brf
+8dec1d78238fa2267e7c60c57033e98fe74ef7aad378583cad4b9eb7cea38286  s11.gbin
+cb7a92c9e61546d0d36abe8f3fc24f98f6d1cb6aabdb11e25beb510364d1f29f  s11.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 11 keys [0,369600) budget 22 input 93396
+depth 6 covered 71724 open 21672 possible 1057616304 cpu_checked 9 hits_replayed 71724 seconds 17.3349
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 17826 pending 4067
+groups 31 checked 31420 pending 7087
+groups 41 checked 31420 pending 7087
+groups 51 checked 65154 pending 15124
+groups 61 checked 65154 pending 15124
+groups 71 checked 79995 pending 18512
+groups 81 checked 93396 pending 21672
+initial 93396 verified 71724 remaining 21672 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 358, 4276, 67070]
+cb7a92c9e61546d0d36abe8f3fc24f98f6d1cb6aabdb11e25beb510364d1f29f  s11.cut
+64e3f150c2dfb37e69a65744b49a81d7d44e85c745f7bd0a996cac764bc50f91  s11.b6
+c0fc9764eef9e1ea6e506656687a05e6d6a516027a342e6ef325d7978a8b73a9  s11.c6
+batch 19
+matched 132710400 relative corners
+ring 19 keys [0,369600) budget 22 input 144187188
+depth 0 covered 18482433 open 125704755 possible 144187188 cpu_checked 9 hits_replayed 6 seconds 1.27327
+depth 1 covered 102318153 open 23386602 possible 251409510 cpu_checked 9 hits_replayed 9 seconds 1.35402
+depth 2 covered 16810455 open 6576147 possible 140319612 cpu_checked 9 hits_replayed 8 seconds 1.00477
+depth 3 covered 4364130 open 2212017 possible 197284410 cpu_checked 9 hits_replayed 8 seconds 2.61385
+depth 4 covered 1524513 open 687504 possible 446827434 cpu_checked 9 hits_replayed 6 seconds 6.79013
+depth 5 covered 522213 open 165291 possible 1050506112 cpu_checked 9 hits_replayed 8 seconds 17.7427
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 15979075 pending 19373
+groups 31 checked 47933373 pending 58119
+groups 41 checked 47933373 pending 58119
+groups 51 checked 80074835 pending 91521
+groups 61 checked 96140375 pending 108222
+groups 71 checked 112158753 pending 127245
+groups 81 checked 144187188 pending 165291
+initial 144187188 verified 144021897 remaining 165291 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 318, 10447, 103501, 776557, 4928124, 25622139, 112580809]
+shape 19 initial 144187188 after5 165291 traced 0 remaining 165291
+d2cf8ad8ebb717a3c75efce2fc49701a665c585a4e666ae1d7ed41c85dd20497  s19.brf
+9b2e8ba21218f4c00827b791dbf8d1b0e69fc3623a262642e62a07f347ca9793  s19.gbin
+ab4a5d78d03600c5a73f77465378ff310efb15ba3209c6ecf8757466ada4f864  s19.gend
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 19 keys [0,369600) budget 22 input 165291
+depth 6 covered 126477 open 38814 possible 1871755284 cpu_checked 9 hits_replayed 8 seconds 30.3824
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 19373 pending 4545
+groups 31 checked 58119 pending 13635
+groups 41 checked 58119 pending 13635
+groups 51 checked 91521 pending 21175
+groups 61 checked 108222 pending 24945
+groups 71 checked 127245 pending 29568
+groups 81 checked 165291 pending 38814
+initial 165291 verified 126477 remaining 38814 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 27, 549, 7655, 118245]
+ab4a5d78d03600c5a73f77465378ff310efb15ba3209c6ecf8757466ada4f864  s19.cut
+22e670f09b8f85a4a46b51a88ca0ba15db735f8824c84160c25e84bc818e7abd  s19.b6
+aad032a21482f7f315eec1d1fb1014aa724bfffe73a41a3dedb25b5ee8383d53  s19.c6

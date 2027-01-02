@@ -1,0 +1,7 @@
+{
+  "comparisons": 16,
+  "frames": 12,
+  "max_price": 5,
+  "full_labelled_bank_depth": 4,
+  "scope": "Shallow projected tuple counts only."
+}

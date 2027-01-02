@@ -1,0 +1,9 @@
+{
+  "catalogue_classes": 416888,
+  "normalized_edges": 19958400,
+  "legal_edges": 239500800,
+  "rank_map_fnv64": "a5b0aa5664581a87",
+  "all_transports_checked": true,
+  "all_orbit_masses_checked": true,
+  "native_catalogue_sha256": "091deb46347a05e5b571e75d68990bca89c0f7fb9e29fe771f458850d05d6cfa"
+}

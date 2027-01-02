@@ -1,0 +1,16 @@
+Wed Dec 30 12:05:45 MST 2026
+ℹ [485/488] Replayed Fto.Far29
+info: Fto/Far29.lean:180:0: 'Fto.Sliced.Far29.count' does not depend on any axioms
+info: Fto/Far29.lean:181:0: 'Fto.Sliced.Far29.images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Far29.lean:182:0: 'Fto.Sliced.Far29.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Far29.lean:183:0: 'Fto.Sliced.Far29.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [487/488] Built Fto.One29 (293ms)
+info: Fto/One29.lean:110:0: 'Fto.Sliced.One29.count' does not depend on any axioms
+info: Fto/One29.lean:111:0: 'Fto.Sliced.One29.union29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/One29.lean:112:0: 'Fto.Sliced.One29.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (488 jobs).
+
+real	0m2.846s
+user	0m2.539s
+sys	0m0.307s
+Wed Dec 30 12:05:48 MST 2026

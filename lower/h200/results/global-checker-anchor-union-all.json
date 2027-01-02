@@ -1,0 +1,574 @@
+{
+  "scope": "Exact union of the three frozen anchor families in A-middle-B order, with the 49 selected middle words and full cost at most 21. Bits 1, 2, 4 denote solved, short, and three-turn anchors. Reconciles only the frozen witness bank.",
+  "bank_states": 24463,
+  "slices": [
+    {
+      "slice": 0,
+      "individual": [
+        101709319,
+        124096683,
+        85545415
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 0
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 101709319,
+        "2": 124096683,
+        "4": 85545415
+      },
+      "union": 311351417,
+      "bank_membership_masks": {
+        "1": 4
+      },
+      "union_new_vs_frozen": 311351413
+    },
+    {
+      "slice": 1,
+      "individual": [
+        70916221,
+        123204814,
+        87521225
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 891
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 70916221,
+        "2": 123204814,
+        "4": 87521225
+      },
+      "union": 281642260,
+      "bank_membership_masks": {
+        "1": 2
+      },
+      "union_new_vs_frozen": 281642258
+    },
+    {
+      "slice": 2,
+      "individual": [
+        83979602,
+        132370924,
+        89461625
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 405
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 83979602,
+        "2": 132370924,
+        "4": 89461625
+      },
+      "union": 305812151,
+      "bank_membership_masks": {
+        "1": 1
+      },
+      "union_new_vs_frozen": 305812150
+    },
+    {
+      "slice": 3,
+      "individual": [
+        95177472,
+        133044660,
+        71688346
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 243
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 95177472,
+        "2": 133044660,
+        "4": 71688346
+      },
+      "union": 299910478,
+      "bank_membership_masks": {
+        "1": 1
+      },
+      "union_new_vs_frozen": 299910477
+    },
+    {
+      "slice": 4,
+      "individual": [
+        105441242,
+        124647650,
+        100902068
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 0
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 105441242,
+        "2": 124647650,
+        "4": 100902068
+      },
+      "union": 330990960,
+      "bank_membership_masks": {},
+      "union_new_vs_frozen": 330990960
+    },
+    {
+      "slice": 5,
+      "individual": [
+        128769319,
+        128769582,
+        100152163
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 0
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 128769319,
+        "2": 128769582,
+        "4": 100152163
+      },
+      "union": 357691064,
+      "bank_membership_masks": {
+        "1": 6
+      },
+      "union_new_vs_frozen": 357691058
+    },
+    {
+      "slice": 6,
+      "individual": [
+        187555604,
+        187556098,
+        104084527
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 2268
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 187555604,
+        "2": 187556098,
+        "4": 104084527
+      },
+      "union": 479196229,
+      "bank_membership_masks": {
+        "1": 1
+      },
+      "union_new_vs_frozen": 479196228
+    },
+    {
+      "slice": 7,
+      "individual": [
+        120369108,
+        138241262,
+        106695851
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 405
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 120369108,
+        "2": 138241262,
+        "4": 106695851
+      },
+      "union": 365306221,
+      "bank_membership_masks": {
+        "1": 4,
+        "4": 99
+      },
+      "union_new_vs_frozen": 365306118
+    },
+    {
+      "slice": 8,
+      "individual": [
+        110103607,
+        143707700,
+        98172149
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 81
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 110103607,
+        "2": 143707700,
+        "4": 98172149
+      },
+      "union": 351983456,
+      "bank_membership_masks": {},
+      "union_new_vs_frozen": 351983456
+    },
+    {
+      "slice": 9,
+      "individual": [
+        86777943,
+        143875005,
+        101607685
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 81
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 86777943,
+        "2": 143875005,
+        "4": 101607685
+      },
+      "union": 332260633,
+      "bank_membership_masks": {},
+      "union_new_vs_frozen": 332260633
+    },
+    {
+      "slice": 10,
+      "individual": [
+        139032879,
+        159818457,
+        129000448
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1458
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 139032879,
+        "2": 159818457,
+        "4": 129000448
+      },
+      "union": 427851784,
+      "bank_membership_masks": {
+        "1": 6
+      },
+      "union_new_vs_frozen": 427851778
+    },
+    {
+      "slice": 11,
+      "individual": [
+        121303840,
+        160109591,
+        94782960
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 324
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 121303840,
+        "2": 160109591,
+        "4": 94782960
+      },
+      "union": 376196391,
+      "bank_membership_masks": {
+        "1": 1
+      },
+      "union_new_vs_frozen": 376196390
+    },
+    {
+      "slice": 12,
+      "individual": [
+        123167477,
+        143615529,
+        115539852
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 0
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 123167477,
+        "2": 143615529,
+        "4": 115539852
+      },
+      "union": 382322858,
+      "bank_membership_masks": {
+        "1": 91
+      },
+      "union_new_vs_frozen": 382322767
+    },
+    {
+      "slice": 13,
+      "individual": [
+        93310818,
+        143844759,
+        114079961
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1377
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 93310818,
+        "2": 143844759,
+        "4": 114079961
+      },
+      "union": 351235538,
+      "bank_membership_masks": {},
+      "union_new_vs_frozen": 351235538
+    },
+    {
+      "slice": 14,
+      "individual": [
+        111971765,
+        154871175,
+        113379979
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 243
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 111971765,
+        "2": 154871175,
+        "4": 113379979
+      },
+      "union": 380222919,
+      "bank_membership_masks": {
+        "1": 2
+      },
+      "union_new_vs_frozen": 380222917
+    },
+    {
+      "slice": 15,
+      "individual": [
+        131568142,
+        155293618,
+        113669921
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1296
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 131568142,
+        "2": 155293618,
+        "4": 113669921
+      },
+      "union": 400531681,
+      "bank_membership_masks": {
+        "1": 2
+      },
+      "union_new_vs_frozen": 400531679
+    },
+    {
+      "slice": 16,
+      "individual": [
+        131568526,
+        155203655,
+        123965979
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 729
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 131568526,
+        "2": 155203655,
+        "4": 123965979
+      },
+      "union": 410738160,
+      "bank_membership_masks": {
+        "1": 1
+      },
+      "union_new_vs_frozen": 410738159
+    },
+    {
+      "slice": 17,
+      "individual": [
+        111971678,
+        154805183,
+        123838622
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 0
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 111971678,
+        "2": 154805183,
+        "4": 123838622
+      },
+      "union": 390615483,
+      "bank_membership_masks": {
+        "1": 5
+      },
+      "union_new_vs_frozen": 390615478
+    },
+    {
+      "slice": 18,
+      "individual": [
+        121303771,
+        160171072,
+        81800527
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 243
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 121303771,
+        "2": 160171072,
+        "4": 81800527
+      },
+      "union": 363275370,
+      "bank_membership_masks": {
+        "1": 2
+      },
+      "union_new_vs_frozen": 363275368
+    },
+    {
+      "slice": 19,
+      "individual": [
+        139033633,
+        159868406,
+        98211655
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1782
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 139033633,
+        "2": 159868406,
+        "4": 98211655
+      },
+      "union": 397113694,
+      "bank_membership_masks": {
+        "1": 11
+      },
+      "union_new_vs_frozen": 397113683
+    },
+    {
+      "slice": 20,
+      "individual": [
+        131568399,
+        155319643,
+        123645202
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 729
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 131568399,
+        "2": 155319643,
+        "4": 123645202
+      },
+      "union": 410533244,
+      "bank_membership_masks": {
+        "1": 2
+      },
+      "union_new_vs_frozen": 410533242
+    },
+    {
+      "slice": 21,
+      "individual": [
+        111971867,
+        154926002,
+        124137833
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 2916
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 111971867,
+        "2": 154926002,
+        "4": 124137833
+      },
+      "union": 391035702,
+      "bank_membership_masks": {
+        "1": 5
+      },
+      "union_new_vs_frozen": 391035697
+    },
+    {
+      "slice": 22,
+      "individual": [
+        101709122,
+        152924034,
+        121039814
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1053
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 101709122,
+        "2": 152924034,
+        "4": 121039814
+      },
+      "union": 375672970,
+      "bank_membership_masks": {},
+      "union_new_vs_frozen": 375672970
+    },
+    {
+      "slice": 23,
+      "individual": [
+        128768816,
+        152349787,
+        85372650
+      ],
+      "unpriced_edge_intersections": {
+        "01": 0,
+        "02": 0,
+        "12": 1053
+      },
+      "normalized_shared_keys": 0,
+      "membership_masks": {
+        "1": 128768816,
+        "2": 152349787,
+        "4": 85372650
+      },
+      "union": 366491253,
+      "bank_membership_masks": {
+        "1": 6
+      },
+      "union_new_vs_frozen": 366491247
+    }
+  ],
+  "seconds": 6.282
+}

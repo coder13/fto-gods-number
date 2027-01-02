@@ -1,0 +1,104 @@
+{
+  "source": "181921201c1e1d231b1a221f2626262929292525252727272828282424242b2b2b2a2a2a",
+  "source_scrambles": 11520,
+  "target_bodies": 16,
+  "reports": [
+    {
+      "body": "18191a2122201e1f1d231c1b2926292426262424292a2a2a2828282525252727272b2b2b",
+      "covered_corners": 4661,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "18191c201d231b211f1a221e2929252424242526252a2a2a2b2b2b292626282828272727",
+      "covered_corners": 4379,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181920211a1e1c1d231b1f222424262525252924292a2a2a2727272926262b2b2b282828",
+      "covered_corners": 4208,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181920211c1d23221a1b1f1e2425242426262525262a2a2a2b2b2b292929282828272727",
+      "covered_corners": 4073,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "1819202122231f1b1a1c1d1e262626242424292929272b2b2a2b2a25252527272a282828",
+      "covered_corners": 4390,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201a1f221c1b1d1e23252525242424262626272a272b2a2a2929292828282b2b27",
+      "covered_corners": 4489,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201a221e1c1b231d1f2929292626262424242a272a2827272525252b2b2b28282a",
+      "covered_corners": 4208,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201c1e1d231b1a221f2929292626262424242a2a272828282525252b27272b2a2b",
+      "covered_corners": 4073,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201c1e231f1b1a221d25252524242426262627272b2a2a2a2929292728282b282b",
+      "covered_corners": 4661,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201d1e1b231c1a221f2626262424292529292727272828282524252b2b2b2a2a2a",
+      "covered_corners": 4489,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181921201e221b231c1a1d1f2929292525262426262727272828282425242b2b2b2a2a2a",
+      "covered_corners": 4379,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "18192120221f1b1d1c1a1e232525252929242624242a2a2a2b2b2b262926282828272727",
+      "covered_corners": 4390,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181a19231e1d211c1f20221b242424252525292929282b282a2b2b2626262727272a2a28",
+      "covered_corners": 4352,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181a19231f1d1c20211e221b2424242929252926262b2b2b2a2a2a252625272727282828",
+      "covered_corners": 5835,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181a1923201d211e1f1c221b2424242525252929292a2b2a2a28282626262727272b2b28",
+      "covered_corners": 4352,
+      "complete": false,
+      "named_match": false
+    },
+    {
+      "body": "181a1923211d1f201c1e221b2424242626252925252b2b2b2a2a2a292629272727282828",
+      "covered_corners": 5835,
+      "complete": false,
+      "named_match": false
+    }
+  ],
+  "scope": "One-turn positive transfer with commuting reductions. Native replay for all offers, dual replay for complete bodies. Named match tests canonical keys against the listed files only."
+}

@@ -1,0 +1,180 @@
+{
+  "scope": "Necessary gates on frozen bodies at hypothetical remaining budgets; no solves or global coverage credited.",
+  "region_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "reference_mask_sha256": null,
+  "bundle_manifest_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "selection": "every stride-th body in frozen manifest order",
+  "stride": 64,
+  "bodies": 128,
+  "positions": 1474560,
+  "setup_seconds": 8.651343542000177,
+  "scan_seconds": 14.057663500001581,
+  "total_seconds": 22.70900704200176,
+  "runs": [
+    {
+      "budget": 8,
+      "neither": 35,
+      "joint_only_pass": 9,
+      "baseline_only_pass": 1034513,
+      "both_pass": 440003,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 1.50567
+    },
+    {
+      "budget": 9,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 56040,
+      "both_pass": 1418520,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.399582
+    },
+    {
+      "budget": 10,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_pass": 1474559,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.406209
+    }
+  ],
+  "timed_modes": "0 baseline, 1 joint, 2 baseline then joint, 3 joint then baseline; budget 8",
+  "timed_runs": [
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 1.19997,
+      "cpu_seconds": 1.19985
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.09507,
+      "cpu_seconds": 0.095073
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 1.50609,
+      "cpu_seconds": 1.50596
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.585296,
+      "cpu_seconds": 0.585299
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.652406,
+      "cpu_seconds": 0.652169
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 1.4903,
+      "cpu_seconds": 1.4902
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.0710137,
+      "cpu_seconds": 0.071016
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 1.14023,
+      "cpu_seconds": 1.13628
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 1.09277,
+      "cpu_seconds": 1.09277
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.0728776,
+      "cpu_seconds": 0.07288
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 1.37845,
+      "cpu_seconds": 1.37837
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.594817,
+      "cpu_seconds": 0.594715
+    }
+  ],
+  "median_seconds": {
+    "0": 1.14023,
+    "1": 0.0728776,
+    "2": 1.4903,
+    "3": 0.594817
+  },
+  "lookahead": null,
+  "fast_lookahead": null,
+  "two_lookahead": {
+    "controls": 192,
+    "direct_controls": 8192,
+    "seconds": 0.363384,
+    "cpu_seconds": 0.363388,
+    "runs": [
+      {
+        "budget": 7,
+        "baseline": 41620,
+        "one_joint": 250,
+        "two_joint": 35,
+        "one_both": 179,
+        "two_both": 30
+      },
+      {
+        "budget": 8,
+        "baseline": 92159,
+        "one_joint": 12642,
+        "two_joint": 2790,
+        "one_both": 12642,
+        "two_both": 2790
+      },
+      {
+        "budget": 9,
+        "baseline": 92160,
+        "one_joint": 84596,
+        "two_joint": 57605,
+        "one_both": 84596,
+        "two_both": 57605
+      }
+    ]
+  },
+  "two_body_indices": [
+    0,
+    1024,
+    2048,
+    3072,
+    4096,
+    5120,
+    6144,
+    7168
+  ],
+  "planted_lookahead_controls": 0
+}

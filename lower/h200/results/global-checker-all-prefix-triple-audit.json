@@ -1,0 +1,13 @@
+{
+  "literal_candidates": 245760,
+  "literal_projection_passes": 4080,
+  "distinct_entries": 855,
+  "replayed_bridges": 855,
+  "margin_histogram": {
+    "2": 720,
+    "3": 120,
+    "4": 15
+  },
+  "bridge_sha256": "cb9092806c14f6318f554d40e431484dedff6dfd0deee420f7d08a37b0bf1d6d",
+  "scope": "Independent literal enumeration and full-site replay of all containment bridges."
+}

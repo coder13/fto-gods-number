@@ -1,0 +1,41 @@
+{
+  "source_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "rule_sha256": "79ed581a69e68abc3595b6cde9502b5affc3dbf7841a4d0723868c2fefbf7899",
+  "sources": 2020,
+  "depth2_sample": 1816,
+  "seed": 230032,
+  "depths": {
+    "1": {
+      "attempted": 32320,
+      "capped": 0,
+      "simple_routes": 14876,
+      "advanced_routes": 14889,
+      "simple_unique": 14876,
+      "advanced_unique": 14889,
+      "additional_vs_simple": 13,
+      "seconds": 0.2956915000686422
+    },
+    "2": {
+      "attempted": 406784,
+      "capped": 0,
+      "simple_routes": 39352,
+      "advanced_routes": 39805,
+      "simple_unique": 34484,
+      "advanced_unique": 34918,
+      "additional_vs_simple": 434,
+      "seconds": 5.144930582959205
+    }
+  },
+  "simple_union": 51380,
+  "combined_union": 51827,
+  "additional_dual_replayed": 447,
+  "frozen_overlap": {
+    "indexed": 0,
+    "complete_body": 0,
+    "global_universe": 0
+  },
+  "additional_bodies": 146,
+  "witness_sha256": "b8d4c0edbfe151216a3bfa335668db7a52bc5ebc4d71ce290c45065d02a85e0d",
+  "seconds": 7.984781250008382,
+  "scope": "Positive-only union vs adjacent reductions on the same source extensions. No historical global deduplication or complete-family credit."
+}

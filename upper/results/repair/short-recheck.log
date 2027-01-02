@@ -1,0 +1,19 @@
+Wed Dec 30 12:06:00 MST 2026
+uncovered AE states 9384
+uncovered bases 59964 6.447738359s
+uncovered AE states 9384
+uncovered bases 59964 6.437218975s
+1206466 orbits 9.152139164s
+both short-eleven files matched
+budget 31 short_through 10 original 8546949121628460337920 remaining 83743699649158759680
+ordinary 0 short [2592, 444, 2160, 324, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+ordinary 1 short [0, 18816, 2592, 17280, 2592, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+04f0b3a83ad95988454097e4c0fde01c8d0ca0992b9130ddffb7456d8a35eb60  /tmp/fto32-audit-OMJSXf/far-bases.txt
+d19af9761cd1ed93736714e63e8328a23f17b9fab9d693ff679629389b1aa71e  /tmp/fto32-audit-OMJSXf/one-bases.txt
+19d3c8a59a180fb1fa829005f03a8cbc50f19d5bbb31f842087673e63145c89f  /tmp/fto32-audit-OMJSXf/far.txt
+4d8a62ee598f80e4d0e3527fb4d55b53bd5c8ad2d86481b2f36759c73638ac49  /tmp/fto32-audit-OMJSXf/one.txt
+353ed5b8303d3470c7815273d360d2d8b2b417082df434eda46d063a2006d225  /tmp/fto32-audit-OMJSXf/short.bin
+c4d4ff6647ef577f8ea1e0a5a5de0d3259b4571c8e2d6ae50209fc17b8c77ffe  /tmp/fto32-audit-OMJSXf/paths10.bin
+22dfa6bcf08ce17982aea385deed49bd7146da24a16d94fd635feac5b12a57e6  /tmp/fto32-audit-OMJSXf/far29.tsv.gz
+ba1f5db84243c909a9bcf0690da6c0dee45896b0ee989473363a53c543252536  jump/one29.tsv.gz
+Wed Dec 30 12:06:18 MST 2026

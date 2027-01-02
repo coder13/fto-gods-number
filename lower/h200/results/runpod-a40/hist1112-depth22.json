@@ -1,0 +1,18 @@
+{
+  "family": 1112,
+  "through": 22,
+  "conditional_counts": {
+    "18": 8,
+    "19": 321,
+    "20": 3751,
+    "21": 7338,
+    "22": 101,
+    "23": 1
+  },
+  "shards_at_22": 4351,
+  "depth23_witness_shard": 269,
+  "depth23_witness": "017ecfda6c6f2f689a8ea8b",
+  "corner": "020705060104000307010305040206000006050302040107",
+  "basis": "Complete tight depth-22 search, with a separately replayed depth-23 witness. Counts depend on native search completeness and symmetry; not Lean certified.",
+  "archive_sha256": "9059fa4ed9ae1c97d2d266b81b05434c85e2eca4a0ebccba4e3cdf8a5f0f27f6"
+}

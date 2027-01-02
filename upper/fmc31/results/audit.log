@@ -1,0 +1,25 @@
+bases by number of misses [(1, 64258), (2, 4055), (3, 253), (4, 15), (5, 2), (6, 1)]
+seam  (raw, final) [((32, 30), 83164), ((32, 31), 38904), ((33, 31), 277082)]
+entry (cost after eight, first return) [((2, 1), 217546), ((3, 1), 48106), ((4, 0), 2720), ((4, 1), 118644), ((5, 0), 332), ((5, 1), 11802)]
+simple internal hits 0
+window (raw, final, crossing, universal) [((32, 30, 1, 0), 2), ((32, 30, 1, 1), 16), ((32, 31, 1, 0), 10), ((32, 31, 1, 1), 6), ((33, 31, 0, 1), 5), ((33, 31, 1, 0), 10), ((33, 31, 1, 1), 8)]
+windows beyond simple 57
+distinct frontier orbits 36792
+conditional last-turn count [(2, 9), (3, 622), (4, 15333), (5, 23214), (6, 21187), (7, 9962), (8, 2876)]
+after symmetry [(2, 9), (3, 622), (4, 15333), (5, 23214), (6, 21187), (7, 9962), (8, 2876)]
+contexts covered on raw / symmetry / combined 399150 399150 399266
+unconditional raw / symmetry 57 58
+unconditional orbits 29
+unconditional lengths [(21, 18), (22, 40)]
+missing corners none [(1, 64258), (2, 4055), (3, 253), (4, 15), (5, 2), (6, 1)]
+missing corners windows [(0, 48), (1, 64220), (2, 4045), (3, 253), (4, 15), (5, 2), (6, 1)]
+missing corners entrance [(0, 2559), (1, 61973), (2, 3819), (3, 218), (4, 13), (5, 2)]
+missing corners both [(0, 2603), (1, 61937), (2, 3811), (3, 218), (4, 13), (5, 2)]
+direct beyond all eight last-turn repairs 52
+previously solved control 475 additional 0
+comparison (total, seam, symmetric, windows, union)
+shortcut 276979 188643 188643 208 188698
+9 304647 207760 207760 250 207821
+99 81 56 56 0 56
+910 3917 2691 2691 6 2691
+unique after ten 0

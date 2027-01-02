@@ -1,0 +1,134 @@
+{
+  "slice": 6,
+  "anchor": "",
+  "anchor_frame": 1,
+  "a_cores": [
+    694,
+    4
+  ],
+  "trits": [
+    43,
+    4,
+    4,
+    0
+  ],
+  "corner_indices": [
+    0,
+    5,
+    3171,
+    3196,
+    3585,
+    3795,
+    5799,
+    6322
+  ],
+  "tested_pairs": 92160,
+  "distinct21": 1544,
+  "distinct23": 1544,
+  "overlap_old_fiber21": 8,
+  "overlap_two_run21": [
+    8,
+    0
+  ],
+  "overlap_prior_union21": 16,
+  "marginal21": 1528,
+  "all_corner_tuple_upper21": 98710625,
+  "all_corner_tuple_upper23": 132435190,
+  "unpriced_distinct_per_corner": 193,
+  "all_corner_distinct_upper": 2223360,
+  "per_corner": [
+    {
+      "corner": 0,
+      "tuples21": 8613,
+      "tuples23": 11499,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 5,
+      "tuples21": 8630,
+      "tuples23": 11494,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 3171,
+      "tuples21": 8543,
+      "tuples23": 11499,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 3196,
+      "tuples21": 8538,
+      "tuples23": 11491,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 3585,
+      "tuples21": 8562,
+      "tuples23": 11490,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 3795,
+      "tuples21": 8542,
+      "tuples23": 11498,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 5799,
+      "tuples21": 8520,
+      "tuples23": 11490,
+      "unique21": 193,
+      "unique23": 193
+    },
+    {
+      "corner": 6322,
+      "tuples21": 8551,
+      "tuples23": 11504,
+      "unique21": 193,
+      "unique23": 193
+    }
+  ],
+  "prices23": {
+    "12": 2,
+    "13": 5,
+    "14": 15,
+    "15": 22,
+    "16": 183,
+    "17": 406,
+    "18": 599,
+    "19": 301,
+    "20": 11
+  },
+  "dual_replays": 1544,
+  "artifact": {
+    "rows": 1544,
+    "uncompressed_sha256": "49f4577f40e8158cf67cd2dc1a1cd29649318cc9d036f9092d7e462a629abbef"
+  },
+  "examples": [
+    {
+      "state": "050701030206000407020401060503000003010405060207201e1c21221b23181f1a191d29292529252424262427272728282a252626282b2b2b2a2a",
+      "solution": "6fce73cbc1be4630d20"
+    },
+    {
+      "state": "050701030206000407020401060503000003010405060207201e1c21221b23181f1a191d29242529292425242627272728282a252626282b2b2b2a2a",
+      "solution": "3636361f3e7eb4e0d20"
+    },
+    {
+      "state": "050701030206000407020401060503000003010405060207201e1c21221b23181f1a191d26242529292424262927272728282a252526282b2b2b2a2a",
+      "solution": "7bf637ef16f64e7e0d20"
+    },
+    {
+      "state": "050701030206000407020401060503000003010405060207201e1c21221b23181f1a191d29262524292424262527272728282a252629282b2b2b2a2a",
+      "solution": "6c3e4b16b47ef30d20"
+    }
+  ],
+  "build_seconds": 1.888,
+  "seconds": 14.198,
+  "scope": "Eight fixed corner actions only. Every retained full state has a native replay and independent physical replay. The <=21 marginal is against the slice-6 unseamed fiber and both retained two-run catalogues at the same anchor. Other anchors and historical inventories are untested."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "fto-trial-523625c57a7f5204",
+  "gpu": "NVIDIA RTX A6000",
+  "rate": "0.69",
+  "created": "2027-01-01T08:52:55.774711+00:00",
+  "stopAt": "2027-01-01T09:07:55.774711+00:00",
+  "watchdog": "2027-01-01T09:04:55.774711+00:00",
+  "payload_sha256": "11ec47e0f3b0512109997a891891cb175a12e0e98c506b63596ff6fad0bdc3cd",
+  "reserved_total_usd": "0.3400",
+  "id": "aetvi5uwfux5n6",
+  "device": "NVIDIA RTX A6000\nBuild cuda_12.8.r12.8/compiler.35583870_0",
+  "upload_s": 47.011120875016786,
+  "evidence_sha256": "38debd67e1b7964f177e7987c89a72588fafe9eb10543d65f6977ee18cbd322f",
+  "benchmark_rc": 0,
+  "deleted_verified": true,
+  "elapsed_s": 69.22498562501278
+}

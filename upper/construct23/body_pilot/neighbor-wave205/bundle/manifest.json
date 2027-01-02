@@ -1,0 +1,34 @@
+{
+  "poolW2050": {
+    "at_23": 5354,
+    "body": "18191a1b1c1e211f23221d2024262625292926242427272b2a2a2a252925282b2b282728",
+    "lean_sha256": "9ca9fb571c809e164bfe2da33a391f79b1da5ff0923ec3ad95826e4d4d69b101",
+    "ledger_sha256": "f4b0b4758257ec5cac8fa93bccbcbf42457515335998d0e94877b10e148d86db",
+    "max_length": 23,
+    "rows": 11520
+  },
+  "poolW2051": {
+    "at_23": 5982,
+    "body": "18191e1f1a21231b1c201d22252625262624292429272a28272a272429252b282b2b2a28",
+    "lean_sha256": "3d622ee876decb5c9f18634a2b0ff02b8ccbf2e3f62c5ab8ab0bd998b6cb24a5",
+    "ledger_sha256": "4391bd835ced10fecd177db8102ec33e6d920147eebef78b83089268cd4afa91",
+    "max_length": 23,
+    "rows": 11520
+  },
+  "poolW2052": {
+    "at_23": 6233,
+    "body": "18191e1f1a231d1b1c202122252625262624292429282b28272a272524292b272a2b2a28",
+    "lean_sha256": "f96974c88954de072173f8cf1e16cc6f32ba332808459fc9596cbba1c031ff6a",
+    "ledger_sha256": "ece8bf9e21b3dcff023597cfaa76069a260c0cd18c7a211623bf2a6ce2865f7a",
+    "max_length": 23,
+    "rows": 11520
+  },
+  "poolW2053": {
+    "at_23": 5972,
+    "body": "18191b1a1c20211d22231f1e2924262624242529292b2b2a2b2727252625272a28282a28",
+    "lean_sha256": "ece077310edf288532ac3ffa418787fe82521cf0965f5ace1ad9609e34217ac4",
+    "ledger_sha256": "73301eaf9d9fcf07e8edb3040a029d5a8bcda0e500e00a28a5deb71804de6637",
+    "max_length": 23,
+    "rows": 11520
+  }
+}

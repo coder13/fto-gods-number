@@ -1,0 +1,4 @@
+ℹ [17/18] Built Fto.Lower.Axis21 (2.4s)
+info: Fto/Lower/Axis21.lean:28:0: 'Fto.Lower.Axis21.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Axis21.lean:29:0: 'Fto.Lower.Axis21.atMost' depends on axioms: [propext, Quot.sound]
+Build completed successfully (18 jobs).

@@ -1,0 +1,6 @@
+bound 24 depth 14 cap 30000000 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 1 all-file outside 1 ranks {(10, 10): 1}
+ranks (10, 10) entrance 13 alternate solved 1
+tested 1810403 endpoints, solved 1/1 lengths {24: 1}

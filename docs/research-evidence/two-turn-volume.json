@@ -1,0 +1,55 @@
+{
+  "scope": "Archived A40 panel, relative to the two original controls. Excludes previous edge orbits at every layer. Computational inputs assumed. This measures representable volume, with no global schedule or verified runtime.",
+  "sha256": {
+    "model.json": "1528be180bbe12ef89e8ea07fb7cc6639639ce0162f8cfdfd078c91fd1fa9ef6",
+    "edge-actions.txt": "9e24d739e707e80522e86ef34d46a3ef77a70aecff56c9c8a1f5171943455faf",
+    "plan.json": "2a5916fa13cedc47f41585200edaa05b78a9a8c4abcefd40fe12af9395477580",
+    "pipeline.json": "ccc5a0916296b95e71ed41152b0945d6d9aeb012c6e6c0eeb6777735ac528e98",
+    "input2.txt": "dbccb27fe18da294934cb40f07170062b4b75d5797c427e5dabbdd02b11ae9b3"
+  },
+  "original": 1287540079283562,
+  "original_edge_orbits_plus_controls": 8988,
+  "original_warm_seconds": 21.6771342,
+  "layers": [
+    {
+      "depth": 1,
+      "ball_lowest_slice": 8851,
+      "ball_size": 764355,
+      "excluded": {
+        "previous": 2372,
+        "nonfree": 186,
+        "contested_excess": 4707
+      },
+      "additional_free_edge_classes": 54943,
+      "charged_free_edge_classes": 62626,
+      "groups": 768,
+      "additional_position_classes_bound": 7657106991571617,
+      "cumulative_bound": 8944647070855179,
+      "volume_factor": 6.947082436324881,
+      "max_total_seconds_at_720h_volume": 35.432134613972956,
+      "required_equivalents": 73154,
+      "complete_repetitions_using_only_fresh_edges": 6,
+      "cumulative_local_seconds": 0.8028699169990432
+    },
+    {
+      "depth": 2,
+      "ball_lowest_slice": 3020,
+      "ball_size": 283888,
+      "excluded": {
+        "previous": 253428,
+        "contested_excess": 360902,
+        "nonfree": 2047
+      },
+      "additional_free_edge_classes": 254535,
+      "charged_free_edge_classes": 317161,
+      "groups": 6912,
+      "additional_position_classes_bound": 14216417597908571,
+      "cumulative_bound": 23161064668763750,
+      "volume_factor": 17.988616464391136,
+      "max_total_seconds_at_720h_volume": 91.74715946261588,
+      "required_equivalents": 28252,
+      "complete_repetitions_using_only_fresh_edges": 1,
+      "cumulative_local_seconds": 10.185520667000674
+    }
+  ]
+}

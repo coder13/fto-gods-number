@@ -1,0 +1,5 @@
+distinct 999 lengths [(20, 8), (21, 93), (22, 898)] geometric and native replay passed
+late 999 verified 999 open 0
+label 17 through5 61208 late 232 open 0 stages [('10', 7), ('11', 1), ('6', 151), ('7', 45), ('8', 20), ('9', 7), ('extra', 1)]
+label 21 through5 61167 late 273 open 0 stages [('10', 4), ('11', 3), ('6', 179), ('7', 52), ('8', 27), ('9', 6), ('extra', 1), ('fallback', 1)]
+label 23 through5 60946 late 494 open 0 stages [('10', 3), ('11', 1), ('6', 366), ('7', 96), ('8', 25), ('9', 3)]

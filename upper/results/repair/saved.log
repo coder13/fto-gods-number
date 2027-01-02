@@ -1,0 +1,3 @@
+distinct 7726 lengths [(19, 6), (20, 91), (21, 912), (22, 6717)] geometric and native replay passed
+118,893,429 early replays recorded, 7,723 detours and 3 extra starts reconciled
+7,726 late solutions verified, regenerated Lean source matches byte for byte

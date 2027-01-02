@@ -1,0 +1,30 @@
+{
+  "base_sha256": "3dfc85593555fb16b59f5c76dfc998c59e06f2b8d574660c89e115dee4eecaf2",
+  "overlays": [
+    {
+      "source": "global-checker-index-transfer193",
+      "sha256": "c3abf677fc68e1a64d6589f29ec7903766e959b7d277f0cc1ab1ad7e1ca36344",
+      "checked": 66,
+      "new": 66
+    },
+    {
+      "source": "global-checker-index-trace193",
+      "sha256": "6676850334316bd9d25fa7934e2d4e1d0d600d92d43e24b9adcf988958d14850",
+      "checked": 649,
+      "new": 649
+    },
+    {
+      "source": "global-checker-index-trace-next193",
+      "sha256": "e43e6966324edd2e51a4e22d058b6c1afe0203fbd88f42882f94741a22ec3fe6",
+      "checked": 85,
+      "new": 85
+    }
+  ],
+  "remaining_classes": 21972,
+  "unresolved_bodies": 364,
+  "newly_complete_rows": [],
+  "remaining_raw_mass": 12485760,
+  "remaining_rotation_mass": 1040480,
+  "remaining_sha256": "ca0443e76c5c218821026dacea45b39ba28e96a11337bf1b42c135ce25a6ce63",
+  "scope": "Frozen indexed non-gap assumption plus replayed indexed hits and these overlays. Other historical partial inventories excluded."
+}

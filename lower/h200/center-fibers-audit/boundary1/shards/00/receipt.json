@@ -1,0 +1,58 @@
+{
+  "config": [
+    8,
+    2,
+    3,
+    2,
+    "normal",
+    0,
+    26056,
+    1
+  ],
+  "engine": "66102a5860e081bf95ffb1200cab8676bb0aa7435ec64424e2e1d70671aaac1f",
+  "files": {
+    "buckets.tsv": "18425a176e9eeff7e8d9e7e1d829470c0b44e0cf8690533c1575ca881c970d7b",
+    "candidate": "f40018e782ab921ea6000a05f1a5ce090201ba9a3b4c7ef95c80928f84aca123",
+    "case.tsv": "ebd5d0e890f9410ae2dc7505c178f939c741f9e4a8e0f9b70070832d85aaa149",
+    "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "run.log": "d9683b40bedbd1bb1bd9999d39988b3e3ebd1e50a7303aa6222f55e74cb6505c"
+  },
+  "format": 1,
+  "model": "18fa93ed998d757e63d214f90a021164755b912419e594690845811365888983",
+  "result": {
+    "completed": 26056,
+    "declared_left": 14746079371,
+    "declared_right": 4937307480,
+    "depth": 21,
+    "id": "boundary1",
+    "images": 48,
+    "join_seconds": 592.468,
+    "left": 14746079371,
+    "peak_native_rss": 2748284928,
+    "right": 4937307480,
+    "scramble": "57a4ad96d67ca73d628b6da03",
+    "status": "partial",
+    "target": "0207050602040107060503000701030501040003000402061c1f1e23181b1a1d202122192929262524242629252b272a2a27282625242b28272b2a28"
+  },
+  "source": {
+    "../../lean/Fto/Data.lean": "680c3b0dd5005ae7a9ce7b0ad0aac4bbf252cd70c6c12d4bfbd8f9660ab2ca07",
+    "../../lean/Fto/Generators.lean": "e669fc505538c186b812e25fde4d9b867277d9e7b0042b40b2afd744ceb185fd",
+    "../../upper/convert.py": "ba4573b4dd8d353c0e43760d4a30cd771fb58395a243e9db64e292b38287c9b7",
+    "../../upper/stickers32.py": "fa30e14fce963dcd59c19e9ba328a6ab6725f2ece8055de50889323cfff455c6",
+    "audit_rows.py": "fd294d3af484905793742ab233a1d9d259f5711fd5b2db0b04f5366ffe4d84ee",
+    "model.py": "0b407963ad6336fa477b2bb99430c0c5fd6a941c2d622dce2dab5a428ac3ccbd",
+    "single_target.cpp": "fa5babc21bb58045c7fa7fd1b43dca6196dc445eafcc4914fd5edc6834acea7f",
+    "single_target.py": "1e6f07823ab27c9ba5dbf14999dc71221a8c14df256247e309895b650a344636",
+    "six_incidence_counts.hpp": "b8658e1b2bbe841b0d768e60c49dbeda3cd0db8566dc22f95c3d7fd2f32dd5c4",
+    "six_lifted_shell.cpp": "5f159a4e4016be41e9a2d56d3b354e65169f3e8e7329f5a525497a3f45c732ff",
+    "six_lifts.py": "4ab9b9b4e82bbb388dcf0ad1ffd013a00f252af3690179ed52b05b4289fc6c7e",
+    "six_mixed.py": "641f9dee0f5eac872e2a4f9f29754001e251ea96a216028b01c3e952f5da3a83",
+    "six_mixed_cycle.hpp": "ae1513b97cf3c3961e8979387f11d2146fc2fb906c624eb64059e7ecc03f09ad",
+    "six_mixed_probe.cpp": "51bf71f700d2b6c7474b4aba4b7ae209fe5f3fdbd18fac2fca15a76f21aedbb7",
+    "six_mixed_witnesses.py": "7ad869dc5cc757dfe2b572355da413160b3ea606b2ab92d3e2f203eca45292b8",
+    "twist_packed.cpp": "61912fee928214ffe46efe3dcd7c49e00474eed7774fb9a19605149e77f8573e",
+    "twist_packed.py": "83998cce0127f767ad64f7b2a12f9d0c00cfee9f65efe79ba7e0e110b24ba8b0",
+    "twist_transform.hpp": "3796d07968aa0a4d65e93b8c3363e4015817b568a67b0a6e4053e149122db98b"
+  }
+}

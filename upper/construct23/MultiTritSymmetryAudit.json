@@ -1,0 +1,18 @@
+{
+  "scope": "Distinct transported physical edge readings; one complete corner family per reading. Native selection, not a Lean check of this manifest. Other corner images at a shared edge reading may add states. No historical global novelty or named-slice claim.",
+  "frames": 576,
+  "source_families": 177,
+  "distinct_old_edges": 46656,
+  "distinct_old_edge_orbits": 81,
+  "additional_edge_orbits": 95,
+  "edge_orbit_sizes": [
+    576
+  ],
+  "additional_edges": 54720,
+  "selected_edges": 101376,
+  "additional_fixed_frame_states": 630374400,
+  "selected_fixed_frame_states": 1167851520,
+  "selection_sha256": "5ab252d30771f24b13dfd12c856842f6b45a7fff056b7d4cec7b74651335705c",
+  "table_sha256": "654d17ddb397a1fb91f645457ff39f171a7eba65b4b567dcc0168edee1d2aaa0",
+  "source_audit_sha256": "55f0efb448f0b047a5b2d1204c2974d2749be223148bffd6351fd5fdce1dc6a5"
+}

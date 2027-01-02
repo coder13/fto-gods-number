@@ -1,0 +1,11 @@
+{
+  "round_gains": [
+    66,
+    0
+  ],
+  "added": 66,
+  "remaining": 22706,
+  "newly_closed_rows": [],
+  "scope": "Indexed gap panel through wave 193 only; one-turn transfers from indexed hits, using same-face and commuting cancellation. Every new solution dual-replayed; no global novelty or exclusion claim.",
+  "transfers_sha256": "c3abf677fc68e1a64d6589f29ec7903766e959b7d277f0cc1ab1ad7e1ca36344"
+}

@@ -1,0 +1,11 @@
+{
+  "standard_body_classes": 56800010473823856,
+  "edge_orbits": 416888,
+  "partitions_per_palette": 15400,
+  "palette_batches": 98611144325792,
+  "minimum_full_batches": 98602486493456,
+  "max_bodies_per_batch": 576,
+  "max_rows_per_batch": 6635520,
+  "ideal_bitset_bytes": 829440,
+  "ignoring_edges_patterns": 4946728
+}

@@ -1,0 +1,84 @@
+{
+  "distinct_control_edge_orbits": 16,
+  "controls": [
+    {
+      "hits": 3271806,
+      "positions": 1183139,
+      "inverse": 1183253,
+      "inverse_lost_if_first_only": 42651
+    },
+    {
+      "hits": 2467672,
+      "positions": 828130,
+      "inverse": 830834,
+      "inverse_lost_if_first_only": 32276
+    }
+  ],
+  "forward_union_before_symmetry": 2010851,
+  "speedup": [
+    {
+      "depth": 9,
+      "scan": 544.5542787520096,
+      "with_setup": 39.04344768860965
+    },
+    {
+      "depth": 10,
+      "scan": 1118.5213227925622,
+      "with_setup": 151.9224432712655
+    }
+  ],
+  "templates_per_group": 15400,
+  "labelled_bodies_per_group": 8870400,
+  "workload": {
+    "9": {
+      "normal_paths": 13602945825,
+      "average_per_one_palette_group": 0.044257464047947004,
+      "average_per_two_palette_template": 2.8738613018147405e-06
+    },
+    "10": {
+      "normal_paths": 175861648161,
+      "average_per_one_palette_group": 0.572169489684648,
+      "average_per_two_palette_template": 3.715386296653558e-05
+    },
+    "11": {
+      "normal_paths": 2273575127841,
+      "average_per_one_palette_group": 7.397123444820421,
+      "average_per_two_palette_template": 0.0004803326912221053
+    },
+    "12": {
+      "normal_paths": 29393241312033,
+      "average_per_one_palette_group": 95.63151521409011,
+      "average_per_two_palette_template": 0.006209838650265592
+    },
+    "15": {
+      "normal_paths": 63512907124378401,
+      "average_per_one_palette_group": 206640.54976031443,
+      "average_per_two_palette_template": 13.418217516903535
+    },
+    "18": {
+      "normal_paths": 137238670909644540705,
+      "average_per_one_palette_group": 446508838.7405692,
+      "average_per_two_palette_template": 28994.080437699296
+    },
+    "20": {
+      "normal_paths": 22937857193789143714593,
+      "average_per_one_palette_group": 74628790201.11554,
+      "average_per_two_palette_template": 4846025.337734776
+    },
+    "21": {
+      "normal_paths": 296545279468343133801249,
+      "average_per_one_palette_group": 964816166549.6152,
+      "average_per_two_palette_template": 62650400.42529969
+    },
+    "22": {
+      "normal_paths": 3833797639945587330190113,
+      "average_per_one_palette_group": 12473339481008.77,
+      "average_per_two_palette_template": 809957109.1564136
+    },
+    "23": {
+      "normal_paths": 49564115032967165567896353,
+      "average_per_one_palette_group": 161257867770700.6,
+      "average_per_two_palette_template": 10471290114.980558
+    }
+  }
+}

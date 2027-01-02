@@ -1,0 +1,17 @@
+{
+  "parent_row": 204,
+  "source_rows": 11520,
+  "target_corners": 11520,
+  "covered": 10554,
+  "missing": 966,
+  "valid_offers": 10554,
+  "source_generation_seconds": 0,
+  "source_generation_note": "Pre-existing archive; historical generation cost unknown.",
+  "seconds": {
+    "source_decode_native_geometric": 0.816,
+    "source_lean_replay": 7.402,
+    "transfer_and_dual_replay": 1.762
+  },
+  "total_seconds": 9.982,
+  "scope": "One predeclared adjacent body; no new direct solve."
+}

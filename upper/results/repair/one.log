@@ -1,0 +1,26 @@
+Wed Dec 30 12:01:45 MST 2026
+uncovered AE states 24072
+uncovered bases 92508 9.439222806s
+single-path bases 32544 positions 31242240
+651488 orbits 11.064624334s
+"$bin"/exceptions --short-one "$p"/short.bin "$p"/paths10.bin --compact  >   11.17s user 0.64s system 106% cpu 11.112 total
+uncovered AE states 24072
+uncovered bases 92508 9.431574355s
+single-path bases 32544 positions 31242240
+"$bin"/exceptions --short-one "$p"/short.bin "$p"/paths10.bin --bases >   9.67s user 0.64s system 107% cpu 9.602 total
+   32544 /tmp/fto32-audit-OMJSXf/one-bases.txt
+  651488 /tmp/fto32-audit-OMJSXf/one.txt
+  684032 total
+Wed Dec 30 12:02:06 MST 2026
+"$bin"/anchors --probe31 jump/words.bin --all-file "$p"/one.txt 29 11 256 fle  23.08s user 0.89s system 102% cpu 23.488 total
+651488 /tmp/fto32-audit-OMJSXf/one29.tsv
+Wed Dec 30 12:02:30 MST 2026
+"$bin"/anchors --probe31 jump/words.bin --all-file "$p"/one.txt "$b" 10 256    12.18s user 2.71s system 104% cpu 14.184 total
+317064 /tmp/fto32-audit-OMJSXf/sole29.tsv
+Wed Dec 30 12:02:49 MST 2026
+"$bin"/anchors --probe31 jump/words.bin --all-file "$p"/one.txt "$b" 10 256    16.83s user 2.00s system 104% cpu 18.096 total
+531971 /tmp/fto32-audit-OMJSXf/sole30.tsv
+Wed Dec 30 12:03:07 MST 2026
+"$bin"/anchors --probe31 jump/words.bin --all-file "$p"/one.txt "$b" 10 256    25.41s user 2.19s system 101% cpu 27.151 total
+639703 /tmp/fto32-audit-OMJSXf/sole31.tsv
+Wed Dec 30 12:03:35 MST 2026

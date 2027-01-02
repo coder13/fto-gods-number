@@ -1,0 +1,10 @@
+{
+  "120": {
+    "at_23": 4555,
+    "body": "18191a1b1c1e222320211f1d2429292425242626262a27272a282729252528282b2b2b2a",
+    "lean_sha256": "50de4bc2e548b200e4968f594ac9939ab5d2ec3c57e7552f036ee6233384fb4a",
+    "ledger_sha256": "137aea0c5e4868be1c34a3ad7d2f2774e3ea7aeaea6cd9b0157cea55cfff80c0",
+    "max_length": 23,
+    "rows": 11520
+  }
+}

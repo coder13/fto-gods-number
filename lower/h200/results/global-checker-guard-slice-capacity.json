@@ -1,0 +1,13 @@
+{
+  "histogram_sha256": "89d95eb95cbade2010f05c40d0eab9bef18249ddfdf55ea9955003dcc9380f20",
+  "native_named_pairs": 136604160000,
+  "native_states": 511962006159360,
+  "native_max_per_named_pair": 93312,
+  "symmetry_images": 576,
+  "full_named_side_slice_states": 1019744590233600000,
+  "maximum_states_from_all_images": 19865154355200,
+  "fraction_upper": 1.948051948051948e-05,
+  "uncovered_lower": 1019724725079244800,
+  "shortfall_factor": 51333.333333333336,
+  "scope": "Conditional on the native histogram and legal-product census. This only vetoes Family218 and its paired symmetry images as a whole-slice certificate; it is not a distance lower bound."
+}

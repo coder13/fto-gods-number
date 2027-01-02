@@ -1,0 +1,71 @@
+{
+  "report_sha256": "ed66ba7ed6f430f82b06eaf65f1f6c85d875b26ce89dc91bd101fa48991751e4",
+  "sources": [
+    {
+      "source": "lower/h200/results/global-ring-completed.tsv",
+      "sha256": "09bac4668a102295a07421d241562bb4e459d648523f96c3fec329fde3a1292f",
+      "rows": 1724,
+      "distinct": 1724,
+      "new": 1724
+    },
+    {
+      "source": "lower/h200/results/global-gaps-completed.tsv",
+      "sha256": "9a4615f109b52653a057c8439fceaa277362aa625d969e82d0b2765ae4caa063",
+      "rows": 1717,
+      "distinct": 1717,
+      "new": 0
+    },
+    {
+      "source": "lower/h200/results/global-inverse-completed.tsv",
+      "sha256": "2fe61b7c6f4df8d7136380c10154d9618c90b7d1594cc1edd70d0ad8a7edd688",
+      "rows": 1663,
+      "distinct": 1663,
+      "new": 0
+    },
+    {
+      "source": "lower/h200/results/global-refresh-completed.tsv",
+      "sha256": "effede702254f715fb0eae87e3d7f14ea99a4160b585c3b6f78ee3d43898c910",
+      "rows": 1752,
+      "distinct": 1752,
+      "new": 28
+    },
+    {
+      "source": "lower/h200/results/global-return-completed.tsv",
+      "sha256": "4945d937807b42aee12e3710c9f5dd1c708f475c7c1f102e7e7e819067c39bd2",
+      "rows": 2541,
+      "distinct": 2541,
+      "new": 789
+    },
+    {
+      "source": "lower/h200/results/family-wave/seams-additional.txt",
+      "sha256": "3627eb5ccf0bd113fe6ba308a4161dacd096edf6fed29f943ea3b005ad8c4991",
+      "rows": 672,
+      "distinct": 672,
+      "new": 672
+    },
+    {
+      "source": "upper/construct23/residual23/local-bundle-manifest.json",
+      "sha256": "f899deb15e3f053972cb461463433e7e509c07f64ad93db9e6cd4a26870319c9",
+      "rows": 111,
+      "distinct": 111,
+      "new": 111
+    }
+  ],
+  "prior_bodies": 3324,
+  "pooled_overlap": {
+    "bodies": 0,
+    "targets": 0,
+    "raw_framed_mass": 0,
+    "free_targets": 0,
+    "nonfree_targets": 0
+  },
+  "pooled_additional": {
+    "bodies": 114,
+    "targets": 1227562,
+    "raw_framed_mass": 706682880,
+    "free_targets": 702720,
+    "nonfree_targets": 524842
+  },
+  "overlap_bodies": [],
+  "scope": "Exact body-orbit overlap with the listed complete-family inventories only. Partial-state inventories and other certificates are not included."
+}

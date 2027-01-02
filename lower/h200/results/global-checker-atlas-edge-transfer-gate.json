@@ -1,0 +1,54 @@
+{
+  "source_edge": "201b18231c1d1e1f1a212219",
+  "source_orbit": 288,
+  "source_radius": 3,
+  "source_ball": 1585,
+  "source_orbit_radius3": 285420,
+  "backward_radius": 4,
+  "maximum_exact_distance": 7,
+  "rows": [
+    {
+      "label": "B04",
+      "edge_distance_up_to_7": 6,
+      "required_source_price_at_most": 17,
+      "symmetry": 11,
+      "edge_only_word": "e3d6f9",
+      "backward_states": 13297
+    },
+    {
+      "label": "B06",
+      "edge_distance_up_to_7": 6,
+      "required_source_price_at_most": 17,
+      "symmetry": 37,
+      "edge_only_word": "f5a4fa",
+      "backward_states": 13297
+    },
+    {
+      "label": "B09",
+      "edge_distance_up_to_7": 6,
+      "required_source_price_at_most": 17,
+      "symmetry": 94,
+      "edge_only_word": "717e8e",
+      "backward_states": 13297
+    },
+    {
+      "label": "B0a",
+      "edge_distance_up_to_7": 6,
+      "required_source_price_at_most": 17,
+      "symmetry": 45,
+      "edge_only_word": "e0df9c",
+      "backward_states": 13297
+    },
+    {
+      "label": "B0d",
+      "edge_distance_up_to_7": 6,
+      "required_source_price_at_most": 17,
+      "symmetry": 166,
+      "edge_only_word": "3142d6",
+      "backward_states": 13297
+    }
+  ],
+  "input_sha256": "03e87ce7bae7f2a192c66fe44a367e33b13883e896576932c6959d481c510933",
+  "seconds": 1.222,
+  "scope": "Exact edge-only distance from the atlas edge under all 576 paired actions, through radius seven. Completeness uses a 3+4 split and generator conjugation. An edge match need not match either center palette or corners. A source receipt of price d and an appended path of length r require d+r<=23. No full-state coverage or novelty is inferred."
+}

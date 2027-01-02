@@ -1,0 +1,65 @@
+{
+  "target": "01030507010702040300060506020705000402060104000318231a191c221d1f20211e1b29252625292424262527272827282a262429282b2a2a2b2b",
+  "prefix_depth": 3,
+  "seams": [
+    [],
+    [
+      3,
+      0
+    ]
+  ],
+  "stats": {
+    "edge_pairs": 399,
+    "full_matches": 1
+  },
+  "planted_controls": [
+    {
+      "prefix": 0,
+      "trits": [
+        12,
+        37
+      ],
+      "seam": 0,
+      "recovered": true,
+      "edge_pairs": 1
+    },
+    {
+      "prefix": 2,
+      "trits": [
+        53,
+        80
+      ],
+      "seam": 1,
+      "recovered": true,
+      "edge_pairs": 1
+    }
+  ],
+  "distinct_heads": 1,
+  "previous_restricted_heads": 1,
+  "target_stabilizing_trits": [
+    0
+  ],
+  "states_in_named_slice": 11520,
+  "covered": {
+    "21": 3020,
+    "23": 11423
+  },
+  "previous_restricted": {
+    "21": 3020,
+    "23": 11423
+  },
+  "marginal": {
+    "21": 0,
+    "23": 0
+  },
+  "target_best_price": 24,
+  "max_price": 24,
+  "residual": {
+    "21": 8500,
+    "23": 97
+  },
+  "dual_replays": 16,
+  "setup_seconds": 2.658,
+  "total_seconds": 2.691,
+  "scope": "Exact for the frozen target B coset and the stated prefix/seam language, using native free A palette. No unrestricted exclusion."
+}

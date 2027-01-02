@@ -1,0 +1,51 @@
+{
+  "scope": "fixed solved frame; at most 4 turns, 3 vs 4 runs; exact full-state dedup",
+  "counts": [
+    {
+      "budget": 0,
+      "baseline": 1,
+      "extended": 1,
+      "new": 0
+    },
+    {
+      "budget": 1,
+      "baseline": 17,
+      "extended": 17,
+      "new": 0
+    },
+    {
+      "budget": 2,
+      "baseline": 225,
+      "extended": 225,
+      "new": 0
+    },
+    {
+      "budget": 3,
+      "baseline": 2913,
+      "extended": 2913,
+      "new": 0
+    },
+    {
+      "budget": 4,
+      "baseline": 34209,
+      "extended": 37665,
+      "new": 3456
+    }
+  ],
+  "abab_score_supply": {
+    "baseline_scores": 10563,
+    "abab_scores": 2859,
+    "fresh_scores": 1214,
+    "distinct_A_tail_states": 1132807680,
+    "archived_score_overlap": 0,
+    "fresh_vs_archive_scores": 1214,
+    "distinct_A_tail_states_vs_archive": 1132807680,
+    "prefix_price": 4,
+    "full_A_tail_price": 11,
+    "scope": "one ABAB prefix per score, excluding <=3-run and named 647 archive scores"
+  },
+  "first_new": {
+    "word": "0303",
+    "state_hex": "02060004050701030401070206050300050602070104000318231a1d1c191e1b2021221f292525292524262626282a282a282724242927272a2b2b2b"
+  }
+}

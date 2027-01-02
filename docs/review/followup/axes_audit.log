@@ -1,0 +1,10 @@
+PASS explicit lexicographic words, inverse-side joins, both boards, 24 targets, 12 frames, outer costs 0 to 4
+Outer cap 10 selected max 43977204100872 fraction 4.312570473239563e-05 all-assignment max 70082490210444
+Outer cap 11 selected max 570818592970092 fraction 0.0005597662379746781 all-assignment max 790673309120268
+Outer cap 12 selected max 7559308116808056 fraction 0.007412942602692692 all-assignment max 9415691959236876
+Outer cap 13 selected max 101305856649389436 fraction 0.09934434329892605 all-assignment max 117042624628467660
+Outer cap 14 selected max 1366795134187132644 fraction 1.3403308507613965 all-assignment max 1501118342802900684
+Long run global upper count modulo rotations 2948058779461833300480 share 0.09386290945308652
+Neither grammar, budget 21 runs at most 8 minimum outside both 5598784956156398563201 share 0.17825907985557335
+Neither grammar, budget 23 runs at most 5 minimum outside both 22148408976587798249953 share 0.7051806839071553
+Selected max joint upper (873470579689637404, 7) minimum outside both 146274010543962596 share 0.14344181076798318

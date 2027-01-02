@@ -1,0 +1,24 @@
+{
+  "target_edges": 8,
+  "source_centers": 175,
+  "target_center_keys_by_edge": 30942,
+  "scanned_join_rows": 128471327,
+  "fixed_frame_additional": 42175,
+  "improved_existing_costs": 23,
+  "samples": 64,
+  "dual_replayed_examples": 64,
+  "target_selection": "8 SHA256-ranked exact-distance-9 edges from 4096 seeded walks",
+  "routes_per_edge": [
+    32,
+    28,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "source_selection": "mix(center_key) mod 65536 = 0 in frozen B",
+  "scope": "Union over up to 32 shortest edge paths per target edge and selected B centres; exact marginal vs frozen A+all B+K using canonical shortest edge paths. Distinct target edges are disjoint. No symmetry novelty claim.",
+  "seconds": 9.906
+}

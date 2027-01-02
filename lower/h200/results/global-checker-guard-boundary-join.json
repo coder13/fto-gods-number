@@ -1,0 +1,189 @@
+{
+  "scope": "Fixed-prefix exact joins to the two boundary states; no hit does not exclude unrestricted 21-turn solutions.",
+  "max_tail": 10,
+  "planted_control": true,
+  "solutions": {},
+  "runs": [
+    {
+      "target": 0,
+      "prefix": 20,
+      "tail_budget": 1,
+      "forward_words": 1,
+      "reverse_words": 17,
+      "forward_states": 1,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 20,
+      "tail_budget": 1,
+      "forward_words": 1,
+      "reverse_words": 17,
+      "forward_states": 1,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 19,
+      "tail_budget": 2,
+      "forward_words": 17,
+      "reverse_words": 17,
+      "forward_states": 17,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 19,
+      "tail_budget": 2,
+      "forward_words": 17,
+      "reverse_words": 17,
+      "forward_states": 17,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 18,
+      "tail_budget": 3,
+      "forward_words": 17,
+      "reverse_words": 225,
+      "forward_states": 17,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 18,
+      "tail_budget": 3,
+      "forward_words": 17,
+      "reverse_words": 225,
+      "forward_states": 17,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 17,
+      "tail_budget": 4,
+      "forward_words": 225,
+      "reverse_words": 225,
+      "forward_states": 225,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 17,
+      "tail_budget": 4,
+      "forward_words": 225,
+      "reverse_words": 225,
+      "forward_states": 225,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 16,
+      "tail_budget": 5,
+      "forward_words": 225,
+      "reverse_words": 2913,
+      "forward_states": 225,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 16,
+      "tail_budget": 5,
+      "forward_words": 225,
+      "reverse_words": 2913,
+      "forward_states": 225,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 15,
+      "tail_budget": 6,
+      "forward_words": 2913,
+      "reverse_words": 2913,
+      "forward_states": 2913,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 15,
+      "tail_budget": 6,
+      "forward_words": 2913,
+      "reverse_words": 2913,
+      "forward_states": 2913,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 14,
+      "tail_budget": 7,
+      "forward_words": 2913,
+      "reverse_words": 37665,
+      "forward_states": 2913,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 14,
+      "tail_budget": 7,
+      "forward_words": 2913,
+      "reverse_words": 37665,
+      "forward_states": 2913,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 13,
+      "tail_budget": 8,
+      "forward_words": 37665,
+      "reverse_words": 37665,
+      "forward_states": 37665,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 13,
+      "tail_budget": 8,
+      "forward_words": 37665,
+      "reverse_words": 37665,
+      "forward_states": 37665,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 12,
+      "tail_budget": 9,
+      "forward_words": 37665,
+      "reverse_words": 486945,
+      "forward_states": 37665,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 12,
+      "tail_budget": 9,
+      "forward_words": 37665,
+      "reverse_words": 486945,
+      "forward_states": 37665,
+      "hit": false
+    },
+    {
+      "target": 0,
+      "prefix": 11,
+      "tail_budget": 10,
+      "forward_words": 486945,
+      "reverse_words": 486945,
+      "forward_states": 485992,
+      "hit": false
+    },
+    {
+      "target": 1,
+      "prefix": 11,
+      "tail_budget": 10,
+      "forward_words": 486945,
+      "reverse_words": 486945,
+      "forward_states": 485992,
+      "hit": false
+    }
+  ],
+  "seconds": 11.904
+}

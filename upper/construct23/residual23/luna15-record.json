@@ -1,0 +1,14 @@
+{
+  "records": {
+    "2bb1fcbd7f61010c123b818a569d974c4490c425a5e01e824c367debc67927d9": {
+      "index": [
+        214,
+        594
+      ],
+      "state": "00030104020705060305070106000402010702040006050318191a1b1e1f23201c22211d262529292524242425272b272a2828262926282a2a2b272b",
+      "word": "7bd0f3062c0ae34fbd674e7",
+      "origin": "round11/candidate02, common leading turn removed"
+    }
+  },
+  "source_sha256": "49796d80969c7126f93084929be2c82c12eb81205307ec1c075bf44c0aa63f90"
+}

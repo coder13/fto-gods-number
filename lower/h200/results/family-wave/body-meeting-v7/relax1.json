@@ -1,0 +1,18 @@
+{
+  "source_rows": 10904,
+  "distinct_source": 10904,
+  "improved_or_new": 3469,
+  "new_vs_source": 0,
+  "improved_existing": 3469,
+  "target_rows": 0,
+  "target_hits": 0,
+  "join": {
+    "groups": 3487,
+    "cross_pairs": 145075817,
+    "eligible": 716104
+  },
+  "setup_s": 1.3825524999992922,
+  "total_s": 16.08459129196126,
+  "witness_sha256": "e389df116fdd831fa090b17c0d8ac72e70508ffaaa15546a12a482e994550023",
+  "scope": "Strictly shorter joins or new states at equal visible intermediate bodies. Solutions replayed in both models; novelty relative to source only."
+}

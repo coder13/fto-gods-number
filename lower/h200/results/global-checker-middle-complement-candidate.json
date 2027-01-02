@@ -1,0 +1,29 @@
+{
+  "slice": 1,
+  "selection": "Maximum relaxed priced supply among all <=2-turn anchors except the original, ties by deterministic descending record.",
+  "anchors": 2700,
+  "palette_orbits": 19,
+  "chosen": {
+    "frame": 11,
+    "word": "a6",
+    "state": "0104000305060207070204010701030500040206000605031c1f18231e1a2022211d1b192525242929292625262a2a2a2b2b272624242727282b2828",
+    "cost": 2,
+    "stabilizer": 1,
+    "relaxed_score": 14177753888,
+    "states": 3447072121,
+    "by_middle": {
+      "2": 107542452,
+      "3": 207418412,
+      "4": 1337314455,
+      "5": 1794796802
+    }
+  },
+  "original": {
+    "frame": 4,
+    "word": "97",
+    "state": "0107020400040206060207050301040001030507000605032021181c19231a221e1d1b1f2525252424292629292a272a2b27272624262828282a2b2b",
+    "states": 3327294053
+  },
+  "seconds": 9.515,
+  "scope": "Single complementary anchor, one middle per free edge double coset. Counts for each family separately; cross-anchor overlap requires a full-state join."
+}

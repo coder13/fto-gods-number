@@ -1,0 +1,17 @@
+{
+  "receipts_sha256": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+  "distinct_blocks": 29988,
+  "distinct_relative_actions": 23,
+  "population": 27982402560,
+  "budgets": {
+    "21": {
+      "covered": 25826339101,
+      "holes": 2156063459
+    },
+    "23": {
+      "covered": 27982402560,
+      "holes": 0
+    }
+  },
+  "scope": "Fixed-frame union of the two recorded entry routes and B-only tails. All input words and block keys checked in the native model. Representative actions and target samples dual-replayed. No historical or symmetry-quotient novelty claim."
+}

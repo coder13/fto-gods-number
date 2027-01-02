@@ -1,0 +1,6 @@
+blocks 766 groups 97 routes 496473347 slots 25085166
+short_direct 24592273 short_refined 474984 all_direct 13958 all_refined 3851 pointwise 85 deferred 15
+deferred [707723398, 1159230929, 1854213833, 2484028151, 3335326915, 3351820003, 3356516295, 4116073393, 4116073398, 4116649905, 4116649910, 4117684259, 4117684260, 4124792515, 4127581811]
+exact original starts matched all group digests 112691
+repetitions 2330 distinct 110361
+Lean starts, frames and words matched 110361 lengths [(25, 1), (26, 17), (27, 99), (28, 675), (29, 3902), (30, 18862), (31, 51453), (32, 35352)]

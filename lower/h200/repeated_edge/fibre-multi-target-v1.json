@@ -1,0 +1,26 @@
+{
+  "scope": "1/64 selected multi-witness B fibre vs full A + single B baseline, with deterministic edge descent and 225 corner loops, across 576 frames. Fresh means outside this baseline only.",
+  "inputs": {
+    "data/experiments/refresh-audit/symbolic-region/factors.bin": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "lower/h200/results/global-checker-index-overlay-next193/remaining.tsv.gz": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "data/group/revisit/remaining.tsv": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "/private/tmp/fto-edge-dist.bin": "d55553747f2aed08313d56a0e23fe9fe5365c0763fc7a981a719ffc65eece313",
+    "/private/tmp/fto-center-costs.bin": "121019dd86cd8f27b6bda8b6e077af825826c905ef1a630a7f0697c100a3c256",
+    "/private/tmp/fto-edge-fibre56-full.bin": "a23a1b9036e41a5f88e61b0a1c5cc73664c02772edd11a21e4328c31a342b648",
+    "/private/tmp/fto-fibre-sample64.bin": "dcb30b1ff98dfdc442eab5af0d8f9af5a62c9defd5b7912bd895caf53e3f2e3b",
+    "lower/h200/results/global-return-gaps.tsv": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+    "lower/h200/results/nested-factors-v1/banks-ab.json.gz": "734a0a45b5363c3b66005df8f2727fcbdcc7029730717ce330771ffa4bd4174a"
+  },
+  "targets": 22046,
+  "controls": 32,
+  "native": "targets 22078 baseline 26 expanded 32 fresh 32 variant_frames 95301 edge_cache 53964",
+  "transporter_rows": 95301,
+  "dual_verified_new": 0,
+  "witnesses": {},
+  "seconds": {
+    "prepare": 0.12104125000041677,
+    "compile_scan": 6.797351541998069,
+    "replay": 5.340735916000995,
+    "total": 12.259129375001066
+  }
+}

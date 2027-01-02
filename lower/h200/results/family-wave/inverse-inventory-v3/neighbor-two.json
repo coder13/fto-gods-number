@@ -1,0 +1,16 @@
+{
+  "bank_rows": {
+    "original": 502263,
+    "inverse": 477326
+  },
+  "bank_classes": 979562,
+  "eligible_one_turn_bank_classes": 859973,
+  "depth": 2,
+  "targets": 5206,
+  "queries": 1254646,
+  "verified_hits": 0,
+  "positive_controls": 3,
+  "setup_s": 5.140383625053801,
+  "total_s": 12.342059207963757,
+  "scope": "Bounded entrance extensions of the frozen original and inverse witness banks; positive hits dual-replayed only."
+}

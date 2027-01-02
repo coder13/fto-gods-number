@@ -1,0 +1,37 @@
+{
+  "bank_actions": 126064,
+  "direct_intersection": 0,
+  "goal_bank_full_group_orbits": 2628,
+  "goal_bank_stabilizer_orbit_sizes": {
+    "8": 2,
+    "48": 2626
+  },
+  "goal_distinct": 1512768,
+  "goal_min_cost_hist": {
+    "2": 1344,
+    "3": 18432,
+    "4": 165888,
+    "5": 1327104
+  },
+  "goal_orbit": 12,
+  "goal_orbits_by_cost": {
+    "2": 4,
+    "3": 32,
+    "4": 288,
+    "5": 2304
+  },
+  "goal_raw": 1512768,
+  "goal_stabilizer": 48,
+  "group_order": 576,
+  "scope": "B03, two-run endpoint cuts <=5 only; no remainder search.",
+  "target_distinct": 126054,
+  "target_min_cost_hist": {
+    "2": 112,
+    "3": 1536,
+    "4": 13824,
+    "5": 110582
+  },
+  "target_orbit": 576,
+  "target_raw": 126064,
+  "target_stabilizer": 1
+}

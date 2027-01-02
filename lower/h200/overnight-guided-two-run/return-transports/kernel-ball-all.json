@@ -1,0 +1,418 @@
+{
+  "scope": "Fixed edge and each named palette. Prefix needs at least 11 moves by the exhaustive depth-10 projection census. Remaining \u226412 moves use only frozen edge-identity words preserving that palette. Distinct actions bound endpoints per seed, with overlap ignored.",
+  "edge_rank": 235174426,
+  "bucket_population": 4257792000,
+  "projected_prefix_lower_bound": 11,
+  "residual_budget_upper_bound": 12,
+  "rows": [
+    {
+      "slice": 0,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 1,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 2,
+      "generators": 1203,
+      "distinct_actions": 716963,
+      "minimum_seed_count_lower_bound": 5939,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1106,
+        "8": 757,
+        "9": 993,
+        "10": 41965,
+        "11": 33868,
+        "12": 638177
+      }
+    },
+    {
+      "slice": 3,
+      "generators": 1203,
+      "distinct_actions": 716963,
+      "minimum_seed_count_lower_bound": 5939,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1106,
+        "8": 757,
+        "9": 993,
+        "10": 41965,
+        "11": 33868,
+        "12": 638177
+      }
+    },
+    {
+      "slice": 4,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 5,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 6,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 7,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 8,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 9,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 10,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 11,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 12,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 13,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 14,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 15,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 16,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 17,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 18,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 19,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 20,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 21,
+      "generators": 1201,
+      "distinct_actions": 712217,
+      "minimum_seed_count_lower_bound": 5979,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104,
+        "8": 757,
+        "9": 993,
+        "10": 41777,
+        "11": 33676,
+        "12": 633813
+      }
+    },
+    {
+      "slice": 22,
+      "generators": 1205,
+      "distinct_actions": 721665,
+      "minimum_seed_count_lower_bound": 5900,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1108,
+        "8": 757,
+        "9": 993,
+        "10": 42145,
+        "11": 34060,
+        "12": 642505
+      }
+    },
+    {
+      "slice": 23,
+      "generators": 1205,
+      "distinct_actions": 721665,
+      "minimum_seed_count_lower_bound": 5900,
+      "action_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1108,
+        "8": 757,
+        "9": 993,
+        "10": 42145,
+        "11": 34060,
+        "12": 642505
+      }
+    }
+  ],
+  "seconds": 87.36541345800288
+}

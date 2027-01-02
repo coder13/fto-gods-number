@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "limit": 11,
+  "seed": 225,
+  "iterations": 39931,
+  "restarts": 280,
+  "uncovered_orbits": 3,
+  "partition_orbits": 698,
+  "representatives": [
+    {
+      "side": 0,
+      "index": 37,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 6335,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 6073,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1016,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1348,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1022,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 437,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 326,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 295,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1254,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1517,
+      "size": 48
+    }
+  ],
+  "scope": "Heuristic selective side-orbit cover only. No full-state solution proof."
+}

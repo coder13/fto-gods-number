@@ -1,0 +1,30 @@
+rank 10 distinct 2185802 sizes 0 576 372 2088 6672 14004 29412 62616 152448 398328 1234008 3751020 11062236 29613072 71668416 154118640 294562872 497827920 744955032 971803632 1093681488 1048650480 831962160 524659344 248181768 77329872 11818080
+rank 10 label 1 weight 288 forced 0 available 6026002128
+rank 10 label 2 weight 288 forced 48 available 5744713140
+rank 10 label 3 weight 288 forced 0 available 6084998148
+rank 10 label 4 weight 288 forced 0 available 5619134124
+rank 10 label 5 weight 96 forced 0 available 3770665944
+rank 10 label 6 weight 288 forced 0 available 5845705776
+rank 10 label 7 weight 288 forced 0 available 5559123120
+rank 10 label 8 weight 96 forced 72 available 3097543488
+rank 10 label 9 weight 288 forced 0 available 5915713140
+rank 10 label 10 weight 288 forced 24 available 5944442028
+rank 10 label 11 weight 144 forced 24 available 5015303028
+rank 10 label 12 weight 288 forced 36 available 6219661020
+rank 10 label 13 weight 288 forced 0 available 6107448828
+rank 10 label 14 weight 288 forced 0 available 6110412600
+rank 10 label 15 weight 288 forced 108 available 6188982552
+rank 10 label 16 weight 288 forced 0 available 6189127584
+rank 10 label 17 weight 288 forced 72 available 5908716816
+rank 10 label 18 weight 144 forced 12 available 5061017688
+rank 10 label 19 weight 96 forced 0 available 3632590812
+rank 10 label 20 weight 36 forced 0 available 1714706712
+rank 10 label 21 weight 144 forced 0 available 4192348272
+rank 10 label 22 weight 144 forced 0 available 4633292364
+rank 10 label 23 weight 144 forced 36 available 4480007604
+rank 10 label 24 weight 288 forced 48 available 5976595800
+rank 10 label 25 weight 72 forced 0 available 3178980552
+rank 10 label 26 weight 72 forced 96 available 3186787596
+rank 10 short_first 6617541720 long_only 4836 excess 0 witness 0
+rank 10 feasible 1 lower 4836 upper 6617544612
+rank 10 max_mask 134217726 projections 6617546556 weight 5508 only_short 552 only_long 4836 either 6617541168

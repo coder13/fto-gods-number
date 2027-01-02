@@ -1,0 +1,36 @@
+{
+  "depth": 4,
+  "results": [
+    {
+      "short_cap": 1,
+      "max_long": 0,
+      "endpoints": 8289,
+      "checks": 4416
+    },
+    {
+      "short_cap": 1,
+      "max_long": 1,
+      "endpoints": 34209,
+      "checks": 1152
+    },
+    {
+      "short_cap": 2,
+      "max_long": 1,
+      "endpoints": 37665,
+      "checks": 0
+    },
+    {
+      "short_cap": 2,
+      "max_long": 2,
+      "endpoints": 37665,
+      "checks": 0
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "endpoints": 37665,
+      "checks": 0
+    }
+  ],
+  "scope": "Shallow labelled-action check of safe slide conditions; not a depth-23 census."
+}

@@ -1,0 +1,12 @@
+{
+  "face_commutation_maps": 384,
+  "signed_candidates": 98304,
+  "pair_period_survivors": 96,
+  "triple_period_survivors": 48,
+  "known_rooted_maps": 48,
+  "goal_images": 12,
+  "global_move_renaming_upper": 576,
+  "realized_root_move_pairs": 576,
+  "survivors_sha256": "2b984cae443214e4eff0313654c6d20f099a4049de6f495253825e61b96aafee",
+  "scope": "Goal-preserving automorphisms globally permuting the 16 move labels on the connected reachable visible graph. Vertex-dependent renamings excluded."
+}

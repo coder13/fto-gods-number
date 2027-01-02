@@ -87,3 +87,44 @@ The reductions rely on the native move and frame data already in the
 repository. Finite proof checks use the Lean kernel. No new axioms or
 native decision shortcuts are used. The large search receipts currently
 have no automatic translation to proofs of `Seeded` and `Tree`.
+
+## Symmetric depth-23 experiment
+
+[Reverse.lean](../lean/Fto/Lower/Reverse.lean) now also proves
+`seeded_of_pairs`. A stable test supplied with the root, the one-turn
+case and six two-turn prefixes followed by normal suffixes satisfies
+the original seeded-filter hypothesis. In the opposite direction
+[Mixed.lean](../lean/Fto/Lower/Mixed.lean) verifies that the specific
+mixed-centre body admits the six forward pairs. These are independent
+uses of symmetry. The reverse reduction works for any starting body.
+
+[Singletons.lean](../lean/Fto/Lower/Singletons.lean) checks the legality
+and the exact noncorner coordinates of two highly symmetric positions
+on this body. It also checks that for each of these candidates every
+symmetry fixing the body fixes the whole position. Hence `Mixed.direct`
+only needs the absence of the candidate's own row from the raw output,
+as well as the safe test and exhaustive trees. Neither the symmetry proof
+nor the legal scramble excludes a shorter solution.
+
+## Exact boundary and concrete extension checks
+
+[Extend23](../lean/Fto/Lower/Extend23.lean) proves that a 23-turn bound
+is equivalent to checking all outgoing moves from every legal state
+at exact distance 23. The forward direction is immediate. The converse
+extends a scrambled path one move at a time. For endpoints with a
+solution through 22, undoing the new turn costs at most 23. For the
+remaining endpoints it applies the boundary hypothesis.
+
+[UniversalJoin](../lean/Fto/Lower/UniversalJoin.lean) gives sufficient
+conditions for a checked negative answer for any legal position. Its
+solved-side list has 613,937,481,551 words. The other side checks the
+initial key and 43,815,002,112 length-eleven words for each required
+normalised image. A complete insertion proof, invariant keys and verified
+absence on every required query remain necessary. No such negative
+certificate is supplied here.
+
+[ThresholdCover](../lean/Fto/Lower/ThresholdCover.lean) combines old
+and fresh positive proofs across partially covered corner sets.
+[The extension examples](../lean/Fto/Examples/Extend23.lean) check all
+64 paths, including cases omitted by the symmetry filter. Reproduce
+with `bash lower/h200/verify_extensions.sh`.

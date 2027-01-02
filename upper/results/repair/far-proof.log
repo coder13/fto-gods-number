@@ -1,0 +1,12 @@
+Wed Dec 30 11:58:53 MST 2026
+ℹ [325/326] Built Fto.Far29 (425ms)
+info: Fto/Far29.lean:180:0: 'Fto.Sliced.Far29.count' does not depend on any axioms
+info: Fto/Far29.lean:181:0: 'Fto.Sliced.Far29.images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Far29.lean:182:0: 'Fto.Sliced.Far29.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Far29.lean:183:0: 'Fto.Sliced.Far29.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (326 jobs).
+
+real	0m1.945s
+user	0m1.613s
+sys	0m0.294s
+Wed Dec 30 11:58:55 MST 2026

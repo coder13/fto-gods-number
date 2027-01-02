@@ -1,0 +1,32 @@
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+matched evidence, totals and generated theorem
+outside at most 4,298,412,371,232,276,723 within at least 99.98631433%
+sample 921600 verified 916193 open 5407
+matched CPU and GPU counts and survivor digest for shape 21
+late 999 verified 999 open 0
+matched packed CUDA trial with CPU stage counts and survivor hashes on 184320 rows
+ℹ [5/28] Replayed Fto.TerminalLoad
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/28] Replayed Fto.CornerTail
+info: Fto/CornerTail.lean:157:0: 'Fto.CornerTail.Bucket.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:158:0: 'Fto.CornerTail.Band.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:159:0: 'Fto.CornerTail.Transport.cap' depends on axioms: [propext, Quot.sound]
+info: Fto/CornerTail.lean:160:0: 'Fto.CornerTail.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/28] Replayed Fto.LabelChoice
+info: Fto/LabelChoice.lean:61:0: 'Fto.LabelChoice.Plan.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/28] Replayed Fto.Long31Late
+info: Fto/Long31Late.lean:107:0: 'Fto.Sliced.Long31Late.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/28] Built Fto.LiftWidth (681ms)
+info: Fto/LiftWidth.lean:234:0: 'Fto.LiftWidth.worstPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftWidth.lean:235:0: 'Fto.LiftWidth.shape14Early' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftWidth.lean:236:0: 'Fto.LiftWidth.Table.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftWidth.lean:237:0: 'Fto.LiftWidth.Table.scheduled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/28] Built Fto.Long31 (334ms)
+info: Fto/Long31.lean:163:0: 'Fto.LiftWidth.Long31.outside31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (28 jobs).

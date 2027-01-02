@@ -1,0 +1,12 @@
+{
+  "row": 658,
+  "indexed_total": 67,
+  "new_indexed": 52,
+  "prior_indexed": 15,
+  "frozen_local_overlap": 0,
+  "frozen_panel_overlap": 0,
+  "frozen_global_overlap": 0,
+  "new_fixed_body_oriented_corners": 52,
+  "body_stabilizer": 1,
+  "scope": "All 67 indexed representatives replayed in both models. New relative to pinned local hits only; external live ledgers not included. The baseline non-gap coverage and index completeness are assumed."
+}

@@ -1,0 +1,14 @@
+all sampled missing21 counts matched, full file monotonicity passed
+ORW1 keys 9979200 words 160324319 known_full22 8298487
+sampled keys 4096 seed 290222 shifts 3822059520 corner_rows 47185920 all missing22 counts matched
+budget full_keys_at_most_by_volume sampled_complete sampled_uncovered_shifts sampled_incomplete_corner_rows
+18 10479 5 3377531804 46570732
+19 46874 13 2639134801 44906154
+20 2308652 58 1366845725 39299569
+21 8203460 245 263502390 23913739
+22 9871444 3419 37873421 2633004
+short keys 4065600 weighted shifts 74494328832000
+budget 19 possible_full 22721 weighted_volume_deficit 45613059756200
+budget 20 possible_full 1102839 weighted_volume_deficit 13875391506336
+budget 21 possible_full 3403719 weighted_volume_deficit 714445736136 full 347031 weighted_missing 2660541035864
+budget 22 possible_full 4057513 weighted_volume_deficit 44577627800 full 3692138 weighted_missing 184078938424

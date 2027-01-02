@@ -1,0 +1,12 @@
+timed shards 1067 startup estimate seconds 41.8
+steady seconds 2142.47 first probes 676147627008
+million probes/s including descendants 315.592
+compact probes 7323171047424 hours 6.46
+H200 probes 566449251840 assuming 30 minutes total fixed costs
+relative throughput 0.5 total minutes 89.8
+relative throughput 1 total minutes 59.9
+relative throughput 2 total minutes 45.0
+relative throughput 4 total minutes 37.5
+relative throughput 8 total minutes 33.7
+relative throughput 12.38 total minutes 32.4
+min M/s for campaign gate after 30 minutes with 25% reserve 65.56

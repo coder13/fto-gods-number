@@ -1,0 +1,26 @@
+{
+  "body": 6576,
+  "verified": 8691,
+  "unknown": 2829,
+  "additional": 13,
+  "sources": [
+    {
+      "source": "body6576-refresh",
+      "sha256": "ec04f2f7da1ed4c8ad1d5e7bef845a0420e8a1072ab8da32e49d6542a7884335",
+      "rows": 8678,
+      "fresh": 8678
+    },
+    {
+      "source": "body-projected-join-v1",
+      "sha256": "d0067312510b7eb7f6f6b2310661ffac7e644faf5f32bbeebf814d34271e1964",
+      "rows": 13,
+      "fresh": 13
+    }
+  ],
+  "sha256": {
+    "union": "2fc8556f05357038428676cf4f63941343db5caf72602b1c65f0eb32dbabb8e2",
+    "additional": "cef281af4bd603eaa890f507a7847fc07127ef08d0a11dbf1e9ec503acf1e051",
+    "lean": "076a05211dfedfdec2e3517f1fd3fb9f8ce179056e38d7e8849b90a102aa2187"
+  },
+  "scope": "Exact raw body union; projected positives only, no global coverage claim."
+}

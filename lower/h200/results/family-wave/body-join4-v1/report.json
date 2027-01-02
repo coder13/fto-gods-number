@@ -1,0 +1,21 @@
+{
+  "sources": 2261,
+  "bridge": 4,
+  "excluded_sha256": [
+    "6a159fcc09ea015e98a610d21b02b322a1a856d463e2af202542ec80699b034b",
+    "ca221c2b8cce5545792bf08d0033cf939507e9fea31c8487b3cbd9d6dc832b2a"
+  ],
+  "prefix_states": 35993,
+  "index_entries": 9214208,
+  "probes": 11575808,
+  "affordable_pairs": 65388512,
+  "native_targets": 39,
+  "pair_cap": 100000000,
+  "truncated": false,
+  "new": 35,
+  "native_seconds": 11.520085457945243,
+  "wall_seconds": 13.203301041969098,
+  "witness_sha256": "c8097cb4843f612f0ec014a2ba1508efd3bb218ce7c9363a16e8b6a610eb336f",
+  "provenance_sha256": "3f3b597a5f297054608c076253164634a86c950d87d4460f0012aeda7295075a",
+  "scope": "Raw aligned bridges between frozen cuts. Positive-only, no global coverage claim; excludes only supplied inventories."
+}

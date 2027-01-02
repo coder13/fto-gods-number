@@ -1,0 +1,23 @@
+{
+  "direction": "forward",
+  "first": "1",
+  "prior": "8",
+  "base": 6481,
+  "before": 3040,
+  "routes": 2283,
+  "standalone": 903,
+  "overlap": 505,
+  "fresh": 398,
+  "untouched": 5578,
+  "remaining": 2642,
+  "per_body_left": [
+    334,
+    334,
+    299,
+    331,
+    310,
+    388,
+    286,
+    360
+  ]
+}

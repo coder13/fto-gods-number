@@ -1,0 +1,14 @@
+{
+  "source_sha256": "fece0cf3c5a88f7f383c13ecf7322ef54a0d0b7890175efedb7d9f25509b5981",
+  "sources": 2261,
+  "lengths": {
+    "18": 2,
+    "19": 5,
+    "20": 31,
+    "21": 184,
+    "22": 623,
+    "23": 1416
+  },
+  "one_shot_class_ceiling": 2784165,
+  "scope": "Includes length zero and counts all 16-way strings separately. No new shorter source solutions, alternate source witnesses or repeated reoptimization included."
+}

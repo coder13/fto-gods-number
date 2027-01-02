@@ -1,0 +1,21 @@
+verified shell 1 rows 1 tie changes 0
+verified shell 2 rows 6 tie changes 0
+verified shell 3 rows 56 tie changes 4
+verified shell 4 rows 726 tie changes 62
+verified shell 5 rows 9341 tie changes 286
+available 1 offset 0 first 330185 started_s 2.27849
+mode 2 builds 16691 probes 146323 qualified 12 exact 12 matches 6 build_s 0.000895792 total_s 0.00409721
+peak worker bytes 208420864
+sample buckets 1 finished_s 2.2827
+verified shell 1 rows 1 tie changes 0
+verified shell 2 rows 6 tie changes 0
+verified shell 3 rows 56 tie changes 4
+verified shell 4 rows 726 tie changes 62
+verified shell 5 rows 9341 tie changes 286
+verified shell 6 rows 120275 tie changes 2246
+verified shell 7 rows 1545862 tie changes 12262
+verified shell 8 rows 19851275 tie changes 95872
+available 413445 offset 0 first 179316 started_s 8.2616
+mode 2 builds 260872693 probes 756326306 qualified 901345 exact 17830 matches 12 build_s 4.77553 total_s 10.0232
+peak worker bytes 1388118016
+sample buckets 128 finished_s 18.2857

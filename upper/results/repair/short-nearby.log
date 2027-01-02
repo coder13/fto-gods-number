@@ -1,0 +1,5 @@
+frames 12 corners 11520 canonical 960
+radius bound new_bases cumulative_bases cumulative_fixed_corner
+0 29 92508 92508 88807680
+1 30 1480032 1572540 1509638400
+2 31 19221744 20794284 19962512640

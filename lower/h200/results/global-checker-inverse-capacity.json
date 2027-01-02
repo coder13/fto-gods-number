@@ -1,0 +1,24 @@
+{
+  "palette_inverse_options": {
+    "1": 24,
+    "9": 1296,
+    "27": 5184,
+    "54": 15552,
+    "81": 17496,
+    "162": 108864,
+    "216": 3456,
+    "324": 93312,
+    "648": 124416
+  },
+  "unique_inverse_states": 576,
+  "center_pairs": 136604160000,
+  "options_at_most_48": 311616,
+  "unique_inverse_fraction": "1/237160000",
+  "small_options_fraction": "541/237160000",
+  "nonidentity_projection_fixed_sum": 52558848,
+  "projection_domain": 2759049216000,
+  "expected_nonidentity_projection_stabilizers": "1901/99792000",
+  "potential_unique_mod_symmetry_fraction_upper": "96151129/22790127360000000",
+  "potential_unique_mod_symmetry_percent_upper": 4.218981644164011e-07,
+  "scope": "Uniform fixed-frame legal coloured states under the product census. Upper bounds states whose entire inverse set could be one paired-symmetry orbit. The stabilizer term uses Markov and product independence, not an exact count. Does not rule out useful inversion of individual supplied scrambles."
+}

@@ -1,0 +1,17 @@
+{
+  "source_sha256": "42df85a0138f2f27c419a12816ac559bfa655b4691368938ad6e356d2935ce3a",
+  "entries": 725,
+  "length_histogram": {
+    "0": 1,
+    "16": 34,
+    "17": 31,
+    "18": 74,
+    "19": 13,
+    "20": 8,
+    "22": 528,
+    "23": 36
+  },
+  "maximum_literal_entries_after_concatenation_cost_23": 725,
+  "required_distinct_corner_actions": 11520,
+  "scope": "literal concatenations of this bank only; no inserted moves or seam reductions"
+}

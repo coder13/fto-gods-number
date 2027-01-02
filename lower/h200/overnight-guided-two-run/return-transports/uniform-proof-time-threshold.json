@@ -1,0 +1,18 @@
+{
+  "scope": "Required rate if every remaining orbit is individually solved and verified. This is not an observed rate or a completion estimate. The route covers only the 864 selected center-pair targets.",
+  "remaining_orbits": 1655429542977981,
+  "target_rates": [
+    {
+      "days": 120,
+      "required_new_orbits_per_second": 159667201.29031453,
+      "required_new_orbits_per_hour": 574801924645.1323
+    },
+    {
+      "days": 150,
+      "required_new_orbits_per_second": 127733761.03225163,
+      "required_new_orbits_per_hour": 459841539716.10583
+    }
+  ],
+  "measured_full_proof_rate": null,
+  "full_proof_time_estimate": null
+}

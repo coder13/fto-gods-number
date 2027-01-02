@@ -1,0 +1,305 @@
+{
+  "receipts_sha256": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "totals": {
+    "all": {
+      "states": 1716480,
+      "old": 1584931,
+      "new": 1713465,
+      "holes": 3015
+    },
+    "unconditional": {
+      "states": 1716480,
+      "old": 1584931,
+      "new": 1713359,
+      "holes": 3121
+    },
+    "conditional": {
+      "states": 1716480,
+      "old": 1584931,
+      "new": 1590950,
+      "holes": 125530
+    }
+  },
+  "conditional_extra_over_unconditional": 106,
+  "compiled_rules": {
+    "unconditional": 14265,
+    "conditional": 7453
+  },
+  "equality_patterns": 3535,
+  "applications": {
+    "unconditional": 18834,
+    "conditional": 27
+  },
+  "dual_replayed_examples": [
+    {
+      "receipt_line": 21305,
+      "segment": [
+        12,
+        10,
+        3
+      ],
+      "tail": [
+        15,
+        11,
+        12,
+        10,
+        10
+      ],
+      "replacement": [
+        12,
+        10
+      ],
+      "center_equalities": [
+        [
+          36,
+          39
+        ],
+        [
+          36,
+          53
+        ],
+        [
+          39,
+          53
+        ]
+      ],
+      "b_rank": 97283,
+      "anchor": "0207050601070204030006050305070100030104000402061a191e20221b1d21181c1f23252426252426292926282a272b2827292425272b2a2a2b28"
+    },
+    {
+      "receipt_line": 21305,
+      "segment": [
+        12,
+        10,
+        3
+      ],
+      "tail": [
+        15,
+        11,
+        12,
+        11,
+        2
+      ],
+      "replacement": [
+        12,
+        10
+      ],
+      "center_equalities": [
+        [
+          36,
+          38
+        ],
+        [
+          36,
+          53
+        ],
+        [
+          38,
+          53
+        ]
+      ],
+      "b_rank": 17012,
+      "anchor": "0207050601030507030006050402060000030104010702041a191e2022231d1b181c1f212526252424292929262a27282b2827242625272b2a2a2b28"
+    },
+    {
+      "receipt_line": 25555,
+      "segment": [
+        4,
+        2,
+        10
+      ],
+      "tail": [
+        10
+      ],
+      "replacement": [
+        12,
+        3,
+        12
+      ],
+      "center_equalities": [
+        [
+          36,
+          40
+        ],
+        [
+          36,
+          52
+        ],
+        [
+          40,
+          52
+        ]
+      ],
+      "b_rank": 34507,
+      "anchor": "0006050305060207030507010301040001070204000402061b1a191c221f2123181e201d24292926242525252627272728282b2624292a2a282b2b2a"
+    },
+    {
+      "receipt_line": 25572,
+      "segment": [
+        4,
+        14,
+        3
+      ],
+      "tail": [
+        2
+      ],
+      "replacement": [
+        11,
+        4,
+        14
+      ],
+      "center_equalities": [
+        [
+          36,
+          40
+        ],
+        [
+          52,
+          53
+        ]
+      ],
+      "b_rank": 141427,
+      "anchor": "0206000401040003060207050401070205070103000605031b1a191c231f211e1822201d2625242526262425292728272b2a272429292a2b2b282a28"
+    },
+    {
+      "receipt_line": 28353,
+      "segment": [
+        14,
+        4,
+        3
+      ],
+      "tail": [
+        12,
+        11,
+        5,
+        6,
+        7,
+        10,
+        9,
+        9,
+        9
+      ],
+      "replacement": [
+        14,
+        3,
+        4
+      ],
+      "center_equalities": [
+        [
+          39,
+          53
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "b_rank": 263088,
+      "anchor": "0506020700040206030006050401070200030104010305071f1a1e2022231d1b181c19212625252429292429252727282a272b2626242b2a2b2a2828"
+    },
+    {
+      "receipt_line": 28353,
+      "segment": [
+        4,
+        3,
+        12
+      ],
+      "tail": [
+        11,
+        5,
+        6,
+        7,
+        10,
+        9,
+        9,
+        9
+      ],
+      "replacement": [
+        3
+      ],
+      "center_equalities": [
+        [
+          39,
+          53
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "b_rank": 263088,
+      "anchor": "0506020700040206030006050401070200030104010305071f1a1e2022231d1b181c19212625252429292429252727282a272b2626242b2a2b2a2828"
+    },
+    {
+      "receipt_line": 28353,
+      "segment": [
+        14,
+        4,
+        3
+      ],
+      "tail": [
+        12,
+        11,
+        5,
+        6,
+        7,
+        10,
+        9,
+        14,
+        1
+      ],
+      "replacement": [
+        14,
+        3,
+        4
+      ],
+      "center_equalities": [
+        [
+          37,
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "b_rank": 25353,
+      "anchor": "0204010700040206030006050400030102070506010305071f191a2022231d1b181c1e212624252429292529262727282a272b2625242a2b2b2a2828"
+    },
+    {
+      "receipt_line": 28353,
+      "segment": [
+        4,
+        3,
+        12
+      ],
+      "tail": [
+        11,
+        5,
+        6,
+        7,
+        10,
+        9,
+        14,
+        1
+      ],
+      "replacement": [
+        3
+      ],
+      "center_equalities": [
+        [
+          37,
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "b_rank": 25353,
+      "anchor": "0204010700040206030006050400030102070506010305071f191a2022231d1b181c1e212624252429292529262727282a272b2625242a2b2b2a2828"
+    }
+  ],
+  "scope": "Fixed archived intersections, no shortlex or historical deduplication. Rule counts are per distinct segment/tail/replacement, not distinct solved states."
+}

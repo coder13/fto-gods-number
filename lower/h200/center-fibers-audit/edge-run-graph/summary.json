@@ -1,0 +1,178 @@
+{
+  "b03_edge_is_hard": false,
+  "coset_vertices": 5913600,
+  "edge_permutations": 239500800,
+  "five_run_independent_audit": {
+    "five_run_hits": 0,
+    "five_run_probes": 136048896,
+    "hard_targets": 864,
+    "planted_controls": 24
+  },
+  "full_states_per_edge": 1573679923200000,
+  "full_states_with_hard_edge": 1359659453644800000,
+  "goal_frames": 12,
+  "hard_minimum_runs_at_shortest_histogram": {
+    "6": 624,
+    "8": 144,
+    "9": 96
+  },
+  "hard_physical_replays": 864,
+  "hard_shortest_turn_histogram": {
+    "10": 864
+  },
+  "hard_states_per_literal_selected_slice": 3678732288000,
+  "hard_turn_histogram": {
+    "10": 624,
+    "11": 240
+  },
+  "run_histogram": [
+    12,
+    1920,
+    153192,
+    9888708,
+    206640888,
+    22815216,
+    864
+  ],
+  "scope": "Edge projection only. Exact minimum alternating runs and minimum turns at <=6 runs.",
+  "shallow_independent_audit": {
+    "cumulative": [
+      12,
+      1932,
+      155124,
+      10043832
+    ]
+  },
+  "shortest_physical_replays": 864,
+  "six_run_hard_orbits": [
+    {
+      "edge": "0001080904050b0a02030706",
+      "goal_frame": 0,
+      "minimum_runs_at_shortest": 8,
+      "orbit_size": 144,
+      "run_indices": [
+        63,
+        7,
+        72,
+        4,
+        63,
+        6
+      ],
+      "shortest_goal": 4,
+      "shortest_turns": 10,
+      "shortest_word": [
+        8,
+        3,
+        15,
+        2,
+        5,
+        7,
+        1,
+        11,
+        13,
+        6
+      ],
+      "starting_board": 0,
+      "turns_at_six_runs": 11
+    },
+    {
+      "edge": "0001080904060b050203070a",
+      "goal_frame": 0,
+      "minimum_runs_at_shortest": 6,
+      "orbit_size": 576,
+      "run_indices": [
+        9,
+        7,
+        72,
+        4,
+        63,
+        6
+      ],
+      "shortest_goal": 1,
+      "shortest_turns": 10,
+      "shortest_word": [
+        10,
+        3,
+        7,
+        8,
+        13,
+        12,
+        11,
+        1,
+        10,
+        15
+      ],
+      "starting_board": 0,
+      "turns_at_six_runs": 10
+    },
+    {
+      "edge": "0001080a0405090b02060307",
+      "goal_frame": 1,
+      "minimum_runs_at_shortest": 6,
+      "orbit_size": 48,
+      "run_indices": [
+        57,
+        15,
+        2,
+        2,
+        56,
+        45
+      ],
+      "shortest_goal": 3,
+      "shortest_turns": 10,
+      "shortest_word": [
+        0,
+        3,
+        7,
+        0,
+        2,
+        7,
+        6,
+        5,
+        1,
+        4
+      ],
+      "starting_board": 0,
+      "turns_at_six_runs": 10
+    },
+    {
+      "edge": "0002010307080b0405090a06",
+      "goal_frame": 0,
+      "minimum_runs_at_shortest": 9,
+      "orbit_size": 96,
+      "run_indices": [
+        60,
+        72,
+        27,
+        11,
+        60,
+        19
+      ],
+      "shortest_goal": 9,
+      "shortest_turns": 10,
+      "shortest_word": [
+        9,
+        3,
+        5,
+        12,
+        14,
+        10,
+        7,
+        10,
+        7,
+        5
+      ],
+      "starting_board": 0,
+      "turns_at_six_runs": 11
+    }
+  ],
+  "six_run_price_probes": 51018336,
+  "vertex_layers": [
+    24,
+    1920,
+    125736,
+    4030344,
+    1753632,
+    1944
+  ]
+}

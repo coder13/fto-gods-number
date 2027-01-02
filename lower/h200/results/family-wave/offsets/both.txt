@@ -1,0 +1,11 @@
+side 0 conditions 663 signatures 4003
+side 1 conditions 979 signatures 4793
+cells 19186379 base 696374970 joins 713379 prepared 0.252901
+masks 10727 max9 431 max10 16 built 0.310491
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+tested 12345151 starts 12855170 old 127431 new 147 singles 11965394 pairs 231047 lookups 174586
+replay 2.07178 index 0.397343 total 2.46912
+extracted 2.69036
+tested 16608494 starts 17135684 old 193874 new 125 singles 16161410 pairs 225890 lookups 197018
+replay 3.41481 index 0.662883 total 4.0777
+extracted 4.35488

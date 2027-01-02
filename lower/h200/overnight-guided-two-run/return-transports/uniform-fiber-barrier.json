@@ -1,0 +1,10 @@
+{
+  "scope": "Uniform whole-center-pair source fibers, with one fixed tail per target and total budget 23. This does not exclude state-dependent tails or finer fibers.",
+  "fiber_population": 2759049216000,
+  "global_upper_words_through19": 374906636186,
+  "source_candidates_with_three_move_tails": 2456342,
+  "maximum_candidate_words_through20": 2183849343536,
+  "rejected_three_move_routes": 2322432,
+  "minimum_routing_source_fibers": 616,
+  "interpretation": "A tail of at least four turns would require a uniformly solved source within 19, impossible by the global word bound. All enumerated three-turn source fibers fail the 20-turn bound. Only at-most-two-turn routes remain for these targets. The matching certifies the routing minimum, not the existence of full-state solutions for the selected sources."
+}

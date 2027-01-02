@@ -1,0 +1,17 @@
+{
+  "candidate_states": 472378,
+  "overlap_any_cost": 897,
+  "counts": {
+    "new_le21": 471481,
+    "new_le22": 471481,
+    "new_le23": 471481,
+    "shorter_le21": 832,
+    "shorter_le22": 832,
+    "shorter_le23": 832
+  },
+  "inputs": {
+    "witnesses.tsv.gz": "dad7dfeca48f1d76ea51c7d78e6b3bb0af26e66b8e043e6a2da9a03a3622ef79",
+    "improved-pullbacks.tsv": "33aa882e901524be94fba6d662e2ce55dfe209c1227e409adb7ec39249101dd2"
+  },
+  "scope": "Named guard-slice bank, overnight panel and its pullback improvements only. No global novelty claim. Every matching baseline word is native-replayed."
+}

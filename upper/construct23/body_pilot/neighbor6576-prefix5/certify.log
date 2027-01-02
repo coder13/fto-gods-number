@@ -1,0 +1,50 @@
+checked Neighbor6576Part0 11.406
+checked Neighbor6576Part1 8.545
+checked Neighbor6576Part2 8.309
+checked Neighbor6576Part3 7.969
+checked Neighbor6576Part4 8.516
+checked Neighbor6576Part5 8.543
+checked Neighbor6576Part6 8.813
+checked Neighbor6576Part7 8.992
+checked Neighbor6576Part8 9.289
+checked Neighbor6576Part9 9.575
+checked Neighbor6576Part10 9.243
+checked Neighbor6576Part11 8.525
+checked Neighbor6576Part12 8.182
+checked Neighbor6576Part13 8.491
+checked Neighbor6576Part14 8.021
+checked Neighbor6576Part15 8.857
+checked Neighbor6576Part16 8.448
+checked Neighbor6576Part17 8.853
+checked Neighbor6576Part18 6.718
+{
+  "oriented_states": 4771,
+  "distinct_full_state_orbits": 4771,
+  "overlap_frozen_index": 0,
+  "overlap_frozen_panels": 0,
+  "overlap_frozen_global": 0,
+  "scope": "Frozen residual23 inventories only; other workers\u2019 changing coverage excluded.",
+  "lean_compiled": true,
+  "lean_seconds": {
+    "Neighbor6576Part0": 11.406,
+    "Neighbor6576Part1": 8.545,
+    "Neighbor6576Part2": 8.309,
+    "Neighbor6576Part3": 7.969,
+    "Neighbor6576Part4": 8.516,
+    "Neighbor6576Part5": 8.543,
+    "Neighbor6576Part6": 8.813,
+    "Neighbor6576Part7": 8.992,
+    "Neighbor6576Part8": 9.289,
+    "Neighbor6576Part9": 9.575,
+    "Neighbor6576Part10": 9.243,
+    "Neighbor6576Part11": 8.525,
+    "Neighbor6576Part12": 8.182,
+    "Neighbor6576Part13": 8.491,
+    "Neighbor6576Part14": 8.021,
+    "Neighbor6576Part15": 8.857,
+    "Neighbor6576Part16": 8.448,
+    "Neighbor6576Part17": 8.853,
+    "Neighbor6576Part18": 6.718
+  },
+  "seconds": 171.334
+}

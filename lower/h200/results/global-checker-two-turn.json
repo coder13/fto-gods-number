@@ -1,0 +1,11 @@
+{
+  "sources": 118,
+  "paths_per_source": 224,
+  "row_tests": 1879770,
+  "successful_source_paths": 40,
+  "replayed_rows": 460800,
+  "new_body_orbits": 0,
+  "candidates": [],
+  "seconds": 21.389,
+  "scope": "Native sufficient transfer screen only; no new Lean or global coverage credit."
+}

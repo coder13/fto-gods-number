@@ -1,0 +1,20 @@
+{
+  "controls": [
+    {
+      "source_row": 0,
+      "solved": 1,
+      "source_hits": 1
+    },
+    {
+      "source_row": 313,
+      "solved": 1,
+      "source_hits": 1
+    },
+    {
+      "source_row": 997,
+      "solved": 1,
+      "source_hits": 12
+    }
+  ],
+  "scope": "Planted full-pipeline positives, dual-replayed."
+}

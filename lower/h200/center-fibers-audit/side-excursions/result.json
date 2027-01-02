@@ -1,0 +1,216 @@
+{
+  "b03_excursion_cost_le4": null,
+  "b03_opposite_coloring": "242926292526252426242529",
+  "b03_sha256": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+  "full_states_per_opposite_coloring": 2759049216000,
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "max_turns": 4,
+  "raw_word_split_audit": "all 24 complete cost arrays match",
+  "route": "nonempty p then nonempty q, p visits selected opposite side, pq restores literal z; full 60-site action pq is nonidentity",
+  "rows": [
+    {
+      "full_states_without_excursion_lower": 225138416025600000,
+      "min_excursion_histogram": {
+        "4": 288000
+      },
+      "no_nonidentity_excursion_le4": 81600,
+      "slice": 0
+    },
+    {
+      "full_states_without_excursion_lower": 225138416025600000,
+      "min_excursion_histogram": {
+        "4": 288000
+      },
+      "no_nonidentity_excursion_le4": 81600,
+      "slice": 1
+    },
+    {
+      "full_states_without_excursion_lower": 203617832140800000,
+      "min_excursion_histogram": {
+        "4": 295800
+      },
+      "no_nonidentity_excursion_le4": 73800,
+      "slice": 2
+    },
+    {
+      "full_states_without_excursion_lower": 203617832140800000,
+      "min_excursion_histogram": {
+        "4": 295800
+      },
+      "no_nonidentity_excursion_le4": 73800,
+      "slice": 3
+    },
+    {
+      "full_states_without_excursion_lower": 183156723154944000,
+      "min_excursion_histogram": {
+        "4": 303216
+      },
+      "no_nonidentity_excursion_le4": 66384,
+      "slice": 4
+    },
+    {
+      "full_states_without_excursion_lower": 183156723154944000,
+      "min_excursion_histogram": {
+        "4": 303216
+      },
+      "no_nonidentity_excursion_le4": 66384,
+      "slice": 5
+    },
+    {
+      "full_states_without_excursion_lower": 53702133940224000,
+      "min_excursion_histogram": {
+        "2": 13824,
+        "3": 235152,
+        "4": 101160
+      },
+      "no_nonidentity_excursion_le4": 19464,
+      "slice": 6
+    },
+    {
+      "full_states_without_excursion_lower": 53702133940224000,
+      "min_excursion_histogram": {
+        "2": 13824,
+        "3": 235152,
+        "4": 101160
+      },
+      "no_nonidentity_excursion_le4": 19464,
+      "slice": 7
+    },
+    {
+      "full_states_without_excursion_lower": 183885112147968000,
+      "min_excursion_histogram": {
+        "4": 302952
+      },
+      "no_nonidentity_excursion_le4": 66648,
+      "slice": 8
+    },
+    {
+      "full_states_without_excursion_lower": 183885112147968000,
+      "min_excursion_histogram": {
+        "4": 302952
+      },
+      "no_nonidentity_excursion_le4": 66648,
+      "slice": 9
+    },
+    {
+      "full_states_without_excursion_lower": 105417752444928000,
+      "min_excursion_histogram": {
+        "3": 33792,
+        "4": 297600
+      },
+      "no_nonidentity_excursion_le4": 38208,
+      "slice": 10
+    },
+    {
+      "full_states_without_excursion_lower": 105417752444928000,
+      "min_excursion_histogram": {
+        "3": 33792,
+        "4": 297600
+      },
+      "no_nonidentity_excursion_le4": 38208,
+      "slice": 11
+    },
+    {
+      "full_states_without_excursion_lower": 163755089068031999,
+      "min_excursion_histogram": {
+        "3": 20736,
+        "4": 289512
+      },
+      "no_nonidentity_excursion_le4": 59352,
+      "slice": 12
+    },
+    {
+      "full_states_without_excursion_lower": 163755089068032000,
+      "min_excursion_histogram": {
+        "3": 20736,
+        "4": 289512
+      },
+      "no_nonidentity_excursion_le4": 59352,
+      "slice": 13
+    },
+    {
+      "full_states_without_excursion_lower": 161636139270144000,
+      "min_excursion_histogram": {
+        "3": 20736,
+        "4": 290280
+      },
+      "no_nonidentity_excursion_le4": 58584,
+      "slice": 14
+    },
+    {
+      "full_states_without_excursion_lower": 161636139270144000,
+      "min_excursion_histogram": {
+        "3": 20736,
+        "4": 290280
+      },
+      "no_nonidentity_excursion_le4": 58584,
+      "slice": 15
+    },
+    {
+      "full_states_without_excursion_lower": 149385960751104000,
+      "min_excursion_histogram": {
+        "4": 315456
+      },
+      "no_nonidentity_excursion_le4": 54144,
+      "slice": 16
+    },
+    {
+      "full_states_without_excursion_lower": 149385960751104000,
+      "min_excursion_histogram": {
+        "4": 315456
+      },
+      "no_nonidentity_excursion_le4": 54144,
+      "slice": 17
+    },
+    {
+      "full_states_without_excursion_lower": 135347918340096000,
+      "min_excursion_histogram": {
+        "4": 320544
+      },
+      "no_nonidentity_excursion_le4": 49056,
+      "slice": 18
+    },
+    {
+      "full_states_without_excursion_lower": 135347918340096000,
+      "min_excursion_histogram": {
+        "4": 320544
+      },
+      "no_nonidentity_excursion_le4": 49056,
+      "slice": 19
+    },
+    {
+      "full_states_without_excursion_lower": 143757500350464000,
+      "min_excursion_histogram": {
+        "3": 39792,
+        "4": 277704
+      },
+      "no_nonidentity_excursion_le4": 52104,
+      "slice": 20
+    },
+    {
+      "full_states_without_excursion_lower": 143757500350464000,
+      "min_excursion_histogram": {
+        "3": 39792,
+        "4": 277704
+      },
+      "no_nonidentity_excursion_le4": 52104,
+      "slice": 21
+    },
+    {
+      "full_states_without_excursion_lower": 150048132562944000,
+      "min_excursion_histogram": {
+        "4": 315216
+      },
+      "no_nonidentity_excursion_le4": 54384,
+      "slice": 22
+    },
+    {
+      "full_states_without_excursion_lower": 150048132562944000,
+      "min_excursion_histogram": {
+        "4": 315216
+      },
+      "no_nonidentity_excursion_le4": 54384,
+      "slice": 23
+    }
+  ]
+}

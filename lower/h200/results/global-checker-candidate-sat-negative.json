@@ -1,0 +1,15 @@
+{
+  "scramble": "0",
+  "depth": 0,
+  "variables": 204,
+  "clauses": 2563,
+  "positive_controls": 192,
+  "orientations": 16,
+  "construction_replayed": true,
+  "solver_output": [
+    "s UNSATISFIABLE"
+  ],
+  "solver_stderr": "",
+  "exit_code": 0,
+  "seconds": 0.014
+}

@@ -1,6 +1,6 @@
 // Class-A subgroup and right orbits in Chen's restricted trapezoid space.
 // From repo root run
-// c++ -std=c++17 -O3 -Iinclude upper/ha.cpp src/move.cpp -o data/ha && data/ha
+// c++ -std=c++17 -O3 -Inative/include upper/ha.cpp native/src/move.cpp -o data/ha && data/ha
 // Rows "depth d" count canonical words ending in a B turn, not distinct
 // positions. They test a possible strategy, not a bound on the full puzzle.
 #include "fto/move.h"

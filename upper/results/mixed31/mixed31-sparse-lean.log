@@ -1,0 +1,6 @@
+ℹ [17/20] Replayed Fto.Mixed31
+info: Fto/Mixed31.lean:116:0: 'Fto.Sliced.Mixed31.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/20] Built Fto.SparseCorner31 (1.0s)
+info: Fto/SparseCorner31.lean:89:0: 'Fto.SparseCorner31.identify' depends on axioms: [propext, Quot.sound]
+info: Fto/SparseCorner31.lean:90:0: 'Fto.SparseCorner31.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (20 jobs).

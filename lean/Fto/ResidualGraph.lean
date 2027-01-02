@@ -16,8 +16,12 @@ def ListedBy (ix : Join.Index) (b : Side) (s : State) :=
 
 variable {ix : Join.Index} {g : Graph}
 
-theorem joined (sound : Sound ix) {s} (hs : legal s)
-    (listed : ∀ b, ListedBy ix b s) : within s 32 := by
+/-- The geometric join uses only the bases of the tiles. A shorter collection
+of solution words can reuse the same projection index and corner argument. -/
+theorem joinedRows (sound : Sound ix) {ts : List Fibre.Tile}
+    (small : ∀ t ∈ ts, ∀ i, t.state i < 60)
+    (pairs : ∀ r ∈ ix.reps, ∀ e, ix.test ts r e = true)
+    {s} (hs : legal s) (listed : ∀ b, ListedBy ix b s) : Fibre.matchesRows ts s := by
   obtain ⟨u,hu,ha⟩ := listed false
   obtain ⟨t,ho,raw⟩ := RawOrbit.lift ha.info.1.symm hs
   have both : ∀ b, ListedBy ix b t := by
@@ -29,12 +33,11 @@ theorem joined (sound : Sound ix) {s} (hs : legal s)
       obtain ⟨v,hv,h⟩ := ih (exchange k b)
       have inv : ∀ g b, exchange g (exchange g b) = b := by decide +kernel
       exact ⟨v,hv,by simpa only [inv] using Trace.frame k h⟩
-  obtain ⟨_,valid,_,back⟩ := OneSide.normalizeRows Fibre.combinedRange (fun _ => False)
+  obtain ⟨_,valid,_,back⟩ := OneSide.normalizeRows small (fun _ => False)
     hs (fun ⟨_,h⟩ => h) ho
   obtain ⟨e,he⟩ := OneSide.exactEdges raw.symm valid
-  apply Fibre.directAll hs
   apply back
-  apply Join.Index.correct sound.pairs u hu e t raw.symm.1 he
+  apply Join.Index.correct pairs u hu e t raw.symm.1 he
   obtain ⟨_,⟨r,hr,rfl⟩,trace⟩ := both true
   obtain ⟨z,hz,hb⟩ := trace.info.2
   obtain ⟨a,rfl⟩ := (Symmetry.orbit_iff (sound.small r hr)).mp hz
@@ -48,6 +51,10 @@ theorem joined (sound : Sound ix) {s} (hs : legal s)
   change v ∈ ix.find (Join.key t)
   rw [← Family.key_same hb]
   exact hv
+
+theorem joined (sound : Sound ix) {s} (hs : legal s)
+    (listed : ∀ b, ListedBy ix b s) : within s 32 :=
+  Fibre.directAll hs (joinedRows sound Fibre.combinedRange sound.pairs hs listed)
 
 /-- No reachesIn test is needed for a deferred projection. An actual
 descent suffices for small ranks even if some ranks are overestimates. -/

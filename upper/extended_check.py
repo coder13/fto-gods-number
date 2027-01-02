@@ -1,8 +1,8 @@
-"""Check the ten-label representative list on the native 60-site model.
+"""Check representative lists on the native 60-site model.
 
-Run from data/upper after exporting bases.txt and extended.txt. All data
-compared below are actual byte strings or integer indices, without lossy
-hashing. The choice of 4,980 non-corner bases is an external input.
+Run from data/upper after exporting the selected bases and representatives.
+All data compared below are actual byte strings or integer indices. The
+selection of non-corner bases is an external input.
 """
 import sys
 from collections import deque
@@ -61,7 +61,9 @@ def main():
     infile,repfile,num,expected={
         'extended':('bases.txt','extended.txt',4980,100540),
         'thin':('thin-bases.txt','thin-reps.txt',2952,59642),
-        'combined':('combined-bases.txt','combined.txt',7788,157254)
+        'combined':('combined-bases.txt','combined.txt',7788,157254),
+        'short-eleven':('far-bases.txt','far.txt',59964,1206466),
+        'short-one':('one-bases.txt','one.txt',32544,651488)
     }[mode]
     bases = {}
     for raw in Path(infile).read_text().splitlines():
@@ -69,6 +71,10 @@ def main():
         assert x[:24] == initial[:24] and x[24:] not in bases
         bases[x[24:]] = len(bases)
     assert len(bases) == num
+    if mode == 'short-one':
+        old = Path('far-bases.txt').read_text().splitlines()
+        assert len(old) == 59964
+        assert all(project(list(map(int, raw)))[24:] not in bases for raw in old)
     ids, transforms = corners(), transformations()
     changes = {}
     for x in ids:
@@ -101,4 +107,6 @@ def main():
 
 
 if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError("checks require assertions")
     main()

@@ -1,0 +1,27 @@
+{
+  "depth": 5,
+  "word_limit": 800000,
+  "visited_words": 486945,
+  "distinct_bodies": 485857,
+  "different_corner_collisions": 144,
+  "distinct_corner_permutations": 16,
+  "loop_length_histogram": {
+    "9": 16
+  },
+  "corner_site_permutations": 11520,
+  "edges_fixed_pointwise": true,
+  "centers_within_face": true,
+  "reached_corners": 11520,
+  "legal_corners": 11520,
+  "distance_histogram": {
+    "0": 1,
+    "9": 16,
+    "18": 208,
+    "27": 1764,
+    "36": 6439,
+    "45": 2957,
+    "54": 135
+  },
+  "seconds": 1.348,
+  "scope": "Positive loops at the solved colored body only. Distances use discovered loops with charged move lengths."
+}

@@ -1,0 +1,33 @@
+{
+  "snapshot_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "width": 6,
+  "initial": 2020,
+  "new": 237,
+  "covered": 2257,
+  "uncovered": 9263,
+  "rounds": [
+    {
+      "round": 1,
+      "sources": 2020,
+      "new": 213,
+      "total": 2233,
+      "native_wall_seconds": 1.7107652500271797,
+      "native_cpu_seconds": 1.297677,
+      "replay_seconds": 0.009819375001825392,
+      "summary": "sources 2020 windows 242382 candidates 14625578 body_matches 245007 novel_occurrences 825 unique 213"
+    },
+    {
+      "round": 2,
+      "sources": 213,
+      "new": 24,
+      "total": 2257,
+      "native_wall_seconds": 0.4935829589376226,
+      "native_cpu_seconds": 0.489038,
+      "replay_seconds": 0.0013765840558335185,
+      "summary": "sources 213 windows 25629 candidates 1520836 body_matches 28057 novel_occurrences 91 unique 24"
+    }
+  ],
+  "added_sha256": "c0dc8bbc428d311244807a801ef86883df9604556e86c3c627153d1629fdb257",
+  "total_wall_seconds": 2.224383332999423,
+  "scope": "One body, positive-only. All additions replayed in both models. No live-inventory overlap check or global proof credit."
+}

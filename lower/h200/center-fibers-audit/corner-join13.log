@@ -1,0 +1,14 @@
+{
+  "halves": 6295329,
+  "pairs": 20946576,
+  "corner_actions": 815,
+  "cost_histogram": {
+    "2": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354
+  },
+  "seconds": 6.522,
+  "scope": "Visible corner actions from two trace-normal halves of length at most 6 and one middle turn, fixing visible edges and centres."
+}

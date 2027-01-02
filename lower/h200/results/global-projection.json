@@ -1,0 +1,301 @@
+{
+  "levels": {
+    "1": {
+      "inverse_pairs": 25485,
+      "selected_edge_classes": 50892,
+      "new_inverse_pairs": 25485,
+      "edge_classes_by_available_moves_including_identity": [
+        0,
+        137834,
+        154017,
+        87269,
+        30158,
+        6427,
+        1030,
+        91,
+        53,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        6,
+        0
+      ],
+      "scan_side": [
+        {
+          "edges": 25485,
+          "jobs": 392136836,
+          "edges_with_swapping_symmetry": 3
+        },
+        {
+          "edges": 0,
+          "jobs": 0,
+          "edges_with_swapping_symmetry": 0
+        }
+      ],
+      "edges_by_projected_jobs": {
+        "3930": 1,
+        "3970": 1,
+        "5158": 22,
+        "7740": 3,
+        "7780": 8,
+        "15400": 25450
+      },
+      "job_list_sha256": "fc6fa58c68e3b438e28ae1244966a3d9e1440f8b7e6c62dfeb2819e99981daa5",
+      "jobs": 392136836,
+      "raw_patterns_per_job": 15400,
+      "raw_templates": 6038907274400,
+      "ms_per_job_before_residuals": 6.60993755761318,
+      "archived_evidence": {
+        "fully_recovered_families": 794,
+        "families_with_missing_evidence": 654,
+        "rows": 16680960,
+        "joint_misses": 1301962,
+        "available_routes": 195828480,
+        "hits": 67709671,
+        "iid_miss_estimate_stratified": 519679.2742816496,
+        "sample_union": {
+          "touched": 1448,
+          "complete": 794,
+          "mod_rotations": 92758592,
+          "orbits": 2007780
+        },
+        "all_evidence_union": {
+          "touched": 105555,
+          "complete": 840,
+          "mod_rotations": 9142193560,
+          "orbits": 190603391
+        },
+        "sample_missing_orbits": 180436,
+        "sample_missing_mod_rotations": 8202688
+      }
+    },
+    "2": {
+      "inverse_pairs": 41164,
+      "selected_edge_classes": 82199,
+      "new_inverse_pairs": 15679,
+      "edge_classes_by_available_moves_including_identity": [
+        0,
+        0,
+        113028,
+        135845,
+        99389,
+        47764,
+        16258,
+        3748,
+        754,
+        84,
+        7,
+        2,
+        2,
+        0,
+        1,
+        0,
+        6,
+        0
+      ],
+      "scan_side": [
+        {
+          "edges": 41164,
+          "jobs": 633472258,
+          "edges_with_swapping_symmetry": 4
+        },
+        {
+          "edges": 0,
+          "jobs": 0,
+          "edges_with_swapping_symmetry": 0
+        }
+      ],
+      "edges_by_projected_jobs": {
+        "3930": 2,
+        "3970": 1,
+        "5158": 26,
+        "7740": 7,
+        "7780": 13,
+        "15400": 41115
+      },
+      "job_list_sha256": "3a2af4b7a86d5b4ffbf174a5f9eff6e37b9fe52a007bfe45cd2f91c1af03e62c",
+      "jobs": 633472258,
+      "raw_patterns_per_job": 15400,
+      "raw_templates": 9755472773200,
+      "ms_per_job_before_residuals": 4.0917340377043,
+      "archived_evidence": {
+        "fully_recovered_families": 794,
+        "families_with_missing_evidence": 654,
+        "rows": 16680960,
+        "joint_misses": 1292993,
+        "available_routes": 198823680,
+        "hits": 68220941,
+        "iid_miss_estimate_stratified": 462055.12945722736,
+        "sample_union": {
+          "touched": 1448,
+          "complete": 794,
+          "mod_rotations": 92815166,
+          "orbits": 2009014
+        },
+        "all_evidence_union": {
+          "touched": 140866,
+          "complete": 840,
+          "mod_rotations": 10493715238,
+          "orbits": 218760203
+        },
+        "sample_missing_orbits": 179202,
+        "sample_missing_mod_rotations": 8146114
+      }
+    },
+    "3": {
+      "inverse_pairs": 55519,
+      "selected_edge_classes": 110851,
+      "new_inverse_pairs": 14355,
+      "edge_classes_by_available_moves_including_identity": [
+        0,
+        0,
+        0,
+        101271,
+        125767,
+        100558,
+        56894,
+        23383,
+        7166,
+        1506,
+        281,
+        31,
+        16,
+        1,
+        5,
+        0,
+        8,
+        1
+      ],
+      "scan_side": [
+        {
+          "edges": 55519,
+          "jobs": 854386910,
+          "edges_with_swapping_symmetry": 9
+        },
+        {
+          "edges": 0,
+          "jobs": 0,
+          "edges_with_swapping_symmetry": 0
+        }
+      ],
+      "edges_by_projected_jobs": {
+        "698": 1,
+        "3930": 2,
+        "3970": 1,
+        "5158": 29,
+        "7740": 13,
+        "7780": 21,
+        "15400": 55452
+      },
+      "job_list_sha256": "7d7631ba17c284f038484e4890b74b0e879527041d47b0e48d586e858c5a9cb9",
+      "jobs": 854386910,
+      "raw_patterns_per_job": 15400,
+      "raw_templates": 13157558414000,
+      "ms_per_job_before_residuals": 3.033754344387135,
+      "archived_evidence": {
+        "fully_recovered_families": 817,
+        "families_with_missing_evidence": 631,
+        "rows": 16680960,
+        "joint_misses": 1275417,
+        "available_routes": 203500800,
+        "hits": 71489363,
+        "iid_miss_estimate_stratified": 502733.4751100076,
+        "sample_union": {
+          "touched": 1448,
+          "complete": 817,
+          "mod_rotations": 92922258,
+          "orbits": 2011643
+        },
+        "all_evidence_union": {
+          "touched": 185565,
+          "complete": 890,
+          "mod_rotations": 12752626458,
+          "orbits": 265822139
+        },
+        "sample_missing_orbits": 176573,
+        "sample_missing_mod_rotations": 8039022
+      }
+    },
+    "4": {
+      "inverse_pairs": 69163,
+      "selected_edge_classes": 138074,
+      "new_inverse_pairs": 13644,
+      "edge_classes_by_available_moves_including_identity": [
+        0,
+        0,
+        0,
+        0,
+        95574,
+        117683,
+        101027,
+        61646,
+        28282,
+        9631,
+        2506,
+        428,
+        82,
+        12,
+        7,
+        0,
+        9,
+        1
+      ],
+      "scan_side": [
+        {
+          "edges": 69163,
+          "jobs": 1064402708,
+          "edges_with_swapping_symmetry": 16
+        },
+        {
+          "edges": 0,
+          "jobs": 0,
+          "edges_with_swapping_symmetry": 0
+        }
+      ],
+      "edges_by_projected_jobs": {
+        "698": 1,
+        "3930": 2,
+        "3970": 1,
+        "5158": 30,
+        "7740": 16,
+        "7780": 30,
+        "15400": 69083
+      },
+      "job_list_sha256": "a73662037c6651aa2c9027db8e808a45985cb00a5af920861e70e827be65a036",
+      "jobs": 1064402708,
+      "raw_patterns_per_job": 15400,
+      "raw_templates": 16391801703200,
+      "ms_per_job_before_residuals": 2.435168550886475,
+      "archived_evidence": {
+        "fully_recovered_families": 881,
+        "families_with_missing_evidence": 567,
+        "rows": 16680960,
+        "joint_misses": 1141266,
+        "available_routes": 209640960,
+        "hits": 73189769,
+        "iid_miss_estimate_stratified": 438784.1702226267,
+        "sample_union": {
+          "touched": 1448,
+          "complete": 881,
+          "mod_rotations": 93735938,
+          "orbits": 2029875
+        },
+        "all_evidence_union": {
+          "touched": 215852,
+          "complete": 955,
+          "mod_rotations": 14742938314,
+          "orbits": 307290637
+        },
+        "sample_missing_orbits": 158341,
+        "sample_missing_mod_rotations": 7225342
+      }
+    }
+  },
+  "unknown_orbits": 654336112125890574689,
+  "minimum_paired_hits_one_turn": 19245179768408546315,
+  "minimum_paired_hits_per_second_one_turn": 7424837873614.408
+}

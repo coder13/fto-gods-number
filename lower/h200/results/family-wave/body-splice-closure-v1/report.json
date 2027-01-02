@@ -1,0 +1,72 @@
+{
+  "snapshot_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "initial": 2020,
+  "new": 144,
+  "covered": 2164,
+  "uncovered": 9356,
+  "rounds": [
+    {
+      "round": 1,
+      "sources": 2020,
+      "new": 126,
+      "total": 2146,
+      "native_wall_seconds": 0.3416063750628382,
+      "native_cpu_seconds": 0.327949,
+      "replay_seconds": 0.010812042048200965,
+      "summary": "sources 2020 windows 207035 candidates 3524922 body_matches 207636 novel_occurrences 341 unique 126"
+    },
+    {
+      "round": 2,
+      "sources": 126,
+      "new": 10,
+      "total": 2156,
+      "native_wall_seconds": 0.1748555829981342,
+      "native_cpu_seconds": 0.16992599999999997,
+      "replay_seconds": 0.0013525410322472453,
+      "summary": "sources 126 windows 12945 candidates 218762 body_matches 13717 novel_occurrences 30 unique 10"
+    },
+    {
+      "round": 3,
+      "sources": 10,
+      "new": 5,
+      "total": 2161,
+      "native_wall_seconds": 0.16746416699606925,
+      "native_cpu_seconds": 0.15186599999999992,
+      "replay_seconds": 0.0008559169946238399,
+      "summary": "sources 10 windows 1020 candidates 19222 body_matches 1103 novel_occurrences 11 unique 5"
+    },
+    {
+      "round": 4,
+      "sources": 5,
+      "new": 2,
+      "total": 2163,
+      "native_wall_seconds": 0.14479983400087804,
+      "native_cpu_seconds": 0.13945499999999994,
+      "replay_seconds": 0.0005187919596210122,
+      "summary": "sources 5 windows 520 candidates 7579 body_matches 567 novel_occurrences 3 unique 2"
+    },
+    {
+      "round": 5,
+      "sources": 2,
+      "new": 1,
+      "total": 2164,
+      "native_wall_seconds": 0.15200387500226498,
+      "native_cpu_seconds": 0.145572,
+      "replay_seconds": 0.00033645902294665575,
+      "summary": "sources 2 windows 205 candidates 3272 body_matches 223 novel_occurrences 5 unique 1"
+    },
+    {
+      "round": 6,
+      "sources": 1,
+      "new": 0,
+      "total": 2164,
+      "native_wall_seconds": 0.1816073750378564,
+      "native_cpu_seconds": 0.16169299999999998,
+      "replay_seconds": 0.000245999894104898,
+      "summary": "sources 1 windows 100 candidates 2144 body_matches 105 novel_occurrences 0 unique 0"
+    }
+  ],
+  "added_sha256": "144a4da46db01135982137929f47c0eb342011076a6f275eb578e3cc5fca738e",
+  "total_wall_seconds": 1.1955127500696108,
+  "scope": "One body, positive-only. All additions replayed in both models. No live-inventory overlap check or global proof credit."
+}

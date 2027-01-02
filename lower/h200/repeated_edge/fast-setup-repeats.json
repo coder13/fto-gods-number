@@ -1,0 +1,296 @@
+{
+  "prep2": {
+    "canonicalization": "edge-first",
+    "reuse_preparation": true,
+    "fast_setup": null,
+    "total_seconds": 19.648077708001438,
+    "setup_seconds": 9.174993041000562,
+    "windows": [
+      {
+        "scan_seconds": 1.279972167001688,
+        "replay_and_canonical_seconds": 3.780165499998475
+      },
+      {
+        "scan_seconds": 0.7912056249988382,
+        "replay_and_canonical_seconds": 3.4111820420002914
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  },
+  "base3": {
+    "canonicalization": "reference",
+    "reuse_preparation": false,
+    "fast_setup": null,
+    "total_seconds": 31.172530208999888,
+    "setup_seconds": 8.884976958999687,
+    "windows": [
+      {
+        "scan_seconds": 1.0988959169990267,
+        "replay_and_canonical_seconds": 10.254764458000864
+      },
+      {
+        "scan_seconds": 0.7252580839995062,
+        "replay_and_canonical_seconds": 9.023763749999489
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  },
+  "prep3": {
+    "canonicalization": "edge-first",
+    "reuse_preparation": true,
+    "fast_setup": null,
+    "total_seconds": 16.38015325000015,
+    "setup_seconds": 7.353485666999404,
+    "windows": [
+      {
+        "scan_seconds": 1.0098441249992902,
+        "replay_and_canonical_seconds": 3.2263702920008654
+      },
+      {
+        "scan_seconds": 0.78054316700036,
+        "replay_and_canonical_seconds": 3.0606155000004946
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  },
+  "fast1": {
+    "canonicalization": "edge-first",
+    "reuse_preparation": true,
+    "fast_setup": true,
+    "total_seconds": 24.635843250000107,
+    "setup_seconds": 11.158695125001032,
+    "windows": [
+      {
+        "scan_seconds": 1.4805786249999073,
+        "replay_and_canonical_seconds": 4.802827207999144
+      },
+      {
+        "scan_seconds": 1.0759947080005077,
+        "replay_and_canonical_seconds": 4.543310749999364
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  },
+  "prep4": {
+    "canonicalization": "edge-first",
+    "reuse_preparation": true,
+    "fast_setup": false,
+    "total_seconds": 20.927380832999916,
+    "setup_seconds": 11.529051708001134,
+    "windows": [
+      {
+        "scan_seconds": 0.9372802500001853,
+        "replay_and_canonical_seconds": 3.322881249998318
+      },
+      {
+        "scan_seconds": 0.7654198340005678,
+        "replay_and_canonical_seconds": 3.2553413749992615
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  },
+  "fast2": {
+    "canonicalization": "edge-first",
+    "reuse_preparation": true,
+    "fast_setup": true,
+    "total_seconds": 15.558221250001225,
+    "setup_seconds": 6.001931042001161,
+    "windows": [
+      {
+        "scan_seconds": 0.9964731250001932,
+        "replay_and_canonical_seconds": 3.392425334001018
+      },
+      {
+        "scan_seconds": 0.7772138330001326,
+        "replay_and_canonical_seconds": 3.343652999999904
+      }
+    ],
+    "naive": {
+      "ids": [
+        44438,
+        52452,
+        99670,
+        106284,
+        262063,
+        341135
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1407,
+      "holdout": 1216,
+      "holdout_not_in_any_training": 1201
+    },
+    "trained": {
+      "ids": [
+        52452,
+        150535,
+        223564,
+        262063,
+        341135,
+        394881
+      ],
+      "sources": 6,
+      "banks": 48,
+      "train": 1531,
+      "holdout": 1138,
+      "holdout_not_in_any_training": 1137
+    },
+    "all_train": 2785,
+    "all_holdout": 2477
+  }
+}

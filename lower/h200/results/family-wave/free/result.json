@@ -1,0 +1,47 @@
+{
+  "panel": "88be676e3b8f573bada5658c9aeafdfafb5548555f9629202ecada4703bee5ba",
+  "control": {
+    "starts": [
+      434215,
+      491928
+    ],
+    "families": 9792,
+    "sha256": "1149a417880b68c8e0c38f2750cc21e50a3929e347f804efcbb575f32c6620ac"
+  },
+  "counts": "4edac39d40ea61ba99743e1701f99ce3bba343e6f52653dc7447a11c3c378f1b",
+  "factors": {
+    "g248862.left": "c6fb158a50e1c37f90b454b3f2563ce0e433fa73c1b50718d9f78d1527e1fbe8",
+    "g248862.right": "978a464418aece7708cab13d36768cf3a4a6505b199f948a9a04b5c0459207f4",
+    "g99549.left": "f80b452605e48479da4fe92c2dd34217820c958af5e36eb03f1bb55f03df31b0",
+    "g99549.right": "471970692327183756e60b49f2050a528251407cd793314c88881d9bd742b2cf"
+  },
+  "summary": [
+    {
+      "hits": 394922859,
+      "closed": 0,
+      "untouched": 0,
+      "minimum_missing": 10774,
+      "median_missing": 11477.0,
+      "maximum_missing": 11512
+    },
+    {
+      "hits": 448380165,
+      "closed": 0,
+      "untouched": 0,
+      "minimum_missing": 10305,
+      "median_missing": 11472.0,
+      "maximum_missing": 11510
+    },
+    {
+      "hits": 841406758,
+      "closed": 0,
+      "untouched": 0,
+      "minimum_missing": 10252,
+      "median_missing": 11429.0,
+      "maximum_missing": 11494
+    }
+  ],
+  "overlap": 1896266,
+  "added": 446483899,
+  "missing": 101345601242
+}

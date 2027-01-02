@@ -1,0 +1,14 @@
+{
+  "input_sha256": "e2c8da6693052b35bf79474a1d2e4a98e2797731ab25fea475cafa6d558af984",
+  "raw_heads": 19173376,
+  "tail_limit": 11,
+  "total_limit": 19,
+  "counts": {
+    "planted_replayed": 32,
+    "targets": 3259
+  },
+  "verified_by_stratum": {},
+  "seconds": 1.55,
+  "scope": "literal frame A<=4/B/B/A/B/A<=11; all raw heads, native join and replay; no symmetry transport, no unrestricted distance exclusion",
+  "native_join_log": "prefixes=4681 middles=4096 targets=3291 hits=32"
+}

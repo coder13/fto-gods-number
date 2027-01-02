@@ -1,0 +1,15 @@
+{
+  "body": 6576,
+  "verified_rank_links": 8691,
+  "capacity": 11520,
+  "remaining": 2829,
+  "source_sha256": "fd8a762e6be60ce4da5b342a619048db2ff014bcae9c75d9110036da0aa0f502",
+  "lean_version": "4.37.1",
+  "lean_exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Conditional same-base family theorem; missing rank proofs remain obligations. Counts audited by generator."
+}

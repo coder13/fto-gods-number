@@ -1,0 +1,40 @@
+{
+  "states": 237160000,
+  "maximum": 10,
+  "farthest": [
+    6412,
+    14001
+  ],
+  "histogram": [
+    1,
+    16,
+    208,
+    2520,
+    30792,
+    386336,
+    4770500,
+    50114668,
+    169241208,
+    12613747,
+    4
+  ],
+  "descent": [
+    0,
+    4,
+    8,
+    12,
+    6,
+    9,
+    4,
+    10,
+    13,
+    7
+  ],
+  "goal": [
+    0,
+    0
+  ],
+  "goal_partitions": 1,
+  "physical_farthest": "000301040503000606020705070103050004020601070204211d19201f1c221b18231e1a24292524292624252627282a282b2a252926272b2a272b28",
+  "scope": "Both centre palettes modulo independent colour renaming; all 12 goal frames."
+}

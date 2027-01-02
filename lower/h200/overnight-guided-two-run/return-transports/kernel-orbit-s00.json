@@ -1,0 +1,20 @@
+{
+  "slice": 0,
+  "physical_generators": 1201,
+  "generator_cost_hist": {
+    "0": 1,
+    "6": 1104,
+    "5": 48,
+    "4": 48
+  },
+  "strong_generators": 20,
+  "schreier_passes": 1,
+  "permutation_group_order": 2759049216000,
+  "corner_projection_order": 11520,
+  "corner_stabilizer_order": 239500800,
+  "opposite_coloring_orbit": 369600,
+  "full_state_orbit": 4257792000,
+  "fixed_bucket_population": 4257792000,
+  "seconds": 7.36528454099971,
+  "scope": "Unpriced repetitions of \u22646-turn edge-identity words preserving the named palette, from one physical anchor. No 23-turn guarantee."
+}

@@ -1,0 +1,1155 @@
+{
+  "universe": 376897600550338560000000,
+  "slice_size": 1019744590233600000,
+  "thresholds": [
+    {
+      "runs": 1,
+      "budget": 21,
+      "target": "24 disjoint named slices",
+      "first_prefix_limit_not_vetoed": 11,
+      "best_earlier_fraction": 0.1575315687082663
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "target": "global fixed-frame census",
+      "first_prefix_limit_not_vetoed": 15,
+      "best_earlier_fraction": 0.28066187369517515
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "target": "24 disjoint named slices",
+      "first_prefix_limit_not_vetoed": 6,
+      "best_earlier_fraction": 0.323586284013171
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "target": "global fixed-frame census",
+      "first_prefix_limit_not_vetoed": 11,
+      "best_earlier_fraction": 0.4860336118651254
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "target": "24 disjoint named slices",
+      "first_prefix_limit_not_vetoed": 2,
+      "best_earlier_fraction": 0.4739190510410139
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "target": "global fixed-frame census",
+      "first_prefix_limit_not_vetoed": 8,
+      "best_earlier_fraction": 0.694631961152028
+    }
+  ],
+  "rows": [
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 0,
+      "suffix_limit": 21,
+      "suffix_tuples": 933120,
+      "upper": 22394880
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 1,
+      "suffix_limit": 20,
+      "suffix_tuples": 933120,
+      "upper": 380712960
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 2,
+      "suffix_limit": 19,
+      "suffix_tuples": 933120,
+      "upper": 5038848000
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 3,
+      "suffix_limit": 18,
+      "suffix_tuples": 933120,
+      "upper": 65236285440
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 4,
+      "suffix_limit": 17,
+      "suffix_tuples": 933120,
+      "upper": 843503155200
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 5,
+      "suffix_limit": 16,
+      "suffix_tuples": 933120,
+      "upper": 10883934074880
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 6,
+      "suffix_limit": 15,
+      "suffix_tuples": 933120,
+      "upper": 140156318545920
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 7,
+      "suffix_limit": 14,
+      "suffix_tuples": 933120,
+      "upper": 1804894414387200
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 8,
+      "suffix_limit": 13,
+      "suffix_tuples": 933120,
+      "upper": 23244527526451200
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 9,
+      "suffix_limit": 12,
+      "suffix_tuples": 933120,
+      "upper": 299361240037232640
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 10,
+      "suffix_limit": 11,
+      "suffix_tuples": 933120,
+      "upper": 3855407159550412800
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 11,
+      "suffix_limit": 10,
+      "suffix_tuples": 933088,
+      "upper": 49651172583384393216
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 12,
+      "suffix_limit": 9,
+      "suffix_tuples": 930631,
+      "upper": 637761847067006009712
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 13,
+      "suffix_limit": 8,
+      "suffix_tuples": 764355,
+      "upper": 6746060887079554732320
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 14,
+      "suffix_limit": 7,
+      "suffix_tuples": 283888,
+      "upper": 32268316864791761233920
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 15,
+      "suffix_limit": 6,
+      "suffix_tuples": 63777,
+      "upper": 93361430332047612689136
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 16,
+      "suffix_limit": 5,
+      "suffix_tuples": 11969,
+      "upper": 225650036940495746092920
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 17,
+      "suffix_limit": 4,
+      "suffix_tuples": 2073,
+      "upper": 503327867003878794338016
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 18,
+      "suffix_limit": 3,
+      "suffix_tuples": 345,
+      "upper": 1078809844572442375719840
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 19,
+      "suffix_limit": 2,
+      "suffix_tuples": 57,
+      "upper": 2295486766748090243280096
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 20,
+      "suffix_limit": 1,
+      "suffix_tuples": 9,
+      "upper": 4667846640966945820453896
+    },
+    {
+      "runs": 1,
+      "budget": 21,
+      "prefix_limit": 21,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 6679565326718567091780456
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 0,
+      "suffix_limit": 23,
+      "suffix_tuples": 933120,
+      "upper": 22394880
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 1,
+      "suffix_limit": 22,
+      "suffix_tuples": 933120,
+      "upper": 380712960
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 2,
+      "suffix_limit": 21,
+      "suffix_tuples": 933120,
+      "upper": 5038848000
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 3,
+      "suffix_limit": 20,
+      "suffix_tuples": 933120,
+      "upper": 65236285440
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 4,
+      "suffix_limit": 19,
+      "suffix_tuples": 933120,
+      "upper": 843503155200
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 5,
+      "suffix_limit": 18,
+      "suffix_tuples": 933120,
+      "upper": 10883934074880
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 6,
+      "suffix_limit": 17,
+      "suffix_tuples": 933120,
+      "upper": 140156318545920
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 7,
+      "suffix_limit": 16,
+      "suffix_tuples": 933120,
+      "upper": 1804894414387200
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 8,
+      "suffix_limit": 15,
+      "suffix_tuples": 933120,
+      "upper": 23244527526451200
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 9,
+      "suffix_limit": 14,
+      "suffix_tuples": 933120,
+      "upper": 299361240037232640
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 10,
+      "suffix_limit": 13,
+      "suffix_tuples": 933120,
+      "upper": 3855407159550412800
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 11,
+      "suffix_limit": 12,
+      "suffix_tuples": 933120,
+      "upper": 49652875356887715840
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 12,
+      "suffix_limit": 11,
+      "suffix_tuples": 933120,
+      "upper": 639467559897708810240
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 13,
+      "suffix_limit": 10,
+      "suffix_tuples": 933088,
+      "upper": 8235268247088443937792
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 14,
+      "suffix_limit": 9,
+      "suffix_tuples": 930631,
+      "upper": 105780786761673693671040
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 15,
+      "suffix_limit": 8,
+      "suffix_tuples": 764355,
+      "upper": 1118918671017016369490640
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 16,
+      "suffix_limit": 7,
+      "suffix_tuples": 283888,
+      "upper": 5352104410306914225651840
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 17,
+      "suffix_limit": 6,
+      "suffix_tuples": 63777,
+      "upper": 15485162264306019231305184
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 18,
+      "suffix_limit": 5,
+      "suffix_tuples": 11969,
+      "upper": 37426884144021921144900768
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 19,
+      "suffix_limit": 4,
+      "suffix_tuples": 2073,
+      "upper": 83483229253838439900344544
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 20,
+      "suffix_limit": 3,
+      "suffix_tuples": 345,
+      "upper": 178934121237066256450732680
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 21,
+      "suffix_limit": 2,
+      "suffix_tuples": 57,
+      "upper": 380735223622958324231485992
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 22,
+      "suffix_limit": 1,
+      "suffix_tuples": 9,
+      "upper": 774220814700326503821299808
+    },
+    {
+      "runs": 1,
+      "budget": 23,
+      "prefix_limit": 23,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 1107889548835809233092491360
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 0,
+      "suffix_limit": 21,
+      "suffix_tuples": 870712933376,
+      "upper": 20897110401024
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 1,
+      "suffix_limit": 20,
+      "suffix_tuples": 870712776128,
+      "upper": 355250812660224
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 2,
+      "suffix_limit": 19,
+      "suffix_tuples": 870696097615,
+      "upper": 4701758927121000
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 3,
+      "suffix_limit": 18,
+      "suffix_tuples": 869848267463,
+      "upper": 60812832074873256
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 4,
+      "suffix_limit": 17,
+      "suffix_tuples": 839825457345,
+      "upper": 759168620421586200
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 5,
+      "suffix_limit": 16,
+      "suffix_tuples": 678960254395,
+      "upper": 7919408702309385480
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 6,
+      "suffix_limit": 15,
+      "suffix_tuples": 374658145178,
+      "upper": 56274333784927243248
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 7,
+      "suffix_limit": 14,
+      "suffix_tuples": 145868407952,
+      "upper": 282147070846320117120
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 8,
+      "suffix_limit": 13,
+      "suffix_tuples": 44336042543,
+      "upper": 1104434972248665724680
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 9,
+      "suffix_limit": 12,
+      "suffix_tuples": 11443550143,
+      "upper": 3671291325056510312496
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 10,
+      "suffix_limit": 11,
+      "suffix_tuples": 2646539055,
+      "upper": 10934805406246553194200
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 11,
+      "suffix_limit": 10,
+      "suffix_tuples": 567700639,
+      "upper": 30208300184641320873648
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 12,
+      "suffix_limit": 9,
+      "suffix_tuples": 115147277,
+      "upper": 78910481237199468490704
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 13,
+      "suffix_limit": 8,
+      "suffix_tuples": 21954613,
+      "upper": 193767498152387731303392
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 14,
+      "suffix_limit": 7,
+      "suffix_tuples": 3812255,
+      "upper": 433322480377426012099200
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 15,
+      "suffix_limit": 6,
+      "suffix_tuples": 597761,
+      "upper": 875046207201892735761648
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 16,
+      "suffix_limit": 5,
+      "suffix_tuples": 86977,
+      "upper": 1639766334946403083626360
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 17,
+      "suffix_limit": 4,
+      "suffix_tuples": 11889,
+      "upper": 2886669083844242636702688
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 18,
+      "suffix_limit": 3,
+      "suffix_tuples": 1521,
+      "upper": 4756144271288941604260512
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 19,
+      "suffix_limit": 2,
+      "suffix_tuples": 177,
+      "upper": 7128090486217753913343456
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 20,
+      "suffix_limit": 1,
+      "suffix_tuples": 17,
+      "upper": 8817043655159786549746248
+    },
+    {
+      "runs": 2,
+      "budget": 21,
+      "prefix_limit": 21,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 6679565326718567091780456
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 0,
+      "suffix_limit": 23,
+      "suffix_tuples": 870712934400,
+      "upper": 20897110425600
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 1,
+      "suffix_limit": 22,
+      "suffix_tuples": 870712934400,
+      "upper": 355250877235200
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 2,
+      "suffix_limit": 21,
+      "suffix_tuples": 870712933376,
+      "upper": 4701849840230400
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 3,
+      "suffix_limit": 20,
+      "suffix_tuples": 870712776128,
+      "upper": 60873271604660736
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 4,
+      "suffix_limit": 19,
+      "suffix_tuples": 870696097615,
+      "upper": 787074444400055400
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 5,
+      "suffix_limit": 18,
+      "suffix_tuples": 869848267463,
+      "upper": 10145931068046851112
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 6,
+      "suffix_limit": 17,
+      "suffix_tuples": 839825457345,
+      "upper": 126143308816249538520
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 7,
+      "suffix_limit": 16,
+      "suffix_tuples": 678960254395,
+      "upper": 1313284005003051976200
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 8,
+      "suffix_limit": 15,
+      "suffix_tuples": 374658145178,
+      "upper": 9332938495155147167280
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 9,
+      "suffix_limit": 14,
+      "suffix_tuples": 145868407952,
+      "upper": 46797140225016767833344
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 10,
+      "suffix_limit": 13,
+      "suffix_tuples": 44336042543,
+      "upper": 183184902098780318344920
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 11,
+      "suffix_limit": 12,
+      "suffix_tuples": 11443550143,
+      "upper": 608930436482632026572976
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 12,
+      "suffix_limit": 11,
+      "suffix_tuples": 2646539055,
+      "upper": 1813674416661134871525360
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 13,
+      "suffix_limit": 10,
+      "suffix_tuples": 567700639,
+      "upper": 5010424575397518254441376
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 14,
+      "suffix_limit": 9,
+      "suffix_tuples": 115147277,
+      "upper": 13088291228773137568759680
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 15,
+      "suffix_limit": 8,
+      "suffix_tuples": 21954613,
+      "upper": 32138765888432614173822384
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 16,
+      "suffix_limit": 7,
+      "suffix_tuples": 3812255,
+      "upper": 71871959359728432661163400
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 17,
+      "suffix_limit": 6,
+      "suffix_tuples": 597761,
+      "upper": 145137370529718085857350112
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 18,
+      "suffix_limit": 5,
+      "suffix_tuples": 86977,
+      "upper": 271975779279354552211549344
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 19,
+      "suffix_limit": 4,
+      "suffix_tuples": 11889,
+      "upper": 478790213506456928111527392
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 20,
+      "suffix_limit": 3,
+      "suffix_tuples": 1521,
+      "upper": 788866082323413843656708424
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 21,
+      "suffix_limit": 2,
+      "suffix_tuples": 177,
+      "upper": 1182283062829186375245140712
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 22,
+      "suffix_limit": 1,
+      "suffix_tuples": 17,
+      "upper": 1462417094433950062773566304
+    },
+    {
+      "runs": 2,
+      "budget": 23,
+      "prefix_limit": 23,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 1107889548835809233092491360
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 0,
+      "suffix_limit": 21,
+      "suffix_tuples": 83199199333710472,
+      "upper": 1996780784009051328
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 1,
+      "suffix_limit": 20,
+      "suffix_tuples": 28428022853395017,
+      "upper": 11598633324185166936
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 2,
+      "suffix_limit": 19,
+      "suffix_tuples": 8516670946006086,
+      "upper": 45990023108432864400
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 3,
+      "suffix_limit": 18,
+      "suffix_tuples": 2306251695663846,
+      "upper": 161234668547250801552
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 4,
+      "suffix_limit": 17,
+      "suffix_tuples": 577176682201460,
+      "upper": 521744633642831781600
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 5,
+      "suffix_limit": 16,
+      "suffix_tuples": 135351736417034,
+      "upper": 1578745902009958584816
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 6,
+      "suffix_limit": 15,
+      "suffix_tuples": 29885934965543,
+      "upper": 4488921704682456026088
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 7,
+      "suffix_limit": 14,
+      "suffix_tuples": 6210774292977,
+      "upper": 12013237129644417156120
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 8,
+      "suffix_limit": 13,
+      "suffix_tuples": 1215502702158,
+      "upper": 30278834468007807592080
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 9,
+      "suffix_limit": 12,
+      "suffix_tuples": 224770565502,
+      "upper": 72110334375588074446944
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 10,
+      "suffix_limit": 11,
+      "suffix_tuples": 39424428558,
+      "upper": 162891401024195126921520
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 11,
+      "suffix_limit": 10,
+      "suffix_tuples": 6572891070,
+      "upper": 349754523569434081830240
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 12,
+      "suffix_limit": 9,
+      "suffix_tuples": 1039971219,
+      "upper": 712692748818775448701488
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 13,
+      "suffix_limit": 8,
+      "suffix_tuples": 155182935,
+      "upper": 1369616903331186270587040
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 14,
+      "suffix_limit": 7,
+      "suffix_tuples": 21673998,
+      "upper": 2463589285883386770136320
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 15,
+      "suffix_limit": 6,
+      "suffix_tuples": 2828193,
+      "upper": 4140115460668967400067824
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 16,
+      "suffix_limit": 5,
+      "suffix_tuples": 345345,
+      "upper": 6510745426285863767604600
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 17,
+      "suffix_limit": 4,
+      "suffix_tuples": 39177,
+      "upper": 9512241121857674638581984
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 18,
+      "suffix_limit": 3,
+      "suffix_tuples": 4041,
+      "upper": 12636146614252868522561952
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 19,
+      "suffix_limit": 2,
+      "suffix_tuples": 361,
+      "upper": 14538082856071238207440608
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 20,
+      "suffix_limit": 1,
+      "suffix_tuples": 25,
+      "upper": 12966240669352627279038600
+    },
+    {
+      "runs": 3,
+      "budget": 21,
+      "prefix_limit": 21,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 6679565326718567091780456
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 0,
+      "suffix_limit": 23,
+      "suffix_tuples": 407743865367494290,
+      "upper": 9785852768819862960
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 1,
+      "suffix_limit": 22,
+      "suffix_tuples": 205241531156106337,
+      "upper": 83738544711691385496
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 2,
+      "suffix_limit": 21,
+      "suffix_tuples": 83199199333710472,
+      "upper": 449275676402036548800
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 3,
+      "suffix_limit": 20,
+      "suffix_tuples": 28428022853395017,
+      "upper": 1987459933726552428504
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 4,
+      "suffix_limit": 19,
+      "suffix_tuples": 8516670946006086,
+      "upper": 7698729868351661500560
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 5,
+      "suffix_limit": 18,
+      "suffix_tuples": 2306251695663846,
+      "upper": 26900175128263795676304
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 6,
+      "suffix_limit": 17,
+      "suffix_tuples": 577176682201460,
+      "upper": 86692985819514169851360
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 7,
+      "suffix_limit": 16,
+      "suffix_tuples": 135351736417034,
+      "upper": 261805119423775327277040
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 8,
+      "suffix_limit": 15,
+      "suffix_tuples": 29885934965543,
+      "upper": 744474920653607959204680
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 9,
+      "suffix_limit": 14,
+      "suffix_tuples": 6210774292977,
+      "upper": 1992525177830248558440144
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 10,
+      "suffix_limit": 13,
+      "suffix_tuples": 1215502702158,
+      "upper": 5022138439164122722505520
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 11,
+      "suffix_limit": 12,
+      "suffix_tuples": 224770565502,
+      "upper": 11960417601988996013453664
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 12,
+      "suffix_limit": 11,
+      "suffix_tuples": 39424428558,
+      "upper": 27017578800524912955669216
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 13,
+      "suffix_limit": 10,
+      "suffix_tuples": 6572891070,
+      "upper": 58011164134939241163650880
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 14,
+      "suffix_limit": 9,
+      "suffix_tuples": 1039971219,
+      "upper": 118209014910654011834232960
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 15,
+      "suffix_limit": 8,
+      "suffix_tuples": 155182935,
+      "upper": 227168113500559341092296080
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 16,
+      "suffix_limit": 7,
+      "suffix_tuples": 21673998,
+      "upper": 408617131702584252638186640
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 17,
+      "suffix_limit": 6,
+      "suffix_tuples": 2828193,
+      "upper": 686689990431886627590553056
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 18,
+      "suffix_limit": 5,
+      "suffix_tuples": 345345,
+      "upper": 1079888654417014818095559840
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 19,
+      "suffix_limit": 4,
+      "suffix_tuples": 39177,
+      "upper": 1577724299313858446683935456
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 20,
+      "suffix_limit": 3,
+      "suffix_tuples": 4041,
+      "upper": 2095863141794158673383799304
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 21,
+      "suffix_limit": 2,
+      "suffix_tuples": 361,
+      "upper": 2411323082945402720132744616
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 22,
+      "suffix_limit": 1,
+      "suffix_tuples": 25,
+      "upper": 2150613374167573621725832800
+    },
+    {
+      "runs": 3,
+      "budget": 23,
+      "prefix_limit": 23,
+      "suffix_limit": 0,
+      "suffix_tuples": 1,
+      "upper": 1107889548835809233092491360
+    }
+  ],
+  "scope": "Any prefix of at most D moves from a goal, followed by at most k alternating A/B runs, with total charge T. Excess initial suffix moves can be absorbed into the prefix. Counts tuples with duplicates. The 21 target is the union of 24 disjoint named same-side slices. Native census, subgroup BFS and verified shortlex identities are premises."
+}

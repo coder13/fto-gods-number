@@ -1,0 +1,58 @@
+{
+  "source_sha256": "b6d98d86c9c5f7446f1b1f14fa5af4960eb3b4aef4bd5522abec196be4667fb6",
+  "prior_complete_block_comparisons": [
+    {
+      "archive": "data/experiments/month/wave185/both/combined.cert",
+      "sha256": "71a302be4c3ede27e1a6407ef68cc87a024d70f51c7d4d2b31a09d2765d3226d",
+      "headers": 53770,
+      "matching_draws": [
+        119
+      ],
+      "matching_keys": []
+    },
+    {
+      "archive": "data/experiments/month/wave186/proof/combined.cert",
+      "sha256": "701540df2b6fc49079e841b59e12ce891558035168b9cfec934f99715482b717",
+      "headers": 1,
+      "matching_draws": [
+        55
+      ],
+      "matching_keys": []
+    }
+  ],
+  "scope": "Two exact physical witnesses. Compared with named wave185 and wave186 complete-block headers only; no global novelty or full-block claim.",
+  "prior_key": 891279,
+  "cut_orbit_size": 81,
+  "receipts": [
+    {
+      "word": "0337714771323347244d397",
+      "reduced_word": "0bf14f132b472cd397",
+      "length": 23,
+      "reduced_length": 18,
+      "state": "0206000401040003070506020300060502040107050701031a1b211c1918201d1e1f23222624262924252624252b282a2728272929252b2a2a2b2827",
+      "goal_frame": 0,
+      "corner_action_index": 5502,
+      "trit_action_index": 0,
+      "reported_key": 9271596,
+      "aligned_key": 9271596,
+      "aligned_state": "0004020601030507040107020300060505060207000301041a1b211c1918201d1e1f23222624292525292625242b282a2728272629242b2a2a2b2827",
+      "same_as_prior_891279": false,
+      "native_and_geometric_replay": true
+    },
+    {
+      "word": "0467a403344033759344d66",
+      "reduced_word": "0467a40bc0b7593cde",
+      "length": 23,
+      "reduced_length": 18,
+      "state": "0503000601030507070506020600040202040107000301041a1b211c1918201d1e1f23222624252529252929242b282a2728272624262b2a2a2b2827",
+      "goal_frame": 0,
+      "corner_action_index": 1661,
+      "trit_action_index": 0,
+      "reported_key": 3478251,
+      "aligned_key": 3478251,
+      "aligned_state": "0004020601030507040107020300060505060207000301041a1b211c1918201d1e1f23222429252524252426292b282a2728272626292b2a2a2b2827",
+      "same_as_prior_891279": false,
+      "native_and_geometric_replay": true
+    }
+  ]
+}

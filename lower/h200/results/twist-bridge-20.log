@@ -1,0 +1,43 @@
+setup seconds 0.785236
+seeded crossings passed
+radius 0 shell 1 cumulative 1 probes 1 hits 0 screen_s 0.000859209 elapsed_s 0.794953
+unoriented 1 hits 0
+expanded 16 elapsed_s 0.00818383
+radius 1 shell 1 cumulative 2 probes 2 hits 0 screen_s 0.00086125 elapsed_s 0.805698
+unoriented 2 hits 0
+expanded 16 elapsed_s 0.00727687
+radius 2 shell 6 cumulative 8 probes 11 hits 0 screen_s 0.000853292 elapsed_s 0.815043
+unoriented 16 hits 0
+expanded 96 elapsed_s 0.00753117
+radius 3 shell 56 cumulative 64 probes 150 hits 0 screen_s 0.000843875 elapsed_s 0.824691
+unoriented 234 hits 0
+expanded 896 elapsed_s 0.00765021
+radius 4 shell 726 cumulative 790 probes 2618 hits 0 screen_s 0.000920667 elapsed_s 0.834545
+unoriented 4465 hits 0
+expanded 11616 elapsed_s 0.00869217
+radius 5 shell 9341 cumulative 10131 probes 40515 hits 0 screen_s 0.00126854 elapsed_s 0.846197
+unoriented 73919 hits 0
+expanded 149456 elapsed_s 0.0136384
+radius 6 shell 120275 cumulative 130406 probes 646162 hits 0 screen_s 0.00503992 elapsed_s 0.866571
+unoriented 1177792 hits 0
+expanded 1924400 elapsed_s 0.0279059
+radius 7 shell 1545862 cumulative 1676268 probes 10408376 hits 0 screen_s 0.0560492 elapsed_s 0.959845
+unoriented 19165013 hits 0
+expanded 24733792 elapsed_s 0.178895
+radius 8 shell 19851275 cumulative 21527543 probes 169894722 hits 0 screen_s 0.67225 elapsed_s 1.91039
+unoriented 317904764 hits 0
+bridge buckets 32768/416888 elapsed_s 6.8171
+bridge buckets 65536/416888 elapsed_s 9.75891
+bridge buckets 98304/416888 elapsed_s 12.8652
+bridge buckets 131072/416888 elapsed_s 16.1583
+bridge buckets 163840/416888 elapsed_s 19.0147
+bridge buckets 196608/416888 elapsed_s 22.019
+bridge buckets 229376/416888 elapsed_s 24.5918
+bridge buckets 262144/416888 elapsed_s 27.2464
+bridge buckets 294912/416888 elapsed_s 29.8199
+bridge buckets 327680/416888 elapsed_s 32.6995
+bridge buckets 360448/416888 elapsed_s 36.354
+bridge buckets 393216/416888 elapsed_s 40.0362
+bridge candidates 5399546800 distinct 3550656046 hits 2
+possible bridge requires path recovery
+verified 10131 decoded orbit representatives against Python

@@ -1,0 +1,6 @@
+{
+  "source": "B0a",
+  "tested": 54622,
+  "found": {},
+  "scope": "At most two substitutions or one deletion and insertion in the witnessed scramble, with all paired symmetries. No exclusion."
+}

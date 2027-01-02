@@ -1,0 +1,10 @@
+{
+  "raw": 241344,
+  "additional_rules": 78624,
+  "savings": {
+    "1": 62064,
+    "2": 16560
+  },
+  "seconds": 5.665,
+  "scope": "Exact labelled-site equalities not already shortened by the six-turn reducer."
+}

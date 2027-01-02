@@ -1,0 +1,29 @@
+{
+  "initial": 2261,
+  "alternate_scrambles": 541,
+  "control_new": 0,
+  "additional": 9,
+  "covered": 2270,
+  "compile_seconds": 3.6070316249970347,
+  "timings": {
+    "control": {
+      "wall_seconds": 1.3573562079109251,
+      "cpu_seconds": 1.1915019999999996,
+      "summary": "sources 2261 windows 271419 candidates 16344322 body_matches 276884 novel_occurrences 0 unique 0"
+    },
+    "alternates": {
+      "wall_seconds": 1.5587979580741376,
+      "cpu_seconds": 1.3709659999999997,
+      "summary": "sources 2261 windows 271419 candidates 16344322 body_matches 276884 novel_occurrences 276884 unique 2261"
+    },
+    "multi": {
+      "wall_seconds": 1.8051965839695185,
+      "cpu_seconds": 1.570875,
+      "summary": "sources 2802 windows 336426 candidates 20126552 body_matches 343626 novel_occurrences 21 unique 9"
+    }
+  },
+  "total_wall_seconds": 8.779065042035654,
+  "alternates_sha256": "dbe67751b69f0729732d83a848f71e4bbac0f4001bb08d40200886d7dbc61911",
+  "added_sha256": "1b927f936cfa191daf308215929cdd6b122e3443a3b33d5667dd69a28e309958",
+  "scope": "One frozen body; positive-only dual-model replay. No live/global overlap credit."
+}

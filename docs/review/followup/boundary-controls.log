@@ -1,0 +1,10 @@
+A 96 distinct 21-turn witnesses and 96 full paths dual-replayed from A
+B 96 distinct two-move endpoints. Full orbit sizes within this set [16, 16, 16, 16, 16, 16]
+B matches from release word prefixes 0
+subsequence-witnesses.tsv.gz 0
+subsequence-extended-witnesses.tsv.gz 0
+global-checker-guard-slice-witnesses.tsv.gz 0
+B representative prefixes [('03', 0), ('04', 0), ('06', 0), ('09', 0), ('0a', 0), ('0d', 0)]
+Same noncorner sites as A+03 [('03', 3), ('04', 0), ('06', 1)]
+Same noncorner sites as A+09 [('09', 3), ('0a', 0), ('0d', 1)]
+All six normalized targets pass single_target.read_case and selected membership

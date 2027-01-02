@@ -1,0 +1,90 @@
+{
+  "orbit": 933120,
+  "symmetries": 576,
+  "one_slice": 1019744590233600000,
+  "word_counts_by_depth": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304
+  ],
+  "rows": [
+    {
+      "access_radius": 0,
+      "normal_words": 1,
+      "global_upper": 537477120,
+      "one_slice_fraction_upper": 5.270703322651375e-10,
+      "equal_size_orbits_needed_at_least": 1897280000
+    },
+    {
+      "access_radius": 1,
+      "normal_words": 17,
+      "global_upper": 9137111040,
+      "one_slice_fraction_upper": 8.960195648507337e-09,
+      "equal_size_orbits_needed_at_least": 111604706
+    },
+    {
+      "access_radius": 2,
+      "normal_words": 225,
+      "global_upper": 120932352000,
+      "one_slice_fraction_upper": 1.1859082475965593e-07,
+      "equal_size_orbits_needed_at_least": 8432356
+    },
+    {
+      "access_radius": 3,
+      "normal_words": 2913,
+      "global_upper": 1565670850560,
+      "one_slice_fraction_upper": 1.5353558778883454e-06,
+      "equal_size_orbits_needed_at_least": 651315
+    },
+    {
+      "access_radius": 4,
+      "normal_words": 37665,
+      "global_upper": 20244075724800,
+      "one_slice_fraction_upper": 1.9852104064766403e-05,
+      "equal_size_orbits_needed_at_least": 50373
+    },
+    {
+      "access_radius": 5,
+      "normal_words": 486945,
+      "global_upper": 261721796198400,
+      "one_slice_fraction_upper": 0.00025665426294484736,
+      "equal_size_orbits_needed_at_least": 3897
+    },
+    {
+      "access_radius": 6,
+      "normal_words": 6295329,
+      "global_upper": 3383595300372480,
+      "one_slice_fraction_upper": 0.0033180811477483557,
+      "equal_size_orbits_needed_at_least": 302
+    },
+    {
+      "access_radius": 7,
+      "normal_words": 81387297,
+      "global_upper": 43743809996144640,
+      "one_slice_fraction_upper": 0.04289682967195142,
+      "equal_size_orbits_needed_at_least": 24
+    },
+    {
+      "access_radius": 8,
+      "normal_words": 1052191521,
+      "global_upper": 565528868395499520,
+      "one_slice_fraction_upper": 0.5545789345800304,
+      "equal_size_orbits_needed_at_least": 2
+    },
+    {
+      "access_radius": 9,
+      "normal_words": 13602945825,
+      "global_upper": 7311272145537024000,
+      "one_slice_fraction_upper": 7.169709175767414,
+      "equal_size_orbits_needed_at_least": 1
+    }
+  ],
+  "scope": "Fixed 933120-state orbit with uniform 16-turn certificate, arbitrary access of at most k moves, and 576 paired images. Each word, symmetry and endpoint has at most one preimage. Counts over all states, hence also upper bounds any one slice. The k=8,9 rows do not give a 23-turn guarantee. Assumes the project legal-product slice count."
+}

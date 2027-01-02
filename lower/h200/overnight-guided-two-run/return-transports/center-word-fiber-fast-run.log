@@ -1,0 +1,185 @@
+{"stage": "supervisor", "local_time": "2027-01-02T02:15:14.920504", "free_percent": 77}
+{"stage":"indexed","orbits":237227020,"side_representatives":1396,"seconds":13.487}
+{"stage":"bfs_layer","depth":1,"visited":2,"seconds":13.9478}
+{"stage":"bfs_layer","depth":2,"visited":8,"seconds":14.1916}
+{"stage":"bfs_layer","depth":3,"visited":64,"seconds":14.4174}
+{"stage":"bfs_layer","depth":4,"visited":782,"seconds":14.6695}
+{"stage":"bfs_layer","depth":5,"visited":9812,"seconds":14.8964}
+{"stage":"bfs_layer","depth":6,"visited":123966,"seconds":15.1695}
+{"stage":"bfs_layer","depth":7,"visited":1565437,"seconds":15.7375}
+{"stage":"bfs_layer","depth":8,"visited":18768164,"seconds":19.1327}
+{"stage": "supervisor", "local_time": "2027-01-02T02:15:45.120862", "free_percent": 78}
+{"stage":"bfs_layer","depth":9,"visited":148046070,"seconds":49.2021}
+{"stage": "supervisor", "local_time": "2027-01-02T02:16:15.306926", "free_percent": 78}
+{"stage": "supervisor", "local_time": "2027-01-02T02:16:45.500990", "free_percent": 76}
+{"stage": "supervisor", "local_time": "2027-01-02T02:17:15.780856", "free_percent": 68}
+{"stage": "supervisor", "local_time": "2027-01-02T02:17:45.986322", "free_percent": 71}
+{"stage": "supervisor", "local_time": "2027-01-02T02:18:16.171366", "free_percent": 71}
+{"stage":"bfs_layer","depth":10,"visited":237220088,"seconds":198.943}
+{"stage": "supervisor", "local_time": "2027-01-02T02:18:46.346780", "free_percent": 71}
+{"stage": "supervisor", "local_time": "2027-01-02T02:19:16.558347", "free_percent": 73}
+{"stage": "supervisor", "local_time": "2027-01-02T02:19:46.771029", "free_percent": 72}
+{"stage":"bfs_layer","depth":11,"visited":237227018,"seconds":286.129}
+{"stage":"bfs_layer","depth":12,"visited":237227020,"seconds":286.421}
+{"stage":"bfs","radius":12,"seconds":286.421}
+{"stage":"layer","depth":1,"active":2,"max_entry":1,"seconds":288.815}
+{"stage":"layer","depth":2,"active":8,"max_entry":1,"seconds":289.9}
+{"stage":"layer","depth":3,"active":64,"max_entry":1,"seconds":290.808}
+{"stage":"layer","depth":4,"active":782,"max_entry":2,"seconds":291.897}
+{"stage":"layer","depth":5,"active":9812,"max_entry":8,"seconds":293.496}
+{"stage":"layer","depth":6,"active":123966,"max_entry":36,"seconds":299.032}
+{"stage": "supervisor", "local_time": "2027-01-02T02:20:16.992741", "free_percent": 54}
+{"stage":"layer","depth":7,"active":1565437,"max_entry":78,"seconds":329.277}
+{"stage": "supervisor", "local_time": "2027-01-02T02:20:47.219893", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:21:17.424517", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:21:47.602490", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T02:22:17.818833", "free_percent": 37}
+{"stage":"layer","depth":8,"active":18768164,"max_entry":720,"seconds":431.905}
+{"stage": "supervisor", "local_time": "2027-01-02T02:22:48.033737", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:23:18.252256", "free_percent": 59}
+{"stage": "supervisor", "local_time": "2027-01-02T02:23:48.463829", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T02:24:18.671972", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:24:48.886871", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:25:19.144304", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:25:49.338408", "free_percent": 57}
+{"stage": "supervisor", "local_time": "2027-01-02T02:26:19.514732", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T02:26:49.713137", "free_percent": 50}
+{"stage": "supervisor", "local_time": "2027-01-02T02:27:19.941026", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:27:50.183045", "free_percent": 66}
+{"stage": "supervisor", "local_time": "2027-01-02T02:28:20.366059", "free_percent": 71}
+{"stage": "supervisor", "local_time": "2027-01-02T02:28:50.603633", "free_percent": 70}
+{"stage": "supervisor", "local_time": "2027-01-02T02:29:20.818175", "free_percent": 74}
+{"stage": "supervisor", "local_time": "2027-01-02T02:29:50.986010", "free_percent": 73}
+{"stage": "supervisor", "local_time": "2027-01-02T02:30:21.208730", "free_percent": 70}
+{"stage":"layer","depth":9,"active":148046070,"max_entry":2538,"seconds":930.018}
+{"stage": "supervisor", "local_time": "2027-01-02T02:30:51.409330", "free_percent": 67}
+{"stage": "supervisor", "local_time": "2027-01-02T02:31:21.637417", "free_percent": 68}
+{"stage": "supervisor", "local_time": "2027-01-02T02:31:51.872960", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:32:22.097290", "free_percent": 53}
+{"stage": "supervisor", "local_time": "2027-01-02T02:32:52.315299", "free_percent": 64}
+{"stage": "supervisor", "local_time": "2027-01-02T02:33:22.547461", "free_percent": 59}
+{"stage": "supervisor", "local_time": "2027-01-02T02:33:52.779916", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:34:22.972972", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T02:34:53.215224", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:35:23.441550", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:35:53.664325", "free_percent": 52}
+{"stage": "supervisor", "local_time": "2027-01-02T02:36:23.848239", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T02:36:54.045202", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T02:37:24.237305", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:37:54.409905", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:38:24.668228", "free_percent": 66}
+{"stage": "supervisor", "local_time": "2027-01-02T02:38:54.878889", "free_percent": 73}
+{"stage": "supervisor", "local_time": "2027-01-02T02:39:25.109098", "free_percent": 68}
+{"stage": "supervisor", "local_time": "2027-01-02T02:39:55.288501", "free_percent": 69}
+{"stage": "supervisor", "local_time": "2027-01-02T02:40:25.507326", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:40:55.727203", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:41:25.928117", "free_percent": 66}
+{"stage": "supervisor", "local_time": "2027-01-02T02:41:56.088943", "free_percent": 67}
+{"stage":"layer","depth":10,"active":237220088,"max_entry":19248,"seconds":1623.12}
+{"stage": "supervisor", "local_time": "2027-01-02T02:42:26.256328", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T02:42:56.429525", "free_percent": 64}
+{"stage": "supervisor", "local_time": "2027-01-02T02:43:26.642249", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T02:43:56.865551", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:44:27.095433", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T02:44:57.261215", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:45:27.475081", "free_percent": 43}
+{"stage": "supervisor", "local_time": "2027-01-02T02:45:57.706489", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T02:46:27.926958", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:46:58.107980", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:47:28.338559", "free_percent": 59}
+{"stage": "supervisor", "local_time": "2027-01-02T02:47:58.546656", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:48:28.777609", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:48:58.988193", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:49:29.178402", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:49:59.419051", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:50:29.679539", "free_percent": 49}
+{"stage": "supervisor", "local_time": "2027-01-02T02:50:59.875278", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:51:30.084040", "free_percent": 72}
+{"stage": "supervisor", "local_time": "2027-01-02T02:52:00.390397", "free_percent": 68}
+{"stage":"layer","depth":11,"active":237227018,"max_entry":94128,"seconds":2225.03}
+{"stage": "supervisor", "local_time": "2027-01-02T02:52:30.669539", "free_percent": 76}
+{"stage": "supervisor", "local_time": "2027-01-02T02:53:00.951723", "free_percent": 76}
+{"stage": "supervisor", "local_time": "2027-01-02T02:53:31.236330", "free_percent": 74}
+{"stage": "supervisor", "local_time": "2027-01-02T02:54:01.513879", "free_percent": 73}
+{"stage": "supervisor", "local_time": "2027-01-02T02:54:31.768163", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:55:02.046721", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:55:32.330176", "free_percent": 64}
+{"stage":"layer","depth":12,"active":237227020,"max_entry":615120,"seconds":2440.29}
+{"stage": "supervisor", "local_time": "2027-01-02T02:56:02.617096", "free_percent": 70}
+{"stage": "supervisor", "local_time": "2027-01-02T02:56:32.914289", "free_percent": 66}
+{"stage": "supervisor", "local_time": "2027-01-02T02:57:03.183609", "free_percent": 63}
+{"stage": "supervisor", "local_time": "2027-01-02T02:57:33.455202", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T02:58:03.729989", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T02:58:34.012596", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T02:59:04.296693", "free_percent": 59}
+{"stage":"layer","depth":13,"active":237227020,"max_entry":3305664,"seconds":2648.77}
+{"stage": "supervisor", "local_time": "2027-01-02T02:59:34.583415", "free_percent": 54}
+{"stage": "supervisor", "local_time": "2027-01-02T03:00:04.843257", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T03:00:35.117403", "free_percent": 55}
+{"stage": "supervisor", "local_time": "2027-01-02T03:01:05.377332", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:01:35.646195", "free_percent": 67}
+{"stage": "supervisor", "local_time": "2027-01-02T03:02:05.934848", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:02:36.230800", "free_percent": 62}
+{"stage":"layer","depth":14,"active":237227020,"max_entry":21417792,"seconds":2856.46}
+{"stage": "supervisor", "local_time": "2027-01-02T03:03:06.527666", "free_percent": 68}
+{"stage": "supervisor", "local_time": "2027-01-02T03:03:36.794649", "free_percent": 53}
+{"stage": "supervisor", "local_time": "2027-01-02T03:04:07.104960", "free_percent": 55}
+{"stage": "supervisor", "local_time": "2027-01-02T03:04:37.383170", "free_percent": 53}
+{"stage": "supervisor", "local_time": "2027-01-02T03:05:07.662746", "free_percent": 52}
+{"stage": "supervisor", "local_time": "2027-01-02T03:05:37.922036", "free_percent": 59}
+{"stage": "supervisor", "local_time": "2027-01-02T03:06:08.203723", "free_percent": 59}
+{"stage":"layer","depth":15,"active":237227020,"max_entry":128298384,"seconds":3073.11}
+{"stage": "supervisor", "local_time": "2027-01-02T03:06:38.483759", "free_percent": 71}
+{"stage": "supervisor", "local_time": "2027-01-02T03:07:08.785184", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T03:07:39.039748", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:08:09.307373", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:08:39.580035", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T03:09:09.873369", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:09:40.160376", "free_percent": 67}
+{"stage":"layer","depth":16,"active":237227020,"max_entry":834165840,"seconds":3284.25}
+{"stage": "supervisor", "local_time": "2027-01-02T03:10:10.452748", "free_percent": 73}
+{"stage": "supervisor", "local_time": "2027-01-02T03:10:40.736504", "free_percent": 57}
+{"stage": "supervisor", "local_time": "2027-01-02T03:11:11.025209", "free_percent": 64}
+{"stage": "supervisor", "local_time": "2027-01-02T03:11:41.276522", "free_percent": 34}
+{"stage": "supervisor", "local_time": "2027-01-02T03:12:11.426247", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:12:41.712863", "free_percent": 37}
+{"stage": "supervisor", "local_time": "2027-01-02T03:13:11.919941", "free_percent": 47}
+{"stage": "supervisor", "local_time": "2027-01-02T03:13:42.097400", "free_percent": 44}
+{"stage": "supervisor", "local_time": "2027-01-02T03:14:12.261170", "free_percent": 34}
+{"stage": "supervisor", "local_time": "2027-01-02T03:14:42.400743", "free_percent": 40}
+{"stage": "supervisor", "local_time": "2027-01-02T03:15:12.516743", "free_percent": 40}
+{"stage": "supervisor", "local_time": "2027-01-02T03:15:42.742923", "free_percent": 67}
+{"stage": "supervisor", "local_time": "2027-01-02T03:16:12.974249", "free_percent": 36}
+{"stage": "supervisor", "local_time": "2027-01-02T03:16:43.238299", "free_percent": 35}
+{"stage":"layer","depth":17,"active":237227020,"max_entry":5527855728,"seconds":3691.83}
+{"stage": "supervisor", "local_time": "2027-01-02T03:17:13.446298", "free_percent": 51}
+{"stage": "supervisor", "local_time": "2027-01-02T03:17:43.625583", "free_percent": 55}
+{"stage": "supervisor", "local_time": "2027-01-02T03:18:13.841757", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:18:44.133080", "free_percent": 65}
+{"stage": "supervisor", "local_time": "2027-01-02T03:19:14.438292", "free_percent": 64}
+{"stage": "supervisor", "local_time": "2027-01-02T03:19:44.709294", "free_percent": 60}
+{"stage": "supervisor", "local_time": "2027-01-02T03:20:14.988578", "free_percent": 61}
+{"stage": "supervisor", "local_time": "2027-01-02T03:20:45.273046", "free_percent": 59}
+{"stage": "supervisor", "local_time": "2027-01-02T03:21:15.542800", "free_percent": 63}
+{"stage":"layer","depth":18,"active":237227020,"max_entry":40450196592,"seconds":3973.5}
+{"stage": "supervisor", "local_time": "2027-01-02T03:21:45.822305", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:22:16.110351", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:22:46.408699", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T03:23:16.687119", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:23:46.990259", "free_percent": 46}
+{"stage": "supervisor", "local_time": "2027-01-02T03:24:17.267433", "free_percent": 55}
+{"stage": "supervisor", "local_time": "2027-01-02T03:24:47.540776", "free_percent": 56}
+{"stage":"layer","depth":19,"active":237227020,"max_entry":327940664304,"seconds":4200.89}
+{"stage": "supervisor", "local_time": "2027-01-02T03:25:17.823925", "free_percent": 68}
+{"stage": "supervisor", "local_time": "2027-01-02T03:25:48.102689", "free_percent": 49}
+{"stage": "supervisor", "local_time": "2027-01-02T03:26:18.393048", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T03:26:48.655377", "free_percent": 62}
+{"stage": "supervisor", "local_time": "2027-01-02T03:27:18.940448", "free_percent": 56}
+{"stage": "supervisor", "local_time": "2027-01-02T03:27:49.230454", "free_percent": 58}
+{"stage": "supervisor", "local_time": "2027-01-02T03:28:19.452433", "free_percent": 34}
+{"stage": "supervisor", "local_time": "2027-01-02T03:28:49.656225", "free_percent": 35}
+{"stage": "supervisor", "local_time": "2027-01-02T03:29:19.879138", "free_percent": 34}
+{"stage": "supervisor", "local_time": "2027-01-02T03:29:50.105018", "free_percent": 34}
+{"stage": "supervisor", "local_time": "2027-01-02T03:30:20.370197", "free_percent": 75}
+{"stage":"layer","depth":20,"active":237227020,"max_entry":3042490688400,"seconds":4522.86}
+{"stage":"complete","weighted_spherical_words":"253963293182596315348992","seconds":4523.77}

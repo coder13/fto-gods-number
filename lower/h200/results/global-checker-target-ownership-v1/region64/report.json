@@ -1,0 +1,25 @@
+{
+  "region_manifest_sha256": "f871c6949d957a83776e8cec79bac4142d4f36d87c9144ce19379be5a092caa1",
+  "positions": 94371840,
+  "proven": 64,
+  "unknown": 94371776,
+  "events": [
+    {
+      "source": "solutions.tsv",
+      "sha256": "4e804ac065e98dfd2e9ccab85b4be7a53f86022a3b081e7aa230e6844af511e7",
+      "rows": 64,
+      "new": 64,
+      "duplicates": 0
+    }
+  ],
+  "verification_cache": {
+    "hits": 0,
+    "misses": 64,
+    "maxsize": 65536,
+    "currsize": 64
+  },
+  "witness_sha256": "58fcafbf7a6d9fd5bd312b991dbe7afad60e6bd9b4b4c7356fa6889f4dfb453f",
+  "mask_sha256": "7d93111b2980517e0322e7c3cd4cbc4331e0b639a8382a36fefee5223d69fdf1",
+  "seconds": 0.03234558389522135,
+  "scope": "Only supplied positive witnesses; unknowns are not exclusions."
+}

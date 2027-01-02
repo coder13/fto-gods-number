@@ -1,0 +1,23 @@
+{
+  "roots": 2,
+  "candidates": 56064,
+  "baseline_candidates": 9984,
+  "outside_candidates": 46080,
+  "outside_by_root": {
+    "6367b6bf": 23040,
+    "436f6367": 23040
+  },
+  "distinct_beyond_baseline": 41450,
+  "duplicate_outside": 4630,
+  "receipts_sha256": "3b7a5915cf85f7ecc8d61aec7f0adbfa13c260b8d5e998fcb100d608983ea7da",
+  "input_sha256": {
+    "lower/h200/results/family-wave/mixed-aligned/receipts.tsv.paths": "f1fc72df206762f1b06480a25cb30493a9b84e6914e8f63c2095daf66c2294f9",
+    "upper/construct23/multibody-results/checker-commutators/new.tsv": "ad2c5192a437a189b6cb8140d532557f629c85a40feac1c614fdd14184bf9dd5"
+  },
+  "lengths": {
+    "21": 4608,
+    "22": 36842
+  },
+  "seconds": 4.44,
+  "scope": "Fixed-frame full states outside the two roots\u2019 entire B orbits and their one-A extensions. Other roots, symmetry images and historical inventories are not compared."
+}

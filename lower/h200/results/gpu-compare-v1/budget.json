@@ -1,0 +1,20 @@
+{
+  "limit_usd": "10",
+  "reservations": [
+    {
+      "name": "fto-trial-3c6b9133e21ba6e6",
+      "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+      "reserved_usd": "0.1550"
+    },
+    {
+      "name": "fto-trial-523625c57a7f5204",
+      "gpu": "NVIDIA RTX A6000",
+      "reserved_usd": "0.1850"
+    },
+    {
+      "name": "fto-trial-56ff9169a7af0bbf",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "reserved_usd": "0.2350"
+    }
+  ]
+}

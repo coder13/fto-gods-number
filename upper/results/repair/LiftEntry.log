@@ -1,0 +1,4 @@
+ℹ [7/8] Built Fto.LiftEntry (471ms)
+info: Fto/LiftEntry.lean:82:0: 'Fto.LiftEntry.exactEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftEntry.lean:83:0: 'Fto.LiftEntry.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).

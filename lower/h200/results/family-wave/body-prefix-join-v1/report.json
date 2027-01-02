@@ -1,0 +1,21 @@
+{
+  "initial": 2270,
+  "groups": 34378,
+  "eligible_pairs": 580667,
+  "added": 1,
+  "covered": 2271,
+  "frozen_overlap": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "fresh_against_frozen": 1,
+  "generation_seconds": 0.26276070799212903,
+  "join_seconds": 1.8791201249696314,
+  "replay_seconds": 0.0007747500203549862,
+  "overlap_seconds": 0.18061729206237942,
+  "total_wall_seconds": 2.32483516598586,
+  "added_sha256": "45d3db91e12a890750c697ffad5bb0b7fbd58162b093db8080f62c61262793a1",
+  "scope": "One body, positive-only; no global credit. Rows contain target, solution, suffix-source state/solution, join index, prefix-source state/solution, join index."
+}

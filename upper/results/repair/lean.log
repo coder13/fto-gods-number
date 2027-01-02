@@ -1,0 +1,5 @@
+info: Fto.lean:414:0: 'Fto.Physical.RareJoin.both29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:415:0: 'Fto.Physical.RareJoin.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:416:0: 'Fto.Physical.RepairFrontier.refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto.lean:417:0: 'Fto.Physical.RepairFrontier.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6883 jobs).

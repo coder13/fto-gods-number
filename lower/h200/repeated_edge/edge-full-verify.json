@@ -1,0 +1,7 @@
+{
+  "controls": 256,
+  "seed": 14920270105,
+  "table_sha256": "36472de196e7147d66532775f8f481d0cf3e1b29e6d4aac27984c3ff9237e23c",
+  "frame_group_size": 12,
+  "scope": "Sampled dual-model replay and edge projection bounds; not a formal proof."
+}

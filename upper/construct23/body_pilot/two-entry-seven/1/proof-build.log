@@ -1,0 +1,11 @@
+Lean checked TwoEntryBody1Base 0.266
+Lean checked TwoEntryBody1Part0 5.15
+Lean checked TwoEntryBody1Part1 6.21
+Lean checked TwoEntryBody1Part2 5.698
+Lean checked TwoEntryBody1Part3 5.404
+Lean checked TwoEntryBody1Part4 5.866
+Lean checked TwoEntryBody1 0.54
+ledger SHA256 c172cac603aa97f9fa680d74842038337e558fba794fff695ac643dc206e5b86 seconds 30.582
+real 31.13
+user 28.12
+sys 1.86

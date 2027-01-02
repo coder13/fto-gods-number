@@ -1,0 +1,8 @@
+ℹ [5/6] Built Fto.TerminalLoad (693ms)
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6 jobs).

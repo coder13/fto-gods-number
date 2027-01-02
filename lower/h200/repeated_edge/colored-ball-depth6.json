@@ -1,0 +1,101 @@
+{
+  "scope": "Fixed solved frame, exact colored-state projections. Shells use minimum depth in each projection.",
+  "depth": 6,
+  "histograms": {
+    "full": [
+      1,
+      16,
+      208,
+      2688,
+      34752,
+      448336,
+      5772360
+    ],
+    "body": [
+      1,
+      16,
+      208,
+      2688,
+      34752,
+      448192,
+      5766720
+    ],
+    "corners_edges": [
+      1,
+      16,
+      208,
+      2688,
+      34752,
+      444736,
+      5631616
+    ],
+    "corners": [
+      1,
+      16,
+      208,
+      1764,
+      6439,
+      2957,
+      135
+    ],
+    "centres": [
+      1,
+      16,
+      208,
+      2688,
+      34464,
+      436642,
+      5554700
+    ],
+    "edges": [
+      1,
+      16,
+      160,
+      1408,
+      11712,
+      90912,
+      644756
+    ]
+  },
+  "multiplicity": {
+    "full": {
+      "colliding_path_pairs": 40440,
+      "max_paths_per_key": 6,
+      "projected_keys": 6258361
+    },
+    "body": {
+      "colliding_path_pairs": 46224,
+      "max_paths_per_key": 6,
+      "projected_keys": 6252577
+    },
+    "corners_edges": {
+      "colliding_path_pairs": 222360,
+      "max_paths_per_key": 11,
+      "projected_keys": 6114017
+    },
+    "corners": {
+      "colliding_path_pairs": 1893451068,
+      "max_paths_per_key": 2137,
+      "projected_keys": 11520
+    },
+    "centres": {
+      "colliding_path_pairs": 679140,
+      "max_paths_per_key": 24,
+      "projected_keys": 6028719
+    },
+    "edges": {
+      "colliding_path_pairs": 224953344,
+      "max_paths_per_key": 2977,
+      "projected_keys": 748965
+    }
+  },
+  "totals": {
+    "full": 6258361,
+    "body": 6252577,
+    "corners_edges": 6114017,
+    "corners": 11520,
+    "centres": 6028719,
+    "edges": 748965
+  },
+  "seconds": 10.699722833000124
+}

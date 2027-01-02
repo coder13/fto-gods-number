@@ -1,0 +1,38 @@
+{
+  "scope": "One B04 body, all 11520 corners. All <=12 body alignments then pinned corner-only bank at additive budget 21. Includes direct <=12. Direct 13..21 solutions and other routes are not counted.",
+  "target_label": "B04",
+  "target_id": "04",
+  "target_sha256": "4b5dd67eb3ed3ed017d5bbea42d14856c1457a121bb7920041fbd48c48c7724a",
+  "bank_sha256": "8510e1d90f360976b8a6c84762eccccc4958759f26fe4f27b259d1be0da01891",
+  "half_depth": 6,
+  "control_matches": 1,
+  "packed_transition_bit_controls": 1920,
+  "depth5_independent_crosscheck": true,
+  "native_join": "rows 6295329 right_nodes 81839277 matches 1",
+  "alignment_pairs_by_length": {},
+  "distinct_alignment_actions_by_goal": 0,
+  "accepted_products": 0,
+  "necessary_full_fiber_capacity": {
+    "21": {
+      "max_corners_per_alignment": 1,
+      "minimum_alignments": 11520
+    },
+    "23": {
+      "max_corners_per_alignment": 17,
+      "minimum_alignments": 678
+    }
+  },
+  "body_stabilizer_order": 1,
+  "corner_orbit_size_histogram": {
+    "1": 11520
+  },
+  "known_21_receipt_images_in_fiber": 1,
+  "covered": 0,
+  "uncovered": 11520,
+  "witnessed_costs": {},
+  "known_target_in_union": false,
+  "setup_seconds": 0.071,
+  "join_seconds": 6.971,
+  "total_seconds": 7.476,
+  "witness_sha256": "4f3018969b5c0678698b5aa6e1b29dabd03d203d9a4e24b2a24b4ff8b66a79aa"
+}

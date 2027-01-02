@@ -1,0 +1,37 @@
+{
+  "word_layers": [
+    1,
+    16,
+    224,
+    3136,
+    43904,
+    614656,
+    8605184,
+    120472576,
+    1686616064,
+    23612624896,
+    330576748544,
+    4628074479616,
+    64793042714624,
+    907102598004736
+  ],
+  "pair_counts": {
+    "11": 66490916192353,
+    "12": 1010618110034017,
+    "13": 15265087507251297
+  },
+  "kernel_counts": [
+    5136,
+    6736,
+    93084
+  ],
+  "plain_count": 976879720928177,
+  "fixed_frame_upper": 274195737287563287845,
+  "fixed_frame_domain": 376897600550338560000000,
+  "twelve_frame_upper": 3290348847450759454140,
+  "fraction": 0.00873008701208566,
+  "fraction_numerator": 4985377041592059779,
+  "fraction_denominator": 571056970530816000000,
+  "census_sha256": "fa8f54cbc4f4672622fe0b277511063bd47ce5c23027a300a1cf5dc4ad9efa68",
+  "scope": "One inventoried center action at an arbitrary position, with same-face-normalized segments on either side and total length <=23. Includes plain segments <=13. Counts outputs with multiplicity. Domain and kernel census are computational inputs. Does not bound unrestricted scrambles."
+}

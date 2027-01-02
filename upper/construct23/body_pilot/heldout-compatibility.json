@@ -1,0 +1,9 @@
+{
+  "row": 204,
+  "ledger_rows": 11520,
+  "ledger_sha256": "08b822ea2113b44c3dd9a2d411f915defe2648edd4e3bc0a4178427f489e2758",
+  "lean_sha256": "b78bb331e8af688ad503fcf18d50355500d4ffc4ad3a94d1869fb314d50131fb",
+  "schema": "FTO1 native body + sorted corner words; archived Lean uses GlobalRadius",
+  "compressed_read_and_hash_seconds": 0.0025,
+  "scope": "Metadata and archive integrity only. No transfer or new direct search performed."
+}

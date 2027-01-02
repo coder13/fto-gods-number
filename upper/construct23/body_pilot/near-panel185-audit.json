@@ -1,0 +1,11 @@
+{
+  "round": 185,
+  "targets": 23654,
+  "target_sha256": "e543923d33dd5cfed42f0f19de7cc6265a7d7b32df20d954c6d577e42e7d9246",
+  "positives": 9,
+  "distinct_full_state_orbits": 9,
+  "rows": 7,
+  "depth": 4,
+  "source_families": 130,
+  "scope": "Indexed targets and pinned source receipts only."
+}

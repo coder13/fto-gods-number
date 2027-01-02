@@ -1,0 +1,22 @@
+{
+  "starts": 11876,
+  "orientations": 95008,
+  "groups": 850,
+  "groups_by_starts": {
+    "2": 202,
+    "12": 32,
+    "18": 616
+  },
+  "distinct_edge_keys": 148,
+  "bodies": 16912,
+  "patterns": 6644,
+  "patterns_by_body_count": {
+    "1": 1616,
+    "3": 4928,
+    "4": 80,
+    "8": 16,
+    "16": 4
+  },
+  "rows_sha256": "32b9d42bf44e49ff3590e45cf2bb09f64da454fcee43a0be2a15cd77a6e1965c",
+  "solution_transports": 240
+}

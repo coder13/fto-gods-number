@@ -1,0 +1,65 @@
+{
+  "roots": {
+    "1": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "2": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "3": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "4": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "5": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "6": {
+      "baseline=False,corner_edge=False": 128
+    },
+    "7": {
+      "baseline=False,corner_edge=False": 125,
+      "baseline=False,corner_edge=True": 2,
+      "baseline=True,corner_edge=False": 1
+    },
+    "8": {
+      "baseline=False,corner_edge=False": 92,
+      "baseline=False,corner_edge=True": 10,
+      "baseline=True,corner_edge=False": 25,
+      "baseline=True,corner_edge=True": 1
+    }
+  },
+  "continuations": {
+    "1": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "2": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "3": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "4": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "5": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "6": {
+      "baseline=False,corner_edge=False": 1024
+    },
+    "7": {
+      "baseline=False,corner_edge=False": 1015,
+      "baseline=False,corner_edge=True": 5,
+      "baseline=True,corner_edge=False": 4
+    },
+    "8": {
+      "baseline=False,corner_edge=False": 867,
+      "baseline=False,corner_edge=True": 22,
+      "baseline=True,corner_edge=False": 132,
+      "baseline=True,corner_edge=True": 3
+    }
+  },
+  "scope": "Necessary gates only, frozen roots and random four-turn continuations. No full solutions or global coverage credited."
+}

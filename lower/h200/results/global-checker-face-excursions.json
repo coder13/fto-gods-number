@@ -1,0 +1,51 @@
+{
+  "mask": 95,
+  "edge": 30,
+  "face_ball": 933333,
+  "by_length": [
+    {
+      "counts": {},
+      "distinct_actions": 0
+    },
+    {
+      "counts": {},
+      "distinct_actions": 0
+    },
+    {
+      "counts": {},
+      "distinct_actions": 0
+    },
+    {
+      "counts": {
+        "returns": 40,
+        "replace": 0,
+        "shorten": 0
+      },
+      "distinct_actions": 40
+    },
+    {
+      "counts": {
+        "returns": 372,
+        "replace": 0,
+        "shorten": 0
+      },
+      "distinct_actions": 372
+    },
+    {
+      "counts": {
+        "returns": 4028,
+        "replace": 24,
+        "shorten": 0
+      },
+      "distinct_actions": 4028
+    },
+    {
+      "counts": {
+        "returns": 44144,
+        "replace": 264,
+        "shorten": 120
+      },
+      "distinct_actions": 44096
+    }
+  ]
+}

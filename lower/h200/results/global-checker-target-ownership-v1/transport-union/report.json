@@ -1,0 +1,41 @@
+{
+  "region_manifest_sha256": "f871c6949d957a83776e8cec79bac4142d4f36d87c9144ce19379be5a092caa1",
+  "proven": 64,
+  "body_counts": {
+    "complete": 0,
+    "partial": 64,
+    "empty": 8128
+  },
+  "body_status_sha256": "dd3a4fcb751d6d733c111835f3b439f695537f274000b1ae7c4f65b7a2a77e62",
+  "unknown": 94371776,
+  "events": [
+    {
+      "source_sha256": "4e804ac065e98dfd2e9ccab85b4be7a53f86022a3b081e7aa230e6844af511e7",
+      "rows": 64,
+      "outside": 0,
+      "edge_skipped": 0,
+      "new": 64,
+      "duplicates": 0
+    },
+    {
+      "source_sha256": "b3e16ab35b07d9a2d6915c219cedd29eb33ffef28a3a32f4535f885327e018dd",
+      "rows": 64,
+      "outside": 0,
+      "edge_skipped": 0,
+      "new": 0,
+      "duplicates": 64
+    },
+    {
+      "source_sha256": "82a58f0d76ea47370c3d56754f6c3f920dd5b00adfd99d5516e708ac2bab3e96",
+      "rows": 544,
+      "outside": 544,
+      "edge_skipped": 544,
+      "new": 0,
+      "duplicates": 0
+    }
+  ],
+  "provenance_sha256": "b9532524ead42ab4d201d4c4d76a05b53db42bc0319821cce820a9b026663ac3",
+  "mask_sha256": "7d93111b2980517e0322e7c3cd4cbc4331e0b639a8382a36fefee5223d69fdf1",
+  "seconds": 0.40855775005184114,
+  "scope": "Positive replay only; unknown targets are not excluded."
+}

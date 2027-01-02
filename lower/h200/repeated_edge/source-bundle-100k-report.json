@@ -1,0 +1,67 @@
+{
+  "scope": "Frozen 48-pair source bundles only. Exact full symmetry keys; two disjoint token windows. Costs are source and bank counts, not GPU hours or global coverage.",
+  "tokens_per_source_per_window": 100000,
+  "limits": {
+    "sources": 6,
+    "banks": 48
+  },
+  "source_banks": {
+    "44438": 11,
+    "52452": 10,
+    "99670": 8,
+    "106284": 8,
+    "150535": 8,
+    "223564": 10,
+    "262063": 4,
+    "304980": 4,
+    "321705": 11,
+    "328935": 6,
+    "341135": 7,
+    "394881": 9
+  },
+  "feasible_same_source_count": 88,
+  "setup_seconds": 8.473416666000048,
+  "windows": [
+    {
+      "scan_seconds": 1.1480934589999379,
+      "replay_and_canonical_seconds": 22.686994499999855
+    },
+    {
+      "scan_seconds": 1.595893416000763,
+      "replay_and_canonical_seconds": 19.374033916999906
+    }
+  ],
+  "naive": {
+    "ids": [
+      44438,
+      52452,
+      99670,
+      106284,
+      262063,
+      341135
+    ],
+    "sources": 6,
+    "banks": 48,
+    "train": 1407,
+    "holdout": 1312,
+    "holdout_not_in_any_training": 1268
+  },
+  "trained": {
+    "ids": [
+      52452,
+      150535,
+      223564,
+      262063,
+      341135,
+      394881
+    ],
+    "sources": 6,
+    "banks": 48,
+    "train": 1531,
+    "holdout": 1249,
+    "holdout_not_in_any_training": 1235
+  },
+  "all_train": 2785,
+  "all_holdout": 2590,
+  "total_seconds": 54.43355849999898
+}

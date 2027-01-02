@@ -1,0 +1,15 @@
+{
+  "physical_pairs": 312,
+  "move_automorphisms": 48,
+  "body_segments": 312,
+  "source_rows": 8691,
+  "windows": 152241,
+  "substitutions": 23,
+  "new_vs_base": 3,
+  "target_rows": 74,
+  "target_hits": 0,
+  "setup_s": 2.155429207952693,
+  "total_s": 4.517525375005789,
+  "witness_sha256": "d73c5b0766cdac2ffd3de32ca48377ff4417cd7160bb285a300fdee1bc9148a6",
+  "scope": "One equal-physical-body six-turn replacement in each frozen source path. New only vs supplied base; dual-model replay."
+}

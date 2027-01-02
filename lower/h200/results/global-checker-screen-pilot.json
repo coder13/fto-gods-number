@@ -1,0 +1,22 @@
+{
+  "completed": 72,
+  "declared_left": 160319978,
+  "declared_right": 129338420,
+  "depth": 23,
+  "elapsed_including_setup": 53.347,
+  "exclusion": false,
+  "id": "candidate",
+  "images": 16,
+  "join_seconds": 31.1072,
+  "left": 160319978,
+  "peak_native_rss": 1245904896,
+  "positive_control": {
+    "status": "witness",
+    "turns": 23
+  },
+  "right": 130717196,
+  "sample_only": true,
+  "scramble": "57a4ad96d67ca73d628b6da0",
+  "status": "partial",
+  "target": "0207050605070103060503000402060001040003020401071c1f1e2318191a1b2021221d292425252426262925272a2b2a27282926242b28272b2a28"
+}

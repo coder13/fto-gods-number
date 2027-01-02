@@ -1,0 +1,79 @@
+[
+  {
+    "key": "642:1464",
+    "word": "ef636ae3626d756d756d756",
+    "length": 23,
+    "goal": 0,
+    "canonical_sha256": "3b4c3784f8649d388483d9a866766423d338aecf8385e246e4798938726b2978",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "0:4861",
+    "word": "cfc1794179410273fa7b78",
+    "length": 22,
+    "goal": 0,
+    "canonical_sha256": "b6e1c093f9d2947fae3af8cb90c105f7fe2421689e000ff8fd07e15f0b39deba",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "642:1417",
+    "word": "be3738b7303860486048604",
+    "length": 23,
+    "goal": 0,
+    "canonical_sha256": "5821c0b6e97697e2671e8ccd131b0aa4281a0d3a94b24e6905aac014c039a595",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "0:5620",
+    "word": "cf9d149597ed9a526ad215",
+    "length": 22,
+    "goal": 0,
+    "canonical_sha256": "2ce96fb2663328f54cd682aeb89396e70c7818faf2a78c810bf5bf03d210cdd0",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "0:5518",
+    "word": "cf64b6361a426a426a4267",
+    "length": 22,
+    "goal": 0,
+    "canonical_sha256": "a361711fecfd99be90797d579fa86afbbfefa87e9ddc8912d1042e284d2ed61a",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "0:5984",
+    "word": "cf1f9c1f9c8604860486041",
+    "length": 23,
+    "goal": 0,
+    "canonical_sha256": "f76c4550055c1dd5eb5cb71a936770f30a9c33ffbfe38f4138bf8691975a515e",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  },
+  {
+    "key": "0:4130",
+    "word": "cf9d149598cb73dbf34750",
+    "length": 22,
+    "goal": 0,
+    "canonical_sha256": "e237c12416d024da096b1eea8f58cdcabaa6f379e310e4fec4386d421c54a09f",
+    "orbit_size": 576,
+    "sources": [],
+    "named_complete_body_match": false,
+    "in_frozen_next193": true
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "first": {
+    "inputs": 728,
+    "paths23": 340,
+    "parents_with_shortcut": 0,
+    "extensions": 10880,
+    "orbits": 5576,
+    "closed": 4321,
+    "closed_by_side": {
+      "end": 3272,
+      "start": 1049
+    },
+    "pending_by_side": {
+      "end": 631,
+      "start": 3599
+    },
+    "pending_orbits": 4208,
+    "pending_aligned": 5
+  },
+  "initial_by_corner_distance": [
+    5,
+    790,
+    26,
+    712,
+    1636,
+    623,
+    416
+  ],
+  "queue_sha256": "de3e64dc8642ce634a4787d474d3c3675fc2b111c409a30d24ff5d8a8156c62c",
+  "bank_words": 757,
+  "final": {
+    "inputs": 728,
+    "paths23": 340,
+    "parents_with_shortcut": 0,
+    "extensions": 10880,
+    "orbits": 5576,
+    "closed": 5602,
+    "closed_by_side": {
+      "end": 3676,
+      "start": 1926
+    },
+    "pending_by_side": {
+      "end": 530,
+      "start": 2918
+    },
+    "pending_orbits": 3430,
+    "pending_aligned": 0
+  },
+  "pending_by_corner_distance": [
+    0,
+    624,
+    14,
+    601,
+    1323,
+    520,
+    348
+  ],
+  "distinct_checked_endpoints": 5560,
+  "proofs": [
+    {
+      "block": 0,
+      "rows": 2048,
+      "source_sha256": "b2d857c551a14ee2262cd3fcb425367667abc0a1b151ebae646ba341ab6a1da3"
+    },
+    {
+      "block": 1,
+      "rows": 2048,
+      "source_sha256": "4be63204136939dedefb330b19a205a08a32e191195a2ea3826309e118d1c5bd"
+    },
+    {
+      "block": 2,
+      "rows": 1464,
+      "source_sha256": "fe5afcfffd24878121b8895fbac862d1926d1f3f64f38aa8f6425447b0df7f8b"
+    }
+  ]
+}

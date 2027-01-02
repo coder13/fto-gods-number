@@ -1,0 +1,9 @@
+id	scramble	solution	turns
+gap48	D BL U' B' L U' D L U B' BL F' BR' B' D' BL F L' BL' F' L' D' R' D	BL U' B' L U' D L U B' BL F' BR' B' D' BL F L' BL' F' L' D' R'	22
+gap373	B' BL R' U B' L U F BR' U' F' BR L' B BR' U' BL BR BL R B' B' L BR'	BR L' B' R' BL' BR' BL' U BR B' L BR' F U BR F' U' L' B U' R BL' B	23
+gap375	B' U D' BR B' R BR F BL' BR' F' BL R' B BL' BR' U BL U D B' B' L BR'	BR L' B' D' U' BL' U' BR BL B' R BL' F BR BL F' BR' R' B BR' D U' B	23
+gap377	R U' D BR' R B' BR' BL' F BR BL F' B R' F BR U' F' U' D' R R L BR'	BR R' L BL L' R' F U BR' F' U' BR R F U' F' L BL' L' U R L'	22
+gap378	R F' B U' R L' U' BL' BR U BL BR' L R' BR U F' BR' F' B' R R L BR'	BR L' R B F BR F U' BR' R L' BR BL' U' BR' BL U L R' U B' F R'	23
+gap381	B' U D' BR B' R BR F BL' BR' F' BL R' B BL' BR' U BL U D B' B' L BR	BR' L' B' D' U' BL' U' BR BL B' R BL' F BR BL F' BR' R' B BR' D U' B	23
+gap383	R' U D' F R' L F BL BR' F' BL' BR L' R BR' F' U BR U D R' R' L BR	BR' L' R' D' U' BR' U' F BR R' L BR' BL F BR BL' F' L' R F' D U' R	23
+gap386	R U' D BR' R B' BR' BL' F BR BL F' B R' F BR U' F' U' D' R R L BR	BR' R' L BL L' R' F U BR' F' U' BR R F U' F' L BL' L' U R L'	22

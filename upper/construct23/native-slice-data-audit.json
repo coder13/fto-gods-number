@@ -1,0 +1,7 @@
+{
+  "primitive_moves": 16,
+  "primitive_frames": 12,
+  "sample_solution_length": 13,
+  "native_export_uncompressed_sha256": "7bef89ff2a3df5a47bd5406856680ee8af75fedad526640417dd8b33e0869a05",
+  "scope": "Primitive serialization and first export row. The Lean family uses its own indexed core words; the complete native export set comparison is a separate native audit."
+}

@@ -1,0 +1,37 @@
+{
+  "distinct_neighbor_bodies": 4,
+  "neighbor_union": 21440,
+  "source_body": 11520,
+  "total_with_source": 32960,
+  "neighbors": [
+    {
+      "folder": "neighbor6576-prefix5",
+      "states": 4771,
+      "frozen_global": 0,
+      "frozen_index": 0,
+      "frozen_panels": 0
+    },
+    {
+      "folder": "neighbor-rank1",
+      "states": 5799,
+      "frozen_global": 0,
+      "frozen_index": 0,
+      "frozen_panels": 0
+    },
+    {
+      "folder": "neighbor-rank2",
+      "states": 5069,
+      "frozen_global": 0,
+      "frozen_index": 0,
+      "frozen_panels": 0
+    },
+    {
+      "folder": "neighbor-rank3",
+      "states": 5801,
+      "frozen_global": 0,
+      "frozen_index": 0,
+      "frozen_panels": 0
+    }
+  ],
+  "scope": "Full-state canonical union of the four selected neighbors; frozen inventory overlap only."
+}

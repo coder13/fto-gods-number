@@ -1,0 +1,160 @@
+{
+  "steps": [
+    {
+      "first": "2",
+      "gross": 66,
+      "fresh": 66,
+      "left": 780,
+      "fresh_by_body": [
+        3,
+        13,
+        13,
+        7,
+        8,
+        6,
+        8,
+        8
+      ],
+      "exclusive": 29
+    },
+    {
+      "first": "5",
+      "gross": 73,
+      "fresh": 66,
+      "left": 714,
+      "fresh_by_body": [
+        6,
+        15,
+        3,
+        11,
+        9,
+        6,
+        11,
+        5
+      ],
+      "exclusive": 32
+    },
+    {
+      "first": "b",
+      "gross": 70,
+      "fresh": 57,
+      "left": 657,
+      "fresh_by_body": [
+        13,
+        9,
+        2,
+        12,
+        6,
+        3,
+        7,
+        5
+      ],
+      "exclusive": 35
+    },
+    {
+      "first": "f",
+      "gross": 74,
+      "fresh": 55,
+      "left": 602,
+      "fresh_by_body": [
+        8,
+        6,
+        5,
+        13,
+        4,
+        15,
+        1,
+        3
+      ],
+      "exclusive": 45
+    },
+    {
+      "first": "4",
+      "gross": 65,
+      "fresh": 36,
+      "left": 566,
+      "fresh_by_body": [
+        5,
+        5,
+        6,
+        5,
+        1,
+        4,
+        3,
+        7
+      ],
+      "exclusive": 29
+    },
+    {
+      "first": "7",
+      "gross": 65,
+      "fresh": 41,
+      "left": 525,
+      "fresh_by_body": [
+        10,
+        4,
+        4,
+        3,
+        4,
+        10,
+        1,
+        5
+      ],
+      "exclusive": 33
+    },
+    {
+      "first": "0",
+      "gross": 68,
+      "fresh": 31,
+      "left": 494,
+      "fresh_by_body": [
+        6,
+        0,
+        2,
+        7,
+        7,
+        1,
+        3,
+        5
+      ],
+      "exclusive": 29
+    },
+    {
+      "first": "e",
+      "gross": 59,
+      "fresh": 33,
+      "left": 461,
+      "fresh_by_body": [
+        2,
+        2,
+        5,
+        6,
+        2,
+        5,
+        6,
+        5
+      ],
+      "exclusive": 33
+    }
+  ],
+  "known": 91699,
+  "left": 461,
+  "left_by_body": [
+    62,
+    65,
+    42,
+    58,
+    60,
+    66,
+    49,
+    59
+  ],
+  "multiplicity": {
+    "0": 461,
+    "1": 265,
+    "2": 91,
+    "3": 25,
+    "4": 2,
+    "5": 2
+  }
+}

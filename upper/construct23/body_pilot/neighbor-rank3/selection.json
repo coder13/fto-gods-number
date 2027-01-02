@@ -1,0 +1,9 @@
+{
+  "source_body_sha256": "e6b460c39017e81e1f6399251b0ee0abc78392c50ba365c1508f596de2bea4c3",
+  "selected_body": "191a182022211b1e1c1f231d2629262425262429252a282a2b2b28242925282b2a272727",
+  "selection_move": 10,
+  "selection_rank": 3,
+  "eligible_body_orbits": 16,
+  "transports": 1,
+  "selection": "minimum SHA256(body-neighbor-v1: || canonical body) over non-source one-turn neighbors"
+}

@@ -1,0 +1,14 @@
+{
+  "native_input_sha256": "36a042d258a10a71e3e705a5679e340b1bf9d5adc1e1f232a4f25c5afd089234",
+  "trim_input_sha256": "8a32e8f6b5ee4c86fb9cd5927ec3fd71b5ef972c3ed01345efd1ff82f1f6bffd",
+  "capacity_input_sha256": "e675d7c971a2cdf5e8d66169a0d7fad0ee9f7a53215958cd3a8d8f316b09b790",
+  "small_controls": [
+    30177,
+    30177
+  ],
+  "previous": "139814387074601263856952",
+  "removed": "79931759417124665600",
+  "upper": "139734455315184139191352",
+  "fraction": 4.4489894903383815,
+  "scope": "Conditional restricted-language upper bound; uses native disjointness census and frozen suffix capacities. No new coverage."
+}

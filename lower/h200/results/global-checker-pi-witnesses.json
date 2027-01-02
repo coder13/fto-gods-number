@@ -1,0 +1,23 @@
+[
+  {
+    "candidate": "1d76bed1376af65bf52adad5",
+    "witness": "1d76bed1376af65bfa",
+    "length": 18,
+    "native_sha256": "e70cf29342c7166db5db9349e999126e4d3caeedabaacdf3fea66b3e55bb7061",
+    "geometric_sha256": "f470b1b29180bad09476a31fa29e9177fb1de35d64e5d41fd83ff08cc6393334"
+  },
+  {
+    "candidate": "1d76bed1376af65bf59aaadb",
+    "witness": "1d76bed1376af65bf59db",
+    "length": 21,
+    "native_sha256": "6aa0a484a95d41908e7daed9b6087fb1ff52be94651837064934ab12fd13fde2",
+    "geometric_sha256": "9ce26e5698b3fa7c8480a6ae3f22164548c02918f09c50e54750e33f38e2b02b"
+  },
+  {
+    "candidate": "1d76bed1376af65bf59a3ad8",
+    "witness": "1d76bed1376af65bf5923d8",
+    "length": 23,
+    "native_sha256": "4803cb848fb8558ebd63478e4b76a0ea8fa44c86fa0bc9a009918ceeafc97ce4",
+    "geometric_sha256": "bd301bf2bb1aa731c3ed63a24a706797848780a701779474ef647857d03db4dd"
+  }
+]

@@ -1,0 +1,20 @@
+
+real	0m18.310s
+user	2m12.174s
+sys	0m1.093s
+front
+
+real	3m45.488s
+user	3m43.362s
+sys	0m1.548s
+gpu
+
+real	1m9.415s
+user	6m31.918s
+sys	0m1.066s
+replay
+
+real	0m6.050s
+user	0m4.501s
+sys	0m1.499s
+gpu_short

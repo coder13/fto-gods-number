@@ -1,0 +1,20 @@
+{
+  "source_rows": 502263,
+  "original_classes": 502236,
+  "prior_classes": 129531,
+  "inverse_classes": 502263,
+  "inverse_overlap_original": 0,
+  "inverse_overlap_prior": 24937,
+  "fresh_classes": 477326,
+  "fresh_raw_mass": 274939776,
+  "stabilizers": {
+    "1": 477326
+  },
+  "controls": 51,
+  "prior_s": 0.5748076669406146,
+  "original_replay_s": 19.27729620807804,
+  "inverse_generation_s": 24.304397374973632,
+  "total_s": 65.77991604199633,
+  "output_sha256": "3b46b2b3e8ea309a65e5910d7cd88d95ecfd8220690b3016725a287f374f8a10",
+  "scope": "Fresh against supplied prior files and original inventory only; all fresh witnesses dual-replayed. No global novelty claim."
+}

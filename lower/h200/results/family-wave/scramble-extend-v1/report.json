@@ -1,0 +1,35 @@
+{
+  "sources": 2261,
+  "initial_canonical": 2261,
+  "depths": {
+    "1": {
+      "attempted": 13520,
+      "new": 13520,
+      "bodies": 16,
+      "max_per_body": 845,
+      "frozen_hits": {
+        "indexed": 0,
+        "complete_body": 0,
+        "global_universe": 0
+      },
+      "generation_seconds": 0.06447220803238451,
+      "verification_seconds": 8.04944670794066
+    },
+    "2": {
+      "attempted": 56832,
+      "new": 46176,
+      "bodies": 208,
+      "max_per_body": 222,
+      "frozen_hits": {
+        "indexed": 0,
+        "complete_body": 0,
+        "global_universe": 0
+      },
+      "generation_seconds": 0.3953012080164626,
+      "verification_seconds": 26.092277875053696
+    }
+  },
+  "witnesses_sha256": "fbbfa433d9b25764bfdc01a31d04a06b8978b44dea2e14715e93abf052b43feb",
+  "wall_seconds": 35.572928209090605,
+  "scope": "Positive-only extensions of original sources; depths are not recursively expanded. Frozen inventory overlap is reported per category, not a global proof."
+}

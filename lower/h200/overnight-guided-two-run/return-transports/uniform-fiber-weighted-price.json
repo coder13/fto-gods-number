@@ -1,0 +1,28 @@
+{
+  "scope": "Minimum number of full-state project orbits in source obligations for fixed uniform tails of at most two moves. This ignores the difficulty of the required 21- or 23-turn proofs.",
+  "population": 2759049216000,
+  "source_keys": 193686,
+  "nontrivial_keys": 60,
+  "nontrivial_singleton_targets": 52,
+  "fixed_full_state_histogram": {
+    "0": 4,
+    "294912": 12,
+    "737280": 12,
+    "1474560": 32
+  },
+  "graph_edges": 586,
+  "components": 449,
+  "matching_states": 600315,
+  "selected_source_fibers": 616,
+  "selected_pairs": 248,
+  "source_budget_histogram": {
+    "21": 280,
+    "23": 336
+  },
+  "orbit_obligations_by_budget": {
+    "21": 728389006589952,
+    "23": 927040536576000
+  },
+  "minimum_orbits": 1655429543165952,
+  "seconds": 5.155323833001603
+}

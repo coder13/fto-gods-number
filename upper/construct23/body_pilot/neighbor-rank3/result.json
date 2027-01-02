@@ -1,0 +1,19 @@
+{
+  "prefix_ball_depth": 5,
+  "prefix_ball_states": 486001,
+  "source_rows": 11520,
+  "target_corners": 11520,
+  "covered": 5801,
+  "missing": 5719,
+  "valid_offers": 5801,
+  "lengths": {
+    "18": 2,
+    "19": 9,
+    "20": 35,
+    "21": 182,
+    "22": 1259,
+    "23": 4314
+  },
+  "seconds": 2.202,
+  "scope": "Incremental transfer only, excludes source-body construction; no complete-family credit unless all corners covered."
+}

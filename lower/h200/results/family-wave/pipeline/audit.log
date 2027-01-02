@@ -1,0 +1,36 @@
+pair 304980 321705
+transitions 7464960 elapsed 0.59673
+free 1635 pairs 60 elapsed 0.738961
+blocks 66265 quick 8454 joint 344 overlap 0 elapsed 4.70236
+blocks 23944 quick 2954 joint 16 overlap 0 elapsed 6.13318
+plans 11899 direct 29616611 shifted 322656 secondary 1700 elapsed 6.13374
+pair 150535 52452
+transitions 7464960 elapsed 0.503311
+free 1635 pairs 60 elapsed 0.638125
+blocks 39006 quick 5286 joint 126 overlap 0 elapsed 4.01037
+blocks 26168 quick 3502 joint 23 overlap 0 elapsed 5.73121
+plans 11187 direct 27844443 shifted 308800 secondary 933 elapsed 5.73176
+pair 99670 328935
+transitions 7464960 elapsed 0.508685
+free 1635 pairs 60 elapsed 0.646572
+blocks 134462 quick 27468 joint 1942 overlap 0 elapsed 5.09147
+blocks 46446 quick 5555 joint 26 overlap 0 elapsed 7.86414
+plans 15615 direct 38865735 shifted 422304 secondary 2370 elapsed 7.86512
+pair 223564 341135
+transitions 7464960 elapsed 0.502111
+free 1635 pairs 60 elapsed 0.636547
+blocks 49794 quick 6338 joint 64 overlap 0 elapsed 4.33133
+blocks 56643 quick 8044 joint 88 overlap 0 elapsed 7.50951
+plans 14282 direct 35547898 shifted 399520 secondary 1289 elapsed 7.51072
+pair 106284 262063
+transitions 7464960 elapsed 0.51338
+free 1635 pairs 60 elapsed 0.653249
+blocks 356136 quick 84071 joint 4789 overlap 0 elapsed 6.33577
+blocks 112941 quick 9900 joint 94 overlap 0 elapsed 11.0801
+plans 19851 direct 49409139 shifted 540000 secondary 2675 elapsed 11.083
+pair 394881 44438
+transitions 7464960 elapsed 0.517469
+free 1635 pairs 60 elapsed 0.653553
+blocks 101363 quick 10142 joint 146 overlap 0 elapsed 4.46201
+blocks 54401 quick 7139 joint 97 overlap 0 elapsed 7.49186
+plans 14028 direct 34915692 shifted 391264 secondary 1328 elapsed 7.49295

@@ -1,0 +1,20 @@
+matched 132710400 relative corners
+ring 21 keys [0,369600) budget 22 input 61440
+depth 0 covered 0 open 61440 possible 61440 cpu_checked 81 hits_replayed 0 seconds 0.0142776
+depth 1 covered 7622 open 53818 possible 16384 cpu_checked 12 hits_replayed 7622 seconds 0.00518241
+depth 2 covered 21940 open 31878 possible 98304 cpu_checked 60 hits_replayed 21940 seconds 0.0227718
+depth 3 covered 19185 open 12693 possible 461894 cpu_checked 81 hits_replayed 19185 seconds 0.0331919
+depth 4 covered 7256 open 5437 possible 1120224 cpu_checked 81 hits_replayed 7256 seconds 0.0449354
+depth 5 covered 3165 open 2272 possible 3652676 cpu_checked 81 hits_replayed 3165 seconds 0.368621
+initial 61440 verified 59168 remaining 2272 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 166, 1379, 8898, 48700]
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 21 keys [0,369600) budget 22 input 2272
+depth 6 covered 1377 open 895 possible 11850122 cpu_checked 81 hits_replayed 1377 seconds 2.79327
+depth 7 covered 467 open 428 possible 34702100 cpu_checked 74 hits_replayed 467 seconds 0.879132
+initial 2272 verified 1844 remaining 428 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 146, 1683]
+94f170d9eefe2ddb8b0adbc299b3a6c9b87cafd415e2ee24dcb9f1e5966f39fa  early.bin
+44f599dfce6d90013ecafc2b24eb6186fd39a407c5d06903b62b2e78f0bd07a9  early.end
+55368879bab7d04ad744de048c969e0bda706d2a93945ab01a8e6a5d740ce66d  late.bin
+7424816484efaf9dd08f301e9dd43f4941b688111c96eb9875dd1ab5ed9ea192  late.end
+identical ordered CUDA and CPU survivors for shape 21

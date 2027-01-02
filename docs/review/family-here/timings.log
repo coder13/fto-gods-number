@@ -1,0 +1,9 @@
+load 0.082
+c3 side 0, 5 trit tuples, 5 products, 10 pair tests, 10 hits, 0.000s
+c3 side 1, 1 trit tuples, 1 products, 2 pair tests, 2 hits, 0.000s
+c7 side 0, 4 trit tuples, 4 products, 8 pair tests, 8 hits, 0.000s
+c7 side 1, 4 trit tuples, 4 products, 8 pair tests, 8 hits, 0.000s
+6 side 0, 13704 trit tuples, 15693 products, 20884034 pair tests, 18896 hits, 0.761s
+6 side 1, 13746 trit tuples, 13814 products, 20187836 pair tests, 17172 hits, 0.715s
+23 side 0, 13746 trit tuples, 20739 products, 21366435 pair tests, 22631 hits, 0.753s
+23 side 1, 13259 trit tuples, 11611 products, 18855567 pair tests, 14312 hits, 0.703s

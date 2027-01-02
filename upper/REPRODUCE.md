@@ -145,7 +145,7 @@ Back at the repository root, compare the native move and symmetry data.
 
 ```sh
 cd "$root"
-c++ -std=c++17 -O2 -Iinclude upper/export_moves.cpp src/move.cpp -o data/upper/export-moves
+c++ -std=c++17 -O2 -Inative/include upper/export_moves.cpp native/src/move.cpp -o data/upper/export-moves
 data/upper/export-moves | diff - lean/Fto/Data.lean
 python3 upper/sym.py | diff - lean/Fto/Generators.lean
 ```

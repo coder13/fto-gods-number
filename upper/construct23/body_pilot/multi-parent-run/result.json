@@ -1,0 +1,24 @@
+{
+  "covered": 11520,
+  "unknown": 0,
+  "source_rows": 161280,
+  "parents": 14,
+  "per_parent_hits": {
+    "57": 11520,
+    "69": 11520,
+    "73": 11520,
+    "130": 11520,
+    "135": 11520,
+    "140": 11520,
+    "195": 11519,
+    "196": 11519,
+    "204": 11518,
+    "237": 11519,
+    "238": 11520,
+    "254": 11518,
+    "645": 11520,
+    "652": 11520
+  },
+  "seconds": 18.487,
+  "scope": "Geometry-selected adjacent parents; cached source generation excluded. No direct search."
+}

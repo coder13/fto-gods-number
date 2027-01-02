@@ -1,0 +1,1458 @@
+{
+  "selected_population": 13965133586362269696000,
+  "original_population": 24473870165606400000,
+  "exact": [
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 0,
+      "budget": 21,
+      "upper": 712694661120
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 0,
+      "budget": 23,
+      "upper": 712694661120
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 2,
+      "budget": 21,
+      "upper": 27120180649824
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 2,
+      "budget": 23,
+      "upper": 27121095377280
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 3,
+      "budget": 21,
+      "upper": 273035719201824
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 3,
+      "budget": 23,
+      "upper": 273345710376096
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 4,
+      "budget": 21,
+      "upper": 4166460266612544
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 4,
+      "budget": 23,
+      "upper": 4321973305120608
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 5,
+      "budget": 21,
+      "upper": 46934525716848864
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 5,
+      "budget": 23,
+      "upper": 60175652480897472
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 6,
+      "budget": 21,
+      "upper": 362592488678628672
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 6,
+      "budget": 23,
+      "upper": 813016857759279264
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 7,
+      "budget": 21,
+      "upper": 1967551875546541056
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 7,
+      "budget": 23,
+      "upper": 9157030388446138848
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 8,
+      "budget": 21,
+      "upper": 8373032813850215040
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 8,
+      "budget": 23,
+      "upper": 70731257831448221088
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 9,
+      "budget": 21,
+      "upper": 30269077541281223712
+    },
+    {
+      "side": 0,
+      "prefix": 0,
+      "seam": 9,
+      "budget": 23,
+      "upper": 385695598060210681152
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 0,
+      "budget": 21,
+      "upper": 8694227696832
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 0,
+      "budget": 23,
+      "upper": 8694229893120
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 2,
+      "budget": 21,
+      "upper": 414244882135008
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 2,
+      "budget": 23,
+      "upper": 414743006644416
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 3,
+      "budget": 21,
+      "upper": 4444630196343840
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 3,
+      "budget": 23,
+      "upper": 4609006163091072
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 4,
+      "budget": 21,
+      "upper": 53727418673594496
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 4,
+      "budget": 23,
+      "upper": 68873580195628032
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 5,
+      "budget": 21,
+      "upper": 412984648527001344
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 5,
+      "budget": 23,
+      "upper": 926012305012431744
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 6,
+      "budget": 21,
+      "upper": 2252931584800123584
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 6,
+      "budget": 23,
+      "upper": 10485136538320469472
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 7,
+      "budget": 21,
+      "upper": 9570461395807143936
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 7,
+      "budget": 23,
+      "upper": 80849271199369527936
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 8,
+      "budget": 21,
+      "upper": 34594974632698900992
+    },
+    {
+      "side": 0,
+      "prefix": 1,
+      "seam": 8,
+      "budget": 23,
+      "upper": 440831369289860033184
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 0,
+      "budget": 21,
+      "upper": 121805826977088
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 0,
+      "budget": 23,
+      "upper": 121809514372416
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 2,
+      "budget": 21,
+      "upper": 6279339383429184
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 2,
+      "budget": 23,
+      "upper": 6515369409505824
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 3,
+      "budget": 21,
+      "upper": 58537052268945120
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 3,
+      "budget": 23,
+      "upper": 75008327346544320
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 4,
+      "budget": 21,
+      "upper": 473711316087261600
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 4,
+      "budget": 23,
+      "upper": 1062105589920472128
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 5,
+      "budget": 21,
+      "upper": 2570537461451595264
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 5,
+      "budget": 23,
+      "upper": 11963305672070960736
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 6,
+      "budget": 21,
+      "upper": 10950133667243950656
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 6,
+      "budget": 23,
+      "upper": 92501563635884593152
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 7,
+      "budget": 21,
+      "upper": 39539047240227499776
+    },
+    {
+      "side": 0,
+      "prefix": 2,
+      "seam": 7,
+      "budget": 23,
+      "upper": 503827110191332597248
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 0,
+      "budget": 21,
+      "upper": 1802914857443520
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 0,
+      "budget": 23,
+      "upper": 1805174368858368
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 2,
+      "budget": 21,
+      "upper": 80434724636445408
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 2,
+      "budget": 23,
+      "upper": 103173120478706112
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 3,
+      "budget": 21,
+      "upper": 521051180303776608
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 3,
+      "budget": 23,
+      "upper": 1168307568174171744
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 4,
+      "budget": 21,
+      "upper": 2949173843106622464
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 4,
+      "budget": 23,
+      "upper": 13725107461182261888
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 5,
+      "budget": 21,
+      "upper": 12500600360544508608
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 5,
+      "budget": 23,
+      "upper": 105596581565693150496
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 6,
+      "budget": 21,
+      "upper": 45218113257463458336
+    },
+    {
+      "side": 0,
+      "prefix": 3,
+      "seam": 6,
+      "budget": 23,
+      "upper": 576170436631374440352
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 0,
+      "budget": 21,
+      "upper": 26571994625435040
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 0,
+      "budget": 23,
+      "upper": 27588030614111808
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 2,
+      "budget": 21,
+      "upper": 707072910310541088
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 2,
+      "budget": 23,
+      "upper": 1586092738164822720
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 3,
+      "budget": 21,
+      "upper": 3261555175913404704
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 3,
+      "budget": 23,
+      "upper": 15184314538953106176
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 4,
+      "budget": 21,
+      "upper": 14341519884398996448
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 4,
+      "budget": 23,
+      "upper": 121143439345499402976
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 5,
+      "budget": 21,
+      "upper": 51635869539254124480
+    },
+    {
+      "side": 0,
+      "prefix": 4,
+      "seam": 5,
+      "budget": 23,
+      "upper": 657918235840145787648
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 0,
+      "budget": 21,
+      "upper": 333703045936596384
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 0,
+      "budget": 23,
+      "upper": 428516328554717760
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 2,
+      "budget": 21,
+      "upper": 4397242641738173856
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 2,
+      "budget": 23,
+      "upper": 20463502181657456736
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 3,
+      "budget": 21,
+      "upper": 15911604523614046752
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 3,
+      "budget": 23,
+      "upper": 134462004755840349984
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 4,
+      "budget": 21,
+      "upper": 59233778987709665952
+    },
+    {
+      "side": 0,
+      "prefix": 5,
+      "seam": 4,
+      "budget": 23,
+      "upper": 754688129050370440224
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 0,
+      "budget": 21,
+      "upper": 2897216154170156160
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 0,
+      "budget": 23,
+      "upper": 6500006682209928576
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 2,
+      "budget": 21,
+      "upper": 21373123423643301888
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 2,
+      "budget": 23,
+      "upper": 180471279408951370176
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 3,
+      "budget": 21,
+      "upper": 65857280186063983104
+    },
+    {
+      "side": 0,
+      "prefix": 6,
+      "seam": 3,
+      "budget": 23,
+      "upper": 839353489891447284000
+    },
+    {
+      "side": 0,
+      "prefix": 7,
+      "seam": 0,
+      "budget": 21,
+      "upper": 17869737897596457792
+    },
+    {
+      "side": 0,
+      "prefix": 7,
+      "seam": 0,
+      "budget": 23,
+      "upper": 83120859849670776864
+    },
+    {
+      "side": 0,
+      "prefix": 7,
+      "seam": 2,
+      "budget": 21,
+      "upper": 88249839121536927840
+    },
+    {
+      "side": 0,
+      "prefix": 7,
+      "seam": 2,
+      "budget": 23,
+      "upper": 1123913351173518574560
+    },
+    {
+      "side": 0,
+      "prefix": 8,
+      "seam": 0,
+      "budget": 21,
+      "upper": 86403736121187432672
+    },
+    {
+      "side": 0,
+      "prefix": 8,
+      "seam": 0,
+      "budget": 23,
+      "upper": 729129569961425654880
+    },
+    {
+      "side": 0,
+      "prefix": 9,
+      "seam": 0,
+      "budget": 21,
+      "upper": 355681165162518002016
+    },
+    {
+      "side": 0,
+      "prefix": 9,
+      "seam": 0,
+      "budget": 23,
+      "upper": 4525048244087031073248
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 0,
+      "budget": 21,
+      "upper": 712694661120
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 0,
+      "budget": 23,
+      "upper": 712694661120
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 2,
+      "budget": 21,
+      "upper": 27120180649824
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 2,
+      "budget": 23,
+      "upper": 27121095377280
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 3,
+      "budget": 21,
+      "upper": 273035719201824
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 3,
+      "budget": 23,
+      "upper": 273345710376096
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 4,
+      "budget": 21,
+      "upper": 4166460266612544
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 4,
+      "budget": 23,
+      "upper": 4321973305120608
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 5,
+      "budget": 21,
+      "upper": 46934525716848864
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 5,
+      "budget": 23,
+      "upper": 60175652480897472
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 6,
+      "budget": 21,
+      "upper": 362592488678628672
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 6,
+      "budget": 23,
+      "upper": 813016857759279264
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 7,
+      "budget": 21,
+      "upper": 1967551875546541056
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 7,
+      "budget": 23,
+      "upper": 9157030388446138848
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 8,
+      "budget": 21,
+      "upper": 8373032813850215040
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 8,
+      "budget": 23,
+      "upper": 70731257831448221088
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 9,
+      "budget": 21,
+      "upper": 30269077541281223712
+    },
+    {
+      "side": 1,
+      "prefix": 0,
+      "seam": 9,
+      "budget": 23,
+      "upper": 385695598060210681152
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 0,
+      "budget": 21,
+      "upper": 8694227696832
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 0,
+      "budget": 23,
+      "upper": 8694229893120
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 2,
+      "budget": 21,
+      "upper": 414244882135008
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 2,
+      "budget": 23,
+      "upper": 414743006644416
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 3,
+      "budget": 21,
+      "upper": 4444630196343840
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 3,
+      "budget": 23,
+      "upper": 4609006163091072
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 4,
+      "budget": 21,
+      "upper": 53727418673594496
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 4,
+      "budget": 23,
+      "upper": 68873580195628032
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 5,
+      "budget": 21,
+      "upper": 412984648527001344
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 5,
+      "budget": 23,
+      "upper": 926012305012431744
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 6,
+      "budget": 21,
+      "upper": 2252931584800123584
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 6,
+      "budget": 23,
+      "upper": 10485136538320469472
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 7,
+      "budget": 21,
+      "upper": 9570461395807143936
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 7,
+      "budget": 23,
+      "upper": 80849271199369527936
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 8,
+      "budget": 21,
+      "upper": 34594974632698900992
+    },
+    {
+      "side": 1,
+      "prefix": 1,
+      "seam": 8,
+      "budget": 23,
+      "upper": 440831369289860033184
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 0,
+      "budget": 21,
+      "upper": 121805826977088
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 0,
+      "budget": 23,
+      "upper": 121809514372416
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 2,
+      "budget": 21,
+      "upper": 6279339383429184
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 2,
+      "budget": 23,
+      "upper": 6515369409505824
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 3,
+      "budget": 21,
+      "upper": 58537052268945120
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 3,
+      "budget": 23,
+      "upper": 75008327346544320
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 4,
+      "budget": 21,
+      "upper": 473711316087261600
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 4,
+      "budget": 23,
+      "upper": 1062105589920472128
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 5,
+      "budget": 21,
+      "upper": 2570537461451595264
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 5,
+      "budget": 23,
+      "upper": 11963305672070960736
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 6,
+      "budget": 21,
+      "upper": 10950133667243950656
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 6,
+      "budget": 23,
+      "upper": 92501563635884593152
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 7,
+      "budget": 21,
+      "upper": 39539047240227499776
+    },
+    {
+      "side": 1,
+      "prefix": 2,
+      "seam": 7,
+      "budget": 23,
+      "upper": 503827110191332597248
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 0,
+      "budget": 21,
+      "upper": 1802914857443520
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 0,
+      "budget": 23,
+      "upper": 1805174368858368
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 2,
+      "budget": 21,
+      "upper": 80434724636445408
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 2,
+      "budget": 23,
+      "upper": 103173120478706112
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 3,
+      "budget": 21,
+      "upper": 521051180303776608
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 3,
+      "budget": 23,
+      "upper": 1168307568174171744
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 4,
+      "budget": 21,
+      "upper": 2949173843106622464
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 4,
+      "budget": 23,
+      "upper": 13725107461182261888
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 5,
+      "budget": 21,
+      "upper": 12500600360544508608
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 5,
+      "budget": 23,
+      "upper": 105596581565693150496
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 6,
+      "budget": 21,
+      "upper": 45218113257463458336
+    },
+    {
+      "side": 1,
+      "prefix": 3,
+      "seam": 6,
+      "budget": 23,
+      "upper": 576170436631374440352
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 0,
+      "budget": 21,
+      "upper": 26571994625435040
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 0,
+      "budget": 23,
+      "upper": 27588030614111808
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 2,
+      "budget": 21,
+      "upper": 707072910310541088
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 2,
+      "budget": 23,
+      "upper": 1586092738164822720
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 3,
+      "budget": 21,
+      "upper": 3261555175913404704
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 3,
+      "budget": 23,
+      "upper": 15184314538953106176
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 4,
+      "budget": 21,
+      "upper": 14341519884398996448
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 4,
+      "budget": 23,
+      "upper": 121143439345499402976
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 5,
+      "budget": 21,
+      "upper": 51635869539254124480
+    },
+    {
+      "side": 1,
+      "prefix": 4,
+      "seam": 5,
+      "budget": 23,
+      "upper": 657918235840145787648
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 0,
+      "budget": 21,
+      "upper": 333703045936596384
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 0,
+      "budget": 23,
+      "upper": 428516328554717760
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 2,
+      "budget": 21,
+      "upper": 4397242641738173856
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 2,
+      "budget": 23,
+      "upper": 20463502181657456736
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 3,
+      "budget": 21,
+      "upper": 15911604523614046752
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 3,
+      "budget": 23,
+      "upper": 134462004755840349984
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 4,
+      "budget": 21,
+      "upper": 59233778987709665952
+    },
+    {
+      "side": 1,
+      "prefix": 5,
+      "seam": 4,
+      "budget": 23,
+      "upper": 754688129050370440224
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 0,
+      "budget": 21,
+      "upper": 2897216154170156160
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 0,
+      "budget": 23,
+      "upper": 6500006682209928576
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 2,
+      "budget": 21,
+      "upper": 21373123423643301888
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 2,
+      "budget": 23,
+      "upper": 180471279408951370176
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 3,
+      "budget": 21,
+      "upper": 65857280186063983104
+    },
+    {
+      "side": 1,
+      "prefix": 6,
+      "seam": 3,
+      "budget": 23,
+      "upper": 839353489891447284000
+    },
+    {
+      "side": 1,
+      "prefix": 7,
+      "seam": 0,
+      "budget": 21,
+      "upper": 17869737897596457792
+    },
+    {
+      "side": 1,
+      "prefix": 7,
+      "seam": 0,
+      "budget": 23,
+      "upper": 83120859849670776864
+    },
+    {
+      "side": 1,
+      "prefix": 7,
+      "seam": 2,
+      "budget": 21,
+      "upper": 88249839121536927840
+    },
+    {
+      "side": 1,
+      "prefix": 7,
+      "seam": 2,
+      "budget": 23,
+      "upper": 1123913351173518574560
+    },
+    {
+      "side": 1,
+      "prefix": 8,
+      "seam": 0,
+      "budget": 21,
+      "upper": 86403736121187432672
+    },
+    {
+      "side": 1,
+      "prefix": 8,
+      "seam": 0,
+      "budget": 23,
+      "upper": 729129569961425654880
+    },
+    {
+      "side": 1,
+      "prefix": 9,
+      "seam": 0,
+      "budget": 21,
+      "upper": 355681165162518002016
+    },
+    {
+      "side": 1,
+      "prefix": 9,
+      "seam": 0,
+      "budget": 23,
+      "upper": 4525048244087031073248
+    }
+  ],
+  "bounds": [
+    {
+      "budget": 21,
+      "shared_cap": 0,
+      "tuple_upper": 1425389322240,
+      "selected_fraction_upper": 1.0206771839490115e-10,
+      "original_missing_lower": 24245023584959861760,
+      "original_missing_fraction_lower": 0.9906493505482373
+    },
+    {
+      "budget": 21,
+      "shared_cap": 1,
+      "tuple_upper": 18813844715904,
+      "selected_fraction_upper": 1.347201199297998e-09,
+      "original_missing_lower": 24245023554771571146,
+      "original_missing_fraction_lower": 0.9906493493147467
+    },
+    {
+      "budget": 21,
+      "shared_cap": 2,
+      "tuple_upper": 316665859969728,
+      "selected_fraction_upper": 2.267546228694653e-08,
+      "original_missing_lower": 24245023037667377997,
+      "original_missing_fraction_lower": 0.9906493281859187
+    },
+    {
+      "budget": 21,
+      "shared_cap": 3,
+      "tuple_upper": 5297056777530432,
+      "selected_fraction_upper": 3.7930584371232245e-07,
+      "original_missing_lower": 24245014391155368343,
+      "original_missing_fraction_lower": 0.9906489748902628
+    },
+    {
+      "budget": 21,
+      "shared_cap": 4,
+      "tuple_upper": 88221905721171648,
+      "selected_fraction_upper": 6.317297659603146e-06,
+      "original_missing_lower": 24244870424403730077,
+      "original_missing_fraction_lower": 0.9906430924225264
+    },
+    {
+      "budget": 21,
+      "shared_cap": 5,
+      "tuple_upper": 1234895440186032192,
+      "selected_fraction_upper": 8.84270409981596e-05,
+      "original_missing_lower": 24242879671739728583,
+      "original_missing_fraction_lower": 0.990561750458606
+    },
+    {
+      "budget": 21,
+      "shared_cap": 6,
+      "tuple_upper": 11984152836340763136,
+      "selected_fraction_upper": 0.0008581480987796604,
+      "original_missing_lower": 24224217766538071064,
+      "original_missing_fraction_lower": 0.9897992267925336
+    },
+    {
+      "budget": 21,
+      "shared_cap": 7,
+      "tuple_upper": 82521613796646600576,
+      "selected_fraction_upper": 0.005909117394854966,
+      "original_missing_lower": 24101756896815317874,
+      "original_missing_fraction_lower": 0.9847954873392268
+    },
+    {
+      "budget": 21,
+      "shared_cap": 8,
+      "tuple_upper": 441370038177225792576,
+      "selected_fraction_upper": 0.03160514258225558,
+      "original_missing_lower": 23478756160043478999,
+      "original_missing_fraction_lower": 0.959339736673059
+    },
+    {
+      "budget": 21,
+      "shared_cap": 9,
+      "tuple_upper": 1981928329514733364992,
+      "selected_fraction_upper": 0.14191975445549598,
+      "original_missing_lower": 20804175793138083908,
+      "original_missing_fraction_lower": 0.8500566380536982
+    },
+    {
+      "budget": 23,
+      "shared_cap": 0,
+      "tuple_upper": 1425389322240,
+      "selected_fraction_upper": 1.0206771839490115e-10,
+      "original_missing_lower": 24245023584959861760,
+      "original_missing_fraction_lower": 0.9906493505482373
+    },
+    {
+      "budget": 23,
+      "shared_cap": 1,
+      "tuple_upper": 18813849108480,
+      "selected_fraction_upper": 1.3472015138367722e-09,
+      "original_missing_lower": 24245023554771563520,
+      "original_missing_fraction_lower": 0.9906493493147464
+    },
+    {
+      "budget": 23,
+      "shared_cap": 2,
+      "tuple_upper": 316675068607872,
+      "selected_fraction_upper": 2.2676121689027222e-08,
+      "original_missing_lower": 24245023037651390778,
+      "original_missing_fraction_lower": 0.9906493281852654
+    },
+    {
+      "budget": 23,
+      "shared_cap": 3,
+      "tuple_upper": 5303201240365632,
+      "selected_fraction_upper": 3.797458296814649e-07,
+      "original_missing_lower": 24245014380487898143,
+      "original_missing_fraction_lower": 0.990648974454391
+    },
+    {
+      "budget": 23,
+      "shared_cap": 4,
+      "tuple_upper": 91371960224024256,
+      "selected_fraction_upper": 6.542863314480147e-06,
+      "original_missing_lower": 24244864955559107069,
+      "original_missing_fraction_lower": 0.9906428689660568
+    },
+    {
+      "budget": 23,
+      "shared_cap": 5,
+      "tuple_upper": 1562865978337011648,
+      "selected_fraction_upper": 0.0001119119963065185,
+      "original_missing_lower": 24242310278444327577,
+      "original_missing_fraction_lower": 0.9905384851028797
+    },
+    {
+      "budget": 23,
+      "shared_cap": 6,
+      "tuple_upper": 25673949460819224000,
+      "selected_fraction_upper": 0.001838432070989372,
+      "original_missing_lower": 24200450758509462625,
+      "original_missing_fraction_lower": 0.9888281091120121
+    },
+    {
+      "budget": 23,
+      "shared_cap": 7,
+      "tuple_upper": 353872462721421565440,
+      "selected_fraction_upper": 0.025339711971462824,
+      "original_missing_lower": 23630661672987583560,
+      "original_missing_fraction_lower": 0.9655465814391794
+    },
+    {
+      "budget": 23,
+      "shared_cap": 8,
+      "tuple_upper": 3383642398129646106816,
+      "selected_fraction_upper": 0.2422921612030952,
+      "original_missing_lower": 18370644424014971509,
+      "original_missing_fraction_lower": 0.7506227784860766
+    },
+    {
+      "budget": 23,
+      "shared_cap": 9,
+      "tuple_upper": 22998534326560227930048,
+      "selected_fraction_upper": 1,
+      "original_missing_lower": 0,
+      "original_missing_fraction_lower": 0.0
+    }
+  ],
+  "seconds": 17.578,
+  "scope": "Upper counts of projected tuples for p H_first u H_second, both orders and all frames, |p|+|u|<=D. Not a distance lower bound."
+}

@@ -1,0 +1,1346 @@
+{
+  "manifest_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "seed": 20270103,
+  "bodies": 48,
+  "corners_per_body": 11520,
+  "setup_seconds": 1.6199,
+  "total_seconds": 28.9368,
+  "peak_rss_bytes": 86736896,
+  "covered21": 190,
+  "covered23": 3998,
+  "ledger_sha256": "42cd8125946239c49d5ecc06e44bbcffc330671bf7573290a8641dc37eba1ccd",
+  "rows": [
+    {
+      "slice": 0,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 56,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 348,
+          "ls_pairs": 240,
+          "charged_products": 28,
+          "covered": 28
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 504,
+          "ls_pairs": 330,
+          "charged_products": 28,
+          "covered": 28
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 7,
+        "23": 48
+      },
+      "scan_seconds": 0.5132,
+      "total_seconds": 0.5176
+    },
+    {
+      "slice": 0,
+      "sample": 1,
+      "covered21": 1,
+      "covered23": 38,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 760,
+          "ls_pairs": 678,
+          "charged_products": 40,
+          "covered": 38
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 7,
+        "23": 30
+      },
+      "scan_seconds": 0.5098,
+      "total_seconds": 0.5127
+    },
+    {
+      "slice": 1,
+      "sample": 0,
+      "covered21": 4,
+      "covered23": 28,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 348,
+          "ls_pairs": 330,
+          "charged_products": 28,
+          "covered": 28
+        }
+      ],
+      "cost_histogram": {
+        "21": 4,
+        "22": 4,
+        "23": 20
+      },
+      "scan_seconds": 0.4892,
+      "total_seconds": 0.4917
+    },
+    {
+      "slice": 1,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 14,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 520,
+          "ls_pairs": 678,
+          "charged_products": 14,
+          "covered": 14
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 13
+      },
+      "scan_seconds": 0.4997,
+      "total_seconds": 0.5009
+    },
+    {
+      "slice": 2,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 44,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 360,
+          "ls_pairs": 360,
+          "charged_products": 23,
+          "covered": 23
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 816,
+          "ls_pairs": 816,
+          "charged_products": 21,
+          "covered": 21
+        }
+      ],
+      "cost_histogram": {
+        "22": 8,
+        "23": 36
+      },
+      "scan_seconds": 0.5465,
+      "total_seconds": 0.5509
+    },
+    {
+      "slice": 2,
+      "sample": 1,
+      "covered21": 9,
+      "covered23": 142,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1374,
+          "ls_pairs": 1426,
+          "charged_products": 121,
+          "covered": 121
+        },
+        {
+          "edge_tuples": 7,
+          "lower_bound_pass": 7,
+          "rs_pairs": 2386,
+          "ls_pairs": 2184,
+          "charged_products": 21,
+          "covered": 21
+        }
+      ],
+      "cost_histogram": {
+        "20": 1,
+        "21": 8,
+        "22": 34,
+        "23": 99
+      },
+      "scan_seconds": 0.7007,
+      "total_seconds": 0.7116
+    },
+    {
+      "slice": 3,
+      "sample": 0,
+      "covered21": 11,
+      "covered23": 139,
+      "stages23": [
+        {
+          "edge_tuples": 8,
+          "lower_bound_pass": 8,
+          "rs_pairs": 804,
+          "ls_pairs": 576,
+          "charged_products": 8,
+          "covered": 8
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1464,
+          "ls_pairs": 1824,
+          "charged_products": 132,
+          "covered": 131
+        }
+      ],
+      "cost_histogram": {
+        "19": 1,
+        "20": 2,
+        "21": 8,
+        "22": 23,
+        "23": 105
+      },
+      "scan_seconds": 0.6826,
+      "total_seconds": 0.6936
+    },
+    {
+      "slice": 3,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 11,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1580,
+          "ls_pairs": 1396,
+          "charged_products": 11,
+          "covered": 11
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 360,
+          "ls_pairs": 0,
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 10
+      },
+      "scan_seconds": 0.5683,
+      "total_seconds": 0.5692
+    },
+    {
+      "slice": 4,
+      "sample": 0,
+      "covered21": 11,
+      "covered23": 249,
+      "stages23": [
+        {
+          "edge_tuples": 3,
+          "lower_bound_pass": 3,
+          "rs_pairs": 1308,
+          "ls_pairs": 1028,
+          "charged_products": 97,
+          "covered": 97
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1978,
+          "ls_pairs": 1728,
+          "charged_products": 159,
+          "covered": 156
+        }
+      ],
+      "cost_histogram": {
+        "21": 11,
+        "22": 45,
+        "23": 193
+      },
+      "scan_seconds": 0.6622,
+      "total_seconds": 0.6814
+    },
+    {
+      "slice": 4,
+      "sample": 1,
+      "covered21": 5,
+      "covered23": 208,
+      "stages23": [
+        {
+          "edge_tuples": 8,
+          "lower_bound_pass": 8,
+          "rs_pairs": 1452,
+          "ls_pairs": 3024,
+          "charged_products": 78,
+          "covered": 78
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1626,
+          "ls_pairs": 1968,
+          "charged_products": 131,
+          "covered": 131
+        }
+      ],
+      "cost_histogram": {
+        "21": 5,
+        "22": 33,
+        "23": 170
+      },
+      "scan_seconds": 0.7198,
+      "total_seconds": 0.7356
+    },
+    {
+      "slice": 5,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 55,
+      "stages23": [
+        {
+          "edge_tuples": 5,
+          "lower_bound_pass": 5,
+          "rs_pairs": 1690,
+          "ls_pairs": 1584,
+          "charged_products": 31,
+          "covered": 31
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 730,
+          "ls_pairs": 720,
+          "charged_products": 24,
+          "covered": 24
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 6,
+        "23": 48
+      },
+      "scan_seconds": 0.614,
+      "total_seconds": 0.6182
+    },
+    {
+      "slice": 5,
+      "sample": 1,
+      "covered21": 23,
+      "covered23": 353,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1412,
+          "ls_pairs": 1728,
+          "charged_products": 361,
+          "covered": 353
+        }
+      ],
+      "cost_histogram": {
+        "21": 23,
+        "22": 64,
+        "23": 266
+      },
+      "scan_seconds": 0.5682,
+      "total_seconds": 0.596
+    },
+    {
+      "slice": 6,
+      "sample": 0,
+      "covered21": 17,
+      "covered23": 167,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1260,
+          "ls_pairs": 1396,
+          "charged_products": 172,
+          "covered": 167
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "20": 2,
+        "21": 15,
+        "22": 35,
+        "23": 115
+      },
+      "scan_seconds": 0.5574,
+      "total_seconds": 0.5704
+    },
+    {
+      "slice": 6,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 0,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {},
+      "scan_seconds": 0.4566,
+      "total_seconds": 0.4566
+    },
+    {
+      "slice": 7,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 34,
+      "stages23": [
+        {
+          "edge_tuples": 3,
+          "lower_bound_pass": 3,
+          "rs_pairs": 1044,
+          "ls_pairs": 828,
+          "charged_products": 35,
+          "covered": 34
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 2,
+        "23": 32
+      },
+      "scan_seconds": 0.5181,
+      "total_seconds": 0.5207
+    },
+    {
+      "slice": 7,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 50,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 810,
+          "ls_pairs": 730,
+          "charged_products": 50,
+          "covered": 50
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 10,
+        "23": 40
+      },
+      "scan_seconds": 0.5067,
+      "total_seconds": 0.5105
+    },
+    {
+      "slice": 8,
+      "sample": 0,
+      "covered21": 3,
+      "covered23": 61,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1824,
+          "ls_pairs": 1268,
+          "charged_products": 62,
+          "covered": 61
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 276,
+          "ls_pairs": 360,
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "21": 3,
+        "22": 9,
+        "23": 49
+      },
+      "scan_seconds": 0.5706,
+      "total_seconds": 0.5753
+    },
+    {
+      "slice": 8,
+      "sample": 1,
+      "covered21": 3,
+      "covered23": 125,
+      "stages23": [
+        {
+          "edge_tuples": 9,
+          "lower_bound_pass": 9,
+          "rs_pairs": 3330,
+          "ls_pairs": 2568,
+          "charged_products": 117,
+          "covered": 117
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 480,
+          "ls_pairs": 240,
+          "charged_products": 9,
+          "covered": 9
+        }
+      ],
+      "cost_histogram": {
+        "21": 3,
+        "22": 26,
+        "23": 96
+      },
+      "scan_seconds": 0.6565,
+      "total_seconds": 0.6659
+    },
+    {
+      "slice": 9,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 107,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1524,
+          "ls_pairs": 1426,
+          "charged_products": 66,
+          "covered": 64
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 912,
+          "ls_pairs": 1056,
+          "charged_products": 45,
+          "covered": 44
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 9,
+        "23": 97
+      },
+      "scan_seconds": 0.618,
+      "total_seconds": 0.6262
+    },
+    {
+      "slice": 9,
+      "sample": 1,
+      "covered21": 10,
+      "covered23": 225,
+      "stages23": [
+        {
+          "edge_tuples": 5,
+          "lower_bound_pass": 5,
+          "rs_pairs": 1730,
+          "ls_pairs": 1780,
+          "charged_products": 119,
+          "covered": 117
+        },
+        {
+          "edge_tuples": 6,
+          "lower_bound_pass": 6,
+          "rs_pairs": 1928,
+          "ls_pairs": 1460,
+          "charged_products": 117,
+          "covered": 109
+        }
+      ],
+      "cost_histogram": {
+        "20": 1,
+        "21": 9,
+        "22": 48,
+        "23": 167
+      },
+      "scan_seconds": 0.7145,
+      "total_seconds": 0.7313
+    },
+    {
+      "slice": 10,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 4,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 288,
+          "ls_pairs": 240,
+          "charged_products": 4,
+          "covered": 4
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "23": 4
+      },
+      "scan_seconds": 0.4772,
+      "total_seconds": 0.4776
+    },
+    {
+      "slice": 10,
+      "sample": 1,
+      "covered21": 3,
+      "covered23": 80,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 880,
+          "ls_pairs": 1188,
+          "charged_products": 81,
+          "covered": 80
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "20": 2,
+        "21": 1,
+        "22": 14,
+        "23": 63
+      },
+      "scan_seconds": 0.5277,
+      "total_seconds": 0.5337
+    },
+    {
+      "slice": 11,
+      "sample": 0,
+      "covered21": 5,
+      "covered23": 40,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 370,
+          "ls_pairs": 384,
+          "charged_products": 42,
+          "covered": 40
+        }
+      ],
+      "cost_histogram": {
+        "21": 5,
+        "22": 9,
+        "23": 26
+      },
+      "scan_seconds": 0.4834,
+      "total_seconds": 0.4864
+    },
+    {
+      "slice": 11,
+      "sample": 1,
+      "covered21": 7,
+      "covered23": 146,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 980,
+          "ls_pairs": 708,
+          "charged_products": 126,
+          "covered": 110
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1666,
+          "ls_pairs": 1512,
+          "charged_products": 36,
+          "covered": 36
+        }
+      ],
+      "cost_histogram": {
+        "19": 1,
+        "20": 2,
+        "21": 4,
+        "22": 17,
+        "23": 122
+      },
+      "scan_seconds": 0.6127,
+      "total_seconds": 0.6237
+    },
+    {
+      "slice": 12,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 52,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 620,
+          "ls_pairs": 480,
+          "charged_products": 30,
+          "covered": 30
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1272,
+          "ls_pairs": 1104,
+          "charged_products": 22,
+          "covered": 22
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 11,
+        "23": 40
+      },
+      "scan_seconds": 0.5636,
+      "total_seconds": 0.5676
+    },
+    {
+      "slice": 12,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 20,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 384,
+          "ls_pairs": 972,
+          "charged_products": 20,
+          "covered": 20
+        }
+      ],
+      "cost_histogram": {
+        "22": 2,
+        "23": 18
+      },
+      "scan_seconds": 0.5037,
+      "total_seconds": 0.5052
+    },
+    {
+      "slice": 13,
+      "sample": 0,
+      "covered21": 24,
+      "covered23": 325,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 5,
+          "lower_bound_pass": 5,
+          "rs_pairs": 1222,
+          "ls_pairs": 1104,
+          "charged_products": 338,
+          "covered": 325
+        }
+      ],
+      "cost_histogram": {
+        "19": 2,
+        "20": 7,
+        "21": 15,
+        "22": 88,
+        "23": 213
+      },
+      "scan_seconds": 0.54,
+      "total_seconds": 0.5647
+    },
+    {
+      "slice": 13,
+      "sample": 1,
+      "covered21": 32,
+      "covered23": 293,
+      "stages23": [
+        {
+          "edge_tuples": 7,
+          "lower_bound_pass": 7,
+          "rs_pairs": 2222,
+          "ls_pairs": 2376,
+          "charged_products": 297,
+          "covered": 284
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 696,
+          "ls_pairs": 384,
+          "charged_products": 10,
+          "covered": 10
+        }
+      ],
+      "cost_histogram": {
+        "20": 6,
+        "21": 26,
+        "22": 57,
+        "23": 204
+      },
+      "scan_seconds": 0.6406,
+      "total_seconds": 0.6625
+    },
+    {
+      "slice": 14,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 19,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1642,
+          "ls_pairs": 1136,
+          "charged_products": 19,
+          "covered": 19
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 18
+      },
+      "scan_seconds": 0.5345,
+      "total_seconds": 0.536
+    },
+    {
+      "slice": 14,
+      "sample": 1,
+      "covered21": 4,
+      "covered23": 122,
+      "stages23": [
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1568,
+          "ls_pairs": 1536,
+          "charged_products": 75,
+          "covered": 75
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1400,
+          "ls_pairs": 1440,
+          "charged_products": 48,
+          "covered": 47
+        }
+      ],
+      "cost_histogram": {
+        "21": 4,
+        "22": 21,
+        "23": 97
+      },
+      "scan_seconds": 0.6374,
+      "total_seconds": 0.6467
+    },
+    {
+      "slice": 15,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 26,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 576,
+          "ls_pairs": 370,
+          "charged_products": 26,
+          "covered": 26
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 3,
+        "23": 23
+      },
+      "scan_seconds": 0.4913,
+      "total_seconds": 0.4933
+    },
+    {
+      "slice": 15,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 15,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 360,
+          "ls_pairs": 680,
+          "charged_products": 15,
+          "covered": 15
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 14
+      },
+      "scan_seconds": 0.4904,
+      "total_seconds": 0.4916
+    },
+    {
+      "slice": 16,
+      "sample": 0,
+      "covered21": 3,
+      "covered23": 70,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 696,
+          "ls_pairs": 416,
+          "charged_products": 3,
+          "covered": 3
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 2216,
+          "ls_pairs": 1138,
+          "charged_products": 67,
+          "covered": 67
+        }
+      ],
+      "cost_histogram": {
+        "21": 3,
+        "22": 14,
+        "23": 53
+      },
+      "scan_seconds": 0.6048,
+      "total_seconds": 0.61
+    },
+    {
+      "slice": 16,
+      "sample": 1,
+      "covered21": 1,
+      "covered23": 23,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 370,
+          "ls_pairs": 348,
+          "covered": 0
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 360,
+          "ls_pairs": 360,
+          "charged_products": 23,
+          "covered": 23
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 4,
+        "23": 18
+      },
+      "scan_seconds": 0.5035,
+      "total_seconds": 0.5052
+    },
+    {
+      "slice": 17,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 68,
+      "stages23": [
+        {
+          "edge_tuples": 3,
+          "lower_bound_pass": 3,
+          "rs_pairs": 1224,
+          "ls_pairs": 1044,
+          "charged_products": 69,
+          "covered": 68
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 14,
+        "23": 54
+      },
+      "scan_seconds": 0.5244,
+      "total_seconds": 0.5295
+    },
+    {
+      "slice": 17,
+      "sample": 1,
+      "covered21": 4,
+      "covered23": 170,
+      "stages23": [
+        {
+          "edge_tuples": 6,
+          "lower_bound_pass": 6,
+          "rs_pairs": 2254,
+          "ls_pairs": 1128,
+          "charged_products": 100,
+          "covered": 97
+        },
+        {
+          "edge_tuples": 4,
+          "lower_bound_pass": 4,
+          "rs_pairs": 1460,
+          "ls_pairs": 1396,
+          "charged_products": 76,
+          "covered": 75
+        }
+      ],
+      "cost_histogram": {
+        "21": 4,
+        "22": 27,
+        "23": 139
+      },
+      "scan_seconds": 0.6768,
+      "total_seconds": 0.6899
+    },
+    {
+      "slice": 18,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 8,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 630,
+          "ls_pairs": 432,
+          "charged_products": 8,
+          "covered": 8
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 7
+      },
+      "scan_seconds": 0.5041,
+      "total_seconds": 0.5047
+    },
+    {
+      "slice": 18,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 12,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 620,
+          "ls_pairs": 1440,
+          "charged_products": 12,
+          "covered": 12
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "23": 12
+      },
+      "scan_seconds": 0.5202,
+      "total_seconds": 0.5211
+    },
+    {
+      "slice": 19,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 32,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 646,
+          "ls_pairs": 696,
+          "charged_products": 23,
+          "covered": 23
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 868,
+          "ls_pairs": 552,
+          "charged_products": 9,
+          "covered": 9
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 6,
+        "23": 25
+      },
+      "scan_seconds": 0.553,
+      "total_seconds": 0.5556
+    },
+    {
+      "slice": 19,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 85,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 9,
+          "lower_bound_pass": 9,
+          "rs_pairs": 3846,
+          "ls_pairs": 4536,
+          "charged_products": 85,
+          "covered": 85
+        }
+      ],
+      "cost_histogram": {
+        "22": 8,
+        "23": 77
+      },
+      "scan_seconds": 0.743,
+      "total_seconds": 0.7496
+    },
+    {
+      "slice": 20,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 16,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 288,
+          "ls_pairs": 216,
+          "covered": 0
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 658,
+          "ls_pairs": 696,
+          "charged_products": 16,
+          "covered": 16
+        }
+      ],
+      "cost_histogram": {
+        "22": 3,
+        "23": 13
+      },
+      "scan_seconds": 0.5218,
+      "total_seconds": 0.5232
+    },
+    {
+      "slice": 20,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 32,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 876,
+          "ls_pairs": 718,
+          "charged_products": 32,
+          "covered": 32
+        }
+      ],
+      "cost_histogram": {
+        "22": 4,
+        "23": 28
+      },
+      "scan_seconds": 0.5311,
+      "total_seconds": 0.5336
+    },
+    {
+      "slice": 21,
+      "sample": 0,
+      "covered21": 4,
+      "covered23": 152,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 868,
+          "ls_pairs": 678,
+          "charged_products": 132,
+          "covered": 125
+        },
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 730,
+          "ls_pairs": 696,
+          "charged_products": 27,
+          "covered": 27
+        }
+      ],
+      "cost_histogram": {
+        "20": 1,
+        "21": 3,
+        "22": 35,
+        "23": 113
+      },
+      "scan_seconds": 0.5711,
+      "total_seconds": 0.5829
+    },
+    {
+      "slice": 21,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 30,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 570,
+          "ls_pairs": 696,
+          "charged_products": 30,
+          "covered": 30
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 1,
+        "23": 29
+      },
+      "scan_seconds": 0.5124,
+      "total_seconds": 0.5147
+    },
+    {
+      "slice": 22,
+      "sample": 0,
+      "covered21": 1,
+      "covered23": 27,
+      "stages23": [
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 288,
+          "ls_pairs": 240,
+          "charged_products": 3,
+          "covered": 3
+        },
+        {
+          "edge_tuples": 1,
+          "lower_bound_pass": 1,
+          "rs_pairs": 330,
+          "ls_pairs": 360,
+          "charged_products": 24,
+          "covered": 24
+        }
+      ],
+      "cost_histogram": {
+        "21": 1,
+        "22": 7,
+        "23": 19
+      },
+      "scan_seconds": 0.518,
+      "total_seconds": 0.5203
+    },
+    {
+      "slice": 22,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 19,
+      "stages23": [
+        {
+          "edge_tuples": 3,
+          "lower_bound_pass": 3,
+          "rs_pairs": 936,
+          "ls_pairs": 1026,
+          "charged_products": 19,
+          "covered": 19
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "22": 3,
+        "23": 16
+      },
+      "scan_seconds": 0.5661,
+      "total_seconds": 0.5677
+    },
+    {
+      "slice": 23,
+      "sample": 0,
+      "covered21": 0,
+      "covered23": 6,
+      "stages23": [
+        {
+          "edge_tuples": 2,
+          "lower_bound_pass": 2,
+          "rs_pairs": 850,
+          "ls_pairs": 660,
+          "charged_products": 6,
+          "covered": 6
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {
+        "23": 6
+      },
+      "scan_seconds": 0.5031,
+      "total_seconds": 0.5036
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "covered21": 0,
+      "covered23": 0,
+      "stages23": [
+        {
+          "covered": 0
+        },
+        {
+          "covered": 0
+        }
+      ],
+      "cost_histogram": {},
+      "scan_seconds": 0.4563,
+      "total_seconds": 0.4563
+    }
+  ],
+  "scope": "Exact membership in the two alternating four-run languages for the predeclared native legal-product body panel. Costs are shortest run prices. Every retained solution is dual-replayed. No extrapolation to full slices or unrestricted distances."
+}

@@ -1,0 +1,134 @@
+{
+  "universe": 31408133379194880000000,
+  "layers": {
+    "3": {
+      "edge_only": 2494282678272000000,
+      "positions_passing": 37520640,
+      "pass_rate": 1.1946154057297183e-15,
+      "extra_reduction": 66477615474.36291,
+      "passing_families_free_edge_only": 54
+    },
+    "7": {
+      "edge_only": 7058330565053644800000,
+      "positions_passing": 120271903213593600,
+      "pass_rate": 3.829323499156531e-06,
+      "extra_reduction": 58686.44609804333,
+      "passing_families_free_edge_only": 178910252575
+    },
+    "8": {
+      "edge_only": 24586917036569395200000,
+      "positions_passing": 5081127533727655680,
+      "pass_rate": 0.0001617774438354065,
+      "extra_reduction": 4838.870284866035,
+      "passing_families_free_edge_only": 8695225826326
+    },
+    "9": {
+      "edge_only": 31375713999097036800000,
+      "positions_passing": 286693490287679811840,
+      "pass_rate": 0.009128001553813733,
+      "extra_reduction": 109.43992473499618,
+      "passing_families_free_edge_only": 515001185385852
+    },
+    "10": {
+      "edge_only": 31408095610876723200000,
+      "positions_passing": 19868574697735564097280,
+      "pass_rate": 0.6325932986166171,
+      "extra_reduction": 1.580792587726805,
+      "passing_families_free_edge_only": 35856980844631388
+    },
+    "11": {
+      "edge_only": 31408133379194880000000,
+      "positions_passing": 31407759492279903866880,
+      "pass_rate": 0.9999880958568769,
+      "extra_reduction": 1.0000119042848334,
+      "passing_families_free_edge_only": 56667487972209600
+    }
+  },
+  "joins": [
+    {
+      "index": 274517,
+      "depth": 9,
+      "by_length": {}
+    },
+    {
+      "index": 264704,
+      "depth": 9,
+      "by_length": {}
+    },
+    {
+      "index": 0,
+      "depth": 9,
+      "by_length": {
+        "0": 1,
+        "4": 96,
+        "5": 96,
+        "6": 2784,
+        "7": 8352,
+        "8": 106656,
+        "9": 477120
+      }
+    },
+    {
+      "index": 1,
+      "depth": 9,
+      "by_length": {
+        "5": 8,
+        "6": 16,
+        "7": 406,
+        "8": 1928,
+        "9": 24304
+      }
+    },
+    {
+      "index": 1728,
+      "depth": 9,
+      "by_length": {
+        "5": 1,
+        "6": 3,
+        "7": 82,
+        "8": 430,
+        "9": 6659
+      }
+    },
+    {
+      "index": 413724,
+      "depth": 9,
+      "by_length": {}
+    },
+    {
+      "index": 196183,
+      "depth": 9,
+      "by_length": {
+        "9": 271
+      }
+    },
+    {
+      "index": 274517,
+      "depth": 12,
+      "by_length": {
+        "10": 1760,
+        "11": 21288,
+        "12": 466380
+      }
+    },
+    {
+      "index": 264704,
+      "depth": 12,
+      "by_length": {
+        "10": 1376,
+        "11": 21072,
+        "12": 541504
+      }
+    }
+  ],
+  "archived": {
+    "solutions": 4283,
+    "distinct_suffix_families": {
+      "7": 519,
+      "8": 519,
+      "9": 520,
+      "10": 519,
+      "11": 517
+    }
+  }
+}

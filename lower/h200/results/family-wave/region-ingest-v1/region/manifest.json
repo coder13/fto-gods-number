@@ -1,0 +1,16 @@
+{
+  "seed": 230032256,
+  "edges": 32,
+  "centres_per_edge": 256,
+  "corners_per_body": 11520,
+  "positions": 94371840,
+  "screen_targets": 64,
+  "selection": "32 free edge orbits without replacement; 256 balanced centre pairs per edge; 2 random corners/body pairs per edge",
+  "assumption": "Legal product of even edges, independent balanced centre palettes, and corner tree",
+  "sha256": {
+    "bodies.tsv": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+    "corners.tsv": "957076efc6d4f3b9f40a5d423932c0d030a6764c588a6999bab7c0e87ac3ca6a",
+    "targets.tsv": "a333bf06443429131e0795047eede46abf3384203ac912d29f987f663fff8356",
+    "provenance.tsv": "7431267b8512eddb8194495243642565733b4c68787604d39f6bfeb9971c5aaf"
+  }
+}

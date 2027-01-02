@@ -1,0 +1,24 @@
+{
+  "profile": "B04",
+  "first_board": 0,
+  "split": 6,
+  "prefix_runs": 5,
+  "raw_cap": 1000000,
+  "rows": [
+    {
+      "side": 0,
+      "raw_prefix_tuples": 786432,
+      "distinct_edge_products": 682184,
+      "max_multiplicity": 12,
+      "remaining_trit_options": 8
+    },
+    {
+      "side": 1,
+      "raw_prefix_tuples": 331776,
+      "distinct_edge_products": 211653,
+      "max_multiplicity": 128,
+      "remaining_trit_options": 81
+    }
+  ],
+  "scope": "Edge-product buckets only. Equal edge products need not have equal center/core actions; retain all contributing receipts for full joins."
+}

@@ -1,0 +1,13 @@
+{
+  "verified": 64,
+  "reverse_equal": true,
+  "repeated_source_new": 0,
+  "provenance_sha256": "b9532524ead42ab4d201d4c4d76a05b53db42bc0319821cce820a9b026663ac3",
+  "mask_sha256": "7d93111b2980517e0322e7c3cd4cbc4331e0b639a8382a36fefee5223d69fdf1",
+  "body_status_sha256": "dd3a4fcb751d6d733c111835f3b439f695537f274000b1ae7c4f65b7a2a77e62",
+  "body_counts": {
+    "complete": 0,
+    "partial": 64,
+    "empty": 8128
+  }
+}

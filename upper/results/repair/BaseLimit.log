@@ -1,0 +1,6 @@
+ℹ [15/16] Built Fto.BaseLimit (473ms)
+info: Fto/BaseLimit.lean:89:0: 'Fto.BaseLimit.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:90:0: 'Fto.BaseLimit.AtMost.count' depends on axioms: [propext]
+info: Fto/BaseLimit.lean:91:0: 'Fto.BaseLimit.eitherSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:92:0: 'Fto.BaseLimit.long31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (16 jobs).

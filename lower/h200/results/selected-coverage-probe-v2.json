@@ -1,0 +1,23 @@
+{
+  "selected_stabilizer_sizes": {
+    "4": 1,
+    "8": 1334,
+    "12": 62,
+    "16": 28,
+    "24": 10,
+    "48": 3
+  },
+  "selected_family_ids": 1438,
+  "distinct_bodies": 1438,
+  "native_transformations": 576,
+  "distinct_transformed_bodies": 100452,
+  "outside_witness": {
+    "path": [
+      0
+    ],
+    "state_hex": "000301040103050704010702060004020506020700060503181b1a231c1d1e1f20212219242424252525262626272a2a27282729292928282a2b2b2b",
+    "body_hex": "181b1a231c1d1e1f20212219242424252525262626272a2a27282729292928282a2b2b2b",
+    "body_stabilizer_size": 3
+  },
+  "scope": "direct body membership under native transformations only"
+}

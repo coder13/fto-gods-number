@@ -1,0 +1,8 @@
+{
+  "source_rows": 10630,
+  "body_stabilizer": 48,
+  "new_vs_source": 274,
+  "total_s": 0.8518000000622123,
+  "witness_sha256": "482f3c3c3fca903adf8c7548f8a5d8457c0261a8aecb8f6a2ef74c5ef1e0fbc1",
+  "scope": "Only actions preserving the exact visible body. Every new witness dual-replayed."
+}

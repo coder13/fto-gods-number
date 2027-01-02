@@ -1,0 +1,11 @@
+{
+  "scope": "Fixed source edge, any opposite palette and corner, one physical move, side-swapping normalization, then any correction fixing the edge and named palette. This bounds edge reach only in the named target frames.",
+  "targets": 24,
+  "reachable_edges_per_target": 4608,
+  "total_edges_per_target": 239500800,
+  "maximum_states_per_target": 19619905536000,
+  "total_states_per_target": 1019744590233600000,
+  "maximum_fraction": 1.924001924001924e-05,
+  "minimum_source_edges_per_target": 51975,
+  "seconds": 0.07052345799820614
+}

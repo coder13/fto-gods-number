@@ -1,0 +1,17 @@
+{
+  "scramble": "01",
+  "depth": 2,
+  "variables": 622,
+  "clauses": 15894,
+  "positive_controls": 192,
+  "known_path_replayed": true,
+  "orientations": 48,
+  "construction_replayed": true,
+  "solver_output": [
+    "s SATISFIABLE"
+  ],
+  "solver_stderr": "",
+  "exit_code": 0,
+  "verified_solution": "98",
+  "seconds": 0.027
+}

@@ -1,0 +1,223 @@
+{
+  "receipts_sha256": "110084b9d91b95a8016d8036b7bc7560fde5c5da6967fa757629762effb8bf71",
+  "receipt_rows": 14,
+  "setup_seconds": 5.272,
+  "total_seconds": 15.653,
+  "seed": 922711,
+  "controls": [
+    {
+      "runs": 9,
+      "first": 0,
+      "frame": 3,
+      "planted_cost": 16,
+      "run_cap": 3,
+      "distinct_corners": 1,
+      "corners21": 1,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 223,
+        "center_rows": 2,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.049
+    },
+    {
+      "runs": 9,
+      "first": 0,
+      "frame": 3,
+      "planted_cost": 16,
+      "run_cap": 4,
+      "distinct_corners": 5,
+      "corners21": 1,
+      "replayed": 5,
+      "stats": {
+        "half_nodes": 20153,
+        "center_rows": 56,
+        "products": 5,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.092
+    },
+    {
+      "runs": 9,
+      "first": 0,
+      "frame": 3,
+      "planted_cost": 16,
+      "run_cap": 5,
+      "distinct_corners": 0,
+      "corners21": 0,
+      "replayed": 0,
+      "stats": {
+        "half_nodes": 100001,
+        "complete": false,
+        "edge_match": true,
+        "reason": "half-node cap"
+      },
+      "seconds": 0.178
+    },
+    {
+      "runs": 9,
+      "first": 1,
+      "frame": 4,
+      "planted_cost": 17,
+      "run_cap": 3,
+      "distinct_corners": 1,
+      "corners21": 1,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 196,
+        "center_rows": 2,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.069
+    },
+    {
+      "runs": 9,
+      "first": 1,
+      "frame": 4,
+      "planted_cost": 17,
+      "run_cap": 4,
+      "distinct_corners": 3,
+      "corners21": 2,
+      "replayed": 3,
+      "stats": {
+        "half_nodes": 20824,
+        "center_rows": 43,
+        "products": 3,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.087
+    },
+    {
+      "runs": 9,
+      "first": 1,
+      "frame": 4,
+      "planted_cost": 17,
+      "run_cap": 5,
+      "distinct_corners": 0,
+      "corners21": 0,
+      "replayed": 0,
+      "stats": {
+        "half_nodes": 100001,
+        "center_rows": 956,
+        "complete": false,
+        "edge_match": true,
+        "reason": "half-node cap"
+      },
+      "seconds": 0.346
+    },
+    {
+      "runs": 11,
+      "first": 0,
+      "frame": 9,
+      "planted_cost": 22,
+      "run_cap": 3,
+      "distinct_corners": 1,
+      "corners21": 0,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 276,
+        "center_rows": 2,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.043
+    },
+    {
+      "runs": 11,
+      "first": 0,
+      "frame": 9,
+      "planted_cost": 22,
+      "run_cap": 4,
+      "distinct_corners": 1,
+      "corners21": 0,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 84724,
+        "center_rows": 1308,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.187
+    },
+    {
+      "runs": 11,
+      "first": 0,
+      "frame": 9,
+      "planted_cost": 22,
+      "run_cap": 5,
+      "distinct_corners": 0,
+      "corners21": 0,
+      "replayed": 0,
+      "stats": {
+        "half_nodes": 100001,
+        "complete": false,
+        "edge_match": true,
+        "reason": "half-node cap"
+      },
+      "seconds": 0.401
+    },
+    {
+      "runs": 11,
+      "first": 1,
+      "frame": 10,
+      "planted_cost": 19,
+      "run_cap": 3,
+      "distinct_corners": 1,
+      "corners21": 1,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 399,
+        "center_rows": 2,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.105
+    },
+    {
+      "runs": 11,
+      "first": 1,
+      "frame": 10,
+      "planted_cost": 19,
+      "run_cap": 4,
+      "distinct_corners": 1,
+      "corners21": 1,
+      "replayed": 1,
+      "stats": {
+        "half_nodes": 64253,
+        "center_rows": 642,
+        "products": 1,
+        "complete": true,
+        "edge_match": true
+      },
+      "seconds": 0.226
+    },
+    {
+      "runs": 11,
+      "first": 1,
+      "frame": 10,
+      "planted_cost": 19,
+      "run_cap": 5,
+      "distinct_corners": 0,
+      "corners21": 0,
+      "replayed": 0,
+      "stats": {
+        "half_nodes": 100001,
+        "complete": false,
+        "edge_match": true,
+        "reason": "half-node cap"
+      },
+      "seconds": 0.188
+    }
+  ],
+  "scope": "Exact only when complete=true, for each specified frame and trit tuple, run-price cap and total <=23. Planted controls only. Capped searches are incomplete."
+}

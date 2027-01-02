@@ -1,0 +1,31 @@
+{
+  "captured_utc": "2027-01-01T05:55:47.258132+00:00",
+  "source_sha256": {
+    "targets.tsv": "fca4db3bf6abbfbef70020bf75e5b2f8318516f45fb1bb8d5c75e6033a26ce2c",
+    "reused.tsv": "a57575dfd5155f20428dd7c4224cb381b482128820763bac2dacc96760a70b65",
+    "words.tsv": "aee0871b022b86079f4540676aaddeadded492017bc33829ec915bf5e2fbf57f"
+  },
+  "direct_verified": 8591,
+  "targets": 11520,
+  "joins": [
+    {
+      "directory": "results/family-wave/body-join4-v1",
+      "sha256": "c8097cb4843f612f0ec014a2ba1508efd3bb218ce7c9363a16e8b6a610eb336f",
+      "rows": 35,
+      "overlap_direct": 27,
+      "fresh_after_prior": 8
+    },
+    {
+      "directory": "results/family-wave/body-join5-v1",
+      "sha256": "6d8be734238c6ae806b0d3b6f145294d0a8032fc64b835170e8ebaaa95effea7",
+      "rows": 43,
+      "overlap_direct": 33,
+      "fresh_after_prior": 10
+    }
+  ],
+  "union": 8609,
+  "unknown": 2911,
+  "snapshot_sha256": "0ed132ddc6482b05c13e5e99b6ed1f7002627b05c5ceedae698cce57252ed9d4",
+  "seconds": 0.5280647500185296,
+  "scope": "Complete lines read from live files independently; not an atomic snapshot. All captured positive witnesses replayed in both models."
+}

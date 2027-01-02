@@ -1,0 +1,30 @@
+{
+  "certificate_sha256": "d194e4932396224f3d9f9a10d39b57ca95073bff6c66f28bc3d7bf93856d524c",
+  "corner_site_group_order": 11520,
+  "distinct_solved_corner_images": 11520,
+  "scope": "physical corner actions; no full-puzzle symmetry novelty claimed",
+  "bank": {
+    "bank_words": 725,
+    "trits": 81,
+    "bank_then_trit": 17701,
+    "trit_then_bank": 17701,
+    "union": 21090,
+    "reverse_only": 3389,
+    "minimum_supplied_cost_histogram": {
+      "0": 1,
+      "1": 8,
+      "2": 24,
+      "3": 32,
+      "4": 16,
+      "16": 34,
+      "17": 533,
+      "18": 1843,
+      "19": 3391,
+      "20": 3682,
+      "21": 2523,
+      "22": 1449,
+      "23": 7554
+    },
+    "bank_sha256": "f888ce89c5b71f38f1b1bd58ebe3c7b4fdd5d7d6c3e7123f945ac8c633dc602c"
+  }
+}

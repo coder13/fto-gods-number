@@ -1,0 +1,135 @@
+{
+  "scope": "Necessary gates on frozen bodies at hypothetical remaining budgets; no solves or global coverage credited.",
+  "region_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "reference_mask_sha256": "ed9b640f6e465efc57200e23d725f4a23d7f9af2a79ef1e88aa174c96b563b16",
+  "bundle_manifest_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "selection": "every stride-th body in frozen manifest order",
+  "stride": 64,
+  "bodies": 128,
+  "positions": 1474560,
+  "setup_seconds": 9.489111499999126,
+  "scan_seconds": 19.870100166001066,
+  "total_seconds": 29.359211666000192,
+  "runs": [
+    {
+      "budget": 8,
+      "neither": 35,
+      "joint_only_pass": 9,
+      "baseline_only_pass": 1034513,
+      "both_pass": 440003,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 1.9896
+    },
+    {
+      "budget": 9,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 56040,
+      "both_pass": 1418520,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.524615
+    },
+    {
+      "budget": 10,
+      "neither": 0,
+      "joint_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_pass": 1474559,
+      "baseline_symmetry_checks": 23592960,
+      "seconds": 0.486082
+    }
+  ],
+  "timed_modes": "0 baseline, 1 joint, 2 baseline then joint, 3 joint then baseline; budget 8",
+  "timed_runs": [
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 1.66644,
+      "cpu_seconds": 1.66641
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.154385,
+      "cpu_seconds": 0.154389
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 1.92828,
+      "cpu_seconds": 1.92824
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.708192,
+      "cpu_seconds": 0.70816
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.715973,
+      "cpu_seconds": 0.7158
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 1.9294,
+      "cpu_seconds": 1.92922
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.150073,
+      "cpu_seconds": 0.150077
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 3.06366,
+      "cpu_seconds": 2.32143
+    },
+    {
+      "mode": 0,
+      "pass": 1474516,
+      "checks": 23592960,
+      "seconds": 2.40916,
+      "cpu_seconds": 2.39555
+    },
+    {
+      "mode": 1,
+      "pass": 440012,
+      "checks": 0,
+      "seconds": 0.20524,
+      "cpu_seconds": 0.204363
+    },
+    {
+      "mode": 2,
+      "pass": 440003,
+      "checks": 23592960,
+      "seconds": 2.42421,
+      "cpu_seconds": 2.42123
+    },
+    {
+      "mode": 3,
+      "pass": 440003,
+      "checks": 7040192,
+      "seconds": 0.888464,
+      "cpu_seconds": 0.885452
+    }
+  ],
+  "median_seconds": {
+    "0": 2.40916,
+    "1": 0.154385,
+    "2": 1.9294,
+    "3": 0.715973
+  }
+}

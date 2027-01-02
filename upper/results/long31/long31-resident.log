@@ -1,0 +1,11 @@
+shape 21 matched the previous CUDA trace for all 61440 rows
+resident jobs 3 input 184320 queue_bytes 1474560 free_before_queues 7143161856 device_bytes 8210939904
+shape 14 input 61440 open 294 depth 0 7528 21805 19437 7445 3311 1225 395 seconds 8.53609
+survivors 6d61c96f48af885da4e8056a9b770af1c9dce519d90ea44cae1b20169d242a29 other word 21 depth changes 0
+initial 61440 verified 61146 remaining 294 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 218, 1504, 9169, 50233]
+shape 21 input 61440 open 428 depth 0 7622 21940 19185 7256 3165 1377 467 seconds 9.77296
+survivors 7424816484efaf9dd08f301e9dd43f4941b688111c96eb9875dd1ab5ed9ea192 other word 20 depth changes 0
+initial 61440 verified 61012 remaining 428 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 166, 1394, 9044, 50383]
+shape 9 input 61440 open 227 depth 0 7641 23055 20043 6642 2593 953 286 seconds 8.94208
+survivors 4107c8729112a7b9d75a81a578109e21d648b8fd242d6dfa56ac9825b05e13c7 other word 7 depth changes 0
+initial 61440 verified 61213 remaining 227 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 26, 231, 1677, 9556, 49722]

@@ -1,0 +1,4 @@
+sources 256 counts {'windows': 5524} new full states 0 seconds 0.78
+real 0.85
+user 0.82
+sys 0.01

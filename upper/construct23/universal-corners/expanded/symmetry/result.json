@@ -1,0 +1,13 @@
+{
+  "input": 2428,
+  "symmetries": 576,
+  "actions": 2645,
+  "additional": 217,
+  "costs": {
+    "0": 1,
+    "16": 160,
+    "22": 2484
+  },
+  "seconds": 2.825,
+  "scope": "Symmetry conjugates of the supplied bank, cost preserved. Every word dual-replayed; no optimality claim."
+}

@@ -1,0 +1,21 @@
+{
+  "bodies": [
+    {
+      "slice": 6,
+      "replayed": 2239,
+      "covered21": 123
+    },
+    {
+      "slice": 23,
+      "replayed": 2311,
+      "covered21": 89
+    }
+  ],
+  "shallow_control": {
+    "states": 37665,
+    "corners": 1,
+    "depth": 4
+  },
+  "seconds": 5.587,
+  "scope": "Independent native and sticker replay of retained words. This does not independently prove completeness of the join."
+}

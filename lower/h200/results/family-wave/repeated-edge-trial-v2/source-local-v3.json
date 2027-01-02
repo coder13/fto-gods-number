@@ -1,0 +1,155 @@
+{
+  "scope": "Same six v2 source lists; right-only generation, strict SHA and length checks; compile excluded",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "compile_s": 5.52719808393158,
+  "runs": [
+    {
+      "cycle": 0,
+      "mode": "cold-per-pair",
+      "seconds": 47.20649241597857,
+      "requests": [
+        {
+          "ids": [
+            223564,
+            341135
+          ],
+          "startup_s": 10.46669320797082,
+          "generate_s": 6.452361667063087,
+          "hash_and_remove_s": 1.3743202079785988,
+          "bytes": 346336928
+        },
+        {
+          "ids": [
+            304980,
+            99670
+          ],
+          "startup_s": 10.6019880840322,
+          "generate_s": 2.026460291002877,
+          "hash_and_remove_s": 0.17946720903273672,
+          "bytes": 164655240
+        },
+        {
+          "ids": [
+            52452,
+            106284
+          ],
+          "startup_s": 10.863648500060663,
+          "generate_s": 3.639305999968201,
+          "hash_and_remove_s": 0.7716027919668704,
+          "bytes": 318186120
+        }
+      ]
+    },
+    {
+      "cycle": 0,
+      "mode": "persistent",
+      "seconds": 21.23980829201173,
+      "requests": [
+        {
+          "ids": [
+            223564,
+            341135
+          ],
+          "startup_s": 10.844132374972105,
+          "generate_s": 3.282801292021759,
+          "hash_and_remove_s": 0.7215565829537809,
+          "bytes": 346336928
+        },
+        {
+          "ids": [
+            304980,
+            99670
+          ],
+          "startup_s": 1.6693957149982452e-07,
+          "generate_s": 2.192977000027895,
+          "hash_and_remove_s": 0.1809107919689268,
+          "bytes": 164655240
+        },
+        {
+          "ids": [
+            52452,
+            106284
+          ],
+          "startup_s": 2.4994369596242905e-07,
+          "generate_s": 2.997153167030774,
+          "hash_and_remove_s": 0.7576545829651877,
+          "bytes": 318186120
+        }
+      ]
+    },
+    {
+      "cycle": 1,
+      "mode": "persistent",
+      "seconds": 20.45294012501836,
+      "requests": [
+        {
+          "ids": [
+            223564,
+            341135
+          ],
+          "startup_s": 9.895943041075952,
+          "generate_s": 3.7516817919677123,
+          "hash_and_remove_s": 1.321069166995585,
+          "bytes": 346336928
+        },
+        {
+          "ids": [
+            304980,
+            99670
+          ],
+          "startup_s": 4.159519448876381e-07,
+          "generate_s": 1.44590725004673,
+          "hash_and_remove_s": 0.3265127500053495,
+          "bytes": 164655240
+        },
+        {
+          "ids": [
+            52452,
+            106284
+          ],
+          "startup_s": 5.409820005297661e-07,
+          "generate_s": 2.80333433393389,
+          "hash_and_remove_s": 0.6906437500147149,
+          "bytes": 318186120
+        }
+      ]
+    },
+    {
+      "cycle": 1,
+      "mode": "cold-per-pair",
+      "seconds": 40.63187066698447,
+      "requests": [
+        {
+          "ids": [
+            223564,
+            341135
+          ],
+          "startup_s": 10.12574054102879,
+          "generate_s": 3.1454532500356436,
+          "hash_and_remove_s": 0.824297291925177,
+          "bytes": 346336928
+        },
+        {
+          "ids": [
+            304980,
+            99670
+          ],
+          "startup_s": 10.009637333918363,
+          "generate_s": 1.5592242910061032,
+          "hash_and_remove_s": 0.15600000007543713,
+          "bytes": 164655240
+        },
+        {
+          "ids": [
+            52452,
+            106284
+          ],
+          "startup_s": 10.315042625064962,
+          "generate_s": 3.110755583969876,
+          "hash_and_remove_s": 0.6711900410009548,
+          "bytes": 318186120
+        }
+      ]
+    }
+  ]
+}

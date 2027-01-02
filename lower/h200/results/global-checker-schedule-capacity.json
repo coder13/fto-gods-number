@@ -1,0 +1,1348 @@
+{
+  "budget": 21,
+  "corners": 11520,
+  "multiplicity_by_price": [
+    1,
+    1,
+    2,
+    6,
+    48,
+    147,
+    720,
+    2778,
+    6107,
+    2586,
+    97,
+    1
+  ],
+  "maximum_center_stabilizers": [
+    18,
+    18
+  ],
+  "tightened": [
+    {
+      "runs": 17,
+      "max_center_compatible_actions": 36,
+      "necessary_schedules": 320,
+      "example_price_profile": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 18,
+      "max_center_compatible_actions": 18,
+      "necessary_schedules": 640,
+      "example_price_profile": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 19,
+      "max_center_compatible_actions": 6,
+      "necessary_schedules": 1920,
+      "example_price_profile": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 20,
+      "max_center_compatible_actions": 2,
+      "necessary_schedules": 5760,
+      "example_price_profile": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 21,
+      "max_center_compatible_actions": 1,
+      "necessary_schedules": 11520,
+      "example_price_profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "hard_region": {
+    "gate_sha256": "c915cdd188e3185bce96efdccd471ddc72c3d8ae839364a61d13cc3594b5bf9f",
+    "minimum_states_per_named_slice": 324832690475425998,
+    "max_states_per_schedule": 24883200,
+    "necessary_schedules_per_named_slice": 13054297296,
+    "rows": [
+      {
+        "runs": 8,
+        "first_board": 0,
+        "max_states_per_schedule": 24883200,
+        "example_price_profile": [
+          1,
+          6,
+          1,
+          6,
+          1,
+          1,
+          1,
+          4
+        ],
+        "necessary_schedules_for_minimum_hard_region": 13054297296
+      },
+      {
+        "runs": 9,
+        "first_board": 0,
+        "max_states_per_schedule": 7717284,
+        "example_price_profile": [
+          1,
+          7,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 42091581764
+      },
+      {
+        "runs": 10,
+        "first_board": 0,
+        "max_states_per_schedule": 2000160,
+        "example_price_profile": [
+          1,
+          6,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 162403352970
+      },
+      {
+        "runs": 11,
+        "first_board": 0,
+        "max_states_per_schedule": 518400,
+        "example_price_profile": [
+          1,
+          6,
+          1,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 626606270208
+      },
+      {
+        "runs": 12,
+        "first_board": 0,
+        "max_states_per_schedule": 133344,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          1,
+          4
+        ],
+        "necessary_schedules_for_minimum_hard_region": 2436050294543
+      },
+      {
+        "runs": 13,
+        "first_board": 0,
+        "max_states_per_schedule": 34560,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          6,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 9399094053109
+      },
+      {
+        "runs": 14,
+        "first_board": 0,
+        "max_states_per_schedule": 7056,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          4
+        ],
+        "necessary_schedules_for_minimum_hard_region": 46036379035633
+      },
+      {
+        "runs": 15,
+        "first_board": 0,
+        "max_states_per_schedule": 2778,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 116930414138023
+      },
+      {
+        "runs": 16,
+        "first_board": 0,
+        "max_states_per_schedule": 720,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 451156514549203
+      },
+      {
+        "runs": 17,
+        "first_board": 0,
+        "max_states_per_schedule": 147,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 2209746193710381
+      },
+      {
+        "runs": 18,
+        "first_board": 0,
+        "max_states_per_schedule": 48,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        "necessary_schedules_for_minimum_hard_region": 6767347718238042
+      },
+      {
+        "runs": 19,
+        "first_board": 0,
+        "max_states_per_schedule": 6,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "necessary_schedules_for_minimum_hard_region": 54138781745904333
+      },
+      {
+        "runs": 20,
+        "first_board": 0,
+        "max_states_per_schedule": 2,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "necessary_schedules_for_minimum_hard_region": 162416345237712999
+      },
+      {
+        "runs": 21,
+        "first_board": 0,
+        "max_states_per_schedule": 1,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 324832690475425998
+      },
+      {
+        "runs": 8,
+        "first_board": 1,
+        "max_states_per_schedule": 24883200,
+        "example_price_profile": [
+          6,
+          1,
+          6,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 13054297296
+      },
+      {
+        "runs": 9,
+        "first_board": 1,
+        "max_states_per_schedule": 7717284,
+        "example_price_profile": [
+          7,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 42091581764
+      },
+      {
+        "runs": 10,
+        "first_board": 1,
+        "max_states_per_schedule": 2000160,
+        "example_price_profile": [
+          6,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 162403352970
+      },
+      {
+        "runs": 11,
+        "first_board": 1,
+        "max_states_per_schedule": 518400,
+        "example_price_profile": [
+          6,
+          1,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 626606270208
+      },
+      {
+        "runs": 12,
+        "first_board": 1,
+        "max_states_per_schedule": 133344,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          7,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 2436050294543
+      },
+      {
+        "runs": 13,
+        "first_board": 1,
+        "max_states_per_schedule": 34560,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1,
+          4
+        ],
+        "necessary_schedules_for_minimum_hard_region": 9399094053109
+      },
+      {
+        "runs": 14,
+        "first_board": 1,
+        "max_states_per_schedule": 7056,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          5,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 46036379035633
+      },
+      {
+        "runs": 15,
+        "first_board": 1,
+        "max_states_per_schedule": 2778,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 116930414138023
+      },
+      {
+        "runs": 16,
+        "first_board": 1,
+        "max_states_per_schedule": 720,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 451156514549203
+      },
+      {
+        "runs": 17,
+        "first_board": 1,
+        "max_states_per_schedule": 147,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 2209746193710381
+      },
+      {
+        "runs": 18,
+        "first_board": 1,
+        "max_states_per_schedule": 48,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 6767347718238042
+      },
+      {
+        "runs": 19,
+        "first_board": 1,
+        "max_states_per_schedule": 6,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "necessary_schedules_for_minimum_hard_region": 54138781745904333
+      },
+      {
+        "runs": 20,
+        "first_board": 1,
+        "max_states_per_schedule": 2,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "necessary_schedules_for_minimum_hard_region": 162416345237712999
+      },
+      {
+        "runs": 21,
+        "first_board": 1,
+        "max_states_per_schedule": 1,
+        "example_price_profile": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "necessary_schedules_for_minimum_hard_region": 324832690475425998
+      }
+    ]
+  },
+  "price_flexible_trits": {
+    "fixed_edge_state_cap": 4257792000,
+    "states_per_trit_schedule_upper": 4257792000,
+    "necessary_schedules_per_named_slice": 76291348,
+    "rows": [
+      {
+        "runs": 8,
+        "first_board": 0,
+        "price_sum_upper": 54363236134,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 9,
+        "first_board": 0,
+        "price_sum_upper": 29119805548,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 10,
+        "first_board": 0,
+        "price_sum_upper": 10503417573,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 11,
+        "first_board": 0,
+        "price_sum_upper": 3483182936,
+        "states_per_trit_schedule_upper": 3483182936
+      },
+      {
+        "runs": 12,
+        "first_board": 0,
+        "price_sum_upper": 916517560,
+        "states_per_trit_schedule_upper": 916517560
+      },
+      {
+        "runs": 13,
+        "first_board": 0,
+        "price_sum_upper": 212745531,
+        "states_per_trit_schedule_upper": 212745531
+      },
+      {
+        "runs": 14,
+        "first_board": 0,
+        "price_sum_upper": 41926176,
+        "states_per_trit_schedule_upper": 41926176
+      },
+      {
+        "runs": 15,
+        "first_board": 0,
+        "price_sum_upper": 7064379,
+        "states_per_trit_schedule_upper": 7064379
+      },
+      {
+        "runs": 16,
+        "first_board": 0,
+        "price_sum_upper": 1017333,
+        "states_per_trit_schedule_upper": 1017333
+      },
+      {
+        "runs": 17,
+        "first_board": 0,
+        "price_sum_upper": 120632,
+        "states_per_trit_schedule_upper": 120632
+      },
+      {
+        "runs": 18,
+        "first_board": 0,
+        "price_sum_upper": 11551,
+        "states_per_trit_schedule_upper": 11551
+      },
+      {
+        "runs": 19,
+        "first_board": 0,
+        "price_sum_upper": 837,
+        "states_per_trit_schedule_upper": 837
+      },
+      {
+        "runs": 20,
+        "first_board": 0,
+        "price_sum_upper": 41,
+        "states_per_trit_schedule_upper": 41
+      },
+      {
+        "runs": 21,
+        "first_board": 0,
+        "price_sum_upper": 1,
+        "states_per_trit_schedule_upper": 1
+      },
+      {
+        "runs": 8,
+        "first_board": 1,
+        "price_sum_upper": 74808236085,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 9,
+        "first_board": 1,
+        "price_sum_upper": 31163061988,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 10,
+        "first_board": 1,
+        "price_sum_upper": 12279278868,
+        "states_per_trit_schedule_upper": 4257792000
+      },
+      {
+        "runs": 11,
+        "first_board": 1,
+        "price_sum_upper": 3669914786,
+        "states_per_trit_schedule_upper": 3669914786
+      },
+      {
+        "runs": 12,
+        "first_board": 1,
+        "price_sum_upper": 985920935,
+        "states_per_trit_schedule_upper": 985920935
+      },
+      {
+        "runs": 13,
+        "first_board": 1,
+        "price_sum_upper": 220965411,
+        "states_per_trit_schedule_upper": 220965411
+      },
+      {
+        "runs": 14,
+        "first_board": 1,
+        "price_sum_upper": 43085258,
+        "states_per_trit_schedule_upper": 43085258
+      },
+      {
+        "runs": 15,
+        "first_board": 1,
+        "price_sum_upper": 7227339,
+        "states_per_trit_schedule_upper": 7227339
+      },
+      {
+        "runs": 16,
+        "first_board": 1,
+        "price_sum_upper": 1022964,
+        "states_per_trit_schedule_upper": 1022964
+      },
+      {
+        "runs": 17,
+        "first_board": 1,
+        "price_sum_upper": 121592,
+        "states_per_trit_schedule_upper": 121592
+      },
+      {
+        "runs": 18,
+        "first_board": 1,
+        "price_sum_upper": 11551,
+        "states_per_trit_schedule_upper": 11551
+      },
+      {
+        "runs": 19,
+        "first_board": 1,
+        "price_sum_upper": 837,
+        "states_per_trit_schedule_upper": 837
+      },
+      {
+        "runs": 20,
+        "first_board": 1,
+        "price_sum_upper": 41,
+        "states_per_trit_schedule_upper": 41
+      },
+      {
+        "runs": 21,
+        "first_board": 1,
+        "price_sum_upper": 1,
+        "states_per_trit_schedule_upper": 1
+      }
+    ]
+  },
+  "rows": [
+    {
+      "runs": 1,
+      "max_actions_per_schedule": 6107,
+      "necessary_schedules": 2,
+      "profile": [
+        8
+      ]
+    },
+    {
+      "runs": 2,
+      "max_actions_per_schedule": 37295449,
+      "necessary_schedules": 1,
+      "profile": [
+        8,
+        8
+      ]
+    },
+    {
+      "runs": 3,
+      "max_actions_per_schedule": 21438614952,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "runs": 4,
+      "max_actions_per_schedule": 5556444480,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        7,
+        6,
+        1
+      ]
+    },
+    {
+      "runs": 5,
+      "max_actions_per_schedule": 1440115200,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        6,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 6,
+      "max_actions_per_schedule": 373248000,
+      "necessary_schedules": 1,
+      "profile": [
+        6,
+        6,
+        6,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 7,
+      "max_actions_per_schedule": 96007680,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        6,
+        4,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 8,
+      "max_actions_per_schedule": 24883200,
+      "necessary_schedules": 1,
+      "profile": [
+        6,
+        6,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 9,
+      "max_actions_per_schedule": 7717284,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 10,
+      "max_actions_per_schedule": 2000160,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 11,
+      "max_actions_per_schedule": 518400,
+      "necessary_schedules": 1,
+      "profile": [
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 12,
+      "max_actions_per_schedule": 133344,
+      "necessary_schedules": 1,
+      "profile": [
+        7,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 13,
+      "max_actions_per_schedule": 34560,
+      "necessary_schedules": 1,
+      "profile": [
+        6,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 14,
+      "max_actions_per_schedule": 7056,
+      "necessary_schedules": 2,
+      "profile": [
+        5,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 15,
+      "max_actions_per_schedule": 2778,
+      "necessary_schedules": 5,
+      "profile": [
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 16,
+      "max_actions_per_schedule": 720,
+      "necessary_schedules": 16,
+      "profile": [
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 17,
+      "max_actions_per_schedule": 147,
+      "necessary_schedules": 79,
+      "profile": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 18,
+      "max_actions_per_schedule": 48,
+      "necessary_schedules": 240,
+      "profile": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 19,
+      "max_actions_per_schedule": 6,
+      "necessary_schedules": 1920,
+      "profile": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 20,
+      "max_actions_per_schedule": 2,
+      "necessary_schedules": 5760,
+      "profile": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "runs": 21,
+      "max_actions_per_schedule": 1,
+      "necessary_schedules": 11520,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "scope": "fixed body; schedules distinguish frame, initial board, exact prices and trits; no center filtering"
+}

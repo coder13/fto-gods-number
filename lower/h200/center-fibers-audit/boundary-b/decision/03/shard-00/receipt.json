@@ -1,0 +1,80 @@
+{
+  "group": "03",
+  "config": [
+    8,
+    2,
+    3,
+    8,
+    "normal",
+    0,
+    26056,
+    1,
+    7
+  ],
+  "exit": 0,
+  "wall_seconds": 843.836,
+  "model": "18fa93ed998d757e63d214f90a021164755b912419e594690845811365888983",
+  "candidate": "a7d939121eb11d84e13069602d9775c050bf081859359b5e36ee2c23fb32d59d",
+  "engine": "2f5fd200c581dd3e51e355dc6cd116b84de128490c209efd13ec2c17685789c4",
+  "source": {
+    "single_target.cpp": "fa5babc21bb58045c7fa7fd1b43dca6196dc445eafcc4914fd5edc6834acea7f",
+    "single_target.py": "1e6f07823ab27c9ba5dbf14999dc71221a8c14df256247e309895b650a344636",
+    "six_lifted_shell.cpp": "5f159a4e4016be41e9a2d56d3b354e65169f3e8e7329f5a525497a3f45c732ff",
+    "six_mixed_probe.cpp": "51bf71f700d2b6c7474b4aba4b7ae209fe5f3fdbd18fac2fca15a76f21aedbb7",
+    "twist_packed.cpp": "61912fee928214ffe46efe3dcd7c49e00474eed7774fb9a19605149e77f8573e",
+    "six_incidence_counts.hpp": "b8658e1b2bbe841b0d768e60c49dbeda3cd0db8566dc22f95c3d7fd2f32dd5c4",
+    "six_mixed_cycle.hpp": "ae1513b97cf3c3961e8979387f11d2146fc2fb906c624eb64059e7ecc03f09ad",
+    "twist_transform.hpp": "3796d07968aa0a4d65e93b8c3363e4015817b568a67b0a6e4053e149122db98b",
+    "twist_packed.py": "83998cce0127f767ad64f7b2a12f9d0c00cfee9f65efe79ba7e0e110b24ba8b0",
+    "six_mixed.py": "641f9dee0f5eac872e2a4f9f29754001e251ea96a216028b01c3e952f5da3a83",
+    "six_lifts.py": "4ab9b9b4e82bbb388dcf0ad1ffd013a00f252af3690179ed52b05b4289fc6c7e",
+    "six_mixed_witnesses.py": "7ad869dc5cc757dfe2b572355da413160b3ea606b2ab92d3e2f203eca45292b8",
+    "model.py": "0b407963ad6336fa477b2bb99430c0c5fd6a941c2d622dce2dab5a428ac3ccbd",
+    "audit_rows.py": "fd294d3af484905793742ab233a1d9d259f5711fd5b2db0b04f5366ffe4d84ee",
+    "../../lean/Fto/Data.lean": "680c3b0dd5005ae7a9ce7b0ad0aac4bbf252cd70c6c12d4bfbd8f9660ab2ca07",
+    "../../lean/Fto/Generators.lean": "e669fc505538c186b812e25fde4d9b867277d9e7b0042b40b2afd744ceb185fd",
+    "../../upper/convert.py": "ba4573b4dd8d353c0e43760d4a30cd771fb58395a243e9db64e292b38287c9b7",
+    "../../upper/stickers32.py": "fa30e14fce963dcd59c19e9ba328a6ab6725f2ece8055de50889323cfff455c6",
+    "boundary-b/multi.cpp": "8ea8bbabe0be2eabf7e4c3bfa10d68ff56fdb65eeb174ce1ab2b0543ea78c80b",
+    "boundary-b/shared.py": "d8bb9e52e84c35d2ef4060b36f09b6324e5b7580c271b45e8620490a434438c4"
+  },
+  "cases": {
+    "B03.tsv": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+    "B04.tsv": "938906e745824c65cec1f78e66b3eafb7b64c116c1424acbb806bff85ddacf84",
+    "B06.tsv": "13cfc80891b05485bebe7012adb9b46eec08a730aaeba602e2f7c72b0e0ba71a"
+  },
+  "files": {
+    "run.log": "01bdd667540353f1e9667a565fbe8d43c17d7e63dbca1aec2067e798d54a255e",
+    "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "buckets.tsv": "ca6eba99caa79c0713d086a19eef54cb1a1b57f45778c740c93a974183463036"
+  },
+  "verified": {
+    "status": "partial",
+    "depth": 21,
+    "remaining": 3,
+    "completed_buckets": 26056,
+    "checked": [
+      26056,
+      26056,
+      16645
+    ],
+    "hits": {
+      "2": {
+        "id": "B06",
+        "state": "050602070107020403000605030507010003010402060004181a1b221c1e1f192120231d242425262929252426282a27272a2b252629282b2a28272b",
+        "scramble": "5864bc85364ae40be0da8a803",
+        "solution": "a138c1e703c8e3ed0b6bf",
+        "turns": 21,
+        "frame": 2
+      }
+    },
+    "declared_global": [
+      216004539696,
+      57898346017
+    ],
+    "actual_visits": [
+      38978060758,
+      13376351896
+    ]
+  }
+}

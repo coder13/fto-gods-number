@@ -1,0 +1,38 @@
+filter: tied ranks with only long shapes on both sides
+bound 29 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+first long pair 035560605177174277244741241303055605417427142056036363566336530122212147 shape masks 32768 16384
+tied 3805 both long 1026
+draws 1048576 seed 3102 outside 1026 ranks {(7, 7): 1026}
+ranks (7, 7) entrance 7 alternate solved 5
+ranks (7, 7) entrance 7 first solved 1010
+ranks (7, 7) entrance 7 other side solved 11
+tested 1045 endpoints, solved 1026/1026 lengths {20: 1, 22: 4, 23: 6, 24: 19, 25: 63, 26: 128, 27: 203, 28: 292, 29: 310}
+distinct 1026 lengths [(20, 1), (22, 4), (23, 6), (24, 19), (25, 63), (26, 128), (27, 203), (28, 292), (29, 310)] sha256 396809ea370932fa5757cf2e6c46c892d0f0e07f1eadc7bb562617b2f52c1b43
+filter: tied ranks with only long shapes on both sides
+bound 30 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+first long pair 035336663174414472224771471330553053217224211055005065666660503471721724 shape masks 131072 67108864
+no 8+22 ranks 8 8 056505060112727242272427717350036355477411142036353306563606635144412471
+tied 177875 both long 35734
+draws 1048576 seed 3102 outside 35734 ranks {(8, 8): 35734}
+ranks (8, 8) entrance 8 alternate solved 270
+ranks (8, 8) entrance 8 first solved 35195
+ranks (8, 8) entrance 8 other side solved 268
+ranks (8, 8) entrance 9 first solved 1
+tested 36509 endpoints, solved 35734/35734 lengths {20: 1, 21: 3, 22: 10, 23: 54, 24: 216, 25: 661, 26: 1711, 27: 3952, 28: 7094, 29: 10456, 30: 11576}
+distinct 35734 lengths [(20, 1), (21, 3), (22, 10), (23, 54), (24, 216), (25, 661), (26, 1711), (27, 3952), (28, 7094), (29, 10456), (30, 11576)] sha256 e61cc1b8fac13e981295f096ee5fd25d7149202fb1bc033b8ce1e0369250fe3b
+filter: tied ranks with only long shapes on both sides
+bound 31 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+first long pair 056665306144771427272247442336336536717244712600505506553003503412211711 shape masks 25186816 12632064
+tied 278969 both long 2794
+draws 1048576 seed 3102 outside 2794 ranks {(9, 9): 2794}
+ranks (9, 9) entrance 9 alternate solved 41
+ranks (9, 9) entrance 9 first solved 2749
+ranks (9, 9) entrance 9 other side solved 4
+tested 2856 endpoints, solved 2794/2794 lengths {24: 5, 25: 20, 26: 51, 27: 139, 28: 297, 29: 597, 30: 816, 31: 869}
+distinct 2794 lengths [(24, 5), (25, 20), (26, 51), (27, 139), (28, 297), (29, 597), (30, 816), (31, 869)] sha256 7ded48660af46e82967431f864561d9b9ef73173e2f93f0604817e9b0b0060d5

@@ -1,0 +1,18 @@
+k29-9 tested 36062 verified 21926 misses 5808 hit sha256 c32110f653309b74b2355f3e110fe75a52bd40bedf411f5f3b3cc363efd8197e
+k29-10 tested 45227 verified 16728 misses 11006 hit sha256 41c6b1294d8cabb0315cd8b22fd2c214b8c82d08fcb0d3411515307b8add4697
+k30-9 tested 29381 verified 26789 misses 945 hit sha256 7e0638a49a0a2f505eb61bdf4448fab175a1f6222a44dbff675744b17577381d
+k30-10 tested 35707 verified 25469 misses 2265 hit sha256 cc4a7deb827653241f7145d63315b8d720bece10e544433fb32bf3acf7d9ce7a
+k31-9 tested 27736 verified 27338 misses 396 hit sha256 213aeb1160a12732e03040ef7a8204edc60f2f53fd6fc0fc5040f9c4daebc2ba
+k31-10 tested 28656 verified 27710 misses 24 hit sha256 3755838395947c6579d19cb7d478645f55f0c5db915edf15cb0b252a7b8bbd6e
+hard1 tested 9163 verified 8979 misses 2806 hit sha256 5c15d2938286d0dbfe79d88a8ffb77eed69664098b61a66fd1baa30f41e82b03
+hard256 tested 9216 verified 9000 misses 2785 hit sha256 fc80f60093817701ec7d58c7357cfca49b6e27c8a515753678f9f044fc539b7a
+free9 tested 146 verified 0 misses 2785 hit sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+remaining ordinary ranks [((9, 9), 1), ((9, 10), 124), ((10, 10), 2660)]
+free10 tested 3373 verified 2785 misses 0 hit sha256 6dcc2ce47f95168b212f1a6e4bc3386dd510970955be016ec684a10b680af5ec
+left30 tested 5810 verified 2785 misses 0 hit sha256 012acd146c1aeaac2861a05a957bdf312ca13689db0c3129d927c5e463591fa4
+left29 tested 15688 verified 2785 misses 0 hit sha256 37676a91ff2fead9dbfcd9da6dd667bf716a621cb678f50e4e89f2699fb63f5c
+distinct 2785 lengths [(24, 3), (25, 23), (26, 64), (27, 223), (28, 645), (29, 1827)] geometric and native replay passed
+budget 29 nine missing 5808 ten missing 11006 both missing 2379 either works 25355
+budget 30 nine missing 945 ten missing 2265 both missing 74 either works 27660
+budget 31 nine missing 396 ten missing 24 both missing 0 either works 27734
+fallback words 2785 sha256 37676a91ff2fead9dbfcd9da6dd667bf716a621cb678f50e4e89f2699fb63f5c

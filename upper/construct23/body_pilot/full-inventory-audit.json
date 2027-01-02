@@ -1,0 +1,216 @@
+{
+  "inventory_sha256": {
+    "lower/h200/results/global-return-completed.tsv": "4945d937807b42aee12e3710c9f5dd1c708f475c7c1f102e7e7e819067c39bd2",
+    "lower/h200/results/family-wave/seams-additional.txt": "3627eb5ccf0bd113fe6ba308a4161dacd096edf6fed29f943ea3b005ad8c4991"
+  },
+  "complete_body_orbits": 3213,
+  "local_source_bodies_already_complete": 0,
+  "near_candidates_already_complete": 29,
+  "near_candidates": 29,
+  "groups": {
+    "body6576": {
+      "bodies": 1,
+      "already_complete_bodies": 0,
+      "details": [
+        {
+          "name": "6576",
+          "prior": null,
+          "orbits": 11520,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 11520
+        }
+      ],
+      "new_orbits": 11520
+    },
+    "neighbors": {
+      "bodies": 4,
+      "already_complete_bodies": 0,
+      "details": [
+        {
+          "name": "neighbor6576-prefix5",
+          "prior": null,
+          "orbits": 4771,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 4771
+        },
+        {
+          "name": "neighbor-rank1",
+          "prior": null,
+          "orbits": 5799,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 5799
+        },
+        {
+          "name": "neighbor-rank2",
+          "prior": null,
+          "orbits": 5069,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 5069
+        },
+        {
+          "name": "neighbor-rank3",
+          "prior": null,
+          "orbits": 5801,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 5801
+        }
+      ],
+      "new_orbits": 21440
+    },
+    "heldout": {
+      "bodies": 1,
+      "already_complete_bodies": 0,
+      "details": [
+        {
+          "name": "heldout204",
+          "prior": null,
+          "orbits": 10558,
+          "local_frozen_overlap": 0,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 0,
+          "gap_row": null,
+          "new_orbits": 10558
+        }
+      ],
+      "new_orbits": 10558
+    },
+    "multi": {
+      "bodies": 1,
+      "already_complete_bodies": 1,
+      "details": [
+        {
+          "name": "multi-parent-run",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        }
+      ],
+      "new_orbits": 0
+    },
+    "one_turn": {
+      "bodies": 6,
+      "already_complete_bodies": 5,
+      "details": [
+        {
+          "name": "0",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "1",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "2",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "3",
+          "prior": null,
+          "orbits": 11520,
+          "local_frozen_overlap": 11520,
+          "global_overlap": 0,
+          "gap_baseline_overlap": 11519,
+          "gap_row": 212,
+          "new_orbits": 0
+        },
+        {
+          "name": "4",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "5",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        }
+      ],
+      "new_orbits": 0
+    },
+    "two_entry": {
+      "bodies": 12,
+      "already_complete_bodies": 12,
+      "details": [
+        {
+          "name": "0",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "1",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "16",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "22",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "24",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "3",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "5",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "10",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "17",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "18",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "6",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        },
+        {
+          "name": "7",
+          "prior": "global-return-completed.tsv",
+          "new_orbits": 0
+        }
+      ],
+      "new_orbits": 0
+    }
+  },
+  "scope": "Upper bound on novelty relative to complete-body inventories, the pinned gap baseline and listed hits, residual indexed, panels and Global universe. Bodies absent from the gap index may have other coverage. Inventory completion is an input assumption; live inventories excluded.",
+  "seconds": 46.003
+}

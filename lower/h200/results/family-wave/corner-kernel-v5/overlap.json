@@ -1,0 +1,17 @@
+{
+  "new_vs_base": 3,
+  "overlap_firstpass": 3,
+  "overlap_refresh": 0,
+  "fresh_vs_these": 0,
+  "sha256": {
+    "corners.tsv.gz": "836d0fe618cbfdef958b13843406e29779104c7fa8caac274f802d4f383a253f",
+    "firstpass.tsv.gz": "f27a422a17eced4d65b603b73160a2e455797cdb0c4aa13005f119974931a570",
+    "generators.tsv": "e2603da38133ac4a1c86bc843302c274665f374864618bbf098b74373f797cb1",
+    "kernel-report.json": "0f9d8648cd9e6b96001cde9a2d876ac5220333a5cdf4a71e5c6651d80eac92ff",
+    "rewrite-report.json": "1961925fbea553f01c074c40bc96a6eb1c9a57d90c87d0858053638ac01ef409",
+    "target-hits.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "targets.tsv": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "transfer.json": "71c0147cdc142e5071413f3144f0dd8592bdc4efc4b3c716ffdf476a7f63d90c",
+    "witnesses.tsv.gz": "504e7ad9165a1711576afb0c04733335210e2f70878c9085837ad955e73e8722"
+  }
+}

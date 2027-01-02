@@ -1,0 +1,92 @@
+{
+  "raw_guarded_tuples": 16,
+  "distinct_guarded_actions": 8,
+  "reductions": [
+    {
+      "triple": "078",
+      "equal_B_turn": "7"
+    },
+    {
+      "triple": "0f8",
+      "equal_B_turn": "f"
+    },
+    {
+      "triple": "169",
+      "equal_B_turn": "6"
+    },
+    {
+      "triple": "1e9",
+      "equal_B_turn": "e"
+    },
+    {
+      "triple": "23a",
+      "equal_B_turn": "3"
+    },
+    {
+      "triple": "2ba",
+      "equal_B_turn": "b"
+    },
+    {
+      "triple": "54d",
+      "equal_B_turn": "4"
+    },
+    {
+      "triple": "5cd",
+      "equal_B_turn": "c"
+    }
+  ],
+  "source_count": 15,
+  "B_order": 933120,
+  "B_diameter": 11,
+  "source_signature_count": 15,
+  "baseline_price_histogram": {
+    "5": 1,
+    "6": 8,
+    "7": 48,
+    "8": 288,
+    "9": 1728,
+    "10": 9910,
+    "11": 51920,
+    "12": 220783,
+    "13": 484499,
+    "14": 190468,
+    "15": 141001,
+    "16": 725344,
+    "17": 3081554,
+    "18": 6726538,
+    "19": 2327864,
+    "20": 34398,
+    "21": 448
+  },
+  "baseline_distinct": {
+    "21": 13996800,
+    "23": 13996800
+  },
+  "incremental_distinct": {
+    "21": 0,
+    "23": 0
+  },
+  "price_improvements": {
+    "21": 0,
+    "23": 0
+  },
+  "union_distinct": {
+    "21": 13996800,
+    "23": 13996800
+  },
+  "slice_population": 1019744590233600000,
+  "remaining": {
+    "21": 1019744590219603200,
+    "23": 1019744590219603200
+  },
+  "input_sha256": {
+    "ProjectedPalette.lean": "ad2f618805cc5217a3f21354986ae2ffc25fcce3f191e1e964d1d53a7bd1875d",
+    "Data.lean": "680c3b0dd5005ae7a9ce7b0ad0aac4bbf252cd70c6c12d4bfbd8f9660ab2ca07",
+    "Symmetry.lean": "9eb80808738f010661551c68ff29d45460472aef6a44064e07fb06a8a032db24",
+    "ProjectedDouble.lean": "b1e899ca222bba0d91d209478deec67027a6fc9b8bd92ec34ae9d3602de2b720",
+    "global-checker-guard-selected-slices.json": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd"
+  },
+  "native_log": "raw=7060480 guard=16 distinct=8",
+  "seconds": 3.779,
+  "scope": "Decoded slice 12, 15 pinned sources, a guard-preserving short triple then any B suffix, with the common five-turn access charged. All accepted triples equal one B turn as full site permutations. The baseline already includes each full B orbit. This does not cover arbitrary words on both sides of the forced internal triple."
+}

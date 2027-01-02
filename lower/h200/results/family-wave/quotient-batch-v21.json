@@ -1,0 +1,24 @@
+{
+  "rows": 24937,
+  "archive_read_s": 0.08028504200046882,
+  "python_setup_s": 0.14816879199952382,
+  "seconds": {
+    "python": [
+      0.03856637500030047,
+      0.03936279099980311,
+      0.0389078750004046
+    ],
+    "native": [
+      0.36441054199985956,
+      0.008991582999442471,
+      0.009704291000161902
+    ]
+  },
+  "median_s": {
+    "python": 0.0389078750004046,
+    "native": 0.009704291000161902
+  },
+  "output_sha256": "780b3ba92efc3307b22c30e3ac77a7a54d9f50b008276675c7dd57bc87048784",
+  "symmetry_controls": 64,
+  "scope": "Exact canonical key, chosen symmetry and stabilizer on frozen verified pairs 00, 01, 38. Timings include native process and file I/O, exclude archive read, setup and compilation. No new coverage."
+}

@@ -1,0 +1,4 @@
+single-cycle words 2784 best length counts Counter({10: 768, 11: 64, 12: 48}) symmetries 48
+inverse and symmetry classes 9
+previous length, new length [((21, 20), 48), ((22, 19), 96), ((23, 16), 96), ((23, 19), 64), ((23, 20), 288), ((23, 21), 32)]
+strictly shorter 624 of 624 at most 21 624

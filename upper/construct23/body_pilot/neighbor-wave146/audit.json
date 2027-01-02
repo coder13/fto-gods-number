@@ -1,0 +1,10 @@
+{
+  "row": 491,
+  "ledger_sha256": "350a367eb759456e001064731e7d3eaed45a3398eba89a8500cb7c6dece77792",
+  "transferred": 11491,
+  "direct": 29,
+  "indexed_gaps": 34,
+  "new_indexed": 28,
+  "prior_indexed": 6,
+  "scope": "Full fixed-body ledger; indexed overlap removed. Other partial coverage may exist."
+}

@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "family_wave_projected_join.cpp": "f02d176bdd4cf6a54d73efeb038fd4a1d5bb6da8e86ce0f8cbcf30eec915b9f2",
+    "family_wave_projected_join.py": "43cafe0e7830f0f6e0f78509bb742452588b1f2f8d950b7f00f79be9c843d8c8",
+    "single_target.cpp": "fa5babc21bb58045c7fa7fd1b43dca6196dc445eafcc4914fd5edc6834acea7f",
+    "single_target.py": "1e6f07823ab27c9ba5dbf14999dc71221a8c14df256247e309895b650a344636",
+    "six_lifted_shell.cpp": "5f159a4e4016be41e9a2d56d3b354e65169f3e8e7329f5a525497a3f45c732ff",
+    "six_mixed_probe.cpp": "51bf71f700d2b6c7474b4aba4b7ae209fe5f3fdbd18fac2fca15a76f21aedbb7",
+    "twist_packed.cpp": "61912fee928214ffe46efe3dcd7c49e00474eed7774fb9a19605149e77f8573e",
+    "six_incidence_counts.hpp": "b8658e1b2bbe841b0d768e60c49dbeda3cd0db8566dc22f95c3d7fd2f32dd5c4",
+    "six_mixed_cycle.hpp": "ae1513b97cf3c3961e8979387f11d2146fc2fb906c624eb64059e7ecc03f09ad",
+    "twist_transform.hpp": "3796d07968aa0a4d65e93b8c3363e4015817b568a67b0a6e4053e149122db98b"
+  },
+  "model_sha256": "18fa93ed998d757e63d214f90a021164755b912419e594690845811365888983",
+  "verification": "13 full-site joins and dual-model replays verified",
+  "exclusion": "results/global-checker-target-ownership-v1/body6576-refresh/union.tsv.gz"
+}

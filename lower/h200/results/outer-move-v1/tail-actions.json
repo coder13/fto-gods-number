@@ -1,0 +1,59 @@
+{
+  "trace_words": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384
+  ],
+  "distinct_actions_by_distance": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    448336,
+    5772408
+  ],
+  "rows": [
+    {
+      "max_trailing_moves": 0,
+      "orbit_upper": 396947848157489844,
+      "fraction_upper": 0.000606642122910425
+    },
+    {
+      "max_trailing_moves": 1,
+      "orbit_upper": 1974188623853784820,
+      "fraction_upper": 0.0030170864594915503
+    },
+    {
+      "max_trailing_moves": 2,
+      "orbit_upper": 6551702204022966836,
+      "fraction_upper": 0.010012747397860932
+    },
+    {
+      "max_trailing_moves": 3,
+      "orbit_upper": 18937601337694704692,
+      "fraction_upper": 0.028941702875215983
+    },
+    {
+      "max_trailing_moves": 4,
+      "orbit_upper": 52299586580143268660,
+      "fraction_upper": 0.07992770933910665
+    },
+    {
+      "max_trailing_moves": 5,
+      "orbit_upper": 160823818189276370548,
+      "fraction_upper": 0.2457816635957546
+    },
+    {
+      "max_trailing_moves": 6,
+      "orbit_upper": 712987495472871387220,
+      "fraction_upper": 1
+    }
+  ],
+  "seconds": 1.624,
+  "scope": "Labelled tail actions, used with the equivariant outer-path architecture. Each tail can be replaced by a shortest labelled action representative. Frozen census and group checks remain native."
+}

@@ -1,0 +1,29 @@
+{
+  "edge_source": "frozen panel 22/0",
+  "named_slice": 0,
+  "named_partition": 6335,
+  "fixed_side": 1,
+  "fixed_palette": "27282a272b282a272b2a2b28",
+  "fixed_sites": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "edge": "23201e191c1a1b21221d181f",
+  "paired_group": 576,
+  "edge_stabilizer": 1,
+  "opposite_palettes": 369600,
+  "corners": 11520,
+  "population": 4257792000,
+  "manifest_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "named_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd"
+}

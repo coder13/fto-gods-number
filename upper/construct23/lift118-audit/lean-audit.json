@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Part0.lean",
+    "sha256": "9cae69ea0a1352b9416c179c87335070f37857fafa56c92e8637e898622a219e",
+    "seconds": 0.447,
+    "output": "'Fto.Construct23.Lift118.Part0.receipt87' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part1.lean",
+    "sha256": "aa3ca7b3488bbb6a27a48fe31ea90dbc5fdb8594ed79b2dbf76db2fc75926d83",
+    "seconds": 0.47,
+    "output": "'Fto.Construct23.Lift118.Part1.receipt106' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part2.lean",
+    "sha256": "f22cfeb9f742a22cdfca6c0d7ff069d429af79fdfa94e3342b940a3a89e38802",
+    "seconds": 0.336,
+    "output": "'Fto.Construct23.Lift118.Part2.receipt273' depends on axioms: [propext, Quot.sound]"
+  }
+]

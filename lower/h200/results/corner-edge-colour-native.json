@@ -1,0 +1,201 @@
+{
+  "samples_per_depth": 256,
+  "seed": 230032,
+  "symmetries": 16,
+  "independent_shallow_depth": 3,
+  "table_sha256": "b60e2a681a0f4fdb0a52b74875603fc7493841caa9a8b176c6930ba0575aa1fd",
+  "entries": 30412800,
+  "columns": [
+    "corner-edge-colour",
+    "edge-centre",
+    "maximum"
+  ],
+  "depths": {
+    "16": {
+      "pruned": [
+        64,
+        123,
+        150
+      ],
+      "strict_over_edge_center": 27,
+      "maxima": [
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "search_probe": null,
+  "native_probe": {
+    "starts": 50000,
+    "start_depth": 15,
+    "last_depth": 18,
+    "symmetries": 16,
+    "runs": [
+      {
+        "mode": 0,
+        "combined": false,
+        "nodes": [
+          50000,
+          646860,
+          4405038,
+          67618
+        ],
+        "checks": 16036522,
+        "seconds": 1.92385,
+        "cpu_seconds": 1.92365
+      },
+      {
+        "mode": 3,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 2.03252,
+        "cpu_seconds": 2.03218
+      },
+      {
+        "mode": 5,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          53350
+        ],
+        "checks": 13992213,
+        "seconds": 1.98266,
+        "cpu_seconds": 1.98016
+      },
+      {
+        "mode": 6,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 1.97056,
+        "cpu_seconds": 1.96567
+      },
+      {
+        "mode": 6,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 1.97966,
+        "cpu_seconds": 1.95071
+      },
+      {
+        "mode": 5,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          53350
+        ],
+        "checks": 13992213,
+        "seconds": 1.92688,
+        "cpu_seconds": 1.92362
+      },
+      {
+        "mode": 3,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 1.93736,
+        "cpu_seconds": 1.9368
+      },
+      {
+        "mode": 0,
+        "combined": false,
+        "nodes": [
+          50000,
+          646860,
+          4405038,
+          67618
+        ],
+        "checks": 16036522,
+        "seconds": 2.07435,
+        "cpu_seconds": 2.02069
+      },
+      {
+        "mode": 0,
+        "combined": false,
+        "nodes": [
+          50000,
+          646860,
+          4405038,
+          67618
+        ],
+        "checks": 16036522,
+        "seconds": 1.98529,
+        "cpu_seconds": 1.97947
+      },
+      {
+        "mode": 5,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          53350
+        ],
+        "checks": 13992213,
+        "seconds": 1.96404,
+        "cpu_seconds": 1.9502
+      },
+      {
+        "mode": 6,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 1.9485,
+        "cpu_seconds": 1.94134
+      },
+      {
+        "mode": 3,
+        "combined": true,
+        "nodes": [
+          50000,
+          646860,
+          3219414,
+          1428
+        ],
+        "checks": 13992213,
+        "seconds": 2.1342,
+        "cpu_seconds": 2.11002
+      }
+    ],
+    "modes": {
+      "0": "edge-centre only",
+      "3": "corner at depths 15\u201317",
+      "5": "corner at depth 16 only",
+      "6": "corner at depths 16\u201317"
+    },
+    "scope": "Native bounded DFS harness. Times exclude compilation and table construction."
+  },
+  "scope": "Sampled walk pruning only. Both projections use all solved frames."
+}

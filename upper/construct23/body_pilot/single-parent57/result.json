@@ -1,0 +1,12 @@
+{
+  "covered": 11520,
+  "unknown": 0,
+  "source_rows": 11520,
+  "parents": 1,
+  "prefix_depth": 0,
+  "per_parent_hits": {
+    "57": 11520
+  },
+  "seconds": 1.869,
+  "scope": "Geometry-selected adjacent parents; cached source generation excluded. No direct search."
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "All solutions with a nonidentity edge-only final suffix, arbitrary prefix, and at most 23 turns. Upper bound on distinct starting states.",
+  "inventory_sha256": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+  "exact_edge_distances_through_12": {
+    "0": 1,
+    "8": 40,
+    "9": 72,
+    "10": 36,
+    "11": 12,
+    "12": 1464
+  },
+  "remaining_edge_states": 239499175,
+  "normal_word_counts": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872,
+    58600166661292032
+  ],
+  "one_frame_upper": 45030314544602051295,
+  "all_12_frames_upper": 540363774535224615540,
+  "legal_population": 376897600550338560000000,
+  "fraction_upper": 0.0014337150826808022,
+  "caveat": "Does not bound solutions without such a suffix."
+}

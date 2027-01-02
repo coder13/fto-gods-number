@@ -1,0 +1,46 @@
+[
+  {
+    "name": "6",
+    "body": "1821201c1d1b221f1e23191a25242926252526242427272728282a292926282b2b2b2a2a",
+    "budget": 23,
+    "extension_products": 77547,
+    "extension_distinct": 10855,
+    "six_plus_extension": 11347,
+    "new23": 1639,
+    "cost_hist": {
+      "18": 8,
+      "19": 24,
+      "20": 194,
+      "21": 1069,
+      "22": 4724,
+      "23": 5328
+    },
+    "holes": 173,
+    "le21": 1295,
+    "ledger_sha256": "90f84540d21fa17f42dac5967e02fef8a57b982bab3243c0316f0d2330df65c0",
+    "dual_replayed": 11347,
+    "example": "15\t22\t39d2d09e736cf0590cf20c"
+  },
+  {
+    "name": "23",
+    "body": "231a1c1920181d21221b1f1e2529242429252626242727282b2a282926252a272a282b2b",
+    "budget": 23,
+    "extension_products": 62958,
+    "extension_distinct": 10760,
+    "six_plus_extension": 11285,
+    "new23": 1464,
+    "cost_hist": {
+      "18": 2,
+      "19": 20,
+      "20": 171,
+      "21": 924,
+      "22": 4450,
+      "23": 5718
+    },
+    "holes": 235,
+    "le21": 1117,
+    "ledger_sha256": "3f2b1dbcdf7fefbe73759c0c57887a9e41e0205b89c98d03a4c097201747fb5a",
+    "dual_replayed": 11285,
+    "example": "7\t21\ted7d05820ef3740a9034f"
+  }
+]

@@ -1,6 +1,16 @@
 # Full FTO God's-Number Foundation Spec
 
-Last updated 2027-01-01.
+Last updated 2027-01-02.
+
+## Progress ledger for the research archive
+
+**Completed.** [The guide](docs/research/README.md) and [experiment register](docs/research/experiments.md) connect both bounds, the B03 exception, checkerboard searches, candidate tests and scaling experiments to their evidence. The worker manual and shared native code moved to [docs/worker.md](docs/worker.md) and [native](native/README.md). Earlier entries below retain their historical scope.
+
+**In progress.** The working interval is 23–32 with the recorded native assumptions. The original uniform 2 + 21 proposal fails on B03. The single-orbit bypass leaves a universal supply obligation.
+
+**Next.** Test [interacting exceptions and state-dependent routes](docs/research/open.md) with exact costs and explicit uncovered sets. Continue treating 24 as an open possibility.
+
+**Acceptance checks.** Run the [archived replays](docs/research/verify.md), the [CPU tests](native/README.md) and `python3 docs/research/catalogue.py --check` from the root. Recheck the mathematical scope when a new result supersedes a historical entry.
 
 This repository is a native C++17/CUDA research workbench for regular
 Face-Turning Octahedron (FTO) God's-number work. The computer-assisted upper bound is 32.
@@ -43,6 +53,336 @@ alone supplies no completion date or new upper bound.
 
 ## Lower-bound progress
 
+**Shared endings, 31 December.** [One lookup for eight turns](lower/h200/family_wave_strip.md)
+adds 76,633 complete checkerboard blocks beyond the previous search on
+the same two lists. Lean checks the entry lengths and 1,695 identities.
+Native code verifies the finish and checks overlap. These blocks cross
+ordinary families. The sample gives no global coverage guarantee and
+does not change either bound.
+
+**Shorter checkerboard entries, 31 December.** [Eight continuations](lower/h200/family_wave_fold.md)
+share one replay per input list. The batch and separate scans agreed
+on 230,034,313 touched blocks. Entry replacements on one continuation
+complete another 12,352 blocks. Lean checks the 24,736 entries and
+1,683 universal identities. Native code checks the subgroup coverage.
+Run `python3 -B family_wave_fold.py --lean` in `lower/h200`. No bound change.
+
+**Shared finishing tables, 31 December.** The [10 + 13 comparison](lower/h200/global-checker-meet.md)
+found solutions for 135 of 5,206 candidates, leaving 5,071 in this sample.
+Lean checked 86,637 representatives including incidental matches. Native
+overlap checks add 4,131,636 positions to the explicit panel ledger and
+no complete family. Two path counts exclude any fixed list of at most
+28 edge orbits for this split. Lean proves the conditional arithmetic.
+Run `python3 -B global_checker_demand_meet.py --ledger` in `lower/h200`.
+The lower bound stays at 23.
+
+**One-class distances, 31 December.** [Counting each face class separately](lower/h200/global-checker-demand.md)
+gives an exact one-class census on all positions. The largest sum is 14.
+In the 32,111 families requiring seven of each, the native scan found
+96 positions reaching 14. The 5,206 high-symmetry candidates without
+prior answers in this selection survived a grouped search through 15.
+Lean checks the synchronization rule, arithmetic and eight solutions.
+The exclusions are native. See the note for the reproducible checks.
+The filter cannot prune the first nine turns at 23. Next seek common
+finishes before expanding those prefixes. No lower-bound change.
+
+**All 81 edge settings, 31 December.** [Two-entry coverage](lower/h200/family_wave_offsets.md)
+counts which centre colourings can close a block for each corner shift.
+On two existing batches the shortcuts fill 460,470,914 gaps and complete
+272 more blocks. Lean checks 8,052 conditional rules and 283 solutions.
+Run `python3 -B family_wave_offsets.py --lean` from `lower/h200`.
+The pair census and block counts are native checks. No bound change.
+
+**Conditional shortcuts, 31 December.** [Two finishes on fixed edges](lower/h200/family_wave_dual.md)
+repair 13,602,985 of 2,552,785,805 gaps and add 192 complete slices.
+Two puzzle models replayed the completions. Lean checked 291 rules,
+201 final shortcut solutions and one complete list of 11,520 answers.
+Run `python3 -B family_wave_dual.py --lean` from `lower/h200`.
+These slices cross ordinary family boundaries. No bound change.
+
+**Corner-normalized centres, 31 December.** [The full census](lower/h200/global-checker-panels.md)
+factors into 31 products. A direct physical check of all 3,186,388 classes
+with stabilizer order at least four found no duplicates. The completed
+families and five replayed solution sources cover 37,867 of these classes.
+The uncredited 3,148,521 are candidates. One product accounts for 99.998%
+of all classes. Next seek shared coverage for its unrestricted centre rows.
+See the note for the native and Lean checks. No lower-bound change.
+
+**Double-centre screen, 31 December.** [Four checkerboard orders](lower/h200/global-checker-double.md)
+through eight middle turns cover 21,186,033 classes out of 4,790,107,248
+in one special subset. After the complete-family snapshot and 75 separate
+positive replays, 1,387 candidates of order at least four remain in this
+sample, including 82 of order six. Both native variants agree. Lean checks
+the algebra, conditional arithmetic, 101 legal distinct starts and the 75
+solutions. Run the reproduction commands in the note. No lower-bound change.
+
+**Eight continuations in both orders, 31 December.** [Batched replay](lower/h200/family_wave_fan.md)
+finishes 212,933 of 472,822,292 checkerboard blocks touched. Including
+partial blocks gives at least 367,094,771,703,582 distinct position
+orbits within this sample. The direct controls agree. With either
+final class, complete blocks through prefix length 15 alone cannot
+prove 23. The native totals remain external to Lean.
+
+**Same-class ends, 31 December.** [Three target rows](lower/h200/global-checker-same.md)
+expose a gap in every one of the 1,324,646,400 aligned edge and first
+colour groups through eight middle turns in AA, even before charging
+for the ends. This includes ties. Two enumerations on the free edges
+agree. The all-edge probe run took 11.63 seconds on one Bespin CPU
+thread. Reproduce with `python3 -B global_checker_same_test.py --full --direct`
+in `lower/h200` and `lake build Fto.Lower.GlobalCheckerSame` in `lean`.
+Lean checks identities and the supplied mask arithmetic. Next test the
+opposite-centre subset across all four orders. No lower-bound change.
+
+**Fixed-edge finishes, 31 December.** [Shared misses](lower/h200/family_wave_slice.md)
+reduce 6,195,121 tail pairs to 109,125 for anchors on the same edge.
+Two replayed lists give 321,305 complete blocks. Their positions may
+overlap earlier work. Even with both final classes, whole blocks alone
+through 15 prefix turns can cover at most 47.46% under the charge
+hypotheses. Check via `python3 -B family_wave_slice.py` in `lower/h200`.
+
+**Paired arrivals, 31 December.** [Combining two routes and grouping
+twelve colour choices](lower/h200/global-checker-arrivals.md) guarantees
+at least 116,531,917,796,031,839,108 positions through 23 (0.371025%).
+The same data guarantee at least 570,334,520,438 complete B blocks.
+These counts overlap. Both DFS variants agree through eight middle
+turns. Rerun `python3 -B global_checker_arrivals_test.py --full --direct`
+in `lower/h200` and `lake build Fto.Lower.GlobalCheckerArrivals` in
+`lean`. Lean checks conditional counts. The census and sector argument
+remain external. Next investigate shared structure for many entries.
+Named families stay at 11,884 complete and the lower bound at 23.
+
+**Corner probes, 31 December.** The [two-group screen](lower/h200/family_wave_gate.md)
+tested six corner arrangements across 1,135,411,200 families on one edge.
+The fifth check excluded complete coverage by these routes throughout
+the panel. Two full scans agreed on the requested masks. Lean proves
+the general test and counting bound. Recheck the native summaries with
+`python3 -B family_wave_gate.py` in `lower/h200`. No new lower bound.
+
+**Edge setups and route limits, 31 December.** The [edge test](lower/h200/global-checker-limits.md)
+identifies every ambiguous checkerboard alignment by face triples.
+Among 121,641 grids tied in both opposite orders, 121,640 need a
+one-turn setup and one needs two. With all four orders, 192 of these
+grids need one turn and the rest need none. The 11,884 completed
+families remain unchanged. The native census and Lean arithmetic show
+why retaining one occurrence per key cannot suffice even with all
+middle lengths and orders (at most 27.621% of positions). Reproduce
+with `python3 -B global_checker_limits_test.py` in `lower/h200` and
+`lake build Fto.Lower.GlobalCheckerLimits` in `lean`. Next prioritize
+combining distinct arrivals to the same key before extending depth.
+
+**Free palette, 31 December.** The [shared search](lower/h200/family_wave_free.md)
+counts 841,406,758 distinct starts across 8,870,400 families in two
+meeting groups. All 9,792 control families agree with direct replay.
+Lean checks the factor rule and 15,400 examples with their reverses.
+Run `family_wave_free.py --examples` under Lean. No new family closed.
+Next seek unions that avoid expanding every compatible path pair.
+
+**Opposite finishes, 31 December.** The [intersection bound](lower/h200/global-checker-cross.md)
+combines the two final face classes. Through eight middle turns, at
+least 114,911,991,775,384,094,950 distinct positions have solutions of
+at most 23 turns (0.36587%). Both middle enumerations agree. Lean
+checks the group identities, integer polynomial and conditional counts.
+The spectral argument and native census still require separate review.
+Reproduce with `python3 -B global_checker_cross_test.py --full` from
+`lower/h200` and `lake build Fto.Lower.GlobalCheckerCross` from `lean`.
+Next test longer middles with bounded memory and account for overlaps
+before expanding them. The named family count stays at 11,884 and the
+lower bound at 23.
+
+**Shared colour assignments, 31 December.** The [576-way join](lower/h200/family_wave_colour.md)
+reduced the matched search from 8.26 to 1.39 seconds. Two groups gave
+28,586,589 starts in 322,560 distinct families with four-worker output
+identical to serial. Lean verifies the 26,707-start control and reverses.
+Run `family_wave_colour.py` under Lean. No family closed. Next investigate
+how to cover many starts per path without individual receipt writes.
+
+**Two checkerboard ends, 31 December.** The [direct union count](lower/h200/global-checker-cells.md)
+through eight middle turns guarantees at least 73,272,526,161,840,415,181
+positions within 23 turns (0.23329%). The construction also covers at
+least 503,268,230,311 complete right-checkerboard blocks. These overlap
+the position count and leave the 11,884 completed named families unchanged.
+No three radius-eight finishes cover a block. A fixed final checkerboard
+therefore needs at least four entries on 93.22% of blocks. Allowing
+either side still needs at least 40,097,917,498,654,204 side-assigned
+entries, which could be certified in groups. Lean checks
+the reductions and conditional arithmetic. Native enumeration is still
+required. Reproduce with `python3 -B global_checker_test.py --full` from
+`lower/h200` and `lake build Fto.Lower.GlobalCheckerBlocks` in `lean`.
+Next test joint coverage across the two possible final checkerboards.
+The lower bound remains 23.
+
+**Shared meetings, 31 December.** The [CPU search](lower/h200/family_wave_many.md)
+reused a solved-side table across 560 families. Two 10+13 groups supplied
+49,407 rows in 26.17 search seconds, with 6,401,793 still missing. On
+56 bodies the matched 11+12 join fell from 35.42 to 22.68 seconds. Replay
+with `family_wave_many.py` and `--scale`. Next test ways to cover many
+rows per match. No new complete family or change to the lower bound.
+
+**Shared continuations, 31 December.** The [catalogue and path tests](lower/h200/global-frontier-catalog.md)
+require at least 970 intermediate centre-pattern orbits for any 11+12
+selection of this type. In the tested ranking, sharing first blocks,
+merging equal arrivals across axes and removing repeated six-turn
+endings rule out the first 1,646 entries. At least 157,261 named
+families still have gaps there after credit for the 11,884 completed
+families. The independent ending check matched all 29 cuts. Lean
+checked the transfer rules and conditional arithmetic. Run
+`global_frontier_snapshot.py --batch results/family-wave/batch` and
+`global_frontier_catalog.py` in `lower/h200`, plus
+`lake build Fto.Lower.GlobalFrontierCatalog` in `lean`. Next test
+certificates for entire sets of continuations before enumerating paths.
+The lower bound remains 23.
+
+**Family search, 31 December.** The [batched suffix search](lower/h200/family_wave_batch.md)
+supplied 3,729 of 34,507 missing corner representatives in 663 families.
+Five full ledgers passed Lean and both replay models, adding five bodies
+to the 11,879-body snapshot. Reverse move filters and adaptive matching
+cut the 48-family CPU control from 97.68 to 19.10 seconds with the
+same 28 solutions. Remaining gaps carry no lower bound.
+
+**Global counts, 31 December.** The [adaptive centre calculation](lower/h200/global-frontier-adaptive.md)
+and the short edge projection together guarantee at least
+100,573,976,724,736,617 positions solvable within 23, with overlap
+bounded. No new complete named family is credited. The [11+12 screen](lower/h200/global-frontier-gates.md)
+requires at least 195 intermediate centre-pattern orbits. After exact
+prefix deduplication the tested 256-orbit selection could cover at most
+21.44%. The next selection should use distinct endpoints and test
+target deficits before launching joins. Run `global_frontier_adaptive.py`,
+`global_frontier_multi.py` and `global_frontier_gates.py` in `lower/h200`.
+Lean checked `Fto.Lower.GlobalFrontierAdaptive` given native inputs.
+Neither the diameter nor its lower bound changed.
+
+**Shared centre patterns, 31 December.** [Four corner probes](lower/h200/family_wave_product.md)
+across six routes took 16.37 s versus 27.87 s with identical receipts.
+Ten of 198 two-probe matches required multiple routes. None passed four.
+Lean checks the union rule and 350 forward and 411 reverse examples.
+Run `python3 -B lower/h200/family_wave_product.py lower/h200/results/family-wave/product --replay`.
+Next prioritize routes with complementary coverage. No new complete families.
+
+**Shared nine-turn finishes, 31 December.** [Named recovery](lower/h200/family_wave_names.md)
+preserved 65,343 solutions on 61,443 disjoint projected hits and ran
+2.29–2.64 times faster than walking the masked table before replay.
+Lean checks the twelve-frame reduction and the archived positive examples.
+Run `python3 -B lower/h200/family_wave_names.py lower/h200/results/family-wave --replay`.
+Next target coverage without emitting every hit. No new complete families.
+
+**Shared checkerboard index, 31 December.** [The full archive](lower/h200/family_wave_atlas.md)
+reduced 2,896 choices to 936 blocks. Both classes together intersect in
+13,028 canonical families. Two recovered controls passed both models.
+No additional complete families beyond 3,213. Reproduce with
+`python3 -B lower/h200/family_wave_atlas.py data/atlas-check`. Next
+measure recovery of named positions from unlabelled templates.
+
+**Checkerboard filtering, 31 December.** [The comparison](lower/h200/family_wave_ball.md)
+reduces five blocks from 4,665,600 raw bodies to 874 candidates and
+recovers seven of eight held-out families. Lean checks the filter and
+transfer lemmas. No new canonical completions. Run
+`python3 -B lower/h200/family_wave_ball.py --heldout --compare`. Use a
+128-row preview to prioritize blocks before preparing all their rows.
+
+**First turns, 31 December.** [Reusing alternative solutions](lower/h200/family_wave_seams.md)
+closed 202 of 212 fifth-layer tests versus four for the one-solution control.
+Two complete 20-turn anchors passed Lean with their three-turn extension.
+Native enumeration adds 672 families to the 2,541 snapshot. Run
+`python3 -B lower/h200/family_wave_seams_check.py --lean` after building
+GlobalRadius. Next test many anchors on unrelated low-symmetry bodies.
+
+**Shared corner requests, 31 December.** [Held-out comparisons](lower/h200/family_wave_shared.md)
+map 22,980 representatives from 360 families to 22 cases. Replays passed
+in both models. All were already covered. On five other families, six
+direct requests became one shared request, but all tested search budgets
+gave zero new completions. Reproduce with `python3 -B lower/h200/family_wave_shared.py`.
+Keep the two frozen datasets for testing cost-aware ranking.
+
+**Family substitutions, 31 December.** [Internal segment replacements](lower/h200/family_wave_rewrite.md)
+found 23 short solutions for 14 anchors. Under symmetry these yield 236
+anchor rows and resolve 5,128 route-plan residuals across 305 bodies.
+Both models and Lean replayed the results. Reproduce with
+`python3 -B lower/h200/family_wave_rewrite.py` after the Lean build.
+No whole family was added. Prioritize sharing exceptions between families
+over a deeper substitution search.
+
+**Family propagation, 31 December.** [Shared short solutions](lower/h200/family_wave_reach.md)
+gave a Lean-checked 21-turn anchor and 20 additional complete families
+through 23, already included in the global total of 1,752. Sparse and
+packed costs agreed on 499,714,560 rows. A symbolic plan needed explicit
+intersections for 28 of 1,824 other families and matched all residuals.
+Reproduce with `python3 -B lower/h200/family_wave_reach.py --all --jobs 2`
+and the discovery controls in the note. Next, test independent routes
+to remove surviving exceptions. No new lower bound or global ETA.
+
+**Family search, 31 December.** The [factorized search](lower/h200/family_wave.md#factorized-search)
+keeps both endpoint directions and groups exact edge actions across
+128 queries. At depth 11 the selected 7,455 edge rows gave 892,645,359
+matching paths in 34.40 s plus 0.24 s setup. On 127 sampled rows,
+catalogue export took 2.13 s versus 3.72 s with identical blocks.
+Lean checked the algebra in Fto/Lower/FamilyWave.lean. Reproduce with
+`family_wave_blocks.py --all` and `family_wave_catalog.py --pivots`.
+Dense endpoint evaluation still expands most products. Next test
+whole-set containment before any large search. No bound changed.
+
+**Family search speed, 31 December.** The [one-class join](lower/h200/family_wave.md)
+searches all 15,400 other-class partitions together. At depths 9 and 10
+the path multisets matched all separate scans. At depth 10 the Mac took
+0.410 s versus 62.245 s including setup and excluding verification.
+Both face classes reproduced the 4,190 control paths at depth 11.
+Run `family_wave_test.py` and the two `family_wave_reference.py` comparisons
+as described in the note. The separate GPU pilot tested 16 templates
+on the 3050. A depth-23 solution still needs a way to prove coverage
+without emitting every match. No change to the lower bound.
+
+**Single-target progress, 31 December.** The [11+12 search](lower/h200/single_target.md)
+preserves centre-site assignments and checks all target orientations,
+including edge ties. Bespin supplied replayable answers through 23 for
+all 25 proposed 24-turn paths and the remaining 24 selected centre-pair
+positions. Together they represent 49 distinct symmetry classes of full
+positions. These samples establish no bound on other completions.
+Run `python3 -B lower/h200/single_target_verify.py lower/h200/results/single-target lower/h200/results/single-target-peaks`
+for both handoffs. The small control suite is `python3 -B lower/h200/single_target_test.py`.
+The [A22 control](lower/h200/results/single-target/A22.json) checked all
+416,888 edge groups and 57,898,346,017 arrivals per side with no match.
+The [A23 record](lower/h200/results/single-target/A23.json) replays a solution.
+Native negative checks remain conditional on search completeness. The next
+target should survive the verified solution banks and timed CPU search.
+
+**Variable checkpoints.** [Lean](lean/Fto/Lower/GlobalGate.lean)
+checks the first-crossing criterion for either centre palette.
+The [native experiment](lower/h200/GLOBAL_GATE.md) finds 53 symmetry
+classes of centre pairs at distance seven on both sides. Its initial
+screen has replayable solutions through 23 for 29 of 53 selected full
+positions. The other members of those classes remain unclassified.
+
+**31 December verification milestone.** The frozen audit replayed all
+1,438 selected families. The [paper](lower/FTO-LOWER-VERIFICATION.md)
+and [direct account](lower/h200/results/direct-account.json) include
+eight neighbour bodies, the solved body, the body of entry 33, 722 more
+order-six cases, one order-two class and 49,437 generic classes. That is 103,340,056 positions modulo rotations
+with verified solutions through 23, out of 31,408,133,379,194,880,000,000.
+
+**Completed.** All 15,196 classes of stabilizer order at least eight
+have a supplied solution through 23. Lean checks a 20-turn word for
+the six-corner twist and the 23-turn bound on the entire solved body.
+The CPU search found no shorter word for the twist. Lean independently
+excludes through ten. No new global lower bound has been proved.
+
+A shared search supplied 22-turn solutions for 31 and 32. Sampling
+two halves with lengths 11 and 12 supplied 18 more words.
+Smaller graphs solved entries 10493, 10494, 1074 and 1079.
+Mixed-centre batching solved five more. Further shared searches supplied 180. Lean checks all 728
+order-six words. [Two proofs](lean/Fto/Lower/Body33.lean) cover all 11,520
+corner arrangements of entry 33, including six of the 728 cases.
+
+**In progress.** The [boundary search](lower/h200/EXTEND23.md) grows
+both ends of 23-turn paths. Lean proves the equivalence between a
+universal bound of 23 and closure at exact distance 23, and checks
+the first 64 extensions. The [corner census](lower/h200/results/corner-layers.json)
+counts aligned positions separately. Run `bash lower/h200/verify_extensions.sh`.
+
+**Next.** Investigate the 11,148 remaining order-six cases, reusing
+shared search tables for [mixed centre assignments](lower/h200/six_mixed_batch.md).
+The local acceptance checks are `bash lower/h200/verify_lower.sh` for the frozen
+audit and `bash lower/h200/verify_census.sh` for the extended census
+and Lean reductions.
+
 **Completed.** The [CPU tools](lower/README.md) handle solution depth,
 case extraction, resume checks and all twelve solved frames. The
 [GPU worker](lower/h200/README.md) searches corner families in a common
@@ -54,11 +394,66 @@ unrestricted sticker search passed through depth four, including a
 production edge-index smoke test. Lean checked the reductions and
 small examples on both architectures. No new lower bound follows yet.
 
+**Target search.** [The optimization report](lower/h200/TARGET_OPTIMIZATION.md)
+records matched stopping points for 20 families, replay timings and
+isolated engine experiments. Extra CPU witnesses saved 268 of 3,513
+openings in this sample. The revised opening checker reproduced both
+ordered lists for all 1,407 additional families. To repeat that check,
+run `python3 -B -m unittest geometry_audit_test` inside `lower/h200`.
+The production engine and plan fingerprints are unchanged. Any surviving
+position still needs a complete exclusion.
+
+**CPU assistance.** The optional two-thread helper reduced opening
+counts from 2,112 to 1,611 in two matched replay samples selected for
+having one unresolved position. Independent checks verified all 149,760
+positions across the 13 families. In a separate test on a real checkpoint,
+a 22-turn CPU solution completed family 1234 with 276 GPU openings.
+The live worker independently ran to 362. The next fresh A40 target
+batch in this checkout has a queued Linux helper with two threads,
+30 seconds per attempt and one position left. The tables build in RAM
+alongside GPU startup. Check the copied log for `cpu-ready` and compare
+throughput and audit lag before repeating the trial.
+
 **In progress.** A depth-23 search needs complete coverage of every
 required shard. **Next.** Measure a small set of deeper shards against
 unrestricted search before committing to a full run.
 
 ## Progress ledger for the upper bound
+
+**Completed, FMC cancellations for 31.** On the [73,203 archived misses](upper/fmc31/README.md),
+Lean verified direct finishes through 22 for 58 rows, 33 universal
+replacements, and eight last-turn plans each for 2,876 rows. With six
+overlaps, 2,928 rows have coverage for all eligible arrivals. Of 3,998
+reconstructed starts open after nine on both sides, cancellation solved
+2,747 and ordinary ten-turn entrances solved all 3,998.
+**In progress.** Global coverage through 31 remains open. This cell
+already contributes zero excess at the current cutoffs.
+**Next.** Keep the verified replacements. Stop scaling this search
+unless it improves a contributing cell beyond ordinary alternatives.
+**Acceptance checks.** Run `bash upper/fmc31/reproduce.sh` for physical
+replay and Lean. The frontier identifiers, ranks, eligibility check and
+comparison counts remain external. The global bound is unchanged.
+
+**Completed, 31 December.** The [matched pilot](upper/enrichment24/README.md)
+retired 128 upper-search cases and controls through 23, with a Lean replay.
+No optimal 24 survived. The [subgroup study](upper/blocks24/README.md)
+found two seven-turn extensions and a two-hexagon projection of radius 10.
+Even both checkerboards and all six Q pairs cannot cover every position
+at the fixed 9 + 14 split. The weighted extension test depends on the
+separate fixed-edge count.
+
+**Completed, two-hexagon pruning.** The [matched test](upper/blocks24/PRUNING.md)
+scored 323,645 branches. Zero additional cuts followed both strict AE
+tests. Every pair projection admits six turns per checkerboard with any
+first axis. Lean proves the conditional cost ceiling and an exact
+characterization of the full unnamed group after a fixed prefix.
+**In progress.** A general 24-move lower-bound witness remains open.
+**Next.** Retire this filter. Additional exclusions after an exact
+template hit need a restricted set of names, corners or continuations.
+Sampling is closed.
+**Acceptance checks.** Run the linked replays, including
+`python3 -B upper/blocks24/pruning.py` and `PairPruning.lean`. The
+native counts and supplied weighted count remain external to Lean.
 
 **Completed.** Separated the five lower-bound command sources from the upper
 search. Shared engine and executable names are unchanged. Reproduced the Chen
@@ -609,6 +1004,58 @@ external hypotheses explicit. An independent all-Lean proof remains open.
 gap between the native slot tests and the formal partition. The earlier
 uniform 22-turn target tests below are alternative sufficient conditions.
 
+## Mixed entrances and the H200 plan for 31
+
+**Completed.** The [matched trial](upper/MIXED31.md) tested 9+22 and
+10+21 on both face classes for 26,624,640 indexed starts. Independent
+sticker replay verified 26,624,165 early solutions. Lean covers the
+[475 later solutions](lean/Fto/Mixed31.lean) and proves the
+[sparse corner transfer](lean/Fto/SparseCorner31.lean) given a sound
+set of terminal misses. All eleven label 7 batches passed external
+replay. The [conditional count](lean/Fto/ClippedSeven.lean) leaves at
+most 4,642,790,313,224,574,830 positions outside 31.
+
+**In progress.** Four full panels and pilots from all 39 passed their
+checks. The 27-panel and 39-panel GPU configurations have been sized
+only. The long-only rank-nine terms remain the largest contributions.
+
+**Next.** Compare the cost of intersecting actual corner lists for those
+groups with their conservative caps. Measure the full cost of exceptions
+and verification before committing to a five-hour run.
+
+**Acceptance checks.** Run `bash upper/check_mixed31.sh`. The
+[hardware runner](upper/h20031.py) additionally requires the frozen
+inputs. Its pilot and the numerical bounds leave the universal case open.
+
+## Long rank-nine finishes and device queues
+
+**Completed.** [Long finishes](upper/LONG31.md) distinguishes the
+30,201 nonempty label sets for 56,215,569,576 long rank-nine starts.
+The [sorted lift widths](lean/Fto/LiftWidth.lean) and
+[conditional count](lean/Fto/Long31.lean) now leave at most
+4,298,412,371,232,276,723 positions outside 31. These claims assume
+the external census, transport, earlier finishes and partition.
+The [999 late words](lean/Fto/Long31Late.lean) cover the selected
+sample with the earlier physical replays. Sampling has no role in the
+universal count. The unconditional worst-case claim remains 32.
+
+**Measured.** On shape 14 and label 23, an independent scalar check
+matched all 143,890,103 normalized misses. The GPU pass and ordered
+sticker verification through seven leave 73,203 rows. The peaks
+at two and seven detour moves are 95 and 6, both below the current
+cutoffs. The [resident runner](upper/long31_batch.py) budgets
+119.74 GiB for all three selected labels together. Bespin tested the
+packed format and the complete single cell. H200 throughput remains
+unmeasured for this pass.
+
+**Next.** Measure smaller depth cutoffs on the other complete cells,
+price the unresolved corners under both face choices and close the
+actual exceptions before claiming 31.
+
+**Acceptance checks.** Run `bash upper/check_long31.sh` for offline
+evidence reconciliation and both Lean builds. Reproducing the full
+cell additionally requires the frozen binary inputs and CUDA.
+
 ## Alternate-face coverage
 
 **Completed.** The [native Lean orbit theorem](lean/Fto/Coverage.lean)
@@ -815,7 +1262,7 @@ should be reserved for resume smoke tests, not production.
 
 ## Distributed Verifier Coordination (new)
 
-A lightweight facilitator service now exists at `tools/fto_distributed_facilitator.py`.
+A lightweight facilitator service now exists at `native/tools/fto_distributed_facilitator.py`.
 It is intended to run on a small VM and coordinate verifier batch leasing across
 many Linux/Windows GPU workers. It also exposes a monitor-focused overview API
 for active workers, worker-to-batch assignment, GPU hardware labels, per-worker
@@ -842,8 +1289,8 @@ facilitator halts that scramble, records the finding, and advertises the next
 action as configuring a new depth-18 scramble.
 
 The release-facing worker is `fto_client_app`. Binary users download a GitHub
-Release zip and open that app. Source users run `make.bat` on Windows or
-`make.sh` on Linux, then open the built app. The app owns PDB preparation via
+Release zip and open that app. Source users run `native\make.bat` on Windows or
+`native/make.sh` on Linux, then open the built app. The app owns PDB preparation via
 `fto_prepare_pdbs` and then launches `fto_facilitator_worker`. The default
 facilitator URL is hardcoded as `http://165.227.205.143` for release users,
 while local testing can still override it. The worker gets case file, shard
@@ -900,7 +1347,7 @@ at one of the target depths.
 Use these after implementation changes:
 
 ```text
-make.bat
+native\make.bat
 build\fto_tests.exe
 build\fto_handoff_manifest.exe --root . --verify --out data\handoff_manifest.txt
 ```
@@ -923,3 +1370,50 @@ and certify the remaining position classes.
 `Fto.HA.sparseAnchor`, `Fto.bridge` and the two conditional reductions.
 See [the proof guide](lean/README.md) for reproduction. The diameter
 target remains open.
+
+**Mixed-entry and candidate checks, 31 December.** The
+[local research note](lower/h200/global-checker-research-checks.md)
+records the conditional 33-entry theorem, mixed-offset identities,
+bounded move-pruning benchmarks and a candidate-specific SAT and join
+pilot. The 72-group join sample had no solution, and the SAT attempt
+timed out. Neither establishes an exclusion or new global coverage.
+The full miss-list linkage remains external to the packed Lean checks.
+
+**Checkerboard corner criterion, 31 December.** The
+[Lean bridge](lean/Fto/Lower/GlobalCheckerBBridge.lean) transports the
+existing ten-turn shell theorem to B faces and proves the aligned
+two-entry 13+10 criterion. All 29,988 mixed sample routes passed the
+independent corner audit, including 29,972 single-turn alignments.
+Entry provenance and global block accounting remain separate obligations.
+
+**Packed checkerboard and capacity, 31 December.** The
+[packed run](lower/h200/global-checker-packed.md) checked 29,988 lanes
+in 111 Lean modules. Exact [block deduplication](lower/h200/global-checker-fixed13.md)
+found 29,987 classes under B-preserving symmetries. The fixed 13-turn
+two-entry scheme has a conditional global capacity ceiling of 1.129%
+of positions modulo rotations. The group facts and global census
+interpretation remain native inputs to the Lean incidence lemma.
+No historical-union coverage or new distance bound is credited.
+The [index-12 transversal check](lower/h200/global-checker-face-transversal.md)
+also shows that the fixed six-face subgroup has too few normal
+23-turn scrambles to cover the census. A mixed-face construction
+would need separate costed coverage.
+
+**Edge normalization, 31 December.** The
+[edge-normalized search](lower/h200/global-checker-face-cosets.md)
+proves in Lean that restoring one tracked edge by a free rotation
+preserves the exact move budget. The index-12 subgroups are edge
+stabilizers. Four of the 16 normalized generators need more than ten
+turns using the six ordinary faces alone. The short first-return test
+found little pruning. Neither experiment gives a new distance bound.
+The [face-support count](lower/h200/global-checker-face-transversal.md)
+also limits five-face scrambles to 31.57% of the census before deduplication.
+
+## Family coverage and runtime audit, 2 January
+
+The [research chronology](docs/GOD-NUMBER-RESEARCH-CHRONOLOGY.md) records the
+progression from projections and checkerboard runs to the A40 volume estimates.
+The [costed local experiments](lower/h200/overnight-guided-two-run/README.md)
+include exact scoped unions, physical replay, and a restricted seed-capacity
+bound. The full 23-turn upper bound and a 4–5 month completion schedule remain
+unproved. No new GPU was rented for these local experiments.

@@ -1,0 +1,16 @@
+{
+  "order": "lexicographic (row, site, word); unique by (row, site)",
+  "pairs": [
+    0,
+    1,
+    38
+  ],
+  "sha256": {
+    "106284": "6ceaf72de820b4ab8c26d7d7a23c297502f37e4097bdac7eaa746ed2b367572e",
+    "223564": "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+    "304980": "98034a0aaf2e80ff4e5f90e7d07418ad08139b677429acf946bc84a1868ae473",
+    "341135": "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743",
+    "52452": "2eb532e3a1da1bd92e8e756ed026b371779ed9a76e5b1e4e21a7d0c912e8a3df",
+    "99670": "7ffb71b6b7298cc6e093c0128408aadea13f27bb8921137845e755a7139ea75c"
+  }
+}

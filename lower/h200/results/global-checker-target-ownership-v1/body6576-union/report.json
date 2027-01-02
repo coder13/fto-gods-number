@@ -1,0 +1,33 @@
+{
+  "region_manifest_sha256": "f871c6949d957a83776e8cec79bac4142d4f36d87c9144ce19379be5a092caa1",
+  "proven": 2325,
+  "body_counts": {
+    "complete": 0,
+    "partial": 65,
+    "empty": 8127
+  },
+  "body_status_sha256": "7dd67ebd552d389a21e180a47c868272eb619fcfab41e29efede99ac542222f8",
+  "unknown": 94369515,
+  "events": [
+    {
+      "source_sha256": "4e804ac065e98dfd2e9ccab85b4be7a53f86022a3b081e7aa230e6844af511e7",
+      "rows": 64,
+      "outside": 0,
+      "edge_skipped": 0,
+      "new": 64,
+      "duplicates": 0
+    },
+    {
+      "source_sha256": "9cb6961f0bc3de65df33481f8b46f23979f3ec59b1dff58f5c1390492a0f0427",
+      "rows": 2261,
+      "outside": 0,
+      "edge_skipped": 0,
+      "new": 2261,
+      "duplicates": 0
+    }
+  ],
+  "provenance_sha256": "16d3ef1874aa43bcde81d0933f01b5605ab70311c7597acaab05313f7dcd9b48",
+  "mask_sha256": "dd49e1f65a368735696801b7768c4ebaeb6c7736a65d7963e974824734aab3ba",
+  "seconds": 0.5232702500652522,
+  "scope": "Positive replay only; unknown targets are not excluded."
+}

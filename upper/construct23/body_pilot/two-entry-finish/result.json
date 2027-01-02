@@ -1,0 +1,161 @@
+{
+  "reports": [
+    {
+      "candidate": 2,
+      "initial": 6,
+      "routes": 8,
+      "added": 0,
+      "remaining": 6
+    },
+    {
+      "candidate": 4,
+      "initial": 1,
+      "routes": 14,
+      "added": 0,
+      "remaining": 1
+    },
+    {
+      "candidate": 6,
+      "initial": 4,
+      "routes": 300,
+      "added": 4,
+      "remaining": 0
+    },
+    {
+      "candidate": 7,
+      "initial": 4,
+      "routes": 240,
+      "added": 4,
+      "remaining": 0
+    },
+    {
+      "candidate": 8,
+      "initial": 4,
+      "routes": 9,
+      "added": 0,
+      "remaining": 4
+    },
+    {
+      "candidate": 9,
+      "initial": 2,
+      "routes": 29,
+      "added": 0,
+      "remaining": 2
+    },
+    {
+      "candidate": 10,
+      "initial": 5,
+      "routes": 117,
+      "added": 5,
+      "remaining": 0
+    },
+    {
+      "candidate": 11,
+      "initial": 5,
+      "routes": 9,
+      "added": 0,
+      "remaining": 5
+    },
+    {
+      "candidate": 12,
+      "initial": 4,
+      "routes": 9,
+      "added": 0,
+      "remaining": 4
+    },
+    {
+      "candidate": 13,
+      "initial": 5,
+      "routes": 9,
+      "added": 0,
+      "remaining": 5
+    },
+    {
+      "candidate": 14,
+      "initial": 4,
+      "routes": 9,
+      "added": 0,
+      "remaining": 4
+    },
+    {
+      "candidate": 15,
+      "initial": 4,
+      "routes": 9,
+      "added": 0,
+      "remaining": 4
+    },
+    {
+      "candidate": 17,
+      "initial": 4,
+      "routes": 117,
+      "added": 4,
+      "remaining": 0
+    },
+    {
+      "candidate": 18,
+      "initial": 5,
+      "routes": 120,
+      "added": 5,
+      "remaining": 0
+    },
+    {
+      "candidate": 19,
+      "initial": 5,
+      "routes": 9,
+      "added": 0,
+      "remaining": 5
+    },
+    {
+      "candidate": 20,
+      "initial": 5,
+      "routes": 9,
+      "added": 0,
+      "remaining": 5
+    },
+    {
+      "candidate": 21,
+      "initial": 4,
+      "routes": 12,
+      "added": 0,
+      "remaining": 4
+    },
+    {
+      "candidate": 23,
+      "initial": 2,
+      "routes": 72,
+      "added": 1,
+      "remaining": 1
+    },
+    {
+      "candidate": 25,
+      "initial": 5,
+      "routes": 39,
+      "added": 3,
+      "remaining": 2
+    },
+    {
+      "candidate": 26,
+      "initial": 5,
+      "routes": 39,
+      "added": 4,
+      "remaining": 1
+    },
+    {
+      "candidate": 27,
+      "initial": 1,
+      "routes": 42,
+      "added": 0,
+      "remaining": 1
+    },
+    {
+      "candidate": 28,
+      "initial": 1,
+      "routes": 42,
+      "added": 0,
+      "remaining": 1
+    }
+  ],
+  "completed": 5,
+  "seconds": 2.03,
+  "scope": "Post-hoc search on residuals only, using archived sources and charged entrances; Lean credit requires full-body certification."
+}

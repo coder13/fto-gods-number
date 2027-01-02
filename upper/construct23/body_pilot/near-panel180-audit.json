@@ -1,0 +1,12 @@
+{
+  "round": 180,
+  "source_families": 130,
+  "target_rows": 417,
+  "targets_sha256": "d23158b01cc3a303fc7c4f0bf24aa03536823505f892496355e6ef97a4e955d9",
+  "targets": 23705,
+  "entrance_depth": 2,
+  "indexed": true,
+  "found": 0,
+  "seconds": 47.192,
+  "scope": "No additional witnesses from the pinned full-family and indexed sources using the tested short entrances. No distance exclusion."
+}

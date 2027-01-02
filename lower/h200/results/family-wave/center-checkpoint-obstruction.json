@@ -1,0 +1,24 @@
+{
+  "half_records": 6295329,
+  "pairs_le11": 906753,
+  "pairs_le12": 7850193,
+  "actions_le11": 5601,
+  "actions_le12": 35437,
+  "fingerprints": [
+    "3500837633308872639",
+    "8202792863248838423",
+    "14559596483748346147",
+    "623606621947549479"
+  ],
+  "product_upper": 198482637,
+  "center_site_kernel_lower": 2759049216000,
+  "insufficient": true,
+  "control": [
+    1,
+    2
+  ],
+  "seconds": 107.582,
+  "scope": "Checkpoint at a solved centre colouring, with <=12 and <=11 turns in the two segments. Counts corner/edge actions, not full solutions. Product is an upper bound, not an exact union or a global diameter result.",
+  "balanced_12_12_product_upper": 1255780969,
+  "balanced_12_12_insufficient": true
+}

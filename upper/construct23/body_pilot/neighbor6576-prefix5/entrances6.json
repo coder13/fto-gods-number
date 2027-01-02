@@ -1,0 +1,15 @@
+{
+  "depth": 6,
+  "entrances_by_length": [
+    0,
+    1,
+    0,
+    2,
+    4,
+    56,
+    84
+  ],
+  "distinct_corner_site_actions": 1,
+  "seconds": 4.415,
+  "scope": "Exact oriented body match, no symmetry transport; same-face consecutive moves omitted."
+}

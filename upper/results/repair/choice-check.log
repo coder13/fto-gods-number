@@ -1,0 +1,61 @@
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+distinct 5890 lengths [(19, 5), (20, 30), (21, 349), (22, 5506)] geometric and native replay passed
+eight-check and LabelEightTail match
+eight-mass and ClippedEight match
+choice-result and ClippedChoice match
+choice-limits and Normalized match
+info: fto: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [3/50] Built Fto.Generators (182ms)
+✔ [5/50] Built Fto.Data (200ms)
+✔ [7/50] Built Fto.Counting (327ms)
+✔ [9/50] Built Fto.Model (707ms)
+ℹ [11/50] Built Fto.TerminalLoad (573ms)
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [13/50] Built Fto.Replay (230ms)
+ℹ [15/50] Built Fto.CornerTail (503ms)
+info: Fto/CornerTail.lean:157:0: 'Fto.CornerTail.Bucket.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:158:0: 'Fto.CornerTail.Band.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:159:0: 'Fto.CornerTail.Transport.cap' depends on axioms: [propext, Quot.sound]
+info: Fto/CornerTail.lean:160:0: 'Fto.CornerTail.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [17/50] Built Fto.Algebra (1.1s)
+✔ [19/50] Built Fto.Sliced (1.4s)
+ℹ [21/50] Built Fto.LabelChoice (277ms)
+info: Fto/LabelChoice.lean:61:0: 'Fto.LabelChoice.Plan.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/50] Built Fto.ClippedEight (243ms)
+info: Fto/ClippedEight.lean:33:0: 'Fto.CornerTail.outside31Eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [25/50] Built Fto.Orbit (2.2s)
+✔ [27/50] Built Fto.Fibre (586ms)
+ℹ [29/50] Built Fto.BaseLimit (469ms)
+info: Fto/BaseLimit.lean:89:0: 'Fto.BaseLimit.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:90:0: 'Fto.BaseLimit.AtMost.count' depends on axioms: [propext]
+info: Fto/BaseLimit.lean:91:0: 'Fto.BaseLimit.eitherSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:92:0: 'Fto.BaseLimit.long31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/50] Built Fto.ClippedChoice (541ms)
+info: Fto/ClippedChoice.lean:137:0: 'Fto.LabelChoice.perLong31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ClippedChoice.lean:138:0: 'Fto.LabelChoice.firstChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ClippedChoice.lean:139:0: 'Fto.LabelChoice.outside31Choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/50] Built Fto.Normalized (321ms)
+info: Fto/Normalized.lean:67:0: 'Fto.CornerTail.Normalized.perBase31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Normalized.lean:68:0: 'Fto.CornerTail.Normalized.deep30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Normalized.lean:69:0: 'Fto.CornerTail.Normalized.outside29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Normalized.lean:70:0: 'Fto.CornerTail.Normalized.outside30' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [35/50] Built Fto.Optimal (6.6s)
+✔ [37/50] Built Fto.Reduction (251ms)
+✔ [39/50] Built Fto.Projection (1.3s)
+✔ [41/50] Built Fto.Destinations (242ms)
+✔ [43/50] Built Fto.Symmetry (9.1s)
+ℹ [45/50] Built Fto.LabelEightTail (9.5s)
+info: Fto/LabelEightTail.lean:107:0: 'Fto.Sliced.LabelEight.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [47/50] Built Fto.RawOrbit (3.5s)
+ℹ [49/50] Built Fto.LabelEight (254ms)
+info: Fto/LabelEight.lean:87:0: 'Fto.Physical.LabelEight.allEdges' depends on axioms: [propext, Quot.sound]
+info: Fto/LabelEight.lean:88:0: 'Fto.Physical.LabelEight.entrance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (50 jobs).

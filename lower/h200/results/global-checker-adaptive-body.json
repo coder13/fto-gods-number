@@ -1,0 +1,39 @@
+{
+  "input_sha256": "fc8f79f084f49aee408cc4761616ba1da3785c2ee3e7bc09f7a82c13dbb9d2b3",
+  "target_body": "201e1c21221b23181f1a191d24242529292524262527272728282a292626282b2b2b2a2a",
+  "middle_actions": 225,
+  "orders": 2,
+  "body_matched_candidates": 0,
+  "corner_population": 11520,
+  "covered21": 0,
+  "holes21": 11520,
+  "cost_histogram": {},
+  "order_union_counts": {
+    "after_order_0": 0,
+    "after_order_1": 0
+  },
+  "ledger_sha256": "b0357856a3ce78b9413ff44592487e0c4c95d3ee3e9c4bef68374f5f68f168f8",
+  "planted_controls": [
+    {
+      "order": 0,
+      "known": 17,
+      "recovered": 17
+    },
+    {
+      "order": 1,
+      "known": 16,
+      "recovered": 16
+    }
+  ],
+  "direct_route_comparisons": [
+    null,
+    null,
+    null,
+    16
+  ],
+  "setup_seconds": 1.611,
+  "scan_seconds": 0.714,
+  "total_seconds": 6.786,
+  "dual_samples": [],
+  "scope": "Exact minimum over A\u00b7middle\u00b7B and B\u00b7middle\u00b7A with middle labelled length \u22642, for this fixed body and all corner configurations. No exclusion of other words or full-slice coverage claim."
+}

@@ -1,0 +1,16 @@
+{
+  "outer_edges": 64,
+  "source_centers": 175,
+  "source_outer_pairs": 11200,
+  "distinct_target_keys": 11115,
+  "scanned_join_rows": 128471327,
+  "fixed_frame_additional": 15774,
+  "improved_existing_costs": 116,
+  "samples": 64,
+  "dual_replayed_examples": 64,
+  "appended_scramble": "0189",
+  "outer_selection": "64 SHA256-ranked distance-3 edge arrangements; least-index descending paths",
+  "source_selection": "mix(center_key) mod 65536 = 0 in frozen B",
+  "scope": "Exact marginal for selected outer edges and source centers versus frozen A+all B and K, with canonical outer paths. New paths end with r, outside the outer edge witness; no symmetry quotient or global novelty claim.",
+  "seconds": 12.118
+}

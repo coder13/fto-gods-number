@@ -1,0 +1,28 @@
+{
+  "audit_seconds": 13.231,
+  "body": 6576,
+  "distinct_full_state_orbits": 11520,
+  "ledger_sha256": "575871719881f07455c7daa980f1fb759fadd88a519c684135a1ca4af6631c12",
+  "lengths": {
+    "17": 2,
+    "18": 9,
+    "19": 35,
+    "20": 182,
+    "21": 847,
+    "22": 3107,
+    "23": 7338
+  },
+  "overlap_frozen_complete_bodies": 0,
+  "overlap_frozen_global_universe": 0,
+  "overlap_frozen_index": 0,
+  "overlap_frozen_panels": 0,
+  "positions": 11520,
+  "scope": "Only the pinned residual23 inventories; other unmaterialized coverage is not subtracted.",
+  "stages": {
+    "retry15.tsv": 136,
+    "retry300.tsv": 1,
+    "retry90.tsv": 28,
+    "reused.tsv": 64,
+    "words.tsv": 11291
+  }
+}

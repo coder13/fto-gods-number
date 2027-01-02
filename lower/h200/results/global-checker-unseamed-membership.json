@@ -1,0 +1,32 @@
+{
+  "slice": 1,
+  "anchor": "a6",
+  "budget": 21,
+  "setup_seconds": 2.0,
+  "shallow_states": 225,
+  "shallow_positive_checks": 12,
+  "shallow_random_checks": 8,
+  "query_seconds": [
+    0.0,
+    0.002
+  ],
+  "prior_examples": [
+    {
+      "state": "000402060204010706020705030104000006050305070103201d1a221c1e23211b181f1924292929262526252627282b272a282425242b272a2b2a28",
+      "member": false
+    },
+    {
+      "state": "000301040204010706020705060503000004020605070103201d1a221c1e23211b181f1929252429262926252627282b272a282425242b272a2b2a28",
+      "member": false
+    }
+  ],
+  "planted": {
+    "state": "000402060503000606020705070103050107020400030104211f1c231d1b1a1e1822201929252924262925262427272b282a28252426282b2a2a2b27",
+    "known_route_cost": 14,
+    "recovered_cost": 14,
+    "solution": "5a8134bc5ad0e2",
+    "seconds": 0.089
+  },
+  "seconds": 2.286,
+  "scope": "Exact membership for one anchor and the unseamed A-B-A language. Prior examples are individual targets, not a coverage estimate. Failure excludes this route only."
+}

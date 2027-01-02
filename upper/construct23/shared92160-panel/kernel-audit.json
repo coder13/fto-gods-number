@@ -1,0 +1,33 @@
+{
+  "eight_sha256": "095b8d1fd6d045af6d823f14f91b16a520b348040e628785d4f18eb39dec9e67",
+  "primary_sha256": "a652fdf115975fdfd660f83c8256c66ee7cf175caf5251835aab0216690a23d8",
+  "proof0_sha256": "e697c4328cfe1560d3c5a8245e41010a1204a3da4a59155da8df3f61ed05aced",
+  "stages": [
+    {
+      "name": "primary",
+      "exit": 0,
+      "seconds": 20.1,
+      "sampled_peak_mib": 932
+    },
+    {
+      "name": "eight",
+      "exit": 0,
+      "seconds": 20.1,
+      "sampled_peak_mib": 429
+    }
+  ],
+  "sample_interval_seconds": 5,
+  "stop_mib": 5120,
+  "stop_free_percent": 15,
+  "logs": {
+    "proof0": "'Fto.Examples.FamilyWaveBatch.family' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "primary": "'Fto.Examples.Shared92158Primary.primary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "eight": "'Fto.Examples.Shared92160Panel.panel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Kernel checked Fto.Examples.Shared92160Panel.panel for eight fixed physical bases. Not a global diameter theorem. Sampled peaks may miss brief spikes."
+}

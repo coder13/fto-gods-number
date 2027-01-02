@@ -1,0 +1,12 @@
+{
+  "region_manifest_sha256": "f871c6949d957a83776e8cec79bac4142d4f36d87c9144ce19379be5a092caa1",
+  "positions": 94371840,
+  "proven": 0,
+  "unknown": 94371840,
+  "events": [],
+  "reverse_equal": true,
+  "repeated_new": 0,
+  "witness_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mask_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+  "scope": "Only supplied replayed witnesses; unknown targets remain open."
+}

@@ -1,0 +1,119 @@
+{
+  "depth": 23,
+  "normal_words": 45730317393021578237706240,
+  "edge_classes": 416888,
+  "selected_minimum": 3277707017859372847572991856,
+  "global_minimum": 3277707017859372847572991856,
+  "edge_classes_beating_selected": 0,
+  "oriented_bodies_at_minimum": 72,
+  "examples": [
+    {
+      "body": "181920231c1d22211a1f1e1b2926252629242524292b2a272a2b2824252628272a27282b",
+      "score": 71.67470520026501,
+      "numerator": 3277707017859372847572991856,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 8,
+      "body_stabilizer": 8,
+      "selected": true
+    },
+    {
+      "body": "18191c1d1a2321221e1b201f252924242926292526282a2b2b2a2a2625242727282b2827",
+      "score": 71.6851563776919,
+      "numerator": 3278184953520235291111413598,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "181a191c1b231d211f20221e2925262629242524292b2a27272a28252624282b272a2b28",
+      "score": 71.68627573163111,
+      "numerator": 3278236141931151095838086001,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "18191b211d1c231f22201a1e26252624252925242628272a2b2a2729242927282b2a2b28",
+      "score": 71.68768784236642,
+      "numerator": 3278300718203270393305082794,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 2,
+      "body_stabilizer": 2,
+      "selected": false
+    },
+    {
+      "body": "181a19221d1e201c1f23211b242926242529252426272a27272a28252629282b2b2a2b28",
+      "score": 71.68777051713136,
+      "numerator": 3278304498946511541348197033,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "18191b211d22231a1f1c201e2925242426292529262b27282b2a2726242527282a2a2b28",
+      "score": 71.6890327916891,
+      "numerator": 3278362223162674477253512376,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "18191b1a202322211c1e1f1d2926242925262524262b2a2b2b2a2825292427282a272827",
+      "score": 71.69020104786007,
+      "numerator": 3278415647888169080297880542,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 2,
+      "body_stabilizer": 2,
+      "selected": false
+    },
+    {
+      "body": "181a1b221d191c201f21231e24242625262925242628272a2b272b29252927282a2a2b28",
+      "score": 71.69026262765593,
+      "numerator": 3278418463951778660918602503,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "18191c1d2022231b1e211a1f25292425242629252627282a2b2b2b2624292727282a282a",
+      "score": 71.69026361351767,
+      "numerator": 3278418509035549175937683292,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "181a1b221d1e20211c191f23242926242529252426272a2a2b2728252629272b2b2a2828",
+      "score": 71.69030696259921,
+      "numerator": 3278420491402806823275850327,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "181a191e221f231d211c1b202429252526242924262b282a2a2a27292625282b2728272b",
+      "score": 71.69063464070842,
+      "numerator": 3278435476226743788827035667,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    },
+    {
+      "body": "181a191c201e1d1f2123221b242926292529252426282a2b272a28252624282b272a272b",
+      "score": 71.69091138204692,
+      "numerator": 3278448131695988703447857325,
+      "ties_per_edge": 1,
+      "edge_stabilizer": 1,
+      "body_stabilizer": 1,
+      "selected": false
+    }
+  ]
+}

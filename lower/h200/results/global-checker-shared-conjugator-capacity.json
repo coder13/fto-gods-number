@@ -1,0 +1,106 @@
+{
+  "scope": "Fixed solved centre colours, fixed goal frame; pinned edge/corner loop words, arbitrary shared conjugator, either order. No alignment or free symmetry expansion.",
+  "input_sha256": {
+    "edge_kernel_short.json": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+    "results/family-wave/corner-kernel-v5/generators.tsv": "e2603da38133ac4a1c86bc843302c274665f374864618bbf098b74373f797cb1"
+  },
+  "edge_costs": {
+    "0": 1,
+    "8": 40,
+    "9": 72,
+    "10": 36,
+    "11": 12,
+    "12": 1464
+  },
+  "corner_costs": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348
+  },
+  "rows": [
+    {
+      "depth": 0,
+      "normal_words": 1,
+      "bank_pairs": 239652,
+      "products": 239652
+    },
+    {
+      "depth": 1,
+      "normal_words": 16,
+      "bank_pairs": 81252,
+      "products": 1300032
+    },
+    {
+      "depth": 2,
+      "normal_words": 208,
+      "bank_pairs": 8292,
+      "products": 1724736
+    },
+    {
+      "depth": 3,
+      "normal_words": 2688,
+      "bank_pairs": 2724,
+      "products": 7322112
+    },
+    {
+      "depth": 4,
+      "normal_words": 34752,
+      "bank_pairs": 2084,
+      "products": 72423168
+    },
+    {
+      "depth": 5,
+      "normal_words": 449280,
+      "bank_pairs": 2084,
+      "products": 936299520
+    },
+    {
+      "depth": 6,
+      "normal_words": 5808384,
+      "bank_pairs": 272,
+      "products": 1579880448
+    },
+    {
+      "depth": 7,
+      "normal_words": 75091968,
+      "bank_pairs": 128,
+      "products": 9611771904
+    }
+  ],
+  "one_order_upper": 12210961573,
+  "both_orders_upper": 24421923145,
+  "fibre": 2759049216000,
+  "fraction_upper": 0.008851572129766604,
+  "complement_lower": 2734627292855,
+  "legal_product_population": 376897600550338560000000,
+  "all_12_frames_upper": 293063077740,
+  "all_frames_fraction_upper": 7.775668439174858e-13,
+  "normal_word_counts_to_15": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872,
+    58600166661292032
+  ],
+  "aligned_nonempty_one_order_upper": 3304565709339479076,
+  "aligned_nonempty_all_frames_upper": 79309577024147497824,
+  "aligned_nonempty_fraction_upper": 0.00021042738639975736,
+  "corner_bank_sha256": "8510e1d90f360976b8a6c84762eccccc4958759f26fe4f27b259d1be0da01891",
+  "guard_population": 135408950980862017536000,
+  "supply22_all_frames_upper": 6211003249296243672,
+  "supply22_guard_fraction_upper": 4.586848361430755e-05,
+  "one_turn_lift_upper": 105587055238036142424,
+  "one_turn_lift_fraction_upper": 0.0002801478573592933
+}

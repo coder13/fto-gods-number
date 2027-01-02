@@ -1,0 +1,319 @@
+{
+  "full_slice": 1019744590233600000,
+  "slices": [
+    {
+      "slice": 0,
+      "anchor_cost": 2,
+      "center_core_pairs": 32352,
+      "tuple_upper": {
+        "21": 25497126913,
+        "23": 249110467543
+      },
+      "fraction_upper": {
+        "21": 2.5003444153755397e-08,
+        "23": 2.442871184890861e-07
+      }
+    },
+    {
+      "slice": 1,
+      "anchor_cost": 2,
+      "center_core_pairs": 32352,
+      "tuple_upper": {
+        "21": 25488105859,
+        "23": 249238866408
+      },
+      "fraction_upper": {
+        "21": 2.4994597768016854e-08,
+        "23": 2.4441303125805757e-07
+      }
+    },
+    {
+      "slice": 2,
+      "anchor_cost": 2,
+      "center_core_pairs": 29952,
+      "tuple_upper": {
+        "21": 24022763574,
+        "23": 233520935617
+      },
+      "fraction_upper": {
+        "21": 2.3557627864931295e-08,
+        "23": 2.289994355974036e-07
+      }
+    },
+    {
+      "slice": 3,
+      "anchor_cost": 2,
+      "center_core_pairs": 29952,
+      "tuple_upper": {
+        "21": 24031564953,
+        "23": 233524935117
+      },
+      "fraction_upper": {
+        "21": 2.3566258829080842e-08,
+        "23": 2.2900335765792572e-07
+      }
+    },
+    {
+      "slice": 4,
+      "anchor_cost": 2,
+      "center_core_pairs": 29952,
+      "tuple_upper": {
+        "21": 23775543663,
+        "23": 232130522201
+      },
+      "fraction_upper": {
+        "21": 2.331519469748162e-08,
+        "23": 2.2763594376884534e-07
+      }
+    },
+    {
+      "slice": 5,
+      "anchor_cost": 0,
+      "center_core_pairs": 32544,
+      "tuple_upper": {
+        "21": 254731611647,
+        "23": 1236473180739
+      },
+      "fraction_upper": {
+        "21": 2.497994243721821e-07,
+        "23": 1.2125322287375434e-06
+      }
+    },
+    {
+      "slice": 6,
+      "anchor_cost": 0,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 217579709178,
+        "23": 1068420463582
+      },
+      "fraction_upper": {
+        "21": 2.1336686780378752e-07,
+        "23": 1.0477333969844837e-06
+      }
+    },
+    {
+      "slice": 7,
+      "anchor_cost": 2,
+      "center_core_pairs": 29328,
+      "tuple_upper": {
+        "21": 23036072749,
+        "23": 226706855971
+      },
+      "fraction_upper": {
+        "21": 2.2590041633584902e-08,
+        "23": 2.2231729213593247e-07
+      }
+    },
+    {
+      "slice": 8,
+      "anchor_cost": 2,
+      "center_core_pairs": 27360,
+      "tuple_upper": {
+        "21": 21845941691,
+        "23": 212991628292
+      },
+      "fraction_upper": {
+        "21": 2.142295423797796e-08,
+        "23": 2.0886762266932794e-07
+      }
+    },
+    {
+      "slice": 9,
+      "anchor_cost": 2,
+      "center_core_pairs": 27360,
+      "tuple_upper": {
+        "21": 21843658417,
+        "23": 213074546696
+      },
+      "fraction_upper": {
+        "21": 2.1420715173390743e-08,
+        "23": 2.0894893558316355e-07
+      }
+    },
+    {
+      "slice": 10,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22224697211,
+        "23": 217080596174
+      },
+      "fraction_upper": {
+        "21": 2.1794376183852892e-08,
+        "23": 2.1287741877039215e-07
+      }
+    },
+    {
+      "slice": 11,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22223086739,
+        "23": 217153818399
+      },
+      "fraction_upper": {
+        "21": 2.1792796894278403e-08,
+        "23": 2.1294922324545509e-07
+      }
+    },
+    {
+      "slice": 12,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22023446124,
+        "23": 216506319219
+      },
+      "fraction_upper": {
+        "21": 2.1597021778713174e-08,
+        "23": 2.1231426113219527e-07
+      }
+    },
+    {
+      "slice": 13,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22236800499,
+        "23": 217303160303
+      },
+      "fraction_upper": {
+        "21": 2.1806245124483633e-08,
+        "23": 2.1309567354823707e-07
+      }
+    },
+    {
+      "slice": 14,
+      "anchor_cost": 2,
+      "center_core_pairs": 27792,
+      "tuple_upper": {
+        "21": 22041376098,
+        "23": 215341069002
+      },
+      "fraction_upper": {
+        "21": 2.161460458736126e-08,
+        "23": 2.1117157282753548e-07
+      }
+    },
+    {
+      "slice": 15,
+      "anchor_cost": 2,
+      "center_core_pairs": 27792,
+      "tuple_upper": {
+        "21": 22055577762,
+        "23": 215207651942
+      },
+      "fraction_upper": {
+        "21": 2.1628531274627872e-08,
+        "23": 2.1104073902730966e-07
+      }
+    },
+    {
+      "slice": 16,
+      "anchor_cost": 2,
+      "center_core_pairs": 29328,
+      "tuple_upper": {
+        "21": 23158427676,
+        "23": 226987033001
+      },
+      "fraction_upper": {
+        "21": 2.2710027489035208e-08,
+        "23": 2.2259204429709452e-07
+      }
+    },
+    {
+      "slice": 17,
+      "anchor_cost": 2,
+      "center_core_pairs": 29328,
+      "tuple_upper": {
+        "21": 23146879346,
+        "23": 226931709089
+      },
+      "fraction_upper": {
+        "21": 2.269870276114687e-08,
+        "23": 2.2253779158270913e-07
+      }
+    },
+    {
+      "slice": 18,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22213876367,
+        "23": 217359803960
+      },
+      "fraction_upper": {
+        "21": 2.178376485616983e-08,
+        "23": 2.1315122045433736e-07
+      }
+    },
+    {
+      "slice": 19,
+      "anchor_cost": 2,
+      "center_core_pairs": 28128,
+      "tuple_upper": {
+        "21": 22114458298,
+        "23": 216740041271
+      },
+      "fraction_upper": {
+        "21": 2.168627174862883e-08,
+        "23": 2.1254345779010197e-07
+      }
+    },
+    {
+      "slice": 20,
+      "anchor_cost": 2,
+      "center_core_pairs": 26736,
+      "tuple_upper": {
+        "21": 21234570919,
+        "23": 207680866890
+      },
+      "fraction_upper": {
+        "21": 2.0823421004014006e-08,
+        "23": 2.0365968976842045e-07
+      }
+    },
+    {
+      "slice": 21,
+      "anchor_cost": 2,
+      "center_core_pairs": 26736,
+      "tuple_upper": {
+        "21": 21241663253,
+        "23": 207702314358
+      },
+      "fraction_upper": {
+        "21": 2.0830376014188046e-08,
+        "23": 2.036807219643305e-07
+      }
+    },
+    {
+      "slice": 22,
+      "anchor_cost": 2,
+      "center_core_pairs": 30528,
+      "tuple_upper": {
+        "21": 23934766185,
+        "23": 233359295731
+      },
+      "fraction_upper": {
+        "21": 2.3471334306874918e-08,
+        "23": 2.2884092542971252e-07
+      }
+    },
+    {
+      "slice": 23,
+      "anchor_cost": 2,
+      "center_core_pairs": 30528,
+      "tuple_upper": {
+        "21": 23910954576,
+        "23": 233323596398
+      },
+      "fraction_upper": {
+        "21": 2.344798374514794e-08,
+        "23": 2.2880591731754218e-07
+      }
+    }
+  ],
+  "seconds": 10.754,
+  "scope": "One survey anchor per named slice, all A-B-A actions. Only S0 and additive shortest-action prices are constrained. Other coordinates and collisions can only reduce coverage. This does not bound unions of anchors."
+}

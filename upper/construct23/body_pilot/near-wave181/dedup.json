@@ -1,0 +1,10 @@
+{
+  "source_words": 73,
+  "prior_overlap": 62,
+  "additional": 11,
+  "excluded_rounds": [
+    177,
+    178
+  ],
+  "scope": "Exact fixed-frame states."
+}

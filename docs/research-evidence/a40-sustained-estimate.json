@@ -1,0 +1,186 @@
+{
+  "completed_rounds": 18,
+  "measured_round_seconds": 2589.722206,
+  "setup_seconds": 139.283218,
+  "total_benchmark_wall_seconds": 2877.1265143868513,
+  "census": 654336112126691174304,
+  "globally_deduplicated_scoped_bound": 66475951202836673,
+  "base_bound": 21803579667531745,
+  "layers": [
+    {
+      "depth": 1,
+      "ball_lowest_slice": 8851,
+      "ball_size": 764355,
+      "excluded": {
+        "previous": 369199,
+        "nonfree": 2476,
+        "contested_excess": 483682
+      },
+      "additional_free_edge_classes": 264387,
+      "charged_free_edge_classes": 390237,
+      "groups": 13731,
+      "additional_position_classes_bound": 43624837882730204,
+      "cumulative_bound": 65428417550261949,
+      "volume_factor": 3.0008108094146135,
+      "max_total_seconds_at_720h_volume": 259.17942651687736,
+      "required_equivalents": 10001,
+      "complete_repetitions_using_only_fresh_edges": 1,
+      "cumulative_local_seconds": 13.374403917000564
+    },
+    {
+      "depth": 2,
+      "ball_lowest_slice": 3020,
+      "ball_size": 283888,
+      "excluded": {
+        "previous": 15149155,
+        "contested_excess": 481351,
+        "nonfree": 30291
+      },
+      "additional_free_edge_classes": 15619,
+      "charged_free_edge_classes": 405856,
+      "groups": 8632,
+      "additional_position_classes_bound": 1047533652574724,
+      "cumulative_bound": 66475951202836673,
+      "volume_factor": 3.0488549227459045,
+      "max_total_seconds_at_720h_volume": 263.32898692956627,
+      "required_equivalents": 9844,
+      "complete_repetitions_using_only_fresh_edges": 1,
+      "cumulative_local_seconds": 178.4253229170008
+    }
+  ],
+  "scoped_classes_per_second": 25669143604986.594,
+  "conditional_hours_at_observed_rate": 7080.87632152222,
+  "conditional_months_at_observed_rate": 9.834550446558639,
+  "required_classes_per_second_for_4_months": 63111121925799.69,
+  "required_classes_per_second_for_5_months": 50488897540639.75,
+  "per_round": [
+    {
+      "round": 1,
+      "seconds": 129.675702,
+      "base": 1263089500561241,
+      "within_round_two_turn": 23367319202938659,
+      "fresh_slices": 7606
+    },
+    {
+      "round": 2,
+      "seconds": 134.224227,
+      "base": 1250534242923787,
+      "within_round_two_turn": 22596169764413574,
+      "fresh_slices": 7548
+    },
+    {
+      "round": 3,
+      "seconds": 130.639115,
+      "base": 1258063790421067,
+      "within_round_two_turn": 23429068681583322,
+      "fresh_slices": 7478
+    },
+    {
+      "round": 4,
+      "seconds": 133.189522,
+      "base": 1235909760676953,
+      "within_round_two_turn": 23008713545051786,
+      "fresh_slices": 7431
+    },
+    {
+      "round": 5,
+      "seconds": 133.725789,
+      "base": 1144147513149765,
+      "within_round_two_turn": 21699248125193048,
+      "fresh_slices": 7366
+    },
+    {
+      "round": 6,
+      "seconds": 135.58999,
+      "base": 1267894576127258,
+      "within_round_two_turn": 23783453828317963,
+      "fresh_slices": 7263
+    },
+    {
+      "round": 7,
+      "seconds": 168.162138,
+      "base": 1344569024474632,
+      "within_round_two_turn": 25643161554995530,
+      "fresh_slices": 7195
+    },
+    {
+      "round": 8,
+      "seconds": 136.968613,
+      "base": 1224794075165008,
+      "within_round_two_turn": 23811219669131723,
+      "fresh_slices": 7073
+    },
+    {
+      "round": 9,
+      "seconds": 146.477721,
+      "base": 1289670725324083,
+      "within_round_two_turn": 24648642699460559,
+      "fresh_slices": 7120
+    },
+    {
+      "round": 10,
+      "seconds": 165.460071,
+      "base": 1313775627254120,
+      "within_round_two_turn": 25381614717120259,
+      "fresh_slices": 6977
+    },
+    {
+      "round": 11,
+      "seconds": 128.303019,
+      "base": 1097777668800893,
+      "within_round_two_turn": 22244733399017798,
+      "fresh_slices": 6812
+    },
+    {
+      "round": 12,
+      "seconds": 136.117788,
+      "base": 1168245873923719,
+      "within_round_two_turn": 23458773567698243,
+      "fresh_slices": 6803
+    },
+    {
+      "round": 13,
+      "seconds": 147.699725,
+      "base": 1325104485241950,
+      "within_round_two_turn": 26182499584104242,
+      "fresh_slices": 6706
+    },
+    {
+      "round": 14,
+      "seconds": 152.275244,
+      "base": 1195508088843704,
+      "within_round_two_turn": 24431367375436962,
+      "fresh_slices": 6614
+    },
+    {
+      "round": 15,
+      "seconds": 141.692878,
+      "base": 1070989606114567,
+      "within_round_two_turn": 22185124437825333,
+      "fresh_slices": 6624
+    },
+    {
+      "round": 16,
+      "seconds": 149.727608,
+      "base": 1090462001603402,
+      "within_round_two_turn": 22875755379052285,
+      "fresh_slices": 6512
+    },
+    {
+      "round": 17,
+      "seconds": 155.966862,
+      "base": 1175290598911600,
+      "within_round_two_turn": 24531095887873840,
+      "fresh_slices": 6440
+    },
+    {
+      "round": 18,
+      "seconds": 163.826194,
+      "base": 1087752508013996,
+      "within_round_two_turn": 23560537057656224,
+      "fresh_slices": 6282
+    }
+  ],
+  "aggregation_seconds": 178.4837714590003,
+  "caveat": "Initial reservations are excluded. The union excludes collisions within the measured rounds using edge classes. It does not establish coverage of the whole puzzle, supply of enough new classes, or the time to close all remaining states. The conditional time assumes the observed yield continues indefinitely."
+}

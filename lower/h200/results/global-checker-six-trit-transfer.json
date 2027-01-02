@@ -1,0 +1,132 @@
+{
+  "selected_prefixes": 96,
+  "available_prefixes": 20424,
+  "selection": "lowest 64 five-run prices plus cheapest prefix per original final trit",
+  "original_trits": 41,
+  "all_available_prefix_state_upper": {
+    "21": 981863,
+    "23": 13440928
+  },
+  "attempts": 7776,
+  "eligible_projection_attempts": 96,
+  "possible_new_buckets": 1,
+  "distinct_recipes": 96,
+  "physical_edge_slice_buckets": 1,
+  "edge_q_buckets": 96,
+  "states": {
+    "21": 302707,
+    "23": 874508
+  },
+  "states_by_slice": {
+    "0": [
+      0,
+      0
+    ],
+    "1": [
+      0,
+      0
+    ],
+    "2": [
+      0,
+      0
+    ],
+    "3": [
+      0,
+      0
+    ],
+    "4": [
+      0,
+      0
+    ],
+    "5": [
+      0,
+      0
+    ],
+    "6": [
+      0,
+      0
+    ],
+    "7": [
+      0,
+      0
+    ],
+    "8": [
+      0,
+      0
+    ],
+    "9": [
+      0,
+      0
+    ],
+    "10": [
+      0,
+      0
+    ],
+    "11": [
+      0,
+      0
+    ],
+    "12": [
+      302707,
+      874508
+    ],
+    "13": [
+      0,
+      0
+    ],
+    "14": [
+      0,
+      0
+    ],
+    "15": [
+      0,
+      0
+    ],
+    "16": [
+      0,
+      0
+    ],
+    "17": [
+      0,
+      0
+    ],
+    "18": [
+      0,
+      0
+    ],
+    "19": [
+      0,
+      0
+    ],
+    "20": [
+      0,
+      0
+    ],
+    "21": [
+      0,
+      0
+    ],
+    "22": [
+      0,
+      0
+    ],
+    "23": [
+      0,
+      0
+    ]
+  },
+  "complete_diagonal_keys": 9,
+  "edges_with_positive": {
+    "21": 1,
+    "23": 1
+  },
+  "translation_bound": 1177215,
+  "native_log": "shift_masks=189 translations=1177215 source_checks=0",
+  "dual_replays": 16,
+  "recipes_file": "global-checker-six-trit-recipes.tsv.gz",
+  "recipes_sha256": "faeb9c9aeb17ee5ee29daa26602fa6a3dc14cec1131d1eb5f719fb41c3380b9e",
+  "counts_file": "global-checker-six-trit-counts.tsv.gz",
+  "counts_sha256": "ed81665557a6c2f996cdeac62b75b4250232edd276572634120b7248670d04c3",
+  "seconds": 2.212,
+  "scope": "Named slices, new physical edge/slice buckets only; exact selected-prefix/trit/final-core language. Historical overlap unknown."
+}

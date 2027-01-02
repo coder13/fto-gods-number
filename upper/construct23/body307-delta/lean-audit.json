@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Part0.lean",
+    "sha256": "42e1f8ea6e31546ade33a1994f5ade3d19e21a8b2e66ff679eb69b8c6d88a6b3",
+    "seconds": 2.854,
+    "output": "'Fto.Construct23.BankDelta307.Part0.receipt1083' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part1.lean",
+    "sha256": "040693cf1d52b9d198db25732e12947c64a88d18e8a8077be08aab2861df001a",
+    "seconds": 0.643,
+    "output": "'Fto.Construct23.BankDelta307.Part1.receipt1645' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part2.lean",
+    "sha256": "00bff6af61a15547777f9bc41260839149349c87ab14ab4124adfb68f41ce74e",
+    "seconds": 0.336,
+    "output": "'Fto.Construct23.BankDelta307.Part2.receipt9837' depends on axioms: [propext, Quot.sound]"
+  }
+]

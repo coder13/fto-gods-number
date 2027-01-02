@@ -1,0 +1,199 @@
+[
+  {
+    "file": "pi_panel21_receipts.jsonl",
+    "sha256": "a4add97ae2262792fd41cd2f511a363823cb39a4595c4c777f74747994a4a7ad",
+    "verified": [
+      {
+        "id": "s0_n0_c1218",
+        "cost": 21,
+        "word": "82c8c95ec318ed69d09da"
+      },
+      {
+        "id": "s0_n0_c9131",
+        "cost": 21,
+        "word": "c9ce5f92847ed90dc7cb7"
+      },
+      {
+        "id": "s0_n1_c1192",
+        "cost": 21,
+        "word": "13671e7653e8149c95a8d"
+      },
+      {
+        "id": "s1_n0_c1543",
+        "cost": 21,
+        "word": "b64790da6017e8d6bf6bc"
+      },
+      {
+        "id": "s1_n1_c3717",
+        "cost": 21,
+        "word": "36890972d7202f1ba9582"
+      },
+      {
+        "id": "s2_n0_c10367",
+        "cost": 21,
+        "word": "9ae3f1501860feac9da52"
+      },
+      {
+        "id": "s2_n1_c3219",
+        "cost": 20,
+        "word": "10340db1b69fcbfd1d10"
+      },
+      {
+        "id": "s2_n1_c10753",
+        "cost": 21,
+        "word": "30a1c1cfa73f15fca9ad9"
+      },
+      {
+        "id": "s3_n0_c1922",
+        "cost": 21,
+        "word": "fb9ac0af5829c03d67cf6"
+      },
+      {
+        "id": "s4_n1_c8731",
+        "cost": 20,
+        "word": "86b59b7ac89ceb0acbef"
+      },
+      {
+        "id": "s5_n0_c11020",
+        "cost": 21,
+        "word": "2b71a5984a7da5462109d"
+      },
+      {
+        "id": "s6_n0_c5882",
+        "cost": 20,
+        "word": "12434fc82560d6c02982"
+      },
+      {
+        "id": "s7_n0_c10464",
+        "cost": 21,
+        "word": "b4fea967c2bce41a3c3c6"
+      },
+      {
+        "id": "s7_n0_c11187",
+        "cost": 21,
+        "word": "1415b86ace4bf0e8a5a9d"
+      },
+      {
+        "id": "s7_n1_c1289",
+        "cost": 21,
+        "word": "d2d26fbd7b7d47cafe367"
+      },
+      {
+        "id": "s9_n0_c2283",
+        "cost": 21,
+        "word": "c0a75a6ce1bd7d2f4e3c6"
+      },
+      {
+        "id": "s10_n0_c6963",
+        "cost": 21,
+        "word": "0212c15e736f81404bc73"
+      },
+      {
+        "id": "s12_n1_c1922",
+        "cost": 21,
+        "word": "d94869409a9561c83eb76"
+      },
+      {
+        "id": "s13_n0_c3087",
+        "cost": 21,
+        "word": "4a394ad9fc9c28253cefe"
+      },
+      {
+        "id": "s13_n0_c5051",
+        "cost": 21,
+        "word": "14bfd71cafe5cbfdb4f3c"
+      },
+      {
+        "id": "s14_n0_c5569",
+        "cost": 21,
+        "word": "81a6bfdea9ec769fd292d"
+      },
+      {
+        "id": "s15_n0_c10308",
+        "cost": 21,
+        "word": "3f29fc2165f28489734fb"
+      },
+      {
+        "id": "s15_n1_c2151",
+        "cost": 21,
+        "word": "3f36a04a5cfa1c679da05"
+      },
+      {
+        "id": "s16_n0_c8520",
+        "cost": 21,
+        "word": "d2e8485f6c9539fbda958"
+      },
+      {
+        "id": "s16_n1_c9107",
+        "cost": 21,
+        "word": "c3a835a7db584571b6fbc"
+      },
+      {
+        "id": "s17_n0_c6279",
+        "cost": 20,
+        "word": "317be28e01736503a50d"
+      },
+      {
+        "id": "s17_n1_c2887",
+        "cost": 21,
+        "word": "fd0be7a951f96b7236c73"
+      },
+      {
+        "id": "s17_n1_c10093",
+        "cost": 21,
+        "word": "346d36b6a1496bed6cb7e"
+      },
+      {
+        "id": "s18_n0_c8441",
+        "cost": 21,
+        "word": "6dfe10c2931864b53cf6c"
+      },
+      {
+        "id": "s18_n1_c5900",
+        "cost": 21,
+        "word": "be49c8c539561421f373e"
+      },
+      {
+        "id": "s20_n0_c6641",
+        "cost": 21,
+        "word": "c5f6489f237586a9b7e4e"
+      },
+      {
+        "id": "s22_n1_c10923",
+        "cost": 21,
+        "word": "4edf862371f0c6ca0d929"
+      },
+      {
+        "id": "s23_n0_c8927",
+        "cost": 21,
+        "word": "38bf28e74b9fec0ef6b4e"
+      },
+      {
+        "id": "s23_n1_c8418",
+        "cost": 21,
+        "word": "2b9fad6cf274a8321a052"
+      }
+    ]
+  },
+  {
+    "file": "pi_unknown23_receipts.jsonl",
+    "sha256": "4c6d70d24329eba853a2cc1226ccdd5453f9127c551132f5047a1e1bb2d69a63",
+    "verified": [
+      {
+        "id": "s6_n0_c6272",
+        "cost": 21,
+        "word": "56067e2921f2e130c6436"
+      },
+      {
+        "id": "s18_n1_c9152",
+        "cost": 23,
+        "word": "76a8da4f46ad1cb874be4b6"
+      },
+      {
+        "id": "s21_n0_c9010",
+        "cost": 23,
+        "word": "dae302c37d8451657cf37b6"
+      }
+    ]
+  }
+]

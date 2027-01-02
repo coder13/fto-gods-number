@@ -1,0 +1,8 @@
+visited 15206400/15206400 diameter 8
+visited 48787200/48787200 diameter 9
+depth 10 pruned corner-edge/edge-centre/max [0, 0, 0] maxima [7, 8, 8]
+depth 12 pruned corner-edge/edge-centre/max [0, 0, 0] maxima [7, 8, 8]
+depth 14 pruned corner-edge/edge-centre/max [0, 0, 0] maxima [7, 8, 8]
+depth 16 pruned corner-edge/edge-centre/max [0, 58, 58] maxima [7, 8, 8]
+depth 18 pruned corner-edge/edge-centre/max [128, 128, 128] maxima [8, 8, 8]
+depth 20 pruned corner-edge/edge-centre/max [128, 128, 128] maxima [8, 8, 8]

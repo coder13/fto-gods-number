@@ -1,0 +1,12 @@
+{
+  "witnesses": 128,
+  "distinct_sample_keys": 96,
+  "a_only": 32,
+  "overlap": 32,
+  "b_only": 32,
+  "move_projection_checks": 1841,
+  "all_passed": true,
+  "seconds": 0.017530207999698177,
+  "witness_sha256": "d2b20b1655573c7b8a9d7de52f260416afe98ec09fdd63280bb56c9f4fb01e1e",
+  "scope": "Independent 60/72-sticker replay of deterministic rank samples. Full-set category membership comes from the C++ sorted-key intersection."
+}

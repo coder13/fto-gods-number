@@ -1,0 +1,16 @@
+{
+  "source_rows": 10904,
+  "distinct_source": 10904,
+  "new_vs_source": 0,
+  "target_rows": 0,
+  "target_hits": 0,
+  "join": {
+    "groups": 3487,
+    "cross_pairs": 145075817,
+    "eligible": 716104
+  },
+  "setup_s": 1.197200333001092,
+  "total_s": 10.92359562497586,
+  "witness_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "One join of prefixes and suffixes at equal visible intermediate bodies, allowing different split depths. Solutions replayed in both models; novelty relative to source only."
+}

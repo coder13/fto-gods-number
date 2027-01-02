@@ -1,0 +1,34 @@
+{
+  "research-map-2027-01-01.csv": {
+    "sha256": "180eeaa441c8e0dadc7b9f605174676f15fb1ca41750c01af18050854df46334",
+    "original_workspace": "FTO-research-map.csv"
+  },
+  "a40-sustained-report.md": {
+    "sha256": "e373dbb73fe01bf0592f57e50060234a421740a226fdf81e647294ac63213543",
+    "original_workspace": "a40-extended/REPORT.md"
+  },
+  "a40-sustained-estimate.json": {
+    "sha256": "9b458ff1ab676d2d0f12d36ead1615bdc8ba15d73b760447d5c433e0e26fd10a",
+    "original_workspace": "a40-extended/final-estimate.json"
+  },
+  "two-turn-volume-report.md": {
+    "sha256": "d686ceb5189aef10856b156e2247766b942ad523cf4ee39e7285b882ca73a3f5",
+    "original_workspace": "Jan1-month.md"
+  },
+  "two-turn-volume.json": {
+    "sha256": "e6a1d86a31fdf06a755e0196594140851f5e8e0f92351284e9adefefc50b4da1",
+    "original_workspace": "jan1-tail-layers.json"
+  },
+  "cpu-family-report.md": {
+    "sha256": "469503d0f94c5f7766876e6423faf89f4235c3a0f969b9b9082b147e3432afe8",
+    "original_workspace": "family-coverage-benchmark/REPORT.md"
+  },
+  "cpu-family-summary.json": {
+    "sha256": "e361899559854f971d9b7e1b8f8ea52932a6210085a3f0c3f05cd3d2c9caae86",
+    "original_workspace": "family-coverage-benchmark/summary.json"
+  },
+  "fto-23-exclusion.md": {
+    "sha256": "6e29f71a9a9c74c450ba3d88e8dcf153af4d882accab9fd408d40db3d03e905d",
+    "original_workspace": "2026-12-30/can/outputs/FTO-23.md"
+  }
+}

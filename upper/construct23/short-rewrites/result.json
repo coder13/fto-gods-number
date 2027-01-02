@@ -1,0 +1,10 @@
+{
+  "short_endpoints": 486001,
+  "rules": 6624,
+  "costs": {
+    "1": 4704,
+    "2": 1920
+  },
+  "seconds": 12.11,
+  "scope": "Normalized six-turn words with an equal labelled-site permutation at \u22645 turns."
+}

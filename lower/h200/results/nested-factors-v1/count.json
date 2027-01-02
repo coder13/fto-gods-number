@@ -1,0 +1,42 @@
+{
+  "edge_states": 239500800,
+  "center_states": 9623175,
+  "corner_states": 225,
+  "unconjugated_fixed_frame_states": 22978275877160,
+  "fixed_frame_states": 179289333199886,
+  "cost_histogram": [
+    1,
+    16,
+    160,
+    1408,
+    11712,
+    90912,
+    644756,
+    4070826,
+    21433009,
+    76410138,
+    109902767,
+    26695870,
+    1291903,
+    9273198,
+    81163390,
+    658111678,
+    4927525622,
+    33576733736,
+    201188247452,
+    983410966856,
+    3797288307652,
+    13341749961244,
+    40499625920046,
+    120426576435534
+  ],
+  "minimum_symmetry_classes_in_selected_set": 311266203473,
+  "maximum_overlap_with_prior_2277675_classes": 2277675,
+  "minimum_classes_outside_that_prior": 311263925798,
+  "scope": "Selected constructive products, fixed frame. Each factor is distinguished by its invariant projection. The class bound divides by at most 576; it is not an exact orbit count or novelty against all historical inventories. Edge and conjugate histograms are native computational inputs.",
+  "input_sha256": {
+    "banks-ab.json.gz": "734a0a45b5363c3b66005df8f2727fcbdcc7029730717ce330771ffa4bd4174a",
+    "edge-hist.json": "0c426e2ad6cbf10a3699cf5106335eee858d53ac715368d85c213034b51d2b3e",
+    "center-conjugates.json": "d5bc9637587841da3cae28a2b0d88c6b84fdad53880cf9e86f1f7348b018f3b8"
+  }
+}

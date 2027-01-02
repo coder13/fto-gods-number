@@ -1,0 +1,5 @@
+{
+  "full_site_equalities": 135,
+  "evidence_sha256": "b18fa340fc01338e6503de02e5f648e242e228dc66d2a13b68e5b704234d2ae3",
+  "scope": "Native action equality for each transfer; the generated Lean example is one instance."
+}

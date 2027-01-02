@@ -1,0 +1,53 @@
+{
+  "outer_budget": 6,
+  "fixed_middle_product_histogram": [
+    0,
+    0,
+    0,
+    504,
+    5280,
+    45504,
+    355968,
+    2569792
+  ],
+  "rows": [
+    {
+      "runs": 1,
+      "raw_ceiling": "1866239",
+      "triple_ceiling": "1866239",
+      "fraction": 5.941897206906982e-17
+    },
+    {
+      "runs": 2,
+      "raw_ceiling": "1741424002561",
+      "triple_ceiling": "1741424002561",
+      "fraction": 5.544500150762031e-11
+    },
+    {
+      "runs": 3,
+      "raw_ceiling": "815484247886983459",
+      "triple_ceiling": "815484247885414227",
+      "fraction": 2.5964110570977156e-05
+    },
+    {
+      "runs": 4,
+      "raw_ceiling": "251272863672712877219",
+      "triple_ceiling": "251272862208431113379",
+      "fraction": 0.00800024818968953
+    },
+    {
+      "runs": 5,
+      "raw_ceiling": "6783024195561284519843",
+      "triple_ceiling": "6781926880622144824211",
+      "fraction": 0.21592900153418776
+    },
+    {
+      "runs": 6,
+      "raw_ceiling": "75597565275082077816739",
+      "triple_ceiling": "74910659583395704539923",
+      "fraction": 2.385072002814959
+    }
+  ],
+  "seconds": 1.2719604159938172,
+  "scope": "Labelled ABA triples with middle length one and outer sum bounded. Dedup within each middle only. Longer triples remain raw tuples. Population is rotation-normalized; no global coverage claim."
+}

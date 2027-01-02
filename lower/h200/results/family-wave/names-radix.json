@@ -1,0 +1,27 @@
+{
+  "seconds": 16.78394,
+  "log": [
+    "setup_s 2.13138",
+    "depth 0 entries 1 paths 1 expected 1 s 2.13269",
+    "depth 1 entries 1 paths 16 expected 16 s 2.14779",
+    "depth 2 entries 6 paths 208 expected 208 s 2.16265",
+    "depth 3 entries 56 paths 2688 expected 2688 s 2.17807",
+    "depth 4 entries 726 paths 34752 expected 34752 s 2.19333",
+    "depth 5 entries 9364 paths 449280 expected 449280 s 2.21117",
+    "depth 6 entries 121112 paths 5808384 expected 5808384 s 2.2338",
+    "depth 7 entries 1564944 paths 75091968 expected 75091968 s 2.3144",
+    "depth 8 entries 20228390 paths 970804224 expected 970804224 s 3.17474",
+    "depth 9 entries 261493062 paths 12550754304 expected 12550754304 s 14.4521",
+    "resident_bytes 2270676408 s 14.6719",
+    "directory_bytes 53361668 s 15.4669",
+    "rows 7681 solutions 8227 prep_ms 19.9929 lookup_ms 41.1416 replay_ms 14.36 reference_ms 26.7708",
+    "rows 7681 solutions 8171 prep_ms 4.76242 lookup_ms 15.3572 replay_ms 14.2984 reference_ms 31.5772",
+    "rows 7681 solutions 8222 prep_ms 4.63887 lookup_ms 14.0193 replay_ms 14.6239 reference_ms 26.6928",
+    "rows 7680 solutions 8142 prep_ms 5.11808 lookup_ms 12.6252 replay_ms 14.0975 reference_ms 26.4782",
+    "rows 7680 solutions 8110 prep_ms 5.22788 lookup_ms 11.8724 replay_ms 14.9531 reference_ms 26.6089",
+    "rows 7680 solutions 8112 prep_ms 4.76762 lookup_ms 10.6395 replay_ms 14.3519 reference_ms 27.9678",
+    "rows 7680 solutions 8127 prep_ms 4.82275 lookup_ms 11.7881 replay_ms 15.5526 reference_ms 26.7527",
+    "rows 7680 solutions 8232 prep_ms 4.78367 lookup_ms 10.9756 replay_ms 14.6058 reference_ms 26.6838",
+    "rows 8358 solutions 17068 prep_ms 5.84629 lookup_ms 21.351 replay_ms 28.1052 reference_ms 55.7491"
+  ]
+}

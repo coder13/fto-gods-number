@@ -1,0 +1,9 @@
+{
+  "source_keys_checked": 2456342,
+  "distinct_incidences": 2513934,
+  "maximum_source_weight": 1000000,
+  "scale": 1000000,
+  "weight_sum": 292000000,
+  "lower_bound": 292,
+  "seconds": 7.369220249998762
+}

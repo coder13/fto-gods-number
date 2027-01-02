@@ -1,0 +1,254 @@
+{
+  "rows": 502263,
+  "raw_states": 502236,
+  "symmetry_classes": 502236,
+  "canonical_sha256": "e01ef4a5e13483778462706025f856675f96d2427c804222134ecca5e095a487",
+  "input_edges": 48,
+  "free_edge_cache_entries": 96,
+  "full_group_controls": 48,
+  "nonfree_rejection": true,
+  "pairs": [
+    {
+      "pair": 0,
+      "rows": 10261,
+      "new_symmetry_classes": 10261
+    },
+    {
+      "pair": 1,
+      "rows": 5372,
+      "new_symmetry_classes": 5372
+    },
+    {
+      "pair": 2,
+      "rows": 13017,
+      "new_symmetry_classes": 13017
+    },
+    {
+      "pair": 3,
+      "rows": 9879,
+      "new_symmetry_classes": 9879
+    },
+    {
+      "pair": 4,
+      "rows": 10572,
+      "new_symmetry_classes": 10572
+    },
+    {
+      "pair": 5,
+      "rows": 9069,
+      "new_symmetry_classes": 9069
+    },
+    {
+      "pair": 6,
+      "rows": 14073,
+      "new_symmetry_classes": 14072
+    },
+    {
+      "pair": 7,
+      "rows": 12867,
+      "new_symmetry_classes": 12865
+    },
+    {
+      "pair": 8,
+      "rows": 9613,
+      "new_symmetry_classes": 9613
+    },
+    {
+      "pair": 9,
+      "rows": 10502,
+      "new_symmetry_classes": 10502
+    },
+    {
+      "pair": 10,
+      "rows": 9117,
+      "new_symmetry_classes": 9117
+    },
+    {
+      "pair": 11,
+      "rows": 10643,
+      "new_symmetry_classes": 10643
+    },
+    {
+      "pair": 12,
+      "rows": 6832,
+      "new_symmetry_classes": 6832
+    },
+    {
+      "pair": 13,
+      "rows": 13202,
+      "new_symmetry_classes": 13199
+    },
+    {
+      "pair": 14,
+      "rows": 13563,
+      "new_symmetry_classes": 13562
+    },
+    {
+      "pair": 15,
+      "rows": 10002,
+      "new_symmetry_classes": 10002
+    },
+    {
+      "pair": 16,
+      "rows": 12494,
+      "new_symmetry_classes": 12494
+    },
+    {
+      "pair": 17,
+      "rows": 11572,
+      "new_symmetry_classes": 11571
+    },
+    {
+      "pair": 18,
+      "rows": 11861,
+      "new_symmetry_classes": 11861
+    },
+    {
+      "pair": 19,
+      "rows": 13827,
+      "new_symmetry_classes": 13827
+    },
+    {
+      "pair": 20,
+      "rows": 10385,
+      "new_symmetry_classes": 10385
+    },
+    {
+      "pair": 21,
+      "rows": 10879,
+      "new_symmetry_classes": 10877
+    },
+    {
+      "pair": 22,
+      "rows": 14789,
+      "new_symmetry_classes": 14788
+    },
+    {
+      "pair": 23,
+      "rows": 10511,
+      "new_symmetry_classes": 10511
+    },
+    {
+      "pair": 24,
+      "rows": 8928,
+      "new_symmetry_classes": 8927
+    },
+    {
+      "pair": 25,
+      "rows": 8382,
+      "new_symmetry_classes": 8380
+    },
+    {
+      "pair": 26,
+      "rows": 10344,
+      "new_symmetry_classes": 10344
+    },
+    {
+      "pair": 27,
+      "rows": 8146,
+      "new_symmetry_classes": 8146
+    },
+    {
+      "pair": 28,
+      "rows": 10184,
+      "new_symmetry_classes": 10184
+    },
+    {
+      "pair": 29,
+      "rows": 7428,
+      "new_symmetry_classes": 7428
+    },
+    {
+      "pair": 30,
+      "rows": 10963,
+      "new_symmetry_classes": 10959
+    },
+    {
+      "pair": 31,
+      "rows": 13014,
+      "new_symmetry_classes": 13014
+    },
+    {
+      "pair": 32,
+      "rows": 13670,
+      "new_symmetry_classes": 13669
+    },
+    {
+      "pair": 33,
+      "rows": 10772,
+      "new_symmetry_classes": 10771
+    },
+    {
+      "pair": 34,
+      "rows": 10663,
+      "new_symmetry_classes": 10662
+    },
+    {
+      "pair": 35,
+      "rows": 9742,
+      "new_symmetry_classes": 9742
+    },
+    {
+      "pair": 36,
+      "rows": 14992,
+      "new_symmetry_classes": 14991
+    },
+    {
+      "pair": 37,
+      "rows": 9381,
+      "new_symmetry_classes": 9381
+    },
+    {
+      "pair": 38,
+      "rows": 9304,
+      "new_symmetry_classes": 9304
+    },
+    {
+      "pair": 39,
+      "rows": 10732,
+      "new_symmetry_classes": 10732
+    },
+    {
+      "pair": 40,
+      "rows": 9744,
+      "new_symmetry_classes": 9742
+    },
+    {
+      "pair": 41,
+      "rows": 9046,
+      "new_symmetry_classes": 9045
+    },
+    {
+      "pair": 42,
+      "rows": 8691,
+      "new_symmetry_classes": 8691
+    },
+    {
+      "pair": 43,
+      "rows": 7512,
+      "new_symmetry_classes": 7511
+    },
+    {
+      "pair": 44,
+      "rows": 11799,
+      "new_symmetry_classes": 11799
+    },
+    {
+      "pair": 45,
+      "rows": 6582,
+      "new_symmetry_classes": 6582
+    },
+    {
+      "pair": 46,
+      "rows": 9031,
+      "new_symmetry_classes": 9031
+    },
+    {
+      "pair": 47,
+      "rows": 8311,
+      "new_symmetry_classes": 8310
+    }
+  ],
+  "seconds": 19.562,
+  "scope": "Full paired symmetry union within these 48 inputs only. Native replay of each input; no historical partial-union credit."
+}

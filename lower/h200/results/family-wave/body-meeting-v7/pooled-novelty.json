@@ -1,0 +1,12 @@
+{
+  "candidates": 2,
+  "original_rows": 502263,
+  "original_overlap": 0,
+  "prior_overlaps": {
+    "lower/h200/results/family-wave/scramble-orbit-v1/witnesses.tsv.gz": 0,
+    "lower/h200/results/family-wave/scramble-extend-v1/witnesses.tsv.gz": 0
+  },
+  "union_overlap": 0,
+  "novel": 2,
+  "scope": "Full symmetry orbit against supplied raw original and prior files only."
+}

@@ -1,0 +1,7 @@
+{
+  "added": 85,
+  "remaining": 21972,
+  "newly_closed_rows": [],
+  "scope": "Two-turn commuting traces from indexed hits and previously checked transfers. Every addition dual-replayed; no negative or global novelty claim.",
+  "transfers_sha256": "e43e6966324edd2e51a4e22d058b6c1afe0203fbd88f42882f94741a22ec3fe6"
+}

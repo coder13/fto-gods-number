@@ -1,0 +1,16 @@
+{
+  "outer_edges": 64,
+  "source_centers": 175,
+  "source_outer_pairs": 11200,
+  "distinct_target_keys": 6650,
+  "scanned_join_rows": 128471327,
+  "fixed_frame_additional": 9246,
+  "improved_existing_costs": 2,
+  "samples": 64,
+  "dual_replayed_examples": 64,
+  "final_move": "0",
+  "outer_selection": "64 SHA256-ranked exact-distance-9 edges from 4096 seeded walks",
+  "source_selection": "mix(center_key) mod 65536 = 0 in frozen B",
+  "scope": "Exact fixed-frame marginal for selected edge and center slices vs frozen A+all B+K. Append one move after u; target edge bijection makes slices disjoint. Compare via u m inverse(u') with canonical old target edge witness u'. No symmetry novelty claim.",
+  "seconds": 8.494
+}

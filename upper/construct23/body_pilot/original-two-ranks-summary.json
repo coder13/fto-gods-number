@@ -1,0 +1,38 @@
+{
+  "plan_sha256": "5c7527ba925633c51909dabb5ecc9298dd18775522578c0eadf92b300a1586cb",
+  "scope": "Geometry-selected four targets; per-target raw transfer counts before indexed-gap dedup. Seconds exclude generation of source archive. No full body completed.",
+  "results": [
+    {
+      "rank": 0,
+      "covered": 11428,
+      "missing": 92,
+      "source_bodies": 3,
+      "seconds": 4.705,
+      "scope": "One geometry-selected target; charged two-turn prefixes, no direct solve."
+    },
+    {
+      "rank": 1,
+      "covered": 9732,
+      "missing": 1788,
+      "source_bodies": 3,
+      "seconds": 5.926,
+      "scope": "One geometry-selected target; charged two-turn prefixes, no direct solve."
+    },
+    {
+      "rank": 2,
+      "covered": 8148,
+      "missing": 3372,
+      "source_bodies": 3,
+      "seconds": 7.47,
+      "scope": "One geometry-selected target; charged two-turn prefixes, no direct solve."
+    },
+    {
+      "rank": 3,
+      "covered": 11428,
+      "missing": 92,
+      "source_bodies": 3,
+      "seconds": 4.519,
+      "scope": "One geometry-selected target; charged two-turn prefixes, no direct solve."
+    }
+  ]
+}

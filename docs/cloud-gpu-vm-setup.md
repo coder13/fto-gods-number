@@ -26,7 +26,7 @@ Kitware packages, or Python/pip tooling before building.
 git clone https://github.com/coder13/fto-gods-number.git
 cd fto-gods-number
 git checkout main
-chmod +x tools/setup_linux_gpu.sh
+chmod +x native/tools/setup_linux_gpu.sh
 ./tools/setup_linux_gpu.sh --cuda-arch native
 ```
 

@@ -1,0 +1,55 @@
+{
+  "bucket": {
+    "edge": "201b18231c1d1e1f1a212219",
+    "right_palette_orbit": 0,
+    "sheets": 22,
+    "by_trit": {
+      "0": 20,
+      "1": 2
+    }
+  },
+  "distinct": {
+    "21": 522914999,
+    "23": 528765963
+  },
+  "previous_trit_zero": {
+    "21": 259701933,
+    "23": 265004043
+  },
+  "individual_trit_counts": {
+    "21": [
+      259701933,
+      264870380
+    ],
+    "23": [
+      265004043,
+      265420800
+    ]
+  },
+  "marginal": {
+    "21": 263213066,
+    "23": 263761920
+  },
+  "overlap": {
+    "21": 1657314,
+    "23": 1658880
+  },
+  "named_slice_counts": {
+    "12": {
+      "21": 11520,
+      "23": 11520
+    },
+    "19": {
+      "21": 11520,
+      "23": 11520
+    }
+  },
+  "literal_sample": {
+    "21": 60,
+    "23": 60
+  },
+  "dual_replays": 16,
+  "setup_seconds": 4.205,
+  "total_seconds": 8.191,
+  "scope": "One previously selected mixed bucket, two right trits, three left trits and two seams. No global novelty claim."
+}

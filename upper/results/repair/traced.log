@@ -1,0 +1,48 @@
+Wed Dec 30 11:04:37 MST 2026
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 7726
+depth 6 covered 1599 open 6127 possible 5443446 cpu_checked 0 hits_replayed 1599 seconds 0.282239
+depth 7 covered 2664 open 3463 possible 59591100 cpu_checked 0 hits_replayed 2664 seconds 1.1119
+depth 8 covered 2268 open 1195 possible 349525248 cpu_checked 0 hits_replayed 2268 seconds 2.1857
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 1195
+depth 9 covered 919 open 276 possible 1119795834 cpu_checked 0 hits_replayed 919 seconds 5.31852
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 276
+depth 9 covered 112 open 164 possible 859385628 cpu_checked 0 hits_replayed 112 seconds 6.84899
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 164
+depth 10 covered 135 open 29 possible 1001675370 cpu_checked 0 hits_replayed 135 seconds 7.09755
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 29
+depth 10 covered 6 open 23 possible 571338190 cpu_checked 0 hits_replayed 6 seconds 6.63462
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 23
+depth 11 covered 18 open 5 possible 752598667 cpu_checked 0 hits_replayed 18 seconds 7.90617
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 5
+depth 11 covered 0 open 5 possible 760440390 cpu_checked 0 hits_replayed 0 seconds 15.6642
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 5
+depth 12 covered 1 open 4 possible 1937268122 cpu_checked 0 hits_replayed 1 seconds 25.1118
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 4
+depth 12 covered 1 open 3 possible 3457821438 cpu_checked 0 hits_replayed 1 seconds 67.5022
+1297d4352d486b73575fc71b4bc87e56eed640a7dadf2175afb4c507b3861488  c10.brf
+2ddfb825090ad1c7ddec5dac00ed8adf79c757f293fdf841bfea6c0da0fbd1f5  c10a.brf
+54752ffd0583bac4df50d0d3a9f0b9157aeb6078281387f623dcac7dce00b53e  c11.brf
+54752ffd0583bac4df50d0d3a9f0b9157aeb6078281387f623dcac7dce00b53e  c11a.brf
+82136c59a94656dffce90f7795139cbec6510ee0169c596b4ab6504f384072e2  c12.brf
+91f82b3e7c8d2c06f7d963db8d7cc27098139b8cd8db27dc07948c4aaef6a93d  c12a.brf
+f2bb8223a5204659ea77ed768a97b8765cef385f94cb536ac06631d44fe8cb7e  c8.brf
+0e25835b9db6e4f69962d8039c299e14c5e95d58f63ff783747b6b977d67178f  c9.brf
+60d5279f65a054e7eeda9648c0920e98582fc7c53c05fb2a16db7c2b1ab30727  c9a.brf
+184efaa90e9f5c74e5fb5af9e371a7cc9d03d85841056d79e6707ac5f422bef1  all.txt
+bash jump/repair_tail.sh ./jump/traced jump/words.bin jump/ring1.8.brf   154.01s user 7.75s system 99% cpu 2:42.48 total
+completed
+Wed Dec 30 11:07:19 MST 2026

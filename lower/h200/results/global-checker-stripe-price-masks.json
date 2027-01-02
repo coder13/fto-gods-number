@@ -1,0 +1,90 @@
+{
+  "input_sha256": {
+    "global-checker-fixed-schedule-supply-capped.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply-edge-pair.tsv.gz": "8528e9c660527abf62c11ebdfbf1ad5f699c4c433fdf7634eed66ef883a498b7",
+    "global-checker-fixed-schedule-supply-triple.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply.tsv.gz": "5c23d56873839da5272d405e6877c2bf46b2916c96e76665f0db5db379f9e6d1",
+    "global-checker-stripe-residual-gate.json": "03e87ce7bae7f2a192c66fe44a367e33b13883e896576932c6959d481c510933",
+    "global-checker-three-run-stripe.tsv.gz": "bb3857ba03f8dafb420a45a9ea46688c91c3d8754903d788cf5564aa4dd92666",
+    "global-checker-two-run-stripe.tsv.gz": "dad14de6a7dfd02bde5a4a8b8519a944b2158c7332ef0eeca9930df89f2c94e0",
+    "B-selected-positive.tsv": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+    "B03.tsv": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7"
+  },
+  "mask_sha256": "6701cc4876fe1f2c848474a8f875df9961f863bcca77c4ab04231019995ffaf8",
+  "provenance_sha256": "655a92444b3e34d72d436cdd52c95712c2bff3066bde84991c0defa5e929e760",
+  "stripe_population": 4257792000,
+  "seconds": 3.144688207998115,
+  "native_replays": 4090,
+  "geometric_replays": 13,
+  "rows": [
+    {
+      "label": "B04",
+      "minimum_witness_price_histogram": {
+        "20": 48,
+        "21": 53
+      },
+      "covered": 101,
+      "missing_by_budget": {
+        "21": 4257791898,
+        "22": 4257791898,
+        "23": 4257791898
+      }
+    },
+    {
+      "label": "B06",
+      "minimum_witness_price_histogram": {
+        "20": 48,
+        "21": 53
+      },
+      "covered": 101,
+      "missing_by_budget": {
+        "21": 4257791898,
+        "22": 4257791898,
+        "23": 4257791898
+      }
+    },
+    {
+      "label": "B09",
+      "minimum_witness_price_histogram": {
+        "19": 48,
+        "20": 408,
+        "21": 840
+      },
+      "covered": 1296,
+      "missing_by_budget": {
+        "21": 4257790704,
+        "22": 4257790704,
+        "23": 4257790704
+      }
+    },
+    {
+      "label": "B0a",
+      "minimum_witness_price_histogram": {
+        "19": 48,
+        "20": 408,
+        "21": 840
+      },
+      "covered": 1296,
+      "missing_by_budget": {
+        "21": 4257790704,
+        "22": 4257790704,
+        "23": 4257790704
+      }
+    },
+    {
+      "label": "B0d",
+      "minimum_witness_price_histogram": {
+        "19": 48,
+        "20": 408,
+        "21": 840
+      },
+      "covered": 1296,
+      "missing_by_budget": {
+        "21": 4257790704,
+        "22": 4257790704,
+        "23": 4257790704
+      }
+    }
+  ],
+  "scope": "Minimum among pinned witness words and their paired images, not true distance. B03 is excluded separately in the residual gate and receives no 21-turn credit."
+}

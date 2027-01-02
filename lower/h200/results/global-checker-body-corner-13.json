@@ -1,0 +1,33 @@
+{
+  "scope": "B04 fixed body, all legal corners; all \u226413 body alignments then pinned corner-only bank. Other solutions are not included.",
+  "target_sha256": "4b5dd67eb3ed3ed017d5bbea42d14856c1457a121bb7920041fbd48c48c7724a",
+  "bank_sha256": "8510e1d90f360976b8a6c84762eccccc4958759f26fe4f27b259d1be0da01891",
+  "half_depth": 6,
+  "bridge_turns": 1,
+  "planted_controls": 58606,
+  "planted_word_recovered": true,
+  "shallow_cartesian_keys": 1,
+  "packed_transition_bit_controls": 1920,
+  "native_join": "right_nodes 151087896 left_nodes 12590658 candidates 441283 exact_matches 58606",
+  "nonempty_bank_minimum": 9,
+  "nonempty_bank_at_9": 16,
+  "alignment_pairs_by_length": {},
+  "distinct_goal_corner_actions": 0,
+  "budgets": {
+    "21": {
+      "covered": 0,
+      "residual": 11520,
+      "witnessed_costs": {},
+      "known_target_covered": false
+    },
+    "23": {
+      "covered": 0,
+      "residual": 11520,
+      "witnessed_costs": {},
+      "known_target_covered": false
+    }
+  },
+  "join_seconds": 21.107,
+  "total_seconds": 21.113,
+  "witness_sha256": "c9c40b202f63eaf53e6b121cb06a0e7f3e20da01ab38a1cd45ff46dab82bc4bb"
+}

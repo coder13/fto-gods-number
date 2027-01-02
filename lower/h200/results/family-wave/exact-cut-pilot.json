@@ -1,0 +1,24 @@
+{
+  "records": 1583,
+  "mixed_sectors": 11,
+  "synthetic_partial_physical_controls": 88,
+  "sectors_with_overlap": 6,
+  "total_overlap": 6,
+  "largest_improvement_over_spectral": {
+    "edge": "18191b201d1e21221f1a1c23",
+    "u": 11520,
+    "w": 5760,
+    "side_slices": [
+      1,
+      1
+    ],
+    "overlap": 1,
+    "union": 23039,
+    "holes": 764411880961,
+    "baseline": 764411880960,
+    "exact_gain": 1,
+    "spectral_holes": 764411880960
+  },
+  "scope": "Frozen packed slices on supplied edges only; other catalogues excluded.",
+  "exhaustive_toy_controls": 1000
+}

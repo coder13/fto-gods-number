@@ -1,0 +1,53 @@
+{
+  "automaton_states": 3671545,
+  "terminal_rules": 3448308,
+  "enumerated": 6295329,
+  "accepted_by_depth": [
+    1,
+    8,
+    96,
+    1248,
+    16080,
+    205724,
+    2623864,
+    33861040,
+    437109063,
+    5642006595,
+    72822973851,
+    939948226845,
+    12132197061577,
+    156593956158560,
+    2021205797084179,
+    26088317702343842
+  ],
+  "terminal_depth": 6,
+  "labelled_rules": 1692,
+  "exact_control": [
+    1,
+    8,
+    96,
+    1248,
+    16080,
+    205724,
+    2623864
+  ],
+  "bounds": [
+    {
+      "depth": 13,
+      "cosets_upper": "169745040244552",
+      "fraction": 0.01008608120964727
+    },
+    {
+      "depth": 14,
+      "cosets_upper": "2190950837328731",
+      "fraction": 0.13018411636537647
+    },
+    {
+      "depth": 15,
+      "cosets_upper": "28279268539672573",
+      "fraction": 1.6803259678729563
+    }
+  ],
+  "seconds": 8.267843625042588,
+  "scope": "Upper bound for either single-checkerboard suffix after <=d unrestricted turns. Labelled shortlex internal rules and bounded terminal coset rules. Unlimited suffix, no cross-side or coloured overlap subtracted. Native evidence."
+}

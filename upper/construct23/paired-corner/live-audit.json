@@ -1,0 +1,16 @@
+{
+  "input_sha256": "4b6c4a1d156b5db3ea105fb4d9f8fa38c37f91ed8b9466c002434a5864bbf40b",
+  "candidates": 7,
+  "distinct": 7,
+  "fresh_vs_named": [
+    "0:4130",
+    "0:4861",
+    "0:5518",
+    "0:5620",
+    "0:5984",
+    "642:1417",
+    "642:1464"
+  ],
+  "overlaps": {},
+  "scope": "Current named indexed hit, repair and completed-body files, including all locally enumerated body bundles. Other historical partial inventories are not fully reconciled."
+}

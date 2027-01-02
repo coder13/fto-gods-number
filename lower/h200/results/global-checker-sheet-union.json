@@ -1,0 +1,65 @@
+{
+  "buckets": 2137,
+  "sheets": 4335,
+  "bucket_sizes": {
+    "1": 1512,
+    "2": 294,
+    "3": 78,
+    "4": 36,
+    "5": 66,
+    "6": 62,
+    "8": 24,
+    "9": 8,
+    "15": 21,
+    "16": 36
+  },
+  "selected_bucket": {
+    "edge": "20231819211d1e1c1a1f221b",
+    "ra": 0,
+    "rb": 0,
+    "sheets": 16,
+    "prior_packed_sheets": 1,
+    "named_slices": [
+      12,
+      19
+    ]
+  },
+  "distinct": {
+    "21": 132710400,
+    "23": 132710400
+  },
+  "prior_packed": {
+    "21": 132213663,
+    "23": 132710400
+  },
+  "naive": {
+    "21": 2118179060,
+    "23": 2123366400
+  },
+  "marginal": {
+    "21": 496737,
+    "23": 0
+  },
+  "duplicate_tuple_excess": {
+    "21": 1985468660,
+    "23": 1990656000
+  },
+  "named_slice_counts": {
+    "12": {
+      "21": 11520,
+      "23": 11520
+    },
+    "19": {
+      "21": 11520,
+      "23": 11520
+    }
+  },
+  "literal_sample": {
+    "21": 16,
+    "23": 16
+  },
+  "dual_replays": 16,
+  "setup_seconds": 3.582,
+  "total_seconds": 4.069,
+  "scope": "Exact union in one deterministically selected bucket. Fixed right trit zero, three left trits and prefixes through three. Other buckets are not counted; no historical novelty claim."
+}

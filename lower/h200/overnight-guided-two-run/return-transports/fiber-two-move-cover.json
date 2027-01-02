@@ -1,0 +1,29 @@
+{
+  "scope": "Center-pair fibers only. Source fibers must independently be solved within 21 moves. Edges and corners are unrestricted.",
+  "targets": 864,
+  "projected_words": 225,
+  "routes": 194400,
+  "source_orbits": 193686,
+  "source_target_degree_histogram": {
+    "1": 192980,
+    "2": 706
+  },
+  "distinct_pair_edges": 586,
+  "component_size_histogram": {
+    "1": 320,
+    "3": 48,
+    "2": 48,
+    "4": 28,
+    "24": 4,
+    "96": 1
+  },
+  "isolated_targets": 320,
+  "matching_pairs": 248,
+  "component_matching_upper_bound": 248,
+  "minimum_source_fibers": 616,
+  "assigned_tail_cost_histogram": {
+    "2": 496,
+    "0": 368
+  },
+  "seconds": 0.24205879099827143
+}

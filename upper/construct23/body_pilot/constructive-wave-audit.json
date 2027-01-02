@@ -1,0 +1,24 @@
+{
+  "waves": {
+    "56": 57,
+    "53": 86,
+    "52": 52,
+    "54": 330,
+    "55": 338
+  },
+  "distinct_full_state_orbits": 863,
+  "fixed_body_oriented": 935,
+  "newly_closed_indexed_rows": [
+    441,
+    443,
+    450,
+    469,
+    579,
+    605,
+    627,
+    630,
+    650,
+    658
+  ],
+  "scope": "Relative to prior listed indexed hits. Other live inventories excluded; indexed closure assumes baseline completeness."
+}

@@ -1,0 +1,11 @@
+{
+  "theorems": 144,
+  "source_sha256": "7c3786f68d2a49c2d3fc97832c9ddb6ea23d0679b9ef922a2852770db42f23ff",
+  "evidence_sha256": "1420e16144f5eba5be880fd2f6f0f8bd75115905fcff0b3157256aac683db164",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Kernel-checked concrete two-turn transfer bounds; no global coverage claim."
+}

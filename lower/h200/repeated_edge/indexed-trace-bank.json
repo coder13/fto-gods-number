@@ -1,0 +1,21 @@
+{
+  "rows": 12535,
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "raw_sha256": "ed1d13bbfa1d98b614a2aa74bdab3f8a5621d2a71a89200659e5f3de1e47ce04",
+  "gzip_sha256": "a7cf81b51023470ec01e51d34912a747edc1e6c28ec5da93af291bdfb0581945",
+  "transfers": [
+    {
+      "raw_sha256": "c3abf677fc68e1a64d6589f29ec7903766e959b7d277f0cc1ab1ad7e1ca36344",
+      "report_sha256": "d4f943d30f448ca845d67c18e298b70d24054dd12b8099462c6c56bed43199d6"
+    },
+    {
+      "raw_sha256": "6676850334316bd9d25fa7934e2d4e1d0d600d92d43e24b9adcf988958d14850",
+      "report_sha256": "91a122ae20ba1eb295fbdd5ab3f0829549ef4d1974cdfc39d59dcbfd1b52f788"
+    },
+    {
+      "raw_sha256": "e43e6966324edd2e51a4e22d058b6c1afe0203fbd88f42882f94741a22ec3fe6",
+      "report_sha256": "98fda5031fe4f90ac44a59df67dc022fde4dc07ef25edd19b35e9a09fad00196"
+    }
+  ],
+  "scope": "Indexed positive witnesses only."
+}

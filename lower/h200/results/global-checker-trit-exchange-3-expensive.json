@@ -1,0 +1,124 @@
+{
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "excluded_sha256": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+  "cap": 100000,
+  "records": [
+    {
+      "label": "B04",
+      "literal_side": 1,
+      "slice": 12,
+      "variable_runs": [
+        2,
+        6,
+        11
+      ],
+      "edge_tests": 5184,
+      "edge_schedules": 6,
+      "side_assignments_tested": 740,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "020401070103050706020705060004020003010400060503",
+          "literal_side_changes": 11,
+          "solution": "734f2f1c2d09ca46a5a30"
+        }
+      ]
+    },
+    {
+      "label": "B06",
+      "literal_side": 1,
+      "slice": 12,
+      "variable_runs": [
+        0,
+        1,
+        2
+      ],
+      "edge_tests": 1536,
+      "edge_schedules": 1,
+      "side_assignments_tested": 148,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "010400030103050703000605060207050004020601070204",
+          "literal_side_changes": 12,
+          "solution": "9568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B09",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        0,
+        1,
+        2
+      ],
+      "edge_tests": 1536,
+      "edge_schedules": 1,
+      "side_assignments_tested": 146,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070006050307020401060004020003010405070103",
+          "literal_side_changes": 12,
+          "solution": "6568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B0a",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        0,
+        6,
+        10
+      ],
+      "edge_tests": 4096,
+      "edge_schedules": 1,
+      "side_assignments_tested": 652,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "000605030103050704000301060004020506020701070204",
+          "literal_side_changes": 10,
+          "solution": "1acb7ab8cfec5f15617e4"
+        }
+      ]
+    },
+    {
+      "label": "B0d",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        2,
+        3,
+        5
+      ],
+      "edge_tests": 1536,
+      "edge_schedules": 1,
+      "side_assignments_tested": 144,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070004020603000605030104000507010301070204",
+          "literal_side_changes": 10,
+          "solution": "adefa4b95fc2c3705a932"
+        }
+      ]
+    }
+  ],
+  "seconds": 2.202,
+  "scope": "One price-preserving selected-trit exchange per saved label, at its fixed goal frame and body. Censored rows are lower bounds only."
+}

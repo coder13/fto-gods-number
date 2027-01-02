@@ -1,0 +1,905 @@
+{
+  "03eafb1b77aafe57c136d4320b0840291ba1e41d45a2ea981b3bd48dbbceae13": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "08e43b8550fdd6d44b6e9570f8907571d8ddf06d2a19d49eff2ea479b14a7b77": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      14,
+      8
+    ]
+  },
+  "0e5fd90cd484b6f6f69b8e446a88cc7d9ecd5102f6f308ad921f51fc55dc5540": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      12
+    ]
+  },
+  "0f50087bcd750db9b5ae03b3f90f815e3942c55604806d556bc753833945348d": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "14880f1ff5b17f9b3f96e69ad92698c6253fe31fdbe51b999006bc5dbd393142": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "163dfc27979afc09db2d8d0537da1ac4d49c300dec69d4004116a2c6e8be0214": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "1cb5a7a583c75222cc5e6430edc1cd1bdcd7a352a7bbc2de1fee882b44a43227": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "1da2d0b052019307d8b034322a09eeab1da492512ce67d74798ea616f39cf61e": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      9
+    ]
+  },
+  "1ec8dfd82403ee16f4a5638ac33b2f28d943c4cfb99493ca0e8fb51256844d2c": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "204302f2a40f0a92d92ad78d1fd44290f4b46f694082f2a3d2a09051cf96a873": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      15,
+      9
+    ]
+  },
+  "2065a8492c3df9deea6b3e55464f418ee9b02d0b80ec4b4d031bf852fd763af1": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      6,
+      11
+    ]
+  },
+  "2617ce04eb99d3a89d76234db611db2fa35bdd01a901bee34c9d94b1de1f9ae4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "2730a57e289cf2b53d364742be24f0e43d7be6f77945096b642e06d990f66c59": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      6,
+      0
+    ]
+  },
+  "27968a098f03d448573b0541d71d78e7f8d66416eb28a25cb226ecd42f65355e": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "28bfedfc89d367736ca3598d9ba221dc3e67aca01cef94efe02fc532feaa3565": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "2c4809fd060de45dc6ca6b1b91463d56f8f2a2d7f55268726bd56d4c15017687": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "2e5dd030ac3b637669e44fd2cdeb9bc2a38ff5653d76c8762b0d4e46847f2c53": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      7,
+      1
+    ]
+  },
+  "2fa97ad177c341b8ebb9dc53ff976d9f8af7249f09fdfade87a7b11cc841c7e1": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "313a2254aead336a70bfbb9dcc4f2e1dbe4a4e47822361c432a2a9acf36ae95f": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "324dee65caed732e15d35800a6df421c2f4cd8cfc9eb1fd3981459d8f78f54b8": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "347b7b8b8c568f6a0f73ca96323cc138dd910c02520c41686853ce754ab862a4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "35869552a4ca3067992bcd66b8475c7a5b502640380c82737f6b9612e879bf39": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "35a50e1552349b3ab63e525d4ffe12a692eb09f905803f384e45fce9456bbc16": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "487bc2faef55ccfee7bcffce7be35e31d47259b9410f586e38f7804f89ef68a9": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      14,
+      8
+    ]
+  },
+  "49a89660e89dd3fbb011ebdb25e1538f4603685cdfc4a5db40493ed32cfa6bd4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      9
+    ]
+  },
+  "4b70fd8e69f5565a52c6a9ededadca6be6a6b7522163cbde5f3b4de52f8e054a": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "4e7438dd819e17fef64548364ee20cc10c6404b2ef557d29288affa14ad24110": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "515ffce10d3de6bc0a7743b23d6d15f09c38828faf0d13a50a2d4f9ace18cacb": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      3
+    ]
+  },
+  "556d1ecd4c29a84c026d23a23e351bca569586499c9aa39da2f6392edcf541ea": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "56a08e4d64d7c68703f49ed01195569de30b7a8a4562c2230ebfff5000b30c9f": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      6,
+      0
+    ]
+  },
+  "58913a5dfebc5d2cacc68d0bdaf34665d82ef7e96018da9e1742dd5c039ad755": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "607e041175e7e9c36b5d78ba4f073d7deb445efe97593411d5acd700bab241d4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      9
+    ]
+  },
+  "613ee699f2c4b10f033faa04afd87596a3707a75617266f08665508a7e7b40ce": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "628c209b6cf2ad65493b2788ab4d76d97586e3de0d3a6cabfb295f8a93cf2e87": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      14,
+      8
+    ]
+  },
+  "67a22c79d1498eb8725385b569c375a79377afa8d508707ffc735c6616a3f4a9": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      4
+    ]
+  },
+  "6f8e680fbbb8910f8241d6485af8125b0005b6f406f67818f3e42d7f9318eb88": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      9
+    ]
+  },
+  "6fca08e973e385571358709ff8f688b3d119df2e1c8e32796e4f710fe99860bf": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "73b4334fc7eb32aa5fd2dbab858cc1a30706667169711881bbc86838ecdfeab0": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "74d5b07b5882270da81865b034701e6af7949166192e7b2a6dff2f6def64d58e": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "7849ad8ba48e7d1302effb888e7008a85c236d02464724b4835f9cdff11c631f": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "85c93b3720e702bf2785fecd4928a962b701b110783cef8fa107dbcd00c613d4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      7,
+      1
+    ]
+  },
+  "86249bc6fd10655c77e772f34a17fd631180b67889445185c9241e33aba3fabc": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "862a3703a87d3366f3fbff439f808cbd7d25ba6d91e67845cf45e67b802e12a8": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "872830826561cf3694a11d539d6e93a779cd06d93aa83ad98efa26b9a870767c": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      1
+    ]
+  },
+  "89f1ce535d9711c3697dccc5a559ffb973ede21141bbb448196b97d596da3626": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "8d0717a6f5220780386138c52262b6431ccac9efc4fddbedefc841bfb0019f2c": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "914eff1d2e13a46f58de36ec60e8a127afd95300c2e104fda722dfe9da6c1f18": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      6,
+      0
+    ]
+  },
+  "988948e20e614c48d85f833e1c2c5362f31995e5262e65c8e259601b3c59b318": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "996e5c89f77c99c4ec0b49e2d64f42f7f23dbcd23e0192168d555bdbc0883ba0": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      6,
+      0
+    ]
+  },
+  "9bece15aae16352433a7107fd70ae2ca3a7f3b9d71db229d0df036271beac65e": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      6,
+      0
+    ]
+  },
+  "9e7ccef882b98b026552b6867a4cb1f95d7e5a83d86ca86a95cc0122ccefb394": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      15,
+      9
+    ]
+  },
+  "9f563f541b7afc95b408456d6086cac86b8b51fe45dd5dad60ab3feea3c8a935": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      7,
+      1
+    ]
+  },
+  "a0db378e2739fd7f35e31c2b896887dee05d6bd421999122e6488b0a99196e64": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "a48e5e9aab29222c1219d94c2328554b4517fb518d3632476e75a783f2aca00d": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      6,
+      0
+    ]
+  },
+  "a80fc9cb87ca4593871f6de0eebf147542debc47cda97da846e626f92c8ffe17": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      1
+    ]
+  },
+  "a9ec1b8616a7e4fbebcbfc7e28bcac382abf6c4e370450f775629a58b8a880f5": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      8
+    ]
+  },
+  "ab0369c5822bebaf322133592e250319224f56a9a850ec5c62258fd2097490fe": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      6,
+      0
+    ]
+  },
+  "ab5e8cddb2a834de557521b22fb7efd675b12d54487e006459c9390f21f379c5": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "ab7f64d19bde094c56507349f7ffaf3e9df5f1b6174df1fe0d3593d2e06f1698": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      15,
+      9
+    ]
+  },
+  "ac807476d66ca060036cd1a4cc2f711964ef14ab5e6c8714a45c087a80fb8924": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      15,
+      9
+    ]
+  },
+  "aea244fce9e2fd9cfa606161918edf741acff4892adc8b8ee4ec9d198076b0cb": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "b46d83bfe81240c375ab5ce33c7b42102eac8a294e7f67fe1720ada55ce65165": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      15,
+      9
+    ]
+  },
+  "b5dc79e5e50347ec18010a0393d4b9fde6a186ec8ec68a0caabdec368877b015": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      7,
+      1
+    ]
+  },
+  "b6116e5319866d50999c99ba943f90d2c3e731a95a12599c8286ba20249d8fe4": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      1
+    ]
+  },
+  "b68c4e84bcdd76d4999c11e95ca45f5383a7378954934cbfe548a86fcc704836": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      13
+    ]
+  },
+  "b977223ef85fa8a3e66392735c7e563f30dd691e6f935508ac99e650b3ba655e": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "bba53dffebed3830d80c8c93da996769067abcd2b66f6c758bd02a0becac76df": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "bc9c921e20caee9f70ef31e0a1a7cd82245f159fbb434b075b6265a6aa7fe633": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "bca558fdea4122b506315485e79c9cdc0581d891793923325b71b5a2f1805987": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "bce9e054afbecf79373be4747a93b58e08e6e025db759610a7986f96965e66f9": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      4
+    ]
+  },
+  "bea1c1b0612fc15e507d75d1ad8dd27499729dc5051980a8b20191e105ca0f85": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "c43c8ca2782ba2bf7831ba9d86c5f0c6ee8100598c370f249c57dcc4f5e37321": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "cac805f7e6f59f79e583d0b646df2f0e2953565a24d8b0a8a4378a920b0b16cc": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "ccdaef3fc5278cb6c544355299fbd6a660c33d07770af58378fd7463e5c8cef3": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      14,
+      8
+    ]
+  },
+  "d935bb662acc7b48411a7a493e3baba968162305d1ee32df68ce64740e1ec401": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      5
+    ]
+  },
+  "da9f7664230fb71f3b2aa49668aeeac4714fa09e5927197fdc53c63122c9f1b2": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      12,
+      10
+    ]
+  },
+  "ddc6a34ffbfd229f83c97f9f54364f654d071f93486a95ed444e5c5c67f18aac": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "df12d76e99b70ce243393746d75abf4bcfe3792dfdaa8b51cd0b57629d32aaa2": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "e187a1eee3ddeba9e5fe65d459da1d3391d59510abe4f3fee897aa68b8302c72": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      14,
+      8
+    ]
+  },
+  "e70340f826e842de84e05e0cd348f4041a755bd7d43db1e5ac23d208631846ac": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "eeaca17f444073e462727cf84caeea5b26e8a07e1578cfe60429333f9a68a368": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "f11f9a962964b572ec44d84163f073076895916cbd09ff8c1a63077e7fbecc37": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "f1a3631460f660b37edcc4f1a4b2dc00e3aee48e37bdbea4dfc243923d01c3ec": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      12,
+      10
+    ]
+  },
+  "f4339b06fa414995c1f07a2107dd8dfac80d8a304a379a06b31f29ea36f4f526": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      4,
+      2
+    ]
+  },
+  "f4518709d9164eb4069dd517c441176a049c15724003cf8b72baabde6e46fea1": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "f54c438af0c290b96ed68f246de15c3620a8ced709fcb4eaab436499bad75ef0": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      1
+    ]
+  },
+  "f5a0389c85355cbfb0ed7f15dade2a91aa8f06ef08a918789b5a5bcc583cd755": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      4,
+      2
+    ]
+  },
+  "f9f79bdfa407f454a77737ba8e9fb21858b357649329987f9d821f831167b78c": {
+    "row": "indexed:220",
+    "corner": -1,
+    "entrance": [
+      13,
+      3,
+      7
+    ]
+  },
+  "fa021e29352361ade26a3697be35127bf68a8fa1250326fa29ca2c35f7125eb6": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      8
+    ]
+  },
+  "fce4d72cd707f7f3e9d4bad5b19a874f5363109ab1e6034c018181f6c33a73a3": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      15,
+      3,
+      6,
+      0
+    ]
+  },
+  "fdac46cc49a9f53b994cbb62acfc687b6d08218858c4c65d0dae516b82c0677a": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      8
+    ]
+  },
+  "ff11c6aa3aec717bb559d887ae0ca2af55e5f08511cfca404a9d21f18378f7a2": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      7,
+      1
+    ]
+  },
+  "ff9d6a192fdbf226b8d9520059a699cfe8e305e1b7ce3f179a2866728064c5ae": {
+    "row": "indexed:126",
+    "corner": -1,
+    "entrance": [
+      13,
+      11,
+      14,
+      8
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "round": 190,
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "targets_sha256": "1f69079e7e8b4ca5a194fd5806c817fe1404d532975fab59035428067408ef84",
+  "rows": [
+    {
+      "row": 624,
+      "body": "181a1f231b1e2120221d191c2625242429262629252b2b2b282827292425272a27282a2a",
+      "pending": [
+        678,
+        2350,
+        2780,
+        4522,
+        4737,
+        7653
+      ],
+      "stabilizer": 3,
+      "score": 18
+    }
+  ],
+  "selection": "Row 624, lowest remaining count after singleton closure."
+}

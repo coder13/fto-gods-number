@@ -1,0 +1,10 @@
+1 shell 1 collisions 0 orbits 0 sec 2.80973
+2 shell 6 collisions 0 orbits 0 sec 2.85076
+3 shell 56 collisions 0 orbits 0 sec 2.89153
+4 shell 726 collisions 0 orbits 0 sec 2.93255
+5 shell 9341 collisions 6 orbits 1 sec 2.97502
+6 shell 120275 collisions 233 orbits 11 sec 3.03486
+7 shell 1545862 collisions 6304 orbits 46 sec 3.22399
+8 shell 19851275 collisions 151188 orbits 144 sec 4.65227
+9 shell 254942326 collisions 3415243 orbits 272 sec 21.3536
+10 shell 3274196308 collisions 74957479 orbits 285 sec 239.113

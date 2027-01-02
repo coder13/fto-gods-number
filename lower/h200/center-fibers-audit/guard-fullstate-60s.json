@@ -1,0 +1,54 @@
+{
+  "seed": 22312,
+  "candidates": 96,
+  "tested": 2,
+  "found": 1,
+  "ms": 60000,
+  "threads": 4,
+  "one_turn_controls": 16,
+  "setup_seconds": 0.505,
+  "total_seconds": 64.377,
+  "rows": [
+    {
+      "prefix": [
+        1,
+        8
+      ],
+      "state": "0204010705060207030507010300060501040003020600041c231e1d1b191a212018221f2529242625242629252b2a282b2b2a2926242827272a2728",
+      "solution": [
+        10,
+        13,
+        6,
+        10,
+        1,
+        7,
+        12,
+        6,
+        11,
+        0,
+        7,
+        2,
+        0,
+        1,
+        4,
+        0,
+        12,
+        8,
+        2,
+        1,
+        13
+      ],
+      "seconds": 3.83
+    },
+    {
+      "prefix": [
+        12,
+        8
+      ],
+      "state": "02040107050701030602070506000402010400030006050321231e1d18191a1b201f221c2526292529242426252728272b2b2a292624282a272b2a28",
+      "solution": null,
+      "seconds": 60.002
+    }
+  ],
+  "scope": "Selected two-turn neighbors of control A only. Missing solutions are unknown. No full-slice claim."
+}

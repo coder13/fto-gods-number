@@ -1,0 +1,13 @@
+{
+  "radius": 2,
+  "generated_by_depth": {
+    "0": 64,
+    "1": 336,
+    "2": 256
+  },
+  "inside": 64,
+  "outside": 544,
+  "unique": 608,
+  "seconds": 0.12405183305963874,
+  "scope": "Full symmetry classes from supplied seeds only; historical global overlap unknown."
+}

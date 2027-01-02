@@ -1,0 +1,12 @@
+{
+  "state": "0003010400040206030006050602070501070204050701031e1b191c1a1f1d18222021232424242525252626262727272828282929292a2a2a2b2b2b",
+  "solution": "36484bef936cf4fa3dead29",
+  "length": 23,
+  "goal_frame": 1,
+  "original_body_matches": true,
+  "both_legacy_projected_inputs_equal_negative_control": true,
+  "swap_exchanges_axes_and_permutes_goals": true,
+  "legacy_negative_scope": "native reverse039 restricted projected architecture; no unrestricted exclusion",
+  "solution_archive_sha256": "abe016b2505b13bc3d8aeeea700090af587660810c387b7308c45b50489e44a0",
+  "legacy_report_sha256": "26dd3d2026372ec44429b59de9a377151d06520fbc4319ac6f314412bb8d5a3e"
+}

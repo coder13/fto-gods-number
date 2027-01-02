@@ -1,0 +1,18 @@
+{
+  "depth": 21,
+  "selected_partitions": 576,
+  "full_states_per_side_partition": 24473870165606400000,
+  "smallest_word_upper": 229696808365722081144,
+  "largest_word_upper": 232166071881483450888,
+  "smallest_upper_over_population": 9.385389675251258,
+  "all_side_partitions": 30800,
+  "all_partitions_with_insufficient_volume": 0,
+  "largest_all_partition_upper": 235343826836681130252,
+  "largest_all_partition_upper_over_population": 9.616126311212287,
+  "partitions_with_insufficient_word_volume": 0,
+  "smallest_partition": {
+    "side": 0,
+    "index": 6093
+  },
+  "caveat": "Counts trace-normal words from all solved frames, including collisions. An upper bound below the slice population disproves the proposed full-slice bound. A larger count gives no solving guarantee."
+}

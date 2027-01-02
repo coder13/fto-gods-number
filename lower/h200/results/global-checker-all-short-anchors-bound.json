@@ -1,0 +1,348 @@
+{
+  "anchor_cost_counts": {
+    "0": 12,
+    "1": 192,
+    "2": 2496
+  },
+  "full_slice": 1019744590233600000,
+  "slices": [
+    {
+      "slice": 0,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 8,
+      "upper21": [
+        18367031649755256,
+        1221136792425591552
+      ],
+      "upper23": [
+        68893321554233820,
+        1512948466493262336
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 1,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 8,
+      "upper21": [
+        18367031649755256,
+        1221136792425591552
+      ],
+      "upper23": [
+        68893321554233820,
+        1512948466493262336
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 2,
+      "stabilizer_forward": 4,
+      "stabilizer_reverse_max": 6,
+      "upper21": [
+        73468126599021024,
+        915852594319193664
+      ],
+      "upper23": [
+        275573286216935280,
+        1134711349869946752
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 3,
+      "stabilizer_forward": 4,
+      "stabilizer_reverse_max": 6,
+      "upper21": [
+        73468126599021024,
+        915852594319193664
+      ],
+      "upper23": [
+        275573286216935280,
+        1134711349869946752
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 4,
+      "stabilizer_forward": 4,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        73468126599021024,
+        2747557782957580992
+      ],
+      "upper23": [
+        275573286216935280,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 5,
+      "stabilizer_forward": 4,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        73468126599021024,
+        2747557782957580992
+      ],
+      "upper23": [
+        275573286216935280,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 6,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 4,
+      "upper21": [
+        18367031649755256,
+        610568396212795776
+      ],
+      "upper23": [
+        68893321554233820,
+        756474233246631168
+      ],
+      "union_fraction_upper23": 0.809386549049299
+    },
+    {
+      "slice": 7,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 4,
+      "upper21": [
+        18367031649755256,
+        610568396212795776
+      ],
+      "upper23": [
+        68893321554233820,
+        756474233246631168
+      ],
+      "union_fraction_upper23": 0.809386549049299
+    },
+    {
+      "slice": 8,
+      "stabilizer_forward": 2,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        36734063299510512,
+        2747557782957580992
+      ],
+      "upper23": [
+        137786643108467640,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 9,
+      "stabilizer_forward": 2,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        36734063299510512,
+        2747557782957580992
+      ],
+      "upper23": [
+        137786643108467640,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 10,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 11,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 12,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 8,
+      "upper21": [
+        18367031649755256,
+        1221136792425591552
+      ],
+      "upper23": [
+        68893321554233820,
+        1512948466493262336
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 13,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 8,
+      "upper21": [
+        18367031649755256,
+        1221136792425591552
+      ],
+      "upper23": [
+        68893321554233820,
+        1512948466493262336
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 14,
+      "stabilizer_forward": 2,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        36734063299510512,
+        2747557782957580992
+      ],
+      "upper23": [
+        137786643108467640,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 15,
+      "stabilizer_forward": 2,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        36734063299510512,
+        2747557782957580992
+      ],
+      "upper23": [
+        137786643108467640,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 16,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 17,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 18,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 19,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 20,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 21,
+      "stabilizer_forward": 1,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        18367031649755256,
+        2747557782957580992
+      ],
+      "upper23": [
+        68893321554233820,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 22,
+      "stabilizer_forward": 6,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        110202189898531536,
+        2747557782957580992
+      ],
+      "upper23": [
+        413359929325402920,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    },
+    {
+      "slice": 23,
+      "stabilizer_forward": 6,
+      "stabilizer_reverse_max": 18,
+      "upper21": [
+        110202189898531536,
+        2747557782957580992
+      ],
+      "upper23": [
+        413359929325402920,
+        3404134049609840256
+      ],
+      "union_fraction_upper23": 1
+    }
+  ],
+  "seconds": 5.724,
+  "scope": "All distinct framed anchors of cost <=2, A-B-A and B-A-B. Counts priced tuples satisfying S0 only. The sum is a union upper bound, not a distinct-state count. Other anchors or route orders are not covered."
+}

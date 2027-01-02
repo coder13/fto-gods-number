@@ -101,4 +101,57 @@ theorem suffix_hit {test : State → Prop} {d : Nat}
   rw [body_run,← (run_eq b _ w).mp h] at ht
   exact ht
 
+/-- The same six pairs suffice in the reverse search. The endpoint
+may change by a symmetry, so the filter must be stable. -/
+def PairSeeded (test : State → Prop) (d : Nat) :=
+  test (body (frame 0)) ∧
+  (1 ≤ d → test (step (body (frame 0)) 0)) ∧
+  ∀ m ∈ ([1,3,7,9,11,15] : List Move), ∀ v : List Move, v.length + 2 ≤ d →
+    normal v → test (run (body (frame 0)) (0 :: m :: v))
+
+private def spinPair (m : Move) : List Generator :=
+  if m.val ∈ [2,4,10,12] then [3,2]
+  else if m.val ∈ [5,6,13,14] then [2,2,3] else []
+
+private theorem pair_map : ∀ m : Move, face m ≠ 0 →
+    rotateBy (spinPair m) 0 = 0 ∧ moveBy (spinPair m) 0 = 0 ∧
+    moveBy (spinPair m) m ∈ ([1,3,7,9,11,15] : List Move) := by decide +kernel
+
+set_option maxHeartbeats 8000000 in
+private theorem distinct_pair : ∀ m n, allow m n = true →
+    face (moveBy (toR m) n) ≠ 0 := by decide +kernel
+
+theorem seeded_of_pairs {test : State → Prop} {d : Nat}
+    (stable : Stable test) (seed : PairSeeded test d) : Seeded test d := by
+  refine ⟨seed.1, ?_⟩
+  intro v l _
+  rw [← body_run]
+  obtain ⟨w,le,e,norm⟩ := normalize (frame 0) (0 :: v)
+  rw [← e]
+  have bound : w.length ≤ d := Nat.le_trans le l
+  cases w with
+  | nil => exact seed.1
+  | cons m w =>
+    apply transport stable (toR m)
+    rw [(move_path m).1,List.map_cons,(move_path m).2]
+    cases w with
+    | nil =>
+      rw [List.map_nil,body_run]
+      exact seed.2.1 bound
+    | cons n w =>
+      rw [List.map_cons]
+      let j := moveBy (toR m) n
+      obtain ⟨hr,hz,hj⟩ := pair_map j (distinct_pair m n (norm [] m n w rfl))
+      apply transport stable (spinPair j)
+      rw [hr,List.map_cons,hz,List.map_cons]
+      obtain ⟨t,lt,eq,nt⟩ := normalize (step (step (frame 0) 0) (moveBy (spinPair j) j))
+        ((w.map (moveBy (toR m))).map (moveBy (spinPair j)))
+      simp only [List.length_map] at lt
+      have ht := seed.2.2 _ hj t (by simp only [List.length_cons] at bound; omega) nt
+      rw [← body_run] at ht
+      change test (body (run (step (step (frame 0) 0) (moveBy (spinPair j) j)) t)) at ht
+      rw [eq] at ht
+      exact ht
+
+#print axioms seeded_of_pairs
 end Fto.Lower

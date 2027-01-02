@@ -1,0 +1,56 @@
+{
+  "direct": [
+    "setup 0.165961",
+    "left 620772 at 0.829619",
+    "replayed 15433778 at 7.70927",
+    "distinct 12855170 at 8.62349",
+    "left 508554 at 9.38017",
+    "replayed 21878151 at 18.436",
+    "distinct 17135684 at 19.6306",
+    "names 24 families 8870400 pairs 512735209 560725981 hits 394922859 448380165 841406758 touched 8870400 closed 0 scan 10.688 elapsed 30.3188"
+  ],
+  "test": [
+    "replayed 15433778 at 4.5053",
+    "index g248862 unique 12855170 setup_end 5.20794",
+    "replayed 21878151 at 10.864",
+    "index g99549 unique 17135684 setup_end 11.8147",
+    "probe_s 2.12574",
+    "probes 64 remaining 0 elapsed 14.011"
+  ],
+  "wide1": [
+    "replayed 15433778 at 5.14021",
+    "index g248862 unique 12855170 setup_end 5.87459",
+    "replayed 21878151 at 12.3089",
+    "index g99549 unique 17135684 setup_end 13.5131",
+    "prepared 13.5403",
+    "prepare_s 0.11705",
+    "panels 128 families 1135411200 probes 6 hits 56454409 remaining 0 filter_s 13.1522 elapsed 26.8097",
+    "products 16694550232176 volume_s 2.30053"
+  ],
+  "held": [
+    "setup 0.0988861",
+    "left 620772 at 0.664109",
+    "replayed 15433778 at 9.17036",
+    "distinct 12855170 at 10.2547",
+    "left 508554 at 11.5386",
+    "replayed 21878151 at 25.1176",
+    "distinct 17135684 at 26.9926",
+    "names 24 families 8870400 pairs 505693881 534124906 hits 388642830 432191340 819095133 touched 8870400 closed 0 scan 38.9673 elapsed 65.9599"
+  ],
+  "heldwide": [
+    "replayed 15433778 at 19.3495",
+    "index g248862 unique 12855170 setup_end 22.6232",
+    "replayed 21878151 at 63.3927",
+    "index g99549 unique 17135684 setup_end 69.4194",
+    "prepared 69.8428",
+    "prepare_s 1.79509",
+    "panels 1 families 8870400 probes 6 hits 427885 remaining 0 filter_s 6.22776 elapsed 77.8659",
+    "products 16694550232176 volume_s 4.29172"
+  ],
+  "volume": [
+    "replayed 15433778 at 11.9819",
+    "volume 7980129591240 sum_s 3.9659 elapsed 16.5558",
+    "replayed 21878151 at 28.9634",
+    "volume 8714420640936 sum_s 2.30845 elapsed 32.2292"
+  ]
+}

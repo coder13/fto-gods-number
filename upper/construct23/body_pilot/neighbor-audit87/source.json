@@ -1,0 +1,82 @@
+{
+  "source_sha256": "891723825076c9cd8918c8bcda5d4229b6a4d6845980d651138b562d4d9638b8",
+  "hits": [
+    {
+      "row": 106,
+      "corner": 1197,
+      "word": "95bf3715c564e2b47434fda",
+      "length": 23,
+      "canonical_sha256": "11b0c087c31630a7fc4a745d24d0abdeab5afd569fffb0221c2813159467f88a"
+    },
+    {
+      "row": 106,
+      "corner": 1538,
+      "word": "f35c09010d7d6fc7c25abde",
+      "length": 23,
+      "canonical_sha256": "e51f143dddbf4f08daed9d3c334c6efa7e170a2938890aae4f251399dbad1d68"
+    },
+    {
+      "row": 106,
+      "corner": 1663,
+      "word": "9576fbe314e6dfc7b2f37da",
+      "length": 23,
+      "canonical_sha256": "89e133f8cda92540ba43e0dd870b8bca55c76fbb4f845e34daf61dc5fa92823b"
+    },
+    {
+      "row": 106,
+      "corner": 1775,
+      "word": "951df3434b742034bc8bda",
+      "length": 22,
+      "canonical_sha256": "b0de8d147717e80a0c6771a2a9b7296e67a203c3543b35d0c156f3f7ac5ba91a"
+    },
+    {
+      "row": 106,
+      "corner": 6025,
+      "word": "d27b6f212923ea10363e389",
+      "length": 23,
+      "canonical_sha256": "7ee6190bd2f3f69e9123e19e86da623590e630da84ff0d9b1c5ae3b421c2992f"
+    },
+    {
+      "row": 106,
+      "corner": 6223,
+      "word": "82d03e746c3f2beb601a98a",
+      "length": 23,
+      "canonical_sha256": "856b8ae98660b7d0fd7d4a2ce0257c3f0b837ed9270c164e06cf5616bc955f37"
+    },
+    {
+      "row": 106,
+      "corner": 6396,
+      "word": "da5ad6be2bf4fcb8f276fe0",
+      "length": 23,
+      "canonical_sha256": "383d7d17f2d272da6c1d8534980684db543edcfb860f50067204347ac883226b"
+    },
+    {
+      "row": 106,
+      "corner": 7077,
+      "word": "b4a73ef625b3efe5c9d1e75",
+      "length": 23,
+      "canonical_sha256": "78460da231e40c2e9d39d03d9ed76d4288df205a082e514c0d339e181816e3eb"
+    },
+    {
+      "row": 106,
+      "corner": 9955,
+      "word": "2cad2b4aabea9a1ae3f3e72",
+      "length": 23,
+      "canonical_sha256": "42d74ab9213f94a2bcefe1cc292e18e907c0512963defcc55650427f2f11ccc3"
+    },
+    {
+      "row": 106,
+      "corner": 11430,
+      "word": "37bd25a4f64e4103f37389d",
+      "length": 23,
+      "canonical_sha256": "112724dcfa44f9543668cb01810768b99a41b25571c3a5f83eef05dd9b36dc18"
+    },
+    {
+      "row": 106,
+      "corner": 11483,
+      "word": "a423734fa43d3fa7afac7cb",
+      "length": 23,
+      "canonical_sha256": "ee79cfcfe1bd37a36dbce2d4c6e5b9c46574332724f587ced5f828552d41b9ba"
+    }
+  ]
+}

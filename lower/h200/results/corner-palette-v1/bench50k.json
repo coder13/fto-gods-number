@@ -1,0 +1,136 @@
+{
+  "corner_representatives": 51,
+  "slots": 18849600,
+  "reached": 14788336,
+  "histogram": [
+    1,
+    2,
+    10,
+    109,
+    1314,
+    15114,
+    160505,
+    1388902,
+    6516976,
+    6439908,
+    265451,
+    44
+  ],
+  "raw_mass_histogram": [
+    12,
+    192,
+    2496,
+    31248,
+    377424,
+    4345404,
+    46204260,
+    399916788,
+    1876523076,
+    1854094896,
+    76288992,
+    7212
+  ],
+  "symmetries": 288,
+  "corner_states": 11520,
+  "palette_states": 369600,
+  "physical_samples_per_depth": 0,
+  "seed": 23,
+  "sample_histograms": {
+    "5": {},
+    "10": {},
+    "15": {},
+    "20": {},
+    "23": {}
+  },
+  "comparison": null,
+  "native_bench": [
+    {
+      "joint": false,
+      "nodes": [
+        50000,
+        646136,
+        3226000,
+        1216
+      ],
+      "baseline_checks": 13992745,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 6.70726,
+      "cpu_seconds": 4.46633
+    },
+    {
+      "joint": true,
+      "nodes": [
+        50000,
+        287196,
+        122410,
+        486
+      ],
+      "baseline_checks": 4428702,
+      "joint_checks": 175637,
+      "extra_cuts": 143877,
+      "seconds": 1.70654,
+      "cpu_seconds": 1.55507
+    },
+    {
+      "joint": true,
+      "nodes": [
+        50000,
+        287196,
+        122410,
+        486
+      ],
+      "baseline_checks": 4428702,
+      "joint_checks": 175637,
+      "extra_cuts": 143877,
+      "seconds": 1.76365,
+      "cpu_seconds": 1.57306
+    },
+    {
+      "joint": false,
+      "nodes": [
+        50000,
+        646136,
+        3226000,
+        1216
+      ],
+      "baseline_checks": 13992745,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 4.68178,
+      "cpu_seconds": 4.24871
+    },
+    {
+      "joint": false,
+      "nodes": [
+        50000,
+        646136,
+        3226000,
+        1216
+      ],
+      "baseline_checks": 13992745,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 4.75131,
+      "cpu_seconds": 4.25842
+    },
+    {
+      "joint": true,
+      "nodes": [
+        50000,
+        287196,
+        122410,
+        486
+      ],
+      "baseline_checks": 4428702,
+      "joint_checks": 175637,
+      "extra_cuts": 143877,
+      "seconds": 1.63889,
+      "cpu_seconds": 1.56443
+    }
+  ],
+  "bench_starts": 50000,
+  "comparison_scope": null,
+  "seconds": 152.832,
+  "scope": "Exact joint projection only. Native quotient BFS and edge/descent checks; no full-state coverage or Lean proof of the table."
+}

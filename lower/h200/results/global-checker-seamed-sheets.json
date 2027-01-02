@@ -1,0 +1,59 @@
+{
+  "buckets": 2240,
+  "sheets": 3203,
+  "bucket_sizes": {
+    "1": 1737,
+    "2": 266,
+    "3": 113,
+    "4": 27,
+    "5": 95,
+    "6": 2
+  },
+  "selected_bucket": {
+    "edge": "2023181d1e1f1a191c21221b",
+    "ra": 1,
+    "rb": 3,
+    "sheets": 4,
+    "named_slices": [
+      0
+    ]
+  },
+  "seam": [
+    3,
+    0
+  ],
+  "distinct": {
+    "21": 221133826,
+    "23": 264921444
+  },
+  "best_single": {
+    "21": 126396927,
+    "23": 132707781
+  },
+  "naive": {
+    "21": 414581350,
+    "23": 529570297
+  },
+  "marginal_over_best_single": {
+    "21": 94736899,
+    "23": 132213663
+  },
+  "duplicate_tuple_excess": {
+    "21": 193447524,
+    "23": 264648853
+  },
+  "named_slice_counts": {
+    "0": {
+      "21": 20431,
+      "23": 23040
+    }
+  },
+  "literal_sample": {
+    "21": 32,
+    "23": 32
+  },
+  "dual_replays": 16,
+  "setup_seconds": 3.622,
+  "total_seconds": 3.719,
+  "scope": "Exact union in one deterministically selected bucket. Fixed right trit zero, three left trits, prefixes through three, and one fixed paid B-A seam. Other buckets are not counted; no historical novelty claim."
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Planned native 10+11 decision, not executed. Counts are lifted arrival incidences before repeated bucket reads, not runtime.",
+  "split": {
+    "base": 8,
+    "left_tail": 2,
+    "right_tail": 3,
+    "depth": 21
+  },
+  "targets": [
+    {
+      "id": "boundary0",
+      "orientations": 48,
+      "source_scramble_turns": 25,
+      "left_arrivals": 216004539696,
+      "right_arrivals": 57898346017,
+      "total_arrivals": 273902885713
+    },
+    {
+      "id": "boundary1",
+      "orientations": 48,
+      "source_scramble_turns": 25,
+      "left_arrivals": 216004539696,
+      "right_arrivals": 57898346017,
+      "total_arrivals": 273902885713
+    }
+  ],
+  "reference_A22_arrivals": 115796692034,
+  "input_file": "global-checker-guard-boundary-cases.tsv"
+}

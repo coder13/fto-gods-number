@@ -1,0 +1,9 @@
+{
+  "witnesses": 161,
+  "rounds": [
+    161
+  ],
+  "remaining": 277,
+  "evidence_sha256": "08ade7ff29ff7c9f15e1b372284ffcdc0b5be6bdee28ef1e097f629c3583cc70",
+  "scope": "Dual replay and acyclic provenance, conditional on the seed inventory."
+}

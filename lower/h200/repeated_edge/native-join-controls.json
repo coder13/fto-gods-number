@@ -1,0 +1,14 @@
+{
+  "forward": 2,
+  "reverse": 2,
+  "exact_matches": 1632,
+  "native": {
+    "forward_nodes": 225,
+    "reverse_nodes": 450,
+    "records": 129600,
+    "hash_matches": 1632,
+    "setup_seconds": 2.1107186670014926,
+    "total_seconds": 2.3553071670012287
+  },
+  "scope": "Full tuple equality against a shallow exact Python join."
+}

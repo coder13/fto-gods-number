@@ -1,0 +1,85 @@
+{
+  "checked": [
+    {
+      "file": "F_34e3f5.lean",
+      "sha256": "1cc5633249f71a4a19ced7a53ea7561735dbf3fba9b228a71c7f35d0d54d49ea",
+      "seconds": 8.093
+    },
+    {
+      "file": "F_34e3fd.lean",
+      "sha256": "e196e48701fd855243f90617cdfe25642a61f121f83e61acc310994d5bec1d5c",
+      "seconds": 7.556
+    },
+    {
+      "file": "F_36f3c1.lean",
+      "sha256": "25a4585311cce2ad95a35679a68574e0c534c3e9b7b89f0ae9c1b41065a50d24",
+      "seconds": 7.648
+    },
+    {
+      "file": "F_36f3c9.lean",
+      "sha256": "44a4b0af2de42bda41065e2e150d7707a4abf7fb8801530f409ee4398d2339bf",
+      "seconds": 6.788
+    },
+    {
+      "file": "F_37c3e0.lean",
+      "sha256": "46b9dfde5024d98abf2f8725f55f21cf97e03b39e5bdb08ecfda32fcc5067607",
+      "seconds": 6.89
+    },
+    {
+      "file": "F_37c3e8.lean",
+      "sha256": "a656fe5e5355a63a3f1c025cb89630b08c95cf8b454e6b0208ed58d21ca09584",
+      "seconds": 7.013
+    },
+    {
+      "file": "F_3cece0.lean",
+      "sha256": "b517d00f61e23d3d9c8673a28a6bcd912e33a5f11d8f06a334fc9298f0a39a7c",
+      "seconds": 7.092
+    },
+    {
+      "file": "F_3cece8.lean",
+      "sha256": "b3639c6fbfc6ea686bdeb2755f64643603747d7d38d6ee3e0758c1a95a17b06f",
+      "seconds": 11.216
+    },
+    {
+      "file": "F_3efef5.lean",
+      "sha256": "66a3f3bb0c18736c6afc470a61157f705322fd4d5151773cbcdb8aab0aa25897",
+      "seconds": 8.29
+    },
+    {
+      "file": "F_3efefd.lean",
+      "sha256": "fa311c31b82653fda6e8eb470a26f5ce828fc3afef1f531020c2056ea00c67cd",
+      "seconds": 8.041
+    },
+    {
+      "file": "F_3fcfc1.lean",
+      "sha256": "1fc6e0d03228b7836a34a74fb3abe4eae148b448f8a319977491f9f871971847",
+      "seconds": 7.647
+    },
+    {
+      "file": "F_3fcfc9.lean",
+      "sha256": "d819b0c692f8bf2f229f9dbbb770bb1fc548b22469cfb050735e6894acb37b0c",
+      "seconds": 7.632
+    },
+    {
+      "file": "F_43f4e2.lean",
+      "sha256": "7b9143614a6cfeee4fe06fc580ecadfb6d05fb5f9d3d28f18718a05134ef9dcc",
+      "seconds": 7.242
+    },
+    {
+      "file": "F_43f4ea.lean",
+      "sha256": "6453ee2c930ee47495d347648327de21ae49c2320ae93089e987308a8ff36c4e",
+      "seconds": 7.73
+    },
+    {
+      "file": "F_4fefe2.lean",
+      "sha256": "42112f1951ec66c58c9580d9aafcf6ad6f12a05f1cb15509d5773680f3f29087",
+      "seconds": 7.131
+    },
+    {
+      "file": "F_4fefea.lean",
+      "sha256": "dd850415240120cc6e29dc2aeb26dbdc2fca5007e787fc9f7f4281f70f31ea15",
+      "seconds": 10.608
+    }
+  ],
+  "scope": "labelled word equalities and costed transfer to arbitrary states"
+}

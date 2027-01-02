@@ -1,0 +1,43 @@
+{
+  "steps": 100,
+  "scanned_words": 2,
+  "remaining_words": 0,
+  "relations": 944,
+  "changed_words": 0,
+  "initial_endpoints": 1,
+  "total_endpoints": 1,
+  "witnesses": [
+    {
+      "prefix": [
+        1,
+        8
+      ],
+      "solution": [
+        10,
+        13,
+        6,
+        10,
+        1,
+        7,
+        12,
+        6,
+        11,
+        0,
+        7,
+        2,
+        0,
+        1,
+        4,
+        0,
+        12,
+        8,
+        2,
+        1,
+        13
+      ],
+      "state": "0204010705060207030507010300060501040003020600041c231e1d1b191a212018221f2529242625242629252b2a282b2b2a2926242827272a2728"
+    }
+  ],
+  "seconds": 0.888,
+  "scope": "Distinct selected-slice two-turn neighbors of A only. No assertion about unvisited endpoints or full slices."
+}

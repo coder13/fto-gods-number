@@ -1,0 +1,27 @@
+{
+  "base": 8,
+  "a": 2,
+  "b": 3,
+  "threads": 8,
+  "shards": 16,
+  "cap_seconds": 21600,
+  "model": "18fa93ed998d757e63d214f90a021164755b912419e594690845811365888983",
+  "source": {
+    "multi.cpp": "8ea8bbabe0be2eabf7e4c3bfa10d68ff56fdb65eeb174ce1ab2b0543ea78c80b",
+    "shared.py": "d8bb9e52e84c35d2ef4060b36f09b6324e5b7580c271b45e8620490a434438c4",
+    "driver.py": "9a801277e537a054b8bf52619d73002f89624204efc5bdd4d60c45dcca933a7b",
+    "audit.py": "3065590dc3aeae56d51816447ab0ec78eac5aa71b84107bee4b8cd37330645e6"
+  },
+  "cases": {
+    "03": {
+      "B03.tsv": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+      "B04.tsv": "938906e745824c65cec1f78e66b3eafb7b64c116c1424acbb806bff85ddacf84",
+      "B06.tsv": "13cfc80891b05485bebe7012adb9b46eec08a730aaeba602e2f7c72b0e0ba71a"
+    },
+    "09": {
+      "B09.tsv": "92bbc330b49a054be929a85b9daf7a58c70ec71441989f6b96e6db82c6912cc2",
+      "B0a.tsv": "8bb1d3f2c250f24c76ce7adde7ec20f5bd66158bacf86908b5b74aea5854bb48",
+      "B0d.tsv": "a183adf47f130bcf4206a137273c945872587343e198e947a92a0f076e39ad61"
+    }
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "universe": 376897600550338560000000,
+  "rows": [
+    {
+      "mode": "zero_trits",
+      "budget": 21,
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 3185049600,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 1,
+          "upper": 54145843200,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 2,
+          "upper": 767546370816,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 3,
+          "upper": 10718475502848,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 4,
+          "upper": 142178289170688,
+          "percent": 4e-08
+        },
+        {
+          "max_prefix": 5,
+          "upper": 1539712770572544,
+          "percent": 4.1e-07
+        },
+        {
+          "max_prefix": 6,
+          "upper": 11623363622150400,
+          "percent": 3.08e-06
+        },
+        {
+          "max_prefix": 7,
+          "upper": 67261824433135872,
+          "percent": 1.785e-05
+        },
+        {
+          "max_prefix": 8,
+          "upper": 296226634120749312,
+          "percent": 7.86e-05
+        },
+        {
+          "max_prefix": 9,
+          "upper": 1246818209054941440,
+          "percent": 0.00033081
+        },
+        {
+          "max_prefix": 10,
+          "upper": 4277410964392927488,
+          "percent": 0.0011349
+        },
+        {
+          "max_prefix": 11,
+          "upper": 15537516173298655488,
+          "percent": 0.00412248
+        },
+        {
+          "max_prefix": 12,
+          "upper": 61810633902716248320,
+          "percent": 0.01639985
+        },
+        {
+          "max_prefix": 13,
+          "upper": 499941188739003736320,
+          "percent": 0.13264642
+        },
+        {
+          "max_prefix": 14,
+          "upper": 2340546698760805572864,
+          "percent": 0.62100334
+        },
+        {
+          "max_prefix": 15,
+          "upper": 9308575042877121782016,
+          "percent": 2.46978888
+        },
+        {
+          "max_prefix": 16,
+          "upper": 20838037740857701327104,
+          "percent": 5.52883269
+        },
+        {
+          "max_prefix": 17,
+          "upper": 101962443667581157400832,
+          "percent": 27.05308909
+        },
+        {
+          "max_prefix": 18,
+          "upper": 113671120811644336627968,
+          "percent": 30.1596828
+        },
+        {
+          "max_prefix": 19,
+          "upper": 277592600828528845807872,
+          "percent": 73.65199471
+        },
+        {
+          "max_prefix": 20,
+          "upper": 2572493321064911974326528,
+          "percent": 682.54436147
+        },
+        {
+          "max_prefix": 21,
+          "upper": 34701103404374275773587712,
+          "percent": 9207.03749605
+        }
+      ],
+      "first_not_ruled_out_10": 17,
+      "first_not_ruled_out_50": 19
+    },
+    {
+      "mode": "zero_trits",
+      "budget": 23,
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 3185049600,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 1,
+          "upper": 54145843200,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 2,
+          "upper": 767596953600,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 3,
+          "upper": 10755912499200,
+          "percent": 0.0
+        },
+        {
+          "max_prefix": 4,
+          "upper": 150582415911936,
+          "percent": 4e-08
+        },
+        {
+          "max_prefix": 5,
+          "upper": 2100964525790208,
+          "percent": 5.6e-07
+        },
+        {
+          "max_prefix": 6,
+          "upper": 27867088004686848,
+          "percent": 7.39e-06
+        },
+        {
+          "max_prefix": 7,
+          "upper": 301783846359450624,
+          "percent": 8.007e-05
+        },
+        {
+          "max_prefix": 8,
+          "upper": 2278179413268710400,
+          "percent": 0.00060446
+        },
+        {
+          "max_prefix": 9,
+          "upper": 13183317732221862912,
+          "percent": 0.00349785
+        },
+        {
+          "max_prefix": 10,
+          "upper": 58060420430994097152,
+          "percent": 0.01540483
+        },
+        {
+          "max_prefix": 11,
+          "upper": 244376369118095754240,
+          "percent": 0.06483893
+        },
+        {
+          "max_prefix": 12,
+          "upper": 838372549164341019648,
+          "percent": 0.22244041
+        },
+        {
+          "max_prefix": 13,
+          "upper": 3045353170109863707648,
+          "percent": 0.80800545
+        },
+        {
+          "max_prefix": 14,
+          "upper": 12114884245075711902720,
+          "percent": 3.21437022
+        },
+        {
+          "max_prefix": 15,
+          "upper": 97988472992988059550720,
+          "percent": 25.99869908
+        },
+        {
+          "max_prefix": 16,
+          "upper": 458747152957261219513344,
+          "percent": 121.71665521
+        },
+        {
+          "max_prefix": 17,
+          "upper": 1824480708404059196507136,
+          "percent": 484.07862129
+        },
+        {
+          "max_prefix": 18,
+          "upper": 4084255397208252787344384,
+          "percent": 1083.65120692
+        },
+        {
+          "max_prefix": 19,
+          "upper": 19984638958846050177795072,
+          "percent": 5302.4054623
+        },
+        {
+          "max_prefix": 20,
+          "upper": 22279539679082433306313728,
+          "percent": 5911.29782905
+        },
+        {
+          "max_prefix": 21,
+          "upper": 54408149762391797105574912,
+          "percent": 14435.79096363
+        },
+        {
+          "max_prefix": 22,
+          "upper": 504208690928722890295231488,
+          "percent": 133778.69484775
+        },
+        {
+          "max_prefix": 23,
+          "upper": 6801416267257358194950423552,
+          "percent": 1804579.34922538
+        }
+      ],
+      "first_not_ruled_out_10": 15,
+      "first_not_ruled_out_50": 16
+    },
+    {
+      "mode": "all_trits",
+      "budget": 21,
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 20897110401024,
+          "percent": 1e-08
+        },
+        {
+          "max_prefix": 1,
+          "upper": 355250816434176,
+          "percent": 9e-08
+        },
+        {
+          "max_prefix": 2,
+          "upper": 5036113037212416,
+          "percent": 1.34e-06
+        },
+        {
+          "max_prefix": 3,
+          "upper": 70504373039547648,
+          "percent": 1.871e-05
+        },
+        {
+          "max_prefix": 4,
+          "upper": 955425098142144768,
+          "percent": 0.0002535
+        },
+        {
+          "max_prefix": 5,
+          "upper": 10971272957152059648,
+          "percent": 0.00291094
+        },
+        {
+          "max_prefix": 6,
+          "upper": 88347327589681725696,
+          "percent": 0.02344067
+        },
+        {
+          "max_prefix": 7,
+          "upper": 510102756301593510144,
+          "percent": 0.13534253
+        },
+        {
+          "max_prefix": 8,
+          "upper": 2304771913914662568192,
+          "percent": 0.61151143
+        },
+        {
+          "max_prefix": 9,
+          "upper": 8789866082040090411264,
+          "percent": 2.33216292
+        },
+        {
+          "max_prefix": 10,
+          "upper": 29787088698758739673344,
+          "percent": 7.90323118
+        },
+        {
+          "max_prefix": 11,
+          "upper": 92843748844781035864320,
+          "percent": 24.63368
+        },
+        {
+          "max_prefix": 12,
+          "upper": 271901567335988436156672,
+          "percent": 72.14202662
+        },
+        {
+          "max_prefix": 13,
+          "upper": 749863643107713661288704,
+          "percent": 198.95686309
+        },
+        {
+          "max_prefix": 14,
+          "upper": 1911787398465912727421184,
+          "percent": 507.24318639
+        },
+        {
+          "max_prefix": 15,
+          "upper": 4462439934294028645056768,
+          "percent": 1183.99266214
+        },
+        {
+          "max_prefix": 16,
+          "upper": 9658284893269452826886400,
+          "percent": 2562.57531997
+        },
+        {
+          "max_prefix": 17,
+          "upper": 19601460790824248386273536,
+          "percent": 5200.73907666
+        },
+        {
+          "max_prefix": 18,
+          "upper": 37410358726944343990747392,
+          "percent": 9925.86810643
+        },
+        {
+          "max_prefix": 19,
+          "upper": 66424460689932902115590400,
+          "percent": 17624.0073147
+        },
+        {
+          "max_prefix": 20,
+          "upper": 105437772933951415300407552,
+          "percent": 27975.17754955
+        },
+        {
+          "max_prefix": 21,
+          "upper": 137566383017260779099668736,
+          "percent": 36499.67068413
+        }
+      ],
+      "first_not_ruled_out_10": 11,
+      "first_not_ruled_out_50": 12
+    },
+    {
+      "mode": "all_trits",
+      "budget": 23,
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 20897110425600,
+          "percent": 1e-08
+        },
+        {
+          "max_prefix": 1,
+          "upper": 355250877235200,
+          "percent": 9e-08
+        },
+        {
+          "max_prefix": 2,
+          "upper": 5036203607064576,
+          "percent": 1.34e-06
+        },
+        {
+          "max_prefix": 3,
+          "upper": 70569529989562368,
+          "percent": 1.872e-05
+        },
+        {
+          "max_prefix": 4,
+          "upper": 988018525262097408,
+          "percent": 0.00026215
+        },
+        {
+          "max_prefix": 5,
+          "upper": 13819797485719802880,
+          "percent": 0.00366672
+        },
+        {
+          "max_prefix": 6,
+          "upper": 187264259605828838400,
+          "percent": 0.04968571
+        },
+        {
+          "max_prefix": 7,
+          "upper": 2150370439971772154880,
+          "percent": 0.57054501
+        },
+        {
+          "max_prefix": 8,
+          "upper": 17316077147947586700288,
+          "percent": 4.59437182
+        },
+        {
+          "max_prefix": 9,
+          "upper": 99980141175482296452096,
+          "percent": 26.52713656
+        },
+        {
+          "max_prefix": 10,
+          "upper": 451735296067643831829504,
+          "percent": 119.8562409
+        },
+        {
+          "max_prefix": 11,
+          "upper": 1722813753020227689071616,
+          "percent": 457.10393234
+        },
+        {
+          "max_prefix": 12,
+          "upper": 5838269385897082944439296,
+          "percent": 1549.03331233
+        },
+        {
+          "max_prefix": 13,
+          "upper": 18197374774517452997870592,
+          "percent": 4828.20128012
+        },
+        {
+          "max_prefix": 14,
+          "upper": 53292707198794103455171584,
+          "percent": 14139.83721864
+        },
+        {
+          "max_prefix": 15,
+          "upper": 146973274050052247581049856,
+          "percent": 38995.54516544
+        },
+        {
+          "max_prefix": 16,
+          "upper": 374710330100259264543015936,
+          "percent": 99419.66453305
+        },
+        {
+          "max_prefix": 17,
+          "upper": 874638227122569984399590400,
+          "percent": 232062.5617795
+        },
+        {
+          "max_prefix": 18,
+          "upper": 1893023839081753124038198272,
+          "percent": 502264.76271475
+        },
+        {
+          "max_prefix": 19,
+          "upper": 3841886315002493053678076928,
+          "percent": 1019344.85902607
+        },
+        {
+          "max_prefix": 20,
+          "upper": 7332430310482031792154952704,
+          "percent": 1945470.14886148
+        },
+        {
+          "max_prefix": 21,
+          "upper": 13019194295227789184624182272,
+          "percent": 3454305.4336821
+        },
+        {
+          "max_prefix": 22,
+          "upper": 20665803495055417768848344064,
+          "percent": 5483134.79971207
+        },
+        {
+          "max_prefix": 23,
+          "upper": 26963011071384053073503536128,
+          "percent": 7153935.4540897
+        }
+      ],
+      "first_not_ruled_out_10": 9,
+      "first_not_ruled_out_50": 10
+    }
+  ],
+  "seconds": 1.619,
+  "scope": "Multiplicity upper using all same-face-reduced prefix spellings, both suffix orders and 12 frames. Not a coverage estimate. All-trits mode allows full checkerboard subgroup elements."
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "front": 2,
+  "back": 2,
+  "queries": 13297,
+  "native": "edge_states 177 queries 13297",
+  "scope": "All distinct edge projections through depth four, independently enumerated."
+}

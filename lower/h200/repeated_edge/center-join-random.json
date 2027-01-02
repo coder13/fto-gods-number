@@ -1,0 +1,107 @@
+{
+  "seed": 231701,
+  "random_targets": 32,
+  "planted_targets": 8,
+  "input_sha256": "fa9096344b4633ebf29732d9e649f82fcbe4285831aa6a782181a922b20c8d59",
+  "kernel_actions": 104956,
+  "halves": 6295329,
+  "matches": [
+    5,
+    2,
+    7,
+    4,
+    36,
+    6,
+    21,
+    15,
+    0,
+    14,
+    29,
+    9,
+    12,
+    16,
+    4,
+    16,
+    41,
+    4,
+    82,
+    14,
+    3,
+    17,
+    9,
+    2,
+    25,
+    26,
+    12,
+    3,
+    7,
+    4,
+    0,
+    67,
+    93,
+    18,
+    204,
+    11,
+    7,
+    73,
+    22,
+    26
+  ],
+  "kernel_checks": 15890035,
+  "random_solved": 0,
+  "planted_solved": 8,
+  "witnesses": [
+    {
+      "index": 32,
+      "kind": "planted",
+      "length": 23,
+      "scramble": "0be76a6c32fc6abfb732e34"
+    },
+    {
+      "index": 33,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "2381f58678538e06b56de"
+    },
+    {
+      "index": 34,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "a929fab4851abcb423f37"
+    },
+    {
+      "index": 35,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "9b020dbc97343cbdc74f5"
+    },
+    {
+      "index": 36,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "e584e415b5f30c31b94b8"
+    },
+    {
+      "index": 37,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "af503294b034f453cbdc7"
+    },
+    {
+      "index": 38,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "1d7465936c6e79eb6361f"
+    },
+    {
+      "index": 39,
+      "kind": "planted",
+      "length": 21,
+      "scramble": "fcdbc64b103c83c941b40"
+    }
+  ],
+  "setup_seconds": 0.9397952910003369,
+  "join_seconds": 11.062,
+  "total_seconds": 17.853973540997686,
+  "scope": "Random legal 23-turn scrambles, not uniform states. Only corner/edge 6+6 joins followed by one <=12 center kernel action are considered. All hits dual-replayed. No global coverage credit."
+}

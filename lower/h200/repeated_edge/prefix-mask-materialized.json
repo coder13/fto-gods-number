@@ -1,0 +1,17 @@
+{
+  "complete": [
+    {
+      "body": "18191a1b1c1d1e1f2322212024252925242626292527282a28272b2926242a2b272b2a28",
+      "ledger_sha256": "fb08338d85800c867771feab382e697aca266371df4de28926bad761c9ed4e69",
+      "in_checked_prior_inventory": true
+    },
+    {
+      "body": "18191a1b1c1d1e1f20212223242925252624262529272a28282b272924262a272b2b282a",
+      "ledger_sha256": "6f0e9f3d746c7187601acaaa5bc51d0cce45ea7fec9e14d6dc68c58bd9e4444e",
+      "in_checked_prior_inventory": true
+    }
+  ],
+  "dual_replayed": 23040,
+  "seconds": 102.96,
+  "scope": "Prior inventory check covers the four source bodies, global-return-completed and seams-additional only. Other prior coverage remains to be checked."
+}

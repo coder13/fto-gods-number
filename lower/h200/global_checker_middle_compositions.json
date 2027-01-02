@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "runs": 1,
+      "bound": "1866239",
+      "fraction": 5.941897206906982e-17
+    },
+    {
+      "runs": 2,
+      "bound": "1741424002561",
+      "fraction": 5.544500150762031e-11
+    },
+    {
+      "runs": 3,
+      "bound": "815472551839517379",
+      "fraction": 2.5963738181897053e-05
+    },
+    {
+      "runs": 4,
+      "bound": "246638413568303730819",
+      "fraction": 0.007852692504537056
+    },
+    {
+      "runs": 5,
+      "bound": "6597984696927640335619",
+      "fraction": 0.21007248718888286
+    },
+    {
+      "runs": 6,
+      "bound": "74181461267465416881411",
+      "fraction": 2.361855140254979
+    }
+  ],
+  "scope": "Upper bound for at most six runs. Each fixed cost profile chooses disjoint one-turn-middle triples. This counts products with multiplicity across profiles."
+}

@@ -1,0 +1,293 @@
+{
+  "depth": 5,
+  "paths": [
+    {
+      "depth": 1,
+      "row": "204",
+      "count": 1
+    },
+    {
+      "depth": 2,
+      "row": "237",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "130",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "135",
+      "count": 2
+    },
+    {
+      "depth": 3,
+      "row": "140",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "195",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "196",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "204",
+      "count": 2
+    },
+    {
+      "depth": 3,
+      "row": "238",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "254",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "57",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "645",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "652",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "69",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "row": "73",
+      "count": 2
+    },
+    {
+      "depth": 4,
+      "row": "104",
+      "count": 10
+    },
+    {
+      "depth": 4,
+      "row": "130",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "135",
+      "count": 3
+    },
+    {
+      "depth": 4,
+      "row": "140",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "195",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "196",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "204",
+      "count": 5
+    },
+    {
+      "depth": 4,
+      "row": "237",
+      "count": 5
+    },
+    {
+      "depth": 4,
+      "row": "238",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "254",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "57",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "645",
+      "count": 2
+    },
+    {
+      "depth": 4,
+      "row": "652",
+      "count": 2
+    },
+    {
+      "depth": 4,
+      "row": "69",
+      "count": 1
+    },
+    {
+      "depth": 4,
+      "row": "73",
+      "count": 3
+    },
+    {
+      "depth": 5,
+      "row": "104",
+      "count": 4
+    },
+    {
+      "depth": 5,
+      "row": "114",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "118",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "122",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "130",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "135",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "140",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "179",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "183",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "187",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "195",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "196",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "204",
+      "count": 62
+    },
+    {
+      "depth": 5,
+      "row": "225",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "230",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "234",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "237",
+      "count": 14
+    },
+    {
+      "depth": 5,
+      "row": "238",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "254",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "43",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "47",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "51",
+      "count": 10
+    },
+    {
+      "depth": 5,
+      "row": "57",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "645",
+      "count": 20
+    },
+    {
+      "depth": 5,
+      "row": "652",
+      "count": 20
+    },
+    {
+      "depth": 5,
+      "row": "69",
+      "count": 12
+    },
+    {
+      "depth": 5,
+      "row": "73",
+      "count": 12
+    }
+  ],
+  "parent_corner_site_actions": 8,
+  "seconds": 0.329,
+  "scope": "Exact oriented body matches to symmetry images of frozen complete-body representatives."
+}

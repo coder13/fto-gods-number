@@ -1,0 +1,13 @@
+ℹ [5/8] Replayed Fto.TerminalLoad
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/8] Built Fto.CornerTail (726ms)
+info: Fto/CornerTail.lean:157:0: 'Fto.CornerTail.Bucket.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:158:0: 'Fto.CornerTail.Band.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:159:0: 'Fto.CornerTail.Transport.cap' depends on axioms: [propext, Quot.sound]
+info: Fto/CornerTail.lean:160:0: 'Fto.CornerTail.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).

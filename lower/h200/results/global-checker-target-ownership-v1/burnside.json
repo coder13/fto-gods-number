@@ -1,0 +1,153 @@
+{
+  "edge_classes": 416888,
+  "edge_stabilizers": {
+    "1": 414834,
+    "2": 1779,
+    "3": 150,
+    "4": 86,
+    "6": 17,
+    "8": 13,
+    "12": 4,
+    "16": 2,
+    "24": 1,
+    "48": 2
+  },
+  "centre_orbits_by_edge_stabilizer": [
+    {
+      "stabilizer": 1,
+      "orbits": 136604160000,
+      "edges": 414834
+    },
+    {
+      "stabilizer": 2,
+      "orbits": 68302131200,
+      "edges": 456
+    },
+    {
+      "stabilizer": 2,
+      "orbits": 68302264800,
+      "edges": 647
+    },
+    {
+      "stabilizer": 2,
+      "orbits": 68302899200,
+      "edges": 676
+    },
+    {
+      "stabilizer": 3,
+      "orbits": 45534727776,
+      "edges": 150
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34151250400,
+      "edges": 22
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34151450240,
+      "edges": 20
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34151451648,
+      "edges": 20
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34151500800,
+      "edges": 4
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34151634400,
+      "edges": 16
+    },
+    {
+      "stabilizer": 4,
+      "orbits": 34152268800,
+      "edges": 4
+    },
+    {
+      "stabilizer": 6,
+      "orbits": 22767415088,
+      "edges": 4
+    },
+    {
+      "stabilizer": 6,
+      "orbits": 22767425524,
+      "edges": 9
+    },
+    {
+      "stabilizer": 6,
+      "orbits": 22767548688,
+      "edges": 4
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17075818544,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17075843120,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17075910624,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17075935200,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17076161024,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17076227120,
+      "edges": 2
+    },
+    {
+      "stabilizer": 8,
+      "orbits": 17076319200,
+      "edges": 1
+    },
+    {
+      "stabilizer": 12,
+      "orbits": 11383830762,
+      "edges": 2
+    },
+    {
+      "stabilizer": 12,
+      "orbits": 11384097376,
+      "edges": 2
+    },
+    {
+      "stabilizer": 16,
+      "orbits": 8538219272,
+      "edges": 2
+    },
+    {
+      "stabilizer": 24,
+      "orbits": 5692110324,
+      "edges": 1
+    },
+    {
+      "stabilizer": 48,
+      "orbits": 2846114834,
+      "edges": 2
+    }
+  ],
+  "body_orbits": 56800010473823856,
+  "raw_bodies": 32716805603328000000,
+  "full_state_orbits": 654336112126691174304,
+  "raw_states": 376897600550338560000000,
+  "seconds": 3.9411592909600586,
+  "scope": "Computational Burnside count on legal product domain; not a coverage proof."
+}

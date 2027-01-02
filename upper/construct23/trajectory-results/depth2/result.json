@@ -1,0 +1,17 @@
+{
+  "targets": 272,
+  "source_bodies": 282,
+  "prefixes": 225,
+  "native": "target_prefixes 35251200 source_probes 75212238 hash_hits 0",
+  "exact_matches": 0,
+  "interior_matches": 0,
+  "hash_false_positives": 0,
+  "solved": 0,
+  "residual": 272,
+  "seconds": {
+    "preparation": 4.718,
+    "native": 30.978,
+    "audit": 0.01
+  },
+  "scope": "Target prefixes \u22642 joined to any intermediate state of the stage-282 recorded solutions. Exact full-state checks and dual replay. No global novelty claim."
+}

@@ -1,0 +1,14 @@
+{
+  "panel_sha256": "41195c3b60436e90e45dab641710905f1797b49f185aa4d8a2d8126a8bb7b95e",
+  "sha256": "2824817934c4fe7c6e4ce0fa76f2de38401166fadae2e8a4ae638daa542c2df1",
+  "checked": 21151,
+  "first": 2057,
+  "held_out": 19094,
+  "touched": 560,
+  "minimum": 12,
+  "maximum": 150,
+  "lean": [
+    "35d8300459c042664dedf655928ae680404b7bc1f4281eff95db8c2f261ed2e2",
+    "ba8c94598cf58ee4da18261471d38c85424b4a4ecfa4e59d833aa4e7117f9c41"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "runs": [
+    {
+      "mode": 0,
+      "seconds": 4.06197,
+      "nodes": 64716400
+    },
+    {
+      "mode": 1,
+      "seconds": 3.83419,
+      "nodes": 64716400
+    },
+    {
+      "mode": 3,
+      "seconds": 5.95241,
+      "nodes": 64716400
+    },
+    {
+      "mode": 2,
+      "seconds": 7.1313,
+      "nodes": 64716400
+    },
+    {
+      "mode": 2,
+      "seconds": 4.68105,
+      "nodes": 64716400
+    },
+    {
+      "mode": 3,
+      "seconds": 3.65277,
+      "nodes": 64716400
+    },
+    {
+      "mode": 1,
+      "seconds": 2.4644,
+      "nodes": 64716400
+    },
+    {
+      "mode": 0,
+      "seconds": 3.61003,
+      "nodes": 64716400
+    }
+  ],
+  "scope": "CPU-only bounded fixed-prefix tasks. Modes: 0 original, 1 goal check only when corner distance zero, 2 exact edge-bound cache, 3 both. Every result compared byte-for-byte against original. No global coverage or GPU speed claim.",
+  "task_sha256": "12116316883b8eded9c7c0d03a717d533aa7afe87ef59af71107fa308511aef7",
+  "oracle_sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)"
+}

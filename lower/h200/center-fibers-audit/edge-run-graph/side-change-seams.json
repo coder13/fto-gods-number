@@ -1,0 +1,49 @@
+{
+  "board_ball_histograms": [
+    {
+      "0": 1,
+      "1": 8,
+      "2": 48,
+      "3": 288,
+      "4": 1728
+    },
+    {
+      "0": 1,
+      "1": 8,
+      "2": 48,
+      "3": 288,
+      "4": 1728
+    }
+  ],
+  "board_group_superset_sizes": [
+    933120,
+    933120
+  ],
+  "cross_orientation_overlap": 16,
+  "cut_rule": "For a shortest solution with >=8 runs and <=23 turns, the first four or last four runs cost <=11. Orient from that endpoint. If its first pair costs <=5, cut there; otherwise its first pair costs >=6 and its second pair costs <=5, with total <=11.",
+  "distinct_actions": 126064,
+  "four_run_endpoint_counts_per_orientation": {
+    "all_four_run_tuples_at_most_11": 138753691648,
+    "caveat": "Tuple counts only; distinct four-run actions may collide.",
+    "staged_by_cost": {
+      "8": 26058752,
+      "9": 490258432,
+      "10": 6044597248,
+      "11": 60828910592
+    },
+    "staged_four_run_tuples_at_most_11": 67389825024
+  },
+  "intersection_size": 1,
+  "minimum_two_run_cost_histogram": {
+    "2": 112,
+    "3": 1536,
+    "4": 13824,
+    "5": 110592
+  },
+  "orientation_sizes": [
+    63040,
+    63040
+  ],
+  "overlap_is_exactly_commuting_single_turn_pairs": true,
+  "scope": "Physical two-run actions, both starting boards, nonidentity runs, additive board cost <=5."
+}

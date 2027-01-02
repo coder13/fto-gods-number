@@ -1,0 +1,61 @@
+{
+  "alignments": 142,
+  "root_groups": 112,
+  "individual_tail_misses": {
+    "22": 2,
+    "25": 1,
+    "26": 2,
+    "27": 13,
+    "28": 48,
+    "29": 18,
+    "30": 5,
+    "31": 8,
+    "32": 45
+  },
+  "changed_groups": [
+    {
+      "before": 32,
+      "after": 18,
+      "groups": 1
+    },
+    {
+      "before": 32,
+      "after": 26,
+      "groups": 1
+    },
+    {
+      "before": 32,
+      "after": 27,
+      "groups": 10
+    },
+    {
+      "before": 32,
+      "after": 28,
+      "groups": 33
+    },
+    {
+      "before": 32,
+      "after": 29,
+      "groups": 12
+    },
+    {
+      "before": 32,
+      "after": 30,
+      "groups": 2
+    },
+    {
+      "before": 32,
+      "after": 31,
+      "groups": 2
+    }
+  ],
+  "newly_closed": 0,
+  "input_sha256": {
+    "global-checker-weighted-multi4/tokens.txt": "d93108981fee657d52277addccbe37badf37d0f8a06d41f26bc4aa97eecfb617",
+    "global-checker-weighted16/joins.tsv": "ed9a753e322f66aef75130c4876f009a9ce85cb073909db8504024bc4bada0b8",
+    "global-checker-weighted-multi/joins.tsv": "fe98006ff2c008b7fba95d66a1903ebd2d0279286d21b24fa332e06aa792227a",
+    "global-checker-weighted-multi4/joins.tsv": "fe1a5a15c444d7582016d807fec3b67be82e09739e5bce4ebb2ee96272da0c1f",
+    "global-checker-weighted15/joins.tsv": "074bc8fb07bbb933868c7273476fc1baf1839ff48a8c444ff5a35046e2f958e4"
+  },
+  "scope": "Frozen 13+3 joins, compared to the supplied 14/15-turn join inventory only."
+}

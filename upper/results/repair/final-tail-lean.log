@@ -1,0 +1,34 @@
+ℹ [5/40] Replayed Fto.TerminalLoad
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/40] Replayed Fto.CornerTail
+info: Fto/CornerTail.lean:157:0: 'Fto.CornerTail.Bucket.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:158:0: 'Fto.CornerTail.Band.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:159:0: 'Fto.CornerTail.Transport.cap' depends on axioms: [propext, Quot.sound]
+info: Fto/CornerTail.lean:160:0: 'Fto.CornerTail.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/40] Replayed Fto.BaseLimit
+info: Fto/BaseLimit.lean:89:0: 'Fto.BaseLimit.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:90:0: 'Fto.BaseLimit.AtMost.count' depends on axioms: [propext]
+info: Fto/BaseLimit.lean:91:0: 'Fto.BaseLimit.eitherSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:92:0: 'Fto.BaseLimit.long31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/40] Replayed Fto.Peak
+info: Fto/Peak.lean:49:0: 'Fto.Fibre.Peak.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Peak.lean:50:0: 'Fto.Fibre.Peak.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/40] Replayed Fto.LiftEntry
+info: Fto/LiftEntry.lean:82:0: 'Fto.LiftEntry.exactEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftEntry.lean:83:0: 'Fto.LiftEntry.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/40] Built Fto.Clipped31 (255ms)
+info: Fto/Clipped31.lean:33:0: 'Fto.CornerTail.outside31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Built Fto.ShortLimits (395ms)
+info: Fto/ShortLimits.lean:91:0: 'Fto.CornerTail.perBase29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:92:0: 'Fto.CornerTail.perBase30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:93:0: 'Fto.CornerTail.perBase31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:94:0: 'Fto.CornerTail.deep29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:95:0: 'Fto.CornerTail.deep30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:96:0: 'Fto.CornerTail.outside29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:97:0: 'Fto.CornerTail.outside30' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).

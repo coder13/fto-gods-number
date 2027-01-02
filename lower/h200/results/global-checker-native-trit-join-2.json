@@ -1,0 +1,183 @@
+{
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "excluded_sha256": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+  "edge_schedule_cap": 100000,
+  "side_assignment_cap": 200000,
+  "records": [
+    {
+      "label": "B04",
+      "literal_side": 1,
+      "slice": 12,
+      "variable_runs": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "half_sizes": [
+        12288,
+        32768
+      ],
+      "edge_tests": 45056,
+      "edge_schedules": 2,
+      "schedules_visited": 2,
+      "side_assignments_tested": 200,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "020401070103050706020705060004020003010400060503",
+          "literal_side_changes": 11,
+          "solution": "734f2f1c2d09ca46a5a30"
+        }
+      ]
+    },
+    {
+      "label": "B06",
+      "literal_side": 1,
+      "slice": 12,
+      "variable_runs": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "half_sizes": [
+        884736,
+        98304
+      ],
+      "edge_tests": 983040,
+      "edge_schedules": 632,
+      "schedules_visited": 632,
+      "side_assignments_tested": 93536,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "010400030103050703000605060207050004020601070204",
+          "literal_side_changes": 12,
+          "solution": "9568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B09",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "half_sizes": [
+        884736,
+        262144
+      ],
+      "edge_tests": 1146880,
+      "edge_schedules": 1051,
+      "schedules_visited": 1051,
+      "side_assignments_tested": 153446,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070006050307020401060004020003010405070103",
+          "literal_side_changes": 12,
+          "solution": "6568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B0a",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "half_sizes": [
+        12288,
+        98304
+      ],
+      "edge_tests": 110592,
+      "edge_schedules": 4,
+      "schedules_visited": 4,
+      "side_assignments_tested": 2608,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "000605030103050704000301060004020506020701070204",
+          "literal_side_changes": 10,
+          "solution": "1acb7ab8cfec5f15617e4"
+        }
+      ]
+    },
+    {
+      "label": "B0d",
+      "literal_side": 0,
+      "slice": 12,
+      "variable_runs": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "half_sizes": [
+        294912,
+        110592
+      ],
+      "edge_tests": 405504,
+      "edge_schedules": 228,
+      "schedules_visited": 228,
+      "side_assignments_tested": 32832,
+      "center_pairs_joined": 1,
+      "complete": true,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070004020603000605030104000507010301070204",
+          "literal_side_changes": 10,
+          "solution": "adefa4b95fc2c3705a932"
+        }
+      ]
+    }
+  ],
+  "seconds": 17.999,
+  "scope": "All trits up to the selected price varied at fixed other trits, at each saved label\u2019s fixed goal frame and body. Censored rows are lower bounds only."
+}

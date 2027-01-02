@@ -1,0 +1,8 @@
+{
+  "bodies": 130,
+  "selected_witnesses": 1411444,
+  "missing": 438,
+  "reference_seconds": 108.266,
+  "optimized_seconds": 20.318,
+  "scope": "Single cold CPU trial, identical complete inventories. The optimized loader dual-replays selected witnesses."
+}

@@ -1,0 +1,184 @@
+{
+  "universe": 376897600550338560000000,
+  "symmetries": 576,
+  "head_tail_cost": 5,
+  "b_histogram": {
+    "0": 1,
+    "1": 8,
+    "2": 48,
+    "3": 288,
+    "4": 1728,
+    "5": 9896,
+    "6": 51808,
+    "7": 220111,
+    "8": 480467,
+    "9": 166276,
+    "10": 2457,
+    "11": 32
+  },
+  "access_word_counts": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872,
+    58600166661292032,
+    757594863925198848,
+    9794340367037890560,
+    126623222771557072896
+  ],
+  "rows": [
+    {
+      "b_distance": 0,
+      "actions": 1,
+      "access_budget": 18,
+      "upper": 79049474443955255446080
+    },
+    {
+      "b_distance": 1,
+      "actions": 8,
+      "access_budget": 17,
+      "upper": 48915985020307051663872
+    },
+    {
+      "b_distance": 2,
+      "actions": 48,
+      "access_budget": 16,
+      "upper": 22701987653978711780352
+    },
+    {
+      "b_distance": 3,
+      "actions": 288,
+      "access_budget": 15,
+      "upper": 10536029137048884185088
+    },
+    {
+      "b_distance": 4,
+      "actions": 1728,
+      "access_budget": 14,
+      "upper": 4889788139642829484032
+    },
+    {
+      "b_distance": 5,
+      "actions": 9896,
+      "access_budget": 13,
+      "upper": 2166046724659971635712
+    },
+    {
+      "b_distance": 6,
+      "actions": 51808,
+      "access_budget": 12,
+      "upper": 877135706434832062464
+    },
+    {
+      "b_distance": 7,
+      "actions": 220111,
+      "access_budget": 11,
+      "upper": 288252803499385162176
+    },
+    {
+      "b_distance": 8,
+      "actions": 480467,
+      "access_budget": 10,
+      "upper": 48669533860015403712
+    },
+    {
+      "b_distance": 9,
+      "actions": 166276,
+      "access_budget": 9,
+      "upper": 1302821809918675200
+    },
+    {
+      "b_distance": 10,
+      "actions": 2457,
+      "access_budget": 8,
+      "upper": 1489095110647872
+    },
+    {
+      "b_distance": 11,
+      "actions": 32,
+      "access_budget": 7,
+      "upper": 1500130658304
+    }
+  ],
+  "budgets": [
+    {
+      "budget": 20,
+      "upper": 78431459041598570496,
+      "percent_upper": 0.020809752815373322
+    },
+    {
+      "budget": 21,
+      "upper": 1013977842139352678400,
+      "percent_upper": 0.2690327135696173
+    },
+    {
+      "budget": 22,
+      "upper": 13108911614176252280832,
+      "percent_upper": 3.4781095966211706
+    },
+    {
+      "budget": 23,
+      "upper": 169474673475792096804864,
+      "percent_upper": 44.965707722290745
+    }
+  ],
+  "shortlex_cumulative": [
+    1,
+    17,
+    225,
+    2913,
+    37665,
+    486001,
+    6258409,
+    80594065,
+    1037939365,
+    13367396478,
+    172155740935,
+    2217152999118,
+    28554185594998,
+    367742567648516,
+    4736069163542160,
+    60994709647187082,
+    785536375012169445,
+    10116736352385407508,
+    130291044030488209628
+  ],
+  "shortlex_budgets": [
+    {
+      "budget": 20,
+      "upper": 75602401807239897408,
+      "percent_upper": 0.020059135875857722
+    },
+    {
+      "budget": 21,
+      "upper": 973665376016554678464,
+      "percent_upper": 0.258336846558542
+    },
+    {
+      "budget": 22,
+      "upper": 12539605088202167132928,
+      "percent_upper": 3.3270588801552674
+    },
+    {
+      "budget": 23,
+      "upper": 161494594897583917684224,
+      "percent_upper": 42.84840090830311
+    }
+  ],
+  "upper": 169474673475792096804864,
+  "fraction_upper": "42567543934208647/94666682880000000",
+  "percent_upper": 44.965707722290745,
+  "uncovered_lower": 207422927074546463195136,
+  "scope": "Fixed head + arbitrary B word + fixed tail, with literal total charge \u226423 including access, and 576 paired images. Counts representations, not distinct states. Native B BFS and legal-product census are computational premises. No veto on other routes."
+}

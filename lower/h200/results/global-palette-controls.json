@@ -1,0 +1,32 @@
+[
+  {
+    "scramble": "-",
+    "depth": 3,
+    "radius": 0,
+    "unrestricted": 4369,
+    "hits": 1,
+    "forward_positions": 1,
+    "assignments": 1,
+    "reverse_replayed": 1
+  },
+  {
+    "scramble": "1",
+    "depth": 4,
+    "radius": 2,
+    "unrestricted": 69905,
+    "hits": 1,
+    "forward_positions": 1,
+    "assignments": 1,
+    "reverse_replayed": 1
+  },
+  {
+    "scramble": "010ad",
+    "depth": 5,
+    "radius": 3,
+    "unrestricted": 1118481,
+    "hits": 2,
+    "forward_positions": 2,
+    "assignments": 2,
+    "reverse_replayed": 2
+  }
+]

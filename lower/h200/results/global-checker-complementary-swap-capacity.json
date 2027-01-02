@@ -1,0 +1,549 @@
+{
+  "input_sha256": "4418b4a851e4021b11cda060403c69245b3ed0fbf2f34d0c0a8353a503528539",
+  "template_orbits": 67,
+  "unordered_B_templates": 1608,
+  "optimistic_word_template_tuples": 107692019832,
+  "guaranteed_complete_tuples": 7739278392,
+  "single_entry_complete_tuples": 555257328,
+  "all_frames_both_sides_state_upper": 2411749861095260160,
+  "representative_summaries": [
+    {
+      "orbit_size": 24,
+      "tail_length": 1,
+      "bad9": 35,
+      "possible_words": 450917731,
+      "guaranteed_complete_words": 31681326,
+      "single_entry_complete_words": 2201360
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 1,
+      "bad9": 38,
+      "possible_words": 518933864,
+      "guaranteed_complete_words": 39051593,
+      "single_entry_complete_words": 3006152
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 1,
+      "bad9": 26,
+      "possible_words": 506801629,
+      "guaranteed_complete_words": 37235281,
+      "single_entry_complete_words": 2742768
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 1,
+      "bad9": 35,
+      "possible_words": 452380575,
+      "guaranteed_complete_words": 31723749,
+      "single_entry_complete_words": 2193847
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 1,
+      "bad9": 49,
+      "possible_words": 440060726,
+      "guaranteed_complete_words": 30475006,
+      "single_entry_complete_words": 2067700
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 36568226,
+      "guaranteed_complete_words": 2696418,
+      "single_entry_complete_words": 199621
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 36568226,
+      "guaranteed_complete_words": 2696418,
+      "single_entry_complete_words": 199621
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 73,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 36568226,
+      "guaranteed_complete_words": 2696418,
+      "single_entry_complete_words": 199621
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 120,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 120,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 36568226,
+      "guaranteed_complete_words": 2696418,
+      "single_entry_complete_words": 199621
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 73,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31275972,
+      "guaranteed_complete_words": 2188668,
+      "single_entry_complete_words": 152799
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31275972,
+      "guaranteed_complete_words": 2188668,
+      "single_entry_complete_words": 152799
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 73,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31275972,
+      "guaranteed_complete_words": 2188668,
+      "single_entry_complete_words": 152799
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 73,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 35,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 38,
+      "possible_words": 39051593,
+      "guaranteed_complete_words": 3006152,
+      "single_entry_complete_words": 238633
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 36568226,
+      "guaranteed_complete_words": 2696418,
+      "single_entry_complete_words": 199621
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 31723749,
+      "guaranteed_complete_words": 2193847,
+      "single_entry_complete_words": 148049
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 46,
+      "possible_words": 31681326,
+      "guaranteed_complete_words": 2201360,
+      "single_entry_complete_words": 150167
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 49,
+      "possible_words": 37235281,
+      "guaranteed_complete_words": 2742768,
+      "single_entry_complete_words": 201212
+    },
+    {
+      "orbit_size": 24,
+      "tail_length": 2,
+      "bad9": 26,
+      "possible_words": 30475006,
+      "guaranteed_complete_words": 2067700,
+      "single_entry_complete_words": 135084
+    }
+  ],
+  "seconds": 4.126,
+  "scope": "Nominally charged |q|+2+|t|\u226412, 3-cycle invariant, \u22642-tail swapped-turn templates. Counts tuples with multiplicity; no union or full-slice guarantee. Symmetry orbits already include all 288 B-preserving actions. Side swap and 12 frames overcount."
+}

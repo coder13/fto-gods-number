@@ -1,0 +1,26 @@
+[
+  {
+    "hits": 50,
+    "forward_positions": 10,
+    "assignments": 10,
+    "reverse_replayed": 50,
+    "depth": 8,
+    "reverse_positions": 10,
+    "starts_with_multiple_reverses": 0,
+    "edge_stabilizer": 3,
+    "lean_lanes": 100,
+    "source_sha256": "3810cffdb54856927ad483f7fcb05bc32dca609f96a7ad0b9a5dbb20caa0ea1e"
+  },
+  {
+    "hits": 284,
+    "forward_positions": 35,
+    "assignments": 16,
+    "reverse_replayed": 284,
+    "depth": 11,
+    "reverse_positions": 39,
+    "starts_with_multiple_reverses": 3,
+    "edge_stabilizer": 1,
+    "lean_lanes": 568,
+    "source_sha256": "ed48aac2cf47ce572f19a82e9f968d95267b806e7b37aea2c894ba535472134f"
+  }
+]

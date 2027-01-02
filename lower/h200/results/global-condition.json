@@ -1,0 +1,766 @@
+{
+  "brute_depth3_edge_keys": 33,
+  "layers": [
+    [
+      0,
+      12,
+      1
+    ],
+    [
+      1,
+      192,
+      1
+    ],
+    [
+      2,
+      2496,
+      2
+    ],
+    [
+      3,
+      32256,
+      6
+    ],
+    [
+      4,
+      417024,
+      96
+    ],
+    [
+      5,
+      5391360,
+      276
+    ],
+    [
+      6,
+      69700608,
+      2784
+    ],
+    [
+      7,
+      901103616,
+      9936
+    ],
+    [
+      8,
+      11649650688,
+      106656
+    ],
+    [
+      9,
+      150609051648,
+      477120
+    ],
+    [
+      10,
+      1947104428032,
+      4697856
+    ],
+    [
+      11,
+      25172561756160,
+      25479744
+    ],
+    [
+      12,
+      325435994210304,
+      221205144
+    ],
+    [
+      13,
+      4207302671597568,
+      1399030080
+    ],
+    [
+      14,
+      54392863989694464,
+      11476865736
+    ],
+    [
+      15,
+      703201999935504384,
+      80046777120
+    ],
+    [
+      16,
+      9091138367102386176,
+      650863983480
+    ],
+    [
+      17,
+      117532084404454686720,
+      4954280123232
+    ],
+    [
+      18,
+      1519478673258684874752,
+      41691739085496
+    ],
+    [
+      19,
+      19644129091957674737664,
+      350765881664640
+    ],
+    [
+      20,
+      253963293182596315348992,
+      3205364311018848
+    ],
+    [
+      21,
+      3283289067294647881039872,
+      30558370534374816
+    ],
+    [
+      22,
+      42447028325726930356666368,
+      313536408906133200
+    ],
+    [
+      23,
+      548763808716258938852474880,
+      3390218970366898512
+    ]
+  ],
+  "22": {
+    "raw": {
+      "best_edge_minima": [
+        {
+          "edge_index": 274517,
+          "body": "1819212220231f1e1b1c1d1a2629242529262425262a28272b2a2729252427282b282a2b",
+          "mass": 166791467669827132,
+          "incidences": 958092845234465560,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 4
+        },
+        {
+          "edge_index": 273935,
+          "body": "181921221e231f1c1b201d1a2629242625292425262a2b272b2a2829252427282a28272b",
+          "mass": 166900080853278846,
+          "incidences": 961904498969864056,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 255571,
+          "body": "181920211c1d23221a1b1f1e2625262429262524292b2a272b2a27252429272b282a2828",
+          "mass": 167848426570700000,
+          "incidences": 961963843420170502,
+          "ties": 4,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 272790,
+          "body": "181921221c1d23201b1e1f1a2629242926252425262a2b282b2a2725242927282b28272a",
+          "mass": 166946924925369704,
+          "incidences": 962558604679622800,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 272801,
+          "body": "181921221c1f1d201b1e231a2625242926252429262a2b282b2a2724292527282a28272b",
+          "mass": 167046481810475918,
+          "incidences": 963604680539022232,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 273561,
+          "body": "181921221e1f1d1c1b20231a262525262429242929282b272b2a2824262527282a2a272b",
+          "mass": 167023072380663904,
+          "incidences": 964138108609614502,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 413724,
+          "body": "181a2119201d231e1b1c1f222925252429242425262a2b272b2a2826262927282b28272a",
+          "mass": 166457513069226180,
+          "incidences": 965270962753785536,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 255621,
+          "body": "181920211c1e231d1a1b1f2226262424292525242928272b2a2a27252629282b2a28272b",
+          "mass": 169322602662996496,
+          "incidences": 969397091713392005,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 267982,
+          "body": "181921201c1e1d231b1a221f2529292624292425262a2a2b2a2b2825262427282728272b",
+          "mass": 169125818050192072,
+          "incidences": 970291205567458921,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 264704,
+          "body": "181920231c1d22211a1f1e1b2926252629242524292b2a272a2b2824252628272a27282b",
+          "mass": 171264654943294984,
+          "incidences": 971935187419176952,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 260737,
+          "body": "181920221c1d21231a1e1b1f262924292625242925282a2b2b2a2724252628272a27282b",
+          "mass": 169005072120308880,
+          "incidences": 971946677598199254,
+          "ties": 4,
+          "already_complete": false,
+          "stabilizer": 6
+        },
+        {
+          "edge_index": 260783,
+          "body": "181920221c1f211d1a1e1b232529262624252524292b282a2b2a2724262928272a27282b",
+          "mass": 169245748270027650,
+          "incidences": 972815167251021390,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 3
+        },
+        {
+          "edge_index": 305013,
+          "body": "181a1920211d231f1b1c221e2925242426292529262b282a272a28262425282b272a272b",
+          "mass": 169172236529713368,
+          "incidences": 973019738551125582,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 6
+        },
+        {
+          "edge_index": 416826,
+          "body": "181c20231d1922211e1b1a1f26292924252625242527282b2b2a2a2629242827282b2a27",
+          "mass": 169405207833429088,
+          "incidences": 974765106264267134,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 186836,
+          "body": "18191c211e231f221a1b1d20262924252626242529282a282b2a27292524272b2a28272b",
+          "mass": 170436173693806788,
+          "incidences": 975031838289373023,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 405320,
+          "body": "181a1e21201d2319221b1f1c2429262925262524262b2a272b2a27252429272b282a2828",
+          "mass": 170529904729217570,
+          "incidences": 975943659175496532,
+          "ties": 2,
+          "already_complete": false,
+          "stabilizer": 1
+        }
+      ],
+      "minimum": 958092845234465560,
+      "tied_edge_classes": 1
+    },
+    "linear": {
+      "best_edge_minima": [
+        {
+          "edge_index": 264704,
+          "body": "181920231c1d22211a1f1e1b2926252629242524292b2a272a2b2824252628272a27282b",
+          "mass": 171264654943294984,
+          "incidences": 971935187419176952,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 416689,
+          "body": "181c1a1f1d191b1e212322202629242425262524292728272b2a2b2926252827282a2b2a",
+          "mass": 177955564356792404,
+          "incidences": 1006657383112721860,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 4
+        },
+        {
+          "edge_index": 137188,
+          "body": "18191c1d1a2321221e1b201f252924242926292526282a2b2b2a2a2625242727282b2827",
+          "mass": 177093580140713918,
+          "incidences": 1002402670917891595,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 76566,
+          "body": "18191b1a1e1f23201c21221d292624252629252426282a2a2b2b2b2924252727272a2828",
+          "mass": 178551324380298124,
+          "incidences": 1010234773083433746,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 314720,
+          "body": "181a19221d1e201c1f23211b242926242529252426272a27272a28252629282b2b2a2b28",
+          "mass": 176838310227874345,
+          "incidences": 1002030385770513409,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 279511,
+          "body": "181a191c1b231d211f20221e2925262629242524292b2a27272a28252624282b272a2b28",
+          "mass": 176699552451813712,
+          "incidences": 1001347211599671206,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 358594,
+          "body": "181a1b221d1e20211c191f23242926242529252426272a2a2b2728252629272b2b2a2828",
+          "mass": 179252607411796951,
+          "incidences": 1014158585098788662,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 141884,
+          "body": "18191c1d2022231b1e211a1f25292425242629252627282a2b2b2b2624292727282a282a",
+          "mass": 176975410910740536,
+          "incidences": 1002820205776454823,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 298089,
+          "body": "181a191f211c231d1e20221b24292624292525242628272a2b2a28292625282b272b272a",
+          "mass": 174985865844623810,
+          "incidences": 992955946325710574,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 416040,
+          "body": "181a22211e1f2023191d1b1c2929262524252429262b282a2a2a2b242625282b27272728",
+          "mass": 179333658076184299,
+          "incidences": 1014761365133675817,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 141358,
+          "body": "18191c1d1f2321221e1b1a20252924242926292526282a272b2a2a262524272b282b2827",
+          "mass": 175650015210742205,
+          "incidences": 996401768270038923,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 128938,
+          "body": "18191b211f1e1a221c201d23262929242925252426272a2b2b2a2725262427282a2b2828",
+          "mass": 178171965991896874,
+          "incidences": 1009129241908713890,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 281734,
+          "body": "181a191c1e2321201d1f221b242926252629252425282a2a272b28292624282b27272a2b",
+          "mass": 176916910039945106,
+          "incidences": 1003056376620482790,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 359323,
+          "body": "181a1b221e1f23201c21191d242426252629252426282a2a272b2b2929252b27272a2828",
+          "mass": 178077122972692607,
+          "incidences": 1008873776899304398,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 358474,
+          "body": "181a1b221d191c201f21231e24242625262925242628272a2b272b29252927282a2a2b28",
+          "mass": 178793108741030552,
+          "incidences": 1012527665712767547,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 407939,
+          "body": "181a1f1b1e191c1d202223212524262526242429292b272b2a2b2729252628282a272a28",
+          "mass": 174419207860163221,
+          "incidences": 990684455364112363,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        }
+      ],
+      "minimum": 115611912702702032,
+      "tied_edge_classes": 1
+    },
+    "pilot": {
+      "n": 1255,
+      "decile": 125,
+      "mean": 5270.094023904382,
+      "rankings": {
+        "pair": {
+          "spearman": 0.9085087678195405,
+          "low_decile_mean": 2935.832,
+          "high_decile_mean": 9240.216,
+          "bottom_decile_overlap": 90
+        },
+        "edges": {
+          "spearman": 0.16244598134615973,
+          "low_decile_mean": 4890.176,
+          "high_decile_mean": 6380.032,
+          "bottom_decile_overlap": 17
+        },
+        "raw": {
+          "spearman": 0.6322074788734475,
+          "low_decile_mean": 3204.336,
+          "high_decile_mean": 6483.48,
+          "bottom_decile_overlap": 59
+        },
+        "ratio": {
+          "spearman": 0.8852118971024292,
+          "low_decile_mean": 3099.152,
+          "high_decile_mean": 9487.056,
+          "bottom_decile_overlap": 76
+        },
+        "linear": {
+          "spearman": 0.89243243529608,
+          "low_decile_mean": 3065.856,
+          "high_decile_mean": 8447.92,
+          "bottom_decile_overlap": 78
+        }
+      }
+    }
+  },
+  "23": {
+    "raw": {
+      "best_edge_minima": [
+        {
+          "edge_index": 274517,
+          "body": "1819212220231f1e1b1c1d1a2629242529262425262a28272b2a2729252427282b282a2b",
+          "mass": 2192500297253749392,
+          "incidences": 12682699350420199740,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 4
+        },
+        {
+          "edge_index": 255571,
+          "body": "181920211c1d23221a1b1f1e2625262429262524292b2a272b2a27252429272b282a2828",
+          "mass": 2203576792542897168,
+          "incidences": 12718100497962924794,
+          "ties": 4,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 273935,
+          "body": "181921221e231f1c1b201d1a2629242625292425262a2b272b2a2829252427282a28272b",
+          "mass": 2193638455032000142,
+          "incidences": 12723794252278898043,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 272790,
+          "body": "181921221c1d23201b1e1f1a2629242926252425262a2b282b2a2725242927282b28272a",
+          "mass": 2193668733285841360,
+          "incidences": 12728795953667699232,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 272801,
+          "body": "181921221c1f1d201b1e231a2625242926252429262a2b282b2a2724292527282a28272b",
+          "mass": 2194853733771567396,
+          "incidences": 12741150106212759208,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 273561,
+          "body": "181921221e1f1d1c1b20231a262525262429242929282b272b2a2824262527282a2a272b",
+          "mass": 2194625284890901700,
+          "incidences": 12748092385476064156,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 413724,
+          "body": "181a2119201d231e1b1c1f222925262429262425262a2b272b2a2825242927282b28272a",
+          "mass": 2189392582229430544,
+          "incidences": 12765279546347710180,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 255621,
+          "body": "181920211c1e231d1a1b1f2226262424292525242928272b2a2a27252629282b2a28272b",
+          "mass": 2217556101546021992,
+          "incidences": 12787978234598270924,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 264704,
+          "body": "181920231c1d22211a1f1e1b2926252629242524292b2a272a2b2824252628272a27282b",
+          "mass": 2235100378654850000,
+          "incidences": 12793438646319590808,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 267982,
+          "body": "181921201c1e1d231b1a221f2529292624292425262a2a2b2a2b2825262427282728272b",
+          "mass": 2215701503135171354,
+          "incidences": 12800577710784029200,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 260737,
+          "body": "181920221c1d21231a1e1b1f262924292625242925282a2b2b2a2724252628272a27282b",
+          "mass": 2214802763952965448,
+          "incidences": 12819314461186635084,
+          "ties": 4,
+          "already_complete": false,
+          "stabilizer": 6
+        },
+        {
+          "edge_index": 260783,
+          "body": "181920221c1f211d1a1e1b232529262624252524292b282a2b2a2724262928272a27282b",
+          "mass": 2217291835725508992,
+          "incidences": 12830526420185398500,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 3
+        },
+        {
+          "edge_index": 305013,
+          "body": "181a1920211d231f1b1c221e2925242426292529262b282a272a28262425282b272a272b",
+          "mass": 2216593765962543444,
+          "incidences": 12835096888289492160,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 6
+        },
+        {
+          "edge_index": 186836,
+          "body": "18191c211e231f221a1b1d20262924252626242529282a282b2a27292524272b2a28272b",
+          "mass": 2228134296330288916,
+          "incidences": 12841932432005850361,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 416826,
+          "body": "181c20231d1922211e1b1a1f26292924252625242527282b2b2a2a2629242827282b2a27",
+          "mass": 2217886303025216128,
+          "incidences": 12845693892389593344,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 264715,
+          "body": "181920231c1e1d211a1f221b292625262924252429272a272a2b28252624282b272a282b",
+          "mass": 2238416442537654378,
+          "incidences": 12848267013700642654,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        }
+      ],
+      "minimum": 12682699350420199740,
+      "tied_edge_classes": 1
+    },
+    "linear": {
+      "best_edge_minima": [
+        {
+          "edge_index": 264704,
+          "body": "181920231c1d22211a1f1e1b2926252629242524292b2a272a2b2824252628272a27282b",
+          "mass": 2235100378654850000,
+          "incidences": 12793438646319590808,
+          "ties": 1,
+          "already_complete": true,
+          "stabilizer": 8
+        },
+        {
+          "edge_index": 137188,
+          "body": "18191c1d1a2321221e1b201f252924242926292526282a2b2b2a2a2625242727282b2827",
+          "mass": 2290901490571704752,
+          "incidences": 13091815630496184736,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 416689,
+          "body": "181c1a1f1d191b1e212322202629242425262524292728272b2a2b2926252827282a2b2a",
+          "mass": 2298362831647170184,
+          "incidences": 13134345913880624428,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 4
+        },
+        {
+          "edge_index": 279511,
+          "body": "181a191c1b231d211f20221e2925262629242524292b2a27272a28252624282b272a2b28",
+          "mass": 2286585617530327625,
+          "incidences": 13078356545238227590,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 76566,
+          "body": "18191b1a1e1f23201c21221d292624252629252426282a2a2b2b2b2924252727272a2828",
+          "mass": 2304315933265816160,
+          "incidences": 13167271750913189788,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        },
+        {
+          "edge_index": 314720,
+          "body": "181a19221d1e201c1f23211b242926242529252426272a27272a28252629282b2b2a2b28",
+          "mass": 2288225402611564806,
+          "incidences": 13087297413825955375,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 141884,
+          "body": "18191c1d2022231b1e211a1f25292425242629252627282a2b2b2b2624292727282a282a",
+          "mass": 2290107333999195248,
+          "incidences": 13098627911513956521,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 298089,
+          "body": "181a191f211c231d1e20221b24292624292525242628272a2b2a28292625282b272b272a",
+          "mass": 2270769305025713623,
+          "incidences": 13002453113376415588,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 358594,
+          "body": "181a1b221d1e20211c191f23242926242529252426272a2a2b2728252629272b2b2a2828",
+          "mass": 2311057738902170700,
+          "incidences": 13204469049271350385,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 141358,
+          "body": "18191c1d1f2321221e1b1a20252924242926292526282a272b2a2a262524272b282b2827",
+          "mass": 2277536586302789144,
+          "incidences": 13037483293077156040,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 266655,
+          "body": "1819202321221e1f1a1c1d1b29262524262925242928272a2b2728262425272b2a2a2b28",
+          "mass": 2240937895732496088,
+          "incidences": 12857198167591102508,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 4
+        },
+        {
+          "edge_index": 281734,
+          "body": "181a191c1e2321201d1f221b242926252629252425282a2a272b28292624282b27272a2b",
+          "mass": 2288973141760476797,
+          "incidences": 13098008377422520500,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 128938,
+          "body": "18191b211f1e1a221c201d23262929242925252426272a2b2b2a2725262427282a2b2828",
+          "mass": 2301038555885598793,
+          "incidences": 13158440785087758996,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 292482,
+          "body": "181a191e221f231d211c1b202429252526242924262b282a2a2a27292625282b2728272b",
+          "mass": 2278492109248940476,
+          "incidences": 13045766438681106766,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 416040,
+          "body": "181a22211e1f2023191d1b1c2929262524252429262b282a2a2a2b242625282b27272728",
+          "mass": 2310631625175143649,
+          "incidences": 13207128053150462877,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 1
+        },
+        {
+          "edge_index": 265675,
+          "body": "181920231e1f22211a1d1c1b2926252625242524292b2a272a2b2824292628272a27282b",
+          "mass": 2281542022206601060,
+          "incidences": 13061839460106336528,
+          "ties": 1,
+          "already_complete": false,
+          "stabilizer": 2
+        }
+      ],
+      "minimum": 1617936753045340808,
+      "tied_edge_classes": 1
+    }
+  }
+}

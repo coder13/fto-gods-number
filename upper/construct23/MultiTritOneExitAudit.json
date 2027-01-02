@@ -1,0 +1,13 @@
+{
+  "scope": "One charged move after paired transport of two cost-17 families. Distinct physical edge readings outside the previous selected edge bank. No historical/global novelty claim; selection is native.",
+  "source_controls": [
+    56,
+    63
+  ],
+  "candidate_routes": 18432,
+  "extra_edge_readings": 16128,
+  "extra_fixed_frame_states": 185794560,
+  "price": 18,
+  "selection_sha256": "353b0c4e9283bc48943078b472534b6aaf0d66c86c7872a435f372e7f3fadad1",
+  "previous_selection_sha256": "5ab252d30771f24b13dfd12c856842f6b45a7fff056b7d4cec7b74651335705c"
+}

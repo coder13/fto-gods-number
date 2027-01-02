@@ -1,0 +1,21 @@
+{
+  "scope": "Only the 23-turn control and center projections within three moves are used. A veto depends on the native A22 exclusion. No hit supplies an upper bound for a source fiber.",
+  "control_neighbor_orbits": 31,
+  "reports": [
+    {
+      "rule": "two",
+      "source_fibers": 616,
+      "hits": [],
+      "vetoed": 0,
+      "control_distance_histogram": {}
+    },
+    {
+      "rule": "three",
+      "source_fibers": 343,
+      "hits": [],
+      "vetoed": 0,
+      "control_distance_histogram": {}
+    }
+  ],
+  "seconds": 0.48404104200017173
+}

@@ -1,0 +1,11 @@
+{
+  "target_rows": 5206,
+  "target_classes": 5206,
+  "inventory_rows": 477326,
+  "hit_rows": 0,
+  "hit_classes": 0,
+  "targets_sha256": "516eabb5dc91d8ff8a4e40cb317305856c887e46beee518bb4a4e86efc6fcf72",
+  "inventory_sha256": "9a282ef25ffa4471382ed3ddbd4461a83d02d8e31e4ad7c5bfc8246a04b54927",
+  "seconds": 0.45165583305060863,
+  "scope": "Only the supplied target list and inverse inventory; hits dual-replayed."
+}

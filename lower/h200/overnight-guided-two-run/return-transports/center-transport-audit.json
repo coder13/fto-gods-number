@@ -1,0 +1,246 @@
+{
+  "scope": "Physical center-only replay of the one-move and 0/4/5-kernel projection. Source named palette 0, all free centers, edges and corners unrestricted.",
+  "targets": [
+    {
+      "slice": 0,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 1,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 2,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 3,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 4,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 5,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 6,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 7,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 8,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 9,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 10,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 11,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 12,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 13,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 14,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 15,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 16,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 17,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 18,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 19,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 20,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 21,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 22,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    },
+    {
+      "slice": 23,
+      "reachable": 183900,
+      "missing": 185700,
+      "support_by_cost": {
+        "0": 4608,
+        "4": 133692,
+        "5": 128064
+      }
+    }
+  ],
+  "seconds": 21.08683870800087
+}

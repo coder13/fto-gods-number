@@ -1,0 +1,39 @@
+{
+  "projected_states": 2759049216000,
+  "symmetry_orbits": 4790107248,
+  "fixed_histogram": {
+    "0": 284,
+    "216": 64,
+    "1536": 72,
+    "17496": 64,
+    "122880": 36,
+    "294912": 9,
+    "737280": 36,
+    "1474560": 9,
+    "4423680": 1,
+    "2759049216000": 1
+  },
+  "suffix_factor_by_last_move": [
+    195,
+    195,
+    195,
+    169,
+    195,
+    169,
+    169,
+    169,
+    195,
+    195,
+    195,
+    169,
+    195,
+    169,
+    169,
+    169
+  ],
+  "max_suffix_factor": 195,
+  "ball10_upper": 2002178534772,
+  "outside_ball10_lower": 756870681228,
+  "outside_fraction": 0.27432300838956836,
+  "scope": "Corner+edge projection only; assumes legal product census. Counts \u226511 projected turns, not \u226524 full turns. Suffix bound overcounts collisions."
+}

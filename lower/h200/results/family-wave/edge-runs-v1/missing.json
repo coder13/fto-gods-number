@@ -1,0 +1,11 @@
+{
+  "five_run_exceptions": 864,
+  "symmetry_classes": 4,
+  "orbit_sizes": {
+    "48": 1,
+    "96": 1,
+    "144": 1,
+    "576": 1
+  },
+  "seconds": 4.8682026660535485
+}

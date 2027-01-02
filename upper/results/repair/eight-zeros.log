@@ -1,0 +1,24 @@
+label 8 zero_only 1 threads 11
+offsets 1 0=1 3=169 6=170
+zero 1 keys 355812 elapsed 1.8539
+offsets 2 0=17 3=665 6=666
+zero 2 keys 345572 elapsed 2.62756
+offsets 3 0=18 3=670 6=671
+zero 3 keys 346026 elapsed 3.39079
+offsets 4 0=61 3=2715 6=2716
+zero 4 keys 333476 elapsed 4.32259
+offsets 5 0=62 3=2721 6=2722
+zero 5 keys 332857 elapsed 5.2728
+offsets 6 0=65 3=2904 6=2905
+zero 6 keys 333551 elapsed 6.18888
+offsets 7 0=67 1=2913 2=2914
+zero 7 keys 338289 elapsed 7.075
+offsets 8 16=1109 43=2365 70=4154
+zero 8 keys 330553 elapsed 7.98069
+offsets 10 0=418 27=1247 54=1444
+zero 10 keys 322360 elapsed 8.94724
+offsets 11 0=424 27=1253 54=1450
+zero 11 keys 329518 elapsed 9.90082
+offsets 19 1=4861 28=3619 55=9976
+zero 19 keys 324124 elapsed 10.8389
+label 8 offsets 648 entries 2759049216000 weighted 2508177346560

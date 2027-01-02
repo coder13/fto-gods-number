@@ -1,0 +1,39 @@
+{
+  "before": 689,
+  "rounds": [
+    {
+      "before": 689,
+      "pairs": 474721,
+      "within_23": 2211,
+      "after": 725,
+      "new": 36
+    },
+    {
+      "before": 725,
+      "pairs": 525625,
+      "within_23": 2325,
+      "after": 725,
+      "new": 0
+    },
+    {
+      "before": 725,
+      "pairs": 525625,
+      "within_23": 2325,
+      "after": 725,
+      "new": 0
+    }
+  ],
+  "after": 725,
+  "new": 36,
+  "costs": {
+    "0": 1,
+    "16": 34,
+    "17": 31,
+    "18": 74,
+    "19": 13,
+    "20": 8,
+    "22": 528,
+    "23": 36
+  },
+  "scope": "Bounded pairwise closure rounds using sound commuting/same-face reductions. Labelled body fixed. No global completeness claim."
+}

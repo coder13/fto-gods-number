@@ -1,0 +1,293 @@
+{
+  "anchor_candidates": 2892,
+  "stats": [
+    {
+      "side": 0,
+      "distinct_palettes": 1260,
+      "free_palettes": 972,
+      "free_by_cost": {
+        "0": 12,
+        "1": 96,
+        "2": 864
+      }
+    },
+    {
+      "side": 1,
+      "distinct_palettes": 1260,
+      "free_palettes": 972,
+      "free_by_cost": {
+        "0": 12,
+        "1": 96,
+        "2": 864
+      }
+    }
+  ],
+  "slices": [
+    {
+      "slice": 0,
+      "side": 0,
+      "states": 124096683,
+      "anchor_frame": 8,
+      "anchor_word": "d6",
+      "example": {
+        "state": "000402060103050707050602040107020006050300030104181c1d1f1b231e2021191a2224292926242629252527282a272b282425262a272b2a2b28",
+        "solution": "68b515829e5"
+      }
+    },
+    {
+      "slice": 1,
+      "side": 0,
+      "states": 123204814,
+      "anchor_frame": 4,
+      "anchor_word": "97",
+      "example": {
+        "state": "0103050705030006060004020400030102070506010702041e231f1a221d1b211819201c29242625242525292627282b272a282426292b272a2b2a28",
+        "solution": "68b8d92f1"
+      }
+    },
+    {
+      "slice": 2,
+      "side": 0,
+      "states": 132370924,
+      "anchor_frame": 2,
+      "anchor_word": "94",
+      "example": {
+        "state": "0207050605070103030104000300060500040206020401071c1b21191f1d2318221a201e24252429242625262627282a272a2b29292527282b2b2a28",
+        "solution": "fec8b2d8dadc1"
+      }
+    },
+    {
+      "slice": 3,
+      "side": 0,
+      "states": 133044660,
+      "anchor_frame": 9,
+      "anchor_word": "5b",
+      "example": {
+        "state": "0506020700060503030104000305070101070204000402061c231e1a1d18191f221b202124252926262429262427282b272b2a29252527282a2a2b28",
+        "solution": "fec8bda85293d"
+      }
+    },
+    {
+      "slice": 4,
+      "side": 0,
+      "states": 124647650,
+      "anchor_frame": 11,
+      "anchor_word": "5e",
+      "example": {
+        "state": "0506020700040206030507010300060500030104020401071c191f211b1a1d232022181e2529292424242526262727282a2b282926252a2b272a2b28",
+        "solution": "7b8b928596d"
+      }
+    },
+    {
+      "slice": 5,
+      "side": 0,
+      "states": 128769582,
+      "anchor_frame": 9,
+      "anchor_word": "",
+      "example": {
+        "state": "010702040103050704020600030006050003010402070506181e1923221f1b201a1c1d212425242929292626252727282b2a282425262b2a272b2a28",
+        "solution": "f430b52d20"
+      }
+    },
+    {
+      "slice": 6,
+      "side": 0,
+      "states": 187556098,
+      "anchor_frame": 1,
+      "anchor_word": "",
+      "example": {
+        "state": "0206000405070103060503000401070200030104020705062021191f1c1a181d23221e1b25262529262924242627272728282a242529282b2b2b2a2a",
+        "solution": "7e4ab18595"
+      }
+    },
+    {
+      "slice": 7,
+      "side": 0,
+      "states": 138241262,
+      "anchor_frame": 6,
+      "anchor_word": "1b",
+      "example": {
+        "state": "0104000305060207060004020300060502040107010305071920211f1d231c18221a1e1b25242529242629262627272728282b252924282a2a2a2b2b",
+        "solution": "f48ba0121239"
+      }
+    },
+    {
+      "slice": 8,
+      "side": 0,
+      "states": 143707700,
+      "anchor_frame": 2,
+      "anchor_word": "1b",
+      "example": {
+        "state": "0206000401070204030006050305070102070506010400031822231e1a1c211d191b201f2925262924242629242727282a282b2525262a2b272b282a",
+        "solution": "c9bd0a39"
+      }
+    },
+    {
+      "slice": 9,
+      "side": 0,
+      "states": 143875005,
+      "anchor_frame": 11,
+      "anchor_word": "0b",
+      "example": {
+        "state": "00030104050602070401070203000605010305070004020623221c1e191a1b1d1f2120182924242925252629252727282b282a2626242b2a272a282b",
+        "solution": "c9b95a0138"
+      }
+    },
+    {
+      "slice": 10,
+      "side": 0,
+      "states": 159818457,
+      "anchor_frame": 4,
+      "anchor_word": "86",
+      "example": {
+        "state": "0507010301040003070506020402060001070204050300061e1b1f2019181a2122231c1d242924292625252429272728282a2a262625272b2b2a2b28",
+        "solution": "fe4b8bd9518e0"
+      }
+    },
+    {
+      "slice": 11,
+      "side": 0,
+      "states": 160109591,
+      "anchor_frame": 2,
+      "anchor_word": "86",
+      "example": {
+        "state": "05070103000605030401070204000301020600040506020722211f191c1a231b1d20181e252925292426252629272728282b2b262424272a2a2b2a28",
+        "solution": "fe4b8b5a028e0"
+      }
+    },
+    {
+      "slice": 12,
+      "side": 0,
+      "states": 143615529,
+      "anchor_frame": 3,
+      "anchor_word": "d3",
+      "example": {
+        "state": "0506020701030507040003010600040202040107050300062320221e191f18211d1b1a1c29252925262424252927272827282a262426282b2a2a2b2b",
+        "solution": "438b159ad8b5"
+      }
+    },
+    {
+      "slice": 13,
+      "side": 0,
+      "states": 143844759,
+      "anchor_frame": 11,
+      "anchor_word": "0e",
+      "example": {
+        "state": "0206000400030104040107020300060505070103050602071a1f211e221d2018231c1b1924262926252425252927272827282b292624282a2b2b2a2a",
+        "solution": "ec8bd1512868"
+      }
+    },
+    {
+      "slice": 14,
+      "side": 0,
+      "states": 154871175,
+      "anchor_frame": 9,
+      "anchor_word": "5b",
+      "example": {
+        "state": "0506020700030104060004020605030005070103010702041e191d22181a1c1f1b2320212425292624242529262727282a2a2b29252627282b282b2a",
+        "solution": "ec8b15a83d"
+      }
+    },
+    {
+      "slice": 15,
+      "side": 0,
+      "states": 155293618,
+      "anchor_frame": 11,
+      "anchor_word": "93",
+      "example": {
+        "state": "020705060003010407020401070103050006050300040206182120221d191e1b1c1f1a232529292625252926242727282b2b2a24242627282a282a2b",
+        "solution": "ec8b0d2d0ab1"
+      }
+    },
+    {
+      "slice": 16,
+      "side": 0,
+      "states": 155203655,
+      "anchor_frame": 1,
+      "anchor_word": "5f",
+      "example": {
+        "state": "0506020700030104030006050701030500040206010702041c1822191b1e23201a211f1d2426292529252926252727282a282b2624242b27282b2a2a",
+        "solution": "f638bd85957d"
+      }
+    },
+    {
+      "slice": 17,
+      "side": 0,
+      "states": 154805183,
+      "anchor_frame": 9,
+      "anchor_word": "84",
+      "example": {
+        "state": "020705060003010403050701060503000204010700040206191d181e221c231b201a1f212929262526242524262727282b282a2925242a27282a2b2b",
+        "solution": "f638b1da1a5c0"
+      }
+    },
+    {
+      "slice": 18,
+      "side": 0,
+      "states": 160171072,
+      "anchor_frame": 9,
+      "anchor_word": "5b",
+      "example": {
+        "state": "0003010402060004060503000305070102070506010702042320191c1b1a181f1d221e21252625242425242929272728272a2b2926262a2b2a28282b",
+        "solution": "78b120203d"
+      }
+    },
+    {
+      "slice": 19,
+      "side": 0,
+      "states": 159868406,
+      "anchor_frame": 1,
+      "anchor_word": "5b",
+      "example": {
+        "state": "0206000400030104070204010300060501030507050602071f1e21191c1b181a2220231d242929252526252924272728272b2a2624262b2a2b28282a",
+        "solution": "78bd9da13d"
+      }
+    },
+    {
+      "slice": 20,
+      "side": 0,
+      "states": 155319643,
+      "anchor_frame": 1,
+      "anchor_word": "5f",
+      "example": {
+        "state": "0507010305030006040206000400030102070506010702041c1f18191a1e1b202321221d2425292625252624242727282a282b29262927282b2a2a2b",
+        "solution": "e38bd85957d"
+      }
+    },
+    {
+      "slice": 21,
+      "side": 0,
+      "states": 154926002,
+      "anchor_frame": 1,
+      "anchor_word": "a7",
+      "example": {
+        "state": "00060503010305070401070204000301050602070004020618211f231b22191a1c201d1e2526292424262526242727282b282a29252927282a2b2b2a",
+        "solution": "e38b12509f2"
+      }
+    },
+    {
+      "slice": 22,
+      "side": 0,
+      "states": 152924034,
+      "anchor_frame": 1,
+      "anchor_word": "2f",
+      "example": {
+        "state": "0006050300040206070506020401070205070103010400031f1e21231a22191d1b1c18202625262425292524242727282a2b282929262b272b282a2a",
+        "solution": "b8b98507a"
+      }
+    },
+    {
+      "slice": 23,
+      "side": 0,
+      "states": 152349787,
+      "anchor_frame": 1,
+      "anchor_word": "2f",
+      "example": {
+        "state": "0107020400040206030507010300060505060207010400031f2221231c1d191e1b20181a2626252425292524242727282b2a282929262a272a282b2b",
+        "solution": "b8b258a7a"
+      }
+    }
+  ],
+  "seconds": 18.623,
+  "scope": "Best single free-palette anchor per named slice. Counts across slices and anchors may overlap. No full-slice coverage or historical novelty claim."
+}

@@ -1,0 +1,5 @@
+device NVIDIA GeForce RTX 3050 sm 86
+stride 0 cache queries 0 trials 7 seconds 2.43408 cornersPerSecond 7.65678e+07
+loaded 3 shapes payload 407244784 bytes seconds 0.156405
+stride 8 cache queries 602880 trials 7 seconds 2.44823 cornersPerSecond 7.61254e+07
+allocated 1258047472 corners 26624640 mismatches 0

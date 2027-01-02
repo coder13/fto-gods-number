@@ -1,0 +1,14 @@
+[
+  {
+    "cap": 2,
+    "depth": 4,
+    "endpoints": 26721,
+    "checks": 22272
+  },
+  {
+    "cap": 3,
+    "depth": 4,
+    "endpoints": 34209,
+    "checks": 29184
+  }
+]

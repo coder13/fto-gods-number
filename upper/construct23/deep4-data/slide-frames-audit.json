@@ -1,0 +1,816 @@
+{
+  "bank_sha256": "a9af1bf3025bd7cc69c4d6a379c9f323a1d3d79680e13bac65327720a24ff8eb",
+  "states": 96665,
+  "strata": {
+    "0:charged": 11036,
+    "0:unchanged": 4796,
+    "1:charged": 2373,
+    "1:unchanged": 1953,
+    "2:charged": 18491,
+    "2:unchanged": 1737,
+    "3:charged": 7014,
+    "3:unchanged": 2816,
+    "4:charged": 822,
+    "4:unchanged": 444,
+    "5:charged": 5707,
+    "5:unchanged": 2141,
+    "6:charged": 9903,
+    "6:unchanged": 1342,
+    "7:charged": 821,
+    "7:unchanged": 1928,
+    "8:charged": 2080,
+    "8:unchanged": 8093,
+    "9:charged": 180,
+    "9:unchanged": 696,
+    "10:charged": 7381,
+    "10:unchanged": 4066,
+    "11:charged": 833,
+    "11:unchanged": 12
+  },
+  "cross_arm_key_collision_count": 4074,
+  "physical_split_collision_count": 271,
+  "known_join_checks": [
+    {
+      "state": "0206000401040003070506020300060502040107050701031a1b211c1918201d1e1f23222624262924252624252b282a2728272929252b2a2a2b2827",
+      "known_key": 9271596,
+      "bank_key": 9271596
+    },
+    {
+      "state": "0503000601030507070506020600040202040107000301041a1b211c1918201d1e1f23222624252529252929242b282a2728272624262b2a2a2b2827",
+      "known_key": 3478251,
+      "bank_key": 3478251
+    }
+  ],
+  "sample_count": 48,
+  "sample": [
+    {
+      "state": "0107020405060207040206000701030501040003000605031a1b211c1918201d1e1f23222924242629252629252b282a2728272425262b2a2a2b2827",
+      "source": "charged",
+      "frame": 5,
+      "key": 12906006,
+      "corner_action": 1234,
+      "word": "0b75befdbc534a671b047",
+      "reduced": "0b75befdbc534a671b047",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0206000405060207040107020301040001030507000605031a1b211c1918201d1e1f23222424292425292526262b282a2728272629252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 2,
+      "key": 8209068,
+      "corner_action": 6296,
+      "word": "3467af9bc7d471684ef1f",
+      "reduced": "3467af9bc7d471684ef1f",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010702070506030104000605030002060004050701031a1b211c1918201d1e1f23222925292624262526242b282a2728272429252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 8,
+      "key": 3819444,
+      "corner_action": 10317,
+      "word": "9e7abc714f8c6fa4ef2bf",
+      "reduced": "9e7abc714f8c6fa4ef2bf",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0107020400030104030507010705060200060503020600041a1b211c1918201d1e1f23222529252429242625262b282a2728272629242b2a2a2b2827",
+      "source": "charged",
+      "frame": 0,
+      "key": 91899,
+      "corner_action": 7566,
+      "word": "03467a475b03c93d3f0bce7",
+      "reduced": "03467a475b03c93d3f0bce7",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0206000405060207030104000300060501030507010702041a1b211c1918201d1e1f23222524292625262524262b282a2728272429292b2a2a2b2827",
+      "source": "charged",
+      "frame": 2,
+      "key": 4445742,
+      "corner_action": 3652,
+      "word": "0b6f84e72b7d39846f967",
+      "reduced": "0b6f84e72b7d39846f967",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010701040003030507010600040205060207050300061a1b211c1918201d1e1f23222924262925242526252b282a2728272926242b2a2a2b2827",
+      "source": "charged",
+      "frame": 3,
+      "key": 949080,
+      "corner_action": 11148,
+      "word": "0c5bf93727836f23ce78bf",
+      "reduced": "0c5bf93727836f23ce78bf",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0107020402070506070103050301040000040206000605031a1b211c1918201d1e1f23222626242425292929262b282a2728272425252b2a2a2b2827",
+      "source": "charged",
+      "frame": 10,
+      "key": 4565820,
+      "corner_action": 10035,
+      "word": "0efa3f8a46546f9367d3cef",
+      "reduced": "0efa3f8a46546f9367d3cef",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0003010400060503040107020705060202060004050701031a1b211c1918201d1e1f23222524292526242624292b282a2728272629252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 5,
+      "key": 13935864,
+      "corner_action": 2725,
+      "word": "bcf5b460b6a34fa47537d",
+      "reduced": "bcf5b460b6a34fa47537d",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0503000600040206070506020702040105070103010400031a1b211c1918201d1e1f23222924292626292525242b282a2728272526242b2a2a2b2827",
+      "source": "charged",
+      "frame": 1,
+      "key": 10269774,
+      "corner_action": 4021,
+      "word": "0b470bf04d3146f8bc672f",
+      "reduced": "0b470bf04d3146f8bc672f",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0006050301070204040206000701030501040003050602071a1b211c1918201d1e1f23222425242526292429252b282a2728272629262b2a2a2b2827",
+      "source": "charged",
+      "frame": 6,
+      "key": 12937968,
+      "corner_action": 7336,
+      "word": "0ef1bce06d4606a3ce834e",
+      "reduced": "0ef1bce06d4606a3ce834e",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010705060207030006050402060001040003050701031a1b211c1918201d1e1f23222926242629242525292b282a2728272524262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 6,
+      "key": 3959622,
+      "corner_action": 6258,
+      "word": "e0b72b6db4670cf23e9467",
+      "reduced": "e0b72b6db4670cf23e9467",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010700030104030006050600040205070103050602071a1b211c1918201d1e1f23222624252429292629252b282a2728272426252b2a2a2b2827",
+      "source": "charged",
+      "frame": 8,
+      "key": 3246813,
+      "corner_action": 1274,
+      "word": "0b6753f03c534ef9e84dbce",
+      "reduced": "0b6753f03c534ef9e84dbce",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0503000600030104030507010401070205060207000402061a1b211c1918201d1e1f23222929262426242524262b282a2728272529252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 0,
+      "key": 9491373,
+      "corner_action": 9474,
+      "word": "c6f8b41345b670efa49467",
+      "reduced": "c6f8b41345b670efa49467",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0107020405060207040003010600040205070103050300061a1b211c1918201d1e1f23222924252429242925262b282a2728272626252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 3,
+      "key": 973716,
+      "corner_action": 7592,
+      "word": "c675b4ef0c6ac6757ab6f1f",
+      "reduced": "c675b4ef0c6ac6757ab6f1f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0107020402060004040003010602070500060503010305071a1b211c1918201d1e1f23222426292926252425242b282a2728272629252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 1,
+      "key": 10165395,
+      "corner_action": 1105,
+      "word": "3c67847d4e234f2bc03f23f",
+      "reduced": "3c67847d4e234f2bc03f23f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020601030507040003010602070505030006010702041a1b211c1918201d1e1f23222925252926242624242b282a2728272625292b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 7,
+      "key": 13322349,
+      "corner_action": 8784,
+      "word": "c6f1c675bfd367a403462b7",
+      "reduced": "c6f1c675bfd367a403462b7",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0003010402070506030507010401070205030006020600041a1b211c1918201d1e1f23222425252626292924242b282a2728272629252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 9,
+      "key": 12613542,
+      "corner_action": 6857,
+      "word": "c604f2e71c6def834e70cef",
+      "reduced": "c604f2e71c6def834e70cef",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020702060004040003010305070105030006020401071a1b211c1918201d1e1f23222524262626252529242b282a2728272929242b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 10,
+      "key": 13335105,
+      "corner_action": 5916,
+      "word": "3e7ac613efdb75bcea5ef",
+      "reduced": "3e7ac613efdb75bcea5ef",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0103050705060207040107020400030100060503000402061a1b211c1918201d1e1f23222429242529242529252b282a2728272626262b2a2a2b2827",
+      "source": "charged",
+      "frame": 11,
+      "key": 2941845,
+      "corner_action": 646,
+      "word": "03cef5341ce5348c1bced7",
+      "reduced": "03cef5341ce5348c1bced7",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010700040206070103050301040000060503050602071a1b211c1918201d1e1f23222429262526242525262b282a2728272929242b2a2a2b2827",
+      "source": "charged",
+      "frame": 4,
+      "key": 5143578,
+      "corner_action": 150,
+      "word": "03e75bf2b6f5b40cedcfabe",
+      "reduced": "03e75bf2b6f5b40cedcfabe",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0503000601030507040206000705060200030104010702041a1b211c1918201d1e1f23222629242425252624252b282a2728272629292b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 4,
+      "key": 2889195,
+      "corner_action": 19,
+      "word": "39b6fab4fa79b240b46",
+      "reduced": "39b6fab4fa79b240b46",
+      "head_cost": 19,
+      "reduced_cost": 19,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020701070204030104000300060505070103000402061a1b211c1918201d1e1f23222526242926252624292b282a2728272925242b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 0,
+      "key": 2353029,
+      "corner_action": 8418,
+      "word": "0b4679bc934ef1ce0c6f2f",
+      "reduced": "0b4679bc934ef1ce0c6f2f",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020701030507040003010702040100060503020600041a1b211c1918201d1e1f23222924252425262629292b282a2728272524262b2a2a2b2827",
+      "source": "charged",
+      "frame": 7,
+      "key": 10761375,
+      "corner_action": 4278,
+      "word": "04e5c7a46fa69b472cea346",
+      "reduced": "04e5c7a46fa69b472cea346",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0006050302040107060207050305070100040206010400031a1b211c1918201d1e1f23222924252926252924252b282a2728272626242b2a2a2b2827",
+      "source": "charged",
+      "frame": 9,
+      "key": 3577740,
+      "corner_action": 425,
+      "word": "03efd40be04675b03e0346f",
+      "reduced": "03efd40be04675b03e0346f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010700060503030104000701030502060004020705061a1b211c1918201d1e1f23222925242429252626262b282a2728272429252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 2,
+      "key": 9025329,
+      "corner_action": 6909,
+      "word": "03423cef046f9846f967",
+      "reduced": "03423cef046f9846f967",
+      "head_cost": 20,
+      "reduced_cost": 20,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0207050601030507060503000301040001070204020600041a1b211c1918201d1e1f23222925242629242924252b282a2728272626252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 10,
+      "key": 676335,
+      "corner_action": 6222,
+      "word": "3f53c6f970b67a3c6ab836",
+      "reduced": "3f53c6f970b67a3c6ab836",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020702040107060004020400030105070103000605031a1b211c1918201d1e1f23222426242624292529262b282a2728272529252b2a2a2b2827",
+      "source": "charged",
+      "frame": 5,
+      "key": 687708,
+      "corner_action": 10379,
+      "word": "0b75b4edb5bcfabe71be047",
+      "reduced": "0b75b4edb5bcfabe71be047",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0503000605070103040107020301040002070506000402061a1b211c1918201d1e1f23222624262529292529252b282a2728272624242b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 0,
+      "key": 9621273,
+      "corner_action": 3860,
+      "word": "0b4e79bce934ef1ce0c6f2f",
+      "reduced": "0b4e79bce934ef1ce0c6f2f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020702060004030507010400030102040107050300061a1b211c1918201d1e1f23222426292529252624292b282a2728272426252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 0,
+      "key": 1631676,
+      "corner_action": 1892,
+      "word": "0b4679bc934f1c60c6f2f",
+      "reduced": "0b4679bc934f1c60c6f2f",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020605070103040107020400030100060503020705061a1b211c1918201d1e1f23222624242924252625252b282a2728272629292b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 2,
+      "key": 11680053,
+      "corner_action": 10895,
+      "word": "0b42ce04679846f967",
+      "reduced": "0b42ce04679846f967",
+      "head_cost": 18,
+      "reduced_cost": 18,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0103050701040003070204010705060200040206000605031a1b211c1918201d1e1f23222525292924252926262b282a2728272424262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 2,
+      "key": 11647029,
+      "corner_action": 6398,
+      "word": "0b42ce0479678479e7",
+      "reduced": "0b42ce0479678479e7",
+      "head_cost": 18,
+      "reduced_cost": 18,
+      "reasons": [
+        "physical-two-arm-split"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0003010400040206070204010701030500060503020705061a1b211c1918201d1e1f23222424252626242926292b282a2728272529252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 8,
+      "key": 9483900,
+      "corner_action": 10073,
+      "word": "3cef13fdbcef53cf968dbe",
+      "reduced": "3cef13fdbcef53cf968dbe",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0207050605070103040107020402060000060503010400031a1b211c1918201d1e1f23222624252924262926252b282a2728272429252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 11,
+      "key": 14160567,
+      "corner_action": 2245,
+      "word": "3ce03c65b686a34efa6fd4e",
+      "reduced": "3ce03c65b686a34efa6fd4e",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "frame-arm"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020600060503030104000701030502070506010702041a1b211c1918201d1e1f23222925292426252626292b282a2728272424252b2a2a2b2827",
+      "source": "charged",
+      "frame": 6,
+      "key": 13232451,
+      "corner_action": 4149,
+      "word": "0bc2cf0cd3c6f86f2b5bc6f",
+      "reduced": "0bc2cf0cd3c6f86f2b5bc6f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0506020700060503070103050301040000040206020401071a1b211c1918201d1e1f23222929252424252526262b282a2728272429262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 7,
+      "key": 9206115,
+      "corner_action": 9166,
+      "word": "6f83c6fd693e716704672",
+      "reduced": "6f83c6fd693e716704672",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0107020402070506040003010600040201030507050300061a1b211c1918201d1e1f23222524292526242629252b282a2728272429262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 10,
+      "key": 687708,
+      "corner_action": 3452,
+      "word": "7ab67534624e9bcfa365ef",
+      "reduced": "7ab67534624e9bcfa365ef",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020605030006070204010400030105060207010305071a1b211c1918201d1e1f23222924262524262429252b282a2728272926252b2a2a2b2827",
+      "source": "charged",
+      "frame": 5,
+      "key": 15917157,
+      "corner_action": 7070,
+      "word": "0b7560bf836ab671b704",
+      "reduced": "0b7560bf836ab671b704",
+      "head_cost": 20,
+      "reduced_cost": 20,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0507010300030104060207050600040202040107050300061a1b211c1918201d1e1f23222429242625242529292b282a2728272626252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 10,
+      "key": 13232451,
+      "corner_action": 5317,
+      "word": "e7ab4f5b4e7946534ea35ef",
+      "reduced": "e7ab4f5b4e7946534ea35ef",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0006050302040107060207050701030502060004010400031a1b211c1918201d1e1f23222429242629242625252b282a2728272925262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 10,
+      "key": 4442841,
+      "corner_action": 4751,
+      "word": "b7a4675362469bc6fa365ef",
+      "reduced": "b7a4675362469bc6fa365ef",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0206000405060207040003010702040105030006050701031a1b211c1918201d1e1f23222524292925262926242b282a2728272625242b2a2a2b2827",
+      "source": "charged",
+      "frame": 2,
+      "key": 13001907,
+      "corner_action": 3839,
+      "word": "0cef9bce786f0ef9ef84e97",
+      "reduced": "0cef9bce786f0ef9ef84e97",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0503000601030507070506020600040202040107000301041a1b211c1918201d1e1f23222624252529252929242b282a2728272624262b2a2a2b2827",
+      "source": "charged",
+      "frame": 0,
+      "key": 3478251,
+      "corner_action": 1661,
+      "word": "0467a40bc0b7593cde",
+      "reduced": "0467a40bc0b7593cde",
+      "head_cost": 18,
+      "reduced_cost": 18,
+      "reasons": [
+        "known-join"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0104000300060503040206000305070101070204020705061a1b211c1918201d1e1f23222926252426292926252b282a2728272424252b2a2a2b2827",
+      "source": "charged",
+      "frame": 0,
+      "key": 9206115,
+      "corner_action": 1515,
+      "word": "0c5346f2ef934f1cef0c62f",
+      "reduced": "0c5346f2ef934f1cef0c62f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0204010705060207060004020701030501040003000605031a1b211c1918201d1e1f23222629242525262926242b282a2728272925242b2a2a2b2827",
+      "source": "charged",
+      "frame": 0,
+      "key": 4442841,
+      "corner_action": 5432,
+      "word": "0b4e793f0bc654e1c0c6f2f",
+      "reduced": "0b4e793f0bc654e1c0c6f2f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0206000405030006060207050701030501070204010400031a1b211c1918201d1e1f23222426252929262429252b282a2728272426252b2a2a2b2827",
+      "source": "charged",
+      "frame": 1,
+      "key": 676335,
+      "corner_action": 1547,
+      "word": "03f838bc7d367834f94623f",
+      "reduced": "03f838bc7d367834f94623f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020605030006040003010305070105060207010702041a1b211c1918201d1e1f23222629262924262529252b282a2728272524242b2a2a2b2827",
+      "source": "charged",
+      "frame": 2,
+      "key": 9483900,
+      "corner_action": 2038,
+      "word": "0b42ce0356f2b4f84f9e7",
+      "reduced": "0b42ce0356f2b4f84f9e7",
+      "head_cost": 21,
+      "reduced_cost": 21,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0206000401040003070506020300060502040107050701031a1b211c1918201d1e1f23222624262924252624252b282a2728272929252b2a2a2b2827",
+      "source": "charged",
+      "frame": 0,
+      "key": 9271596,
+      "corner_action": 5502,
+      "word": "0bf14f12472cd397",
+      "reduced": "0bf14f12472cd397",
+      "head_cost": 16,
+      "reduced_cost": 16,
+      "reasons": [
+        "known-join"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0103050700030104040206000702040102070506050300061a1b211c1918201d1e1f23222624252424292629252b282a2728272629252b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 0,
+      "key": 15917157,
+      "corner_action": 7662,
+      "word": "46f134e717d3425bcefa34f",
+      "reduced": "46f134e717d3425bcefa34f",
+      "head_cost": 23,
+      "reduced_cost": 23,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    },
+    {
+      "state": "0004020601070204060503000701030502070506000301041a1b211c1918201d1e1f23222926252524262524292b282a2728272429262b2a2a2b2827",
+      "source": "unchanged",
+      "frame": 8,
+      "key": 13001907,
+      "corner_action": 3761,
+      "word": "69367af8467534fa4ef2bf",
+      "reduced": "69367af8467534fa4ef2bf",
+      "head_cost": 22,
+      "reduced_cost": 22,
+      "reasons": [
+        "cross-arm-key-collision"
+      ],
+      "physical_replay": true,
+      "full_B_membership": true
+    }
+  ],
+  "scope": "Deterministic sample only. Cross-arm key collisions are not necessarily identical physical states. Bank stores one selected arm per physical state."
+}

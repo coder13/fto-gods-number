@@ -1,0 +1,282 @@
+{
+  "profile": [
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3
+  ],
+  "head_minimum": 18,
+  "edge_control": {
+    "tuples": 256,
+    "matches": 1
+  },
+  "targets": [
+    {
+      "target": "planted",
+      "edge_schedules": 1979,
+      "checks": [
+        {
+          "trits": [
+            33,
+            9,
+            33,
+            9,
+            33,
+            9,
+            33,
+            33
+          ],
+          "hit": true,
+          "cost": 21,
+          "solution": "ecba98cba98cba98cba98",
+          "stats": {
+            "half_nodes": 138,
+            "center_rows": 2,
+            "products": 1,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            50,
+            17,
+            50,
+            30,
+            33,
+            9,
+            43,
+            55
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            48,
+            27,
+            62,
+            18,
+            33,
+            9,
+            44,
+            54
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            55,
+            17,
+            46,
+            29,
+            33,
+            9,
+            44,
+            55
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        }
+      ]
+    },
+    {
+      "target": "B04",
+      "edge_schedules": 2204,
+      "checks": [
+        {
+          "trits": [
+            45,
+            25,
+            38,
+            27,
+            33,
+            9,
+            51,
+            34
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            50,
+            15,
+            37,
+            27,
+            33,
+            9,
+            54,
+            35
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            49,
+            15,
+            37,
+            27,
+            33,
+            9,
+            54,
+            39
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            46,
+            9,
+            39,
+            21,
+            33,
+            9,
+            61,
+            39
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        }
+      ]
+    },
+    {
+      "target": "B0d",
+      "edge_schedules": 1939,
+      "checks": [
+        {
+          "trits": [
+            36,
+            26,
+            34,
+            11,
+            33,
+            9,
+            41,
+            44
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            54,
+            32,
+            36,
+            14,
+            33,
+            9,
+            56,
+            60
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            41,
+            24,
+            61,
+            16,
+            33,
+            9,
+            61,
+            37
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            40,
+            12,
+            43,
+            28,
+            33,
+            9,
+            62,
+            57
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        }
+      ]
+    }
+  ],
+  "receipts": [],
+  "seconds": 8.707,
+  "scope": "One exact trit-minimum price profile, fixed frames. Edge schedules counted exactly; at most four schedules per target checked. Work-capped joins do not exclude other schedules or routes."
+}

@@ -1,0 +1,8 @@
+{
+  "nonfree_edges": 2054,
+  "round_trips": 42,
+  "solved_body_stabilizer": 48,
+  "solved_body_corner_classes": 286,
+  "raw_address_space": 3232338562252800000,
+  "scope": "Sparse addresses; noncanonical raw addresses are rejected."
+}

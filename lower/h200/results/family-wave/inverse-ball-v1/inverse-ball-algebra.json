@@ -1,0 +1,68 @@
+{
+  "pairs": [
+    {
+      "i": 0,
+      "j": 0,
+      "intersection": 933088,
+      "unrestricted_intersection": 933120
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "intersection": 933088,
+      "unrestricted_intersection": 933120
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 2,
+      "j": 2,
+      "intersection": 933088,
+      "unrestricted_intersection": 933120
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "intersection": 0,
+      "unrestricted_intersection": 0
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "intersection": 933088,
+      "unrestricted_intersection": 933120
+    }
+  ],
+  "seconds": 1.5805900830309838,
+  "direct_control": true,
+  "scope": "Raw oriented intersections of A inverse balls. Does not count symmetry-lifted intersections.",
+  "provenance_sha256": "8d742fb716b9290d094655b894d9a27aadb3e46d81df0d98a632442cb6103818"
+}

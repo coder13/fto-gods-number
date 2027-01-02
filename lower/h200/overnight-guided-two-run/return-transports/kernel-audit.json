@@ -1,0 +1,19 @@
+{
+  "scope": "Two composed \u22646-turn loops fixing the edge and named palette; kernels fix the other projection pointwise. Prices are sums of explicit loop lengths.",
+  "actions": 1201,
+  "distinct_corner_permutations": 817,
+  "distinct_free_permutations": 1201,
+  "corner_only": {
+    "count": 0,
+    "cost_hist": {}
+  },
+  "free_only": {
+    "count": 984,
+    "cost_hist": {
+      "10": 240,
+      "11": 48,
+      "12": 696
+    }
+  },
+  "seconds": 0.007123084000340896
+}

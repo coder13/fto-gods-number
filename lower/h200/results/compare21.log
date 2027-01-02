@@ -1,0 +1,4 @@
+mixed depth 19 shards 32 rows 288 lengths [(19, 288)] row digest d6273900b8ad466d3ad30667e8aa635d6ea87558378a7f37200cb3961b5fb00c
+pair20 depth 20 shards 96 rows 2124 lengths [(19, 288), (20, 1836)] row digest 9c5fe2f5cf3d51c71c57979e7e80b4c5840ced599ed91e205f2d7f46f6acbddd
+d21 depth 21 shards 192 rows 10479 lengths [(19, 288), (20, 1836), (21, 8355)] row digest c94a3a001ce907aeda319a74a1d8569088f85ea87edd8cf859e306c3c54c7297
+All earlier covered sets and minimum reported lengths agree.

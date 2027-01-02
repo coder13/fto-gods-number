@@ -1,0 +1,30 @@
+{
+  "seed": 401253,
+  "setup_seconds": 4.729,
+  "modes": [
+    {
+      "cached": false,
+      "seconds": 0.4,
+      "counts": {
+        "half_nodes": 1304,
+        "center_rows": 16,
+        "products": 8
+      },
+      "distinct_targets": 8,
+      "corner_outputs": 8
+    },
+    {
+      "cached": true,
+      "seconds": 0.164,
+      "counts": {
+        "half_nodes": 562,
+        "center_rows": 9,
+        "products": 8,
+        "side_cache_hits": 7
+      },
+      "distinct_targets": 8,
+      "corner_outputs": 8
+    }
+  ],
+  "scope": "Eight planted targets with common edge and side-0 palette, fixed frame/trits, run cap 3, total <=23. Exact priced corner maps agree. Timings include replay; setup separate. No global or held-out coverage claim."
+}

@@ -1,0 +1,1253 @@
+{
+  "planned_pairs": 48,
+  "audited_pairs": 48,
+  "pairs": [
+    {
+      "pair": 0,
+      "edge": 24967,
+      "bank": [
+        4682,
+        5579
+      ],
+      "overlap": 0,
+      "union": 10261,
+      "forward": [
+        4682,
+        5579,
+        0
+      ],
+      "reverse": [
+        5579,
+        4682,
+        0
+      ],
+      "mask_sha256": "99dd9ace9708e16d75c1ee60e4c271dab629e4a14be8b9d6b31f539eabe296ff",
+      "source_sha256": "6db1fb92f405a89f31a3d61d7198a28449b0ee0e507b1c426d49e8ab332ebfa3"
+    },
+    {
+      "pair": 1,
+      "edge": 26983,
+      "bank": [
+        2283,
+        3089
+      ],
+      "overlap": 0,
+      "union": 5372,
+      "forward": [
+        2283,
+        3089,
+        0
+      ],
+      "reverse": [
+        3089,
+        2283,
+        0
+      ],
+      "mask_sha256": "9691753ed2362483f6d000b49b4239e85c7cbd9bb9f97fc25f71bd1e1a0e9e6d",
+      "source_sha256": "4c8e48d02171ce89f3b2a40d2f13799d2a6f5dfdedf10aa25e7fd2a10ba3f2c2"
+    },
+    {
+      "pair": 2,
+      "edge": 42498,
+      "bank": [
+        6632,
+        6385
+      ],
+      "overlap": 0,
+      "union": 13017,
+      "forward": [
+        6632,
+        6385,
+        0
+      ],
+      "reverse": [
+        6385,
+        6632,
+        0
+      ],
+      "mask_sha256": "50782450a8505d52f6a43efa4909d45b911a35e3723c2e33aa48de41e25d476c",
+      "source_sha256": "00174f8533fee7d066a0a4d769a75843543c003539356e9397a6984fb45ff832"
+    },
+    {
+      "pair": 3,
+      "edge": 51853,
+      "bank": [
+        1912,
+        7967
+      ],
+      "overlap": 0,
+      "union": 9879,
+      "forward": [
+        1912,
+        7967,
+        0
+      ],
+      "reverse": [
+        7967,
+        1912,
+        0
+      ],
+      "mask_sha256": "8d7ce8e215914d822a940e221fdb8dde0729daf87af5388154b97f42272fc6e7",
+      "source_sha256": "adbcfa4fe1237e65bb69036672c3655d81efd117982de4ce409d58b8060f3f01"
+    },
+    {
+      "pair": 4,
+      "edge": 53419,
+      "bank": [
+        5357,
+        5215
+      ],
+      "overlap": 0,
+      "union": 10572,
+      "forward": [
+        5357,
+        5215,
+        0
+      ],
+      "reverse": [
+        5215,
+        5357,
+        0
+      ],
+      "mask_sha256": "037f8a0b91d8a17758024a08fe780a33fd682e280603de3aa1fcd3db5104ff8d",
+      "source_sha256": "04c258f1274c5641a4843bc60aaf8f32cb24011a5b374f4554a04da8d66caab4"
+    },
+    {
+      "pair": 5,
+      "edge": 59996,
+      "bank": [
+        3423,
+        5646
+      ],
+      "overlap": 0,
+      "union": 9069,
+      "forward": [
+        3423,
+        5646,
+        0
+      ],
+      "reverse": [
+        5646,
+        3423,
+        0
+      ],
+      "mask_sha256": "5d231e8f3c02651e25ab9af1fd0f8ecf041d97ba68f7f9bc59b156f35f395469",
+      "source_sha256": "b155d1e5f85111d714dcc3f4c6c79f442bb0794aba66033fb882821abe63eee2"
+    },
+    {
+      "pair": 6,
+      "edge": 80061,
+      "bank": [
+        7329,
+        6744
+      ],
+      "overlap": 1,
+      "union": 14072,
+      "forward": [
+        7329,
+        6743,
+        0
+      ],
+      "reverse": [
+        6744,
+        7328,
+        0
+      ],
+      "mask_sha256": "13889ffeb044769c3e98fde2de5085b2cdb5d739c9c852a74a981b74c761209c",
+      "source_sha256": "34ac82c644c33d71fc2939f44509f666b4e48d3f37165c2ba1f77d98fb1567bd"
+    },
+    {
+      "pair": 7,
+      "edge": 82526,
+      "bank": [
+        5401,
+        7466
+      ],
+      "overlap": 2,
+      "union": 12865,
+      "forward": [
+        5401,
+        7464,
+        0
+      ],
+      "reverse": [
+        7466,
+        5399,
+        0
+      ],
+      "mask_sha256": "595cd69033fd93c2a78759d23b678fec6b556aad11ceeca1eb43b5cb9e07447b",
+      "source_sha256": "ffeef236df61a296a2dfd21f78b8db779de822af5ebf31e5dd6a032233333923"
+    },
+    {
+      "pair": 8,
+      "edge": 85555,
+      "bank": [
+        4820,
+        4793
+      ],
+      "overlap": 0,
+      "union": 9613,
+      "forward": [
+        4820,
+        4793,
+        0
+      ],
+      "reverse": [
+        4793,
+        4820,
+        0
+      ],
+      "mask_sha256": "41a349d1f74ab033326d39a32e0a5fcec7ab405f666f79b8410a3e4147d29392",
+      "source_sha256": "fb6057bff3c6b52ec7f1e966f3dde518b30bb364b54e8fd26e0bf8fb9176d517"
+    },
+    {
+      "pair": 9,
+      "edge": 100988,
+      "bank": [
+        5667,
+        4835
+      ],
+      "overlap": 0,
+      "union": 10502,
+      "forward": [
+        5667,
+        4835,
+        0
+      ],
+      "reverse": [
+        4835,
+        5667,
+        0
+      ],
+      "mask_sha256": "2d30e760b2611f2befe8800f2cd3e3e02884ec5257d71bebd9b18135edd0f406",
+      "source_sha256": "a981d194f44e5df8b8c83696188dbdb0347679cd3b5774f3e05aa46c591d5f37"
+    },
+    {
+      "pair": 10,
+      "edge": 109782,
+      "bank": [
+        3466,
+        5651
+      ],
+      "overlap": 0,
+      "union": 9117,
+      "forward": [
+        3466,
+        5651,
+        0
+      ],
+      "reverse": [
+        5651,
+        3466,
+        0
+      ],
+      "mask_sha256": "bc90ac87454da3fb6d6ec35516b73e3ffd3ce3544f494fb5aeb0e038b2260a8f",
+      "source_sha256": "f7106174a9acf2c6ddf2490e40fa637c516e9c4b729917163e972e8ffca3d79d"
+    },
+    {
+      "pair": 11,
+      "edge": 110177,
+      "bank": [
+        5956,
+        4687
+      ],
+      "overlap": 0,
+      "union": 10643,
+      "forward": [
+        5956,
+        4687,
+        0
+      ],
+      "reverse": [
+        4687,
+        5956,
+        0
+      ],
+      "mask_sha256": "c36d10a5a7663070ba6d96b0849e60c005584848657641ad92182c83a3c964a8",
+      "source_sha256": "bbd6edb16401e3818a8c4a7215045e8d2df7c1f2d1377e777c44f98afec22c0a"
+    },
+    {
+      "pair": 12,
+      "edge": 110908,
+      "bank": [
+        2144,
+        4688
+      ],
+      "overlap": 0,
+      "union": 6832,
+      "forward": [
+        2144,
+        4688,
+        0
+      ],
+      "reverse": [
+        4688,
+        2144,
+        0
+      ],
+      "mask_sha256": "13f2f1d97d8b39b2655271d495a57c310184a4f94fd96dc3b83bd8aca1e9dc12",
+      "source_sha256": "a22ec078808277b8899d53dbdacc22891954fb6053d1818d4238978458f55038"
+    },
+    {
+      "pair": 13,
+      "edge": 112704,
+      "bank": [
+        5612,
+        7590
+      ],
+      "overlap": 3,
+      "union": 13199,
+      "forward": [
+        5612,
+        7587,
+        0
+      ],
+      "reverse": [
+        7590,
+        5609,
+        0
+      ],
+      "mask_sha256": "e14bc118442bdca567625355a442967b99de33b21125927d5efd946b6d050bbf",
+      "source_sha256": "2078c0aacc58837c20879a16e12dbc4d5e7afc654d626139a96e5f6e971c8f95"
+    },
+    {
+      "pair": 14,
+      "edge": 116587,
+      "bank": [
+        6602,
+        6961
+      ],
+      "overlap": 1,
+      "union": 13562,
+      "forward": [
+        6602,
+        6960,
+        0
+      ],
+      "reverse": [
+        6961,
+        6601,
+        0
+      ],
+      "mask_sha256": "a15c5b8eed805c67b935d422caadb3c5cc0643167a543a1857fe43af3d711ec8",
+      "source_sha256": "367cd84d7312088442a5f9b2d34a9858df0cd48b8062761f6f8cf405516c2613"
+    },
+    {
+      "pair": 15,
+      "edge": 116711,
+      "bank": [
+        3056,
+        6946
+      ],
+      "overlap": 0,
+      "union": 10002,
+      "forward": [
+        3056,
+        6946,
+        0
+      ],
+      "reverse": [
+        6946,
+        3056,
+        0
+      ],
+      "mask_sha256": "ec87ccb92e30dd11dd69b5857325cda0a94e5d1bf4525a6616607643df0edd30",
+      "source_sha256": "c9dfdb3a60f66a9920074954a830ff60f9d484d66c29cecb39da9523b9f8f92f"
+    },
+    {
+      "pair": 16,
+      "edge": 127777,
+      "bank": [
+        5476,
+        7018
+      ],
+      "overlap": 0,
+      "union": 12494,
+      "forward": [
+        5476,
+        7018,
+        0
+      ],
+      "reverse": [
+        7018,
+        5476,
+        0
+      ],
+      "mask_sha256": "e1b8a1aaa494dd046a41848736be8c8f6cf619a620aa8b24d6b0f61559c8fcb7",
+      "source_sha256": "247deddde8f22e1d3d8de67d986cd7f53a512e2a9494ed2505aa53af6502c334"
+    },
+    {
+      "pair": 17,
+      "edge": 162227,
+      "bank": [
+        4981,
+        6591
+      ],
+      "overlap": 1,
+      "union": 11571,
+      "forward": [
+        4981,
+        6590,
+        0
+      ],
+      "reverse": [
+        6591,
+        4980,
+        0
+      ],
+      "mask_sha256": "d6e79304765bed21719c65415bfeddaaa15438da522c8a6c7639ad360efdcc7b",
+      "source_sha256": "e9ac74d89286c990ec0ad2f1732a9c64df6a27468074b619ee5ff41f2e6e53f5"
+    },
+    {
+      "pair": 18,
+      "edge": 162409,
+      "bank": [
+        3517,
+        8344
+      ],
+      "overlap": 0,
+      "union": 11861,
+      "forward": [
+        3517,
+        8344,
+        0
+      ],
+      "reverse": [
+        8344,
+        3517,
+        0
+      ],
+      "mask_sha256": "4bc4665e3fcee026ecb19776926ea7c0d38c1f646a29dc3b5fcc924f760dc3c5",
+      "source_sha256": "1a7edd0d0f5ef6bafa58f072ca54e141d524509c7a375a7d8bf59fcf006155db"
+    },
+    {
+      "pair": 19,
+      "edge": 167070,
+      "bank": [
+        6427,
+        7400
+      ],
+      "overlap": 0,
+      "union": 13827,
+      "forward": [
+        6427,
+        7400,
+        0
+      ],
+      "reverse": [
+        7400,
+        6427,
+        0
+      ],
+      "mask_sha256": "65334216774557788952e61d6a7fb4ac076c54db90b1e7486722c31bec81988e",
+      "source_sha256": "c7e930f260f556f8aa4b66cfc2e6d7c42e80d66c61fe2ca88181bf0bb975cff4"
+    },
+    {
+      "pair": 20,
+      "edge": 180976,
+      "bank": [
+        5727,
+        4658
+      ],
+      "overlap": 0,
+      "union": 10385,
+      "forward": [
+        5727,
+        4658,
+        0
+      ],
+      "reverse": [
+        4658,
+        5727,
+        0
+      ],
+      "mask_sha256": "b920177ef8474cdaaf09f96d4f6cda5683619f09bafe3240f34f125521fba94e",
+      "source_sha256": "d3b8bd8ac9ecb3f6002eb1a919c842ccd4ccb2072d975e95764a9d6e9dfadef1"
+    },
+    {
+      "pair": 21,
+      "edge": 185720,
+      "bank": [
+        4032,
+        6847
+      ],
+      "overlap": 2,
+      "union": 10877,
+      "forward": [
+        4032,
+        6845,
+        0
+      ],
+      "reverse": [
+        6847,
+        4030,
+        0
+      ],
+      "mask_sha256": "c686b635bbb72e5f6bdf486838b116b766e7485c9c23d0b7b65daa6db69269fd",
+      "source_sha256": "4042050f5a448b9d17c99c4d2073c7e60cd7910a550cfd72dcf676c10e018e0b"
+    },
+    {
+      "pair": 22,
+      "edge": 201276,
+      "bank": [
+        8914,
+        5875
+      ],
+      "overlap": 1,
+      "union": 14788,
+      "forward": [
+        8914,
+        5874,
+        0
+      ],
+      "reverse": [
+        5875,
+        8913,
+        0
+      ],
+      "mask_sha256": "29b0fdd7fc7fca77b7f311fb13c5b4a915bfccfbcdceefc86eadb86f4c9d7bf9",
+      "source_sha256": "57bff9f10e53a8d1975e8cd08f89e3fa5a825471cbf0063e5862f2b10b2c39ba"
+    },
+    {
+      "pair": 23,
+      "edge": 201449,
+      "bank": [
+        4274,
+        6237
+      ],
+      "overlap": 0,
+      "union": 10511,
+      "forward": [
+        4274,
+        6237,
+        0
+      ],
+      "reverse": [
+        6237,
+        4274,
+        0
+      ],
+      "mask_sha256": "670e4f360d782d5190ef004929297338f7ccf5214ad8d3f30788855be958e136",
+      "source_sha256": "6d18dd63a8d4cf45dc88ed4f1db8b8d3eba6e8e09846d1d8617ac49f5d51c52e"
+    },
+    {
+      "pair": 24,
+      "edge": 208123,
+      "bank": [
+        2999,
+        5929
+      ],
+      "overlap": 1,
+      "union": 8927,
+      "forward": [
+        2999,
+        5928,
+        0
+      ],
+      "reverse": [
+        5929,
+        2998,
+        0
+      ],
+      "mask_sha256": "59b83308d57fd8b6cd49d637b5773d7fd304978b60f101685933697a3af61d40",
+      "source_sha256": "9027da2b2f9e757e3bccd4cd8fb1dfe59cd6eb33b86fa6185fc2739ab4fb548b"
+    },
+    {
+      "pair": 25,
+      "edge": 209946,
+      "bank": [
+        4735,
+        3647
+      ],
+      "overlap": 2,
+      "union": 8380,
+      "forward": [
+        4735,
+        3645,
+        0
+      ],
+      "reverse": [
+        3647,
+        4733,
+        0
+      ],
+      "mask_sha256": "e71b97782060c6f0a4b5a79cb484528fc37b7bdd8e5156c61a570c54f08f2810",
+      "source_sha256": "4de525803ebf8fc6a8228befe0a40214231a8fe02c89307e933fadb4beb9bb2f"
+    },
+    {
+      "pair": 26,
+      "edge": 226055,
+      "bank": [
+        3433,
+        6911
+      ],
+      "overlap": 0,
+      "union": 10344,
+      "forward": [
+        3433,
+        6911,
+        0
+      ],
+      "reverse": [
+        6911,
+        3433,
+        0
+      ],
+      "mask_sha256": "65aa74c9fe6877b025fb921ff68e1b59405ad881529d609f5c7b4838b56365f6",
+      "source_sha256": "978998c144d75205f7a8b792094a558124afcf8265947fe16b837711ce038050"
+    },
+    {
+      "pair": 27,
+      "edge": 227642,
+      "bank": [
+        3334,
+        4812
+      ],
+      "overlap": 0,
+      "union": 8146,
+      "forward": [
+        3334,
+        4812,
+        0
+      ],
+      "reverse": [
+        4812,
+        3334,
+        0
+      ],
+      "mask_sha256": "f48266549657f8846537c82118dc83287f0c7a63f9ad432f5b1af9da030e1d31",
+      "source_sha256": "bf0038ec39aef9c7c2d94fe3bf8b9f96a7e8c13e3369282a0a1ce994c1a7ed24"
+    },
+    {
+      "pair": 28,
+      "edge": 243268,
+      "bank": [
+        4333,
+        5851
+      ],
+      "overlap": 0,
+      "union": 10184,
+      "forward": [
+        4333,
+        5851,
+        0
+      ],
+      "reverse": [
+        5851,
+        4333,
+        0
+      ],
+      "mask_sha256": "3d48496f28152e38686320548cbfe7d0db25df301836d961e06d25e97fcc3cbd",
+      "source_sha256": "3ae1fee1c9a9c6e674a8f2e283fb21644787a496071c533b34da75b2cae40539"
+    },
+    {
+      "pair": 29,
+      "edge": 262327,
+      "bank": [
+        3547,
+        3881
+      ],
+      "overlap": 0,
+      "union": 7428,
+      "forward": [
+        3547,
+        3881,
+        0
+      ],
+      "reverse": [
+        3881,
+        3547,
+        0
+      ],
+      "mask_sha256": "d80f89c26cb2b262b15e9a21165c33521bab4c424079945cbd4ebd0e0b1f9f05",
+      "source_sha256": "1c67ceaf15e1e6d1e0a938b8517163fa25c152952a4e2cba8719b918dbe35109"
+    },
+    {
+      "pair": 30,
+      "edge": 273329,
+      "bank": [
+        5089,
+        5874
+      ],
+      "overlap": 4,
+      "union": 10959,
+      "forward": [
+        5089,
+        5870,
+        0
+      ],
+      "reverse": [
+        5874,
+        5085,
+        0
+      ],
+      "mask_sha256": "73e8a7265289dc85ceb383c1efab3c15c403d52bd87f19ae66e6e4064ab55686",
+      "source_sha256": "64ee314530157b1fa57a4b24aad6ec053465c4504f6718312fd9bf39bc2e0946"
+    },
+    {
+      "pair": 31,
+      "edge": 277106,
+      "bank": [
+        6722,
+        6292
+      ],
+      "overlap": 0,
+      "union": 13014,
+      "forward": [
+        6722,
+        6292,
+        0
+      ],
+      "reverse": [
+        6292,
+        6722,
+        0
+      ],
+      "mask_sha256": "f1d283e2a7c8c2d7f8a66939f62ce4746235c8dbd2609cb31daf9aee7dcb7a25",
+      "source_sha256": "2e4c12d0cf8133e2d0873970664f705d5708ba9cf208090f94f5250291d35576"
+    },
+    {
+      "pair": 32,
+      "edge": 295068,
+      "bank": [
+        6770,
+        6900
+      ],
+      "overlap": 1,
+      "union": 13669,
+      "forward": [
+        6770,
+        6899,
+        0
+      ],
+      "reverse": [
+        6900,
+        6769,
+        0
+      ],
+      "mask_sha256": "997f6327df4e33d0896d47c1a0af6ca2cd426d2d59bb5362438aa528e4be7eaa",
+      "source_sha256": "0b94a2a2fd056eeed91cbf28a6f153008b3b0e5cb7d9e911c793a09cbfe02107"
+    },
+    {
+      "pair": 33,
+      "edge": 296133,
+      "bank": [
+        4326,
+        6446
+      ],
+      "overlap": 1,
+      "union": 10771,
+      "forward": [
+        4326,
+        6445,
+        0
+      ],
+      "reverse": [
+        6446,
+        4325,
+        0
+      ],
+      "mask_sha256": "c8257dcb9dd1c4bfeb42f7a15c8c6dc7c9521d95b21b2d2062b2b5a997ce0fba",
+      "source_sha256": "233539fead5941e05e251a58330c59a18a7ad4464334f60728012c8f34c672a4"
+    },
+    {
+      "pair": 34,
+      "edge": 305291,
+      "bank": [
+        4238,
+        6425
+      ],
+      "overlap": 1,
+      "union": 10662,
+      "forward": [
+        4238,
+        6424,
+        0
+      ],
+      "reverse": [
+        6425,
+        4237,
+        0
+      ],
+      "mask_sha256": "f3b92158c8490089cc1e7f0baf0da0181d5ef6aab5a96f37c4298c19c7f0f11e",
+      "source_sha256": "6439b03827dc8a9bc3cf5e2b295af2332f675c44ef6c268c0b6047b3dec5bc71"
+    },
+    {
+      "pair": 35,
+      "edge": 309617,
+      "bank": [
+        4013,
+        5729
+      ],
+      "overlap": 0,
+      "union": 9742,
+      "forward": [
+        4013,
+        5729,
+        0
+      ],
+      "reverse": [
+        5729,
+        4013,
+        0
+      ],
+      "mask_sha256": "d46a293865fcf57bb06239db5c7b3fda8ce486abbd0ab1e797e1f63c6d9492e2",
+      "source_sha256": "7cca7c46b52a6166e9c1927f38993e32d5586dd4d2c2452d786d21387d28a93e"
+    },
+    {
+      "pair": 36,
+      "edge": 316975,
+      "bank": [
+        3698,
+        11294
+      ],
+      "overlap": 1,
+      "union": 14991,
+      "forward": [
+        3698,
+        11293,
+        0
+      ],
+      "reverse": [
+        11294,
+        3697,
+        0
+      ],
+      "mask_sha256": "8e480fccca401c2633b5020875014f9c640bc002f2ecd8d37b09ac5e1682b367",
+      "source_sha256": "6ac83c8b15938d4a0d4716ce23d3c908384db65fa7b895a3e45c594c71edad6a"
+    },
+    {
+      "pair": 37,
+      "edge": 323264,
+      "bank": [
+        3635,
+        5746
+      ],
+      "overlap": 0,
+      "union": 9381,
+      "forward": [
+        3635,
+        5746,
+        0
+      ],
+      "reverse": [
+        5746,
+        3635,
+        0
+      ],
+      "mask_sha256": "3f3bc0757b363374381aa0ac807be565954ec1e26f87b02b9157e2834c0127c6",
+      "source_sha256": "1505e960cdc4dbdc2c0f4a83dd5c5a9a228d845079c42975ba9ccc5d0433cdb5"
+    },
+    {
+      "pair": 38,
+      "edge": 324721,
+      "bank": [
+        4652,
+        4652
+      ],
+      "overlap": 0,
+      "union": 9304,
+      "forward": [
+        4652,
+        4652,
+        0
+      ],
+      "reverse": [
+        4652,
+        4652,
+        0
+      ],
+      "mask_sha256": "01bd709d73bfbbbae9746e643605d43c2b6967e80881384541571c76fc2c288f",
+      "source_sha256": "92702ba8f41872dfa1ad4c3d3ff3a062edf79965d067d91f70bd71fe518eb10a"
+    },
+    {
+      "pair": 39,
+      "edge": 335644,
+      "bank": [
+        3743,
+        6989
+      ],
+      "overlap": 0,
+      "union": 10732,
+      "forward": [
+        3743,
+        6989,
+        0
+      ],
+      "reverse": [
+        6989,
+        3743,
+        0
+      ],
+      "mask_sha256": "d740a50c047ef27ebc7c32006a96a7b7451d591e939b14d5f6312eab44554f06",
+      "source_sha256": "8cc9b865bf6c874694cfb20e61f588578c9180cd7f92927c58c1bf98b74cb305"
+    },
+    {
+      "pair": 40,
+      "edge": 341959,
+      "bank": [
+        5101,
+        4643
+      ],
+      "overlap": 2,
+      "union": 9742,
+      "forward": [
+        5101,
+        4641,
+        0
+      ],
+      "reverse": [
+        4643,
+        5099,
+        0
+      ],
+      "mask_sha256": "c27bdeda94ddf0488f522556528b35a69a00e3a438ecbb43507e18762010dc53",
+      "source_sha256": "69d0631cb955332a7b530115d8366fdaa959304e8e8ab778e39eafc5ca8fe82b"
+    },
+    {
+      "pair": 41,
+      "edge": 348522,
+      "bank": [
+        5985,
+        3061
+      ],
+      "overlap": 1,
+      "union": 9045,
+      "forward": [
+        5985,
+        3060,
+        0
+      ],
+      "reverse": [
+        3061,
+        5984,
+        0
+      ],
+      "mask_sha256": "d4267d2ae42c724385ded64970a9507375902f99f383c2d293ca7a2337825fbd",
+      "source_sha256": "27a2ca1aeca8178b0bff8990522ae02f4351cc8f115f8ad49bb6c848ff351bb9"
+    },
+    {
+      "pair": 42,
+      "edge": 361539,
+      "bank": [
+        3664,
+        5027
+      ],
+      "overlap": 0,
+      "union": 8691,
+      "forward": [
+        3664,
+        5027,
+        0
+      ],
+      "reverse": [
+        5027,
+        3664,
+        0
+      ],
+      "mask_sha256": "5976d4cc1701cb19ea0071e52b9040bc7d860ed41995c2b52fe529b8872ed3b7",
+      "source_sha256": "d97ea0f7c1b38f5daead55573b09552938093409d0aa000a9981175fe66fcbf7"
+    },
+    {
+      "pair": 43,
+      "edge": 370692,
+      "bank": [
+        3764,
+        3748
+      ],
+      "overlap": 1,
+      "union": 7511,
+      "forward": [
+        3764,
+        3747,
+        0
+      ],
+      "reverse": [
+        3748,
+        3763,
+        0
+      ],
+      "mask_sha256": "76c9ef410a47cca5ece95c1642c2b5fcf105ba304e339653070d10e3fa4e7ee0",
+      "source_sha256": "1685b31074554ea2bfd83274b922ebf3ec2d99e60becbcd185a9516b5f61a016"
+    },
+    {
+      "pair": 44,
+      "edge": 381683,
+      "bank": [
+        4567,
+        7232
+      ],
+      "overlap": 0,
+      "union": 11799,
+      "forward": [
+        4567,
+        7232,
+        0
+      ],
+      "reverse": [
+        7232,
+        4567,
+        0
+      ],
+      "mask_sha256": "7e726688f209ef8027448d4fe28267a7fbcc745ec6778fe33be785ebe06e91c0",
+      "source_sha256": "e680359f2462b97a45d9b91427f685f74913964e721e56c5ac3c84b4aa50d0df"
+    },
+    {
+      "pair": 45,
+      "edge": 382355,
+      "bank": [
+        3569,
+        3013
+      ],
+      "overlap": 0,
+      "union": 6582,
+      "forward": [
+        3569,
+        3013,
+        0
+      ],
+      "reverse": [
+        3013,
+        3569,
+        0
+      ],
+      "mask_sha256": "80b041f1c811b9799676ee45b3d37e2eb7df0497af2163a8a120d9d16a2f245b",
+      "source_sha256": "d0b5ad22f307f22d99cfda94c27c4a0638637bdb73d85666b7f4a514328ffcc2"
+    },
+    {
+      "pair": 46,
+      "edge": 392092,
+      "bank": [
+        2044,
+        6987
+      ],
+      "overlap": 0,
+      "union": 9031,
+      "forward": [
+        2044,
+        6987,
+        0
+      ],
+      "reverse": [
+        6987,
+        2044,
+        0
+      ],
+      "mask_sha256": "4bfe4608d748726e3d8e987ebcb78d839c8ad7c214c62cab437d323da7835391",
+      "source_sha256": "bf5ee807de19d2cb9e001c91dc8b45b75d25890d573fe1b598ad17c0b530cb29"
+    },
+    {
+      "pair": 47,
+      "edge": 416717,
+      "bank": [
+        3755,
+        4556
+      ],
+      "overlap": 1,
+      "union": 8310,
+      "forward": [
+        3755,
+        4555,
+        0
+      ],
+      "reverse": [
+        4556,
+        3754,
+        0
+      ],
+      "mask_sha256": "a941d70aed9de053ed60132203cca3e6acb9736a1f79a03f931f5312b0848fff",
+      "source_sha256": "2572311629e6571a145cf24eac92198f8440e8e1ca621ccd95214f05c09d76be"
+    }
+  ],
+  "states": 502236,
+  "baseline_hit_patterns": {
+    "0,0,0,0": 502235,
+    "1,0,0,0": 1
+  },
+  "novel_vs_frozen": 502235,
+  "controls": {
+    "nonfree_edge_stabilizer": 48,
+    "nonfree_raw_images": 12,
+    "nonfree_canonical_keys": 1,
+    "repeated_witness_zero_gain": true
+  },
+  "packed_positive_controls": 32,
+  "stripe": {
+    "sectors_seen": 67705,
+    "sectors_with_both_sides": 11,
+    "failed_cuts": 67705,
+    "spectral_failed_sectors": 67705,
+    "spectral_largest_cut": {
+      "edge": "18191a1e1c201d211b231f22",
+      "sector": [
+        0,
+        36
+      ],
+      "owners": 132710400,
+      "selected_A": 132710400,
+      "selected_B": 132710400,
+      "capacity_A": 1,
+      "capacity_B": 1,
+      "joint_population_lower": 1528823808000,
+      "extra_edge_capacity": 0,
+      "missing_lower_bound": 1528823807998
+    },
+    "spectral_assumption": "Normalized fixed-sector incidence second singular value \u2264 1/5.",
+    "tightest_single_stripe": {
+      "edge": "18191b201e1d21221c231a1f",
+      "sector": [
+        39,
+        13
+      ],
+      "u": 1920,
+      "w": 1920,
+      "side0_slices": 0,
+      "side1_slices": 1,
+      "least_stripe_capacity": 0,
+      "extra_edge_capacity": 0,
+      "missing_lower_bound": 22118394,
+      "targets": 22118400,
+      "stripe_row": "242424262625252629292529"
+    },
+    "largest_failed_cut": {
+      "edge": "18191a1e1c201d211b231f22",
+      "sector": [
+        0,
+        36
+      ],
+      "u": 11520,
+      "w": 11520,
+      "side0_slices": 0,
+      "side1_slices": 0,
+      "failed_stripes": 11520,
+      "missing_lower_bound": 1528823807999
+    },
+    "packed_union": {
+      "side0_slices": 1004,
+      "side1_slices": 579,
+      "side0_positions": 11566080,
+      "side1_positions": 6670080,
+      "intersection": 6,
+      "union": 18236154,
+      "expanded_control": true,
+      "positive_control": true,
+      "scope": "Packed slices on the audited free edges only; excludes other inventories.",
+      "producer_fresh": 502235,
+      "with_producer": 18738389,
+      "full82_direct_edge_allowance": 0,
+      "with_frozen_inventory_exact": 18738389
+    },
+    "dense": [
+      {
+        "name": "dense-640-blind",
+        "edge": "18191a1e1c201d211b231f22",
+        "sector": [
+          17,
+          21
+        ],
+        "stripe_row": "242424252526262925292629",
+        "targets": 7372800,
+        "bytes": 921600,
+        "side0": 0,
+        "side1": 0,
+        "overlap": 0,
+        "union": 0,
+        "repeat_gain": 0,
+        "planted_overlap": 18,
+        "producer": [
+          0,
+          0
+        ],
+        "producer_overlap": 0,
+        "producer_fresh_vs_packed": 0,
+        "mask_sha256": [
+          "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366",
+          "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366"
+        ]
+      },
+      {
+        "name": "dense-640-supplied",
+        "edge": "181a19221f201d1b1c1e2123",
+        "sector": [
+          41,
+          21
+        ],
+        "stripe_row": "262529252426292526242429",
+        "targets": 7372800,
+        "bytes": 921600,
+        "side0": 0,
+        "side1": 0,
+        "overlap": 0,
+        "union": 0,
+        "repeat_gain": 0,
+        "planted_overlap": 18,
+        "producer": [
+          0,
+          18
+        ],
+        "producer_overlap": 0,
+        "producer_fresh_vs_packed": 18,
+        "mask_sha256": [
+          "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366",
+          "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366"
+        ]
+      },
+      {
+        "name": "dense-11520-blind",
+        "edge": "18191a1e1c201d211b231f22",
+        "sector": [
+          0,
+          0
+        ],
+        "stripe_row": "242424252525262626292929",
+        "targets": 132710400,
+        "bytes": 16588800,
+        "side0": 0,
+        "side1": 0,
+        "overlap": 0,
+        "union": 0,
+        "repeat_gain": 0,
+        "planted_overlap": 1,
+        "producer": [
+          0,
+          0
+        ],
+        "producer_overlap": 0,
+        "producer_fresh_vs_packed": 0,
+        "mask_sha256": [
+          "0c3b31bf3c9f4adec11e2b736e84b254cf3c5b4a89b9bc96f72987c48d27c7fa",
+          "0c3b31bf3c9f4adec11e2b736e84b254cf3c5b4a89b9bc96f72987c48d27c7fa"
+        ]
+      },
+      {
+        "name": "dense-11520-supplied",
+        "edge": "18191c1f231b21201d221a1e",
+        "sector": [
+          10,
+          0
+        ],
+        "stripe_row": "252926242426262529292425",
+        "targets": 132710400,
+        "bytes": 16588800,
+        "side0": 11520,
+        "side1": 0,
+        "overlap": 0,
+        "union": 11520,
+        "repeat_gain": 0,
+        "planted_overlap": 1,
+        "producer": [
+          1,
+          352
+        ],
+        "producer_overlap": 0,
+        "producer_fresh_vs_packed": 352,
+        "mask_sha256": [
+          "bdf008498fddcb4f5af9ed3ab7caf8e66268a0b1397656198911039c2214f35b",
+          "0c3b31bf3c9f4adec11e2b736e84b254cf3c5b4a89b9bc96f72987c48d27c7fa"
+        ]
+      }
+    ],
+    "scope": "Packed symbolic slices, supplied individual witnesses, and full82/direct-review edge-wide allowances. Other catalogues can fill these holes."
+  },
+  "scope": "Exact union of supplied witnesses vs frozen packed, full82 and direct review baselines only; other inventories may overlap."
+}

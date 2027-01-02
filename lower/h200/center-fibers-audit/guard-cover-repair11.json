@@ -1,0 +1,64 @@
+{
+  "status": "partial",
+  "limit": 11,
+  "uncovered_orbits": 3,
+  "partition_orbits": 698,
+  "representatives": [
+    {
+      "side": 0,
+      "index": 37,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 6335,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 6073,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1016,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1348,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1022,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 437,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 326,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 295,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1254,
+      "size": 48
+    },
+    {
+      "side": 0,
+      "index": 1517,
+      "size": 48
+    }
+  ],
+  "scope": "Two-swap improvement of side-orbit access only. No full-state proof."
+}

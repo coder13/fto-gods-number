@@ -1,0 +1,44 @@
+{
+  "scope": "Nearest center-only route from any symmetry image of the 23-turn control. The distance lower bound for the resulting full state depends on the native A22 exclusion.",
+  "distinct_root_palettes": 12,
+  "visited": 356038,
+  "rows": [
+    {
+      "source_rank": 2303,
+      "palette": "2a2b282b2a2b2a2728282727",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 2,
+      "control_to_slice": "0393c",
+      "state": "010305070006050304020600040107020003010402070506181b1a19231d1e1c2221201f2629292924262526242a2b282b2a2b2425252a2728282727"
+    },
+    {
+      "source_rank": 29,
+      "palette": "2a2a2b2b2b282a2828272727",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "f930a",
+      "state": "0506020705030006030507010402060001070204010400031a1f1c19212018231e1b221d2624242926252429262a2a2b2b2b282925252a2828272727"
+    },
+    {
+      "source_rank": 2646,
+      "palette": "2b282b2b2a272a2a28282727",
+      "distance_from_control": 6,
+      "conditional_max_distance_lower_bound": 17,
+      "symmetry": 0,
+      "control_to_slice": "46297e",
+      "state": "050602070004020603010400060503000107020401030507221d1e211a191f181c1b20232624242529252926252b282b2b2a272429262a2a28282727"
+    },
+    {
+      "source_rank": 3258,
+      "palette": "2a282a2a2b272b2b28282727",
+      "distance_from_control": 5,
+      "conditional_max_distance_lower_bound": 18,
+      "symmetry": 0,
+      "control_to_slice": "2cefd",
+      "state": "01070204050300060600040207010305020705060003010421221d1e1c20191b1a1f18232624252626242524292a282a2a2b272925292b2b28282727"
+    }
+  ],
+  "seconds": 3.150080915998842
+}

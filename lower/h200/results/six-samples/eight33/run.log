@@ -1,0 +1,13 @@
+shell 1 rows 1 elapsed_s 0.637188
+shell 2 rows 6 elapsed_s 0.644466
+shell 3 rows 56 elapsed_s 0.652079
+shell 4 rows 726 elapsed_s 0.661062
+shell 5 rows 9341 elapsed_s 0.669219
+shell 6 rows 120275 elapsed_s 0.678187
+shell 7 rows 1545862 elapsed_s 0.698707
+shell 8 rows 19851275 elapsed_s 0.795951
+shell 9 rows 254942326 elapsed_s 1.84548
+positive sample only, available 413964 start 0 take 128
+completed 128 elapsed_s 11.4604
+sample jobs 128 builds 516968539 probes 2033025570 qualified 13815085 exact center hits 4232 elapsed_s 11.4605
+verified []

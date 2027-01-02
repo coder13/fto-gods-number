@@ -1,0 +1,151 @@
+{
+  "grammar": "15 pinned sources; extras use source 0, move 0, unit ABA/BAB, then any B word; access cost 5",
+  "accepted_distinct_triples": 15,
+  "baseline_orbits": 15,
+  "combined_orbits": 15,
+  "new_orbits": 0,
+  "union_distinct": {
+    "21": 13996800,
+    "23": 13996800
+  },
+  "added_distinct": {
+    "21": 0,
+    "23": 0
+  },
+  "improved_existing_prices": {
+    "21": 0,
+    "23": 0
+  },
+  "remaining": {
+    "21": 1019744590219603200,
+    "23": 1019744590219603200
+  },
+  "price_histogram": {
+    "5": 1,
+    "6": 8,
+    "7": 48,
+    "8": 288,
+    "9": 1728,
+    "10": 9910,
+    "11": 51920,
+    "12": 220783,
+    "13": 484499,
+    "14": 190468,
+    "15": 141001,
+    "16": 725344,
+    "17": 3081554,
+    "18": 6726538,
+    "19": 2327864,
+    "20": 34398,
+    "21": 448
+  },
+  "seconds": 11.357,
+  "bridges": [
+    {
+      "extra_word": "0070",
+      "base_source": 0,
+      "b_bridge": "7",
+      "extra_price": 9,
+      "base_bridge_price": 6
+    },
+    {
+      "extra_word": "00f0",
+      "base_source": 0,
+      "b_bridge": "f",
+      "extra_price": 9,
+      "base_bridge_price": 6
+    },
+    {
+      "extra_word": "0783",
+      "base_source": 0,
+      "b_bridge": "73",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0784",
+      "base_source": 0,
+      "b_bridge": "74",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0786",
+      "base_source": 0,
+      "b_bridge": "76",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "078b",
+      "base_source": 0,
+      "b_bridge": "7b",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "078c",
+      "base_source": 0,
+      "b_bridge": "7c",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "078e",
+      "base_source": 0,
+      "b_bridge": "7e",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "078f",
+      "base_source": 0,
+      "b_bridge": "",
+      "extra_price": 9,
+      "base_bridge_price": 5
+    },
+    {
+      "extra_word": "0f83",
+      "base_source": 0,
+      "b_bridge": "f3",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0f84",
+      "base_source": 0,
+      "b_bridge": "f4",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0f86",
+      "base_source": 0,
+      "b_bridge": "f6",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0f8b",
+      "base_source": 0,
+      "b_bridge": "fb",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0f8c",
+      "base_source": 0,
+      "b_bridge": "fc",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    },
+    {
+      "extra_word": "0f8e",
+      "base_source": 0,
+      "b_bridge": "fe",
+      "extra_price": 9,
+      "base_bridge_price": 7
+    }
+  ],
+  "scope": "Fixed decoded slice 12; exact union for this finite grammar only. Full-state B-orbit keys and shortest B prices. No historical novelty or global coverage claim."
+}

@@ -1,0 +1,7 @@
+{
+  "prefix": "012345",
+  "prefix_cost": 6,
+  "tail_budget": 17,
+  "distinct_states": 4424,
+  "scope": "Preimages of certified solved-body corner states under this one prefix."
+}

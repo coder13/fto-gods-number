@@ -1,0 +1,36 @@
+{
+  "source_sha256": "f980a1817fb425dc00582b23aee1148495d0e0a7e753ad8651b5a7a1d89b95bc",
+  "targets": 192,
+  "ball_sizes_by_depth": {
+    "0": 1,
+    "1": 16,
+    "2": 208,
+    "3": 2688,
+    "4": 34752
+  },
+  "controls": 41,
+  "before": {
+    "19": 1,
+    "20": 3,
+    "21": 21,
+    "22": 48,
+    "23": 116
+  },
+  "after": {
+    "19": 1,
+    "20": 3,
+    "21": 22,
+    "22": 47,
+    "23": 116
+  },
+  "improved": 1,
+  "improved_witnesses": [
+    {
+      "id": "s6_n0_c7101",
+      "old_cost": 22,
+      "new_cost": 21,
+      "word": "585fe40cfcafa1c971da0"
+    }
+  ],
+  "scope": "Exact labelled replacements of contiguous windows of at most nine turns. All resulting words are dual-replayed. Unknowns remain unknown. No full-state optimality claim."
+}

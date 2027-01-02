@@ -1,0 +1,70 @@
+{
+  "scope": "CPU projected pruning on siblings of frozen verified paths. No global coverage or GPU speedup inferred.",
+  "tables": [
+    {
+      "palette": "A",
+      "reachable": 20328000,
+      "states": 20328000,
+      "maximum": 8,
+      "histogram": [
+        12,
+        144,
+        1584,
+        17424,
+        183372,
+        1713192,
+        9761952,
+        8604168,
+        46152
+      ],
+      "sha256": "4b6a52d6ff993b93c4c316a36e2521088c279c340c2b4737c7c6571e397e205a",
+      "goals": 12
+    },
+    {
+      "palette": "B",
+      "reachable": 20328000,
+      "states": 20328000,
+      "maximum": 8,
+      "histogram": [
+        12,
+        144,
+        1584,
+        17424,
+        183372,
+        1713192,
+        9761952,
+        8604168,
+        46152
+      ],
+      "sha256": "c1f2701ff5d2951f300f12ce6057a73bec57cda3deb80ce5d74d953cb67bcdfa",
+      "goals": 12
+    }
+  ],
+  "named_edges": 3,
+  "samples": 256,
+  "siblings": 46080,
+  "separate_pruned": 16902,
+  "joint_pruned": 23912,
+  "additional_pruned": 7010,
+  "gain_histogram": {
+    "2": 15038,
+    "1": 15702,
+    "0": 12814,
+    "3": 2468,
+    "4": 58
+  },
+  "strong_baseline": {
+    "siblings": 30720,
+    "pruned": 29424,
+    "with_joint_pruned": 29509,
+    "additional_pruned": 85,
+    "center_pair_cap": 7,
+    "corner_edge_named_edges": 4,
+    "center_pair_reached": 55305041,
+    "corner_edge_reached": 136857600,
+    "center_pair_sha256": "63e18389c233eb7dafe2f6785e698924afb8996fe0c5a8d04cae4e522cc9bbb0",
+    "corner_edge_sha256": "2a59f6f7a7f51cea532eb195d1ab7bc7ac67e82434000d106eacda4cd5ffa9b9"
+  },
+  "seconds": 159.8027276250068,
+  "archive_sha256": "368a05b9197f5865084a30e04dbd687a5f12b0c7d3749d42ff39deaadb053c77"
+}

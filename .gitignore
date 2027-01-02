@@ -16,7 +16,6 @@ release/
 data/*
 !data/.gitignore
 __pycache__/
-tools/__pycache__/
 test_edge*.pdb.meta.txt
 tests/cases/*_chunk_*.txt
 tests/cases/*_top*_lower*.txt

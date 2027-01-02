@@ -1,0 +1,38 @@
+setup seconds 1.49687
+seeded crossings passed
+radius 0 shell 1 cumulative 1 probes 1 hits 0 screen_s 0.00257071 elapsed_s 1.52648
+unoriented 1 hits 0
+expanded 16 elapsed_s 0.0333758
+radius 1 shell 1 cumulative 2 probes 2 hits 0 screen_s 0.00136358 elapsed_s 1.56584
+unoriented 2 hits 0
+expanded 16 elapsed_s 0.0350691
+radius 2 shell 6 cumulative 8 probes 11 hits 0 screen_s 0.00667967 elapsed_s 1.6093
+unoriented 16 hits 0
+expanded 96 elapsed_s 0.030126
+radius 3 shell 56 cumulative 64 probes 150 hits 0 screen_s 0.00110258 elapsed_s 1.64372
+unoriented 234 hits 0
+expanded 896 elapsed_s 0.0203588
+radius 4 shell 726 cumulative 790 probes 2618 hits 0 screen_s 0.00181229 elapsed_s 1.66891
+unoriented 4465 hits 0
+expanded 11616 elapsed_s 0.0214925
+radius 5 shell 9341 cumulative 10131 probes 40515 hits 0 screen_s 0.00189813 elapsed_s 1.69419
+unoriented 73919 hits 0
+expanded 149456 elapsed_s 0.018652
+radius 6 shell 120275 cumulative 130406 probes 646162 hits 0 screen_s 0.00803738 elapsed_s 1.72287
+unoriented 1177792 hits 0
+expanded 1924400 elapsed_s 0.046861
+radius 7 shell 1545862 cumulative 1676268 probes 10408376 hits 0 screen_s 0.0933524 elapsed_s 1.87647
+unoriented 19165013 hits 0
+expanded 24733792 elapsed_s 0.301529
+radius 8 shell 19851275 cumulative 21527543 probes 169894722 hits 0 screen_s 1.25852 elapsed_s 3.62137
+unoriented 317904764 hits 0
+expanded 317620400 elapsed_s 2.82996
+radius 9 shell 254942326 cumulative 276469869 probes 2309587389 hits 0 screen_s 23.9079 elapsed_s 32.7432
+unoriented 4333180123 hits 0
+expanded 4079077216 elapsed_s 88.5723
+radius 10 shell 3274196308 cumulative 3550666177 even_hits 4
+verified 10131 decoded orbit representatives against Python
+verified 295ef4d1ad12d1c716ad 20 frame 0
+verified 52e9f495a95295c76d1a 20 frame 0
+verified 4e79a0c6f46f6f8261cf 20 frame 0
+verified 749ea07e7ec7e4821f6c 20 frame 0

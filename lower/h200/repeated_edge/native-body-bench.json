@@ -1,0 +1,38 @@
+{
+  "scope": "Exact fixture generation only, no GPU or search coverage. Compilation excluded from warm timings.",
+  "pairs": 48,
+  "extra_seed_controls": 4,
+  "bodies_per_pair": 4096,
+  "output_sha256": "a91f4bbf40c3804d2da565fa6a279004ffda777e98e7227391bf332ed0d10415",
+  "setup_seconds": 0.49891241699879174,
+  "runs": [
+    {
+      "variant": "python",
+      "seconds": 0.8432684170002176
+    },
+    {
+      "variant": "native",
+      "seconds": 0.0683689580000646
+    },
+    {
+      "variant": "native",
+      "seconds": 0.06668433300001197
+    },
+    {
+      "variant": "python",
+      "seconds": 0.8352538330000243
+    },
+    {
+      "variant": "python",
+      "seconds": 0.8363593329995638
+    },
+    {
+      "variant": "native",
+      "seconds": 0.0683075840024685
+    }
+  ],
+  "median_seconds": {
+    "python": 0.8363593329995638,
+    "native": 0.0683075840024685
+  }
+}

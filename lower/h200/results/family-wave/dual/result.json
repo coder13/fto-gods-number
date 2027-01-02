@@ -1,0 +1,17 @@
+{
+  "blocks": 28953645,
+  "old": 2371504,
+  "gaps": 2552785805,
+  "fixed": 13393491,
+  "fresh": 191,
+  "mixed": 1,
+  "overlap": 1874,
+  "queries": 26584185,
+  "direct_inputs": 34658938,
+  "direct_raw": 18010140,
+  "alternate": 211368,
+  "alternate_probes": 26584376,
+  "additional": 13602985,
+  "remaining": 2539182820,
+  "closed": 2371696
+}

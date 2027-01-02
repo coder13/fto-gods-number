@@ -1,0 +1,409 @@
+{
+  "manifest_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "total_edge_tuples": 214,
+  "no_edge_match": [
+    {
+      "slice": 6,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        0
+      ]
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Edge projection only, both alternating orders and all 12 frames. No edge match excludes this four-run language at any cost for that body.",
+  "rows": [
+    {
+      "slice": 0,
+      "sample": 0,
+      "edge_tuples": [
+        1,
+        1
+      ]
+    },
+    {
+      "slice": 0,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        2
+      ]
+    },
+    {
+      "slice": 1,
+      "sample": 0,
+      "edge_tuples": [
+        0,
+        2
+      ]
+    },
+    {
+      "slice": 1,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        2
+      ]
+    },
+    {
+      "slice": 2,
+      "sample": 0,
+      "edge_tuples": [
+        1,
+        2
+      ]
+    },
+    {
+      "slice": 2,
+      "sample": 1,
+      "edge_tuples": [
+        4,
+        7
+      ]
+    },
+    {
+      "slice": 3,
+      "sample": 0,
+      "edge_tuples": [
+        8,
+        4
+      ]
+    },
+    {
+      "slice": 3,
+      "sample": 1,
+      "edge_tuples": [
+        4,
+        1
+      ]
+    },
+    {
+      "slice": 4,
+      "sample": 0,
+      "edge_tuples": [
+        3,
+        4
+      ]
+    },
+    {
+      "slice": 4,
+      "sample": 1,
+      "edge_tuples": [
+        8,
+        4
+      ]
+    },
+    {
+      "slice": 5,
+      "sample": 0,
+      "edge_tuples": [
+        5,
+        2
+      ]
+    },
+    {
+      "slice": 5,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        4
+      ]
+    },
+    {
+      "slice": 6,
+      "sample": 0,
+      "edge_tuples": [
+        4,
+        0
+      ]
+    },
+    {
+      "slice": 6,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        0
+      ]
+    },
+    {
+      "slice": 7,
+      "sample": 0,
+      "edge_tuples": [
+        3,
+        0
+      ]
+    },
+    {
+      "slice": 7,
+      "sample": 1,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 8,
+      "sample": 0,
+      "edge_tuples": [
+        4,
+        1
+      ]
+    },
+    {
+      "slice": 8,
+      "sample": 1,
+      "edge_tuples": [
+        9,
+        1
+      ]
+    },
+    {
+      "slice": 9,
+      "sample": 0,
+      "edge_tuples": [
+        4,
+        2
+      ]
+    },
+    {
+      "slice": 9,
+      "sample": 1,
+      "edge_tuples": [
+        5,
+        6
+      ]
+    },
+    {
+      "slice": 10,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 10,
+      "sample": 1,
+      "edge_tuples": [
+        4,
+        0
+      ]
+    },
+    {
+      "slice": 11,
+      "sample": 0,
+      "edge_tuples": [
+        0,
+        1
+      ]
+    },
+    {
+      "slice": 11,
+      "sample": 1,
+      "edge_tuples": [
+        2,
+        4
+      ]
+    },
+    {
+      "slice": 12,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        4
+      ]
+    },
+    {
+      "slice": 12,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        1
+      ]
+    },
+    {
+      "slice": 13,
+      "sample": 0,
+      "edge_tuples": [
+        0,
+        5
+      ]
+    },
+    {
+      "slice": 13,
+      "sample": 1,
+      "edge_tuples": [
+        7,
+        2
+      ]
+    },
+    {
+      "slice": 14,
+      "sample": 0,
+      "edge_tuples": [
+        0,
+        4
+      ]
+    },
+    {
+      "slice": 14,
+      "sample": 1,
+      "edge_tuples": [
+        4,
+        4
+      ]
+    },
+    {
+      "slice": 15,
+      "sample": 0,
+      "edge_tuples": [
+        1,
+        0
+      ]
+    },
+    {
+      "slice": 15,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        1
+      ]
+    },
+    {
+      "slice": 16,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        4
+      ]
+    },
+    {
+      "slice": 16,
+      "sample": 1,
+      "edge_tuples": [
+        1,
+        1
+      ]
+    },
+    {
+      "slice": 17,
+      "sample": 0,
+      "edge_tuples": [
+        3,
+        0
+      ]
+    },
+    {
+      "slice": 17,
+      "sample": 1,
+      "edge_tuples": [
+        6,
+        4
+      ]
+    },
+    {
+      "slice": 18,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 18,
+      "sample": 1,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 19,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        2
+      ]
+    },
+    {
+      "slice": 19,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        9
+      ]
+    },
+    {
+      "slice": 20,
+      "sample": 0,
+      "edge_tuples": [
+        1,
+        2
+      ]
+    },
+    {
+      "slice": 20,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        2
+      ]
+    },
+    {
+      "slice": 21,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        2
+      ]
+    },
+    {
+      "slice": 21,
+      "sample": 1,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 22,
+      "sample": 0,
+      "edge_tuples": [
+        1,
+        1
+      ]
+    },
+    {
+      "slice": 22,
+      "sample": 1,
+      "edge_tuples": [
+        3,
+        0
+      ]
+    },
+    {
+      "slice": 23,
+      "sample": 0,
+      "edge_tuples": [
+        2,
+        0
+      ]
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "edge_tuples": [
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "fto-trial-e763e4182eda3692",
+  "created": "2027-01-01T07:15:03.839551+00:00",
+  "stopAt": "2027-01-01T07:45:03.839551+00:00",
+  "watchdog": "2027-01-01T07:40:03.839551+00:00",
+  "payload_sha256": "7a0906b7c53fd76553a9fa5c0093068d4022a5aa0111d80259763ecaf30f26e6",
+  "rate": "0.59",
+  "authorized_max_usd": 10,
+  "reserved_project_total": "93.6000",
+  "id": "v0g01b9fvqrej9",
+  "deleted_verified": true,
+  "elapsed_s": 8.274476499995217
+}

@@ -1,0 +1,8 @@
+{
+  "families": 55,
+  "source_sha256": "595c6a3454faf51bf8a48fd1f90b34dc28bf7d45a33c14b39c3dbd9fc728c943",
+  "axioms": [
+    "'Fto.Construct23Pooled.covered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Fto.Construct23Pooled.upper_if_cover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

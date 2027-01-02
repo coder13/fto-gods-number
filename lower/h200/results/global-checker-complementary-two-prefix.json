@@ -1,0 +1,42 @@
+{
+  "input_sha256": "e59fed629a84f6e68f62ff62c8baf1944ef8a6f83691481136c9b71794f3fb93",
+  "profile_sha256": "cf19f5400d888f2c94a6556b7603d82db4b833560602d7ec84280d881f4ef5bd",
+  "max_prefix": 2,
+  "tested_goal_end_prefixes": 546,
+  "transported_matches": 42,
+  "selected_orbits": 3,
+  "results": [
+    {
+      "key": "000402060103050704010702030006050506020700030104181a1c20191d1e2223211b1f2624242525292426262a2a2b2b272825292928272b28272a",
+      "orbit_blocks": 288,
+      "entries": 2,
+      "holes_before": 44091,
+      "holes_after": 44091,
+      "newly_complete": false,
+      "remaining_offsets_sha256": "da54b4d6b75d8a2b48f89c7893997f1f0b584a7827c1ce48f889f3734e101b32",
+      "dual_replayed_repairs": []
+    },
+    {
+      "key": "000402060103050704010702030006050506020700030104181a1f20191d1e22231c1b212624252529252424262a2a2727282b26292928282b2b272a",
+      "orbit_blocks": 288,
+      "entries": 2,
+      "holes_before": 49,
+      "holes_after": 49,
+      "newly_complete": false,
+      "remaining_offsets_sha256": "e151f727bcc6348c8a2eac7b54222fd267552803b2774ebda2efb6bf4fb5e86e",
+      "dual_replayed_repairs": []
+    },
+    {
+      "key": "000402060103050704010702030006050506020700030104181a2120191c1e1d231f1b222624262925252425262a282a282b27242929282b2b27272a",
+      "orbit_blocks": 288,
+      "entries": 2,
+      "holes_before": 44091,
+      "holes_after": 44091,
+      "newly_complete": false,
+      "remaining_offsets_sha256": "450beec36b83e5a816cf6ff66d892df9df540878930dddcabaf0d6b839890bc6",
+      "dual_replayed_repairs": []
+    }
+  ],
+  "seconds": 2.17,
+  "scope": "Exact \u226421 union of pinned words with 0\u20132 charged goal-end prefixes, same-face reduction and B-preserving symmetries, restricted to the three pinned \u226423-complete block orbits. No global novelty claim."
+}

@@ -1,0 +1,19 @@
+{
+  "short_full_actions": 97,
+  "conjugate_candidates": 512,
+  "distinct_conjugate_actions": 145,
+  "new_full_actions": 48,
+  "new_corner_edge_actions": 48,
+  "new_exact_B_only_distance": 6,
+  "new_edge_and_B_centre_fixed": 48,
+  "core_minimum_cost_histogram": {
+    "5": 48
+  },
+  "shorter_core_with_nonzero_trit": 48,
+  "shortest_short_lengths": {
+    "0": 1,
+    "4": 48,
+    "5": 48
+  },
+  "scope": "Labelled 60-site permutations fixing B-centre sites. New means absent from B-only zero-offset words of length at most five. No comparison with other banks or global coverage."
+}

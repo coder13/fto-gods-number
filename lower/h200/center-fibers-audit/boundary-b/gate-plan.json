@@ -1,0 +1,11 @@
+{
+  "exceptions": [
+    {"name": "B03", "case": "cases/B03.tsv"},
+    {"name": "B04", "case": "cases/B04.tsv", "witness21": "live-witness-B04.json"},
+    {"name": "B06", "case": "cases/B06.tsv", "witness21": "live-witness-B06.json"},
+    {"name": "B09", "case": "cases/B09.tsv", "witness21": "live-witness-B09.json"},
+    {"name": "B0a", "case": "cases/B0a.tsv", "witness21": "live-witness-B0a.json"},
+    {"name": "B0d", "case": "cases/B0d.tsv", "witness21": "live-witness-B0d.json"}
+  ],
+  "bypasses": ["bound-inputs/B03-six.json", "bound-inputs/B03-extra.json"]
+}

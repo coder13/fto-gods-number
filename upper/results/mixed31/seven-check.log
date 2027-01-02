@@ -1,0 +1,15 @@
+shape 1 weight 8 direct 12497335 depth3 258033 checkedThrough 5 unresolved 15357 charged 0
+shape 2 weight 24 direct 48520319 depth3 1192139 checkedThrough 6 unresolved 15214 charged 365136
+shape 3 weight 24 direct 47891787 depth3 1167871 checkedThrough 6 unresolved 14956 charged 358944
+shape 4 weight 24 direct 106163614 depth3 2161032 checkedThrough 6 unresolved 35995 charged 863880
+shape 5 weight 24 direct 111608434 depth3 2268189 checkedThrough 6 unresolved 40427 charged 970248
+shape 6 weight 24 direct 106280881 depth3 2244318 checkedThrough 6 unresolved 38763 charged 930312
+shape 7 weight 24 direct 83086949 depth3 1400049 checkedThrough 6 unresolved 20228 charged 485472
+shape 8 weight 24 direct 106908996 depth3 1379232 checkedThrough 6 unresolved 19263 charged 462312
+shape 10 weight 8 direct 162042407 depth3 2398593 checkedThrough 6 unresolved 45066 charged 360528
+shape 11 weight 24 direct 115971902 depth3 1474226 checkedThrough 6 unresolved 21672 charged 520128
+shape 19 weight 8 direct 144187188 depth3 2212017 checkedThrough 6 unresolved 38814 charged 310512
+replayed batches 11 checked 1045159812 verified 1044854057 remaining in these batches 305755
+weighted label 7 before 355774224 after 5627472
+31 turns  outside at most 4,642,790,313,224,574,830 within at least 99.98521787%
+reduction in upper count 139952752695486336

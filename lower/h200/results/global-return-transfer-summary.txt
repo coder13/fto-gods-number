@@ -1,0 +1,10 @@
+returns.txt distinct new if all child gaps close 0 overlap 0
+neighbor.txt distinct new if all child gaps close 9338 overlap 633
+anchor.txt distinct new if all child gaps close 3123 overlap 2
+best1 distinct new if all child gaps close 32700 overlap 10162
+best4 distinct new if all child gaps close 9408 overlap 1548
+best8 distinct new if all child gaps close 4707 overlap 363
+best12 distinct new if all child gaps close 3144 overlap 536
+best16 distinct new if all child gaps close 2353 overlap 0
+best24 distinct new if all child gaps close 1564 overlap 116
+cpu seconds 6.94741

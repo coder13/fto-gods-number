@@ -1,0 +1,63 @@
+Wed Dec 30 10:51:45 MST 2026
+ring 12 keys [184768,184832) budget 22 partial or empty 32 expected shifts 11311962
+matched 11311962 open shifts of 59719680
+./jump/front jump/words.bin "$counts" "$cost" "$ring" 184768 184832   0.72s user 0.76s system 99% cpu 1.477 total
+matched 132710400 relative corners
+ring 12 keys [184768,184832) budget 22 input 11311962
+depth 0 covered 0 open 11311962 possible 11311962 cpu_checked 324 seconds 0.376902
+depth 1 covered 1509564 open 9802398 possible 3346176 cpu_checked 48 seconds 0.060004
+depth 2 covered 4651873 open 5150525 possible 20128192 cpu_checked 240 seconds 0.310455
+depth 3 covered 3061592 open 2088933 possible 71136708 cpu_checked 324 seconds 1.0589
+depth 4 covered 1259937 open 828996 possible 184093254 cpu_checked 324 seconds 3.75628
+depth 5 covered 536983 open 292013 possible 575946818 cpu_checked 324 seconds 13.2979
+depth 6 covered 177635 open 114378 possible 1400925048 cpu_checked 324 seconds 29.009
+depth 7 covered 54410 open 59968 possible 3630670028 cpu_checked 324 seconds 27.7497
+./jump/factor jump/words.bin "$base.brf" 0 "$d" "$base.$d.brf" 4  76.56s user 1.06s system 99% cpu 1:17.86 total
+8f0ee652c4db1098d6d4d2ac2db9558897bae5885a4d90477299c847ec5e51c9  /tmp/fto32-OMJSXf-12-22.brf
+c0119f94cc61bb2ae2cd3969d6bca7a8310a8e72f71a77f41413d2a0fe15b1a7  /tmp/fto32-OMJSXf-12-22.7.brf
+ring 12 keys [184768,184832) budget 21 partial or empty 49 expected shifts 23506015
+matched 23506015 open shifts of 59719680
+./jump/front jump/words.bin "$counts" "$cost" "$ring" 184768 184832   0.80s user 0.48s system 99% cpu 1.287 total
+matched 132710400 relative corners
+ring 12 keys [184768,184832) budget 21 input 23506015
+depth 0 covered 0 open 23506015 possible 23506015 cpu_checked 324 seconds 0.283725
+depth 1 covered 1844633 open 21661382 possible 6952536 cpu_checked 48 seconds 0.0690948
+depth 2 covered 2917295 open 18744087 possible 41774214 cpu_checked 240 seconds 0.495664
+depth 3 covered 2976696 open 15767391 possible 252260066 cpu_checked 324 seconds 4.56389
+depth 4 covered 2504629 open 13262762 possible 1429808974 cpu_checked 324 seconds 21.2896
+depth 5 covered 2170312 open 11092450 possible 9555365102 cpu_checked 324 seconds 191.029
+./jump/factor jump/words.bin "$base.brf" 0 "$d" "$base.$d.brf" 4  218.35s user 1.16s system 99% cpu 3:40.04 total
+b5e8ccfed5d7daa00fe9cc0fef01127ef1582bdde3bd66aaefc6160027982d62  /tmp/fto32-OMJSXf-12-21.brf
+d7b7fd3d30c68bbf00596813ada470ef50d9f0a44fc3d0d2097f47e5a9cd402c  /tmp/fto32-OMJSXf-12-21.5.brf
+ring 21 keys [184768,184832) budget 22 partial or empty 32 expected shifts 13272746
+matched 13272746 open shifts of 59719680
+./jump/front jump/words.bin "$counts" "$cost" "$ring" 184768 184832   0.77s user 0.49s system 99% cpu 1.259 total
+matched 132710400 relative corners
+ring 21 keys [184768,184832) budget 22 input 13272746
+depth 0 covered 499729 open 12773017 possible 13272746 cpu_checked 324 seconds 0.131346
+depth 1 covered 1685658 open 11087359 possible 3774988 cpu_checked 48 seconds 0.0220409
+depth 2 covered 5033161 open 6054198 possible 22727022 cpu_checked 240 seconds 0.193565
+depth 3 covered 3350857 open 2703341 possible 83426802 cpu_checked 324 seconds 0.793446
+depth 4 covered 1507140 open 1196201 possible 238706440 cpu_checked 324 seconds 2.67326
+depth 5 covered 721318 open 474883 possible 832127080 cpu_checked 324 seconds 10.1263
+depth 6 covered 266995 open 207888 possible 2281449252 cpu_checked 324 seconds 35.3981
+depth 7 covered 90188 open 117700 possible 6607996984 cpu_checked 324 seconds 46.7601
+./jump/factor jump/words.bin "$base.brf" 0 "$d" "$base.$d.brf" 4  97.04s user 1.04s system 99% cpu 1:38.39 total
+64eee3741a445f9270c1c77f65aa3fb07e01d46ceacc2d8fccaceaba76d1481f  /tmp/fto32-OMJSXf-21-22.brf
+74ac86d0e64e993254cdfb194d1599398eceb07317b38cf0a4478bd8517dddfe  /tmp/fto32-OMJSXf-21-22.7.brf
+ring 21 keys [184768,184832) budget 21 partial or empty 47 expected shifts 24553250
+matched 24553250 open shifts of 59719680
+./jump/front jump/words.bin "$counts" "$cost" "$ring" 184768 184832   1.48s user 0.94s system 92% cpu 2.605 total
+matched 132710400 relative corners
+ring 21 keys [184768,184832) budget 21 input 24553250
+depth 0 covered 375314 open 24177936 possible 24553250 cpu_checked 324 seconds 0.255962
+depth 1 covered 1805855 open 22372081 possible 7152392 cpu_checked 48 seconds 0.0613926
+depth 2 covered 2673789 open 19698292 possible 42967012 cpu_checked 240 seconds 0.343499
+depth 3 covered 2712253 open 16986039 possible 264917470 cpu_checked 324 seconds 2.07944
+depth 4 covered 2329288 open 14656751 possible 1541797382 cpu_checked 324 seconds 15.3251
+depth 5 covered 2117461 open 12539290 possible 10571140264 cpu_checked 324 seconds 161.194
+./jump/factor jump/words.bin "$base.brf" 0 "$d" "$base.$d.brf" 4  180.84s user 1.72s system 99% cpu 3:03.28 total
+f6cbb651e60818f75f685649bc99fae1c697af5282025ca23e015f7ddc4bbbb3  /tmp/fto32-OMJSXf-21-21.brf
+47b34063f2e8d5f23c3dfdf5017653966fdfc2b5229d799d397a56c660888528  /tmp/fto32-OMJSXf-21-21.5.brf
+complete
+Wed Dec 30 11:01:32 MST 2026

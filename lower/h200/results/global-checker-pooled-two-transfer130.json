@@ -1,0 +1,2031 @@
+{
+  "report_sha256": "4c7ce4eb17a652e4239de75c9f2d3a0a720a799d9bd7d264c9dd64905ee2425f",
+  "closure_sha256": "e71f4ca4fdfa4ca0909a8ac49485687fd22fc698a0e20ae56e09d90887f00fe1",
+  "routes_sha256": "1aed563d4b8ad49eeef32c3fe6284742d9721c9e4bcdcd73ada04ed1ebc18359",
+  "initial_missing": 438,
+  "rounds": [
+    144
+  ],
+  "additional_targets": 144,
+  "remaining": 294,
+  "proofs": [
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 1465,
+      "source": 454,
+      "source_corner": 5634,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 407,
+      "stabilizer_action": 0,
+      "scramble": "d0d07261732e25e4afb6b6"
+    },
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 3793,
+      "source": 430,
+      "source_corner": 11490,
+      "moves": [
+        10,
+        11
+      ],
+      "first_action": 407,
+      "stabilizer_action": 0,
+      "scramble": "c351757ec9df05163e747ef"
+    },
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 3837,
+      "source": 435,
+      "source_corner": 10856,
+      "moves": [
+        15,
+        3
+      ],
+      "first_action": 214,
+      "stabilizer_action": 0,
+      "scramble": "dc6d9818c74a6ae857c6c36"
+    },
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 10549,
+      "source": 430,
+      "source_corner": 9952,
+      "moves": [
+        11,
+        10
+      ],
+      "first_action": 407,
+      "stabilizer_action": 0,
+      "scramble": "d75ef64645290d218befb47"
+    },
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 10729,
+      "source": 214,
+      "source_corner": 3586,
+      "moves": [
+        15,
+        9
+      ],
+      "first_action": 28,
+      "stabilizer_action": 0,
+      "scramble": "d12939c829724281b9d859a"
+    },
+    {
+      "round": 1,
+      "target": 16,
+      "corner": 11508,
+      "source": 430,
+      "source_corner": 11248,
+      "moves": [
+        11,
+        10
+      ],
+      "first_action": 407,
+      "stabilizer_action": 0,
+      "scramble": "dfb4afb6415b7c1356c376b"
+    },
+    {
+      "round": 1,
+      "target": 39,
+      "corner": 1910,
+      "source": 453,
+      "source_corner": 661,
+      "moves": [
+        8,
+        15
+      ],
+      "first_action": 205,
+      "stabilizer_action": 0,
+      "scramble": "d818facdfba4a94e273c3c"
+    },
+    {
+      "round": 1,
+      "target": 39,
+      "corner": 3794,
+      "source": 453,
+      "source_corner": 10632,
+      "moves": [
+        8,
+        15
+      ],
+      "first_action": 205,
+      "stabilizer_action": 0,
+      "scramble": "5a5b560a5faea0d3510952"
+    },
+    {
+      "round": 1,
+      "target": 39,
+      "corner": 3831,
+      "source": 430,
+      "source_corner": 11248,
+      "moves": [
+        11,
+        5
+      ],
+      "first_action": 193,
+      "stabilizer_action": 0,
+      "scramble": "d73e273ced93f6db9c6bfc3"
+    },
+    {
+      "round": 1,
+      "target": 39,
+      "corner": 4695,
+      "source": 453,
+      "source_corner": 10738,
+      "moves": [
+        8,
+        15
+      ],
+      "first_action": 205,
+      "stabilizer_action": 0,
+      "scramble": "5f56f62e7d706c396b74fb"
+    },
+    {
+      "round": 1,
+      "target": 39,
+      "corner": 5594,
+      "source": 430,
+      "source_corner": 9952,
+      "moves": [
+        11,
+        5
+      ],
+      "first_action": 193,
+      "stabilizer_action": 0,
+      "scramble": "df947cece9a581ad03473ef"
+    },
+    {
+      "round": 1,
+      "target": 46,
+      "corner": 1696,
+      "source": 180,
+      "source_corner": 5787,
+      "moves": [
+        10,
+        11
+      ],
+      "first_action": 83,
+      "stabilizer_action": 0,
+      "scramble": "dd058ef41da953820bc763"
+    },
+    {
+      "round": 1,
+      "target": 49,
+      "corner": 1620,
+      "source": 181,
+      "source_corner": 976,
+      "moves": [
+        11,
+        10
+      ],
+      "first_action": 83,
+      "stabilizer_action": 0,
+      "scramble": "df51fb6f34751bf12595218"
+    },
+    {
+      "round": 1,
+      "target": 93,
+      "corner": 2780,
+      "source": 86,
+      "source_corner": 3828,
+      "moves": [
+        13,
+        0
+      ],
+      "first_action": 229,
+      "stabilizer_action": 0,
+      "scramble": "d0159d8359d936b936ce4e3"
+    },
+    {
+      "round": 1,
+      "target": 116,
+      "corner": 2819,
+      "source": 180,
+      "source_corner": 5787,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 20,
+      "stabilizer_action": 0,
+      "scramble": "4c9d176c8520db1a934efb"
+    },
+    {
+      "round": 1,
+      "target": 123,
+      "corner": 7351,
+      "source": 181,
+      "source_corner": 976,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 20,
+      "stabilizer_action": 0,
+      "scramble": "d6d863f6bced8368ad0da81"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 1619,
+      "source": 454,
+      "source_corner": 5634,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 199,
+      "stabilizer_action": 0,
+      "scramble": "36b6140715484382c9d0d0"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 3640,
+      "source": 435,
+      "source_corner": 10856,
+      "moves": [
+        15,
+        11
+      ],
+      "first_action": 203,
+      "stabilizer_action": 0,
+      "scramble": "3a0bfe7ea12c0c8e31a0a50"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 4510,
+      "source": 430,
+      "source_corner": 9952,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 199,
+      "stabilizer_action": 0,
+      "scramble": "31389020234f6b47ed89d21"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 6425,
+      "source": 430,
+      "source_corner": 10994,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 199,
+      "stabilizer_action": 0,
+      "scramble": "a561f8c85c69bcda01589d8"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 11213,
+      "source": 430,
+      "source_corner": 11248,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 199,
+      "stabilizer_action": 0,
+      "scramble": "39d2c9d0273d1a7530a510d"
+    },
+    {
+      "round": 1,
+      "target": 159,
+      "corner": 11323,
+      "source": 214,
+      "source_corner": 3586,
+      "moves": [
+        15,
+        1
+      ],
+      "first_action": 109,
+      "stabilizer_action": 0,
+      "scramble": "374f5fae4f1424e7dfbe3fc"
+    },
+    {
+      "round": 1,
+      "target": 162,
+      "corner": 2168,
+      "source": 436,
+      "source_corner": 6010,
+      "moves": [
+        15,
+        4
+      ],
+      "first_action": 64,
+      "stabilizer_action": 0,
+      "scramble": "3b739b1dfe4e768d853c6bf"
+    },
+    {
+      "round": 1,
+      "target": 162,
+      "corner": 2654,
+      "source": 158,
+      "source_corner": 10000,
+      "moves": [
+        3,
+        7
+      ],
+      "first_action": 239,
+      "stabilizer_action": 0,
+      "scramble": "3718c60635827e542e8a90a"
+    },
+    {
+      "round": 1,
+      "target": 162,
+      "corner": 6142,
+      "source": 14,
+      "source_corner": 10394,
+      "moves": [
+        13,
+        1
+      ],
+      "first_action": 109,
+      "stabilizer_action": 0,
+      "scramble": "3f4bd2cb5f48bca65b585a1"
+    },
+    {
+      "round": 1,
+      "target": 162,
+      "corner": 6756,
+      "source": 476,
+      "source_corner": 2556,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 199,
+      "stabilizer_action": 0,
+      "scramble": "3adf29b7a6c7e0360d28a82"
+    },
+    {
+      "round": 1,
+      "target": 162,
+      "corner": 8879,
+      "source": 436,
+      "source_corner": 1650,
+      "moves": [
+        15,
+        4
+      ],
+      "first_action": 64,
+      "stabilizer_action": 0,
+      "scramble": "35f1250c851658374656be3"
+    },
+    {
+      "round": 1,
+      "target": 164,
+      "corner": 1388,
+      "source": 453,
+      "source_corner": 661,
+      "moves": [
+        0,
+        15
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "3e7e9cab9dc2cf28415a5a"
+    },
+    {
+      "round": 1,
+      "target": 164,
+      "corner": 3316,
+      "source": 475,
+      "source_corner": 11244,
+      "moves": [
+        0,
+        7
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "2ac3d306c39c8c6b5376f34"
+    },
+    {
+      "round": 1,
+      "target": 164,
+      "corner": 3722,
+      "source": 430,
+      "source_corner": 11248,
+      "moves": [
+        11,
+        13
+      ],
+      "first_action": 405,
+      "stabilizer_action": 0,
+      "scramble": "3158415a8bf590bdfa0d9a5"
+    },
+    {
+      "round": 1,
+      "target": 164,
+      "corner": 6316,
+      "source": 430,
+      "source_corner": 9952,
+      "moves": [
+        11,
+        13
+      ],
+      "first_action": 405,
+      "stabilizer_action": 0,
+      "scramble": "39f21a8a8fc3e7cb6521589"
+    },
+    {
+      "round": 1,
+      "target": 164,
+      "corner": 9786,
+      "source": 475,
+      "source_corner": 10798,
+      "moves": [
+        0,
+        7
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "2a93090481b160a5f0d129d"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 720,
+      "source": 658,
+      "source_corner": 1809,
+      "moves": [
+        14,
+        8
+      ],
+      "first_action": 118,
+      "stabilizer_action": 0,
+      "scramble": "b8fc8c2c15c0cac0252952"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 2907,
+      "source": 650,
+      "source_corner": 4444,
+      "moves": [
+        14,
+        0
+      ],
+      "first_action": 116,
+      "stabilizer_action": 0,
+      "scramble": "b08be4749d1ad2dcfc63f"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 3645,
+      "source": 53,
+      "source_corner": 2896,
+      "moves": [
+        13,
+        12
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "bfb7b71529daf3f3d8d1d09"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 3816,
+      "source": 53,
+      "source_corner": 10567,
+      "moves": [
+        13,
+        12
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "a5b832dbfca524d2059da1"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 3830,
+      "source": 53,
+      "source_corner": 10618,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "b1fa7e81021a6f9509d298"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 4879,
+      "source": 53,
+      "source_corner": 1111,
+      "moves": [
+        13,
+        12
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "2971cd0ae584bfd0215a98"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 5337,
+      "source": 53,
+      "source_corner": 7902,
+      "moves": [
+        13,
+        12
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "bfb6f6a9ad1a5e76a5ada63"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 9495,
+      "source": 124,
+      "source_corner": 7839,
+      "moves": [
+        4,
+        13
+      ],
+      "first_action": 95,
+      "stabilizer_action": 0,
+      "scramble": "2a3e8128282693f858285a5"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 10599,
+      "source": 650,
+      "source_corner": 796,
+      "moves": [
+        14,
+        0
+      ],
+      "first_action": 116,
+      "stabilizer_action": 0,
+      "scramble": "b07834efe51d21a1676cb7"
+    },
+    {
+      "round": 1,
+      "target": 178,
+      "corner": 11443,
+      "source": 53,
+      "source_corner": 10909,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 97,
+      "stabilizer_action": 0,
+      "scramble": "bfb6792d9a59fe30a58ada"
+    },
+    {
+      "round": 1,
+      "target": 213,
+      "corner": 2379,
+      "source": 14,
+      "source_corner": 10394,
+      "moves": [
+        13,
+        15
+      ],
+      "first_action": 239,
+      "stabilizer_action": 0,
+      "scramble": "bd09f6897d0c98e2797c7e3"
+    },
+    {
+      "round": 1,
+      "target": 213,
+      "corner": 5471,
+      "source": 436,
+      "source_corner": 1650,
+      "moves": [
+        15,
+        8
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "b7d36748c7327c1502729a1"
+    },
+    {
+      "round": 1,
+      "target": 213,
+      "corner": 6026,
+      "source": 436,
+      "source_corner": 6010,
+      "moves": [
+        15,
+        8
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "b951b93fda0a52cfc71829d"
+    },
+    {
+      "round": 1,
+      "target": 213,
+      "corner": 6712,
+      "source": 158,
+      "source_corner": 10000,
+      "moves": [
+        3,
+        9
+      ],
+      "first_action": 109,
+      "stabilizer_action": 0,
+      "scramble": "b53c824217c65a706aceb4e"
+    },
+    {
+      "round": 1,
+      "target": 213,
+      "corner": 9394,
+      "source": 436,
+      "source_corner": 1528,
+      "moves": [
+        15,
+        8
+      ],
+      "first_action": 201,
+      "stabilizer_action": 0,
+      "scramble": "aed9abece9b01bca989890"
+    },
+    {
+      "round": 1,
+      "target": 214,
+      "corner": 5440,
+      "source": 435,
+      "source_corner": 10949,
+      "moves": [
+        8,
+        15
+      ],
+      "first_action": 216,
+      "stabilizer_action": 0,
+      "scramble": "76383567c35b74a67e376b"
+    },
+    {
+      "round": 1,
+      "target": 214,
+      "corner": 9340,
+      "source": 435,
+      "source_corner": 10773,
+      "moves": [
+        8,
+        15
+      ],
+      "first_action": 216,
+      "stabilizer_action": 0,
+      "scramble": "f60ce398c8e04b6564b7ef"
+    },
+    {
+      "round": 1,
+      "target": 214,
+      "corner": 11296,
+      "source": 435,
+      "source_corner": 10856,
+      "moves": [
+        15,
+        8
+      ],
+      "first_action": 216,
+      "stabilizer_action": 0,
+      "scramble": "f6c150d06fe2c2409f6c6bc"
+    },
+    {
+      "round": 1,
+      "target": 217,
+      "corner": 3604,
+      "source": 435,
+      "source_corner": 10856,
+      "moves": [
+        15,
+        0
+      ],
+      "first_action": 214,
+      "stabilizer_action": 0,
+      "scramble": "fc6d9818c74a6ae857c6c36"
+    },
+    {
+      "round": 1,
+      "target": 217,
+      "corner": 4484,
+      "source": 435,
+      "source_corner": 10773,
+      "moves": [
+        0,
+        15
+      ],
+      "first_action": 214,
+      "stabilizer_action": 0,
+      "scramble": "fc864b506048e3c9ce3f47"
+    },
+    {
+      "round": 1,
+      "target": 217,
+      "corner": 10420,
+      "source": 435,
+      "source_corner": 10949,
+      "moves": [
+        0,
+        15
+      ],
+      "first_action": 214,
+      "stabilizer_action": 0,
+      "scramble": "08cb0b9cf6b93fe2cf4bfc3"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 792,
+      "source": 117,
+      "source_corner": 1181,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 21,
+      "stabilizer_action": 0,
+      "scramble": "f951dfc609a813d25be473"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 851,
+      "source": 45,
+      "source_corner": 10783,
+      "moves": [
+        4,
+        13
+      ],
+      "first_action": 19,
+      "stabilizer_action": 0,
+      "scramble": "08754182d0a9c739d8201a5"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 3781,
+      "source": 45,
+      "source_corner": 10018,
+      "moves": [
+        13,
+        4
+      ],
+      "first_action": 19,
+      "stabilizer_action": 0,
+      "scramble": "08632da850bef38d895989"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 6554,
+      "source": 45,
+      "source_corner": 7832,
+      "moves": [
+        4,
+        13
+      ],
+      "first_action": 19,
+      "stabilizer_action": 0,
+      "scramble": "086c89a8a81a4ef3858d28a"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 9262,
+      "source": 45,
+      "source_corner": 2854,
+      "moves": [
+        13,
+        4
+      ],
+      "first_action": 19,
+      "stabilizer_action": 0,
+      "scramble": "fb7ec1ad95246fb8502d1a9"
+    },
+    {
+      "round": 1,
+      "target": 233,
+      "corner": 9446,
+      "source": 117,
+      "source_corner": 1698,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 21,
+      "stabilizer_action": 0,
+      "scramble": "8f88a820fcb0fa928173473"
+    },
+    {
+      "round": 1,
+      "target": 423,
+      "corner": 6331,
+      "source": 611,
+      "source_corner": 9277,
+      "moves": [
+        7,
+        8
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "fa9514d023edc8974ebfe7b"
+    },
+    {
+      "round": 1,
+      "target": 423,
+      "corner": 7076,
+      "source": 611,
+      "source_corner": 10965,
+      "moves": [
+        7,
+        8
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "f4148d71ac98937e0258d92"
+    },
+    {
+      "round": 1,
+      "target": 423,
+      "corner": 7316,
+      "source": 611,
+      "source_corner": 8966,
+      "moves": [
+        8,
+        3
+      ],
+      "first_action": 416,
+      "stabilizer_action": 0,
+      "scramble": "0ca43dc07ada57ea0e3ef64"
+    },
+    {
+      "round": 1,
+      "target": 423,
+      "corner": 10846,
+      "source": 611,
+      "source_corner": 7183,
+      "moves": [
+        8,
+        3
+      ],
+      "first_action": 416,
+      "stabilizer_action": 0,
+      "scramble": "0fa738f16a8a06ca1c3ce47"
+    },
+    {
+      "round": 1,
+      "target": 423,
+      "corner": 11198,
+      "source": 621,
+      "source_corner": 816,
+      "moves": [
+        14,
+        9
+      ],
+      "first_action": 116,
+      "stabilizer_action": 0,
+      "scramble": "7ec0e05e7098a93df474b6c"
+    },
+    {
+      "round": 1,
+      "target": 424,
+      "corner": 2334,
+      "source": 611,
+      "source_corner": 7183,
+      "moves": [
+        8,
+        11
+      ],
+      "first_action": 500,
+      "stabilizer_action": 0,
+      "scramble": "231be23dc121ac71d7e74fb"
+    },
+    {
+      "round": 1,
+      "target": 424,
+      "corner": 10427,
+      "source": 611,
+      "source_corner": 8966,
+      "moves": [
+        8,
+        11
+      ],
+      "first_action": 500,
+      "stabilizer_action": 0,
+      "scramble": "271fe07ab1018b41a4e43cf"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 4101,
+      "source": 662,
+      "source_corner": 246,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 395,
+      "stabilizer_action": 0,
+      "scramble": "174858ac7213d2e20d0d105"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 4308,
+      "source": 567,
+      "source_corner": 5907,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "ef28a4a4f3ca724f8d2d85"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 4484,
+      "source": 567,
+      "source_corner": 10816,
+      "moves": [
+        2,
+        14
+      ],
+      "first_action": 338,
+      "stabilizer_action": 0,
+      "scramble": "63a0462c92faf21ad7eb64f"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 6421,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        15
+      ],
+      "first_action": 429,
+      "stabilizer_action": 0,
+      "scramble": "6a53ebd6d7ca1f6dacef4f3"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 6997,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "6857bfd3d6c82e3d8cbe4e7"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 7220,
+      "source": 567,
+      "source_corner": 10816,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "e92471c81b9b109d3fe74b"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 7372,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        14
+      ],
+      "first_action": 338,
+      "stabilizer_action": 0,
+      "scramble": "6956fed7d3c90b7d9cfb4b6"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 10018,
+      "source": 567,
+      "source_corner": 9557,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "9a8b976fefa5a37247bcfec"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 10408,
+      "source": 567,
+      "source_corner": 9519,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "9e28efeda5e87cfb50a9051"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 11128,
+      "source": 567,
+      "source_corner": 437,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "9e82bc6af95a5bdfd3cf36c"
+    },
+    {
+      "round": 1,
+      "target": 425,
+      "corner": 11275,
+      "source": 567,
+      "source_corner": 457,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 48,
+      "stabilizer_action": 0,
+      "scramble": "906db1eaec6047c9c6c36f4"
+    },
+    {
+      "round": 1,
+      "target": 431,
+      "corner": 2304,
+      "source": 158,
+      "source_corner": 2252,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 225,
+      "stabilizer_action": 0,
+      "scramble": "0fed4656db1b8a3d3a1d90"
+    },
+    {
+      "round": 1,
+      "target": 431,
+      "corner": 2691,
+      "source": 14,
+      "source_corner": 7291,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 220,
+      "stabilizer_action": 0,
+      "scramble": "8437a89c10a704ef5021d25"
+    },
+    {
+      "round": 1,
+      "target": 431,
+      "corner": 6066,
+      "source": 14,
+      "source_corner": 10394,
+      "moves": [
+        12,
+        13
+      ],
+      "first_action": 220,
+      "stabilizer_action": 0,
+      "scramble": "8f29b6a9382f9ae5393f3e4"
+    },
+    {
+      "round": 1,
+      "target": 431,
+      "corner": 9719,
+      "source": 436,
+      "source_corner": 6010,
+      "moves": [
+        15,
+        10
+      ],
+      "first_action": 29,
+      "stabilizer_action": 0,
+      "scramble": "f901c94b8d2d05fbf31a598"
+    },
+    {
+      "round": 1,
+      "target": 431,
+      "corner": 9785,
+      "source": 158,
+      "source_corner": 10000,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 225,
+      "stabilizer_action": 0,
+      "scramble": "0f4fa57513f60d326dfec7e"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 729,
+      "source": 567,
+      "source_corner": 10816,
+      "moves": [
+        3,
+        2
+      ],
+      "first_action": 98,
+      "stabilizer_action": 0,
+      "scramble": "191dbf93094149812c76fb4"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 945,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        6
+      ],
+      "first_action": 243,
+      "stabilizer_action": 0,
+      "scramble": "61ae762f2c3184f21374b4e"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 1395,
+      "source": 567,
+      "source_corner": 5907,
+      "moves": [
+        3,
+        2
+      ],
+      "first_action": 98,
+      "stabilizer_action": 0,
+      "scramble": "197d05b5b7c35fdb702d20a"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 1400,
+      "source": 567,
+      "source_corner": 437,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 98,
+      "stabilizer_action": 0,
+      "scramble": "10d43e571a5a4272c37ce3"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 9037,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 98,
+      "stabilizer_action": 0,
+      "scramble": "60af472c2e30d6c20346b6f"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 9228,
+      "source": 662,
+      "source_corner": 8094,
+      "moves": [
+        4,
+        13
+      ],
+      "first_action": 331,
+      "stabilizer_action": 0,
+      "scramble": "970d8af8df2f93749895298"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 9576,
+      "source": 567,
+      "source_corner": 7909,
+      "moves": [
+        2,
+        7
+      ],
+      "first_action": 469,
+      "stabilizer_action": 0,
+      "scramble": "65ac642e2f3597e25367b7c"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 10079,
+      "source": 567,
+      "source_corner": 10816,
+      "moves": [
+        2,
+        6
+      ],
+      "first_action": 243,
+      "stabilizer_action": 0,
+      "scramble": "6c58bed31d757d952f64eb7"
+    },
+    {
+      "round": 1,
+      "target": 480,
+      "corner": 11444,
+      "source": 567,
+      "source_corner": 9519,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 98,
+      "stabilizer_action": 0,
+      "scramble": "1d067625a60f374a8518a9"
+    },
+    {
+      "round": 1,
+      "target": 489,
+      "corner": 4786,
+      "source": 498,
+      "source_corner": 6621,
+      "moves": [
+        1,
+        14
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "9814af9735b7b96259f6bcb"
+    },
+    {
+      "round": 1,
+      "target": 489,
+      "corner": 5121,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        14
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "97e079024f9fca52715a0d8"
+    },
+    {
+      "round": 1,
+      "target": 489,
+      "corner": 6069,
+      "source": 498,
+      "source_corner": 5878,
+      "moves": [
+        14,
+        1
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "640a3982650e5a651d25902"
+    },
+    {
+      "round": 1,
+      "target": 489,
+      "corner": 6227,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        14
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "9d07d8d6258b935fca8a50d"
+    },
+    {
+      "round": 1,
+      "target": 489,
+      "corner": 10973,
+      "source": 491,
+      "source_corner": 47,
+      "moves": [
+        1,
+        13
+      ],
+      "first_action": 45,
+      "stabilizer_action": 0,
+      "scramble": "967b60cd2c0dcfe2407c747"
+    },
+    {
+      "round": 1,
+      "target": 491,
+      "corner": 3969,
+      "source": 497,
+      "source_corner": 4778,
+      "moves": [
+        12,
+        5
+      ],
+      "first_action": 54,
+      "stabilizer_action": 0,
+      "scramble": "e3648bd7ecf2e53e0d2d0a0"
+    },
+    {
+      "round": 1,
+      "target": 491,
+      "corner": 4961,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        11
+      ],
+      "first_action": 431,
+      "stabilizer_action": 0,
+      "scramble": "1f48f58ae757629afd92810"
+    },
+    {
+      "round": 1,
+      "target": 491,
+      "corner": 5991,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        11
+      ],
+      "first_action": 431,
+      "stabilizer_action": 0,
+      "scramble": "118f101ca9035b976202981"
+    },
+    {
+      "round": 1,
+      "target": 491,
+      "corner": 8814,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        11
+      ],
+      "first_action": 431,
+      "stabilizer_action": 0,
+      "scramble": "17d3cfc34974879bc629259"
+    },
+    {
+      "round": 1,
+      "target": 493,
+      "corner": 665,
+      "source": 498,
+      "source_corner": 6621,
+      "moves": [
+        1,
+        6
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "b7bd60389c1813aec30a151"
+    },
+    {
+      "round": 1,
+      "target": 493,
+      "corner": 4399,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        6
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "b4f8474aec7139c05676cf4"
+    },
+    {
+      "round": 1,
+      "target": 493,
+      "corner": 5957,
+      "source": 516,
+      "source_corner": 6704,
+      "moves": [
+        5,
+        12
+      ],
+      "first_action": 25,
+      "stabilizer_action": 0,
+      "scramble": "b0fc1ca92641de4a4a18259"
+    },
+    {
+      "round": 1,
+      "target": 493,
+      "corner": 6436,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        6
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "b82f83fed03056ce8bc6f47"
+    },
+    {
+      "round": 1,
+      "target": 493,
+      "corner": 6513,
+      "source": 491,
+      "source_corner": 47,
+      "moves": [
+        1,
+        5
+      ],
+      "first_action": 431,
+      "stabilizer_action": 0,
+      "scramble": "ba81af54e5f4502edf858d8"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 3072,
+      "source": 510,
+      "source_corner": 5810,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "95675af51412fd9c7a059a"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 3470,
+      "source": 514,
+      "source_corner": 6054,
+      "moves": [
+        10,
+        11
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "60cdedb4ed0a1368747c634"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 3574,
+      "source": 514,
+      "source_corner": 6682,
+      "moves": [
+        11,
+        10
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "166b4b6582f43e1c9b2d9a"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 4394,
+      "source": 510,
+      "source_corner": 4064,
+      "moves": [
+        3,
+        9
+      ],
+      "first_action": 0,
+      "stabilizer_action": 0,
+      "scramble": "1524729f25351fadb7902d9"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 5414,
+      "source": 510,
+      "source_corner": 5726,
+      "moves": [
+        3,
+        10
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "69782cb2140e21fb5025058"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 5808,
+      "source": 510,
+      "source_corner": 2180,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "16ca1cfb684590148cbfcb6"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 5930,
+      "source": 514,
+      "source_corner": 6682,
+      "moves": [
+        11,
+        9
+      ],
+      "first_action": 0,
+      "stabilizer_action": 0,
+      "scramble": "133c6c3185f64b2eac59ad"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 5964,
+      "source": 510,
+      "source_corner": 4090,
+      "moves": [
+        3,
+        10
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "6970a47a7a5678a6981d8a5"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 6543,
+      "source": 514,
+      "source_corner": 5813,
+      "moves": [
+        10,
+        11
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "9efb848a73fb12495436cfc"
+    },
+    {
+      "round": 1,
+      "target": 495,
+      "corner": 10192,
+      "source": 510,
+      "source_corner": 6462,
+      "moves": [
+        10,
+        3
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "16a1ceb68bd83ce5381d02d"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 1719,
+      "source": 510,
+      "source_corner": 2180,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "1e359374e0ba189b034734e"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 2308,
+      "source": 514,
+      "source_corner": 6382,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "ece53db583edbe7e52951d8"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 3648,
+      "source": 510,
+      "source_corner": 3360,
+      "moves": [
+        3,
+        1
+      ],
+      "first_action": 25,
+      "stabilizer_action": 0,
+      "scramble": "19aefa57a9b9d7213f58a15"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 4584,
+      "source": 510,
+      "source_corner": 4090,
+      "moves": [
+        3,
+        2
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "ef85bf5f5aef05e109205a"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 4635,
+      "source": 514,
+      "source_corner": 6682,
+      "moves": [
+        11,
+        1
+      ],
+      "first_action": 25,
+      "stabilizer_action": 0,
+      "scramble": "1cc3e3c90a7eb4d653a152"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 6432,
+      "source": 510,
+      "source_corner": 6111,
+      "moves": [
+        3,
+        2
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "6740b05fc749db1abce373"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 6465,
+      "source": 510,
+      "source_corner": 5726,
+      "moves": [
+        3,
+        2
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "ef0d34d9b86d974a8da8a0"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 6555,
+      "source": 510,
+      "source_corner": 4064,
+      "moves": [
+        3,
+        1
+      ],
+      "first_action": 25,
+      "stabilizer_action": 0,
+      "scramble": "1adbfd17daca97524f18d21"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 9031,
+      "source": 510,
+      "source_corner": 6462,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "1e59364e0420c36ac0928d2"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 10279,
+      "source": 510,
+      "source_corner": 9636,
+      "moves": [
+        2,
+        3
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "6048e73ce5f95213c6fbc7e"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 10531,
+      "source": 514,
+      "source_corner": 1696,
+      "moves": [
+        2,
+        11
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "eca585283c3cbc709d02d01"
+    },
+    {
+      "round": 1,
+      "target": 496,
+      "corner": 10671,
+      "source": 514,
+      "source_corner": 6682,
+      "moves": [
+        11,
+        2
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "1ee4b4ea0d7bc69314d215"
+    },
+    {
+      "round": 1,
+      "target": 497,
+      "corner": 4783,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        10
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "54f8474aec7139c05676cf4"
+    },
+    {
+      "round": 1,
+      "target": 497,
+      "corner": 6331,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        10
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "50b1a8a12c02f0c9a56c63c"
+    },
+    {
+      "round": 1,
+      "target": 498,
+      "corner": 5881,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        9
+      ],
+      "first_action": 0,
+      "stabilizer_action": 0,
+      "scramble": "13f83739cb756db02474bf3"
+    },
+    {
+      "round": 1,
+      "target": 501,
+      "corner": 5854,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        2
+      ],
+      "first_action": 44,
+      "stabilizer_action": 0,
+      "scramble": "d0b1a8a12c02f0c9a56c63c"
+    },
+    {
+      "round": 1,
+      "target": 503,
+      "corner": 2325,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        3
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "5f1b676be5fe0f536ca5a95"
+    },
+    {
+      "round": 1,
+      "target": 503,
+      "corner": 5527,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        3
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "57e079024f9fca52715a0d8"
+    },
+    {
+      "round": 1,
+      "target": 503,
+      "corner": 6589,
+      "source": 506,
+      "source_corner": 6565,
+      "moves": [
+        15,
+        3
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "5d07d8d6258b935fca8a50d"
+    },
+    {
+      "round": 1,
+      "target": 506,
+      "corner": 1773,
+      "source": 513,
+      "source_corner": 1523,
+      "moves": [
+        7,
+        8
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "78bf13db572c95f9b82101d"
+    },
+    {
+      "round": 1,
+      "target": 506,
+      "corner": 6032,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        7
+      ],
+      "first_action": 0,
+      "stabilizer_action": 0,
+      "scramble": "f81f86fca06024bc8eb4f37"
+    },
+    {
+      "round": 1,
+      "target": 506,
+      "corner": 6035,
+      "source": 516,
+      "source_corner": 6704,
+      "moves": [
+        5,
+        15
+      ],
+      "first_action": 45,
+      "stabilizer_action": 0,
+      "scramble": "f0fb5b9d1435ac39395812d"
+    },
+    {
+      "round": 1,
+      "target": 508,
+      "corner": 6108,
+      "source": 498,
+      "source_corner": 6256,
+      "moves": [
+        1,
+        15
+      ],
+      "first_action": 467,
+      "stabilizer_action": 0,
+      "scramble": "f0a70b7418b89c64036c7ef"
+    },
+    {
+      "round": 1,
+      "target": 508,
+      "corner": 6119,
+      "source": 516,
+      "source_corner": 6704,
+      "moves": [
+        5,
+        7
+      ],
+      "first_action": 452,
+      "stabilizer_action": 0,
+      "scramble": "f876d625aced14e2e2d0a95"
+    },
+    {
+      "round": 1,
+      "target": 508,
+      "corner": 10259,
+      "source": 511,
+      "source_corner": 10071,
+      "moves": [
+        7,
+        8
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "067ae56df942d72609a8a5"
+    },
+    {
+      "round": 1,
+      "target": 511,
+      "corner": 6295,
+      "source": 516,
+      "source_corner": 6704,
+      "moves": [
+        5,
+        0
+      ],
+      "first_action": 384,
+      "stabilizer_action": 0,
+      "scramble": "778939cb4213ea1c1c3f46b"
+    },
+    {
+      "round": 1,
+      "target": 511,
+      "corner": 9220,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        8
+      ],
+      "first_action": 431,
+      "stabilizer_action": 0,
+      "scramble": "77d3cfc34974879bc629259"
+    },
+    {
+      "round": 1,
+      "target": 513,
+      "corner": 2176,
+      "source": 498,
+      "source_corner": 2790,
+      "moves": [
+        1,
+        0
+      ],
+      "first_action": 246,
+      "stabilizer_action": 0,
+      "scramble": "7f1b676be5fe0f536ca5a95"
+    },
+    {
+      "round": 1,
+      "target": 513,
+      "corner": 6297,
+      "source": 516,
+      "source_corner": 6704,
+      "moves": [
+        5,
+        8
+      ],
+      "first_action": 54,
+      "stabilizer_action": 0,
+      "scramble": "7f05b563eadb42d6d6b7ec3"
+    }
+  ],
+  "seconds": 124.915,
+  "scope": "Conditional on frozen pre-direct seeds and 50 assumed complete families; two sequential prefix transfers only. No global coverage claim."
+}

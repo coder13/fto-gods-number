@@ -1,0 +1,41 @@
+{
+  "scope": "Cross-body positive-only splice. One canonical transporter per meeting; donor samples and cuts are bounded. No global credit.",
+  "target_rows": 8691,
+  "donors": [
+    {
+      "available": 5799,
+      "selected": 5799
+    },
+    {
+      "available": 5069,
+      "selected": 5069
+    },
+    {
+      "available": 5801,
+      "selected": 5801
+    }
+  ],
+  "cuts": [
+    8,
+    11,
+    14
+  ],
+  "matched_target_meetings": 5571,
+  "pairs": 6326,
+  "joined": 2039,
+  "known": 1942,
+  "novel": 97,
+  "seconds": {
+    "prepare": 21.206313791000866,
+    "join": 12.945799749999424,
+    "dual_verify": 1.4046669999988808,
+    "total": 35.56018933300038
+  },
+  "target_sha256": "e5709949b22bd2940bd8f047f18a956ad1cf1f1de4073e3497b1270d3a4abab0",
+  "donor_sha256": [
+    "98c50db84825f68486a47a2d9e10f27a2bc44590afa82f7eb737fd56a2bd5114",
+    "e408b2f6ce0e8f80aa874fdd52e60ae1368338cb79ab82f14683db1aabcd718b",
+    "5360dd7693652ab747b901fc338a738d77345e0b882e41c846537a600420e998"
+  ],
+  "evidence_sha256": "6b0458ec14f68b5d7f8a3134dd272d67019485de4f9e3d486fd20f102b4d6aa1"
+}

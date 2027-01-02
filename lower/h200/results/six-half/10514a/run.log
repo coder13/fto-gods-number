@@ -1,0 +1,18 @@
+K0 graph 208696 fixed 960 setup_s 12.3489
+shell 1 rows 2 elapsed_s 12.3757
+shell 2 rows 11 elapsed_s 12.3938
+shell 3 rows 112 elapsed_s 12.4147
+shell 4 rows 1450 elapsed_s 12.4299
+shell 5 rows 18682 elapsed_s 12.4521
+shell 6 rows 240543 elapsed_s 12.4771
+shell 7 rows 3091712 elapsed_s 12.564
+shell 8 rows 39702508 elapsed_s 14.3445
+positive samples 896 of 207151 offset 0
+done 64 elapsed_s 34.5091
+done 128 elapsed_s 49.1465
+done 192 elapsed_s 57.6833
+done 256 elapsed_s 67.2067
+done 320 elapsed_s 76.7693
+candidate 0 edge 102320 elapsed_s 77.0659
+pruned builds 654087297 probes 2064934082
+tasks 323 builds 725902277 probes 2237056850 qualified 10916655 elapsed_s 77.1027

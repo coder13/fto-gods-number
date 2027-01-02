@@ -1,0 +1,14 @@
+edge quotient 52600 setup_s 2.1434
+both target controls passed
+radius 0 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 2.14579
+radius 1 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 2.14652
+radius 2 states 6 shared probes 0 hits31 0 hits32 0 elapsed_s 2.14722
+radius 3 states 56 shared probes 0 hits31 0 hits32 0 elapsed_s 2.14788
+radius 4 states 726 shared probes 0 hits31 0 hits32 0 elapsed_s 2.14894
+radius 5 states 9341 shared probes 1058 hits31 0 hits32 0 elapsed_s 2.1516
+radius 6 states 120275 shared probes 166493 hits31 0 hits32 0 elapsed_s 2.16608
+radius 7 states 1545862 shared probes 10513247 hits31 0 hits32 0 elapsed_s 2.35926
+radius 8 states 19851275 shared probes 176657957 hits31 0 hits32 0 elapsed_s 5.40109
+radius 9 states 254942325 shared probes 2253821059 hits31 0 hits32 0 elapsed_s 25.4475
+successor comparisons 2141158128 hits31 0 hits32 0 elapsed_s 62.3654
+full rows agree through radius 4 790

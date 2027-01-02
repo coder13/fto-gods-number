@@ -1,0 +1,16 @@
+{
+  "scope": "Physical center-only replay. Source slices are assumed available at the remaining move budget; edges and corners are unrestricted.",
+  "source_ranks": [
+    2646,
+    3258
+  ],
+  "source_palettes": [
+    "2b282b2b2a272a2a28282727",
+    "2a282a2a2b272b2b28282727"
+  ],
+  "checked": 864,
+  "tail_cost_hist": {
+    "1": 864
+  },
+  "seconds": 0.7969716250008787
+}

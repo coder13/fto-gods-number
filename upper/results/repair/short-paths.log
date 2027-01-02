@@ -1,0 +1,125 @@
+Wed Dec 30 11:56:24 MST 2026
+short rank path counts capped at 255
+rank 1 projections 19260 elapsed 20.4955
+level 1 capped paths <= 1 projections 18816
+level 1 capped paths <= 2 projections 19248
+level 1 capped paths <= 3 projections 19248
+level 1 capped paths <= 4 projections 19248
+level 1 capped paths <= 8 projections 19260
+level 1 capped paths <= 16 projections 19260
+level 1 capped paths <= 32 projections 19260
+level 1 capped paths <= 64 projections 19260
+level 1 capped paths <= 128 projections 19260
+level 1 capped paths <= 254 projections 19260
+level 1 capped paths <= 255 projections 19260
+rank 2 projections 227664 elapsed 20.6315
+level 2 capped paths <= 1 projections 221184
+level 2 capped paths <= 2 projections 227232
+level 2 capped paths <= 3 projections 227232
+level 2 capped paths <= 4 projections 227664
+level 2 capped paths <= 8 projections 227664
+level 2 capped paths <= 16 projections 227664
+level 2 capped paths <= 32 projections 227664
+level 2 capped paths <= 64 projections 227664
+level 2 capped paths <= 128 projections 227664
+level 2 capped paths <= 254 projections 227664
+level 2 capped paths <= 255 projections 227664
+rank 3 projections 2460564 elapsed 20.7648
+level 3 capped paths <= 1 projections 1981152
+level 3 capped paths <= 2 projections 2429712
+level 3 capped paths <= 3 projections 2441232
+level 3 capped paths <= 4 projections 2457648
+level 3 capped paths <= 8 projections 2460240
+level 3 capped paths <= 16 projections 2460564
+level 3 capped paths <= 32 projections 2460564
+level 3 capped paths <= 64 projections 2460564
+level 3 capped paths <= 128 projections 2460564
+level 3 capped paths <= 254 projections 2460564
+level 3 capped paths <= 255 projections 2460564
+rank 4 projections 26908488 elapsed 20.9048
+level 4 capped paths <= 1 projections 19144224
+level 4 capped paths <= 2 projections 24416064
+level 4 capped paths <= 3 projections 26495232
+level 4 capped paths <= 4 projections 26671632
+level 4 capped paths <= 8 projections 26889000
+level 4 capped paths <= 16 projections 26905896
+level 4 capped paths <= 32 projections 26908488
+level 4 capped paths <= 64 projections 26908488
+level 4 capped paths <= 128 projections 26908488
+level 4 capped paths <= 254 projections 26908488
+level 4 capped paths <= 255 projections 26908488
+rank 5 projections 292569888 elapsed 21.2626
+level 5 capped paths <= 1 projections 178463808
+level 5 capped paths <= 2 projections 250034256
+level 5 capped paths <= 3 projections 274485072
+level 5 capped paths <= 4 projections 282976392
+level 5 capped paths <= 8 projections 291900480
+level 5 capped paths <= 16 projections 292498464
+level 5 capped paths <= 32 projections 292569888
+level 5 capped paths <= 64 projections 292569888
+level 5 capped paths <= 128 projections 292569888
+level 5 capped paths <= 254 projections 292569888
+level 5 capped paths <= 255 projections 292569888
+rank 6 projections 3143480040 elapsed 23.1873
+level 6 capped paths <= 1 projections 1626230016
+level 6 capped paths <= 2 projections 2460417264
+level 6 capped paths <= 3 projections 2805701616
+level 6 capped paths <= 4 projections 2957679648
+level 6 capped paths <= 8 projections 3102405024
+level 6 capped paths <= 16 projections 3139195536
+level 6 capped paths <= 32 projections 3143174760
+level 6 capped paths <= 64 projections 3143445768
+level 6 capped paths <= 128 projections 3143480040
+level 6 capped paths <= 254 projections 3143480040
+level 6 capped paths <= 255 projections 3143480040
+rank 7 projections 32413430364 elapsed 36.2095
+level 7 capped paths <= 1 projections 13872087360
+level 7 capped paths <= 2 projections 22698441504
+level 7 capped paths <= 3 projections 26721004992
+level 7 capped paths <= 4 projections 28947429744
+level 7 capped paths <= 8 projections 31432311072
+level 7 capped paths <= 16 projections 32273215200
+level 7 capped paths <= 32 projections 32389727940
+level 7 capped paths <= 64 projections 32412211188
+level 7 capped paths <= 128 projections 32413418556
+level 7 capped paths <= 254 projections 32413430076
+level 7 capped paths <= 255 projections 32413430364
+rank 8 projections 268017331068 elapsed 84.8463
+level 8 capped paths <= 1 projections 81559005120
+level 8 capped paths <= 2 projections 146897859168
+level 8 capped paths <= 3 projections 183457508256
+level 8 capped paths <= 4 projections 208953550872
+level 8 capped paths <= 8 projections 246285038556
+level 8 capped paths <= 16 projections 263168601636
+level 8 capped paths <= 32 projections 267205510260
+level 8 capped paths <= 64 projections 267951469200
+level 8 capped paths <= 128 projections 268015282056
+level 8 capped paths <= 254 projections 268017317784
+level 8 capped paths <= 255 projections 268017331068
+rank 9 projections 715014740676 elapsed 170.634
+level 9 capped paths <= 1 projections 49385299392
+level 9 capped paths <= 2 projections 108299566656
+level 9 capped paths <= 3 projections 163100338944
+level 9 capped paths <= 4 projections 217072241592
+level 9 capped paths <= 8 projections 384760603044
+level 9 capped paths <= 16 projections 567865329540
+level 9 capped paths <= 32 projections 678632957532
+level 9 capped paths <= 64 projections 710846655720
+level 9 capped paths <= 128 projections 714786320076
+level 9 capped paths <= 254 projections 715009725360
+level 9 capped paths <= 255 projections 715014740676
+rank 10 projections 73922100012 elapsed 189.607
+level 10 capped paths <= 1 projections 14688
+level 10 capped paths <= 2 projections 68976
+level 10 capped paths <= 3 projections 180912
+level 10 capped paths <= 4 projections 415128
+level 10 capped paths <= 8 projections 4905240
+level 10 capped paths <= 16 projections 98839500
+level 10 capped paths <= 32 projections 2114540916
+level 10 capped paths <= 64 projections 21640239576
+level 10 capped paths <= 128 projections 61616529492
+level 10 capped paths <= 254 projections 73498219704
+level 10 capped paths <= 255 projections 73922100012
+nice -n 10 ./short-count --short-paths "$p"/short.bin 7 "$p"/paths10.bin  1174.18s user 2.69s system 609% cpu 3:13.04 total
+rc=0
+Wed Dec 30 11:59:37 MST 2026

@@ -1,0 +1,38 @@
+{
+  "samples": [
+    {
+      "runs": 1,
+      "samples": 48,
+      "rotated_positive": 24
+    },
+    {
+      "runs": 2,
+      "samples": 48,
+      "rotated_positive": 24
+    },
+    {
+      "runs": 3,
+      "samples": 48,
+      "rotated_positive": 27
+    },
+    {
+      "runs": 4,
+      "samples": 48,
+      "rotated_positive": 46
+    },
+    {
+      "runs": 5,
+      "samples": 48,
+      "rotated_positive": 48
+    },
+    {
+      "runs": 6,
+      "samples": 8,
+      "rotated_positive": 8
+    }
+  ],
+  "seconds": 2.1058302080491558
+}
+real 2.17
+user 2.05
+sys 0.07

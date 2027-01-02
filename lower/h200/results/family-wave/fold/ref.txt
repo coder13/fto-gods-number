@@ -1,0 +1,65 @@
+setup 0.197211
+lane 0 stage 0 blocks 12345151 entries 12855170 pairs 281258 mixed 39926 mixed_done 28458 direct 44723 combined 82708 complete 127431 gaps 28029865987 digest 1840448142165533555
+lane 0 stage 1 blocks 12345151 entries 12855170 pairs 207558 mixed 36273 mixed_done 25718 direct 741142 combined 74949 complete 816091 gaps 24843067136 digest 10348306049645439473
+lane 0 stage 2 blocks 12345151 entries 12855170 pairs 196384 mixed 59953 mixed_done 43866 direct 959442 combined 99455 complete 1058897 gaps 21103526297 digest 13356908501626828799
+replay 2.24686 elapsed 5.32259
+lane 1 stage 0 blocks 12291641 entries 12855170 pairs 276052 mixed 41862 mixed_done 29491 direct 44779 combined 94285 complete 139064 gaps 27898578262 digest 12818799944119626178
+lane 1 stage 1 blocks 12291641 entries 12855170 pairs 203811 mixed 36928 mixed_done 25776 direct 828028 combined 77074 complete 905102 gaps 24633701005 digest 8230459502178318731
+lane 1 stage 2 blocks 12291641 entries 12855170 pairs 194421 mixed 66499 mixed_done 49460 direct 1036183 combined 106777 complete 1142960 gaps 21193056855 digest 2797949340536489096
+replay 2.18443 elapsed 5.47026
+lane 2 stage 0 blocks 12313145 entries 12855170 pairs 274345 mixed 40424 mixed_done 27765 direct 44648 combined 88578 complete 133226 gaps 27962100472 digest 2146107827994161202
+lane 2 stage 1 blocks 12313145 entries 12855170 pairs 207687 mixed 36945 mixed_done 25277 direct 720629 combined 80524 complete 801153 gaps 25003560011 digest 8569078599005685473
+lane 2 stage 2 blocks 12313145 entries 12855170 pairs 196906 mixed 64364 mixed_done 46292 direct 887542 combined 106887 complete 994429 gaps 21956618784 digest 822452094198183389
+replay 2.1919 elapsed 5.60458
+lane 3 stage 0 blocks 12372083 entries 12855170 pairs 254688 mixed 36999 mixed_done 24060 direct 45053 combined 77738 complete 122791 gaps 28141807094 digest 4294624726020447838
+lane 3 stage 1 blocks 12372083 entries 12855170 pairs 189576 mixed 34333 mixed_done 22360 direct 594368 combined 73874 complete 668242 gaps 25379439137 digest 5070965958047917493
+lane 3 stage 2 blocks 12372083 entries 12855170 pairs 180201 mixed 56891 mixed_done 39627 direct 817968 combined 97677 complete 915645 gaps 21721413595 digest 13931691956664596196
+replay 2.33266 elapsed 5.52915
+lane 4 stage 0 blocks 12337670 entries 12855170 pairs 287487 mixed 38136 mixed_done 26960 direct 44785 combined 82817 complete 127602 gaps 27990948592 digest 4933690642588646474
+lane 4 stage 1 blocks 12337670 entries 12855170 pairs 200579 mixed 35709 mixed_done 25482 direct 751939 combined 72292 complete 824231 gaps 24889268274 digest 8700550669634598060
+lane 4 stage 2 blocks 12337670 entries 12855170 pairs 191949 mixed 61235 mixed_done 45123 direct 987652 combined 98536 complete 1086188 gaps 21147135384 digest 17925981981232628539
+replay 3.06562 elapsed 6.35953
+lane 5 stage 0 blocks 12311327 entries 12855170 pairs 284393 mixed 41386 mixed_done 29869 direct 44538 combined 88045 complete 132583 gaps 27932594253 digest 8086133176896757140
+lane 5 stage 1 blocks 12311327 entries 12855170 pairs 209367 mixed 37520 mixed_done 27186 direct 724227 combined 84363 complete 808590 gaps 24628215812 digest 10195338821564660931
+lane 5 stage 2 blocks 12311327 entries 12855170 pairs 198327 mixed 61812 mixed_done 46418 direct 942102 combined 110685 complete 1052787 gaps 21193869527 digest 2589204765401195373
+replay 2.6081 elapsed 6.25384
+lane 6 stage 0 blocks 12276206 entries 12855170 pairs 292713 mixed 38343 mixed_done 25956 direct 44230 combined 88665 complete 132895 gaps 27830797538 digest 8664214068344865773
+lane 6 stage 1 blocks 12276206 entries 12855170 pairs 207943 mixed 34959 mixed_done 23530 direct 643397 combined 77029 complete 720426 gaps 24991889518 digest 7066834489201295720
+lane 6 stage 2 blocks 12276206 entries 12855170 pairs 198109 mixed 63048 mixed_done 45443 direct 814930 combined 104896 complete 919826 gaps 21945881824 digest 9770395482694950642
+replay 2.4978 elapsed 5.96035
+lane 7 stage 0 blocks 12313017 entries 12855170 pairs 279033 mixed 42245 mixed_done 29503 direct 44878 combined 86868 complete 131746 gaps 27954774899 digest 3235223573387165151
+lane 7 stage 1 blocks 12313017 entries 12855170 pairs 199441 mixed 39782 mixed_done 27927 direct 679644 combined 75668 complete 755312 gaps 25307864526 digest 18144574701773940400
+lane 7 stage 2 blocks 12313017 entries 12855170 pairs 188681 mixed 61089 mixed_done 44427 direct 899539 combined 99999 complete 999538 gaps 21660578221 digest 4325953164515140425
+replay 2.59981 elapsed 6.04047
+lane 0 stage 0 blocks 16608494 entries 17135684 pairs 286370 mixed 47206 mixed_done 34224 direct 100416 combined 93458 complete 193874 gaps 37521879450 digest 7120236226477605610
+lane 0 stage 1 blocks 16608494 entries 17135684 pairs 218913 mixed 42000 mixed_done 31022 direct 999771 combined 93681 complete 1093452 gaps 33096496730 digest 3548669989794399507
+lane 0 stage 2 blocks 16608494 entries 17135684 pairs 208231 mixed 61961 mixed_done 47330 direct 1220341 combined 111437 complete 1331778 gaps 29963996078 digest 8232150954518963833
+replay 4.06564 elapsed 8.53843
+lane 1 stage 0 blocks 16531628 entries 17135684 pairs 315415 mixed 49888 mixed_done 35406 direct 100128 combined 102121 complete 202249 gaps 37282279913 digest 4643416246103417152
+lane 1 stage 1 blocks 16531628 entries 17135684 pairs 241904 mixed 44270 mixed_done 31442 direct 970750 combined 106016 complete 1076766 gaps 32273095373 digest 6045520894899620779
+lane 1 stage 2 blocks 16531628 entries 17135684 pairs 225483 mixed 63634 mixed_done 46510 direct 1213626 combined 115020 complete 1328646 gaps 29065171529 digest 9825715963182480677
+replay 3.62353 elapsed 7.86371
+lane 2 stage 0 blocks 16332576 entries 17135684 pairs 330556 mixed 48236 mixed_done 34934 direct 98052 combined 104624 complete 202676 gaps 36797571575 digest 46864466624409191
+lane 2 stage 1 blocks 16332576 entries 17135684 pairs 210133 mixed 36240 mixed_done 27323 direct 1819760 combined 81323 complete 1901083 gaps 30698607757 digest 15317878362061954076
+lane 2 stage 2 blocks 16332576 entries 17135684 pairs 200885 mixed 61170 mixed_done 47110 direct 2022153 combined 107106 complete 2129259 gaps 27272920232 digest 13668923601937691736
+replay 3.62893 elapsed 8.2856
+lane 3 stage 0 blocks 16340364 entries 17135684 pairs 346826 mixed 49671 mixed_done 37553 direct 97754 combined 117885 complete 215639 gaps 36751286434 digest 17022559677189679953
+lane 3 stage 1 blocks 16340364 entries 17135684 pairs 242057 mixed 43389 mixed_done 32874 direct 1151456 combined 94055 complete 1245511 gaps 32048470254 digest 9248741705464394200
+lane 3 stage 2 blocks 16340364 entries 17135684 pairs 229655 mixed 69091 mixed_done 54108 direct 1465588 combined 120829 complete 1586417 gaps 27778984318 digest 10738819177775300169
+replay 3.54792 elapsed 8.40728
+lane 4 stage 0 blocks 16481062 entries 17135684 pairs 296024 mixed 46269 mixed_done 34241 direct 99466 combined 99343 complete 198809 gaps 37197857991 digest 11870398699633127764
+lane 4 stage 1 blocks 16481062 entries 17135684 pairs 207074 mixed 42742 mixed_done 31790 direct 1117390 combined 77316 complete 1194706 gaps 33117511422 digest 1242336464459350470
+lane 4 stage 2 blocks 16481062 entries 17135684 pairs 199066 mixed 64251 mixed_done 49544 direct 1286254 combined 101395 complete 1387649 gaps 29990357636 digest 10399402616072106672
+replay 3.69863 elapsed 8.45212
+lane 5 stage 0 blocks 16263308 entries 17135684 pairs 385204 mixed 48173 mixed_done 34537 direct 96791 combined 112168 complete 208959 gaps 36498130909 digest 6093120895322706211
+lane 5 stage 1 blocks 16263308 entries 17135684 pairs 219831 mixed 44472 mixed_done 31983 direct 1313065 combined 79086 complete 1392151 gaps 32264544776 digest 877136917839718945
+lane 5 stage 2 blocks 16263308 entries 17135684 pairs 213063 mixed 66231 mixed_done 49366 direct 1503658 combined 103901 complete 1607559 gaps 29066220630 digest 7450985479534098076
+replay 3.71575 elapsed 8.17593
+lane 6 stage 0 blocks 16443763 entries 17135684 pairs 347600 mixed 49263 mixed_done 37936 direct 99436 combined 113070 complete 212506 gaps 36992488120 digest 18287097420994944445
+lane 6 stage 1 blocks 16443763 entries 17135684 pairs 233764 mixed 38617 mixed_done 29225 direct 1294311 combined 106515 complete 1400826 gaps 30681419991 digest 4347608175610514152
+lane 6 stage 2 blocks 16443763 entries 17135684 pairs 220257 mixed 60321 mixed_done 47004 direct 1555951 combined 122097 complete 1678048 gaps 27240744514 digest 17943674169712298679
+replay 4.02209 elapsed 9.07969
+lane 7 stage 0 blocks 16472878 entries 17135684 pairs 334961 mixed 53285 mixed_done 39603 direct 99936 combined 112942 complete 212878 gaps 37095704660 digest 7983543245211919341
+lane 7 stage 1 blocks 16472878 entries 17135684 pairs 237238 mixed 42919 mixed_done 32444 direct 1246901 combined 102396 complete 1349297 gaps 32122168007 digest 1494448390863053435
+lane 7 stage 2 blocks 16472878 entries 17135684 pairs 222791 mixed 67315 mixed_done 52983 direct 1579421 combined 121632 complete 1701053 gaps 27843505131 digest 8960399955690435561
+replay 4.67709 elapsed 10.7509

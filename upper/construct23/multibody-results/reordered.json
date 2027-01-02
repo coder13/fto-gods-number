@@ -1,0 +1,13 @@
+{
+  "middle_projections": 97,
+  "inner_words": 423,
+  "labelled_body_fixed": 145,
+  "valid_reversed_pairs": 20775,
+  "old_states_per_outer": 41031,
+  "reversed_states_per_outer": 20775,
+  "additional_per_outer": 5214,
+  "additional_with_17_distinct_outer_edges": 88638,
+  "additional_over_wide_and_depth_three": 88638,
+  "seconds": 0.222,
+  "scope": "Fixed solved frame, same middle word and body-preserving reversed words only. Distinct middle bodies and outer edges use the existing Lean separation certificates. Other global inventories and symmetry are unreconciled."
+}

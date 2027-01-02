@@ -1,0 +1,4 @@
+matched 132710400 relative corners
+ring 21 keys [0,369600) budget 22 input 1
+depth 9 covered 0 open 1 possible 1348272 cpu_checked 0 hits_replayed 0 seconds 0.0505767
+depth 10 covered 0 open 1 possible 9034832 cpu_checked 0 hits_replayed 0 seconds 0.262257

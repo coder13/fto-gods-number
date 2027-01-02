@@ -1,0 +1,348 @@
+{
+  "union_audit": {
+    "independent": {
+      "bodies": 8192,
+      "seen": 0,
+      "proven": 0,
+      "repeated_list_new": 0,
+      "reverse_equal": true,
+      "events": [
+        {
+          "source": "0000-0",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-1",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-2",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-3",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-0",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-1",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-2",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-3",
+          "new_seen": 0,
+          "new_proven": 0
+        }
+      ]
+    },
+    "producer": {
+      "bodies": 8192,
+      "seen": 0,
+      "proven": 0,
+      "repeated_list_new": 0,
+      "reverse_equal": true,
+      "events": [
+        {
+          "source": "0000-0",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-1",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-2",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-3",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-0",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-1",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-2",
+          "new_seen": 0,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-3",
+          "new_seen": 0,
+          "new_proven": 0
+        }
+      ]
+    },
+    "known_touched_controls": {
+      "bodies": 32,
+      "seen": 32,
+      "proven": 17,
+      "repeated_list_new": 0,
+      "reverse_equal": true,
+      "events": [
+        {
+          "source": "0000-0",
+          "new_seen": 5,
+          "new_proven": 0
+        },
+        {
+          "source": "0000-1",
+          "new_seen": 2,
+          "new_proven": 2
+        },
+        {
+          "source": "0000-2",
+          "new_seen": 8,
+          "new_proven": 6
+        },
+        {
+          "source": "0000-3",
+          "new_seen": 3,
+          "new_proven": 2
+        },
+        {
+          "source": "0001-0",
+          "new_seen": 4,
+          "new_proven": 0
+        },
+        {
+          "source": "0001-1",
+          "new_seen": 1,
+          "new_proven": 1
+        },
+        {
+          "source": "0001-2",
+          "new_seen": 6,
+          "new_proven": 4
+        },
+        {
+          "source": "0001-3",
+          "new_seen": 3,
+          "new_proven": 2
+        }
+      ]
+    }
+  },
+  "seed": 3225611520,
+  "input_sha256": "e651b62e9ce382cfc141ef5ac7ac43c165598690a5f4a2d820f8263f08e6926f",
+  "producer_keys": 1180,
+  "independent": {
+    "edges": 32,
+    "body_pairs": 8192,
+    "corner_capacity": 94371840,
+    "occupied_edges": 0,
+    "occupied_bodies": 0,
+    "seen": 0,
+    "proven": 0,
+    "unknown": 94371840,
+    "mask_bytes_each": 11796480,
+    "manifest_sha256": "07068a99b632b3fa0308242c151f14f94bb2aa0bf89a5a046d54e76ca53f2a54",
+    "seen_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+    "proven_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff"
+  },
+  "producer_selected": {
+    "edges": 32,
+    "body_pairs": 8192,
+    "corner_capacity": 94371840,
+    "occupied_edges": 32,
+    "occupied_bodies": 0,
+    "seen": 0,
+    "proven": 0,
+    "unknown": 94371840,
+    "mask_bytes_each": 11796480,
+    "manifest_sha256": "ee823a198687eb975d94354e743be4e7efc6e11d6c198b7d6fb9bda69a530729",
+    "seen_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+    "proven_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff"
+  },
+  "occupied_controls": [
+    [
+      "18191c1d1b1e211a1f2322202425252426252624292a282a27272b2929262a282b2b2728",
+      10355,
+      "proven"
+    ],
+    [
+      "18191a21231f201d1c221b1e242626292524292529282b282b28272425262a2a2b2a2727",
+      8100,
+      "proven"
+    ],
+    [
+      "18191a1b1d1e1c22211f2320292524292625262624272a2728282b252924282b2b2a272a",
+      1789,
+      "unknown"
+    ],
+    [
+      "18191f2021221a1c231b1d1e242429252526262624282a2a2b2b2a2925292b2827282727",
+      3318,
+      "unknown"
+    ],
+    [
+      "18191f201b21221a1d1e231c2425292425252629262a2b282b2727292426282b27282a2a",
+      9673,
+      "unknown"
+    ],
+    [
+      "181a191f221c1b1e1d2023212525242929242626292b2a272728282524262b2b2a272a28",
+      3278,
+      "unknown"
+    ],
+    [
+      "18191f20221a1d1c1b1e23212426242929262425252a2a2b2b2b272926252827272a2828",
+      4558,
+      "unknown"
+    ],
+    [
+      "18191e201d211f1a221b231c2429292625252524292b282a2827272624262b2a2a27282b",
+      8175,
+      "unknown"
+    ],
+    [
+      "181a1b21191e1d22201f231c242429242526292625272b2a2b2a2a292526282827282b27",
+      1640,
+      "unknown"
+    ],
+    [
+      "18191c1f1a1b2021221d1e2324252524292926292428282b272a2b252626282a2a27272b",
+      2807,
+      "proven"
+    ],
+    [
+      "181a191e1b1c1d1f222123202525292624292424252a2b28272a272926262a282b282b27",
+      8954,
+      "proven"
+    ],
+    [
+      "18191a21231d201e1c221b1f24292425252929252428282b2b28272626262a2a2b2a2727",
+      709,
+      "proven"
+    ],
+    [
+      "181a191e1d20221c1b21231f2925252429262629252b282a272a272424262a282b27282b",
+      570,
+      "proven"
+    ],
+    [
+      "18191a201b1e221c1d1f23212424252629252529262a2b2b2b27272624292a2a28282827",
+      6416,
+      "unknown"
+    ],
+    [
+      "18191e20211a1b231c1f221d2424252929252624262b2b282b2a27252926272a28282a27",
+      11123,
+      "proven"
+    ],
+    [
+      "181a191e221c1b1f1d2123202424242529292626262b2b28272a282525292a272b2a2728",
+      8349,
+      "proven"
+    ],
+    [
+      "181a1c1d2221201f1e1b192324262926252429252627282b282b282529242b272a2a2a27",
+      6077,
+      "unknown"
+    ],
+    [
+      "18191b201d211a1e231f221c252424262625292926282a2b28272b2524292a2a27282b27",
+      10141,
+      "proven"
+    ],
+    [
+      "181a1b231d1e1c20221f21192924242625262629292b2a2b28272a252524282a282b2727",
+      7141,
+      "unknown"
+    ],
+    [
+      "181a1b1c1f1e1d212319202225262429262629252427282b2b2a282924252b272a282a27",
+      3038,
+      "unknown"
+    ],
+    [
+      "181a1b20211f1d22191e1c232424252429262926292a2b27272b2825252628282a2a272b",
+      5181,
+      "proven"
+    ],
+    [
+      "181a1b1c1f201e2123191d222526242926262925242828282a2b2b24252927272a272b2a",
+      5308,
+      "proven"
+    ],
+    [
+      "181a1c2019231f1d221b211e242424252626252929272a2727282b2625292a282b2b282a",
+      8314,
+      "proven"
+    ],
+    [
+      "18191a1e1c232122201b1f1d2424252429252626292a2b2a2827282925262b272a2b2728",
+      8372,
+      "proven"
+    ],
+    [
+      "18191a1b1e1f1d1c212223202924292525262629252a272b2b27282424262a2a28272b28",
+      2321,
+      "unknown"
+    ],
+    [
+      "18191b201a21231e1d1f221c242625292925252629272a2b28272a2426242b2a2728282b",
+      5896,
+      "proven"
+    ],
+    [
+      "18191e211a23221b1d1f201c262426292425242529272b2828272a2926252b27282a2b2a",
+      3764,
+      "proven"
+    ],
+    [
+      "181a1c1d1e232221201b191f2526292426252926242a27272b2a282524292b2b2728282a",
+      4935,
+      "unknown"
+    ],
+    [
+      "181920211d1e231f1b221c1a2526242629242926292727282a2a282525242b2b2a28272b",
+      301,
+      "unknown"
+    ],
+    [
+      "181a1d202123191f221b1c1e25292626242429292527282b2b27272625242b2a282a282a",
+      10337,
+      "proven"
+    ],
+    [
+      "18191e2022211d1a1f1b231c2429292429252526262b282a2827272524262b2a2a282b27",
+      7730,
+      "unknown"
+    ],
+    [
+      "18191b1f1d1e201c1a2321222526292629242429242b28272a2a2b2526252b272828272a",
+      4572,
+      "proven"
+    ]
+  ],
+  "nonfree_control_edge_stabilizer": 48,
+  "preparation_seconds": 0.39032004098407924,
+  "total_seconds": 0.9191319580422714,
+  "scope": "Only supplied producer receipts. Uniform conditional free-edge orbits and centre pairs; no global coverage claim."
+}

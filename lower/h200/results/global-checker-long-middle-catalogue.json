@@ -1,0 +1,18 @@
+{
+  "max_middle_depth": 4,
+  "retained_by_length": {
+    "2": 49,
+    "3": 120,
+    "4": 1306
+  },
+  "legacy_cosets": 49,
+  "normalized_word_counts": {
+    "0_free": 1,
+    "1_free": 16,
+    "2_free": 208,
+    "3_free": 2688,
+    "4_free": 34560,
+    "4_nonfree": 192
+  },
+  "seconds": 2.296
+}

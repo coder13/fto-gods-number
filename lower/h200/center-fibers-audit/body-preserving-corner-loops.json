@@ -1,0 +1,781 @@
+{
+  "rows": [
+    {
+      "slice": 0,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        6
+      ],
+      "loop_orbit": 6,
+      "loop_cosets": 1920,
+      "loop_radius": 8,
+      "before21": 4,
+      "before23": 60,
+      "after21": 4,
+      "after23": 60,
+      "improved": 0
+    },
+    {
+      "slice": 0,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 3,
+      "before23": 42,
+      "after21": 3,
+      "after23": 42,
+      "improved": 0
+    },
+    {
+      "slice": 1,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 5,
+      "before23": 32,
+      "after21": 5,
+      "after23": 32,
+      "improved": 0
+    },
+    {
+      "slice": 1,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 3,
+      "before23": 18,
+      "after21": 3,
+      "after23": 18,
+      "improved": 0
+    },
+    {
+      "slice": 2,
+      "sample": 0,
+      "stabilizers": [
+        4,
+        2
+      ],
+      "loop_orbit": 4,
+      "loop_cosets": 2880,
+      "loop_radius": 8,
+      "before21": 2,
+      "before23": 48,
+      "after21": 2,
+      "after23": 48,
+      "improved": 0
+    },
+    {
+      "slice": 2,
+      "sample": 1,
+      "stabilizers": [
+        4,
+        1
+      ],
+      "loop_orbit": 4,
+      "loop_cosets": 2880,
+      "loop_radius": 8,
+      "before21": 11,
+      "before23": 146,
+      "after21": 11,
+      "after23": 146,
+      "improved": 0
+    },
+    {
+      "slice": 3,
+      "sample": 0,
+      "stabilizers": [
+        4,
+        2
+      ],
+      "loop_orbit": 32,
+      "loop_cosets": 360,
+      "loop_radius": 30,
+      "before21": 13,
+      "before23": 143,
+      "after21": 13,
+      "after23": 143,
+      "improved": 0
+    },
+    {
+      "slice": 3,
+      "sample": 1,
+      "stabilizers": [
+        4,
+        1
+      ],
+      "loop_orbit": 4,
+      "loop_cosets": 2880,
+      "loop_radius": 8,
+      "before21": 0,
+      "before23": 15,
+      "after21": 0,
+      "after23": 15,
+      "improved": 0
+    },
+    {
+      "slice": 4,
+      "sample": 0,
+      "stabilizers": [
+        4,
+        2
+      ],
+      "loop_orbit": 8,
+      "loop_cosets": 1440,
+      "loop_radius": 16,
+      "before21": 12,
+      "before23": 253,
+      "after21": 12,
+      "after23": 253,
+      "improved": 0
+    },
+    {
+      "slice": 4,
+      "sample": 1,
+      "stabilizers": [
+        4,
+        2
+      ],
+      "loop_orbit": 8,
+      "loop_cosets": 1440,
+      "loop_radius": 16,
+      "before21": 6,
+      "before23": 212,
+      "after21": 6,
+      "after23": 212,
+      "improved": 0
+    },
+    {
+      "slice": 5,
+      "sample": 0,
+      "stabilizers": [
+        4,
+        2
+      ],
+      "loop_orbit": 32,
+      "loop_cosets": 360,
+      "loop_radius": 32,
+      "before21": 3,
+      "before23": 59,
+      "after21": 3,
+      "after23": 59,
+      "improved": 0
+    },
+    {
+      "slice": 5,
+      "sample": 1,
+      "stabilizers": [
+        4,
+        4
+      ],
+      "loop_orbit": 16,
+      "loop_cosets": 720,
+      "loop_radius": 16,
+      "before21": 24,
+      "before23": 357,
+      "after21": 24,
+      "after23": 357,
+      "improved": 0
+    },
+    {
+      "slice": 6,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 20,
+      "before23": 171,
+      "after21": 20,
+      "after23": 171,
+      "improved": 0
+    },
+    {
+      "slice": 6,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 124,
+      "before23": 2243,
+      "after21": 124,
+      "after23": 2243,
+      "improved": 0
+    },
+    {
+      "slice": 7,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 3,
+      "before23": 38,
+      "after21": 3,
+      "after23": 38,
+      "improved": 0
+    },
+    {
+      "slice": 7,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 54,
+      "after21": 1,
+      "after23": 54,
+      "improved": 0
+    },
+    {
+      "slice": 8,
+      "sample": 0,
+      "stabilizers": [
+        2,
+        2
+      ],
+      "loop_orbit": 4,
+      "loop_cosets": 2880,
+      "loop_radius": 16,
+      "before21": 3,
+      "before23": 65,
+      "after21": 3,
+      "after23": 65,
+      "improved": 0
+    },
+    {
+      "slice": 8,
+      "sample": 1,
+      "stabilizers": [
+        2,
+        2
+      ],
+      "loop_orbit": 8,
+      "loop_cosets": 1440,
+      "loop_radius": 30,
+      "before21": 3,
+      "before23": 129,
+      "after21": 3,
+      "after23": 129,
+      "improved": 0
+    },
+    {
+      "slice": 9,
+      "sample": 0,
+      "stabilizers": [
+        2,
+        1
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 3,
+      "before23": 111,
+      "after21": 3,
+      "after23": 111,
+      "improved": 0
+    },
+    {
+      "slice": 9,
+      "sample": 1,
+      "stabilizers": [
+        2,
+        1
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 12,
+      "before23": 229,
+      "after21": 12,
+      "after23": 229,
+      "improved": 0
+    },
+    {
+      "slice": 10,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 1,
+      "before23": 8,
+      "after21": 1,
+      "after23": 8,
+      "improved": 0
+    },
+    {
+      "slice": 10,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 4,
+      "before23": 84,
+      "after21": 4,
+      "after23": 84,
+      "improved": 0
+    },
+    {
+      "slice": 11,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 7,
+      "before23": 44,
+      "after21": 7,
+      "after23": 44,
+      "improved": 0
+    },
+    {
+      "slice": 11,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 8,
+      "before23": 150,
+      "after21": 8,
+      "after23": 150,
+      "improved": 0
+    },
+    {
+      "slice": 12,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        8
+      ],
+      "loop_orbit": 8,
+      "loop_cosets": 1440,
+      "loop_radius": 10,
+      "before21": 1,
+      "before23": 56,
+      "after21": 1,
+      "after23": 56,
+      "improved": 0
+    },
+    {
+      "slice": 12,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 24,
+      "after21": 1,
+      "after23": 24,
+      "improved": 0
+    },
+    {
+      "slice": 13,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 26,
+      "before23": 329,
+      "after21": 26,
+      "after23": 329,
+      "improved": 0
+    },
+    {
+      "slice": 13,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 32,
+      "before23": 297,
+      "after21": 32,
+      "after23": 297,
+      "improved": 0
+    },
+    {
+      "slice": 14,
+      "sample": 0,
+      "stabilizers": [
+        2,
+        4
+      ],
+      "loop_orbit": 32,
+      "loop_cosets": 360,
+      "loop_radius": 30,
+      "before21": 2,
+      "before23": 23,
+      "after21": 2,
+      "after23": 23,
+      "improved": 0
+    },
+    {
+      "slice": 14,
+      "sample": 1,
+      "stabilizers": [
+        2,
+        1
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 4,
+      "before23": 126,
+      "after21": 4,
+      "after23": 126,
+      "improved": 0
+    },
+    {
+      "slice": 15,
+      "sample": 0,
+      "stabilizers": [
+        2,
+        1
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 2,
+      "before23": 30,
+      "after21": 2,
+      "after23": 30,
+      "improved": 0
+    },
+    {
+      "slice": 15,
+      "sample": 1,
+      "stabilizers": [
+        2,
+        2
+      ],
+      "loop_orbit": 8,
+      "loop_cosets": 1440,
+      "loop_radius": 30,
+      "before21": 2,
+      "before23": 19,
+      "after21": 2,
+      "after23": 19,
+      "improved": 0
+    },
+    {
+      "slice": 16,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 4,
+      "before23": 74,
+      "after21": 4,
+      "after23": 74,
+      "improved": 0
+    },
+    {
+      "slice": 16,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 2,
+      "before23": 27,
+      "after21": 2,
+      "after23": 27,
+      "improved": 0
+    },
+    {
+      "slice": 17,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 72,
+      "after21": 1,
+      "after23": 72,
+      "improved": 0
+    },
+    {
+      "slice": 17,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 6,
+      "before23": 174,
+      "after21": 6,
+      "after23": 174,
+      "improved": 0
+    },
+    {
+      "slice": 18,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        18
+      ],
+      "loop_orbit": 18,
+      "loop_cosets": 640,
+      "loop_radius": 8,
+      "before21": 1,
+      "before23": 12,
+      "after21": 1,
+      "after23": 12,
+      "improved": 0
+    },
+    {
+      "slice": 18,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 16,
+      "after21": 1,
+      "after23": 16,
+      "improved": 0
+    },
+    {
+      "slice": 19,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 36,
+      "after21": 1,
+      "after23": 36,
+      "improved": 0
+    },
+    {
+      "slice": 19,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 0,
+      "before23": 89,
+      "after21": 0,
+      "after23": 89,
+      "improved": 0
+    },
+    {
+      "slice": 20,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 7,
+      "before21": 1,
+      "before23": 20,
+      "after21": 1,
+      "after23": 20,
+      "improved": 0
+    },
+    {
+      "slice": 20,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        2
+      ],
+      "loop_orbit": 2,
+      "loop_cosets": 5760,
+      "loop_radius": 8,
+      "before21": 0,
+      "before23": 36,
+      "after21": 0,
+      "after23": 36,
+      "improved": 0
+    },
+    {
+      "slice": 21,
+      "sample": 0,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 6,
+      "before23": 156,
+      "after21": 6,
+      "after23": 156,
+      "improved": 0
+    },
+    {
+      "slice": 21,
+      "sample": 1,
+      "stabilizers": [
+        1,
+        1
+      ],
+      "loop_orbit": 1,
+      "loop_cosets": 11520,
+      "loop_radius": 0,
+      "before21": 1,
+      "before23": 34,
+      "after21": 1,
+      "after23": 34,
+      "improved": 0
+    },
+    {
+      "slice": 22,
+      "sample": 0,
+      "stabilizers": [
+        6,
+        2
+      ],
+      "loop_orbit": 48,
+      "loop_cosets": 240,
+      "loop_radius": 44,
+      "before21": 1,
+      "before23": 31,
+      "after21": 1,
+      "after23": 31,
+      "improved": 0
+    },
+    {
+      "slice": 22,
+      "sample": 1,
+      "stabilizers": [
+        6,
+        1
+      ],
+      "loop_orbit": 6,
+      "loop_cosets": 1920,
+      "loop_radius": 8,
+      "before21": 2,
+      "before23": 23,
+      "after21": 2,
+      "after23": 23,
+      "improved": 0
+    },
+    {
+      "slice": 23,
+      "sample": 0,
+      "stabilizers": [
+        6,
+        1
+      ],
+      "loop_orbit": 6,
+      "loop_cosets": 1920,
+      "loop_radius": 8,
+      "before21": 1,
+      "before23": 10,
+      "after21": 1,
+      "after23": 10,
+      "improved": 0
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "stabilizers": [
+        6,
+        2
+      ],
+      "loop_orbit": 960,
+      "loop_cosets": 12,
+      "loop_radius": 69,
+      "before21": 90,
+      "before23": 2314,
+      "after21": 90,
+      "after23": 2314,
+      "improved": 0
+    }
+  ],
+  "improved": 0,
+  "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "totals": {
+    "before21": 463,
+    "before23": 8739,
+    "after21": 463,
+    "after23": 8739
+  },
+  "scope": "Only the 48 frozen bodies and the named input ledgers. Dijkstra uses single-board actions fixing the complete body. Each improved witness is dual-replayed. No whole-slice or global novelty claim."
+}

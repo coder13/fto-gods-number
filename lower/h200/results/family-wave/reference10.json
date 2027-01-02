@@ -1,0 +1,16 @@
+{
+  "depth": 10,
+  "radius": 6,
+  "scramble": "010ad96d",
+  "side": 0,
+  "templates": 15400,
+  "old_setup": 12.0174,
+  "new_setup": 0.364808,
+  "old_scan": 50.2272,
+  "new_scan": 0.044905,
+  "hits": 83416,
+  "patterns": 12689,
+  "bodies": 47523,
+  "states": 51379,
+  "sha256": "5f2428832c3a6e29f898a11f99a2b048e28730806341ff9c8ca49e33c6ee0999"
+}

@@ -1,0 +1,67 @@
+{
+  "census": 654336112126691174304,
+  "rows": [
+    {
+      "fold": "fold0",
+      "destination": 16136,
+      "source_ids": [
+        410463,
+        260949,
+        22859,
+        19495
+      ],
+      "tokens_replayed": 98600516,
+      "distinct_common_edge_states": 77113843,
+      "distinct_b_orbits": 73772967,
+      "scoped_project_classes_lower_bound": 20943260055696,
+      "benchmark_and_sample_check_seconds": 73.02609225100059,
+      "scoped_classes_per_second": 286791466038.0727,
+      "hypothetical_linear_machine_years": 72.29873492193897,
+      "independent_samples": 56,
+      "result_sha256": "3dbe8251464bc267a8ec4c02b78acd2fbbc086b2c1b7caf225b643f9d8963af9"
+    },
+    {
+      "fold": "fold1",
+      "destination": 56290,
+      "source_ids": [
+        57288,
+        90706,
+        145950,
+        53748
+      ],
+      "tokens_replayed": 67941587,
+      "distinct_common_edge_states": 55682561,
+      "distinct_b_orbits": 53712408,
+      "scoped_project_classes_lower_bound": 15248308082304,
+      "benchmark_and_sample_check_seconds": 53.00908966699899,
+      "scoped_classes_per_second": 287654592412.231,
+      "hypothetical_linear_machine_years": 72.08179785027221,
+      "independent_samples": 56,
+      "result_sha256": "d2746ce0041cf8d3b23def9e8bfb3f36973d9407c5e6d5a2911d000585e45248"
+    },
+    {
+      "fold": "pilot",
+      "destination": 295582,
+      "source_ids": [
+        376201,
+        280479,
+        360523,
+        97220
+      ],
+      "tokens_replayed": 81052860,
+      "distinct_common_edge_states": 65082269,
+      "distinct_b_orbits": 60316932,
+      "scoped_project_classes_lower_bound": 17123253191616,
+      "benchmark_and_sample_check_seconds": 64.34809266699995,
+      "scoped_classes_per_second": 266103507997.17535,
+      "hypothetical_linear_machine_years": 77.91952964851923,
+      "independent_samples": 56,
+      "result_sha256": "994e1e12529ee4a1379568c1b9810e32cdc445d748cccd6db0a26ac97e034fa5"
+    }
+  ],
+  "required_classes_per_second": {
+    "4_30_day_months": 63111121925799.69,
+    "5_30_day_months": 50488897540639.75
+  },
+  "scope": "Each fold is a separate selected edge. No cross-fold or historical union is claimed. Linear machine-years assume an unlimited supply of equally productive, disjoint cases and exclude the cost of generating the archived source bank and a global proof."
+}

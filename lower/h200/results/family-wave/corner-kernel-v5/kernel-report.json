@@ -1,0 +1,29 @@
+{
+  "depth": 6,
+  "scanner": "paths 6295329 bodies 6252577 collisions 5784",
+  "collision_pairs": 5784,
+  "generators": 460,
+  "generator_lengths": {
+    "9": 16,
+    "11": 96,
+    "12": 348
+  },
+  "corners_within_23": 10433,
+  "corner_total": 11520,
+  "histogram": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "18": 160,
+    "20": 1632,
+    "21": 3576,
+    "22": 1083,
+    "23": 3521
+  },
+  "compile_s": 0.8711006669327617,
+  "scan_s": 1.0763255000347272,
+  "total_s": 3.297918791999109,
+  "witnesses_sha256": "786a2420a112940cc2b11c8d6fb0c312453ef9066df482c30f20ce8cc8bf9d34",
+  "scope": "Only loops derived from equal visible body at the solved frame, with one shortest representative per body. Distances are upper bounds using these loops, not exact FTO distances."
+}

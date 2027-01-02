@@ -1,0 +1,54 @@
+{
+  "edge": "201b18231c1d1e1f1a212219",
+  "named_slice": 12,
+  "prefix_depth": 3,
+  "seams": [
+    [],
+    [
+      3,
+      0
+    ]
+  ],
+  "stats": {
+    "edge_pairs": 465,
+    "entries": 345
+  },
+  "opposite_orbits_with_entries": 55,
+  "sample": {
+    "21": {
+      "palettes": 256,
+      "nonempty": 6,
+      "distinct": 6,
+      "min": 0,
+      "max": 1
+    },
+    "23": {
+      "palettes": 256,
+      "nonempty": 6,
+      "distinct": 6,
+      "min": 0,
+      "max": 1
+    }
+  },
+  "nonfree_controls": {
+    "21": {
+      "palettes": 8,
+      "nonempty": 0,
+      "distinct": 0,
+      "min": 0,
+      "max": 0
+    },
+    "23": {
+      "palettes": 8,
+      "nonempty": 0,
+      "distinct": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "dual_replays": 0,
+  "setup_seconds": 3.723,
+  "join_seconds": 0.016,
+  "total_seconds": 3.984,
+  "scope": "Exact for this edge, R palette, A-first, frame zero, prefixes through three and the two fixed seams. The 256 opposite palettes are a development sample, not a whole slice."
+}

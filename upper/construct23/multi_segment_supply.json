@@ -1,0 +1,19 @@
+{
+  "scope": "one physical lift per A corner action through 8, eight B\u00b2 pairs, A, B, then full A tail",
+  "prefix_lifts": 11519,
+  "middle_words": 512,
+  "raw_heads": 5897728,
+  "excluded": "all <=4-turn scores, named 647 archive, all A<=4/B/A/B scores",
+  "new_distinct_scores": 28786,
+  "head_lengths": {
+    "5": 2780,
+    "6": 9043,
+    "7": 11499,
+    "8": 5464
+  },
+  "tail_price": 11,
+  "max_total_cost": 19,
+  "fixed_frame_states": 26860792320,
+  "table_sha256": "bf7fb05d69c5271d69bf2b13199d112e25246efdae061602617ce1b4e9b5f58a",
+  "scope_warning": "native fixed-frame score census only; other longer banks and symmetries not reconciled"
+}

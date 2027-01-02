@@ -1,0 +1,43 @@
+{
+  "bank_b_centers": 11146983,
+  "shared_centers": 732847,
+  "shared_center_corner_states": 8263848,
+  "improved_shared_costs": 5227709,
+  "joint_cost_hist": [
+    1,
+    0,
+    0,
+    0,
+    96,
+    96,
+    2208,
+    5078,
+    46814,
+    105840,
+    1334947,
+    5743649,
+    3994118,
+    71040,
+    825982,
+    748574,
+    8000966,
+    748618,
+    1692576,
+    21355578,
+    91888083,
+    63898007,
+    1130685,
+    13193012
+  ],
+  "fixed_frame_states": 2848252556142769,
+  "minimum_symmetry_classes": 4944882909971,
+  "control_shared_centers": 128,
+  "control_a_only": 128,
+  "control_b_only": 128,
+  "control_histogram_match": true,
+  "scope": "Exact union of the selected A and B middle witnesses with the 225 corner witnesses, truncated at cost 23; then a deterministic outer edge witness. No symmetry-closure or historical union count.",
+  "input_sha256": {
+    "/private/tmp/fto-center-table.bin": "121019dd86cd8f27b6bda8b6e077af825826c905ef1a630a7f0697c100a3c256",
+    "/private/tmp/fto-edge-fibre-s16.bin": "9a61f6633b750ddb703ab130957b167f07829f8b4bf398c614cbade84972275f"
+  }
+}

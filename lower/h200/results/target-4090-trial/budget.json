@@ -1,0 +1,17 @@
+{
+  "limit_usd": "0.30",
+  "reservations": [
+    {
+      "name": "fto-trial-86a9c4d465215624",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "reserved_usd": "0.02",
+      "original_reserved_usd": "0.2350",
+      "reconciliation": "24.83s verified deleted; conservative one-minute estimate, billing pending"
+    },
+    {
+      "name": "fto-trial-4c0485a43bb0afd9",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "reserved_usd": "0.235"
+    }
+  ]
+}

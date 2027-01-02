@@ -1,0 +1,115 @@
+{
+  "scope": "Minimum additional source palettes for the restricted same-side one-move center projection only. Each source is an entire unpriced slice. Swap-plus-kernel routes may reduce the minimum further.",
+  "target_slices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22,
+    23
+  ],
+  "candidate_palettes": 73440,
+  "distinct_masks": 27,
+  "maximal_masks": 15,
+  "minimum_sources": 13,
+  "example": [
+    {
+      "palette": "272728272a282b282a2a2b2b",
+      "targets": [
+        0
+      ]
+    },
+    {
+      "palette": "272728272a2b282a2b2a282b",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "palette": "272728272a28282b2b2a2a2b",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "palette": "272728272a282a282b2b2a2b",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "palette": "27272728282a2b2a2a2b2b28",
+      "targets": [
+        14
+      ]
+    },
+    {
+      "palette": "27272728282a2b2b282a2b2a",
+      "targets": [
+        15
+      ]
+    },
+    {
+      "palette": "27272827282b282a2b2a2a2b",
+      "targets": [
+        13,
+        16
+      ]
+    },
+    {
+      "palette": "27272827282a282b2a2b2b2a",
+      "targets": [
+        12,
+        17
+      ]
+    },
+    {
+      "palette": "27272827282a2b2b2a2b282a",
+      "targets": [
+        22,
+        23
+      ]
+    },
+    {
+      "palette": "272728282a2b282b2a272b2a",
+      "targets": [
+        2,
+        9
+      ]
+    },
+    {
+      "palette": "272728282b2a282a2b272a2b",
+      "targets": [
+        3,
+        8
+      ]
+    },
+    {
+      "palette": "272728282a2b272b282a2a2b",
+      "targets": [
+        16,
+        20
+      ]
+    },
+    {
+      "palette": "272728282a2b2a2a2b272b28",
+      "targets": [
+        17,
+        21
+      ]
+    }
+  ],
+  "seconds": 1.0876797089986212
+}

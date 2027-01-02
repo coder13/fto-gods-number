@@ -1,0 +1,5 @@
+corner orbits 286 sizes [(1, 2), (3, 6), (6, 2), (8, 4), (12, 12), (16, 2), (24, 46), (48, 212)]
+through 19 shards 32 of 32 unresolved corners 11232 orbits 280 sizes [(1, 2), (3, 6), (6, 2), (8, 4), (12, 12), (16, 2), (24, 46), (48, 206)]
+through 20 shards 96 of 96 unresolved corners 9396 orbits 238 sizes [(1, 2), (3, 6), (6, 2), (8, 4), (12, 11), (16, 2), (24, 40), (48, 171)]
+through 21 shards 192 of 192 unresolved corners 1041 orbits 42 sizes [(1, 1), (3, 6), (6, 1), (8, 4), (12, 4), (24, 13), (48, 13)]
+through 22 shards 0 of 1536 unresolved corners 1041 orbits 42 sizes [(1, 1), (3, 6), (6, 1), (8, 4), (12, 4), (24, 13), (48, 13)]

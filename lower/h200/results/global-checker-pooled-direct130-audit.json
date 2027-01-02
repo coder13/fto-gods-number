@@ -1,0 +1,10 @@
+{
+  "theorems": 17,
+  "source_sha256": "8de1e6984c9a60f78bcf80ba602b4386a93a5ed010aab6e5d6a22c34aba6b982",
+  "evidence_sha256": "08ade7ff29ff7c9f15e1b372284ffcdc0b5be6bdee28ef1e097f629c3583cc70",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Direct kernel checks for 17 targets beyond the 144 two-turn targets."
+}

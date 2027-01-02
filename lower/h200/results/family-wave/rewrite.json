@@ -1,0 +1,48 @@
+{
+  "replay": {
+    "additional_rows": 5128,
+    "affected": 305,
+    "anchor_rows": 236,
+    "anchors": 14,
+    "closed": 0,
+    "lean_sha256": "92e43153c7d46f161cfe7c2d57bce99ae277252473d40c87372003660e2c3f54",
+    "lengths": {
+      "19": 1,
+      "20": 4,
+      "21": 18
+    },
+    "solutions_sha256": "548d4952f9c35fcdd21cc12a7632c8bb18eef091ca2d79e241ea29d26fc83b92"
+  },
+  "universal": {
+    "actions": 218,
+    "layers": [
+      218,
+      9489,
+      1812
+    ],
+    "pairs": 312,
+    "two_generator_layers": [
+      2,
+      4,
+      7,
+      13,
+      23,
+      41,
+      73,
+      131,
+      226,
+      376,
+      598,
+      906,
+      1305,
+      1698,
+      1934,
+      1832,
+      1343,
+      741,
+      227,
+      38,
+      1
+    ]
+  }
+}

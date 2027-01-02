@@ -1,0 +1,5 @@
+{"gain": 364684, "closed": 2, "affected": 228735, "min_remaining": 0, "left": 7401742}
+{"gain": 987, "closed": 0, "affected": 985, "min_remaining": 3, "left": 7400755}
+{"gain": 490, "closed": 0, "affected": 490, "min_remaining": 7, "left": 7400265}
+{"gain": 1306, "closed": 0, "affected": 1304, "min_remaining": 4, "left": 7398959}
+{"mask_sec": 3.4393275000038557, "merge_sec": 1.3486048330014455, "remaining_bodies": 369598, "lengths": {"23": 1216, "22": 84, "21": 6}}

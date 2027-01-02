@@ -1,0 +1,14 @@
+{
+  "additional_families": 20,
+  "anchor": "18191a1b1c1d1e1f2021222324242426292526292527282a27282a26292527282a2b2b2b",
+  "anchor_lean_sha256": "e8fee861cb31e5a1697b21b47a6b673886500b25eaf8ad2af573a5dd61b046be",
+  "anchor_sha256": "76f104c14593e307c10cb28b3d27dd91b990c5d3d96d35a3d6518921f19c567b",
+  "budget": 21,
+  "explicit_solutions": 230400,
+  "radii_mod_rotations": [
+    46080,
+    783360,
+    10368000
+  ],
+  "short_solutions": 1143
+}

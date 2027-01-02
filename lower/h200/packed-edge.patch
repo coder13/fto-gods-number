@@ -1,0 +1,57 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -80,2 +80,13 @@
+ };
++#define FTO_PACKED_EDGE 1
++// The ten low bits keep the transporter. Use the high 22 bits
++// directly for small singleton representatives and reserve the last
++// 2^19 codes for the remaining orbits. The representative entering
++// the hash is unchanged, including on an unusually large singleton.
++constexpr U INDIRECT=(1u<<22)-(1u<<19);
++HD Orbit lookupOrbit(const Orbit* exceptions,U i) {
++    U code=i>>10;
++    if (code<INDIRECT) return Orbit{0,1,code};
++    return exceptions[code-INDIRECT];
++}
+ // For each edge row, store one transporter to its smallest image. On ties,
+@@ -86,2 +97,31 @@
+     std::vector<uint16_t> stab;
++    void pack() {
++        std::vector<U> codes;
++        std::vector<Orbit> exceptions;
++        std::vector<uint16_t> ties;
++        for (const Orbit& o:orbit) {
++            U code=o.rep;
++            if (o.count!=1 || code>=INDIRECT) {
++                code=INDIRECT+U(exceptions.size());
++                check(code<(1u<<22),"packed orbit overflow");
++                exceptions.push_back({U(ties.size()),o.count,o.rep});
++                ties.insert(ties.end(),stab.begin()+o.first,stab.begin()+o.first+o.count);
++            }
++            codes.push_back(code<<10);
++        }
++        for (U& i:edge) {
++            const U packed=codes[i>>10] | (i&1023);
++#ifdef FTO_CHECK_PACKED
++            const Orbit a=orbit[i>>10], b=lookupOrbit(exceptions.data(),packed);
++            check((i&1023)==(packed&1023) && a.rep==b.rep && a.count==b.count,
++                  "packed descriptor mismatch");
++            if (a.count>1)
++                check(std::equal(stab.begin()+a.first,stab.begin()+a.first+a.count,
++                                 ties.begin()+b.first),"packed tie mismatch");
++#endif
++            i=packed;
++        }
++        orbit.swap(exceptions);
++        stab.swap(ties);
++    }
+     void build(const Model& t) {
+@@ -131,3 +171,3 @@
+         const Sym& a=t.g[i&1023];
+-        Orbit o=map.orbit[i>>10];
++        Orbit o=lookupOrbit(map.orbit,i);
+         rep=o.rep;
+@@ -289,2 +329,3 @@
+             index.build(model);
++            index.pack();
+             Map host{index.edge.data(),index.orbit.data(),index.stab.data()};

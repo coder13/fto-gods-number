@@ -1,0 +1,195 @@
+// Batch scanner. Jobs sharing a token file are processed one chunk at a time.
+// The original scanner supplies the matching primitives and CUDA kernels.
+#define main original_scan_main
+#include "scan_replay_cached.cu"
+#undef main
+#include <map>
+#include <sstream>
+
+struct Job {
+    string input, tokens, output;
+    int bank;
+    vector<HitRow> hits;
+};
+
+// Read the varying banks while reusing the deterministic replay tables.
+// Reject a different immutable header rather than silently sharing it.
+void setupShared(Input& d,const Input& base,const char* path){
+    d=base;
+    ifstream f(path,ios::binary);need(bool(f));
+    readone(f,d.moves);readone(f,d.frames);readone(f,d.core);
+    need(!memcmp(base.moves,d.moves,sizeof(d.moves))&&
+         !memcmp(base.frames,d.frames,sizeof(d.frames))&&
+         !memcmp(base.core,d.core,sizeof(d.core)));
+    for(int j=0;j<2;j++){
+        Byte face;P tr;array<Byte,12> edge;
+        readone(f,face);readone(f,tr);readone(f,edge);readone(f,d.bodies[j]);
+        need(face<16);copy(edge.begin(),edge.end(),d.expected[j]);d.post[j]=mul(d.moves[face],tr);
+        for(UInt k=0;k<4096;k++)d.keys[j][k]={codebody(d.bodies[j][k]),k};
+        sort(d.keys[j],d.keys[j]+4096,[](Key a,Key b){return a.code<b.code;});
+    }
+    need(f.peek()==EOF);
+}
+
+// A source token is reconstructed once for all jobs in its source group.
+// The immutable replay table is shared across the group.
+struct Prepared { Byte value[36]; };
+LOCAL Prepared prepareToken(const Replay& replay,Word token,bool& ok){
+    Slot s=decodeToken(replay,token);ok=s.valid;Prepared p{};
+    for(int j=0;j<36;j++)p.value[j]=valueAt(replay,s,24+j,ok);
+    return p;
+}
+LOCAL Word preparedCode(const Input& d,const Prepared& p,UInt bank,bool& ok){
+    Word code=0;
+    for(int j=0;j<12;j++)ok &= p.value[j]==d.expected[bank][j];
+    for(int j=0;j<12;j++)code=8*code+p.value[d.post[bank][targetSite(j)]-24]-36;
+    return code;
+}
+LOCAL bool preparedMatch(const Input& d,const Prepared& p,UInt bank,UInt row,UInt core){
+    for(int j=0;j<12;j++){
+        int site=d.post[bank][d.core[core][otherSite(j)]];
+        if(p.value[site-24]!=d.bodies[bank][row][otherSite(j)-24])return false;
+    }
+    return true;
+}
+#ifdef __CUDACC__
+struct PooledCandidate { UInt index,row; };
+__global__ void prepareTokens(const Input* d,const Word* tokens,UInt n,Prepared* out,UInt* fail){
+    UInt i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=n)return;
+    bool ok;out[i]=prepareToken(d->replay,tokens[i],ok);
+    if(!ok)atomicExch(fail,1u);
+}
+__global__ void findPreparedRows(const Input* d,const Prepared* values,UInt offset,UInt n,
+        UInt bank,PooledCandidate* candidates,UInt* count,UInt* fail){
+    UInt i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=n)return;
+    bool ok=true;Word code=preparedCode(*d,values[offset+i],bank,ok);
+    if(!ok){atomicExch(fail,1u);return;}
+    int row=locate(*d,bank,code);
+    if(row>=0)for(int r=row;r<4096&&d->keys[bank][r].code==code;r++){
+        UInt k=atomicAdd(count,1u);
+        if(k<(1u<<20))candidates[k]={offset+i,d->keys[bank][r].row};
+        else atomicExch(fail,1u);
+    }
+}
+__global__ void findPreparedCorners(const Input* d,const Prepared* values,const Word* tokens,
+        const PooledCandidate* candidates,UInt n,UInt bank,HitRow* out,UInt cap,
+        UInt* count,UInt* fail){
+    UInt k=blockIdx.x/45,core=(blockIdx.x%45)*256+threadIdx.x;
+    if(k>=n)return;
+    __shared__ Prepared p;
+    auto c=candidates[k];
+    if(threadIdx.x<36)p.value[threadIdx.x]=values[c.index].value[threadIdx.x];
+    __syncthreads();
+    if(preparedMatch(*d,p,bank,c.row,core)){
+        UInt j=atomicAdd(count,1u);
+        if(j<cap)out[j]={tokens[c.index],c.row,core};else atomicExch(fail,1u);
+    }
+}
+#endif
+
+int main(int argc,char**argv)try{
+    need(argc==2); // TSV: input.bin, bank, tokens.bin, output.txt
+    ifstream manifest(argv[1]);need(bool(manifest));
+    vector<Job> jobs;map<string,vector<size_t>> groups;string line;
+    while(getline(manifest,line)){
+        if(line.empty())continue;
+        istringstream s(line);Job j;string bank,extra;
+        need(bool(getline(s,j.input,'\t'))&&bool(getline(s,bank,'\t'))&&
+             bool(getline(s,j.tokens,'\t'))&&bool(getline(s,j.output,'\t')));
+        need(!getline(s,extra,'\t'));j.bank=stoi(bank);need(j.bank==0||j.bank==1);
+        groups[j.tokens].push_back(jobs.size());jobs.push_back(std::move(j));
+    }
+    need(!jobs.empty());
+    auto d=make_unique<Input>();auto base=make_unique<Input>();bool initialized=false;
+    constexpr UInt chunk=1<<18, window=1<<20;vector<Word> tokens(window);
+#ifndef __CUDACC__
+    vector<Prepared> values(window);
+#endif
+#ifdef __CUDACC__
+    Dev<Input> gpu(1);Dev<Word> tok(window);Dev<PooledCandidate> cand(1<<20);Dev<Prepared> values(window);
+    Dev<HitRow> out(chunk);Dev<UInt> nc(1),nh(1),fail(1);
+    cudaEvent_t beginEvent,endEvent;ck(cudaEventCreate(&beginEvent));ck(cudaEventCreate(&endEvent));
+    double gpuMs=0;Word h2d=0,d2h=0;
+#endif
+    for(auto& group:groups){
+        ifstream f(group.first,ios::binary|ios::ate);need(bool(f));auto size=f.tellg();
+        need(size>0&&size%8==0);f.seekg(0);
+        // Keep at most 32 prepared inputs per source group.
+        need(group.second.size()<=32);
+        vector<unique_ptr<Input>> prepared;
+        // Validate immutable tables before sharing a device context.
+        for(size_t index:group.second){
+            auto entry=make_unique<Input>();
+            if(initialized)setupShared(*entry,*base,jobs[index].input.c_str());
+            else setup(*entry,jobs[index].input.c_str());
+            *d=*entry;prepared.push_back(std::move(entry));
+            if(!initialized){
+                for(UInt c=0;c<11520;c++)for(int j=36;j<60;j++)need(d->core[c][j]>=36&&d->core[c][j]<60);
+                for(int b=0;b<2;b++)for(int j=36;j<60;j++)need(d->post[b][j]>=24);
+                *base=*d;initialized=true;
+#ifdef __CUDACC__
+                ck(cudaMemcpy(gpu.p,base.get(),sizeof(Input),cudaMemcpyHostToDevice));h2d+=sizeof(Input);
+#endif
+            }
+        }
+        while(f){
+            f.read((char*)tokens.data(),window*8);UInt total=f.gcount()/8;if(!total)break;
+#ifdef __CUDACC__
+            ck(cudaMemcpy(tok.p,tokens.data(),total*8,cudaMemcpyHostToDevice));h2d+=Word(total)*8;
+            ck(cudaMemset(fail.p,0,4));
+            prepareTokens<<<(total+255)/256,256>>>(gpu.p,tok.p,total,values.p,fail.p);
+            ck(cudaGetLastError());UInt prepBad;ck(cudaMemcpy(&prepBad,fail.p,4,cudaMemcpyDeviceToHost));need(!prepBad);
+#else
+            for(UInt i=0;i<total;i++){
+                bool ok;values[i]=prepareToken(base->replay,tokens[i],ok);need(ok);
+            }
+#endif
+            for(size_t j=0;j<group.second.size();j++){
+                size_t index=group.second[j];*d=*prepared[j];
+                Job& job=jobs[index];UInt bank=job.bank;
+#ifdef __CUDACC__
+                // post, expected, bodies and keys vary; the replay tables do not.
+                size_t offset=offsetof(Input,post),end=offsetof(Input,replay);
+                ck(cudaMemcpy((char*)gpu.p+offset,(char*)d.get()+offset,end-offset,cudaMemcpyHostToDevice));h2d+=end-offset;
+#endif
+                for(UInt off=0;off<total;off+=chunk){
+                    UInt n=min(chunk,total-off);
+#ifdef __CUDACC__
+                ck(cudaMemset(nc.p,0,4));ck(cudaMemset(nh.p,0,4));ck(cudaMemset(fail.p,0,4));
+                ck(cudaEventRecord(beginEvent));
+                findPreparedRows<<<(n+255)/256,256>>>(gpu.p,values.p,off,n,bank,cand.p,nc.p,fail.p);
+                ck(cudaGetLastError());UInt rows,bad;
+                ck(cudaMemcpy(&rows,nc.p,4,cudaMemcpyDeviceToHost));
+                ck(cudaMemcpy(&bad,fail.p,4,cudaMemcpyDeviceToHost));need(!bad&&rows<=(1u<<20));
+                Word blocks=(Word(rows)*11520+255)/256;
+                if(rows){need(blocks<2147483647ULL);findPreparedCorners<<<UInt(blocks),256>>>(gpu.p,values.p,tok.p,cand.p,rows,bank,out.p,chunk,nh.p,fail.p);ck(cudaGetLastError());}
+                UInt count;ck(cudaMemcpy(&count,nh.p,4,cudaMemcpyDeviceToHost));
+                ck(cudaMemcpy(&bad,fail.p,4,cudaMemcpyDeviceToHost));
+                ck(cudaEventRecord(endEvent));ck(cudaEventSynchronize(endEvent));float ms;
+                ck(cudaEventElapsedTime(&ms,beginEvent,endEvent));gpuMs+=ms;
+                need(!bad&&count<=chunk);size_t old=job.hits.size();job.hits.resize(old+count);
+                if(count)ck(cudaMemcpy(job.hits.data()+old,out.p,count*sizeof(HitRow),cudaMemcpyDeviceToHost));
+                d2h+=16+Word(count)*sizeof(HitRow);
+#else
+                for(UInt i=0;i<n;i++){
+                    bool ok=true;Word code=preparedCode(*d,values[off+i],bank,ok);need(ok);
+                    int row=locate(*d,bank,code);if(row<0)continue;
+                    for(int r=row;r<4096&&d->keys[bank][r].code==code;r++)
+                        for(UInt c=0;c<11520;c++)if(preparedMatch(*d,values[off+i],bank,d->keys[bank][r].row,c))
+                            job.hits.push_back({tokens[off+i],d->keys[bank][r].row,c});
+                }
+#endif
+                }
+            }
+        }
+    }
+    for(auto& j:jobs){
+        sort(j.hits.begin(),j.hits.end());ofstream out(j.output);need(bool(out));
+        for(auto h:j.hits)out<<j.bank<<" "<<h[0]<<" "<<h[1]<<" "<<h[2]<<"\n";
+        need(bool(out));
+    }
+#ifdef __CUDACC__
+    fprintf(stderr,"device_scan_ms %.3f h2d_bytes %llu d2h_bytes %llu\n",gpuMs,h2d,d2h);
+    ck(cudaEventDestroy(beginEvent));ck(cudaEventDestroy(endEvent));
+#endif
+}catch(const exception& e){fprintf(stderr,"%s\n",e.what());return 1;}

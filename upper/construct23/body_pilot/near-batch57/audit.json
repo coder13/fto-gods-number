@@ -1,0 +1,95 @@
+{
+  "families": 12,
+  "new_indexed": 180,
+  "new_fixed_body_oriented": 277,
+  "frozen_local_overlap": 0,
+  "frozen_panel_overlap": 0,
+  "frozen_global_overlap": 0,
+  "details": [
+    {
+      "row": 189,
+      "indexed": 21,
+      "new": 15,
+      "stabilizer": 1,
+      "new_oriented": 15
+    },
+    {
+      "row": 199,
+      "indexed": 23,
+      "new": 15,
+      "stabilizer": 1,
+      "new_oriented": 15
+    },
+    {
+      "row": 203,
+      "indexed": 23,
+      "new": 15,
+      "stabilizer": 1,
+      "new_oriented": 15
+    },
+    {
+      "row": 251,
+      "indexed": 23,
+      "new": 15,
+      "stabilizer": 1,
+      "new_oriented": 15
+    },
+    {
+      "row": 370,
+      "indexed": 22,
+      "new": 15,
+      "stabilizer": 1,
+      "new_oriented": 15
+    },
+    {
+      "row": 380,
+      "indexed": 21,
+      "new": 16,
+      "stabilizer": 1,
+      "new_oriented": 16
+    },
+    {
+      "row": 549,
+      "indexed": 16,
+      "new": 16,
+      "stabilizer": 2,
+      "new_oriented": 24
+    },
+    {
+      "row": 551,
+      "indexed": 16,
+      "new": 16,
+      "stabilizer": 2,
+      "new_oriented": 24
+    },
+    {
+      "row": 608,
+      "indexed": 17,
+      "new": 15,
+      "stabilizer": 2,
+      "new_oriented": 21
+    },
+    {
+      "row": 632,
+      "indexed": 17,
+      "new": 10,
+      "stabilizer": 6,
+      "new_oriented": 25
+    },
+    {
+      "row": 644,
+      "indexed": 16,
+      "new": 16,
+      "stabilizer": 3,
+      "new_oriented": 46
+    },
+    {
+      "row": 659,
+      "indexed": 16,
+      "new": 16,
+      "stabilizer": 3,
+      "new_oriented": 46
+    }
+  ],
+  "scope": "All indexed witnesses replayed in both models. Frozen inventories only. Whole-family coverage relies on existing non-gap coverage and index completeness."
+}

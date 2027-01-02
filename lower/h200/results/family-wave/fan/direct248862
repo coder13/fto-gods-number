@@ -1,0 +1,16 @@
+lane 0 starts 25710340 blocks 25424312 short 4768 multiple 238001 checked 236599 combined 2015 by_two 667 masks 0 first1 11509 closed1 1332 single1 74766 first2 53028 closed2 668 single2 1556006 first3 172062 closed3 15 single3 23552173 left 3285 right 3571 both 76 shared 3 shared8 0
+load 5.23122 compare 0.460543 elapsed 5.79096
+lane 1 starts 25710340 blocks 25420378 short 4752 multiple 230410 checked 229288 combined 1906 by_two 622 masks 0 first1 10066 closed1 1191 single1 76244 first2 48718 closed2 676 single2 1559411 first3 170504 closed3 39 single3 23550683 left 3267 right 3602 both 214 shared 3 shared8 0
+load 4.45868 compare 0.505674 elapsed 5.06784
+lane 2 starts 25710340 blocks 25419481 short 4779 multiple 232509 checked 231395 combined 2492 by_two 579 masks 0 first1 10426 closed1 1377 single1 75968 first2 51075 closed2 1083 single2 1556979 first3 169894 closed3 32 single3 23550360 left 3356 right 3981 both 70 shared 4 shared8 0
+load 4.95676 compare 0.562542 elapsed 5.61427
+lane 3 starts 25710340 blocks 25473916 short 4773 multiple 203557 checked 202512 combined 1334 by_two 496 masks 0 first1 9472 closed1 982 single1 77049 first2 44016 closed2 338 single2 1567916 first3 149024 closed3 14 single3 23621666 left 2951 right 3193 both 41 shared 4 shared8 0
+load 5.65423 compare 0.430404 elapsed 6.19384
+lane 4 starts 25710340 blocks 25441409 short 4757 multiple 220475 checked 219452 combined 1558 by_two 695 masks 0 first1 10946 closed1 1118 single1 75552 first2 46839 closed2 435 single2 1562033 first3 161667 closed3 5 single3 23579615 left 3268 right 3103 both 58 shared 2 shared8 0
+load 5.40254 compare 0.395032 elapsed 5.90525
+lane 5 starts 25710340 blocks 25394494 short 4723 multiple 233331 checked 232114 combined 2455 by_two 534 masks 0 first1 10527 closed1 1298 single1 75689 first2 49497 closed2 1108 single2 1556286 first3 172090 closed3 49 single3 23525682 left 3656 right 3914 both 398 shared 6 shared8 0
+load 5.18629 compare 0.567831 elapsed 5.86556
+lane 6 starts 25710340 blocks 25440031 short 4786 multiple 228155 checked 227029 combined 1506 by_two 504 masks 0 first1 10352 closed1 996 single1 76042 first2 47798 closed2 497 single2 1561651 first3 168879 closed3 13 single3 23570523 left 2924 right 3429 both 63 shared 2 shared8 0
+load 4.92946 compare 0.420485 elapsed 5.44122
+lane 7 starts 25710340 blocks 25306552 short 4712 multiple 260397 checked 259231 combined 3498 by_two 535 masks 0 first1 11108 closed1 1721 single1 74484 first2 56353 closed2 1548 single2 1542837 first3 191770 closed3 229 single3 23425288 left 4718 right 4433 both 952 shared 11 shared8 0
+load 4.94901 compare 1.36202 elapsed 6.41963

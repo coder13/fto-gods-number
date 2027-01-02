@@ -1,0 +1,27 @@
+{
+  "scope": "All normalized body routes through depth 5 plus one target-side turn, combined with the supplied length-budgeted corner bank. No global coverage inference.",
+  "input_sha256": {
+    "factors": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "indexed": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "body": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "loops": "524c3d3b1ab44b02e19148be433d056a87ef93de6732f681d02832ed953c3fa9",
+    "gap_index": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "targets": 22046,
+  "positive_controls": 32,
+  "body_projection_targets": 282,
+  "body_transporters": 38880,
+  "distinct_matching_bodies": 496,
+  "matching_body_routes_including_controls": 3297,
+  "corner_tests_including_controls": 65472,
+  "bank_size": 1977,
+  "dual_verified_new": 0,
+  "seconds": {
+    "prepare": 0.2857776660021045,
+    "projection": 17.718903291999595,
+    "routes": 1.4180004580011882,
+    "verify": 0.8920461669986253,
+    "total": 20.31472795800073
+  },
+  "witnesses": {}
+}

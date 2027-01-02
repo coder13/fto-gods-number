@@ -1,0 +1,6 @@
+{
+  "dual_replayed": 14,
+  "generators": 1201,
+  "seconds": 0.617744874998607,
+  "scope": "At most three frozen kernel words from solved; validates sampled states and indices."
+}

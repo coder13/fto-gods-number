@@ -1,0 +1,25 @@
+{
+  "scope": "Existing explicit and packed inventories intersected with all 193,686 candidate source fibers. Explicit matches dual-replayed. Packed credits depend on the audited ledger construction.",
+  "scanned": {
+    "panel": 455252,
+    "guard_slice": 24463,
+    "frontier_returns": 3382,
+    "reverse3": 14467,
+    "region_inside": 64,
+    "region_outside": 544,
+    "splice_union": 2261
+  },
+  "normalization": {
+    "queries": 393128,
+    "matching_rows": 78,
+    "normalizing_actions": 78
+  },
+  "packed_rows": 48,
+  "raw_hits": {
+    "guard_slice": 30,
+    "packed_union8": 187971
+  },
+  "source_fibers_with_credits": 78,
+  "distinct_orbits": 188001,
+  "seconds": 9.140527167000982
+}

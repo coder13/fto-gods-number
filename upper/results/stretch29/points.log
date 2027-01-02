@@ -1,0 +1,37 @@
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+no 7+22 ranks 10 7 000053053111122414272444277363560560744177124655536536536630630427712712
+no 7+22 ranks 10 7 003030536141112712271422421365656350427474747560356360635530506724771412
+no 7+22 ranks 10 7 003666335147474142211172724306333660227242127665000553355555006744117741
+no 7+22 ranks 10 7 005536536117124221227172741363630630441471717556053053603560560742274442
+no 7+22 ranks 10 7 005566530147722274271147471355333603724147271363605605660050356241124214
+no 7+22 ranks 10 7 005653653111247724244172714303056056747712721355063063666305305227441124
+no 7+22 ranks 10 7 005653653111247724244174714303056056747212721355063063666305305227471124
+no 7+22 ranks 10 7 005653653111247724244177714303056056747412721355063063666305305227421124
+draws 110361 all-file outside 110361 ranks {(5, 10): 60, (6, 10): 573, (7, 10): 6284, (8, 10): 44329, (9, 10): 58278, (10, 10): 837}
+ranks (5, 10) entrance 5 first solved 60
+ranks (6, 10) entrance 6 first solved 573
+ranks (7, 10) entrance 7 alternate solved 20
+ranks (7, 10) entrance 7 first solved 6231
+ranks (7, 10) entrance 8 alternate solved 19
+ranks (7, 10) entrance 8 first solved 9
+ranks (7, 10) entrance 9 alternate solved 5
+ranks (8, 10) entrance 8 alternate solved 1761
+ranks (8, 10) entrance 8 first solved 41253
+ranks (8, 10) entrance 9 alternate solved 707
+ranks (8, 10) entrance 9 first solved 589
+ranks (8, 10) entrance 10 alternate solved 2
+ranks (8, 10) entrance 10 other side solved 13
+ranks (8, 10) entrance 11 alternate solved 4
+ranks (9, 10) entrance 9 alternate solved 19363
+ranks (9, 10) entrance 9 first solved 37655
+ranks (9, 10) entrance 10 alternate solved 435
+ranks (9, 10) entrance 10 first solved 43
+ranks (9, 10) entrance 10 other side solved 777
+ranks (9, 10) entrance 11 alternate solved 3
+ranks (9, 10) entrance 11 other side solved 2
+ranks (10, 10) entrance 10 alternate solved 273
+ranks (10, 10) entrance 10 first solved 35
+ranks (10, 10) entrance 10 other side solved 524
+ranks (10, 10) entrance 11 alternate solved 5
+tested 216461 endpoints, solved 110361/110361 lengths {20: 10, 21: 12, 22: 77, 23: 218, 24: 773, 25: 2457, 26: 6077, 27: 13951, 28: 28488, 29: 58298}

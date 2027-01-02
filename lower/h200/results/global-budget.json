@@ -1,0 +1,93 @@
+{
+  "A40_hours": 720,
+  "seconds": 2592000,
+  "early_stop_selected_only": 19862,
+  "seconds_allowed_per_unit": {
+    "billion": 0.002592,
+    "million": 2.592,
+    "paired_edges": 12.262334479773298,
+    "paired_palette_batches": 5.1877423918996695e-08,
+    "type_paired_batches": 5.2145726458785716e-08,
+    "separate_incomplete_families": 4.563379440210835e-11
+  },
+  "explicit_orbits_per_second": 252444487702889.88,
+  "symmetry_thresholds": {
+    "3": {
+      "eligible_before_coverage": 2100260,
+      "orbits_before_coverage": 37192504,
+      "families_by_orbits": {
+        "8": 128352,
+        "10": 202,
+        "12": 1912,
+        "16": 27852,
+        "18": 1888458,
+        "20": 240,
+        "22": 28,
+        "24": 830,
+        "28": 46,
+        "32": 52228,
+        "44": 112
+      },
+      "seconds_per_orbit_before_coverage": 0.06969146255922967,
+      "remaining_orbits": 37147098,
+      "remaining_families": 2098680,
+      "seconds_per_remaining_orbit": 0.06977664850158685
+    },
+    "4": {
+      "eligible_before_coverage": 211802,
+      "orbits_before_coverage": 3186388,
+      "families_by_orbits": {
+        "2": 202,
+        "6": 1912,
+        "8": 128352,
+        "12": 42,
+        "14": 2,
+        "16": 27858,
+        "18": 2,
+        "20": 260,
+        "24": 828,
+        "26": 4,
+        "32": 52228,
+        "44": 112
+      },
+      "seconds_per_orbit_before_coverage": 0.8134602565663692,
+      "remaining_orbits": 3148563,
+      "remaining_families": 210353,
+      "seconds_per_remaining_orbit": 0.8232326937717301
+    },
+    "6": {
+      "eligible_before_coverage": 3552,
+      "orbits_before_coverage": 27200,
+      "families_by_orbits": {
+        "2": 244,
+        "6": 1932,
+        "8": 1182,
+        "12": 2,
+        "14": 4,
+        "16": 6,
+        "20": 28,
+        "32": 154
+      },
+      "seconds_per_orbit_before_coverage": 95.29411764705883,
+      "remaining_orbits": 10882,
+      "remaining_families": 2104,
+      "seconds_per_remaining_orbit": 238.1915089138026
+    },
+    "8": {
+      "eligible_before_coverage": 1438,
+      "orbits_before_coverage": 15196,
+      "families_by_orbits": {
+        "2": 62,
+        "8": 1184,
+        "10": 4,
+        "12": 6,
+        "20": 28,
+        "32": 154
+      },
+      "seconds_per_orbit_before_coverage": 170.57120294814425,
+      "remaining_orbits": 0,
+      "remaining_families": 0,
+      "seconds_per_remaining_orbit": null
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Two archived source lists regenerated locally while sequential CPU scans ran; shared setup included in real time",
+  "source_ids": [150535, 341135],
+  "setup_s": 13.2886,
+  "list_generation_s": [1.2351, 1.37482],
+  "real_s": 16.46,
+  "user_s": 14.91,
+  "sys_s": 1.26,
+  "right_sha256": ["4cd90c9e6b4e2ece3c408dad734180fc946a51f1903d116c59e8bfabbed846d7", "d9f8a91de3594d540ac86795e3d89e67f8d691e12b7c2b53c553d897a2c3aee8"],
+  "matched_archived_right_files": true,
+  "command": "clang++ -O3 -std=c++17 -pthread -march=native family_wave_free_paths.cpp -o generate; /usr/bin/time -p ./generate model control g 150535 341135"
+}

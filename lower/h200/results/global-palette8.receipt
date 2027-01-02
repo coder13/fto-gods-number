@@ -1,0 +1,74 @@
+{"plan": {"depth": 8, "radius": 5, "split": 2, "shards": 11, "start": 0, "end": 11}, "template": "202318191f221d211a1c1e1b242424252525262626272828272a2b2929292a2a2b282b27", "model": "8a6d79d743c1b312f6200ffef85448f5d58b5f7bd0f83b2c0c4a80243d37f6a1"}
+palette-v1
+begin 0 0 18 208
+hit 0 0528a092
+hit 0 05928a02
+hit 0 0a5a151d
+hit 0 0d025985
+done 0 4 18 4 4 4 4 4
+begin 1 18 37 208
+hit 0 2905
+hit 0 1828d1d
+hit 0 181d0d20
+hit 0 1a018a50
+hit 0 1d029595
+hit 0 1d259509
+hit 0 20951890
+hit 0 250159d9
+hit 0 25159d90
+hit 0 28ad289d
+done 1 10 19 124 190 190 190 10
+begin 2 37 56 208
+hit 0 2d0a1d12
+done 2 1 19 62 1 1 1 1
+begin 3 56 75 208
+hit 0 52898
+hit 0 510a9a9
+hit 0 5159d290
+hit 0 52d2905a
+hit 0 581a8212
+done 3 5 19 18 33 33 33 5
+begin 4 75 94 208
+hit 0 59adad0d
+hit 0 5ad29052
+done 4 2 19 15 2 2 2 2
+begin 5 94 113 208
+hit 0 820950
+hit 0 81a59a98
+hit 0 859d2050
+hit 0 8a121285
+hit 0 8a50101a
+hit 0 8a512182
+hit 0 8a521218
+hit 0 8a85a59d
+done 5 8 19 19 21 21 21 21
+begin 6 113 132 208
+hit 0 9815892
+hit 0 9d01d92
+hit 0 8d10102d
+hit 0 90129058
+hit 0 90182095
+hit 0 920a1295
+hit 0 925250ad
+hit 0 95ad2052
+hit 0 98129050
+hit 0 9d1d1021
+done 6 10 19 10 12 12 12 12
+begin 7 132 151 208
+hit 0 a901d9da
+hit 0 a9a09d1d
+hit 0 a9dad20a
+done 7 3 19 3 3 3 3 3
+begin 8 151 170 208
+done 8 0 19 0 0 0 0 0
+begin 9 170 189 208
+hit 0 d20a9d2
+hit 0 d8d1812
+hit 0 d25920a5
+hit 0 d28289ad
+hit 0 d85a598a
+hit 0 d989821d
+hit 0 d9da901a
+done 9 7 19 7 9 9 9 9
+begin 10 189 208 208
+done 10 0 19 0 0 0 0 0

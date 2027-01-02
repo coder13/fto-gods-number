@@ -1,0 +1,14 @@
+{
+  "name": "fto-trial-212762f634c7f2eb",
+  "created": "2027-01-01T07:16:31.891377+00:00",
+  "stopAt": "2027-01-01T07:46:31.891377+00:00",
+  "watchdog": "2027-01-01T07:41:31.891377+00:00",
+  "payload_sha256": "5c43a019f8461d1c00cda8318a1665298e834ebad2c2b03625a3009fb2aa3236",
+  "rate": "0.59",
+  "authorized_max_usd": 10,
+  "reserved_project_total": "93.9000",
+  "id": "j2u6m4hcpfcfuc",
+  "evidence_sha256": "6283f5d8a1aaa1460ac0d17c0ac5dee95e39281252e12974b1c02c90bf2abb37",
+  "deleted_verified": true,
+  "elapsed_s": 85.8705505420221
+}

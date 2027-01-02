@@ -1,0 +1,31 @@
+{
+  "brute_small_group_checks": 320,
+  "native_pair_checks": 1024,
+  "mean_colliding_pairs_exact": "864/77",
+  "mean_distinct_images_lower": 4596.779220779221,
+  "mean_distinct_images_upper": 4608,
+  "random_source_envelopes": [
+    {
+      "sources": 51975,
+      "expected_edge_fraction_lower": 0.630584834635586,
+      "expected_edge_fraction_upper": 0.6321240978608966
+    },
+    {
+      "sources": 100000,
+      "expected_edge_fraction_lower": 0.8519017782132821,
+      "expected_edge_fraction_upper": 0.8539812780787336
+    },
+    {
+      "sources": 250000,
+      "expected_edge_fraction_lower": 0.9894373311268321,
+      "expected_edge_fraction_upper": 0.9918525565079391
+    },
+    {
+      "sources": 1000000,
+      "expected_edge_fraction_lower": 0.9975649306692496,
+      "expected_edge_fraction_upper": 0.9999999955935847
+    }
+  ],
+  "seconds": 0.2044858330009447,
+  "scope": "Uniform independent source edges with replacement, all edge maps allowed. Optimistic edge reach only, ignoring center compatibility, move costs and full states."
+}

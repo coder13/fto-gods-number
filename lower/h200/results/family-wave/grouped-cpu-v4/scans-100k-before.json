@@ -1,0 +1,17 @@
+{
+  "pairs": 48,
+  "sources": 12,
+  "jobs": 96,
+  "limit": 100000,
+  "compile_s": 1.7705074170371518,
+  "source_check_s": 0.9573025830322877,
+  "stage_s": 2.230927166994661,
+  "scan_s": {
+    "legacy": 11.337345415959135,
+    "grouped": 6.3652988750254735
+  },
+  "comparison_s": 0.011242792010307312,
+  "hits": 3602,
+  "sha256": "769101f75a9fb626f6b62bc63e56c3e2782c6f387bcc7aa1ef126da1772ee2d3",
+  "scope": "CPU scanner only; includes process setup and output sorting. Source generation excluded. Exact hit files compared; no new coverage credited."
+}

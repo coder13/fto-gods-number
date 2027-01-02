@@ -1,0 +1,456 @@
+{
+  "target_edges": 32,
+  "target_bodies": 8192,
+  "source_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "run_costs": {
+    "1": {
+      "reachable": 0,
+      "min_turn_histogram": {},
+      "unresolved": 32
+    },
+    "2": {
+      "reachable": 0,
+      "min_turn_histogram": {},
+      "unresolved": 32
+    },
+    "3": {
+      "reachable": 0,
+      "min_turn_histogram": {},
+      "unresolved": 32
+    },
+    "4": {
+      "reachable": 31,
+      "min_turn_histogram": {
+        "6": 1,
+        "7": 2,
+        "8": 4,
+        "9": 8,
+        "10": 8,
+        "11": 5,
+        "12": 3
+      },
+      "unresolved": 1
+    },
+    "5": {
+      "reachable": 32,
+      "min_turn_histogram": {
+        "6": 1,
+        "7": 5,
+        "8": 15,
+        "9": 9,
+        "10": 2
+      },
+      "unresolved": 0
+    }
+  },
+  "per_edge": [
+    {
+      "edge": "00010203040807090b0a0506",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        7
+      ]
+    },
+    {
+      "edge": "00010206030b0405070a0908",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        8
+      ]
+    },
+    {
+      "edge": "00010208090b040a07030506",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        8,
+        8
+      ]
+    },
+    {
+      "edge": "000102090704080b0506030a",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        8,
+        8
+      ]
+    },
+    {
+      "edge": "0001030408050b0a09020706",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        12,
+        8
+      ]
+    },
+    {
+      "edge": "000103040b050902060a0708",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        9
+      ]
+    },
+    {
+      "edge": "00010306040a09070b020805",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        8,
+        8
+      ]
+    },
+    {
+      "edge": "000103080209050b0407060a",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        8
+      ]
+    },
+    {
+      "edge": "000103080a040702050b0609",
+      "unrestricted_turns": 9,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        9
+      ]
+    },
+    {
+      "edge": "00010406090802070b030a05",
+      "unrestricted_turns": 9,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        11,
+        9
+      ]
+    },
+    {
+      "edge": "00010407020506080b0a0309",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        7,
+        7
+      ]
+    },
+    {
+      "edge": "0001040a07050908060b0203",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        11,
+        8
+      ]
+    },
+    {
+      "edge": "0001040a07050b0206030908",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        7
+      ]
+    },
+    {
+      "edge": "0001040a08020b0307060509",
+      "unrestricted_turns": 9,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        9
+      ]
+    },
+    {
+      "edge": "00010609070a050304080b02",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        10
+      ]
+    },
+    {
+      "edge": "0001070902030a04080b0605",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        8
+      ]
+    },
+    {
+      "edge": "000109080a040702060b0503",
+      "unrestricted_turns": 9,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        11,
+        9
+      ]
+    },
+    {
+      "edge": "000201060a0507080903040b",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        11,
+        9
+      ]
+    },
+    {
+      "edge": "00020301070a080b09050604",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        null,
+        10
+      ]
+    },
+    {
+      "edge": "0002030401050b07080a0609",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        9
+      ]
+    },
+    {
+      "edge": "0002030506040a070b090801",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        9
+      ]
+    },
+    {
+      "edge": "00020305090608070b010a04",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        8,
+        8
+      ]
+    },
+    {
+      "edge": "000203090a06010708040b05",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        7,
+        7
+      ]
+    },
+    {
+      "edge": "0002030b0906010804070a05",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        11,
+        8
+      ]
+    },
+    {
+      "edge": "00020406050b03070901080a",
+      "unrestricted_turns": 7,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        7
+      ]
+    },
+    {
+      "edge": "000204080a09030601070b05",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        12,
+        8
+      ]
+    },
+    {
+      "edge": "0002050407010309080a0b06",
+      "unrestricted_turns": 6,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        6,
+        6
+      ]
+    },
+    {
+      "edge": "0002060105070b080a090403",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        8
+      ]
+    },
+    {
+      "edge": "00020603080107040b09050a",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        12,
+        8
+      ]
+    },
+    {
+      "edge": "00020605030a0401090b0807",
+      "unrestricted_turns": 9,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        9
+      ]
+    },
+    {
+      "edge": "000207010b0506040903080a",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        10,
+        8
+      ]
+    },
+    {
+      "edge": "0002070b0a09080504030106",
+      "unrestricted_turns": 8,
+      "min_turns_by_run_limit": [
+        null,
+        null,
+        null,
+        9,
+        8
+      ]
+    }
+  ],
+  "unrestricted_target_edge_distances": {
+    "6": 1,
+    "7": 6,
+    "8": 20,
+    "9": 5
+  },
+  "reverse_join": {
+    "split": "11+12",
+    "sampled_normal_paths": 256,
+    "distinct_edge_arrivals": 256,
+    "edge_distance_histogram": {
+      "5": 1,
+      "6": 10,
+      "7": 54,
+      "8": 132,
+      "9": 59
+    },
+    "proven_no_prune": 256,
+    "unresolved": 0,
+    "edge_only_rejections": 0,
+    "prefix_run_histogram": {
+      "2": 4,
+      "3": 10,
+      "4": 23,
+      "5": 46,
+      "6": 55,
+      "7": 61,
+      "8": 35,
+      "9": 18,
+      "10": 4
+    },
+    "restricted_run_filters": {
+      "4": {
+        "prefix_run_rejections": 219,
+        "edge_and_run_feasible": 0,
+        "suffix_edge_or_turn_rejections": 37
+      },
+      "5": {
+        "prefix_run_rejections": 173,
+        "edge_and_run_feasible": 3,
+        "suffix_edge_or_turn_rejections": 80
+      },
+      "6": {
+        "prefix_run_rejections": 118,
+        "edge_and_run_feasible": 11,
+        "suffix_edge_or_turn_rejections": 127
+      }
+    },
+    "note": "Sampled normal paths, not the complete lifted reverse frontier. A missing distance is unresolved."
+  },
+  "seconds": {
+    "run_cost": 1.9565774999791756,
+    "edge_ball_and_reverse": 1.927366750082001,
+    "total": 3.883944750064984
+  },
+  "scope": "Edge projection only; no centre/corner or global coverage credit."
+}

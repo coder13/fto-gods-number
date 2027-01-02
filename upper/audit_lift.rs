@@ -124,6 +124,11 @@ fn main() {
         }
     }
     assert_eq!(queue.len(), 11520);
+    if std::env::args().nth(1).as_deref() == Some("--check-centres") {
+        let map = fs::read(std::env::args().nth(2).unwrap()).unwrap();
+        assert_eq!(map.as_slice(), bp.as_flattened());
+        println!("matched all {} physical centre pullbacks", bp.len());
+    }
     // Independently recover fixed corner gathers from the native route turns.
     let mut cols = vec![[255; 12]; 960];
     let first = corners().id(&z) as usize;
@@ -211,6 +216,8 @@ fn main() {
         }
     }
     let mut ways = 0;
+    let mut label = [usize::MAX; Q];
+    let mut multiplicity = [[0usize; 81]; 27];
     for (q, &x) in reps.iter().enumerate() {
         let p = PAT + 58 * q;
         let mut expected = vec![];
@@ -231,6 +238,18 @@ fn main() {
         let mut found: Vec<_> = (1..=(at(p) & 255)).map(|j| at(p + j)).collect();
         found.sort_unstable();
         assert_eq!(found, expected, "q={q}");
+        // A single pattern can admit several normalizers. They must
+        // all name the same projected target. Count all normalizers
+        // rather than choosing an arbitrary first representative.
+        let shape = at(p) >> 8;
+        let table = 3 + 24 * 16 + 82 * shape;
+        label[q] = at(table + 1 + (found[0] & 255));
+        assert!(label[q] < 27);
+        for &way in &found {
+            assert_eq!(label[q], at(table + 1 + (way & 255)));
+            multiplicity[shape][way & 255] += 1;
+        }
+        assert_eq!(found.len() * at(table), 24);
         ways += found.len();
     }
     println!("checked {ways} normalizers on {Q} representatives");
@@ -241,6 +260,13 @@ fn main() {
     let mut seen = HashSet::new();
     let mut counts = vec![0; Q];
     let mut short = 0;
+    let mut distribution = [0u32; 82];
+    let mut short_histogram = None;
+    let mut long_histogram = None;
+    let mut first = Vec::new();
+    let mut eight = Vec::new();
+    let export_all = std::env::args().nth(1).as_deref() == Some("--all-labels");
+    let mut tagged = Vec::new();
     let mut prev = None;
     while !input.is_empty() {
         let t: T = take(&mut input);
@@ -261,6 +287,16 @@ fn main() {
         assert_eq!(s.pattern_xb(cfg, &pad)[..12], s.rot_xb[r][..12]);
         assert_eq!(gather(pattern(xa, ep), frame[r]), reps[q]);
         let shape = at(PAT + 58 * q) >> 8;
+        if export_all {
+            tagged.extend_from_slice(&t);
+            tagged.push(label[q] as u8);
+        }
+        if shape == 1 {
+            first.extend_from_slice(&t);
+        }
+        if label[q] == 8 {
+            eight.extend_from_slice(&t);
+        }
         assert_eq!(flag, u8::from(matches!(shape, 1..=8 | 10 | 11 | 19)));
         short += flag as usize;
         counts[q] += 1;
@@ -270,6 +306,7 @@ fn main() {
         // Each cyclic action on values commutes with all site permutations.
         // Partition into free 81-element fibres. Any base in a fibre gives
         // the same list up to one common translation of the four trits.
+        let mut frequency = [0u32; 27];
         for e in 0..81 {
             let mut relabel = id;
             let mut a = e;
@@ -286,12 +323,65 @@ fn main() {
                 })
                 .unwrap();
             assert!(seen.insert(other));
+            let rep = s.pat.of_cfg[other as usize] as usize;
+            assert_eq!(label[q], label[rep]);
+            frequency[at(PAT + 58 * rep) >> 8] += 1;
+        }
+        distribution[frequency[1] as usize] += 1;
+        if flag == 1 {
+            assert_eq!(frequency[1], 3);
+            assert_eq!(*short_histogram.get_or_insert(frequency), frequency);
+        } else {
+            assert_eq!(frequency[1], 0);
+            if label[q] != 0 {
+                assert_eq!(*long_histogram.get_or_insert(frequency), frequency);
+            } else {
+                assert_eq!(frequency[0], 81);
+            }
         }
     }
     assert_eq!(seen.len(), 447120);
     assert_eq!(s.cfgs.len(), seen.len());
     assert_eq!(short, 209952);
+    assert_eq!(first.len(), 8 * 12 * 81 * 24);
+    assert_eq!(eight.len(), 96 * 81 * 24);
+    if export_all {
+        use std::io::Write;
+        assert_eq!(tagged.len(), 447120 * 25);
+        for counts in &multiplicity {
+            assert_eq!(*counts, [24; 81]);
+        }
+        fs::File::create_new(std::env::args().nth(2).unwrap())
+            .unwrap()
+            .write_all(&tagged)
+            .unwrap();
+    }
+    if std::env::args().nth(1).as_deref() == Some("--label-eight") {
+        use std::io::Write;
+        for counts in &multiplicity {
+            assert_eq!(*counts, [24; 81]);
+        }
+        fs::File::create_new(std::env::args().nth(2).unwrap())
+            .unwrap()
+            .write_all(&eight)
+            .unwrap();
+        println!("label 8 native patterns {}", eight.len() / 24);
+    }
+    if std::env::args().nth(1).as_deref() == Some("--shape-one") {
+        use std::io::Write;
+        fs::File::create_new(std::env::args().nth(2).unwrap())
+            .unwrap()
+            .write_all(&first)
+            .unwrap();
+        println!("shape 1 native patterns {}", first.len() / 24);
+    }
     assert!(counts.iter().all(|&n| n == 12));
+    assert_eq!((distribution[0], distribution[3]), (2928, 2592));
+    if std::env::args().nth(1).as_deref() == Some("--shape-counts") {
+        println!("shape 1 in 81 lifts: 2928 fibres with none, 2592 with three");
+        println!("every short fibre, by solver shape: {:?}", short_histogram.unwrap());
+        println!("every nonzero long fibre, by solver shape: {:?}", long_histogram.unwrap());
+    }
     println!(
         "checked {} physical patterns, {} short, {} lift fibres",
         seen.len(),

@@ -1,0 +1,199 @@
+{
+  "scope": "Frozen hit streams through reconstruction, dual checks, export and raw-key union. Native mode defers dual checks until pair end. Source generation and GPU excluded.",
+  "native_setup_seconds": 2.585408166050911,
+  "archive_sha256": "368a05b9197f5865084a30e04dbd687a5f12b0c7d3749d42ff39deaadb053c77",
+  "runs": [
+    {
+      "round": 0,
+      "mode": "python",
+      "seconds": 14.635915458085947,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 5.42769166699145,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 2.928337624995038,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 6.254933791933581,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 0,
+      "mode": "python-fast",
+      "seconds": 9.591925958986394,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 3.6834004579577595,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 1.9507123329676688,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 3.930184666067362,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 0,
+      "mode": "native",
+      "seconds": 10.526648374972865,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 4.684428334003314,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 2.429355041938834,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 3.3842881249729544,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 0,
+      "mode": "native-fast",
+      "seconds": 7.330557583016343,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 2.6914182080654427,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 1.4101511670742184,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 3.198237207951024,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "native-fast",
+      "seconds": 5.113647000049241,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.9670742501039058,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 1.2132656250614673,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 1.9019864579895511,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "native",
+      "seconds": 11.227905708947219,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 4.507552791968919,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 2.275603916030377,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 4.415928874979727,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "python-fast",
+      "seconds": 9.595521915936843,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 3.767073499970138,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 1.737845209077932,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 4.06004704197403,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "python",
+      "seconds": 11.445222707930952,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 4.50023250002414,
+          "positions": 10261
+        },
+        {
+          "pair": 1,
+          "seconds": 2.265311583993025,
+          "positions": 5372
+        },
+        {
+          "pair": 38,
+          "seconds": 4.649319874937646,
+          "positions": 9304
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    }
+  ]
+}

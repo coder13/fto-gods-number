@@ -1,0 +1,51 @@
+{
+  "draw": {
+    "seconds": 5.61634,
+    "log": [
+      "setup_s 4.26545",
+      "rows 65536 probes 4136405 visits 1502315 answers 129176 elapsed_ms 928.001"
+    ]
+  },
+  "queries": 61443,
+  "input_sha256": "dd150d34799fc30c76ffe4f8a262106c6220f5704a078d2ecd91ba059644feff",
+  "masked": {
+    "seconds": 4.17157,
+    "log": [
+      "setup_s 3.51361",
+      "rows 7681 probes 266994 visits 95865 answers 8227 elapsed_ms 81.6034",
+      "rows 7681 probes 270637 visits 95795 answers 8171 elapsed_ms 60.406",
+      "rows 7681 probes 262501 visits 94959 answers 8222 elapsed_ms 53.3128",
+      "rows 7680 probes 263892 visits 93953 answers 8142 elapsed_ms 58.5218",
+      "rows 7680 probes 258893 visits 92568 answers 8110 elapsed_ms 51.2175",
+      "rows 7680 probes 264773 visits 94246 answers 8112 elapsed_ms 54.2014",
+      "rows 7680 probes 262992 visits 94100 answers 8127 elapsed_ms 52.9647",
+      "rows 7680 probes 268924 visits 96763 answers 8232 elapsed_ms 70.2364"
+    ]
+  },
+  "direct": {
+    "seconds": 14.27869,
+    "log": [
+      "setup_s 2.19034",
+      "depth 0 entries 1 paths 1 expected 1 s 2.19255",
+      "depth 1 entries 1 paths 16 expected 16 s 2.20868",
+      "depth 2 entries 6 paths 208 expected 208 s 2.22481",
+      "depth 3 entries 56 paths 2688 expected 2688 s 2.24118",
+      "depth 4 entries 726 paths 34752 expected 34752 s 2.26137",
+      "depth 5 entries 9364 paths 449280 expected 449280 s 2.28259",
+      "depth 6 entries 121112 paths 5808384 expected 5808384 s 2.31097",
+      "depth 7 entries 1564944 paths 75091968 expected 75091968 s 2.39591",
+      "depth 8 entries 20228390 paths 970804224 expected 970804224 s 3.21639",
+      "depth 9 entries 261493062 paths 12550754304 expected 12550754304 s 12.9899",
+      "resident_bytes 2270676408 s 13.2024",
+      "rows 7681 solutions 8227 prep_ms 12.7985 lookup_ms 62.1834 replay_ms 14.6779 reference_ms 26.576",
+      "rows 7681 solutions 8171 prep_ms 4.42 lookup_ms 73.1757 replay_ms 14.1942 reference_ms 26.6359",
+      "rows 7681 solutions 8222 prep_ms 4.45012 lookup_ms 72.9014 replay_ms 14.2809 reference_ms 26.976",
+      "rows 7680 solutions 8142 prep_ms 4.78492 lookup_ms 48.401 replay_ms 14.7886 reference_ms 26.4842",
+      "rows 7680 solutions 8110 prep_ms 4.61254 lookup_ms 47.3333 replay_ms 14.2683 reference_ms 25.9171",
+      "rows 7680 solutions 8112 prep_ms 4.80367 lookup_ms 30.8476 replay_ms 14.1697 reference_ms 26.6956",
+      "rows 7680 solutions 8127 prep_ms 5.1505 lookup_ms 33.5516 replay_ms 14.316 reference_ms 25.9122",
+      "rows 7680 solutions 8232 prep_ms 4.63146 lookup_ms 27.0727 replay_ms 14.3511 reference_ms 26.2818"
+    ]
+  },
+  "solutions": 65343
+}

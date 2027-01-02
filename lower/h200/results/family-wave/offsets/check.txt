@@ -1,0 +1,9 @@
+side 0 conditions 663 signatures 4003
+side 1 conditions 979 signatures 4793
+cells 19186379 base 696374970 joins 713379 prepared 0.174976
+masks 10727 max9 431 max10 16 built 0.231945
+side 0 rows 369600 direct_tests 124000800 elapsed 1.18933
+side 1 rows 369600 direct_tests 124000800 elapsed 1.84043
+checked 19186379 palettes 136604160000 elapsed 2.64988
+tier 0 helped 69566812416 repairs 2329571266560 max 431 attaining 1728
+tier 1 helped 46456480512 repairs 65124330624 max 16 attaining 172800

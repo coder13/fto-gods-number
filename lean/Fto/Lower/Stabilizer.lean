@@ -145,4 +145,46 @@ theorem representative_complete {b s : State} {raw : State → Prop} {pass : Gat
     have hit := tree_complete safe (children _ chosen) ((batch_iff child d).mp tr)
     simpa only [corners_step,undo_step] using hit
 
+/-- A representative pair need not retain the order of opposite faces.
+The two steps are fixed before the remaining suffix is normalized. -/
+def PairReps (b : State) (keep : Move → Move → Prop) :=
+  ∀ m n, allow m n = true →
+    ∃ gs, body (transform gs b) = b ∧ keep (turn gs m) (turn gs n)
+
+theorem pair_complete {b s : State} {raw : State → Prop} {pass : Gate}
+    {keep : Move → Move → Prop} {d : Nat} (safe : Safe pass) (reps : PairReps b keep)
+    (short : within s 1 → Expanded b raw (corners s))
+    (trees : ∀ m n, keep m n →
+      Tree pass (fun k => raw (step (step k (inverse n)) (inverse m))) d
+        (step (step b m) n) [])
+    (hs : legal s) (hb : body s = b) (h : within s (d+2)) :
+    Expanded b raw (corners s) := by
+  obtain ⟨w,l,g⟩ := h
+  obtain ⟨v,lv,e,norm⟩ := normalize s w
+  rw [← e] at g
+  cases v with
+  | nil => exact short ⟨[],by decide,g⟩
+  | cons m v =>
+    cases v with
+    | nil => exact short ⟨[m],by simp,g⟩
+    | cons n v =>
+      obtain ⟨gs,fix,chosen⟩ := reps m n (norm [] m n v rfl)
+      have bb : body s = body b := by
+        rw [← hb]
+        funext i
+        by_cases h : i.val < 24 <;> simp [body,h]
+      have ht := (transform_body gs bb).trans fix
+      apply recover (Symmetry.legal_labels hs) hb ht
+      have tail : within (step (step s m) n) d :=
+        ⟨v,by simp only [List.length_cons] at lv; omega,g⟩
+      have tr : within (transform gs (step (step s m) n)) d :=
+        Orbit.expand (fun _ he => he.symm ▸ tail) _ (transform_related gs _)
+      rw [transformed_step,transformed_step] at tr
+      have child : body (step (step (transform gs s) (turn gs m)) (turn gs n)) =
+          step (step b (turn gs m)) (turn gs n) := by
+        rw [body_step,body_step,ht]
+      have hit := tree_complete safe (trees _ _ chosen) ((batch_iff child d).mp tr)
+      simpa only [corners_step,undo_step] using hit
+
+#print axioms pair_complete
 end Fto.Lower

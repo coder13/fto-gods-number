@@ -1,0 +1,28 @@
+{
+  "panels": {
+    "independent": {
+      "bodies": 8192,
+      "matches": 0,
+      "already_proven": 0,
+      "unseen": 0,
+      "bodies_with_matches": 0,
+      "body_sha256": "07068a99b632b3fa0308242c151f14f94bb2aa0bf89a5a046d54e76ca53f2a54",
+      "seen_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+      "proven_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+      "new_vs_proven": 0
+    },
+    "producer": {
+      "bodies": 8192,
+      "matches": 0,
+      "already_proven": 0,
+      "unseen": 0,
+      "bodies_with_matches": 0,
+      "body_sha256": "ee823a198687eb975d94354e743be4e7efc6e11d6c198b7d6fb9bda69a530729",
+      "seen_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+      "proven_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+      "new_vs_proven": 0
+    }
+  },
+  "seconds": 0.3237027080031112,
+  "scope": "Frozen panel masks only; no extrapolated global credit."
+}

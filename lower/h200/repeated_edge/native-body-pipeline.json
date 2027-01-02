@@ -1,0 +1,73 @@
+{
+  "scope": "CPU scanner, three matched real pairs, dual model replay and exact raw full-state union. Compilation, source validation and prefix copying reported separately. No GPU or new coverage.",
+  "pairs": [
+    0,
+    1,
+    38
+  ],
+  "tokens_per_bank": 100000,
+  "source_count": 6,
+  "source_and_scanner_setup_s": 0.9258387499976379,
+  "verifier_and_native_compile_s": 0.9520104590010305,
+  "unique": 185,
+  "union_sha256": "9c6c5baac15b7daec90b5e5e650118dc22b3c35787905521067d254044035e60",
+  "export_sha256": [
+    "f9f022f9c4c188a987b0c44d878935301fb0d3b41b69bdc00a9539e5363073cb",
+    "7328f6c8f9c31b573fabcdad9453af55bada22e27cfea1fc74e671dd7fe82eca",
+    "75d6ac2b11b500adfdcf3465d25695afd7cb32ee9807bc4ef1ce143be20cc2c5"
+  ],
+  "runs": [
+    {
+      "round": 0,
+      "variant": "python",
+      "stage_s": 0.07663108300039312,
+      "scan_s": 0.876288375002332,
+      "dual_replay_export_s": 0.38778637499854085,
+      "total_s": 1.340705833001266
+    },
+    {
+      "round": 0,
+      "variant": "native",
+      "stage_s": 0.02354745900083799,
+      "scan_s": 0.6712308329988446,
+      "dual_replay_export_s": 0.12097579200053588,
+      "total_s": 0.8157540840002184
+    },
+    {
+      "round": 1,
+      "variant": "native",
+      "stage_s": 0.0236717090010643,
+      "scan_s": 0.668759708001744,
+      "dual_replay_export_s": 0.11912633299652953,
+      "total_s": 0.8115577499993378
+    },
+    {
+      "round": 1,
+      "variant": "python",
+      "stage_s": 0.07322520899833762,
+      "scan_s": 0.649539583002479,
+      "dual_replay_export_s": 0.16047108299972024,
+      "total_s": 0.8832358750005369
+    },
+    {
+      "round": 2,
+      "variant": "python",
+      "stage_s": 0.07104262500070035,
+      "scan_s": 0.6449790840015339,
+      "dual_replay_export_s": 0.16268937499989988,
+      "total_s": 0.8787110840021342
+    },
+    {
+      "round": 2,
+      "variant": "native",
+      "stage_s": 0.024403958002949366,
+      "scan_s": 0.6382575419993373,
+      "dual_replay_export_s": 0.11585674999878393,
+      "total_s": 0.7785182500010706
+    }
+  ],
+  "median_total_s": {
+    "python": 0.8832358750005369,
+    "native": 0.8115577499993378
+  }
+}

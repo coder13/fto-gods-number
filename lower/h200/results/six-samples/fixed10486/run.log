@@ -1,0 +1,26 @@
+shell 1 rows 1 elapsed_s 1.2639
+shell 2 rows 6 elapsed_s 1.28015
+shell 3 rows 56 elapsed_s 1.29467
+shell 4 rows 726 elapsed_s 1.31109
+shell 5 rows 9341 elapsed_s 1.32578
+shell 6 rows 120275 elapsed_s 1.34171
+shell 7 rows 1545862 elapsed_s 1.37475
+shell 8 rows 19851275 elapsed_s 1.55979
+shell 9 rows 254942326 elapsed_s 3.34389
+positive sample only, available 414172 start 0 take 1024
+peak table capacity per worker bytes 268435456
+candidate 10486 edge 390 elapsed_s 4.53818
+candidate 10487 edge 415362 elapsed_s 4.61265
+candidate 10489 edge 252524 elapsed_s 10.6885
+completed 128 elapsed_s 22.506
+completed 256 elapsed_s 32.8565
+candidate 10491 edge 5104 elapsed_s 35.7947
+candidate 10488 edge 71187 elapsed_s 36.0772
+completed 384 elapsed_s 42.2601
+completed 512 elapsed_s 48.7932
+completed 640 elapsed_s 54.9883
+completed 768 elapsed_s 59.9055
+completed 896 elapsed_s 65.3897
+completed 1024 elapsed_s 70.417
+sample jobs 1024 builds 2024357647 probes 14937975296 qualified 34991671 exact center hits 124172 elapsed_s 70.417
+verified [(10486, 23), (10487, 23), (10489, 23), (10491, 23), (10488, 23)]

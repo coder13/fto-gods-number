@@ -1,0 +1,47 @@
+{
+  "prefix_depth": 3,
+  "prefix_states": 2913,
+  "accepted": 913,
+  "buckets": 865,
+  "rejected": {
+    "nonfree": 1296,
+    "possible_unpriced_overlap": 704
+  },
+  "conjugacy_controls": 8,
+  "suffix_price_histogram": {
+    "0": 1,
+    "4": 96,
+    "5": 96,
+    "6": 1440,
+    "7": 4406,
+    "8": 14086,
+    "9": 9632,
+    "10": 71618,
+    "11": 280608,
+    "12": 1295424,
+    "13": 3979008,
+    "14": 13586713,
+    "15": 29582338,
+    "16": 45911433,
+    "17": 30023766,
+    "18": 7452998,
+    "19": 487328,
+    "20": 9409
+  },
+  "certified_distinct": {
+    "21": 120774099584,
+    "23": 121164595200
+  },
+  "dual_samples": 198,
+  "prefix_depth_histogram": {
+    "0": 1,
+    "1": 16,
+    "2": 112,
+    "3": 784
+  },
+  "ledger_sha256": "6ab9da265bcc0b351ebf1478264b063349bbccf857b70965553ed70f7bbc3b5b",
+  "setup_seconds": 4.546,
+  "selection_seconds": 0.017,
+  "total_seconds": 4.583,
+  "scope": "Disjoint fixed-frame sheets with A-core then B-core, both trits zero and prefixes of at most three moves. Counts include only the chosen sheets, with all suffix costs charged. No global novelty."
+}

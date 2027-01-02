@@ -1,0 +1,1442 @@
+{
+  "source_sha256": "ca2c6ca0abbd98a35dd61ace49a82e482e3f0b352a662923addca6c664bde4c1",
+  "scope": "Fixed frame, initial board, run caps totaling at most 21, and all but f trits fixed. Free positions may be anywhere. One designated-side palette transport to the target. At least eight runs. Bounds ignore center matching and relax adjacency. No new solved states.",
+  "rows": [
+    {
+      "runs": 8,
+      "free_trits": 0,
+      "raw_upper": 34315632,
+      "states_upper": 34315632
+    },
+    {
+      "runs": 8,
+      "free_trits": 1,
+      "raw_upper": 2742505740,
+      "states_upper": 2742505740
+    },
+    {
+      "runs": 8,
+      "free_trits": 2,
+      "raw_upper": 216991212240,
+      "states_upper": 216991212240
+    },
+    {
+      "runs": 8,
+      "free_trits": 3,
+      "raw_upper": 9136499201697,
+      "states_upper": 9136499201697
+    },
+    {
+      "runs": 8,
+      "free_trits": 4,
+      "raw_upper": 106624196950473,
+      "states_upper": 106624196950473
+    },
+    {
+      "runs": 8,
+      "free_trits": 5,
+      "raw_upper": 1060317908098425,
+      "states_upper": 1060317908098425
+    },
+    {
+      "runs": 8,
+      "free_trits": 6,
+      "raw_upper": 10131990582740625,
+      "states_upper": 10131990582740625
+    },
+    {
+      "runs": 8,
+      "free_trits": 7,
+      "raw_upper": 96114613994015625,
+      "states_upper": 96114613994015625
+    },
+    {
+      "runs": 8,
+      "free_trits": 8,
+      "raw_upper": 905148930047990625,
+      "states_upper": 905148930047990625
+    },
+    {
+      "runs": 9,
+      "free_trits": 0,
+      "raw_upper": 12873744,
+      "states_upper": 12873744
+    },
+    {
+      "runs": 9,
+      "free_trits": 1,
+      "raw_upper": 1018590144,
+      "states_upper": 1018590144
+    },
+    {
+      "runs": 9,
+      "free_trits": 2,
+      "raw_upper": 80592396544,
+      "states_upper": 80592396544
+    },
+    {
+      "runs": 9,
+      "free_trits": 3,
+      "raw_upper": 1714642566209,
+      "states_upper": 1714642566209
+    },
+    {
+      "runs": 9,
+      "free_trits": 4,
+      "raw_upper": 18467036534241,
+      "states_upper": 18467036534241
+    },
+    {
+      "runs": 9,
+      "free_trits": 5,
+      "raw_upper": 176463906557625,
+      "states_upper": 176463906557625
+    },
+    {
+      "runs": 9,
+      "free_trits": 6,
+      "raw_upper": 1686221298140625,
+      "states_upper": 1686221298140625
+    },
+    {
+      "runs": 9,
+      "free_trits": 7,
+      "raw_upper": 15879805790315625,
+      "states_upper": 15879805790315625
+    },
+    {
+      "runs": 9,
+      "free_trits": 8,
+      "raw_upper": 149546344964450625,
+      "states_upper": 149546344964450625
+    },
+    {
+      "runs": 9,
+      "free_trits": 9,
+      "raw_upper": 1408336448665217625,
+      "states_upper": 1408336448665217625
+    },
+    {
+      "runs": 10,
+      "free_trits": 0,
+      "raw_upper": 2952924,
+      "states_upper": 2952924
+    },
+    {
+      "runs": 10,
+      "free_trits": 1,
+      "raw_upper": 233639824,
+      "states_upper": 233639824
+    },
+    {
+      "runs": 10,
+      "free_trits": 2,
+      "raw_upper": 18105524976,
+      "states_upper": 18105524976
+    },
+    {
+      "runs": 10,
+      "free_trits": 3,
+      "raw_upper": 296971680153,
+      "states_upper": 296971680153
+    },
+    {
+      "runs": 10,
+      "free_trits": 4,
+      "raw_upper": 3073385240865,
+      "states_upper": 3073385240865
+    },
+    {
+      "runs": 10,
+      "free_trits": 5,
+      "raw_upper": 29368088645625,
+      "states_upper": 29368088645625
+    },
+    {
+      "runs": 10,
+      "free_trits": 6,
+      "raw_upper": 278593084040625,
+      "states_upper": 278593084040625
+    },
+    {
+      "runs": 10,
+      "free_trits": 7,
+      "raw_upper": 2623620087095625,
+      "states_upper": 2623620087095625
+    },
+    {
+      "runs": 10,
+      "free_trits": 8,
+      "raw_upper": 24707656994126625,
+      "states_upper": 24707656994126625
+    },
+    {
+      "runs": 10,
+      "free_trits": 9,
+      "raw_upper": 232681674127296825,
+      "states_upper": 232681674127296825
+    },
+    {
+      "runs": 10,
+      "free_trits": 10,
+      "raw_upper": 2191254374607499665,
+      "states_upper": 2191254374607499665
+    },
+    {
+      "runs": 11,
+      "free_trits": 0,
+      "raw_upper": 677329,
+      "states_upper": 677329
+    },
+    {
+      "runs": 11,
+      "free_trits": 1,
+      "raw_upper": 52488471,
+      "states_upper": 52488471
+    },
+    {
+      "runs": 11,
+      "free_trits": 2,
+      "raw_upper": 4067505729,
+      "states_upper": 4067505729
+    },
+    {
+      "runs": 11,
+      "free_trits": 3,
+      "raw_upper": 51434730801,
+      "states_upper": 51434730801
+    },
+    {
+      "runs": 11,
+      "free_trits": 4,
+      "raw_upper": 511489584225,
+      "states_upper": 511489584225
+    },
+    {
+      "runs": 11,
+      "free_trits": 5,
+      "raw_upper": 4887597965625,
+      "states_upper": 4887597965625
+    },
+    {
+      "runs": 11,
+      "free_trits": 6,
+      "raw_upper": 46028422580625,
+      "states_upper": 46028422580625
+    },
+    {
+      "runs": 11,
+      "free_trits": 7,
+      "raw_upper": 433467666563625,
+      "states_upper": 433467666563625
+    },
+    {
+      "runs": 11,
+      "free_trits": 8,
+      "raw_upper": 4082134633812225,
+      "states_upper": 4082134633812225
+    },
+    {
+      "runs": 11,
+      "free_trits": 9,
+      "raw_upper": 38443059203640345,
+      "states_upper": 38443059203640345
+    },
+    {
+      "runs": 11,
+      "free_trits": 10,
+      "raw_upper": 362033331456891249,
+      "states_upper": 362033331456891249
+    },
+    {
+      "runs": 11,
+      "free_trits": 11,
+      "raw_upper": 3258299983112021241,
+      "states_upper": 3258299983112021241
+    },
+    {
+      "runs": 12,
+      "free_trits": 0,
+      "raw_upper": 175812,
+      "states_upper": 175812
+    },
+    {
+      "runs": 12,
+      "free_trits": 1,
+      "raw_upper": 13910512,
+      "states_upper": 13910512
+    },
+    {
+      "runs": 12,
+      "free_trits": 2,
+      "raw_upper": 763346913,
+      "states_upper": 763346913
+    },
+    {
+      "runs": 12,
+      "free_trits": 3,
+      "raw_upper": 8908363017,
+      "states_upper": 8908363017
+    },
+    {
+      "runs": 12,
+      "free_trits": 4,
+      "raw_upper": 85124894625,
+      "states_upper": 85124894625
+    },
+    {
+      "runs": 12,
+      "free_trits": 5,
+      "raw_upper": 807516185625,
+      "states_upper": 807516185625
+    },
+    {
+      "runs": 12,
+      "free_trits": 6,
+      "raw_upper": 7604695904625,
+      "states_upper": 7604695904625
+    },
+    {
+      "runs": 12,
+      "free_trits": 7,
+      "raw_upper": 71616397084425,
+      "states_upper": 71616397084425
+    },
+    {
+      "runs": 12,
+      "free_trits": 8,
+      "raw_upper": 674439635151585,
+      "states_upper": 674439635151585
+    },
+    {
+      "runs": 12,
+      "free_trits": 9,
+      "raw_upper": 6351461955384057,
+      "states_upper": 6351461955384057
+    },
+    {
+      "runs": 12,
+      "free_trits": 10,
+      "raw_upper": 57163157598456513,
+      "states_upper": 57163157598456513
+    },
+    {
+      "runs": 12,
+      "free_trits": 11,
+      "raw_upper": 514468418386108617,
+      "states_upper": 514468418386108617
+    },
+    {
+      "runs": 12,
+      "free_trits": 12,
+      "raw_upper": 4630215765474977553,
+      "states_upper": 4630215765474977553
+    },
+    {
+      "runs": 13,
+      "free_trits": 0,
+      "raw_upper": 40327,
+      "states_upper": 40327
+    },
+    {
+      "runs": 13,
+      "free_trits": 1,
+      "raw_upper": 3125073,
+      "states_upper": 3125073
+    },
+    {
+      "runs": 13,
+      "free_trits": 2,
+      "raw_upper": 143256961,
+      "states_upper": 143256961
+    },
+    {
+      "runs": 13,
+      "free_trits": 3,
+      "raw_upper": 1482578505,
+      "states_upper": 1482578505
+    },
+    {
+      "runs": 13,
+      "free_trits": 4,
+      "raw_upper": 14166950625,
+      "states_upper": 14166950625
+    },
+    {
+      "runs": 13,
+      "free_trits": 5,
+      "raw_upper": 133415717625,
+      "states_upper": 133415717625
+    },
+    {
+      "runs": 13,
+      "free_trits": 6,
+      "raw_upper": 1256428019025,
+      "states_upper": 1256428019025
+    },
+    {
+      "runs": 13,
+      "free_trits": 7,
+      "raw_upper": 11832274300905,
+      "states_upper": 11832274300905
+    },
+    {
+      "runs": 13,
+      "free_trits": 8,
+      "raw_upper": 111429157112001,
+      "states_upper": 111429157112001
+    },
+    {
+      "runs": 13,
+      "free_trits": 9,
+      "raw_upper": 1002862414008009,
+      "states_upper": 1002862414008009
+    },
+    {
+      "runs": 13,
+      "free_trits": 10,
+      "raw_upper": 9025761726072081,
+      "states_upper": 9025761726072081
+    },
+    {
+      "runs": 13,
+      "free_trits": 11,
+      "raw_upper": 81231855534648729,
+      "states_upper": 81231855534648729
+    },
+    {
+      "runs": 13,
+      "free_trits": 12,
+      "raw_upper": 731086699811838561,
+      "states_upper": 731086699811838561
+    },
+    {
+      "runs": 13,
+      "free_trits": 13,
+      "raw_upper": 6579780298306547049,
+      "states_upper": 6579780298306547049
+    },
+    {
+      "runs": 14,
+      "free_trits": 0,
+      "raw_upper": 9564,
+      "states_upper": 9564
+    },
+    {
+      "runs": 14,
+      "free_trits": 1,
+      "raw_upper": 764355,
+      "states_upper": 764355
+    },
+    {
+      "runs": 14,
+      "free_trits": 2,
+      "raw_upper": 24811737,
+      "states_upper": 24811737
+    },
+    {
+      "runs": 14,
+      "free_trits": 3,
+      "raw_upper": 246738825,
+      "states_upper": 246738825
+    },
+    {
+      "runs": 14,
+      "free_trits": 4,
+      "raw_upper": 2340626625,
+      "states_upper": 2340626625
+    },
+    {
+      "runs": 14,
+      "free_trits": 5,
+      "raw_upper": 22042596825,
+      "states_upper": 22042596825
+    },
+    {
+      "runs": 14,
+      "free_trits": 6,
+      "raw_upper": 207583759665,
+      "states_upper": 207583759665
+    },
+    {
+      "runs": 14,
+      "free_trits": 7,
+      "raw_upper": 1954897493193,
+      "states_upper": 1954897493193
+    },
+    {
+      "runs": 14,
+      "free_trits": 8,
+      "raw_upper": 17594077438737,
+      "states_upper": 17594077438737
+    },
+    {
+      "runs": 14,
+      "free_trits": 9,
+      "raw_upper": 158346696948633,
+      "states_upper": 158346696948633
+    },
+    {
+      "runs": 14,
+      "free_trits": 10,
+      "raw_upper": 1425120272537697,
+      "states_upper": 1425120272537697
+    },
+    {
+      "runs": 14,
+      "free_trits": 11,
+      "raw_upper": 12826082452839273,
+      "states_upper": 12826082452839273
+    },
+    {
+      "runs": 14,
+      "free_trits": 12,
+      "raw_upper": 115434742075553457,
+      "states_upper": 115434742075553457
+    },
+    {
+      "runs": 14,
+      "free_trits": 13,
+      "raw_upper": 1038912678679981113,
+      "states_upper": 1038912678679981113
+    },
+    {
+      "runs": 14,
+      "free_trits": 14,
+      "raw_upper": 9350214108119830017,
+      "states_upper": 9350214108119830017
+    },
+    {
+      "runs": 15,
+      "free_trits": 0,
+      "raw_upper": 3588,
+      "states_upper": 3588
+    },
+    {
+      "runs": 15,
+      "free_trits": 1,
+      "raw_upper": 283888,
+      "states_upper": 283888
+    },
+    {
+      "runs": 15,
+      "free_trits": 2,
+      "raw_upper": 4297329,
+      "states_upper": 4297329
+    },
+    {
+      "runs": 15,
+      "free_trits": 3,
+      "raw_upper": 41063625,
+      "states_upper": 41063625
+    },
+    {
+      "runs": 15,
+      "free_trits": 4,
+      "raw_upper": 386712225,
+      "states_upper": 386712225
+    },
+    {
+      "runs": 15,
+      "free_trits": 5,
+      "raw_upper": 3641820345,
+      "states_upper": 3641820345
+    },
+    {
+      "runs": 15,
+      "free_trits": 6,
+      "raw_upper": 34296447249,
+      "states_upper": 34296447249
+    },
+    {
+      "runs": 15,
+      "free_trits": 7,
+      "raw_upper": 308668025241,
+      "states_upper": 308668025241
+    },
+    {
+      "runs": 15,
+      "free_trits": 8,
+      "raw_upper": 2778012227169,
+      "states_upper": 2778012227169
+    },
+    {
+      "runs": 15,
+      "free_trits": 9,
+      "raw_upper": 25002110044521,
+      "states_upper": 25002110044521
+    },
+    {
+      "runs": 15,
+      "free_trits": 10,
+      "raw_upper": 225018990400689,
+      "states_upper": 225018990400689
+    },
+    {
+      "runs": 15,
+      "free_trits": 11,
+      "raw_upper": 2025170913606201,
+      "states_upper": 2025170913606201
+    },
+    {
+      "runs": 15,
+      "free_trits": 12,
+      "raw_upper": 18226538222455809,
+      "states_upper": 18226538222455809
+    },
+    {
+      "runs": 15,
+      "free_trits": 13,
+      "raw_upper": 164038844002102281,
+      "states_upper": 164038844002102281
+    },
+    {
+      "runs": 15,
+      "free_trits": 14,
+      "raw_upper": 1476349596018920529,
+      "states_upper": 1476349596018920529
+    },
+    {
+      "runs": 15,
+      "free_trits": 15,
+      "raw_upper": 13287146364170284761,
+      "states_upper": 13287146364170284761
+    },
+    {
+      "runs": 16,
+      "free_trits": 0,
+      "raw_upper": 823,
+      "states_upper": 823
+    },
+    {
+      "runs": 16,
+      "free_trits": 1,
+      "raw_upper": 63777,
+      "states_upper": 63777
+    },
+    {
+      "runs": 16,
+      "free_trits": 2,
+      "raw_upper": 715185,
+      "states_upper": 715185
+    },
+    {
+      "runs": 16,
+      "free_trits": 3,
+      "raw_upper": 6784425,
+      "states_upper": 6784425
+    },
+    {
+      "runs": 16,
+      "free_trits": 4,
+      "raw_upper": 63891585,
+      "states_upper": 63891585
+    },
+    {
+      "runs": 16,
+      "free_trits": 5,
+      "raw_upper": 601692057,
+      "states_upper": 601692057
+    },
+    {
+      "runs": 16,
+      "free_trits": 6,
+      "raw_upper": 5415228513,
+      "states_upper": 5415228513
+    },
+    {
+      "runs": 16,
+      "free_trits": 7,
+      "raw_upper": 48737056617,
+      "states_upper": 48737056617
+    },
+    {
+      "runs": 16,
+      "free_trits": 8,
+      "raw_upper": 438633509553,
+      "states_upper": 438633509553
+    },
+    {
+      "runs": 16,
+      "free_trits": 9,
+      "raw_upper": 3947701585977,
+      "states_upper": 3947701585977
+    },
+    {
+      "runs": 16,
+      "free_trits": 10,
+      "raw_upper": 35529314273793,
+      "states_upper": 35529314273793
+    },
+    {
+      "runs": 16,
+      "free_trits": 11,
+      "raw_upper": 319763828464137,
+      "states_upper": 319763828464137
+    },
+    {
+      "runs": 16,
+      "free_trits": 12,
+      "raw_upper": 2877874456177233,
+      "states_upper": 2877874456177233
+    },
+    {
+      "runs": 16,
+      "free_trits": 13,
+      "raw_upper": 25900870105595097,
+      "states_upper": 25900870105595097
+    },
+    {
+      "runs": 16,
+      "free_trits": 14,
+      "raw_upper": 233107830950355873,
+      "states_upper": 233107830950355873
+    },
+    {
+      "runs": 16,
+      "free_trits": 15,
+      "raw_upper": 2097970478553202857,
+      "states_upper": 2097970478553202857
+    },
+    {
+      "runs": 16,
+      "free_trits": 16,
+      "raw_upper": 18881734306978825713,
+      "states_upper": 18881734306978825713
+    },
+    {
+      "runs": 17,
+      "free_trits": 0,
+      "raw_upper": 168,
+      "states_upper": 168
+    },
+    {
+      "runs": 17,
+      "free_trits": 1,
+      "raw_upper": 11969,
+      "states_upper": 11969
+    },
+    {
+      "runs": 17,
+      "free_trits": 2,
+      "raw_upper": 119025,
+      "states_upper": 119025
+    },
+    {
+      "runs": 17,
+      "free_trits": 3,
+      "raw_upper": 1120905,
+      "states_upper": 1120905
+    },
+    {
+      "runs": 17,
+      "free_trits": 4,
+      "raw_upper": 10556001,
+      "states_upper": 10556001
+    },
+    {
+      "runs": 17,
+      "free_trits": 5,
+      "raw_upper": 95004009,
+      "states_upper": 95004009
+    },
+    {
+      "runs": 17,
+      "free_trits": 6,
+      "raw_upper": 855036081,
+      "states_upper": 855036081
+    },
+    {
+      "runs": 17,
+      "free_trits": 7,
+      "raw_upper": 7695324729,
+      "states_upper": 7695324729
+    },
+    {
+      "runs": 17,
+      "free_trits": 8,
+      "raw_upper": 69257922561,
+      "states_upper": 69257922561
+    },
+    {
+      "runs": 17,
+      "free_trits": 9,
+      "raw_upper": 623321303049,
+      "states_upper": 623321303049
+    },
+    {
+      "runs": 17,
+      "free_trits": 10,
+      "raw_upper": 5609891727441,
+      "states_upper": 5609891727441
+    },
+    {
+      "runs": 17,
+      "free_trits": 11,
+      "raw_upper": 50489025546969,
+      "states_upper": 50489025546969
+    },
+    {
+      "runs": 17,
+      "free_trits": 12,
+      "raw_upper": 454401229922721,
+      "states_upper": 454401229922721
+    },
+    {
+      "runs": 17,
+      "free_trits": 13,
+      "raw_upper": 4089611069304489,
+      "states_upper": 4089611069304489
+    },
+    {
+      "runs": 17,
+      "free_trits": 14,
+      "raw_upper": 36806499623740401,
+      "states_upper": 36806499623740401
+    },
+    {
+      "runs": 17,
+      "free_trits": 15,
+      "raw_upper": 331258496613663609,
+      "states_upper": 331258496613663609
+    },
+    {
+      "runs": 17,
+      "free_trits": 16,
+      "raw_upper": 2981326469522972481,
+      "states_upper": 2981326469522972481
+    },
+    {
+      "runs": 17,
+      "free_trits": 17,
+      "raw_upper": 26831938225706752329,
+      "states_upper": 26831938225706752329
+    },
+    {
+      "runs": 18,
+      "free_trits": 0,
+      "raw_upper": 49,
+      "states_upper": 49
+    },
+    {
+      "runs": 18,
+      "free_trits": 1,
+      "raw_upper": 2073,
+      "states_upper": 2073
+    },
+    {
+      "runs": 18,
+      "free_trits": 2,
+      "raw_upper": 19665,
+      "states_upper": 19665
+    },
+    {
+      "runs": 18,
+      "free_trits": 3,
+      "raw_upper": 185193,
+      "states_upper": 185193
+    },
+    {
+      "runs": 18,
+      "free_trits": 4,
+      "raw_upper": 1666737,
+      "states_upper": 1666737
+    },
+    {
+      "runs": 18,
+      "free_trits": 5,
+      "raw_upper": 15000633,
+      "states_upper": 15000633
+    },
+    {
+      "runs": 18,
+      "free_trits": 6,
+      "raw_upper": 135005697,
+      "states_upper": 135005697
+    },
+    {
+      "runs": 18,
+      "free_trits": 7,
+      "raw_upper": 1215051273,
+      "states_upper": 1215051273
+    },
+    {
+      "runs": 18,
+      "free_trits": 8,
+      "raw_upper": 10935461457,
+      "states_upper": 10935461457
+    },
+    {
+      "runs": 18,
+      "free_trits": 9,
+      "raw_upper": 98419153113,
+      "states_upper": 98419153113
+    },
+    {
+      "runs": 18,
+      "free_trits": 10,
+      "raw_upper": 885772378017,
+      "states_upper": 885772378017
+    },
+    {
+      "runs": 18,
+      "free_trits": 11,
+      "raw_upper": 7971951402153,
+      "states_upper": 7971951402153
+    },
+    {
+      "runs": 18,
+      "free_trits": 12,
+      "raw_upper": 71747562619377,
+      "states_upper": 71747562619377
+    },
+    {
+      "runs": 18,
+      "free_trits": 13,
+      "raw_upper": 645728063574393,
+      "states_upper": 645728063574393
+    },
+    {
+      "runs": 18,
+      "free_trits": 14,
+      "raw_upper": 5811552572169537,
+      "states_upper": 5811552572169537
+    },
+    {
+      "runs": 18,
+      "free_trits": 15,
+      "raw_upper": 52303973149525833,
+      "states_upper": 52303973149525833
+    },
+    {
+      "runs": 18,
+      "free_trits": 16,
+      "raw_upper": 470735758345732497,
+      "states_upper": 470735758345732497
+    },
+    {
+      "runs": 18,
+      "free_trits": 17,
+      "raw_upper": 4236621825111592473,
+      "states_upper": 4236621825111592473
+    },
+    {
+      "runs": 18,
+      "free_trits": 18,
+      "raw_upper": 38129596426004332257,
+      "states_upper": 38129596426004332257
+    },
+    {
+      "runs": 19,
+      "free_trits": 0,
+      "raw_upper": 7,
+      "states_upper": 7
+    },
+    {
+      "runs": 19,
+      "free_trits": 1,
+      "raw_upper": 345,
+      "states_upper": 345
+    },
+    {
+      "runs": 19,
+      "free_trits": 2,
+      "raw_upper": 3249,
+      "states_upper": 3249
+    },
+    {
+      "runs": 19,
+      "free_trits": 3,
+      "raw_upper": 29241,
+      "states_upper": 29241
+    },
+    {
+      "runs": 19,
+      "free_trits": 4,
+      "raw_upper": 263169,
+      "states_upper": 263169
+    },
+    {
+      "runs": 19,
+      "free_trits": 5,
+      "raw_upper": 2368521,
+      "states_upper": 2368521
+    },
+    {
+      "runs": 19,
+      "free_trits": 6,
+      "raw_upper": 21316689,
+      "states_upper": 21316689
+    },
+    {
+      "runs": 19,
+      "free_trits": 7,
+      "raw_upper": 191850201,
+      "states_upper": 191850201
+    },
+    {
+      "runs": 19,
+      "free_trits": 8,
+      "raw_upper": 1726651809,
+      "states_upper": 1726651809
+    },
+    {
+      "runs": 19,
+      "free_trits": 9,
+      "raw_upper": 15539866281,
+      "states_upper": 15539866281
+    },
+    {
+      "runs": 19,
+      "free_trits": 10,
+      "raw_upper": 139858796529,
+      "states_upper": 139858796529
+    },
+    {
+      "runs": 19,
+      "free_trits": 11,
+      "raw_upper": 1258729168761,
+      "states_upper": 1258729168761
+    },
+    {
+      "runs": 19,
+      "free_trits": 12,
+      "raw_upper": 11328562518849,
+      "states_upper": 11328562518849
+    },
+    {
+      "runs": 19,
+      "free_trits": 13,
+      "raw_upper": 101957062669641,
+      "states_upper": 101957062669641
+    },
+    {
+      "runs": 19,
+      "free_trits": 14,
+      "raw_upper": 917613564026769,
+      "states_upper": 917613564026769
+    },
+    {
+      "runs": 19,
+      "free_trits": 15,
+      "raw_upper": 8258522076240921,
+      "states_upper": 8258522076240921
+    },
+    {
+      "runs": 19,
+      "free_trits": 16,
+      "raw_upper": 74326698686168289,
+      "states_upper": 74326698686168289
+    },
+    {
+      "runs": 19,
+      "free_trits": 17,
+      "raw_upper": 668940288175514601,
+      "states_upper": 668940288175514601
+    },
+    {
+      "runs": 19,
+      "free_trits": 18,
+      "raw_upper": 6020462593579631409,
+      "states_upper": 6020462593579631409
+    },
+    {
+      "runs": 19,
+      "free_trits": 19,
+      "raw_upper": 54184163342216682681,
+      "states_upper": 54184163342216682681
+    },
+    {
+      "runs": 20,
+      "free_trits": 0,
+      "raw_upper": 2,
+      "states_upper": 2
+    },
+    {
+      "runs": 20,
+      "free_trits": 1,
+      "raw_upper": 57,
+      "states_upper": 57
+    },
+    {
+      "runs": 20,
+      "free_trits": 2,
+      "raw_upper": 513,
+      "states_upper": 513
+    },
+    {
+      "runs": 20,
+      "free_trits": 3,
+      "raw_upper": 4617,
+      "states_upper": 4617
+    },
+    {
+      "runs": 20,
+      "free_trits": 4,
+      "raw_upper": 41553,
+      "states_upper": 41553
+    },
+    {
+      "runs": 20,
+      "free_trits": 5,
+      "raw_upper": 373977,
+      "states_upper": 373977
+    },
+    {
+      "runs": 20,
+      "free_trits": 6,
+      "raw_upper": 3365793,
+      "states_upper": 3365793
+    },
+    {
+      "runs": 20,
+      "free_trits": 7,
+      "raw_upper": 30292137,
+      "states_upper": 30292137
+    },
+    {
+      "runs": 20,
+      "free_trits": 8,
+      "raw_upper": 272629233,
+      "states_upper": 272629233
+    },
+    {
+      "runs": 20,
+      "free_trits": 9,
+      "raw_upper": 2453663097,
+      "states_upper": 2453663097
+    },
+    {
+      "runs": 20,
+      "free_trits": 10,
+      "raw_upper": 22082967873,
+      "states_upper": 22082967873
+    },
+    {
+      "runs": 20,
+      "free_trits": 11,
+      "raw_upper": 198746710857,
+      "states_upper": 198746710857
+    },
+    {
+      "runs": 20,
+      "free_trits": 12,
+      "raw_upper": 1788720397713,
+      "states_upper": 1788720397713
+    },
+    {
+      "runs": 20,
+      "free_trits": 13,
+      "raw_upper": 16098483579417,
+      "states_upper": 16098483579417
+    },
+    {
+      "runs": 20,
+      "free_trits": 14,
+      "raw_upper": 144886352214753,
+      "states_upper": 144886352214753
+    },
+    {
+      "runs": 20,
+      "free_trits": 15,
+      "raw_upper": 1303977169932777,
+      "states_upper": 1303977169932777
+    },
+    {
+      "runs": 20,
+      "free_trits": 16,
+      "raw_upper": 11735794529394993,
+      "states_upper": 11735794529394993
+    },
+    {
+      "runs": 20,
+      "free_trits": 17,
+      "raw_upper": 105622150764554937,
+      "states_upper": 105622150764554937
+    },
+    {
+      "runs": 20,
+      "free_trits": 18,
+      "raw_upper": 950599356880994433,
+      "states_upper": 950599356880994433
+    },
+    {
+      "runs": 20,
+      "free_trits": 19,
+      "raw_upper": 8555394211928949897,
+      "states_upper": 8555394211928949897
+    },
+    {
+      "runs": 20,
+      "free_trits": 20,
+      "raw_upper": 76998547907360549073,
+      "states_upper": 76998547907360549073
+    },
+    {
+      "runs": 21,
+      "free_trits": 0,
+      "raw_upper": 1,
+      "states_upper": 1
+    },
+    {
+      "runs": 21,
+      "free_trits": 1,
+      "raw_upper": 9,
+      "states_upper": 9
+    },
+    {
+      "runs": 21,
+      "free_trits": 2,
+      "raw_upper": 81,
+      "states_upper": 81
+    },
+    {
+      "runs": 21,
+      "free_trits": 3,
+      "raw_upper": 729,
+      "states_upper": 729
+    },
+    {
+      "runs": 21,
+      "free_trits": 4,
+      "raw_upper": 6561,
+      "states_upper": 6561
+    },
+    {
+      "runs": 21,
+      "free_trits": 5,
+      "raw_upper": 59049,
+      "states_upper": 59049
+    },
+    {
+      "runs": 21,
+      "free_trits": 6,
+      "raw_upper": 531441,
+      "states_upper": 531441
+    },
+    {
+      "runs": 21,
+      "free_trits": 7,
+      "raw_upper": 4782969,
+      "states_upper": 4782969
+    },
+    {
+      "runs": 21,
+      "free_trits": 8,
+      "raw_upper": 43046721,
+      "states_upper": 43046721
+    },
+    {
+      "runs": 21,
+      "free_trits": 9,
+      "raw_upper": 387420489,
+      "states_upper": 387420489
+    },
+    {
+      "runs": 21,
+      "free_trits": 10,
+      "raw_upper": 3486784401,
+      "states_upper": 3486784401
+    },
+    {
+      "runs": 21,
+      "free_trits": 11,
+      "raw_upper": 31381059609,
+      "states_upper": 31381059609
+    },
+    {
+      "runs": 21,
+      "free_trits": 12,
+      "raw_upper": 282429536481,
+      "states_upper": 282429536481
+    },
+    {
+      "runs": 21,
+      "free_trits": 13,
+      "raw_upper": 2541865828329,
+      "states_upper": 2541865828329
+    },
+    {
+      "runs": 21,
+      "free_trits": 14,
+      "raw_upper": 22876792454961,
+      "states_upper": 22876792454961
+    },
+    {
+      "runs": 21,
+      "free_trits": 15,
+      "raw_upper": 205891132094649,
+      "states_upper": 205891132094649
+    },
+    {
+      "runs": 21,
+      "free_trits": 16,
+      "raw_upper": 1853020188851841,
+      "states_upper": 1853020188851841
+    },
+    {
+      "runs": 21,
+      "free_trits": 17,
+      "raw_upper": 16677181699666569,
+      "states_upper": 16677181699666569
+    },
+    {
+      "runs": 21,
+      "free_trits": 18,
+      "raw_upper": 150094635296999121,
+      "states_upper": 150094635296999121
+    },
+    {
+      "runs": 21,
+      "free_trits": 19,
+      "raw_upper": 1350851717672992089,
+      "states_upper": 1350851717672992089
+    },
+    {
+      "runs": 21,
+      "free_trits": 20,
+      "raw_upper": 12157665459056928801,
+      "states_upper": 12157665459056928801
+    },
+    {
+      "runs": 21,
+      "free_trits": 21,
+      "raw_upper": 109418989131512359209,
+      "states_upper": 109418989131512359209
+    }
+  ],
+  "by_free": [
+    {
+      "free_trits": 0,
+      "states_upper": 34315632,
+      "necessary_templates_hard": 9466026751,
+      "necessary_templates_full_minus_one": 29716619827
+    },
+    {
+      "free_trits": 1,
+      "states_upper": 2742505740,
+      "necessary_templates_hard": 118443760,
+      "necessary_templates_full_minus_one": 371829520
+    },
+    {
+      "free_trits": 2,
+      "states_upper": 216991212240,
+      "necessary_templates_hard": 1496986,
+      "necessary_templates_full_minus_one": 4699475
+    },
+    {
+      "free_trits": 3,
+      "states_upper": 9136499201697,
+      "necessary_templates_hard": 35554,
+      "necessary_templates_full_minus_one": 111613
+    },
+    {
+      "free_trits": 4,
+      "states_upper": 106624196950473,
+      "necessary_templates_hard": 3047,
+      "necessary_templates_full_minus_one": 9564
+    },
+    {
+      "free_trits": 5,
+      "states_upper": 1060317908098425,
+      "necessary_templates_hard": 307,
+      "necessary_templates_full_minus_one": 962
+    },
+    {
+      "free_trits": 6,
+      "states_upper": 10131990582740625,
+      "necessary_templates_hard": 33,
+      "necessary_templates_full_minus_one": 101
+    },
+    {
+      "free_trits": 7,
+      "states_upper": 96114613994015625,
+      "necessary_templates_hard": 4,
+      "necessary_templates_full_minus_one": 11
+    },
+    {
+      "free_trits": 8,
+      "states_upper": 905148930047990625,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 2
+    },
+    {
+      "free_trits": 9,
+      "states_upper": 1408336448665217625,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 10,
+      "states_upper": 2191254374607499665,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 11,
+      "states_upper": 3258299983112021241,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 12,
+      "states_upper": 4630215765474977553,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 13,
+      "states_upper": 6579780298306547049,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 14,
+      "states_upper": 9350214108119830017,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 15,
+      "states_upper": 13287146364170284761,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 16,
+      "states_upper": 18881734306978825713,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 17,
+      "states_upper": 26831938225706752329,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 18,
+      "states_upper": 38129596426004332257,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 19,
+      "states_upper": 54184163342216682681,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 20,
+      "states_upper": 76998547907360549073,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    },
+    {
+      "free_trits": 21,
+      "states_upper": 109418989131512359209,
+      "necessary_templates_hard": 1,
+      "necessary_templates_full_minus_one": 1
+    }
+  ]
+}

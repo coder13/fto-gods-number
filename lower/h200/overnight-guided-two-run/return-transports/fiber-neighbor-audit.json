@@ -1,0 +1,16 @@
+{
+  "scope": "One-move center-pair projection only. A source fiber fixes all 24 centers and leaves edges/corners unrestricted. No source fiber is proved solvable by this audit.",
+  "targets": 864,
+  "moves": 16,
+  "symmetries": 576,
+  "physical_action_replays": 13824,
+  "full_orbit_minimizations": 13824,
+  "distinct_neighbor_orbits": 13824,
+  "neighbor_orbit_multiplicities": {
+    "1": 13824
+  },
+  "minimum_distinct_source_fibers_for_these_targets": 864,
+  "source_cost_required": 22,
+  "target_cost_if_sources_proved": 23,
+  "seconds": 34.15897470799973
+}

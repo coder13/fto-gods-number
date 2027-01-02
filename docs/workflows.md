@@ -10,14 +10,14 @@ through the UI log.
 Source users build the same app first:
 
 ```text
-make.bat
+native\make.bat
 ```
 
 or:
 
 ```bash
-chmod +x make.sh
-./make.sh
+chmod +x native/make.sh
+./native/make.sh
 ```
 
 Then open `build/fto_client_app` or `build\fto_client_app.exe`.
@@ -39,7 +39,7 @@ Generated PDBs, logs, proof reports, and release zips stay out of git.
 The facilitator is campaign infrastructure. It assigns jobs to worker apps:
 
 ```bash
-python3 tools/fto_distributed_facilitator.py \
+python3 native/tools/fto_distributed_facilitator.py \
   --batch-start 0 \
   --batch-end 999999 \
   --case-file tests/cases/shallow_cases.txt \

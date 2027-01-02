@@ -1,0 +1,9 @@
+{
+  "coordinator_edges_in_ours": 177,
+  "coordinator_edges": 177,
+  "coordinator_inner_in_ours": 17,
+  "coordinator_inner": 17,
+  "coordinator_middle_body_projections": 9409,
+  "our_middle_in_coordinator": 97,
+  "scope": "Native factor projection comparison only. The coordinator has all 177 edge projections and 17 inner states of the corresponding smaller banks, and all 97 of our middle body projections occur among its 9,409 middle projections. Equality of body projections does not establish equality of full states or compatible word costs; no full-product overlap or novelty claimed."
+}

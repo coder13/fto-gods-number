@@ -1,0 +1,11 @@
+# Forward random-access pilot
+
+From lower/h200 run python3 -B global_checker_route_codec.py eight{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f} in bash. The JSON lines freeze decompressed route hashes and encoded stream hashes. Use with the original target ordering in each added.tsv.gz. Each local ID is little-endian at the bank's minimum whole-byte width. Target identity is external. Decoding returns a solving sequence, so it needs no starting goal frame. Replay still checks the given target.
+
+For each projected opening enumerate commuting shifts, retain opening, ordered interruptions and B edge trits per run. Sort unique keys. Each run admits every signed B sequence with those trits and no adjacent equal face. Count exact lengths by subtracting one signed turn from the trits and forbidding its face next. Convolve lengths at total cost at most 23, including opening and interruptions. This intentionally overcounts the generator. Rank by summing counts of earlier branches, including a stop branch only on zero residual trits. Decoding inverts those intervals. The saved input need not be shortest.
+
+All 5,566 forward additions round-trip exactly and replay in both models. Totals across 16 banks, seconds on one local CPU run excluding imports and receipt loading, were setup 13.481, encoding 0.463, decoding 0.284, dual checks 0.209. The first bank's original whole-tuple recursion took 39.93 s to index versus about one second after factorization, with identical 4,562,330,773 codes.
+
+The 703,115 nonempty keys span 67,672,736,591 codes. Concatenating bank intervals in the frozen order would take 36 bits including an empty sentinel. Five bytes per destination slot across 4,257,792,000 slots would cost 21,288,960,000 bytes excluding dictionaries. This models forward eight only. Reciprocal banks, earlier passes and direct repairs need separate accounting. No dense array was allocated. No new coverage or formal codec claim.
+
+Next benchmark a contiguous shard with 4096 palettes, compare first-hit ID writes to mask-only generation including decode/replay sample and memory traffic. Prefer sparse indexed writes for late banks. Reject deployment if writing provenance costs more than rerunning the requested subset. A full scan is unnecessary for this decision.

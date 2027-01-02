@@ -1,0 +1,69 @@
+{
+  "keys_sha256": "b23e634bd553a3837b992296b03ad4cd809538a2d1129ce32d0ca29a5262415c",
+  "edge_setup_replays": 2619,
+  "bank": {
+    "first_bank": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "minimal_banks": 64,
+    "grid_pairs_by_number_of_single_moves": {
+      "4": 60,
+      "5": 96,
+      "6": 184,
+      "8": 1044,
+      "9": 4512,
+      "10": 17520,
+      "11": 36384,
+      "12": 61840
+    }
+  },
+  "exceptional_edge_stabilizers": {
+    "1": 2466,
+    "2": 121,
+    "3": 10,
+    "4": 12,
+    "6": 6,
+    "8": 2,
+    "12": 1,
+    "48": 1
+  },
+  "strata": {
+    "free": {
+      "oriented_edges": 238041108,
+      "edge_orbits": 414269,
+      "positions": 31216709379656908800000,
+      "families": 56453829900287740,
+      "completed": 11625,
+      "outstanding": 56453829900276115
+    },
+    "one_opposite": {
+      "oriented_edges": 1457376,
+      "edge_orbits": 2608,
+      "positions": 191120279312793600000,
+      "families": 345631309632482,
+      "completed": 99,
+      "outstanding": 345631309632383
+    },
+    "two_opposite": {
+      "oriented_edges": 12,
+      "edge_orbits": 1,
+      "positions": 1573679923200000,
+      "families": 2846114834,
+      "completed": 158,
+      "outstanding": 2846114676
+    },
+    "all_tied": {
+      "oriented_edges": 2304,
+      "edge_orbits": 10,
+      "positions": 302146545254400000,
+      "families": 546417788800,
+      "completed": 2,
+      "outstanding": 546417788798
+    }
+  }
+}

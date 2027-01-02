@@ -1,0 +1,10 @@
+group 0 1 8 48 288 1728 9896 51808 220111 480467 166276 2457 32
+group 1 1 8 48 288 1728 9896 51808 220111 480467 166276 2457 32
+centre_stabilizer_orbits 1:16 2:24 4:8 6:6 8:6 18:6
+roots 1448 blocks 936 lifts 40954 bodies_before_symmetry 678689280
+stabilizers 1:704 4:8 8:128 18:96
+ref_counts 1:8 6:1 8:402 12:13 16:186 32:14 48:8 64:155 72:27 84:4 88:11 96:3 144:64 192:4 264:3 288:32 312:1
+edge_keys 2106 join_keys 49183
+half_visits 21835008 edge_matches 18691 type_matches 12794 pairs 131607
+canonical 13028 pairs 131607 frames 544446 join_ms 3512.5
+tested 11580 closed 2 probes 37389 side_tests 580799 distinct_sides 146977 union_ms 5451.91

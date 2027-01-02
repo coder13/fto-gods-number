@@ -1,0 +1,21 @@
+{
+  "primary_sha256": "a652fdf115975fdfd660f83c8256c66ee7cf175caf5251835aab0216690a23d8",
+  "proof0_sha256": "e697c4328cfe1560d3c5a8245e41010a1204a3da4a59155da8df3f61ed05aced",
+  "proof0_exit": 0,
+  "panel_exit": 0,
+  "panel_seconds": 15.1,
+  "panel_sampled_peak_mib": 425,
+  "memory_sample_interval_seconds": 5,
+  "memory_stop_mib": 5120,
+  "free_memory_stop_percent": 15,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "logs": {
+    "proof0": "'Fto.Examples.FamilyWaveBatch.family' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "panel": "'Fto.Examples.Shared92158Primary.primary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "scope": "Kernel checked Fto.Examples.Shared92158Primary.primary for four fixed physical bases. Task 0 compiled separately. This is not the global diameter theorem. Peak is sampled and may miss short spikes."
+}

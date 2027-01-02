@@ -1,0 +1,11 @@
+Wed Dec 30 12:03:01 MST 2026
+pages 16 distinct 131072
+pages 32 distinct 262144
+pages 48 distinct 393216
+pages 64 distinct 524288
+matched input weights 31242240
+pages 80 distinct 651488
+geometric and native replay 651488 lengths [(20, 4), (21, 16), (22, 94), (23, 397), (24, 1550), (25, 5788), (26, 18742), (27, 55183), (28, 155181), (29, 414533)]
+uncompressed SHA256 6cd55e70d3cf46ce4ccb3c7a07688de1f20fd1e62604e3434cf2c6e402dbad8d
+python3 -B thirty.xMC65BfZ/upper/short_eleven.py jump/one29.tsv.gz --one  10   1.87s user 0.18s system 28% cpu 7.112 total
+Wed Dec 30 12:03:08 MST 2026

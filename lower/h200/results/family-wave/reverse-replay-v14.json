@@ -1,0 +1,65 @@
+{
+  "scope": "CPU replay only. Repeated frozen records amplify timing, with no additional unique credit.",
+  "archive_sha256": "368a05b9197f5865084a30e04dbd687a5f12b0c7d3749d42ff39deaadb053c77",
+  "records_sha256": "ceb3d0336bbeeafeddf0eb6972e601b36ec95bfd8fa5df3dcdafa58a59097d8a",
+  "unique_input_rows": 24937,
+  "repetitions": 16,
+  "compile_seconds": {
+    "forward": 0.6264503330457956,
+    "reverse": 0.5527163340011612
+  },
+  "setup_seconds": 1.7795147079741582,
+  "malformed_controls": 4,
+  "runs": [
+    {
+      "round": 0,
+      "variant": "forward",
+      "seconds": 0.35130120790563524
+    },
+    {
+      "round": 0,
+      "variant": "reverse",
+      "seconds": 0.2388341660844162
+    },
+    {
+      "round": 1,
+      "variant": "reverse",
+      "seconds": 0.217135832994245
+    },
+    {
+      "round": 1,
+      "variant": "forward",
+      "seconds": 0.29456487495917827
+    },
+    {
+      "round": 2,
+      "variant": "forward",
+      "seconds": 0.28343787509948015
+    },
+    {
+      "round": 2,
+      "variant": "reverse",
+      "seconds": 0.21002279198728502
+    },
+    {
+      "round": 3,
+      "variant": "reverse",
+      "seconds": 0.21212383406236768
+    },
+    {
+      "round": 3,
+      "variant": "forward",
+      "seconds": 0.2842330829007551
+    },
+    {
+      "round": 4,
+      "variant": "forward",
+      "seconds": 0.2839553749654442
+    },
+    {
+      "round": 4,
+      "variant": "reverse",
+      "seconds": 0.21540149999782443
+    }
+  ]
+}

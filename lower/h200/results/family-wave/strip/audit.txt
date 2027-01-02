@@ -1,0 +1,5 @@
+transitions 7464960 elapsed 0.552204
+free 1635 pairs 60 elapsed 0.706486
+blocks 39665 quick 4969 joint 75 overlap 4152 elapsed 3.95878
+blocks 45889 quick 6584 joint 72 overlap 4769 elapsed 6.08701
+plans 10720 direct 26682080 shifted 300768 secondary 1016 elapsed 6.08823

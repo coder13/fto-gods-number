@@ -1,0 +1,161 @@
+{
+  "scope": "Physical inverse links from deterministic packed-credit samples to the separately audited cheap8 ledger. A missing link may be a direct baseline credit. This does not replay the cheap8 solution words.",
+  "samples": 36,
+  "linked": 2,
+  "actions_checked": 1234,
+  "rows": [
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 21,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 22,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": {
+        "source_tier": 1,
+        "tail": 4,
+        "bound": 23
+      }
+    },
+    {
+      "cost": 23,
+      "link": {
+        "source_tier": 1,
+        "tail": 4,
+        "bound": 23
+      }
+    },
+    {
+      "cost": 23,
+      "link": null
+    },
+    {
+      "cost": 23,
+      "link": null
+    }
+  ],
+  "seconds": 1.146571708999545
+}

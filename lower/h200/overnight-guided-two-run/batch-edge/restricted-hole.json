@@ -1,0 +1,6 @@
+{
+  "palette_index": 312929,
+  "corner_index": 0,
+  "state": "00030104000402060300060503050701020705060107020423201e191c1a1b21221d181f24292629242426252627282a272b282525292a272b2a2b28",
+  "scope": "Uncovered by the exhaustive \u22648 base + deterministic \u22643 edge bridge + two checkerboard runs at cost \u226423. Not an unrestricted distance lower bound."
+}

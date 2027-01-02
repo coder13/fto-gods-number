@@ -1,0 +1,70 @@
+{
+  "canonicalization": "edge-first",
+  "reuse_preparation": true,
+  "scope": "Frozen 48-pair source bundles only. Exact full symmetry keys; two disjoint token windows. Costs are source and bank counts, not GPU hours or global coverage.",
+  "tokens_per_source_per_window": 100000,
+  "holdout_offset": 600000,
+  "limits": {
+    "sources": 6,
+    "banks": 48
+  },
+  "source_banks": {
+    "44438": 11,
+    "52452": 10,
+    "99670": 8,
+    "106284": 8,
+    "150535": 8,
+    "223564": 10,
+    "262063": 4,
+    "304980": 4,
+    "321705": 11,
+    "328935": 6,
+    "341135": 7,
+    "394881": 9
+  },
+  "feasible_same_source_count": 88,
+  "setup_seconds": 16.078078250000544,
+  "windows": [
+    {
+      "scan_seconds": 1.633648249999169,
+      "replay_and_canonical_seconds": 5.393492708999474
+    },
+    {
+      "scan_seconds": 1.4095741670007556,
+      "replay_and_canonical_seconds": 5.226600624999264
+    }
+  ],
+  "naive": {
+    "ids": [
+      44438,
+      52452,
+      99670,
+      106284,
+      262063,
+      341135
+    ],
+    "sources": 6,
+    "banks": 48,
+    "train": 1407,
+    "holdout": 1216,
+    "holdout_not_in_any_training": 1201
+  },
+  "trained": {
+    "ids": [
+      52452,
+      150535,
+      223564,
+      262063,
+      341135,
+      394881
+    ],
+    "sources": 6,
+    "banks": 48,
+    "train": 1531,
+    "holdout": 1138,
+    "holdout_not_in_any_training": 1137
+  },
+  "all_train": 2785,
+  "all_holdout": 2477,
+  "total_seconds": 31.557920541001295
+}

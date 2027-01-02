@@ -1,0 +1,26 @@
+{
+  "paths": {
+    "0": 1,
+    "1": 16,
+    "2": 256,
+    "3": 4096,
+    "4": 65536,
+    "5": 1048576
+  },
+  "owned_transitions": 1921,
+  "distinct_bodies": 1,
+  "by_depth": {
+    "0": 1,
+    "3": 16,
+    "5": 1360,
+    "4": 528,
+    "2": 16
+  },
+  "corner_actions": {
+    "distinct_actions": 1,
+    "corner_assignments": 11520,
+    "changed_action_assignment_pairs": 0
+  },
+  "seconds": 3.9618780000600964,
+  "scope": "Finite path and corner-action audit; no Lean or global coverage claim."
+}

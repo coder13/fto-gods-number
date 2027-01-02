@@ -1,0 +1,40 @@
+{
+  "generators": 24,
+  "group": 11520,
+  "rows": [
+    {
+      "suffix": "138424d",
+      "before": 11520,
+      "after": 11520,
+      "intersection": 1,
+      "outside_after": 11519,
+      "loop_target_in_after": false
+    },
+    {
+      "suffix": "ac1f5f2",
+      "before": 11520,
+      "after": 11520,
+      "intersection": 1,
+      "outside_after": 11519,
+      "loop_target_in_after": false
+    },
+    {
+      "suffix": "06ab0ed",
+      "before": 11520,
+      "after": 11520,
+      "intersection": 1,
+      "outside_after": 11519,
+      "loop_target_in_after": false
+    },
+    {
+      "suffix": "17df865",
+      "before": 11520,
+      "after": 11520,
+      "intersection": 1,
+      "outside_after": 11519,
+      "loop_target_in_after": false
+    }
+  ],
+  "seconds": 1.242,
+  "scope": "Fixed suffix followed by zero-trit B only; not arbitrary low-head routes."
+}

@@ -1,0 +1,9 @@
+ℹ [25/28] Replayed Fto.BaseLimit
+info: Fto/BaseLimit.lean:89:0: 'Fto.BaseLimit.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:90:0: 'Fto.BaseLimit.AtMost.count' depends on axioms: [propext]
+info: Fto/BaseLimit.lean:91:0: 'Fto.BaseLimit.eitherSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:92:0: 'Fto.BaseLimit.long31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/28] Built Fto.Peak (5.8s)
+info: Fto/Peak.lean:49:0: 'Fto.Fibre.Peak.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Peak.lean:50:0: 'Fto.Fibre.Peak.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (28 jobs).

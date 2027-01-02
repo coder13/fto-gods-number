@@ -1,0 +1,301 @@
+{
+  "scope": "Exact center-pair targets reachable in at most three moves from any image of the ten necessary-capacity-eligible source orbits. No full-state solvability is claimed.",
+  "capacity": {
+    "stage": "capacity",
+    "eligible_center_orbits": 10,
+    "eligible_raw_pairs": 3024,
+    "max_cumulative_words": 3417397324081,
+    "orbit_size_histogram": {
+      "12": 1,
+      "36": 1,
+      "96": 1,
+      "192": 3,
+      "576": 4
+    }
+  },
+  "eligible": [
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 0,
+      "orbit_size": 36,
+      "words": 3403044349952
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 255,
+      "orbit_size": 576,
+      "words": 2866412343185
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 576,
+      "orbit_size": 576,
+      "words": 2866701816612
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 849,
+      "orbit_size": 96,
+      "words": 3404526013977
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 1070,
+      "orbit_size": 576,
+      "words": 2867039167484
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 3479,
+      "orbit_size": 192,
+      "words": 2874316713358
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 3696,
+      "orbit_size": 576,
+      "words": 2759136558284
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 9337,
+      "orbit_size": 192,
+      "words": 2867879459712
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 97529,
+      "orbit_size": 192,
+      "words": 2869369206576
+    },
+    {
+      "stage": "eligible",
+      "a": 0,
+      "b": 122659,
+      "orbit_size": 12,
+      "words": 3417397324081
+    }
+  ],
+  "union": {
+    "orbits": 10476,
+    "raw_pairs": 6016896,
+    "stabilizers": {
+      "1": 10427,
+      "2": 28,
+      "3": 7,
+      "4": 7,
+      "6": 5,
+      "16": 1,
+      "48": 1
+    }
+  },
+  "per_source": [
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 0,
+        "orbit_size": 36,
+        "words": 3403044349952
+      },
+      "neighborhood": {
+        "orbits": 183,
+        "raw_pairs": 104292,
+        "stabilizers": {
+          "1": 180,
+          "2": 2,
+          "16": 1
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 255,
+        "orbit_size": 576,
+        "words": 2866412343185
+      },
+      "neighborhood": {
+        "orbits": 2280,
+        "raw_pairs": 1308228,
+        "stabilizers": {
+          "1": 2266,
+          "2": 7,
+          "3": 2,
+          "4": 4,
+          "16": 1
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 576,
+        "orbit_size": 576,
+        "words": 2866701816612
+      },
+      "neighborhood": {
+        "orbits": 2518,
+        "raw_pairs": 1443648,
+        "stabilizers": {
+          "1": 2498,
+          "2": 13,
+          "3": 4,
+          "6": 3
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 849,
+        "orbit_size": 96,
+        "words": 3404526013977
+      },
+      "neighborhood": {
+        "orbits": 477,
+        "raw_pairs": 270432,
+        "stabilizers": {
+          "1": 465,
+          "2": 6,
+          "3": 3,
+          "6": 3
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 1070,
+        "orbit_size": 576,
+        "words": 2867039167484
+      },
+      "neighborhood": {
+        "orbits": 2509,
+        "raw_pairs": 1438368,
+        "stabilizers": {
+          "1": 2489,
+          "2": 12,
+          "3": 5,
+          "6": 3
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 3479,
+        "orbit_size": 192,
+        "words": 2874316713358
+      },
+      "neighborhood": {
+        "orbits": 782,
+        "raw_pairs": 447084,
+        "stabilizers": {
+          "1": 774,
+          "2": 2,
+          "3": 1,
+          "4": 2,
+          "6": 2,
+          "48": 1
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 3696,
+        "orbit_size": 576,
+        "words": 2759136558284
+      },
+      "neighborhood": {
+        "orbits": 2653,
+        "raw_pairs": 1525116,
+        "stabilizers": {
+          "1": 2646,
+          "2": 1,
+          "3": 2,
+          "4": 1,
+          "6": 2,
+          "48": 1
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 9337,
+        "orbit_size": 192,
+        "words": 2867879459712
+      },
+      "neighborhood": {
+        "orbits": 890,
+        "raw_pairs": 507744,
+        "stabilizers": {
+          "1": 876,
+          "2": 8,
+          "3": 3,
+          "6": 3
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 97529,
+        "orbit_size": 192,
+        "words": 2869369206576
+      },
+      "neighborhood": {
+        "orbits": 894,
+        "raw_pairs": 510528,
+        "stabilizers": {
+          "1": 882,
+          "2": 5,
+          "3": 4,
+          "6": 3
+        }
+      }
+    },
+    {
+      "source": {
+        "stage": "eligible",
+        "a": 0,
+        "b": 122659,
+        "orbit_size": 12,
+        "words": 3417397324081
+      },
+      "neighborhood": {
+        "orbits": 64,
+        "raw_pairs": 34956,
+        "stabilizers": {
+          "1": 60,
+          "3": 1,
+          "6": 2,
+          "48": 1
+        }
+      }
+    }
+  ],
+  "global_raw_center_pairs": 136604160000,
+  "fraction_raw_pairs": 4.404621352673301e-05,
+  "theoretical_raw_upper_bound": 8808912,
+  "distinct_target_orbit_upper_bound_from_union": 10476
+}

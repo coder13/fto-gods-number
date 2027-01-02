@@ -1,0 +1,5915 @@
+{
+  "scope": "Native costed tuple upper bounds for each named slice. The side-swapping symmetry pairs named side orbits. Full-state collisions and side intersections are retained in the upper bound.",
+  "quotient_sizes": [
+    1396,
+    1396
+  ],
+  "slice_population": "1019744590233600000",
+  "results": [
+    {
+      "slice": 0,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2676606524928",
+          "original_holes_lower": "1019347282499609672",
+          "original_holes_fraction_lower": 0.9996103850534777
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "45585247968576",
+          "original_holes_lower": "1019347208005440499",
+          "original_holes_fraction_lower": 0.9996103120016862
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "684849007842048",
+          "original_holes_lower": "1019346098172524052",
+          "original_holes_fraction_lower": 0.9996092236576762
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "151240590101585664",
+          "original_holes_lower": "1019084716677569636",
+          "original_holes_fraction_lower": 0.9993529031069641
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "704930499220191552",
+          "original_holes_lower": "1018123449474238723",
+          "original_holes_fraction_lower": 0.9984102482377574
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2704128662689641216",
+          "original_holes_lower": "1014652619329326484",
+          "original_holes_fraction_lower": 0.9950066213118061
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12978589905458445312",
+          "original_holes_lower": "996815013005075088",
+          "original_holes_fraction_lower": 0.977514391889765
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51215898372985218816",
+          "original_holes_lower": "930430796915618884",
+          "original_holes_fraction_lower": 0.9124155262274827
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "159461090519102664192",
+          "original_holes_lower": "742505116106387208",
+          "original_holes_fraction_lower": 0.7281285169027436
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "363079895598863582976",
+          "original_holes_lower": "389000246176246724",
+          "original_holes_fraction_lower": 0.3814683106944806
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1262414352110937781248",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3424496357888438345856",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5347570424912045686080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17093389925079434352384",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42106750227894891056832",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2676636057600",
+          "original_holes_lower": "1019347282499558400",
+          "original_holes_fraction_lower": 0.9996103850534274
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "45618905219328",
+          "original_holes_lower": "1019347207947007772",
+          "original_holes_fraction_lower": 0.9996103119443849
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "706243944781440",
+          "original_holes_lower": "1019346061028536310",
+          "original_holes_fraction_lower": 0.9996091872328812
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1923646742340685632",
+          "original_holes_lower": "1016007622663265643",
+          "original_holes_fraction_lower": 0.9963353886785726
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10246818591740722176",
+          "original_holes_lower": "1001557671535835024",
+          "original_holes_fraction_lower": 0.9821652216918368
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "44785993245831763200",
+          "original_holes_lower": "941593826650260300",
+          "original_holes_fraction_lower": 0.923362414145843
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "341875879819693956288",
+          "original_holes_lower": "425812773570638437",
+          "original_holes_fraction_lower": 0.4175680632667976
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1431134905440331282176",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4763520828763033053312",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13699301070745318137984",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49909444261875584312832",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142822974538102858532928",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "261012192607417420317312",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "868898644302709805140224",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2244191307638445911306304",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 1,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1535014594944",
+          "original_holes_lower": "1019347284481540106",
+          "original_holes_fraction_lower": 0.9996103869970334
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "26185125360960",
+          "original_holes_lower": "1019347241686208915",
+          "original_holes_fraction_lower": 0.9996103450303178
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "426815870018688",
+          "original_holes_lower": "1019346546146721662",
+          "original_holes_fraction_lower": 0.9996096629580676
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "111459486882208320",
+          "original_holes_lower": "1019153781092881055",
+          "original_holes_fraction_lower": 0.9994206302770544
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "588010125886963200",
+          "original_holes_lower": "1018326436233497800",
+          "original_holes_fraction_lower": 0.9986093047085669
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2427206933715925824",
+          "original_holes_lower": "1015133386219905851",
+          "original_holes_fraction_lower": 0.9954780794545448
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12903029135005789440",
+          "original_holes_lower": "996946194898222060",
+          "original_holes_fraction_lower": 0.9776430338010861
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50882011957634561280",
+          "original_holes_lower": "931010460831158220",
+          "original_holes_fraction_lower": 0.912983966522328
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "158569097995354981824",
+          "original_holes_lower": "744053714237893601",
+          "original_holes_fraction_lower": 0.7296471306285116
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "358652703009982540608",
+          "original_holes_lower": "396686344420831867",
+          "original_holes_fraction_lower": 0.3890055884777581
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1255647841219908117504",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3422008668978148741632",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5382790472954653654464",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17203606803796884823872",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42384288993866766582336",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1535034654720",
+          "original_holes_lower": "1019347284481505280",
+          "original_holes_fraction_lower": 0.9996103869969992
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "26211677548032",
+          "original_holes_lower": "1019347241640111368",
+          "original_holes_fraction_lower": 0.9996103449851128
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "441950853479040",
+          "original_holes_lower": "1019346519870708710",
+          "original_holes_fraction_lower": 0.9996096371908184
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1468774527956679744",
+          "original_holes_lower": "1016797331368793431",
+          "original_holes_fraction_lower": 0.9971098068153209
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "8738785312471042560",
+          "original_holes_lower": "1004175784867900440",
+          "original_holes_fraction_lower": 0.9847326423549517
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "40692618584395173504",
+          "original_holes_lower": "948700379881921046",
+          "original_holes_fraction_lower": 0.9303313682346632
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "339535300718441006784",
+          "original_holes_lower": "429876278954758141",
+          "original_holes_fraction_lower": 0.4215528898822433
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1420347948260742433728",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4730722353303196629888",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13558859600284258344576",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49645937155960254894336",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142543692070573757416128",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "261848556135264445911936",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "871598407997597782601088",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2251391653655493865074432",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 2,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "580467590784",
+          "original_holes_lower": "1019347286138739766",
+          "original_holes_fraction_lower": 0.9996103886221458
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "15266007405504",
+          "original_holes_lower": "1019347260643010921",
+          "original_holes_fraction_lower": 0.9996103636200727
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "304249676066496",
+          "original_holes_lower": "1019346758935252829",
+          "original_holes_fraction_lower": 0.9996098716265256
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "106475598894152448",
+          "original_holes_lower": "1019162433676193652",
+          "original_holes_fraction_lower": 0.9994291153265418
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "575192165125908672",
+          "original_holes_lower": "1018348689637596853",
+          "original_holes_fraction_lower": 0.9986311272358077
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2390849156285553024",
+          "original_holes_lower": "1015196507361278026",
+          "original_holes_fraction_lower": 0.995539978426088
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12312467486420298624",
+          "original_holes_lower": "997971475538127426",
+          "original_holes_fraction_lower": 0.9786484626601599
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "48752293888055860416",
+          "original_holes_lower": "934707888035287909",
+          "original_holes_fraction_lower": 0.9166098030695783
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "152489696481128577024",
+          "original_holes_lower": "754608230755647776",
+          "original_holes_fraction_lower": 0.7399972875392106
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "352101844542486689280",
+          "original_holes_lower": "408059362593567720",
+          "original_holes_fraction_lower": 0.40015839897722894
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1232689997614597077888",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3358465465735833636096",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5246702297055645755328",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16790188576834461906432",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41414192798376429141696",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "580475289600",
+          "original_holes_lower": "1019347286138726400",
+          "original_holes_fraction_lower": 0.9996103886221327
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "15285842720640",
+          "original_holes_lower": "1019347260608574610",
+          "original_holes_fraction_lower": 0.9996103635863032
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "315303008450112",
+          "original_holes_lower": "1019346739745439663",
+          "original_holes_fraction_lower": 0.9996098528082712
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1417440003043588416",
+          "original_holes_lower": "1016886453807878659",
+          "original_holes_fraction_lower": 0.9971972036399167
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "8608852633733666496",
+          "original_holes_lower": "1004401362435152829",
+          "original_holes_fraction_lower": 0.9849538522239845
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "40409021841309160128",
+          "original_holes_lower": "949192735338667597",
+          "original_holes_fraction_lower": 0.9308141905623931
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "329057702817418097856",
+          "original_holes_lower": "448066553088478469",
+          "original_holes_fraction_lower": 0.43939095865743866
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1380622160419220859840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4609910866051563299136",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13421940603558530970816",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49137122792141351524800",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "141033942767403373605120",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "257572352027669781265920",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "858153294758712780262080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2218490641729747700165952",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 3,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "657867126528",
+          "original_holes_lower": "1019347286004365572",
+          "original_holes_fraction_lower": 0.9996103884903734
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16590614520960",
+          "original_holes_lower": "1019347258343345790",
+          "original_holes_fraction_lower": 0.9996103613649343
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "330862002280128",
+          "original_holes_lower": "1019346712733297597",
+          "original_holes_fraction_lower": 0.999609826319146
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "117187454275860672",
+          "original_holes_lower": "1019143836705044853",
+          "original_holes_fraction_lower": 0.9994108784353369
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "592466190955627392",
+          "original_holes_lower": "1018318700009420258",
+          "original_holes_fraction_lower": 0.9986017182755016
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2392591629998286720",
+          "original_holes_lower": "1015193482233304530",
+          "original_holes_fraction_lower": 0.9955370118715188
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12265336656137905344",
+          "original_holes_lower": "998053299896256581",
+          "original_holes_fraction_lower": 0.9787287027113579
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "48599498345759478720",
+          "original_holes_lower": "934973158073996905",
+          "original_holes_fraction_lower": 0.9168699368729342
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "151989212199892360320",
+          "original_holes_lower": "755477127077238430",
+          "original_holes_fraction_lower": 0.7408493600384544
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "350461223278475576832",
+          "original_holes_lower": "410907663399142568",
+          "original_holes_fraction_lower": 0.4029515501572929
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1223212440829041074880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3326917662039075918912",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5207036990229893463552",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16665852768757676138880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41107600757794249498176",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "657871994880",
+          "original_holes_lower": "1019347286004357120",
+          "original_holes_fraction_lower": 0.9996103884903652
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16601592578112",
+          "original_holes_lower": "1019347258324286663",
+          "original_holes_fraction_lower": 0.9996103613462443
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "341393314364928",
+          "original_holes_lower": "1019346694449769672",
+          "original_holes_fraction_lower": 0.999609808389629
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1562420739271927680",
+          "original_holes_lower": "1016634751140815570",
+          "original_holes_fraction_lower": 0.9969503745128258
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "8914944041973148032",
+          "original_holes_lower": "1003869953740292618",
+          "original_holes_fraction_lower": 0.9844327328182532
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "40694727009900612672",
+          "original_holes_lower": "948696719420974103",
+          "original_holes_fraction_lower": 0.9303277786486217
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "329316103780058361600",
+          "original_holes_lower": "447617940306116900",
+          "original_holes_fraction_lower": 0.4389510320457576
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1382329888228531116864",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4614702380032322968704",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13411613808553904823744",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "48973981641910925516352",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "140357435911576638545664",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "256646487561732109552320",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "855138101178434049436608",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2210638283580130713044928",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 4,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1038394317312",
+          "original_holes_lower": "1019347285343728088",
+          "original_holes_fraction_lower": 0.9996103878425274
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "20422637419968",
+          "original_holes_lower": "1019347251690528257",
+          "original_holes_fraction_lower": 0.9996103548409306
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "370349846086464",
+          "original_holes_lower": "1019346644178013211",
+          "original_holes_fraction_lower": 0.9996097590912489
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "132078868148791296",
+          "original_holes_lower": "1019117983555959904",
+          "original_holes_fraction_lower": 0.9993855258624157
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "655640902102698432",
+          "original_holes_lower": "1018209021691456593",
+          "original_holes_fraction_lower": 0.9984941635809104
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2599904760431244480",
+          "original_holes_lower": "1014833563604080645",
+          "original_holes_fraction_lower": 0.9951840620910827
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12517692527738518848",
+          "original_holes_lower": "997615182063616627",
+          "original_holes_fraction_lower": 0.9782990678431409
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49462360159904428608",
+          "original_holes_lower": "933475134091106367",
+          "original_holes_fraction_lower": 0.9154009180644623
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "154472264177323417920",
+          "original_holes_lower": "751166272949753955",
+          "original_holes_fraction_lower": 0.7366219739176837
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "359237282769468361728",
+          "original_holes_lower": "395671449005057872",
+          "original_holes_fraction_lower": 0.3880103437610967
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1251601717585629590784",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3398829761467120525632",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5271292103809509042048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16869625649349228474048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41609218937184729714816",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1038405795840",
+          "original_holes_lower": "1019347285343708160",
+          "original_holes_fraction_lower": 0.9996103878425079
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "20439178436160",
+          "original_holes_lower": "1019347251661811215",
+          "original_holes_fraction_lower": 0.9996103548127696
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "382805526820608",
+          "original_holes_lower": "1019346622553567492",
+          "original_holes_fraction_lower": 0.999609737885502
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1694317434748818048",
+          "original_holes_lower": "1016405763822279302",
+          "original_holes_fraction_lower": 0.9967258209131016
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9580194974084076288",
+          "original_holes_lower": "1002715004205377812",
+          "original_holes_fraction_lower": 0.9833001457508874
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43222792335108632064",
+          "original_holes_lower": "944307717120265736",
+          "original_holes_fraction_lower": 0.9260237574822011
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "333902192366921846400",
+          "original_holes_lower": "439655980953923350",
+          "original_holes_fraction_lower": 0.4311432344575697
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1397372650453984798656",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4657649668270508036736",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13607020861403523568128",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49645652355059553811008",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142165541492012922275520",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "258370703133723018991872",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "860808115164701232918144",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2225259217334234341733184",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 5,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1096443553536",
+          "original_holes_lower": "1019347285242948164",
+          "original_holes_fraction_lower": 0.9996103877436988
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "21410662404672",
+          "original_holes_lower": "1019347249975207103",
+          "original_holes_fraction_lower": 0.999610353158822
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "382417206344064",
+          "original_holes_lower": "1019346623227734986",
+          "original_holes_fraction_lower": 0.9996097385466161
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "128922910136477568",
+          "original_holes_lower": "1019123462649731282",
+          "original_holes_fraction_lower": 0.9993908988683858
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "642661275583997568",
+          "original_holes_lower": "1018231555765273782",
+          "original_holes_fraction_lower": 0.9985162613434609
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2555253484273233792",
+          "original_holes_lower": "1014911083180743858",
+          "original_holes_fraction_lower": 0.9952600807112407
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12527187147254764224",
+          "original_holes_lower": "997598698349178701",
+          "original_holes_fraction_lower": 0.9782829032911582
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49487219911638872064",
+          "original_holes_lower": "933431974799900736",
+          "original_holes_fraction_lower": 0.9153585944359587
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "154514629504066149504",
+          "original_holes_lower": "751092722035270046",
+          "original_holes_fraction_lower": 0.7365498471173179
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "356974653676969401984",
+          "original_holes_lower": "399599624512868566",
+          "original_holes_fraction_lower": 0.3918624607965113
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1245459333970977076224",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3385143030410562609792",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5274940356202775848128",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16879250308391982115776",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41628938506297173924480",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1096453324800",
+          "original_holes_lower": "1019347285242931200",
+          "original_holes_fraction_lower": 0.9996103877436822
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "21425986563840",
+          "original_holes_lower": "1019347249948602660",
+          "original_holes_fraction_lower": 0.9996103531327326
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "395247423327552",
+          "original_holes_lower": "1019346600953052723",
+          "original_holes_fraction_lower": 0.9996097167032226
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1677330916550769600",
+          "original_holes_lower": "1016435254305262025",
+          "original_holes_fraction_lower": 0.9967547403928076
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9504369408536804160",
+          "original_holes_lower": "1002846645812230715",
+          "original_holes_fraction_lower": 0.9834292384748045
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42932512763435098944",
+          "original_holes_lower": "944811674709976731",
+          "original_holes_fraction_lower": 0.9265179572990352
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "334044985122038235456",
+          "original_holes_lower": "439408076865179619",
+          "original_holes_fraction_lower": 0.43090013035962405
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1397935365011894494656",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4659488062992577748160",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13564604032244124905088",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49525822341800669510784",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "141885572048704328308416",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "258544320539658370485696",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "861326737006183030656576",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2226491431297860978354816",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 6,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2650809091392",
+          "original_holes_lower": "1019347282544396883",
+          "original_holes_fraction_lower": 0.9996103850973976
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "45148607551872",
+          "original_holes_lower": "1019347208763496778",
+          "original_holes_fraction_lower": 0.9996103127450647
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "688836241714176",
+          "original_holes_lower": "1019346091250243024",
+          "original_holes_fraction_lower": 0.9996092168694264
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "146550377172562560",
+          "original_holes_lower": "1019092859408349190",
+          "original_holes_fraction_lower": 0.9993608881758309
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "688145668105147200",
+          "original_holes_lower": "1018152589806035675",
+          "original_holes_fraction_lower": 0.9984388243460065
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2640247944266312064",
+          "original_holes_lower": "1014763523354366986",
+          "original_holes_fraction_lower": 0.9951153779809786
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13071483162788974272",
+          "original_holes_lower": "996653739988876253",
+          "original_holes_fraction_lower": 0.9773562414884357
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51531149463902725248",
+          "original_holes_lower": "929883485993887102",
+          "original_holes_fraction_lower": 0.9118788124984043
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "160286138718882285312",
+          "original_holes_lower": "741072740759547588",
+          "original_holes_fraction_lower": 0.7267238756224095
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "360646111435451970240",
+          "original_holes_lower": "393225565904391885",
+          "original_holes_fraction_lower": 0.3856118185577361
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1256353050874653465408",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3408695499535473163968",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5353365259745055884736",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17107228722894231298752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42124062256692143371200",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2650837155840",
+          "original_holes_lower": "1019347282544348160",
+          "original_holes_fraction_lower": 0.9996103850973499
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "45180324834624",
+          "original_holes_lower": "1019347208708432051",
+          "original_holes_fraction_lower": 0.9996103126910661
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "710978677478784",
+          "original_holes_lower": "1019346052808514266",
+          "original_holes_fraction_lower": 0.9996091791720175
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1969034465651362560",
+          "original_holes_lower": "1015928824532517940",
+          "original_holes_fraction_lower": 0.9962581162600648
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10465894382008102272",
+          "original_holes_lower": "1001177331622176378",
+          "original_holes_fraction_lower": 0.9817922460297923
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "45339275169867598272",
+          "original_holes_lower": "940633267754364753",
+          "original_holes_fraction_lower": 0.9224204538696178
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "344857272163742875392",
+          "original_holes_lower": "420636745195553508",
+          "original_holes_fraction_lower": 0.41249225465289824
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1443548760291242957376",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4803632256325908624192",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13723758103372217755776",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50010470029866559096512",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "143014751208340742040192",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "261810819669399978196224",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "871456378946833167842880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2250333712385733249319680",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 7,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2185512660864",
+          "original_holes_lower": "1019347283352203186",
+          "original_holes_fraction_lower": 0.999610385889563
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "37125711167040",
+          "original_holes_lower": "1019347222692136335",
+          "original_holes_fraction_lower": 0.9996103264040139
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "573590956757760",
+          "original_holes_lower": "1019346291328862740",
+          "original_holes_fraction_lower": 0.9996094130740659
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "143328711830997312",
+          "original_holes_lower": "1019098452577344963",
+          "original_holes_fraction_lower": 0.9993663730482679
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "740427009275938752",
+          "original_holes_lower": "1018061823588725273",
+          "original_holes_fraction_lower": 0.9983498155704957
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3025204305103213056",
+          "original_holes_lower": "1014095196339025144",
+          "original_holes_fraction_lower": 0.9944599913069598
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13601472475661289216",
+          "original_holes_lower": "995733619654028484",
+          "original_holes_fraction_lower": 0.9764539367901219
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "54028842433906368960",
+          "original_holes_lower": "925547213476519665",
+          "original_holes_fraction_lower": 0.9076265001459808
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "169672617335961403776",
+          "original_holes_lower": "724776770938229674",
+          "original_holes_fraction_lower": 0.710743433090633
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "415981236491607044160",
+          "original_holes_lower": "297157640459678215",
+          "original_holes_fraction_lower": 0.29140398812177687
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1442830710994333861248",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3908949248405715574464",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5759361714186833756544",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "18436493810069167147776",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "45509253927372295943040",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2186456758272",
+          "original_holes_lower": "1019347283350564128",
+          "original_holes_fraction_lower": 0.9996103858879557
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "37285752515328",
+          "original_holes_lower": "1019347222414286772",
+          "original_holes_fraction_lower": 0.9996103261315442
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "600385028900544",
+          "original_holes_lower": "1019346244811376381",
+          "original_holes_fraction_lower": 0.9996093674572646
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1779409669713490368",
+          "original_holes_lower": "1016258034247687857",
+          "original_holes_fraction_lower": 0.9965809517213389
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10235696633854690752",
+          "original_holes_lower": "1001576980490498273",
+          "original_holes_fraction_lower": 0.982184156780925
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "46548936294767519040",
+          "original_holes_lower": "938533161634746835",
+          "original_holes_fraction_lower": 0.9203610106132071
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "347554146673630794240",
+          "original_holes_lower": "415954671393664760",
+          "original_holes_fraction_lower": 0.4079008365206224
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1459166290548616638720",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4879316779984809263808",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14697782873123622143040",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "53555498752153408932672",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "153298525314067164091584",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "270614849385303501782976",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "901905651592264960230528",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2332860247744066012798080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 8,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "967386548736",
+          "original_holes_lower": "1019347285467005464",
+          "original_holes_fraction_lower": 0.9996103879634178
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "22683253856832",
+          "original_holes_lower": "1019347247765846943",
+          "original_holes_fraction_lower": 0.99961035099224
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "415140126505344",
+          "original_holes_lower": "1019346566417109706",
+          "original_holes_fraction_lower": 0.9996096828359745
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "126214919633689920",
+          "original_holes_lower": "1019128164022131955",
+          "original_holes_fraction_lower": 0.9993955092114518
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "632384088549261696",
+          "original_holes_lower": "1018249398103875754",
+          "original_holes_fraction_lower": 0.998533758213533
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2530691807463994176",
+          "original_holes_lower": "1014953724980759899",
+          "original_holes_fraction_lower": 0.9953018968683691
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12588218492748720768",
+          "original_holes_lower": "997492741152140582",
+          "original_holes_fraction_lower": 0.9781789976680709
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49812038099800970688",
+          "original_holes_lower": "932868054334341537",
+          "original_holes_fraction_lower": 0.9148055927618531
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "155614789059525908352",
+          "original_holes_lower": "749182722807041298",
+          "original_holes_fraction_lower": 0.7346768298475805
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "358406426779519952448",
+          "original_holes_lower": "397113907320940527",
+          "original_holes_fraction_lower": 0.38942487278110577
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1250134170043030318656",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3397689690740663541120",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5295817253324730218112",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16942490472152171049984",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41771801079323455397184",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "967458801024",
+          "original_holes_lower": "1019347285466880026",
+          "original_holes_fraction_lower": 0.9996103879632948
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "22715915184000",
+          "original_holes_lower": "1019347247709143250",
+          "original_holes_fraction_lower": 0.9996103509366343
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "429769328663232",
+          "original_holes_lower": "1019346541019189293",
+          "original_holes_fraction_lower": 0.999609657929816
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1641685993930722240",
+          "original_holes_lower": "1016497137851477385",
+          "original_holes_fraction_lower": 0.9968154257318701
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9332086095970317504",
+          "original_holes_lower": "1003145748785436421",
+          "original_holes_fraction_lower": 0.9837225501295759
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42346316023137485568",
+          "original_holes_lower": "945829377384104532",
+          "original_holes_fraction_lower": 0.9275159549191007
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "334828360370276936640",
+          "original_holes_lower": "438048050392542985",
+          "original_holes_fraction_lower": 0.4295664371136269
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1403747694383047204032",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4682447772234700374720",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13594303777386972623616",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49633919392691449969920",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142210357436144669138496",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "259352571755175723838080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "863892016345885728234240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2232645402776851609151040",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 9,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "909400435200",
+          "original_holes_lower": "1019347285567675800",
+          "original_holes_fraction_lower": 0.999610388062139
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "21702742418304",
+          "original_holes_lower": "1019347249468123746",
+          "original_holes_fraction_lower": 0.999610352661557
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "403174335768192",
+          "original_holes_lower": "1019346587191051958",
+          "original_holes_fraction_lower": 0.9996097032076857
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "125673383030289408",
+          "original_holes_lower": "1019129104189846192",
+          "original_holes_fraction_lower": 0.9993964311753664
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "627958727941996800",
+          "original_holes_lower": "1018257081021596700",
+          "original_holes_fraction_lower": 0.9985412923723748
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2509874542145403648",
+          "original_holes_lower": "1014989866066382452",
+          "original_holes_fraction_lower": 0.9953373381798197
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12641283993214812672",
+          "original_holes_lower": "997400613547164728",
+          "original_holes_fraction_lower": 0.9780886538644772
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49987944312583741056",
+          "original_holes_lower": "932562661603815894",
+          "original_holes_fraction_lower": 0.9145061131338654
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "156086660170597110912",
+          "original_holes_lower": "748363502128098238",
+          "original_holes_fraction_lower": 0.7338734711567976
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "358043504110876672128",
+          "original_holes_lower": "397743981398446222",
+          "original_holes_fraction_lower": 0.39004274718175486
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1250014127770645316928",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3399655394794155958080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5308820576760473367552",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "16983423317773396304064",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41873452686995826344832",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "909411287040",
+          "original_holes_lower": "1019347285567656960",
+          "original_holes_fraction_lower": 0.9996103880621205
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "21729113531136",
+          "original_holes_lower": "1019347249422340564",
+          "original_holes_fraction_lower": 0.9996103526166602
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "417326178511872",
+          "original_holes_lower": "1019346562621880528",
+          "original_holes_fraction_lower": 0.9996096791142297
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1648391273558926848",
+          "original_holes_lower": "1016485496741011752",
+          "original_holes_fraction_lower": 0.9968040100199583
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9338682070790115840",
+          "original_holes_lower": "1003134297440263160",
+          "original_holes_fraction_lower": 0.9837113205086659
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42268614994595230848",
+          "original_holes_lower": "945964275003101502",
+          "original_holes_fraction_lower": 0.9276482406113112
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "335662616122060855680",
+          "original_holes_lower": "436599689712362570",
+          "original_holes_fraction_lower": 0.4281461200126079
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1406955917507386554432",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4692168477693401969088",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13581413424619628739840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49613171472972238511232",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142207886391667630630272",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "259700473890263326234752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "865017117228506594530752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2235548463453697539050496",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 10,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1270578239424",
+          "original_holes_lower": "1019347284940631001",
+          "original_holes_fraction_lower": 0.9996103874472352
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "28076900700672",
+          "original_holes_lower": "1019347238401876728",
+          "original_holes_fraction_lower": 0.9996103418095778
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "491611207960512",
+          "original_holes_lower": "1019346433654815513",
+          "original_holes_fraction_lower": 0.9996095526442623
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "145472957054930880",
+          "original_holes_lower": "1019094729929386745",
+          "original_holes_fraction_lower": 0.9993627224792981
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "712623095009093952",
+          "original_holes_lower": "1018110094273216323",
+          "original_holes_fraction_lower": 0.9983971516240069
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2811126641313464064",
+          "original_holes_lower": "1014466858949771236",
+          "original_holes_fraction_lower": 0.994824457678545
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14022717298316088768",
+          "original_holes_lower": "995002291836919457",
+          "original_holes_fraction_lower": 0.9757367691541147
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "54668553577764307776",
+          "original_holes_lower": "924436603851766299",
+          "original_holes_fraction_lower": 0.9065373944665881
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "169135438671550731456",
+          "original_holes_lower": "725709372786164869",
+          "original_holes_fraction_lower": 0.7116579776313612
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "382418967861446372928",
+          "original_holes_lower": "355425467942596047",
+          "original_holes_fraction_lower": 0.3485436170454959
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1332276815280674064960",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3618485947995213477888",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5648014654974672512256",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17999664936779656833984",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "44264674939894717606848",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1270595911680",
+          "original_holes_lower": "1019347284940600320",
+          "original_holes_fraction_lower": 0.9996103874472051
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "28101450786624",
+          "original_holes_lower": "1019347238359255051",
+          "original_holes_fraction_lower": 0.9996103417677814
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "508468916212992",
+          "original_holes_lower": "1019346404387960908",
+          "original_holes_fraction_lower": 0.9996095239440811
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1866616953392206656",
+          "original_holes_lower": "1016106632713523419",
+          "original_holes_fraction_lower": 0.9964324816675485
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10327002797564613504",
+          "original_holes_lower": "1001418462845168546",
+          "original_holes_fraction_lower": 0.9820287084001756
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "45940421526685284096",
+          "original_holes_lower": "939589610884889604",
+          "original_holes_fraction_lower": 0.9213970045868557
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "359342485764243057216",
+          "original_holes_lower": "395488804916907359",
+          "original_holes_fraction_lower": 0.3878312360807033
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1489164788390145842304",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4930765028900693805888",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14127064769284960921344",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51529025937006748562688",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "147560531464257752528064",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "269469772153757485669440",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "895210581151057465736640",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2309460013368265747277376",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 11,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1251234954432",
+          "original_holes_lower": "1019347284974213093",
+          "original_holes_fraction_lower": 0.9996103874801671
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "39349469994624",
+          "original_holes_lower": "1019347218831443926",
+          "original_holes_fraction_lower": 0.9996103226180734
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "681268108711104",
+          "original_holes_lower": "1019346104389362821",
+          "original_holes_fraction_lower": 0.9996092297541428
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "132548558334364800",
+          "original_holes_lower": "1019117168121609950",
+          "original_holes_fraction_lower": 0.9993847262167419
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "658068026529418560",
+          "original_holes_lower": "1018204807933771315",
+          "original_holes_fraction_lower": 0.9984900314112224
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2609665139641713984",
+          "original_holes_lower": "1014816618501284691",
+          "original_holes_fraction_lower": 0.995167445084277
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12978854894551068864",
+          "original_holes_lower": "996814552954567061",
+          "original_holes_fraction_lower": 0.9775139407468882
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51642745889526798336",
+          "original_holes_lower": "929689742199400864",
+          "original_holes_fraction_lower": 0.9116888200274055
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "161380264627161101952",
+          "original_holes_lower": "739173216613230198",
+          "original_holes_fraction_lower": 0.7248611306130123
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "363911052434431558464",
+          "original_holes_lower": "387557265558941211",
+          "original_holes_fraction_lower": 0.38005326948600016
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1270478511538032337920",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3452587223033351794752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5389108490552617929024",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17249859703844083838592",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42512588534656628655552",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1251246735360",
+          "original_holes_lower": "1019347284974192640",
+          "original_holes_fraction_lower": 0.999610387480147
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "39382018618176",
+          "original_holes_lower": "1019347218774935899",
+          "original_holes_fraction_lower": 0.9996103225626595
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "703639679421888",
+          "original_holes_lower": "1019346065549830337",
+          "original_holes_fraction_lower": 0.9996091916666325
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1731104047675931904",
+          "original_holes_lower": "1016341898174836396",
+          "original_holes_fraction_lower": 0.9966631918508299
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9734327160369710400",
+          "original_holes_lower": "1002447413604187475",
+          "original_holes_fraction_lower": 0.9830377363164534
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43664191169304814272",
+          "original_holes_lower": "943541399699786253",
+          "original_holes_fraction_lower": 0.9252722777216623
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "340725419848044968832",
+          "original_holes_lower": "427810099910306818",
+          "original_holes_fraction_lower": 0.41952671679513925
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1437355869789812381568",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4802307053158105980480",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13733263621038664675584",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50171585039477765721216",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "143748403983852841949760",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "262472044760437041042048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "874681136994861690471360",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2260098102557167206543936",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 12,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "10145011204800",
+          "original_holes_lower": "1019347269533629325",
+          "original_holes_fraction_lower": 0.9996103723385483
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "110337012987840",
+          "original_holes_lower": "1019347095589181785",
+          "original_holes_fraction_lower": 0.9996102017620636
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "1229564325860352",
+          "original_holes_lower": "1019345152486208048",
+          "original_holes_fraction_lower": 0.9996082962820126
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "149847608936512512",
+          "original_holes_lower": "1019087135047647888",
+          "original_holes_fraction_lower": 0.9993552746518601
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "731541317276812608",
+          "original_holes_lower": "1018077250137334867",
+          "original_holes_fraction_lower": 0.9983649434258012
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2868399661182428160",
+          "original_holes_lower": "1014367426623609840",
+          "original_holes_fraction_lower": 0.9947269505898939
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14732464023632741760",
+          "original_holes_lower": "993770092661022490",
+          "original_holes_fraction_lower": 0.9745284281756991
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "56684406313756411776",
+          "original_holes_lower": "920936859518446674",
+          "original_holes_fraction_lower": 0.9031054131971235
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "173660700625725044736",
+          "original_holes_lower": "717853015226834464",
+          "original_holes_fraction_lower": 0.7039537371435242
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "376597692767122411968",
+          "original_holes_lower": "365531848314686257",
+          "original_holes_fraction_lower": 0.35845431475243356
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1312824670456924330560",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3566024332810208450496",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5635943661780171906624",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17920824920786229606144",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43991482471121918924928",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "10145418102144",
+          "original_holes_lower": "1019347269532922906",
+          "original_holes_fraction_lower": 0.9996103723378557
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "110554688304576",
+          "original_holes_lower": "1019347095211273249",
+          "original_holes_fraction_lower": 0.9996102013914723
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "1280485025798400",
+          "original_holes_lower": "1019345064082215100",
+          "original_holes_fraction_lower": 0.9996082095897235
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1892009704043887488",
+          "original_holes_lower": "1016062548076975362",
+          "original_holes_fraction_lower": 0.9963892506105071
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10521525793895616960",
+          "original_holes_lower": "1001080749309871665",
+          "original_holes_fraction_lower": 0.9816975337722038
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "46810582094675841408",
+          "original_holes_lower": "938078915454350442",
+          "original_holes_fraction_lower": 0.9199155596789762
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "371037335602934804544",
+          "original_holes_lower": "375185246169178631",
+          "original_holes_fraction_lower": 0.3679208007205337
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1524707251524057829248",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "5017739674510852110144",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13995370824045127194240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51074141726131049824704",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "146278053144899077375872",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "269266170097211043546432",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "893358452315040579080064",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2302256905489491549219648",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 13,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1057739950080",
+          "original_holes_lower": "1019347285310141920",
+          "original_holes_fraction_lower": 0.9996103878095915
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "30801494430144",
+          "original_holes_lower": "1019347233671679281",
+          "original_holes_fraction_lower": 0.9996103371709678
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "540941353875648",
+          "original_holes_lower": "1019346348012201077",
+          "original_holes_fraction_lower": 0.999609468659885
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "130401537788143296",
+          "original_holes_lower": "1019120895587836029",
+          "original_holes_fraction_lower": 0.9993883815106868
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "651729202820593920",
+          "original_holes_lower": "1018215812836043580",
+          "original_holes_fraction_lower": 0.9985008232333881
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2610431071025769792",
+          "original_holes_lower": "1014815288759298483",
+          "original_holes_fraction_lower": 0.9951661410891405
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12767743663529883264",
+          "original_holes_lower": "997181065508423286",
+          "original_holes_fraction_lower": 0.9778733567784773
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51049075851404663616",
+          "original_holes_lower": "930720419348918459",
+          "original_holes_fraction_lower": 0.9126995409073088
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "160191247544169693696",
+          "original_holes_lower": "741237482382312504",
+          "original_holes_fraction_lower": 0.7268854274701394
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "369528673999703495616",
+          "original_holes_lower": "377804450341455209",
+          "original_holes_fraction_lower": 0.3704892911026955
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1287705371223047924160",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3497928295761531498240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5410273573706229387072",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17331342800939873328960",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42748990991017978708800",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1057754972160",
+          "original_holes_lower": "1019347285310115840",
+          "original_holes_fraction_lower": 0.999610387809566
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "30829683927168",
+          "original_holes_lower": "1019347233622739182",
+          "original_holes_fraction_lower": 0.9996103371229753
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "559337820630912",
+          "original_holes_lower": "1019346316073890738",
+          "original_holes_fraction_lower": 0.9996094373399735
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1664199702491472576",
+          "original_holes_lower": "1016458051551892749",
+          "original_holes_fraction_lower": 0.9967770962325435
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9442247846035941504",
+          "original_holes_lower": "1002954495747128046",
+          "original_holes_fraction_lower": 0.9835350001880121
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42783691281525088704",
+          "original_holes_lower": "945070045338292721",
+          "original_holes_fraction_lower": 0.9267713252803812
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "335852092971971296128",
+          "original_holes_lower": "436270736847934722",
+          "original_holes_fraction_lower": 0.4278235364288573
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1421014351052578512384",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4759768705857330865536",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13816885426868764326528",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50439437164024884445824",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144517920902738336176128",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "262612559160654917370048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "875602783585693118780352",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2263653591651308577287232",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 14,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "980340440832",
+          "original_holes_lower": "1019347285444516068",
+          "original_holes_fraction_lower": 0.9996103879413639
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "28708805797056",
+          "original_holes_lower": "1019347237304819269",
+          "original_holes_fraction_lower": 0.9996103407337619
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "511733137190400",
+          "original_holes_lower": "1019346398720910600",
+          "original_holes_fraction_lower": 0.9996095183867578
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "128721249010435392",
+          "original_holes_lower": "1019123812755852883",
+          "original_holes_fraction_lower": 0.9993912421956512
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "649361809164248064",
+          "original_holes_lower": "1018219922894474736",
+          "original_holes_fraction_lower": 0.998504853711677
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2607603876199720512",
+          "original_holes_lower": "1014820197083649263",
+          "original_holes_fraction_lower": 0.9951709543770929
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13086878766473196288",
+          "original_holes_lower": "996627011510257812",
+          "original_holes_fraction_lower": 0.977330030534365
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51943328683235167104",
+          "original_holes_lower": "929167897071434946",
+          "original_holes_fraction_lower": 0.9111770790160152
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "162360062723365669440",
+          "original_holes_lower": "737472178251763935",
+          "original_holes_fraction_lower": 0.7231930282491874
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "368497131563758583232",
+          "original_holes_lower": "379595322626081793",
+          "original_holes_fraction_lower": 0.3722454879992305
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1287082787744783127168",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3501724751490331479744",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5474185898324977275840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17509035919918303955520",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43150713900380247170880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "980358266880",
+          "original_holes_lower": "1019347285444485120",
+          "original_holes_fraction_lower": 0.9996103879413336
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "28739971520064",
+          "original_holes_lower": "1019347237250712111",
+          "original_holes_fraction_lower": 0.9996103406807023
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "529886515425408",
+          "original_holes_lower": "1019346367204628942",
+          "original_holes_fraction_lower": 0.9996094874807036
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1664429751237641472",
+          "original_holes_lower": "1016457652161708428",
+          "original_holes_fraction_lower": 0.9967767045754676
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9499670194265561088",
+          "original_holes_lower": "1002854804170340512",
+          "original_holes_fraction_lower": 0.9834372388684205
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43099631285392662912",
+          "original_holes_lower": "944521538387133738",
+          "original_holes_fraction_lower": 0.926233438679744
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "341954234064589872960",
+          "original_holes_lower": "425676741895471915",
+          "original_holes_fraction_lower": 0.41743466547634167
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1438015186973099476800",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4800831918443718954624",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13797355186871557174080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50429108796968922274944",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144605173351883748872832",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "264429975579685223321664",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "880713300608491713494400",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2275501302455068131310080",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 15,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5191983085824",
+          "original_holes_lower": "1019347278132636476",
+          "original_holes_fraction_lower": 0.999610380771059
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "64847678423040",
+          "original_holes_lower": "1019347174563720960",
+          "original_holes_fraction_lower": 0.9996102792074749
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "833346737665344",
+          "original_holes_lower": "1019345840363965331",
+          "original_holes_fraction_lower": 0.9996089708408815
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "135390715609785408",
+          "original_holes_lower": "1019112233820784567",
+          "original_holes_fraction_lower": 0.9993798874552788
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "668961653429984256",
+          "original_holes_lower": "1018185895387068944",
+          "original_holes_fraction_lower": 0.9984714850547293
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2657518163477381376",
+          "original_holes_lower": "1014733540334903324",
+          "original_holes_fraction_lower": 0.9950859755014255
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13677519317395974912",
+          "original_holes_lower": "995601593887127988",
+          "original_holes_fraction_lower": 0.9763244673443755
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "53367932740384609344",
+          "original_holes_lower": "926694626138883831",
+          "original_holes_fraction_lower": 0.9087516962719061
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "165019013819537007744",
+          "original_holes_lower": "732855943709799806",
+          "original_holes_fraction_lower": 0.7186661745780082
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "368617150342411517376",
+          "original_holes_lower": "379386956690920449",
+          "original_holes_fraction_lower": 0.37204115650568115
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1285445820841076193984",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3493017917377097187456",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5483798132415445842048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17489874136074833925504",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43016619518444573649792",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5192028979200",
+          "original_holes_lower": "1019347278132556800",
+          "original_holes_fraction_lower": 0.999610380770981
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "64890684699840",
+          "original_holes_lower": "1019347174489057285",
+          "original_holes_fraction_lower": 0.9996102791342568
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "860816038443840",
+          "original_holes_lower": "1019345792674207035",
+          "original_holes_fraction_lower": 0.9996089240745062
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1763767513342998720",
+          "original_holes_lower": "1016285190769164405",
+          "original_holes_fraction_lower": 0.9966075824303778
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9851397068744218944",
+          "original_holes_lower": "1002244167235481731",
+          "original_holes_fraction_lower": 0.9828384252628305
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "44184902883170396544",
+          "original_holes_lower": "942637386307658506",
+          "original_holes_fraction_lower": 0.9243857680987766
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "354668017166417175552",
+          "original_holes_lower": "403604201788132848",
+          "original_holes_fraction_lower": 0.3957895002862201
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1472066242312494530880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4875080756643971482176",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13831287783000082704000",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50488723385467168000320",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144645241017596471805888",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "265288023190689197577408",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "881772130162550820980160",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2275021448838756078163776",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 16,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2057444750592",
+          "original_holes_lower": "1019347283574543308",
+          "original_holes_fraction_lower": 0.9996103861075981
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "35069546565504",
+          "original_holes_lower": "1019347226261866546",
+          "original_holes_fraction_lower": 0.999610329904626
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "551463331272192",
+          "original_holes_lower": "1019346329744879208",
+          "original_holes_fraction_lower": 0.9996094507462603
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "132108976213038144",
+          "original_holes_lower": "1019117931285015031",
+          "original_holes_fraction_lower": 0.999385474603556
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "650683625313993408",
+          "original_holes_lower": "1018217628074770317",
+          "original_holes_fraction_lower": 0.9985026033249366
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2581111777545735552",
+          "original_holes_lower": "1014866190310479098",
+          "original_holes_fraction_lower": 0.995216057069738
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12929111795133535680",
+          "original_holes_lower": "996900912502166945",
+          "original_holes_fraction_lower": 0.9775986281759043
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51021429407130123648",
+          "original_holes_lower": "930768416648006202",
+          "original_holes_fraction_lower": 0.9127466088687841
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "158951494459513607040",
+          "original_holes_lower": "743389831487618210",
+          "original_holes_fraction_lower": 0.7289961021684114
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "362733562123438137984",
+          "original_holes_lower": "389601519571082566",
+          "original_holes_fraction_lower": 0.38205794205962285
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1264217620848757698240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3433752817991218202112",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5359472314410946575744",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17134421771844325127808",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42213682534227760187712",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2057462415360",
+          "original_holes_lower": "1019347283574512640",
+          "original_holes_fraction_lower": 0.999610386107568
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "35092954539072",
+          "original_holes_lower": "1019347226221227703",
+          "original_holes_fraction_lower": 0.999610329864774
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "568956801416832",
+          "original_holes_lower": "1019346299374271318",
+          "original_holes_fraction_lower": 0.999609420963697
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1726953998165040384",
+          "original_holes_lower": "1016349103121903916",
+          "original_holes_fraction_lower": 0.9966702572936246
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9630710195520557952",
+          "original_holes_lower": "1002627304168161698",
+          "original_holes_fraction_lower": 0.9832141437872035
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43217839976880415104",
+          "original_holes_lower": "944316314964411946",
+          "original_holes_fraction_lower": 0.9260321888523977
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "341263398481144615296",
+          "original_holes_lower": "426876109227842154",
+          "original_holes_fraction_lower": 0.4186108103108982
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1428396864003798652800",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4756218097552896789504",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13710586460004051672384",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50022249628241796679296",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "143247479462216743273344",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "261502481657159563139136",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "870640593186829599636480",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2248941744785957138744832",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 17,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2025190597248",
+          "original_holes_lower": "1019347283630540102",
+          "original_holes_fraction_lower": 0.9996103861625106
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34503778799424",
+          "original_holes_lower": "1019347227244102251",
+          "original_holes_fraction_lower": 0.9996103308678433
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "538055766282240",
+          "original_holes_lower": "1019346353021901760",
+          "original_holes_fraction_lower": 0.9996094735725864
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "129574268255431296",
+          "original_holes_lower": "1019122331819663654",
+          "original_holes_fraction_lower": 0.9993897899337776
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "653403816260042688",
+          "original_holes_lower": "1018212905521044537",
+          "original_holes_fraction_lower": 0.9984979722106645
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2621150073374946048",
+          "original_holes_lower": "1014796679380220052",
+          "original_holes_fraction_lower": 0.9951478920302519
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13096885136478291072",
+          "original_holes_lower": "996609639340110078",
+          "original_holes_fraction_lower": 0.9773129947292094
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51719481908769695040",
+          "original_holes_lower": "929556519943770835",
+          "original_holes_fraction_lower": 0.9115581772596909
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "161299042473498641280",
+          "original_holes_lower": "739314227296671970",
+          "original_holes_fraction_lower": 0.7249994110067425
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "368246792564909083008",
+          "original_holes_lower": "380029938943528842",
+          "original_holes_fraction_lower": 0.3726716891496063
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1285326643066083913536",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3494831584311617345280",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5443822739306431253952",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17404105616372587541184",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42886753596427919330304",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2025213788160",
+          "original_holes_lower": "1019347283630499840",
+          "original_holes_fraction_lower": 0.9996103861624712
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34544716643520",
+          "original_holes_lower": "1019347227173029605",
+          "original_holes_fraction_lower": 0.9996103307981469
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "557713523672064",
+          "original_holes_lower": "1019346318893850736",
+          "original_holes_fraction_lower": 0.9996094401053326
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1673232904107721728",
+          "original_holes_lower": "1016442368910197872",
+          "original_holes_fraction_lower": 0.9967617172427012
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9551676320370974016",
+          "original_holes_lower": "1002764515756963059",
+          "original_holes_fraction_lower": 0.9833486986454646
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43321391988685130304",
+          "original_holes_lower": "944136537166139871",
+          "original_holes_fraction_lower": 0.9258558919639475
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "342600099506918741952",
+          "original_holes_lower": "424555447724762073",
+          "original_holes_fraction_lower": 0.41633508212826725
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1434772801750246186176",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4781634775915274604864",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13794374388327333785280",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50398201731261234696192",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144466963922307167337600",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "263565333869678429937408",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "877516501538167107466752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2267040759247864914110784",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 18,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1251233436672",
+          "original_holes_lower": "1019347284974215728",
+          "original_holes_fraction_lower": 0.9996103874801696
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34083333246528",
+          "original_holes_lower": "1019347227974042447",
+          "original_holes_fraction_lower": 0.9996103315836502
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "583742978291520",
+          "original_holes_lower": "1019346273703825355",
+          "original_holes_fraction_lower": 0.9996093957902896
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "130780756775211840",
+          "original_holes_lower": "1019120237221539035",
+          "original_holes_fraction_lower": 0.9993877358918688
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "648224688990250368",
+          "original_holes_lower": "1018221897061443482",
+          "original_holes_fraction_lower": 0.9985067896542529
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2571869713674082752",
+          "original_holes_lower": "1014882235560256273",
+          "original_holes_fraction_lower": 0.9952317916467398
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12813558137600670720",
+          "original_holes_lower": "997101526490939280",
+          "original_holes_fraction_lower": 0.9777953578184968
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51189902171116869888",
+          "original_holes_lower": "930475929210529212",
+          "original_holes_fraction_lower": 0.9124597846578216
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "160432039156884174720",
+          "original_holes_lower": "740819441388016530",
+          "original_holes_fraction_lower": 0.7264754807067051
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "363911052770473402944",
+          "original_holes_lower": "387557264975535231",
+          "original_holes_fraction_lower": 0.3800532689138903
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1270960171431089879232",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3455256174020809593408",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5396265097951263032448",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17280209941357846147776",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42602744573223227448768",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1251246735360",
+          "original_holes_lower": "1019347284974192640",
+          "original_holes_fraction_lower": 0.999610387480147
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34119035731008",
+          "original_holes_lower": "1019347227912058967",
+          "original_holes_fraction_lower": 0.9996103315228669
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "603947149620480",
+          "original_holes_lower": "1019346238627139020",
+          "original_holes_fraction_lower": 0.9996093613927682
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1712397806146411200",
+          "original_holes_lower": "1016374374288602925",
+          "original_holes_fraction_lower": 0.9966950391526715
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9616198696404303168",
+          "original_holes_lower": "1002652497743016307",
+          "original_holes_fraction_lower": 0.9832388495567618
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43152301696995008064",
+          "original_holes_lower": "944430096700324111",
+          "original_holes_fraction_lower": 0.9261437675133701
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "337013601262837102080",
+          "original_holes_lower": "434254229398514920",
+          "original_holes_fraction_lower": 0.42584607318096906
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1425999977666780095296",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4775109291882115281216",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13729084465270076905536",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50166400673064889333440",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "143765625955680797281920",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "262587639826946511962496",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "875322718003224833804928",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2262319426649305339219008",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 19,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "10151804876544",
+          "original_holes_lower": "1019347269521834756",
+          "original_holes_fraction_lower": 0.9996103723269821
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "110608537785408",
+          "original_holes_lower": "1019347095117784567",
+          "original_holes_fraction_lower": 0.9996102012997937
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "1249977712776768",
+          "original_holes_lower": "1019345117046300207",
+          "original_holes_fraction_lower": 0.9996082615283026
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "149874841905901632",
+          "original_holes_lower": "1019087087768187143",
+          "original_holes_fraction_lower": 0.999355228287838
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "737463377556019584",
+          "original_holes_lower": "1018066968782683466",
+          "original_holes_fraction_lower": 0.9983548611417177
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2908882431253132992",
+          "original_holes_lower": "1014297144036681533",
+          "original_holes_fraction_lower": 0.9946580288347785
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14531799345137171136",
+          "original_holes_lower": "994118468838966189",
+          "original_holes_fraction_lower": 0.9748700589931412
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "56089444475650833216",
+          "original_holes_lower": "921969779376268859",
+          "original_holes_fraction_lower": 0.9041183333613634
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "172282632785500945536",
+          "original_holes_lower": "720245494116112414",
+          "original_holes_fraction_lower": 0.7062998921633119
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "383428753976129853312",
+          "original_holes_lower": "353672367049048338",
+          "original_holes_fraction_lower": 0.34682446019942126
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1335028881649192791552",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3623099981536861829568",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5640897804028622979264",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17962928971209744935616",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "44141536566286447516416",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "10151867842560",
+          "original_holes_lower": "1019347269521725440",
+          "original_holes_fraction_lower": 0.999610372326875
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "110664386403264",
+          "original_holes_lower": "1019347095020825161",
+          "original_holes_fraction_lower": 0.9996102012047117
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "1286052151217472",
+          "original_holes_lower": "1019345054417066803",
+          "original_holes_fraction_lower": 0.9996082001117146
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1909684521374518080",
+          "original_holes_lower": "1016031862630220795",
+          "original_holes_fraction_lower": 0.9963591593042639
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "10605340072034266176",
+          "original_holes_lower": "1000935238410325399",
+          "original_holes_fraction_lower": 0.9815548402968572
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "47168718481101814848",
+          "original_holes_lower": "937457150894583127",
+          "original_holes_fraction_lower": 0.9193058339047754
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "368923809818157045120",
+          "original_holes_lower": "378854561767751130",
+          "original_holes_fraction_lower": 0.371519069967279
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1517466491121375124992",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4998426838314724202112",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "14157884444187860588160",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51627056123175956329536",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "147781126989147137020416",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "269444598491472702159168",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "894684569007177943804224",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2307093471350304459376320",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 20,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2057444795520",
+          "original_holes_lower": "1019347283574543230",
+          "original_holes_fraction_lower": 0.999610386107598
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "35069248633536",
+          "original_holes_lower": "1019347226262383789",
+          "original_holes_fraction_lower": 0.9996103299051332
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "551095747407936",
+          "original_holes_lower": "1019346330383045639",
+          "original_holes_fraction_lower": 0.9996094513720704
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "132161053009705344",
+          "original_holes_lower": "1019117840873909706",
+          "original_holes_fraction_lower": 0.9993853859430166
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "650961267040564416",
+          "original_holes_lower": "1018217146057883909",
+          "original_holes_fraction_lower": 0.9985021306410008
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2582271645658174080",
+          "original_holes_lower": "1014864176650561670",
+          "original_holes_fraction_lower": 0.9952140823988874
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13017689451844673472",
+          "original_holes_lower": "996747131848154553",
+          "original_holes_fraction_lower": 0.9774478250674737
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51376949533483073280",
+          "original_holes_lower": "930151194206421220",
+          "original_holes_fraction_lower": 0.9121413372669572
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "160105373377030334016",
+          "original_holes_lower": "741386569478040559",
+          "original_holes_fraction_lower": 0.7270316278983211
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "364091168332765433664",
+          "original_holes_lower": "387244564346556011",
+          "original_holes_fraction_lower": 0.37974662288509636
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1269261919600860714624",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3448714812584234635008",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5396593887811697906304",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17251747183235887245504",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42504292638640319170752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2057462415360",
+          "original_holes_lower": "1019347283574512640",
+          "original_holes_fraction_lower": 0.999610386107568
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "35092954158912",
+          "original_holes_lower": "1019347226221228363",
+          "original_holes_fraction_lower": 0.9996103298647746
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "568956616181568",
+          "original_holes_lower": "1019346299374592907",
+          "original_holes_fraction_lower": 0.9996094209640123
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1727683550714395008",
+          "original_holes_lower": "1016347836537616842",
+          "original_holes_fraction_lower": 0.9966690152333095
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9634268624328576576",
+          "original_holes_lower": "1002621126340369999",
+          "original_holes_fraction_lower": 0.9832080855763036
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43231163261200759296",
+          "original_holes_lower": "944293184262466904",
+          "original_holes_fraction_lower": 0.9260095060138059
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "342289738980352359936",
+          "original_holes_lower": "425094268083384264",
+          "original_holes_fraction_lower": 0.41686346969097915
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1432954136943697249728",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4772762000638484235840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13732280161934387059008",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50108438186676841565952",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "143525702826742559342976",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "262499511685624687012032",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "873899401742404265812032",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2257386527906991955635840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 21,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2025195313536",
+          "original_holes_lower": "1019347283630531914",
+          "original_holes_fraction_lower": 0.9996103861625026
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34516160226432",
+          "original_holes_lower": "1019347227222606718",
+          "original_holes_fraction_lower": 0.999610330846764
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "539557099850304",
+          "original_holes_lower": "1019346350415419871",
+          "original_holes_fraction_lower": 0.999609471016572
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "129751962547156416",
+          "original_holes_lower": "1019122023322629409",
+          "original_holes_fraction_lower": 0.9993894874099524
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "653796333197986752",
+          "original_holes_lower": "1018212224068027273",
+          "original_holes_fraction_lower": 0.998497303952138
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2621062287888971904",
+          "original_holes_lower": "1014796831785577646",
+          "original_holes_fraction_lower": 0.9951480414846928
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12986464037128990848",
+          "original_holes_lower": "996801342637591502",
+          "original_holes_fraction_lower": 0.9775009862118977
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "51294491813785874688",
+          "original_holes_lower": "930294349969784412",
+          "original_holes_fraction_lower": 0.9122817212069498
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "159975626338666806336",
+          "original_holes_lower": "741611824752977239",
+          "original_holes_fraction_lower": 0.7272525217153553
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "366452301921837507648",
+          "original_holes_lower": "383145374087750327",
+          "original_holes_fraction_lower": 0.3757268023358482
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1279097092208005177536",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3477546926730275650560",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5406622882849112710464",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17290416167629292178432",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42610728467129326066944",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "2025213788160",
+          "original_holes_lower": "1019347283630499840",
+          "original_holes_fraction_lower": 0.9996103861624712
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "34544725914816",
+          "original_holes_lower": "1019347227173013509",
+          "original_holes_fraction_lower": 0.9996103307981311
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "557725729068288",
+          "original_holes_lower": "1019346318872660812",
+          "original_holes_fraction_lower": 0.999609440084553
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1676038379427538560",
+          "original_holes_lower": "1016437498293323190",
+          "original_holes_fraction_lower": 0.9967569409321219
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9561958639693721280",
+          "original_holes_lower": "1002746664508138845",
+          "original_holes_fraction_lower": 0.9833311930376926
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43349472193908121344",
+          "original_holes_lower": "944087786809849956",
+          "original_holes_fraction_lower": 0.9258080855261818
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "341475917972630923584",
+          "original_holes_lower": "426507151777345091",
+          "original_holes_fraction_lower": 0.4182489967214654
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1429791414118765056000",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4763744507092447501632",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13766088784314951972864",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50294334845285836731648",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144157417923433746720384",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "262666988833581720467712",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "874651790739779786687616",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2259716460120177042242880",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 22,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "806207188608",
+          "original_holes_lower": "1019347285746830742",
+          "original_holes_fraction_lower": 0.9996103882378251
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "19262047051008",
+          "original_holes_lower": "1019347253705442092",
+          "original_holes_fraction_lower": 0.9996103568168311
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "379371573360576",
+          "original_holes_lower": "1019346628515292249",
+          "original_holes_fraction_lower": 0.9996097437317941
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "123682395430393920",
+          "original_holes_lower": "1019132560765540455",
+          "original_holes_fraction_lower": 0.9993998208238405
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "626888922549938496",
+          "original_holes_lower": "1018258938322624579",
+          "original_holes_fraction_lower": 0.998543113711802
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2519812675071911232",
+          "original_holes_lower": "1014972612363385043",
+          "original_holes_fraction_lower": 0.9953204185480191
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12644614005510314880",
+          "original_holes_lower": "997394832275818370",
+          "original_holes_fraction_lower": 0.9780829845317818
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50010276120337975680",
+          "original_holes_lower": "932523891104242570",
+          "original_holes_fraction_lower": 0.914468093319939
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "156270726807750048960",
+          "original_holes_lower": "748043941994152165",
+          "original_holes_fraction_lower": 0.7335600984387596
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "359388976045076654400",
+          "original_holes_lower": "395408092623793475",
+          "original_holes_fraction_lower": 0.38775208656239557
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1254368951764426097280",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3410647489707568326720",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5323978060473646752768",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17030797796576291998464",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "41993009798145423566976",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "806215680000",
+          "original_holes_lower": "1019347285746816000",
+          "original_holes_fraction_lower": 0.9996103882378106
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "19278225919872",
+          "original_holes_lower": "1019347253677353778",
+          "original_holes_fraction_lower": 0.9996103567892867
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "392180300093376",
+          "original_holes_lower": "1019346606277919449",
+          "original_holes_fraction_lower": 0.9996097219249878
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1641492031364873280",
+          "original_holes_lower": "1016497474592043095",
+          "original_holes_fraction_lower": 0.9968157559523674
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9388135173697194240",
+          "original_holes_lower": "1003048441358827260",
+          "original_holes_fraction_lower": 0.9836271267975562
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42601476890113433856",
+          "original_holes_lower": "945386389767826844",
+          "original_holes_fraction_lower": 0.9270815445574079
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "335723763684027335616",
+          "original_holes_lower": "436493530750615209",
+          "original_holes_fraction_lower": 0.42804201653143814
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1407399802375054386240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4695997846927473792576",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13624013963296468858752",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "49757477955604176508416",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "142581828774738729845952",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "260188405489000997861760",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "866623350790951577600256",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2239796922775001025528960",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    },
+    {
+      "slice": 23,
+      "side_orbit_size": 288,
+      "bounds": [
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1096439343552",
+          "original_holes_lower": "1019347285242955473",
+          "original_holes_fraction_lower": 0.999610387743706
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "24189345569664",
+          "original_holes_lower": "1019347245151104386",
+          "original_holes_fraction_lower": 0.9996103484281249
+        },
+        {
+          "budget": 21,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "441820041209856",
+          "original_holes_lower": "1019346520097813344",
+          "original_holes_fraction_lower": 0.9996096374135258
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "136157895167083776",
+          "original_holes_lower": "1019110901911830924",
+          "original_holes_fraction_lower": 0.9993785813351322
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "669156875959053888",
+          "original_holes_lower": "1018185556459067087",
+          "original_holes_fraction_lower": 0.9984711526891495
+        },
+        {
+          "budget": 21,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2649942549536092416",
+          "original_holes_lower": "1014746692442440284",
+          "original_holes_fraction_lower": 0.9950988729540454
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "12764069962875282240",
+          "original_holes_lower": "997187443460948635",
+          "original_holes_fraction_lower": 0.9778796112392378
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50580362428340712192",
+          "original_holes_lower": "931534157930626708",
+          "original_holes_fraction_lower": 0.913497523646812
+        },
+        {
+          "budget": 21,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "158245752224792917440",
+          "original_holes_lower": "744615078422897185",
+          "original_holes_fraction_lower": 0.7301976255175063
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "368549645463985238208",
+          "original_holes_lower": "379504152660410517",
+          "original_holes_fraction_lower": 0.37215608329285166
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1283150687821105273344",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "3482784860695413884352",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "5371577481136807919232",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "17190919865856943743552",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 21,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "42398235314362252564416",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1096453324800",
+          "original_holes_lower": "1019347285242931200",
+          "original_holes_fraction_lower": 0.9996103877436822
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "24212266853760",
+          "original_holes_lower": "1019347245111310490",
+          "original_holes_fraction_lower": 0.9996103483891016
+        },
+        {
+          "budget": 23,
+          "runs": 2,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "457330348926720",
+          "original_holes_lower": "1019346493170195780",
+          "original_holes_fraction_lower": 0.9996096110072886
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "1751629333477044672",
+          "original_holes_lower": "1016306263998098353",
+          "original_holes_fraction_lower": 0.9966282476333471
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "9760826922478276032",
+          "original_holes_lower": "1002401407072748993",
+          "original_holes_fraction_lower": 0.9829926205768073
+        },
+        {
+          "budget": 23,
+          "runs": 3,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "43766278311296690496",
+          "original_holes_lower": "943364165078272579",
+          "original_holes_fraction_lower": 0.9250984747682452
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "337258962162038143872",
+          "original_holes_lower": "433828255615179778",
+          "original_holes_fraction_lower": 0.42542834722545547
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "1415472359043420314496",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 4,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "4726426844662009242048",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "13835436041754355155840",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "50444421951853895257152",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 5,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "144393436143613598220864",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 0,
+          "saturated_tuple_upper": "261393631280412230336256",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 1,
+          "saturated_tuple_upper": "870936876438143414250240",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        },
+        {
+          "budget": 23,
+          "runs": 6,
+          "max_prefix": 2,
+          "saturated_tuple_upper": "2251442949938578665516096",
+          "original_holes_lower": "0",
+          "original_holes_fraction_lower": 0.0
+        }
+      ]
+    }
+  ],
+  "seconds": 109.034
+}

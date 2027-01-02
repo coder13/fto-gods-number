@@ -1,0 +1,96 @@
+{
+  "scope": "Actual bodies with sampled corners, legal random 11-turn prefixes; twelve-turn suffix searches. Fixed-prefix scope only. No global credit.",
+  "seed": 14920270104,
+  "bodies": 16,
+  "corners_per_body": 8,
+  "jobs": 128,
+  "input_sha256": "d8fe0a3d000d310bb1861d5552d49f4bd7e8ebb0e8b0271e80dc608907ed321a",
+  "tables": {
+    "edge_center_pattern.bin": "d57c00cc30d0064e213b29bd22c86bfb85c0b3e4d7adbb10587fb2ebcf4483be",
+    "corner_edge_colour_pattern.bin": "b60e2a681a0f4fdb0a52b74875603fc7493841caa9a8b176c6930ba0575aa1fd",
+    "joint-dist": "286ddbc0079195eefc408a53684b452e27c56cbef0eb903e564944a137b9689b",
+    "weighted-R": "4be1ffdcbac5174c7decef245558c8b1b4443130ceabdb271f139918139f2676"
+  },
+  "mask_sha256": "cdc2c59098c0865aa456917529b788b14819fbb46b8b9b0afb8716b3ef6e8268",
+  "cap_per_target": 1000000,
+  "edge_table_sha256": "087841469e8f2926b5a6b8ade763dbfdab38b333098b0e55a144802472e6eef8",
+  "setup_seconds": 0.9686538749992906,
+  "search_all_runs_seconds": 19.473154125000292,
+  "verification_and_controls_seconds": 0.32529683300163015,
+  "median_seconds": {
+    "0": 3.21919,
+    "1": 3.23664,
+    "2": 3.15229
+  },
+  "ratio": 1.021222666696275,
+  "verified_distinct_roots": 0,
+  "runs": [
+    {
+      "mode": 0,
+      "seconds": 3.17688,
+      "nodes": 8787076,
+      "edge_checks": 0,
+      "edge_cuts": 0,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 1,
+      "seconds": 3.24475,
+      "nodes": 8621142,
+      "edge_checks": 835343,
+      "edge_cuts": 42170,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 2,
+      "seconds": 3.14043,
+      "nodes": 8494748,
+      "edge_checks": 833571,
+      "edge_cuts": 67385,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 2,
+      "seconds": 3.16415,
+      "nodes": 8494748,
+      "edge_checks": 833571,
+      "edge_cuts": 67385,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 1,
+      "seconds": 3.22853,
+      "nodes": 8621142,
+      "edge_checks": 835343,
+      "edge_cuts": 42170,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 0,
+      "seconds": 3.2615,
+      "nodes": 8787076,
+      "edge_checks": 0,
+      "edge_cuts": 0,
+      "found": 0,
+      "exhausted": 128,
+      "capped": 0,
+      "hits": []
+    }
+  ],
+  "positive_controls": 16
+}

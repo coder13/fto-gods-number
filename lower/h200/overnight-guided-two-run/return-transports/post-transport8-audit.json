@@ -1,0 +1,19 @@
+{
+  "scope": "Physical inverse-route sample check of baseline membership, with transported positive controls.",
+  "stats": {
+    "post": {
+      "rows": 64,
+      "baseline23": 0,
+      "baseline22": 0,
+      "at_claimed_tier": 0
+    },
+    "control": {
+      "rows": 56,
+      "baseline23": 56,
+      "baseline22": 27,
+      "at_claimed_tier": 56
+    }
+  },
+  "source_bytes_queried": 49,
+  "seconds": 7.876728125000227
+}

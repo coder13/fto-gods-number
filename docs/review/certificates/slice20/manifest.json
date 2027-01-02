@@ -1,0 +1,10 @@
+{
+  "Slice20Sample1": {
+    "at_23": 5756,
+    "body": "20211a1e1c1b1d2318191f222526242925262924292727282a282b25242627282b2a2a2b",
+    "lean_sha256": "4001da71018fb1386e4b071cb52a71232ed2247a8875b69fd3ab48b8782b56cd",
+    "ledger_sha256": "63653b989fc134e9dbba511809d5b1a2c7eb3c8020e024e08dcad8b0ada6b70a",
+    "max_length": 23,
+    "rows": 11520
+  }
+}

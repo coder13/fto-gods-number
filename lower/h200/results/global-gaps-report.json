@@ -1,0 +1,13 @@
+{
+  "targets": 389,
+  "families": 85,
+  "helper_answers": 325,
+  "extra_by_reconstruction": 0,
+  "derived": 6,
+  "pending": 58,
+  "pending_families": 31,
+  "reconstructed_complete": 54,
+  "native_new": 54,
+  "baseline": "9d851f5d7df8c3100baab6c48ba7fd476234ee82dace48703945665fa66723c6",
+  "supplement": "6c46be6d8ba677bfec728c4a7c650ab15ff2aecc63b41dbc07760e7c7a61a555"
+}

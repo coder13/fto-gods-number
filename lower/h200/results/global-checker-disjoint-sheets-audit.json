@@ -1,0 +1,11 @@
+{
+  "sheets": 913,
+  "same_bucket_nonconjugacy_checks": 48,
+  "literal_distinct_sample": 3652,
+  "certified_distinct": {
+    "21": 120774099584,
+    "23": 121164595200
+  },
+  "seconds": 2.873,
+  "scope": "Independent orbit enumeration and conjugator search; literal sample checks disjointness. No historical union."
+}

@@ -1,0 +1,34 @@
+{
+  "source": "near-wave92/partial-audit.json",
+  "source_sha256": "941385416da4e3b19fd4db75795ff296fbcb4b0e89ef4370cdfa25346c62c7a2",
+  "rows": [
+    {
+      "row": 90,
+      "missing": []
+    },
+    {
+      "row": 158,
+      "missing": [
+        4410
+      ]
+    },
+    {
+      "row": 186,
+      "missing": [
+        4073,
+        4627,
+        5139
+      ]
+    },
+    {
+      "row": 229,
+      "missing": [
+        2123,
+        2908,
+        6900
+      ]
+    }
+  ],
+  "targets_sha256": "abb896ffb3a9bd334005ffe4fb299c7adf52f1aa9583144fea38ad95901a1b00",
+  "budget_ms": 30000
+}

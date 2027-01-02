@@ -1,0 +1,28 @@
+{
+  "records": 104956,
+  "conjugates": 25294396,
+  "distinct": 9623175,
+  "hist": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4716,
+    6352,
+    84968,
+    69504,
+    824446,
+    713246,
+    7919942
+  ],
+  "seed_permutation_replays": 104956,
+  "physical_replay_controls": 217,
+  "seconds": 20.563,
+  "scope": "Distinct center-color pairs from conjugating the selected <=12-turn center-only labelled actions by trace-normal paths of length <=2. All fix corners and edges pointwise; histogram costs are constructive."
+}

@@ -1,0 +1,17 @@
+{
+  "bodies": 1,
+  "prior_body_overlap": 0,
+  "fixed_body_rows": 11520,
+  "full_state_orbits": 11520,
+  "raw_framed_states": 6635520,
+  "details": [
+    {
+      "row": 93,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    }
+  ],
+  "scope": "Full-family Lean certificates; counts relative to pinned complete-body inventories only. Other partial coverage may overlap. Raw framed states include all body images in the project action."
+}

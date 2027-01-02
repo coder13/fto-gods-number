@@ -1,0 +1,15 @@
+{
+  "outer_edges": 8,
+  "source_rows": 805,
+  "generated_words": 6440,
+  "distinct_inverse_states": 2112,
+  "scanned_join_rows": 128471327,
+  "fixed_frame_additional": 2112,
+  "improved_existing_costs": 0,
+  "samples": 64,
+  "dual_replayed_examples": 64,
+  "edge_selection": "8 SHA256-ranked distance-9 edges from 4096 seeded walks",
+  "source_selection": "mix(center_key) mod 65536 = 0 in frozen B",
+  "scope": "Invert explicit K+W+u scrambles, not colored states. Compare full physical inverse actions against frozen A+all B+K in canonical target-edge fibres. Distinct inverse edges are disjoint. Fixed frame only; no symmetry novelty claim.",
+  "seconds": 9.727
+}

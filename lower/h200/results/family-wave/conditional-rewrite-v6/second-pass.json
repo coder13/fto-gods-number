@@ -1,0 +1,15 @@
+{
+  "source_rows": 11355,
+  "scanner": "paths 6258409 rows 11355 windows 198877 candidates 34646409 hits 1248",
+  "substitutions": 1248,
+  "distinct_new_vs_base": 0,
+  "overlap_prior": 0,
+  "fresh_vs_base_and_prior": 0,
+  "targets": 74,
+  "fresh_target_hits": 0,
+  "prepare_s": 1.8576200410025194,
+  "scan_s": 1.7607214999152347,
+  "total_s": 3.677821790915914,
+  "witness_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "One actual-colour-preserving replacement of a six-turn segment by a path of at most six turns. Positive witnesses only; novelty relative to supplied base and prior."
+}

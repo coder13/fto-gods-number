@@ -1,0 +1,125 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "budget": 21,
+      "runs": 2,
+      "upper": 20897088006156,
+      "percent": 5.544500144241427e-09
+    },
+    {
+      "budget": 21,
+      "runs": 3,
+      "upper": 1996421367544463028,
+      "percent": 0.0005296986143263654
+    },
+    {
+      "budget": 21,
+      "runs": 4,
+      "upper": 164673808507526314164,
+      "percent": 0.04369192275755346
+    },
+    {
+      "budget": 21,
+      "runs": 5,
+      "upper": 2631519931922611392948,
+      "percent": 0.6982055412611057
+    },
+    {
+      "budget": 21,
+      "runs": 6,
+      "upper": 19579404903491717398452,
+      "percent": 5.194887119180979
+    },
+    {
+      "budget": 21,
+      "runs": 7,
+      "upper": 88898881991880066955188,
+      "percent": 23.587011926335336
+    },
+    {
+      "budget": 21,
+      "runs": 8,
+      "upper": 280632608476948510001076,
+      "percent": 74.45858187135556
+    },
+    {
+      "budget": 21,
+      "runs": 9,
+      "upper": 665249768822248117503924,
+      "percent": 176.5067667851595
+    },
+    {
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "budget": 23,
+      "runs": 2,
+      "upper": 20897088030732,
+      "percent": 5.5445001507620315e-09
+    },
+    {
+      "budget": 23,
+      "runs": 3,
+      "upper": 9784256787467786916,
+      "percent": 0.0025959986938576965
+    },
+    {
+      "budget": 23,
+      "runs": 4,
+      "upper": 2986587720429510215844,
+      "percent": 0.7924135669923482
+    },
+    {
+      "budget": 23,
+      "runs": 5,
+      "upper": 76351735409433376202532,
+      "percent": 20.257952106340305
+    },
+    {
+      "budget": 23,
+      "runs": 6,
+      "upper": 778420016693542631529252,
+      "percent": 206.53355594647164
+    },
+    {
+      "budget": 23,
+      "runs": 7,
+      "upper": 4540400253335769569922852,
+      "percent": 1204.6774101787767
+    },
+    {
+      "budget": 23,
+      "runs": 8,
+      "upper": 17776692013574331429160740,
+      "percent": 4716.584023781831
+    },
+    {
+      "budget": 23,
+      "runs": 9,
+      "upper": 51085312873299112083023652,
+      "percent": 13554.162403449991
+    }
+  ],
+  "profiles": [
+    {
+      "raw": 265068,
+      "comm_masks": 5
+    },
+    {
+      "raw": 265068,
+      "comm_masks": 5
+    }
+  ],
+  "seconds": 8.606,
+  "scope": "Upper bounds on fixed-frame endpoints via shortest/fewest-runs/lex normalization and sliding any right suffix of length at most two across a commuting interior run. Counts tuples, not distinct states. Native group prices and census are computational premises."
+}

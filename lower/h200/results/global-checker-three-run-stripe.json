@@ -1,0 +1,291 @@
+{
+  "setup_seconds": 1.7734015000023646,
+  "total_seconds": 19.466578375002427,
+  "fixture_sha256": "ae8c2f1ea90a4bd27d62f9e78e515be0080a4403f02a6fdf48b59565c4e1f295",
+  "rows": [
+    {
+      "label": "B04",
+      "head_turns": 15,
+      "tail_budget": 6,
+      "distinct": 1,
+      "beyond_two_run_fixture": 0,
+      "orders": [
+        {
+          "edge_first_trits": 0,
+          "first_actions": 0,
+          "priced_upper": 0,
+          "affordable_edge_triples": 0
+        },
+        {
+          "edge_first_trits": 3,
+          "first_actions": 79,
+          "priced_upper": 57,
+          "affordable_edge_triples": 3
+        }
+      ],
+      "join_seconds": 0.008411749004153535,
+      "brute_seconds": 8.42372875000001,
+      "gate_seconds": 0.0003646670011221431
+    },
+    {
+      "label": "B06",
+      "head_turns": 17,
+      "tail_budget": 4,
+      "distinct": 3,
+      "beyond_two_run_fixture": 1,
+      "orders": [
+        {
+          "edge_first_trits": 3,
+          "first_actions": 5,
+          "priced_upper": 4,
+          "affordable_edge_triples": 2
+        },
+        {
+          "edge_first_trits": 0,
+          "first_actions": 0,
+          "priced_upper": 0,
+          "affordable_edge_triples": 0
+        }
+      ],
+      "join_seconds": 0.01597008299722802,
+      "brute_seconds": 0.07166474900441244,
+      "gate_seconds": 0.010646707989508286
+    },
+    {
+      "label": "B09",
+      "head_turns": 18,
+      "tail_budget": 3,
+      "distinct": 1,
+      "beyond_two_run_fixture": 0,
+      "orders": [
+        {
+          "edge_first_trits": 0,
+          "first_actions": 0,
+          "priced_upper": 0,
+          "affordable_edge_triples": 0
+        },
+        {
+          "edge_first_trits": 3,
+          "first_actions": 1,
+          "priced_upper": 1,
+          "affordable_edge_triples": 1
+        }
+      ],
+      "join_seconds": 0.008436374992015772,
+      "brute_seconds": 0.03717120800138218,
+      "gate_seconds": 0.005300249998981599
+    },
+    {
+      "label": "B0a",
+      "head_turns": 15,
+      "tail_budget": 6,
+      "distinct": 6,
+      "beyond_two_run_fixture": 0,
+      "orders": [
+        {
+          "edge_first_trits": 1,
+          "first_actions": 19,
+          "priced_upper": 6,
+          "affordable_edge_triples": 1
+        },
+        {
+          "edge_first_trits": 0,
+          "first_actions": 0,
+          "priced_upper": 0,
+          "affordable_edge_triples": 0
+        }
+      ],
+      "join_seconds": 0.007719250992522575,
+      "brute_seconds": 8.503704041002493,
+      "gate_seconds": 0.005193500001041684
+    },
+    {
+      "label": "B0d",
+      "head_turns": 16,
+      "tail_budget": 5,
+      "distinct": 2,
+      "beyond_two_run_fixture": 0,
+      "orders": [
+        {
+          "edge_first_trits": 1,
+          "first_actions": 7,
+          "priced_upper": 2,
+          "affordable_edge_triples": 1
+        },
+        {
+          "edge_first_trits": 0,
+          "first_actions": 0,
+          "priced_upper": 0,
+          "affordable_edge_triples": 0
+        }
+      ],
+      "join_seconds": 0.0086298749956768,
+      "brute_seconds": 0.569998166996811,
+      "gate_seconds": 0.005625499004963785
+    }
+  ],
+  "prefix_gates": [
+    {
+      "label": "B04",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B04",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 1,
+      "priced_upper": 1239,
+      "affordable_edge_triples": 1
+    },
+    {
+      "label": "B04",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B04",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 1,
+      "priced_upper": 26282,
+      "affordable_edge_triples": 1
+    },
+    {
+      "label": "B06",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B06",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B06",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B06",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B09",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B09",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B09",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B09",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0a",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0a",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0a",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0a",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0d",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0d",
+      "head_turns": 11,
+      "total_budget": 21,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0d",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 0,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    },
+    {
+      "label": "B0d",
+      "head_turns": 11,
+      "total_budget": 23,
+      "first_board": 1,
+      "priced_upper": 0,
+      "affordable_edge_triples": 0
+    }
+  ],
+  "receipt_count": 13,
+  "scope": "Five frozen long heads, exactly three alternating tail runs, both orders, total cost at most 21. Full-state union; comparison to two-run fixture is literal within label."
+}

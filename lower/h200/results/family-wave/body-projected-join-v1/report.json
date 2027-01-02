@@ -1,0 +1,23 @@
+{
+  "base": 8,
+  "left": 3,
+  "right": 4,
+  "depth": 23,
+  "requested_buckets": 8,
+  "row_cap": 16000000,
+  "pair_cap": 100000,
+  "sample_bits": 3,
+  "exclusion_sha256": [
+    "ec04f2f7da1ed4c8ad1d5e7bef845a0420e8a1072ab8da32e49d6542a7884335"
+  ],
+  "matched_corners": 46,
+  "overlap": 33,
+  "control": false,
+  "variants": 48,
+  "target": "000301040004020603000605070506020107020401030507181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b",
+  "new_vs_snapshot": 13,
+  "setup_seconds": 14.721024582977407,
+  "wall_seconds": 51.84851975005586,
+  "witnesses_sha256": "d0067312510b7eb7f6f6b2310661ffac7e644faf5f32bbeebf814d34271e1964",
+  "scope": "Bounded raw body projection on free-edge buckets only. No exclusion or global completeness claim. Every exported solution is dual-model replayed."
+}

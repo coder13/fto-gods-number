@@ -1,0 +1,393 @@
+{
+  "population": 1019744590233600000,
+  "rows": [
+    {
+      "budget": 21,
+      "slice": 0,
+      "low_head_one_run": 430444826538300520,
+      "high_head_at_most_seven_runs": 245276466537800974,
+      "joint_upper": 675721293076101494,
+      "complement_lower": 344023297157498506
+    },
+    {
+      "budget": 21,
+      "slice": 1,
+      "low_head_one_run": 431980144173737152,
+      "high_head_at_most_seven_runs": 246047392410746808,
+      "joint_upper": 678027536584483960,
+      "complement_lower": 341717053649116040
+    },
+    {
+      "budget": 21,
+      "slice": 2,
+      "low_head_one_run": 427755606708321639,
+      "high_head_at_most_seven_runs": 244502165755460982,
+      "joint_upper": 672257772463782621,
+      "complement_lower": 347486817769817379
+    },
+    {
+      "budget": 21,
+      "slice": 3,
+      "low_head_one_run": 425949061908794242,
+      "high_head_at_most_seven_runs": 243157093093184504,
+      "joint_upper": 669106155001978746,
+      "complement_lower": 350638435231621254
+    },
+    {
+      "budget": 21,
+      "slice": 4,
+      "low_head_one_run": 428306029290582775,
+      "high_head_at_most_seven_runs": 245125425558214238,
+      "joint_upper": 673431454848797013,
+      "complement_lower": 346313135384802987
+    },
+    {
+      "budget": 21,
+      "slice": 5,
+      "low_head_one_run": 428145568901259094,
+      "high_head_at_most_seven_runs": 245319959592833487,
+      "joint_upper": 673465528494092581,
+      "complement_lower": 346279061739507419
+    },
+    {
+      "budget": 21,
+      "slice": 6,
+      "low_head_one_run": 430317955513713926,
+      "high_head_at_most_seven_runs": 244094843076786582,
+      "joint_upper": 674412798590500508,
+      "complement_lower": 345331791643099492
+    },
+    {
+      "budget": 21,
+      "slice": 7,
+      "low_head_one_run": 447503738719134337,
+      "high_head_at_most_seven_runs": 254671674018877463,
+      "joint_upper": 702175412738011800,
+      "complement_lower": 317569177495588200
+    },
+    {
+      "budget": 21,
+      "slice": 8,
+      "low_head_one_run": 430158437125705983,
+      "high_head_at_most_seven_runs": 244703560435121485,
+      "joint_upper": 674861997560827468,
+      "complement_lower": 344882592672772532
+    },
+    {
+      "budget": 21,
+      "slice": 9,
+      "low_head_one_run": 430169457026618868,
+      "high_head_at_most_seven_runs": 245571033050771751,
+      "joint_upper": 675740490077390619,
+      "complement_lower": 344004100156209381
+    },
+    {
+      "budget": 21,
+      "slice": 10,
+      "low_head_one_run": 439500762330379914,
+      "high_head_at_most_seven_runs": 251507649588745419,
+      "joint_upper": 691008411919125333,
+      "complement_lower": 328736178314474667
+    },
+    {
+      "budget": 21,
+      "slice": 11,
+      "low_head_one_run": 434023353510534261,
+      "high_head_at_most_seven_runs": 245673837581472431,
+      "joint_upper": 679697191092006692,
+      "complement_lower": 340047399141593308
+    },
+    {
+      "budget": 21,
+      "slice": 12,
+      "low_head_one_run": 436390101491411696,
+      "high_head_at_most_seven_runs": 249484690679975249,
+      "joint_upper": 685874792171386945,
+      "complement_lower": 333869798062213055
+    },
+    {
+      "budget": 21,
+      "slice": 13,
+      "low_head_one_run": 435296168053531213,
+      "high_head_at_most_seven_runs": 246969560245512939,
+      "joint_upper": 682265728299044152,
+      "complement_lower": 337478861934555848
+    },
+    {
+      "budget": 21,
+      "slice": 14,
+      "low_head_one_run": 435975715067891131,
+      "high_head_at_most_seven_runs": 247364417612034954,
+      "joint_upper": 683340132679926085,
+      "complement_lower": 336404457553673915
+    },
+    {
+      "budget": 21,
+      "slice": 15,
+      "low_head_one_run": 435255617795987250,
+      "high_head_at_most_seven_runs": 247262887940411877,
+      "joint_upper": 682518505736399127,
+      "complement_lower": 337226084497200873
+    },
+    {
+      "budget": 21,
+      "slice": 16,
+      "low_head_one_run": 432392424997046689,
+      "high_head_at_most_seven_runs": 245694594182730757,
+      "joint_upper": 678087019179777446,
+      "complement_lower": 341657571053822554
+    },
+    {
+      "budget": 21,
+      "slice": 17,
+      "low_head_one_run": 434572752506244006,
+      "high_head_at_most_seven_runs": 247816755186073011,
+      "joint_upper": 682389507692317017,
+      "complement_lower": 337355082541282983
+    },
+    {
+      "budget": 21,
+      "slice": 18,
+      "low_head_one_run": 434167988391079681,
+      "high_head_at_most_seven_runs": 246335630847398665,
+      "joint_upper": 680503619238478346,
+      "complement_lower": 339240970995121654
+    },
+    {
+      "budget": 21,
+      "slice": 19,
+      "low_head_one_run": 439360517574776336,
+      "high_head_at_most_seven_runs": 250926588396476872,
+      "joint_upper": 690287105971253208,
+      "complement_lower": 329457484262346792
+    },
+    {
+      "budget": 21,
+      "slice": 20,
+      "low_head_one_run": 432603568073143033,
+      "high_head_at_most_seven_runs": 246747521833198088,
+      "joint_upper": 679351089906341121,
+      "complement_lower": 340393500327258879
+    },
+    {
+      "budget": 21,
+      "slice": 21,
+      "low_head_one_run": 434286779352243238,
+      "high_head_at_most_seven_runs": 246741535785086526,
+      "joint_upper": 681028315137329764,
+      "complement_lower": 338716275096270236
+    },
+    {
+      "budget": 21,
+      "slice": 22,
+      "low_head_one_run": 430691933072930709,
+      "high_head_at_most_seven_runs": 245483932154287506,
+      "joint_upper": 676175865227218215,
+      "complement_lower": 343568725006381785
+    },
+    {
+      "budget": 21,
+      "slice": 23,
+      "low_head_one_run": 434692736312457325,
+      "high_head_at_most_seven_runs": 246425291288795897,
+      "joint_upper": 681118027601253222,
+      "complement_lower": 338626562632346778
+    },
+    {
+      "budget": 23,
+      "slice": 0,
+      "low_head_one_run": 7922597588559408085,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 1,
+      "low_head_one_run": 7940111533255702123,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 2,
+      "low_head_one_run": 7873168973337358072,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 3,
+      "low_head_one_run": 7849687268076505630,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 4,
+      "low_head_one_run": 7885734328589194796,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 5,
+      "low_head_one_run": 7882091286150324277,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 6,
+      "low_head_one_run": 7923296221172602316,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 7,
+      "low_head_one_run": 8183821612803487519,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 8,
+      "low_head_one_run": 7916041960417024090,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 9,
+      "low_head_one_run": 7911293597647329729,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 10,
+      "low_head_one_run": 8061688394371493449,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 11,
+      "low_head_one_run": 7980448313237015982,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 12,
+      "low_head_one_run": 8006480439319853612,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 13,
+      "low_head_one_run": 8002777893388532516,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 14,
+      "low_head_one_run": 8008205995919722798,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 15,
+      "low_head_one_run": 7996657844240466520,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 16,
+      "low_head_one_run": 7955848686075036197,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 17,
+      "low_head_one_run": 7980185922441502306,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 18,
+      "low_head_one_run": 7977768670059724774,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 19,
+      "low_head_one_run": 8064341253339617757,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 20,
+      "low_head_one_run": 7955312391620145825,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 21,
+      "low_head_one_run": 7981624865998077609,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 22,
+      "low_head_one_run": 7923460287664523193,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    },
+    {
+      "budget": 23,
+      "slice": 23,
+      "low_head_one_run": 7985611694497525355,
+      "high_head_at_most_seven_runs": null,
+      "joint_upper": null,
+      "complement_lower": null
+    }
+  ],
+  "orbit_info": "orbits 6634 indexed 1848000",
+  "shallow_comparisons": 20,
+  "seconds": 24.993,
+  "scope": "Named-color tuple upper, all frames. Low head uses axis-block normal form of cost <=16 followed by one arbitrary checkerboard run. At 21 add the >=17-head, <=7-run, <=4-tail family. At 23 the latter requires a different tail cap, so no joint claim is made."
+}

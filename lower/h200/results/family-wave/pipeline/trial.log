@@ -1,0 +1,44 @@
+start compile_gpu
+start compile_paths
+start compile_host
+start compile_probe
+start compile_build
+start candidate
+start lookup
+start tables
+start pipeline
+start pipeline_check
+matched pipeline {"init":0.591492,"device":[[0.255679,124.0772,0.024955,1398.2],[0.356575,174.762,0.034218,1718.2],[0.136031,63.8485,0.012344,1016.2],[0.204832,95.6996,0.019974,1262.2],[0.253372,118.5705,0.023523,1372.2],[0.277405,133.2355,0.026493,1472.2],[0.218691,101.852,0.019984,1266.2],[0.352984,175.8282,0.033224,1684.2],[0.348051,167.4946,0.033135,1684.2],[0.37165,179.5524,0.034708,1734.2],[0.372819,182.1204,0.035483,1770.2],[0.528256,250.3107,0.048815,2192.2],[0.498837,250.1229,0.046043,2102.2],[0.485579,246.5318,0.045064,2072.2]],"usage":[54,56.85,22,2193],"prep":[],"verification":[0.108686,0.118907,0.177605,0.0647979,0.112124,0.0697773,0.350296,0.12205,0.131665,0.148962,0.912568,0.296417,0.263887,0.141675],"hashes":[0.00865,0.00954,0.0122,0.00421,0.00776,0.00407,0.01924,0.00466,0.00466,0.00478,0.03105,0.00628,0.00533,0.00281],"wall":12.24991}
+start cpu
+start baseline
+start baseline_check
+matched baseline {"init":0.492438,"device":[[0.30794,124.2669,0,1398.2],[0.413052,174.9694,0,1718.2],[0.153002,63.4932,0,1016.2],[0.232767,95.3393,0,1262.2],[0.28908,118.5005,0,1372.2],[0.376256,133.7486,0,1472.2],[0.260045,101.5289,0,1266.2],[0.402936,175.6595,0,1684.2],[0.395531,166.6974,0,1684.2],[0.431135,181.2891,0,1734.2],[0.489727,181.8407,0,1770.2],[0.609884,254.1962,0,2192.2],[0.576511,250.7277,0,2102.2],[0.574889,243.969,0,2072.2]],"usage":[61,45.15,11,2193],"prep":[3.88555,5.49199,1.97368,3.19901,3.79584,4.20672,3.1715,5.39627,5.36195,5.50844,5.66206,7.82878,7.34101,7.26409],"verification":[0.108706,0.123666,0.180319,0.0649577,0.106148,0.0707089,0.360564,0.125653,0.136553,0.159421,0.98856,0.312242,0.276372,0.150051],"hashes":[0.00678,0.00782,0.01107,0.00419,0.00659,0.00447,0.01805,0.00524,0.00508,0.0052,0.02913,0.00677,0.00573,0.00305],"wall":87.15521}
+timings {"compile_paths":7.58516,"compile_gpu":10.15857,"compile_host":14.80724,"compile_probe":11.05022,"compile_build":12.63315,"compile":22.79426,"generate":36.68597,"per_list_generation":[0.978038,1.31915,0.500741,0.812394,0.932964,1.04811,0.784614,1.28425,1.3064,1.3417,1.38157,1.85968,1.74631,1.73102],"input_hash":2.9884,"candidate":1.7711,"lookup":7.55328,"tables":4.41757,"shared":76.22593,"pipeline":5.36735,"pipeline_check":6.64497,"cpu":74.12556,"baseline":6.12339,"baseline_check":6.74977}
+success_s 175.63144
+STDERR
+ave_dual_probe.cpp:108:17: note: at offset [19, 36] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [15, 32] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [25, 42] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [24, 41] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [23, 40] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [22, 39] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [21, 38] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [20, 37] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [19, 36] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [15, 32] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [25, 42] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [24, 41] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [23, 40] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [22, 39] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [21, 38] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [20, 37] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [19, 36] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12

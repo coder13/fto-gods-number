@@ -1,0 +1,5141 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 1,
+      "upper": 8268,
+      "percent": 2.1936992933696652e-18
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 2,
+      "upper": 2848332,
+      "percent": 7.557309985101845e-16
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 3,
+      "upper": 978889548,
+      "percent": 2.597229450573961e-13
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 4,
+      "upper": 336437936460,
+      "percent": 8.926507782717106e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 5,
+      "upper": 115631387714892,
+      "percent": 3.067978876651093e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 6,
+      "upper": 39741704172799308,
+      "percent": 1.0544430135604272e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 7,
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 8,
+      "upper": 908055689503992251724,
+      "percent": 0.24092901843314124
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 9,
+      "upper": 13487728231446355969356,
+      "percent": 3.5786187579204105
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 21,
+      "runs": 10,
+      "upper": 85484175597456168125772,
+      "percent": 22.681008176394286
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 1,
+      "upper": 8268,
+      "percent": 2.1936992933696652e-18
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 2,
+      "upper": 2848332,
+      "percent": 7.557309985101845e-16
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 3,
+      "upper": 978889548,
+      "percent": 2.597229450573961e-13
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 4,
+      "upper": 336437936460,
+      "percent": 8.926507782717106e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 5,
+      "upper": 115631387714892,
+      "percent": 3.067978876651093e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 6,
+      "upper": 39741704172799308,
+      "percent": 1.0544430135604272e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 7,
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 8,
+      "upper": 3558556425023234311500,
+      "percent": 0.9441706234868833
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 9,
+      "upper": 151900137176880267461964,
+      "percent": 40.30276047262669
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 0,
+      "budget": 23,
+      "runs": 10,
+      "upper": 1912603658445210283476300,
+      "percent": 507.4597598001323
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 1,
+      "upper": 49740,
+      "percent": 1.3197218535583835e-17
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 2,
+      "upper": 31422540,
+      "percent": 8.337155756395747e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 3,
+      "upper": 15696984396,
+      "percent": 4.164787563805015e-12
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 4,
+      "upper": 7069874282316,
+      "percent": 1.8758077185932484e-09
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 5,
+      "upper": 3002754367054668,
+      "percent": 7.967029672436504e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 6,
+      "upper": 1227980316492776268,
+      "percent": 0.0003258127180166982
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 7,
+      "upper": 323417626478868513612,
+      "percent": 0.08581047637518
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 8,
+      "upper": 9237035138359170843468,
+      "percent": 2.4508076264936234
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 9,
+      "upper": 79053215488364704318284,
+      "percent": 20.974719757550258
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 21,
+      "runs": 10,
+      "upper": 341943507123220250772300,
+      "percent": 90.72583816504032
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 1,
+      "upper": 49740,
+      "percent": 1.3197218535583835e-17
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 2,
+      "upper": 31422540,
+      "percent": 8.337155756395747e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 3,
+      "upper": 15696984396,
+      "percent": 4.164787563805015e-12
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 4,
+      "upper": 7069874282316,
+      "percent": 1.8758077185932484e-09
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 5,
+      "upper": 3002754367054668,
+      "percent": 7.967029672436504e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 6,
+      "upper": 1227980316492776268,
+      "percent": 0.0003258127180166982
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 7,
+      "upper": 489073922448821142348,
+      "percent": 0.12976307669103887
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 8,
+      "upper": 71744677484354629419852,
+      "percent": 19.035588812344372
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 9,
+      "upper": 1489895956330397170811724,
+      "percent": 395.3052378563514
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 1,
+      "budget": 23,
+      "runs": 10,
+      "upper": 11541463668955861445919564,
+      "percent": 3062.2279505370266
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 1,
+      "upper": 287244,
+      "percent": 7.621274308474553e-17
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 2,
+      "upper": 266726412,
+      "percent": 7.076893342131425e-14
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 3,
+      "upper": 173861405964,
+      "percent": 4.6129613377779786e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 4,
+      "upper": 96326813645580,
+      "percent": 2.5557820878913916e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 5,
+      "upper": 48509923782811404,
+      "percent": 1.2870849724693964e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 6,
+      "upper": 22930909608478080780,
+      "percent": 0.006084121940546932
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 7,
+      "upper": 2830726197891547168524,
+      "percent": 0.7510597556891251
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 8,
+      "upper": 40660515666255651241740,
+      "percent": 10.788212927565459
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 9,
+      "upper": 229723820609996418678540,
+      "percent": 60.95125579854002
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 21,
+      "runs": 10,
+      "upper": 748762086827348404436748,
+      "percent": 198.66459370768627
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 1,
+      "upper": 287244,
+      "percent": 7.621274308474553e-17
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 2,
+      "upper": 266726412,
+      "percent": 7.076893342131425e-14
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 3,
+      "upper": 173861405964,
+      "percent": 4.6129613377779786e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 4,
+      "upper": 96326813645580,
+      "percent": 2.5557820878913916e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 5,
+      "upper": 48509923782811404,
+      "percent": 1.2870849724693964e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 6,
+      "upper": 22930909608478080780,
+      "percent": 0.006084121940546932
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 7,
+      "upper": 10360418391562819895052,
+      "percent": 2.7488682274534884
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 8,
+      "upper": 559584479317231697624844,
+      "percent": 148.47122361621228
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 9,
+      "upper": 6575765634576536871337740,
+      "percent": 1744.7088081682482
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 2,
+      "budget": 23,
+      "runs": 10,
+      "upper": 35064111119796500845526796,
+      "percent": 9303.352175391026
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 1,
+      "upper": 1530636,
+      "percent": 4.061145514763148e-16
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 2,
+      "upper": 1944237324,
+      "percent": 5.158529322450083e-13
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 3,
+      "upper": 1585086270732,
+      "percent": 4.205615181464376e-10
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 4,
+      "upper": 1048829148844812,
+      "percent": 2.7827960361470384e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 5,
+      "upper": 612639787859405580,
+      "percent": 0.00016254807326044018
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 6,
+      "upper": 329092594445099250444,
+      "percent": 0.08731618189252588
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 7,
+      "upper": 12425494336303760536332,
+      "percent": 3.296782552650984
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 8,
+      "upper": 105818235747370329699084,
+      "percent": 28.07612348628821
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 9,
+      "upper": 435784437224959733920524,
+      "percent": 115.6240943398514
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 21,
+      "runs": 10,
+      "upper": 1156330816018272974009100,
+      "percent": 306.8023819546267
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 1,
+      "upper": 1530636,
+      "percent": 4.061145514763148e-16
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 2,
+      "upper": 1944237324,
+      "percent": 5.158529322450083e-13
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 3,
+      "upper": 1585086270732,
+      "percent": 4.205615181464376e-10
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 4,
+      "upper": 1048829148844812,
+      "percent": 2.7827960361470384e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 5,
+      "upper": 612639787859405580,
+      "percent": 0.00016254807326044018
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 6,
+      "upper": 329092594445099250444,
+      "percent": 0.08731618189252588
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 7,
+      "upper": 97464565894885221987084,
+      "percent": 25.85969392019725
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 8,
+      "upper": 2338262625763493186630412,
+      "percent": 620.3973233974447
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 9,
+      "upper": 17516337332773938886865676,
+      "percent": 4647.505663924876
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 3,
+      "budget": 23,
+      "runs": 10,
+      "upper": 69809046128060783323509516,
+      "percent": 18522.01925035526
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 1,
+      "upper": 6813300,
+      "percent": 1.807732389394719e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 2,
+      "upper": 12231495156,
+      "percent": 3.2453099033105565e-12
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 3,
+      "upper": 12439242839796,
+      "percent": 3.3004303613587508e-09
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 4,
+      "upper": 9742897760533236,
+      "percent": 2.5850251490874035e-06
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 5,
+      "upper": 6538168920288065268,
+      "percent": 0.0017347334954484078
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 6,
+      "upper": 1924387977439838039796,
+      "percent": 0.5105864231106497
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 7,
+      "upper": 32928363745760794463988,
+      "percent": 8.73668701994373
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 8,
+      "upper": 188869842313797571268340,
+      "percent": 50.11171258135194
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 9,
+      "upper": 619684943541603631255284,
+      "percent": 164.4173225397964
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 21,
+      "runs": 10,
+      "upper": 1435438566931588065414900,
+      "percent": 380.8563824326789
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 1,
+      "upper": 6813300,
+      "percent": 1.807732389394719e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 2,
+      "upper": 12231495156,
+      "percent": 3.2453099033105565e-12
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 3,
+      "upper": 12439242839796,
+      "percent": 3.3004303613587508e-09
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 4,
+      "upper": 9742897760533236,
+      "percent": 2.5850251490874035e-06
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 5,
+      "upper": 6538168920288065268,
+      "percent": 0.0017347334954484078
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 6,
+      "upper": 3955850817357726969588,
+      "percent": 1.0495823830084008
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 7,
+      "upper": 480528423493640673119988,
+      "percent": 127.49575024939995
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 8,
+      "upper": 6122432789860822491418356,
+      "percent": 1624.4286991800864
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 9,
+      "upper": 32412912832242264482664180,
+      "percent": 8599.925493002225
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 4,
+      "budget": 23,
+      "runs": 10,
+      "upper": 103841949878183793922035444,
+      "percent": 27551.767304051762
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 21,
+      "runs": 1,
+      "upper": 18344508,
+      "percent": 4.867239264249415e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 21,
+      "runs": 2,
+      "upper": 63042598716,
+      "percent": 1.6726717979617386e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 21,
+      "runs": 3,
+      "upper": 84032080050876,
+      "percent": 2.2295732296563838e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 21,
+      "runs": 4,
+      "upper": 78845397757751484,
+      "percent": 2.091958071439642e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 23,
+      "runs": 1,
+      "upper": 18344508,
+      "percent": 4.867239264249415e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 23,
+      "runs": 2,
+      "upper": 63042598716,
+      "percent": 1.6726717979617386e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 23,
+      "runs": 3,
+      "upper": 84032080050876,
+      "percent": 2.2295732296563838e-08
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 5,
+      "budget": 23,
+      "runs": 4,
+      "upper": 78845397757751484,
+      "percent": 2.091958071439642e-05
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22335132,
+      "percent": 5.926047809109603e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 21,
+      "runs": 2,
+      "upper": 274616132124,
+      "percent": 7.286226596375537e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 21,
+      "runs": 3,
+      "upper": 498806301234588,
+      "percent": 1.3234531090307836e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22335132,
+      "percent": 5.926047809109603e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 23,
+      "runs": 2,
+      "upper": 274616132124,
+      "percent": 7.286226596375537e-11
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 6,
+      "budget": 23,
+      "runs": 3,
+      "upper": 498806301234588,
+      "percent": 1.3234531090307836e-07
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 7,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394100,
+      "percent": 5.941693438032126e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 7,
+      "budget": 21,
+      "runs": 2,
+      "upper": 1064042539380,
+      "percent": 2.8231608209399735e-10
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 7,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394100,
+      "percent": 5.941693438032126e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 7,
+      "budget": 23,
+      "runs": 2,
+      "upper": 1064042539380,
+      "percent": 2.8231608209399735e-10
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 8,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 3,
+      "excess_budget": 8,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    }
+  ],
+  "hist": [
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 976041216
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 335459046912
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 5,
+      "upper": 115294949778432
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 6,
+      "upper": 39626072785084416
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13619205784561188864
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 8,
+      "upper": 894396742015258263552
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 9,
+      "upper": 12579672541942363717632
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 21,
+      "excess": 0,
+      "runs": 10,
+      "upper": 71996447366009812156416
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 976041216
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 335459046912
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 5,
+      "upper": 115294949778432
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 6,
+      "upper": 39626072785084416
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13619205784561188864
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 8,
+      "upper": 3544897477534500323328
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 9,
+      "upper": 148341580751857033150464
+    },
+    {
+      "short_cap": 3,
+      "limit": 0,
+      "budget": 23,
+      "excess": 0,
+      "runs": 10,
+      "upper": 1760703521268330016014336
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14694359040
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6721980493824
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2882057623805952
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1186111850157047808
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 7,
+      "upper": 308895752028592668672
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 8,
+      "upper": 808035286197101199360
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 8,
+      "upper": 8105582225683201130496
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 9,
+      "upper": 10464474986521077743616
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 9,
+      "upper": 59351705363484455731200
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 0,
+      "runs": 10,
+      "upper": 58138873149812373454848
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 21,
+      "excess": 1,
+      "runs": 10,
+      "upper": 204751418485043172999168
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14694359040
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6721980493824
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2882057623805952
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1186111850157047808
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 7,
+      "upper": 474552047998545297408
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 8,
+      "upper": 3411205651439213936640
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 8,
+      "upper": 67844397910466594340864
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 9,
+      "upper": 129363624052700728000512
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 9,
+      "upper": 1288787654793341813391360
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 0,
+      "runs": 10,
+      "upper": 1427244773168716814745600
+    },
+    {
+      "short_cap": 3,
+      "limit": 1,
+      "budget": 23,
+      "excess": 1,
+      "runs": 10,
+      "upper": 8624322939456747460362240
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157958148096
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 4,
+      "upper": 89126518050816
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45436269963632640
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21667694072695603200
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 7,
+      "upper": 303686772171011260416
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 7,
+      "upper": 2490814621978274758656
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 8,
+      "upper": 808035286197101199360
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 8,
+      "upper": 7500144121634424619008
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 8,
+      "upper": 29521610060532578254848
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 9,
+      "upper": 10464474986521077743616
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 9,
+      "upper": 52780256352189391306752
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 9,
+      "upper": 125818573605030298386432
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 0,
+      "runs": 10,
+      "upper": 58138873149812373454848
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 1,
+      "runs": 10,
+      "upper": 179944432345489474584576
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 21,
+      "excess": 2,
+      "runs": 10,
+      "upper": 280954960722050137718784
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157958148096
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 4,
+      "upper": 89126518050816
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45436269963632640
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21667694072695603200
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 7,
+      "upper": 469343068140963889152
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 7,
+      "upper": 9854850519679594856448
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 8,
+      "upper": 3411205651439213936640
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 8,
+      "upper": 65369410180471209590784
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 8,
+      "upper": 480443445093758454202368
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 9,
+      "upper": 129363624052700728000512
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 9,
+      "upper": 1171249495301063203356672
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 9,
+      "upper": 4715568035905541242355712
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 0,
+      "runs": 10,
+      "upper": 1427244773168716814745600
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 1,
+      "runs": 10,
+      "upper": 7575966018982425875447808
+    },
+    {
+      "short_cap": 3,
+      "limit": 2,
+      "budget": 23,
+      "excess": 2,
+      "runs": 10,
+      "upper": 19485134693068821283995648
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1409713561344
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 4,
+      "upper": 951298993336320
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45266844727418880
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 5,
+      "upper": 563346786977608704
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21555296594271191040
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 6,
+      "upper": 305709952450968987648
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 7,
+      "upper": 303686772171011260416
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 7,
+      "upper": 2424959683620001087488
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 7,
+      "upper": 9354461391933865869312
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 8,
+      "upper": 808035286197101199360
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 8,
+      "upper": 7500144121634424619008
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 8,
+      "upper": 27491762615790040252416
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 8,
+      "upper": 57592799387445003091968
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 9,
+      "upper": 10464474986521077743616
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 9,
+      "upper": 52780256352189391306752
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 9,
+      "upper": 114443682230266259570688
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 9,
+      "upper": 152277787908612675600384
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 0,
+      "runs": 10,
+      "upper": 58138873149812373454848
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 1,
+      "runs": 10,
+      "upper": 179944432345489474584576
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 2,
+      "runs": 10,
+      "upper": 254177814853081368625152
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 21,
+      "excess": 3,
+      "runs": 10,
+      "upper": 228285258444930023424000
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1409713561344
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 4,
+      "upper": 951298993336320
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45266844727418880
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 5,
+      "upper": 563346786977608704
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21555296594271191040
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 6,
+      "upper": 305709952450968987648
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 7,
+      "upper": 469343068140963889152
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 7,
+      "upper": 9788995581321321185280
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 7,
+      "upper": 86863840756844054593536
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 8,
+      "upper": 3411205651439213936640
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 8,
+      "upper": 65369410180471209590784
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 8,
+      "upper": 460595787291074865659904
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 8,
+      "upper": 1711421656745622675456000
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 9,
+      "upper": 129363624052700728000512
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 9,
+      "upper": 1171249495301063203356672
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 9,
+      "upper": 4341833233693543207796736
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 9,
+      "upper": 9535628353963138561081344
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 0,
+      "runs": 10,
+      "upper": 1427244773168716814745600
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 1,
+      "runs": 10,
+      "upper": 7575966018982425875447808
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 2,
+      "runs": 10,
+      "upper": 17593509174123810344927232
+    },
+    {
+      "short_cap": 3,
+      "limit": 3,
+      "budget": 23,
+      "excess": 3,
+      "runs": 10,
+      "upper": 25695988829011891401523200
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10844753758464
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 4,
+      "upper": 949896221904384
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 4,
+      "upper": 8684617226551296
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45266844727418880
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 5,
+      "upper": 561970348470408192
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 5,
+      "upper": 5918211502324171776
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21555296594271191040
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 6,
+      "upper": 304646087331999639552
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 6,
+      "upper": 1590433718981279477760
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 7,
+      "upper": 303686772171011260416
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 7,
+      "upper": 2424959683620001087488
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 7,
+      "upper": 9033702584594227838976
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 7,
+      "upper": 19228332833801933168640
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 8,
+      "upper": 808035286197101199360
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 8,
+      "upper": 7500144121634424619008
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 8,
+      "upper": 27491762615790040252416
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 8,
+      "upper": 53782013108041839083520
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 8,
+      "upper": 66359523436373371650048
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 9,
+      "upper": 10464474986521077743616
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 9,
+      "upper": 52780256352189391306752
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 9,
+      "upper": 114443682230266259570688
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 9,
+      "upper": 140201431677963286609920
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 9,
+      "upper": 112925255980866044755968
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 0,
+      "runs": 10,
+      "upper": 58138873149812373454848
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 1,
+      "runs": 10,
+      "upper": 179944432345489474584576
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 2,
+      "runs": 10,
+      "upper": 254177814853081368625152
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 3,
+      "runs": 10,
+      "upper": 209818233313245171548160
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 21,
+      "excess": 4,
+      "runs": 10,
+      "upper": 113674269728356045946880
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10844753758464
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 4,
+      "upper": 949896221904384
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 4,
+      "upper": 8684617226551296
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 5,
+      "upper": 113626868966400
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 5,
+      "upper": 2863700136566784
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 5,
+      "upper": 45266844727418880
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 5,
+      "upper": 561970348470408192
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 5,
+      "upper": 5918211502324171776
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 6,
+      "upper": 38865711968673792
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 6,
+      "upper": 1175839900030992384
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 6,
+      "upper": 21555296594271191040
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 6,
+      "upper": 304646087331999639552
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 6,
+      "upper": 3621896558899168407552
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 7,
+      "upper": 13293894133783068672
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 7,
+      "upper": 469343068140963889152
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 7,
+      "upper": 9788995581321321185280
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 7,
+      "upper": 86154051801593967329280
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 7,
+      "upper": 380146888331092910678016
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 8,
+      "upper": 3411205651439213936640
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 8,
+      "upper": 65369410180471209590784
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 8,
+      "upper": 460595787291074865659904
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 8,
+      "upper": 1631962224106712409636864
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 8,
+      "upper": 3480565739137484119474176
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 9,
+      "upper": 129363624052700728000512
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 9,
+      "upper": 1171249495301063203356672
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 9,
+      "upper": 4341833233693543207796736
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 9,
+      "upper": 8839515410822820399415296
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 9,
+      "upper": 11808518278511314452676608
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 0,
+      "runs": 10,
+      "upper": 1427244773168716814745600
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 1,
+      "runs": 10,
+      "upper": 7575966018982425875447808
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 2,
+      "runs": 10,
+      "upper": 17593509174123810344927232
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 3,
+      "runs": 10,
+      "upper": 23543534869692736302219264
+    },
+    {
+      "short_cap": 3,
+      "limit": 4,
+      "budget": 23,
+      "excess": 4,
+      "runs": 10,
+      "upper": 21288782209973840102031360
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10840920081408
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 5,
+      "runs": 3,
+      "upper": 71545859784576
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 3,
+      "runs": 4,
+      "upper": 949896221904384
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 4,
+      "runs": 4,
+      "upper": 8676420096686592
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 21,
+      "excess": 5,
+      "runs": 4,
+      "upper": 69039104289871872
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10840920081408
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 5,
+      "runs": 3,
+      "upper": 71545859784576
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 0,
+      "runs": 4,
+      "upper": 332196804096
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 1,
+      "runs": 4,
+      "upper": 6694237384704
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 2,
+      "runs": 4,
+      "upper": 88918635048960
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 3,
+      "runs": 4,
+      "upper": 949896221904384
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 4,
+      "runs": 4,
+      "upper": 8676420096686592
+    },
+    {
+      "short_cap": 3,
+      "limit": 5,
+      "budget": 23,
+      "excess": 5,
+      "runs": 4,
+      "upper": 69039104289871872
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 6,
+      "runs": 2,
+      "upper": 211569542784
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10840920081408
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 5,
+      "runs": 3,
+      "upper": 71536909591680
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 21,
+      "excess": 6,
+      "runs": 3,
+      "upper": 414571597843200
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 6,
+      "runs": 2,
+      "upper": 211569542784
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 0,
+      "runs": 3,
+      "upper": 971202816
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 1,
+      "runs": 3,
+      "upper": 14665328640
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 2,
+      "runs": 3,
+      "upper": 157791940608
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 3,
+      "runs": 3,
+      "upper": 1408829114112
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 4,
+      "runs": 3,
+      "upper": 10840920081408
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 5,
+      "runs": 3,
+      "upper": 71536909591680
+    },
+    {
+      "short_cap": 3,
+      "limit": 6,
+      "budget": 23,
+      "excess": 6,
+      "runs": 3,
+      "upper": 414571597843200
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 7,
+      "runs": 1,
+      "upper": 58968
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 6,
+      "runs": 2,
+      "upper": 211569542784
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 21,
+      "excess": 7,
+      "runs": 2,
+      "upper": 789426348288
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 7,
+      "runs": 1,
+      "upper": 58968
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 0,
+      "runs": 2,
+      "upper": 2840064
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 1,
+      "runs": 2,
+      "upper": 28532736
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 2,
+      "runs": 2,
+      "upper": 235066368
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 3,
+      "runs": 2,
+      "upper": 1676267520
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 4,
+      "runs": 2,
+      "upper": 10281975168
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 5,
+      "runs": 2,
+      "upper": 50799572352
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 6,
+      "runs": 2,
+      "upper": 211569542784
+    },
+    {
+      "short_cap": 3,
+      "limit": 7,
+      "budget": 23,
+      "excess": 7,
+      "runs": 2,
+      "upper": 789426348288
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 7,
+      "runs": 1,
+      "upper": 58968
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 21,
+      "excess": 8,
+      "runs": 1,
+      "upper": 768
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 0,
+      "runs": 1,
+      "upper": 8256
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 1,
+      "runs": 1,
+      "upper": 41472
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 2,
+      "runs": 1,
+      "upper": 237504
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 3,
+      "runs": 1,
+      "upper": 1243392
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 4,
+      "runs": 1,
+      "upper": 5282664
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 5,
+      "runs": 1,
+      "upper": 11531208
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 6,
+      "runs": 1,
+      "upper": 3990624
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 7,
+      "runs": 1,
+      "upper": 58968
+    },
+    {
+      "short_cap": 3,
+      "limit": 8,
+      "budget": 23,
+      "excess": 8,
+      "runs": 1,
+      "upper": 768
+    }
+  ],
+  "unions": [
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 0,
+      "pieces": [
+        13658947488733988160
+      ],
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 1,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832
+      ],
+      "upper": 14847948133218269004,
+      "percent": 0.003939517819040924
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 2,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424
+      ],
+      "upper": 14893473687893404428,
+      "percent": 0.0039515968438499595
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 3,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576
+      ],
+      "upper": 14894426398277813004,
+      "percent": 0.003951849620833155
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 4,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296
+      ],
+      "upper": 14894437253318829300,
+      "percent": 0.003951852500936663
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 5,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296,
+        50811103560
+      ],
+      "upper": 14894437304129932860,
+      "percent": 0.003951852514418071
+    },
+    {
+      "budget": 21,
+      "base_runs": 7,
+      "max_excess": 6,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296,
+        50811103560,
+        3990624
+      ],
+      "upper": 14894437304133923484,
+      "percent": 0.00395185251441913
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 0,
+      "pieces": [
+        908055689503992251712
+      ],
+      "upper": 908055689503992251724,
+      "percent": 0.24092901843314124
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 1,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504
+      ],
+      "upper": 1218140442177069201228,
+      "percent": 0.32320196265467444
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 2,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624
+      ],
+      "upper": 1239853661804439939852,
+      "percent": 0.32896300215072466
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 3,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624,
+        564299497362017280
+      ],
+      "upper": 1240417961301801957132,
+      "percent": 0.3291127243820517
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 4,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592
+      ],
+      "upper": 1240426656774069524724,
+      "percent": 0.32911503150002086
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 5,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136
+      ],
+      "upper": 1240426728370740412860,
+      "percent": 0.32911505049633993
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 6,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136,
+        211573533408
+      ],
+      "upper": 1240426728582313946268,
+      "percent": 0.32911505055247553
+    },
+    {
+      "budget": 21,
+      "base_runs": 8,
+      "max_excess": 7,
+      "pieces": [
+        908055689503992251712,
+        310084752673076949504,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136,
+        211573533408,
+        58968
+      ],
+      "upper": 1240426728582314005236,
+      "percent": 0.32911505055247553
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 0,
+      "pieces": [
+        13487728231446355969344
+      ],
+      "upper": 13487728231446355969356,
+      "percent": 3.5786187579204105
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 1,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000
+      ],
+      "upper": 21903395209802634049356,
+      "percent": 5.811497652895567
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 2,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280
+      ],
+      "upper": 24415923051408279546636,
+      "percent": 6.478131730145435
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 3,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928
+      ],
+      "upper": 24722197303356610551564,
+      "percent": 6.559393656860043
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 4,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928,
+        5926906974591739368
+      ],
+      "upper": 24728124210331202290932,
+      "percent": 6.560966207856902
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 5,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008
+      ],
+      "upper": 24728193321032163050940,
+      "percent": 6.56098454458838
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 6,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608
+      ],
+      "upper": 24728193735815334427548,
+      "percent": 6.560984654640333
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 7,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608,
+        789426407256
+      ],
+      "upper": 24728193736604760834804,
+      "percent": 6.560984654849787
+    },
+    {
+      "budget": 21,
+      "base_runs": 9,
+      "max_excess": 8,
+      "pieces": [
+        13487728231446355969344,
+        8415666978356278080000,
+        2512527841605645497280,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608,
+        789426407256,
+        768
+      ],
+      "upper": 24728193736604760835572,
+      "percent": 6.560984654849787
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 0,
+      "pieces": [
+        13658947488733988160
+      ],
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 1,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832
+      ],
+      "upper": 14847948133218269004,
+      "percent": 0.003939517819040924
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 2,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424
+      ],
+      "upper": 14893473687893404428,
+      "percent": 0.0039515968438499595
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 3,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576
+      ],
+      "upper": 14894426398277813004,
+      "percent": 0.003951849620833155
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 4,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296
+      ],
+      "upper": 14894437253318829300,
+      "percent": 0.003951852500936663
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 5,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296,
+        50811103560
+      ],
+      "upper": 14894437304129932860,
+      "percent": 0.003951852514418071
+    },
+    {
+      "budget": 23,
+      "base_runs": 7,
+      "max_excess": 6,
+      "pieces": [
+        13658947488733988160,
+        1189000644484280832,
+        45525554675135424,
+        952710384408576,
+        10855041016296,
+        50811103560,
+        3990624
+      ],
+      "upper": 14894437304133923484,
+      "percent": 0.00395185251441913
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 0,
+      "pieces": [
+        3558556425023234311488
+      ],
+      "upper": 3558556425023234311500,
+      "percent": 0.9441706234868833
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 1,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240
+      ],
+      "upper": 4034297473666263889740,
+      "percent": 1.0703961680242753
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 2,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624
+      ],
+      "upper": 4056010693293634628364,
+      "percent": 1.0761572075203256
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 3,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624,
+        564299497362017280
+      ],
+      "upper": 4056574992790996645644,
+      "percent": 1.0763069297516525
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 4,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592
+      ],
+      "upper": 4056583688263264213236,
+      "percent": 1.0763092368696217
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 5,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136
+      ],
+      "upper": 4056583759859935101372,
+      "percent": 1.0763092558659408
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 6,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136,
+        211573533408
+      ],
+      "upper": 4056583760071508634780,
+      "percent": 1.0763092559220764
+    },
+    {
+      "budget": 23,
+      "base_runs": 8,
+      "max_excess": 7,
+      "pieces": [
+        3558556425023234311488,
+        475741048643029578240,
+        21713219627370738624,
+        564299497362017280,
+        8695472267567592,
+        71596670888136,
+        211573533408,
+        58968
+      ],
+      "upper": 4056583760071508693748,
+      "percent": 1.0763092559220764
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 0,
+      "pieces": [
+        151900137176880267461952
+      ],
+      "upper": 151900137176880267461964,
+      "percent": 40.30276047262669
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 1,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104
+      ],
+      "upper": 220220276135989891381068,
+      "percent": 58.42973683420338
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 2,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072
+      ],
+      "upper": 230096839875296856976140,
+      "percent": 61.05022678290175
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 3,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928
+      ],
+      "upper": 230403114127245187981068,
+      "percent": 61.13148870961636
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 4,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928,
+        5926906974591739368
+      ],
+      "upper": 230409041034219779720436,
+      "percent": 61.13306126061322
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 5,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008
+      ],
+      "upper": 230409110144920740480444,
+      "percent": 61.1330795973447
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 6,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608
+      ],
+      "upper": 230409110559703911857052,
+      "percent": 61.133079707396654
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 7,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608,
+        789426407256
+      ],
+      "upper": 230409110560493338264308,
+      "percent": 61.13307970760611
+    },
+    {
+      "budget": 23,
+      "base_runs": 9,
+      "max_excess": 8,
+      "pieces": [
+        151900137176880267461952,
+        68320138959109623919104,
+        9876563739306965595072,
+        306274251948331004928,
+        5926906974591739368,
+        69110700960760008,
+        414783171376608,
+        789426407256,
+        768
+      ],
+      "upper": 230409110560493338265076,
+      "percent": 61.13307970760611
+    }
+  ],
+  "seconds": 12.645,
+  "scope": "At most k alternating nonidentity runs with sum(max(0,d-L)) <= E. Counts action tuples after safe slides, not distinct states. Native prices and legal-product census are computational premises."
+}

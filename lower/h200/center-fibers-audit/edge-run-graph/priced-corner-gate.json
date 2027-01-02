@@ -1,0 +1,64 @@
+{
+  "full_board_bfs_histograms_match": true,
+  "legal_states_per_edge": 1573679923200000,
+  "outside_route_lower_all_hard_edges": {
+    "21": 1327162799996444160,
+    "23": 63969699374240256
+  },
+  "paths_checked": 69390,
+  "rows": [
+    {
+      "edge": "0001080904050b0a02030706",
+      "edge_trit_paths": 11448,
+      "endpoint_tuple_upper": {
+        "21": 25893814299296,
+        "23": 1129445899767776
+      },
+      "orbit_size": 144,
+      "outside_route_lower_per_edge": {
+        "21": 1547786108900704,
+        "23": 444234023432224
+      }
+    },
+    {
+      "edge": "0001080904060b050203070a",
+      "edge_trit_paths": 15738,
+      "endpoint_tuple_upper": {
+        "21": 39044640840232,
+        "23": 1654667911292832
+      },
+      "orbit_size": 576,
+      "outside_route_lower_per_edge": {
+        "21": 1534635282359768,
+        "23": 0
+      }
+    },
+    {
+      "edge": "0001080a0405090b02060307",
+      "edge_trit_paths": 21708,
+      "endpoint_tuple_upper": {
+        "21": 43975203850800,
+        "23": 1946060972876976
+      },
+      "orbit_size": 48,
+      "outside_route_lower_per_edge": {
+        "21": 1529704719349200,
+        "23": 0
+      }
+    },
+    {
+      "edge": "0002010307080b0405090a06",
+      "edge_trit_paths": 20496,
+      "endpoint_tuple_upper": {
+        "21": 43410640421304,
+        "23": 1933723235149368
+      },
+      "orbit_size": 96,
+      "outside_route_lower_per_edge": {
+        "21": 1530269282778696,
+        "23": 0
+      }
+    }
+  ],
+  "scope": "At most six alternating runs from any goal, full-state endpoints. Lower bounds count states outside this restricted route only."
+}

@@ -1,0 +1,38 @@
+{
+  "targets": 274,
+  "target_bodies": 10,
+  "groups": {
+    "7": {
+      "source_bodies": 168,
+      "forward_paths": 37665,
+      "reverse_paths": 2913,
+      "native": "indexed 6327720 probes 16778880 hash_matches 53251",
+      "exact_body_joins": 53251,
+      "affordable_full_state_routes": 0
+    },
+    "6": {
+      "source_bodies": 79,
+      "forward_paths": 2913,
+      "reverse_paths": 2913,
+      "native": "indexed 230127 probes 16778880 hash_matches 15075",
+      "exact_body_joins": 15075,
+      "affordable_full_state_routes": 0
+    },
+    "5": {
+      "source_bodies": 22,
+      "forward_paths": 225,
+      "reverse_paths": 2913,
+      "native": "indexed 4950 probes 16778880 hash_matches 0",
+      "exact_body_joins": 0,
+      "affordable_full_state_routes": 0
+    }
+  },
+  "solved": 0,
+  "residual": 274,
+  "seconds": {
+    "preparation": 0.188,
+    "search": 26.007,
+    "dual_replay": 0.0
+  },
+  "scope": "Recorded short source words plus bounded ordinary routes. Hash joins checked on full states, positives dual-replayed. No global novelty claim."
+}

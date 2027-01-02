@@ -1,0 +1,130 @@
+{
+  "source_minimum": 8,
+  "named_slices": 24,
+  "paired_actions": 576,
+  "palette_preimages_by_side": {
+    "0": 6912,
+    "1": 6912
+  },
+  "max_suffix": 15,
+  "rows": [
+    {
+      "suffix": 0,
+      "source_budget": 23,
+      "word_upper": 1,
+      "source_upper": 118001676,
+      "tuple_upper": 118001676
+    },
+    {
+      "suffix": 1,
+      "source_budget": 22,
+      "word_upper": 16,
+      "source_upper": 118001676,
+      "tuple_upper": 1888026816
+    },
+    {
+      "suffix": 2,
+      "source_budget": 21,
+      "word_upper": 208,
+      "source_upper": 118001676,
+      "tuple_upper": 24544348608
+    },
+    {
+      "suffix": 3,
+      "source_budget": 20,
+      "word_upper": 2688,
+      "source_upper": 118001676,
+      "tuple_upper": 317188505088
+    },
+    {
+      "suffix": 4,
+      "source_budget": 19,
+      "word_upper": 34752,
+      "source_upper": 118001676,
+      "tuple_upper": 4100794244352
+    },
+    {
+      "suffix": 5,
+      "source_budget": 18,
+      "word_upper": 449280,
+      "source_upper": 118001676,
+      "tuple_upper": 53015792993280
+    },
+    {
+      "suffix": 6,
+      "source_budget": 17,
+      "word_upper": 5808384,
+      "source_upper": 70903,
+      "tuple_upper": 411831850752
+    },
+    {
+      "suffix": 7,
+      "source_budget": 16,
+      "word_upper": 75091968,
+      "source_upper": 34285,
+      "tuple_upper": 2574528122880
+    },
+    {
+      "suffix": 8,
+      "source_budget": 15,
+      "word_upper": 970804224,
+      "source_upper": 11190,
+      "tuple_upper": 10863299266560
+    },
+    {
+      "suffix": 9,
+      "source_budget": 14,
+      "word_upper": 12550754304,
+      "source_upper": 3061,
+      "tuple_upper": 38417858924544
+    },
+    {
+      "suffix": 10,
+      "source_budget": 13,
+      "word_upper": 162258702336,
+      "source_upper": 526,
+      "tuple_upper": 85348077428736
+    },
+    {
+      "suffix": 11,
+      "source_budget": 12,
+      "word_upper": 2097713479680,
+      "source_upper": 151,
+      "tuple_upper": 316754735431680
+    },
+    {
+      "suffix": 12,
+      "source_budget": 11,
+      "word_upper": 27119666184192,
+      "source_upper": 1,
+      "tuple_upper": 27119666184192
+    },
+    {
+      "suffix": 13,
+      "source_budget": 10,
+      "word_upper": 350608555966464,
+      "source_upper": 1,
+      "tuple_upper": 350608555966464
+    },
+    {
+      "suffix": 14,
+      "source_budget": 9,
+      "word_upper": 4532738665807872,
+      "source_upper": 1,
+      "tuple_upper": 4532738665807872
+    },
+    {
+      "suffix": 15,
+      "source_budget": 8,
+      "word_upper": 58600166661292032,
+      "source_upper": 1,
+      "tuple_upper": 58600166661292032
+    }
+  ],
+  "raw_tuple_upper": 64022464206395532,
+  "named_union_upper": 128044928412791064,
+  "one_slice_population": 1019744590233600000,
+  "upper_fraction_of_one_slice": 0.12556568540702817,
+  "seconds": 0.082,
+  "scope": "One frozen frame-zero diagonal source, arbitrary additive right suffix, then any paired symmetry. Upper over all named slices together, not a distance lower bound. No seam discounts or other source atlases."
+}

@@ -1,0 +1,44 @@
+{
+  "round": 188,
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "targets_sha256": "a433c79decfbe0e23fdece0de1720e4a6cb73db56bdcbdf09df37c3008d50a73",
+  "rows": [
+    {
+      "row": 60,
+      "body": "18191a1b1c1e221d2021231f2529242426262925242b2b272828282529262a27272a2b2a",
+      "pending": [
+        7352
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 68,
+      "body": "18191a1b1c1e221d2021231f2626292624252429252b2b272828282425292a27272a2b2a",
+      "pending": [
+        1785
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 71,
+      "body": "18191a1b1c1e221d2021231f2924262529242524292b2b272828282626252a27272a2b2a",
+      "pending": [
+        1620
+      ],
+      "stabilizer": 1,
+      "score": 1
+    },
+    {
+      "row": 128,
+      "body": "18191a1b1c1e222320211f1d2526242626292925242b2b272828282529242a27272a2b2a",
+      "pending": [
+        1778
+      ],
+      "stabilizer": 1,
+      "score": 1
+    }
+  ],
+  "selection": "Ascending missing representatives \u00d7 body stabilizer, then missing count, stabilizer and row."
+}

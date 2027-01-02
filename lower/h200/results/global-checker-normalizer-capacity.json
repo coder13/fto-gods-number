@@ -1,0 +1,29 @@
+{
+  "half_depth": 4,
+  "center_partitions": 33537,
+  "matching_half_pairs": 93985,
+  "nonidentity_actions": 1260,
+  "actions_by_min_cost": {
+    "6": 120,
+    "7": 72,
+    "8": 1068
+  },
+  "matched_actions": 1260,
+  "matched_by_cost": {
+    "6": 120,
+    "7": 72,
+    "8": 1068
+  },
+  "literal_named_buckets": 780,
+  "buckets_by_slice": {
+    "12": 780
+  },
+  "source17": 70903,
+  "source_minimum": 8,
+  "upper_in_named_slices": 4347129780,
+  "upper_source_identity_plus_nonidentity_actions": 4347129780,
+  "upper_all_paired_symmetry_images": 2503946753280,
+  "slice_population": 1019744590233600000,
+  "seconds": 1.103,
+  "scope": "Frame-zero frozen diagonal source; normalizer length <=8, side-preserving paired canonicalization. Upper counts the entire original stripe, charges only 6 for every nonidentity action, and counts overlaps generously. The all-paired-symmetry bound also allows side swaps, by counting every image before restricting to a named slice. No bound on longer normalizers or other sources."
+}

@@ -7,6 +7,7 @@ not the rule that selected the random sample or global coverage.
 """
 from argparse import ArgumentParser
 from collections import Counter
+import gzip
 from hashlib import sha256
 from itertools import chain
 from pathlib import Path
@@ -17,6 +18,8 @@ from convert import record
 
 def verify(a):
     raw = a.tsv.read_bytes()
+    if a.tsv.suffix == '.gz':
+        raw = gzip.decompress(raw)
     expected = None
     if a.original:
         expected = (s for s, _ in chain(unpack('Extended'), unpack('Remaining')))
@@ -28,7 +31,7 @@ def verify(a):
     lengths = Counter()
     for line in raw.decode().splitlines():
         s, w, _ = record(line)
-        assert len(w) <= 31 and s not in seen
+        assert len(w) <= a.bound and s not in seen
         if expected is not None:
             state = s.to_bytes(60, 'little') if a.original else line.split()[0]
             assert state == next(expected), len(seen)
@@ -46,6 +49,7 @@ def verify(a):
 if __name__ == '__main__':
     p = ArgumentParser(description=__doc__)
     p.add_argument('tsv', type=Path)
+    p.add_argument('--bound', type=int, default=31, choices=range(1, 32))
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument('--original', action='store_true')
     mode.add_argument('--input', type=Path)

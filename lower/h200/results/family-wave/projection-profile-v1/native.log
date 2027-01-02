@@ -1,0 +1,21 @@
+setup 1 2.41692
+layer 0 1 2.42869
+layer 1 1 2.46435
+layer 2 6 2.49649
+layer 3 56 2.52742
+layer 4 726 2.56499
+layer 5 9341 2.6067
+layer 6 120276 2.67895
+layer 7 1545965 3.16936
+layer 8 19855181 10.9164
+profile_total 21531553 21526524 21449222
+profile_depth 0 1 1 0 1
+profile_depth 1 1 1 0 1
+profile_depth 2 6 6 0 1
+profile_depth 3 56 56 0 1
+profile_depth 4 739 726 13 2
+profile_depth 5 9380 9341 39 3
+profile_depth 6 120640 120271 369 2
+profile_depth 7 1546643 1545765 878 3
+profile_depth 8 19854087 19850357 3730 3
+profile_seconds 12.7765

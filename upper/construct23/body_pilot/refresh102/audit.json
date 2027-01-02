@@ -1,0 +1,7 @@
+{
+  "source_sha256": "4bbab6debe91189bbeb757310028fb6a7aff6ef2e4525a7a7026f396cac03d31",
+  "input": 736,
+  "accepted": 736,
+  "skipped": {},
+  "scope": "Dual replay and full-state canonical comparison to indexed and complete pinned local inventories. Other live methods may overlap."
+}

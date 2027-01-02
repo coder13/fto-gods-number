@@ -1,0 +1,12 @@
+rank 7  single label 59,886,544,728  max ratio 906801504/72
+rank 8  single label 291,618,435,708  max ratio 449491646892/5508  long allocation 202,155,423,028
+rank 9  single label 25,733,793,408  max ratio 563400143844/5508  long allocation 56,215,569,576
+rank 10  single label 576  max ratio 6617546556/5508  long allocation 4,836
+short tail 21 2,660,541,035,864  22 42,196,542,016  sampled CPU checks 151,474
+fixed-corner positions 31,408,133,379,194,880,000,000
+29 turns  base  outside at most 3,584,840,671,066,648,474,746  within at least 88.58626640%
+29 turns  split  outside at most 3,578,176,316,740,931,726,426  within at least 88.60748496%
+30 turns  base  outside at most 694,034,841,033,298,123,696  within at least 97.79027033%
+30 turns  split  outside at most 646,314,356,340,639,260,840  within at least 97.94220704%
+31 turns  base  outside at most 38,890,046,219,688,212,131  within at least 99.87617842%
+31 turns  split  outside at most 20,162,378,900,547,311,980  within at least 99.93580523%

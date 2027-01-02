@@ -1,0 +1,48 @@
+{
+  "source_sha256": "d4185215feaf41a6d7224aa86c5e2641353e1edfa96f1ec6a68b102c7817feb5",
+  "tails": 17,
+  "middle": 97,
+  "raw_middle_bodies": 97,
+  "single": {
+    "words": 17,
+    "distinct_bank_states": 17,
+    "distinct_full_states": 28033
+  },
+  "double": {
+    "words": 273,
+    "distinct_bank_states": 225,
+    "distinct_full_states": 371025
+  },
+  "wide": {
+    "words": 471,
+    "distinct_bank_states": 423,
+    "distinct_full_states": 697527,
+    "extra_words": 198,
+    "source_sha256": "1d90acf05b2adc03edd8f0ea3e8d934b84b37289d7abf5e6123469c52ba8c9e3",
+    "conditional_source_sha256": "003405e7f7a6560bf9179bf73da11c18a0372ce9656a3d23dfc267070895850a"
+  },
+  "depth_three": {
+    "raw_words": 4369,
+    "distinct_edge_projections": 1585,
+    "additional_edges": 1408,
+    "additional_states_by_product": 21988736,
+    "explicit_certified_product": 24752945,
+    "scope": "Lean checks coverage and injectivity of the explicit product. Native enumeration additionally checks completeness of the depth-three edge projection list."
+  },
+  "combined_native_overlap": {
+    "wide_vs_depth_three": 265489,
+    "short_region_in_depth_three": true,
+    "union": 25184983,
+    "scope": "Native checked representative equality and inner-state inclusion, with Lean nested separation. The exact union count is not itself kernel checked."
+  },
+  "short_region": {
+    "new_tails": 160,
+    "inner": 161,
+    "distinct_full_states": 2498720,
+    "disjoint_combined": 3196247
+  },
+  "max_constructed_cost": 23,
+  "geometric_controls": 32,
+  "seconds": 2.833,
+  "scope": "Fixed solved frame, labelled-site states. Lean proves injectivity and coverage for the explicit examples, disjointness of the wide and short regions, and the general nested rule. Native enumeration independently checks the cardinalities. No symmetry quotient or global novelty claimed."
+}

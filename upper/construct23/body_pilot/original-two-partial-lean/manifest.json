@@ -1,0 +1,25 @@
+{
+  "body": "181a221b211d1e1c201f19232624242625292925242b272b2827272526292a2a2a28282b",
+  "checked_lanes": 11443,
+  "unresolved": 77,
+  "index_order": "indices.tsv: packed lane ordinal to sorted corner_tree index",
+  "mask": "missing.bin: little bit order, 1 unresolved",
+  "mask_sha256": "5c4e8555c8ff5a8e4d5a8396cf83301b07e59118e1c5af2a3a866092a040132a",
+  "sources": {
+    "OriginalPartial0": "7bde42b2ce16c034bf6ab3d84d6ca971839f36e4b0ab1b50b2468bea9f0edec4",
+    "OriginalPartial1": "8251fc826e7a04701dff09564de07a252420ef087c4a671513a9579e0cd7739b",
+    "OriginalPartial2": "0df01157204dfd30e4c1fb3e75abd5d5e4358272c3d65218aba3ce754de575f8",
+    "OriginalPartial3": "73e7d12cd3d6f6e8f0fdbc656d08fd9c6de5e68712fbb4e59bd31f95b754e5ef",
+    "OriginalPartial4": "c45937509850cb640b2c89e30ee3f000da9061ba81a769fa7e4220171e6eb565"
+  },
+  "lean_compiled": true,
+  "seconds": 27.403,
+  "timings": {
+    "OriginalPartial0": 5.465,
+    "OriginalPartial1": 5.308,
+    "OriginalPartial2": 5.326,
+    "OriginalPartial3": 5.166,
+    "OriginalPartial4": 5.238
+  },
+  "scope": "Only the listed lanes, no complete-body or global theorem."
+}

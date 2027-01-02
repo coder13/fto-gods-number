@@ -1,0 +1,145 @@
+{
+  "seed": 20261231,
+  "archive_sha256": "7290f619ea215ac6cbced93df086f2127e8acbc546bb0a7cfd7a840239bfc35d",
+  "compile_s": 5.87556,
+  "shared_model_s": 1.57634,
+  "radius_eight": {
+    "seconds": 3.62659,
+    "log": [
+      "0 1 1 28 6635520",
+      "1 1 2 226 112803840",
+      "2 6 8 2745 1492992000",
+      "3 56 64 35001 19329269760",
+      "4 726 790 452073 249926860800",
+      "5 9302 10092 5809269 3212235325440",
+      "6 118744 128836 74187531 41022224547840",
+      "7 1512165 1641001 945160411 522634795499520",
+      "8 19267090 20908091 12042886018 6659230351933440"
+    ]
+  },
+  "trial": {
+    "seconds": 4.07414,
+    "log": [
+      "setup_s 2.45218",
+      "rows 8358 probes 2501128 visits 206900 answers 17068 elapsed_ms 237.609",
+      "mask_setup_s 0.988037",
+      "rows 8358 probes 536609 visits 206900 answers 17068 elapsed_ms 82.9593"
+    ]
+  },
+  "join4": {
+    "seconds": 2.81754,
+    "log": [
+      "split 4 entries 37665 setup_ms 3.41133 search_ms 2661.9 visits 98562902 edge_hits 3870813 solutions 1079"
+    ]
+  },
+  "join5": {
+    "seconds": 0.42767,
+    "log": [
+      "split 5 entries 486945 setup_ms 32.2959 search_ms 390.614 visits 7623798 edge_hits 3870813 solutions 1079"
+    ]
+  },
+  "conditional": {
+    "seconds": 4.16014,
+    "log": [
+      "setup_s 2.27701",
+      "rows 7673 probes 1146062 visits 94269 answers 8122 elapsed_ms 138.907",
+      "rows 7673 probes 1146062 visits 94269 answers 8122 elapsed_ms 132.686",
+      "rows 7673 probes 1146062 visits 94269 answers 8122 elapsed_ms 130.707",
+      "mask_setup_s 1.00979",
+      "rows 7673 probes 264701 visits 94269 answers 8122 elapsed_ms 262.536",
+      "rows 7673 probes 264701 visits 94269 answers 8122 elapsed_ms 96.737",
+      "rows 7673 probes 264701 visits 94269 answers 8122 elapsed_ms 52.8339"
+    ]
+  },
+  "direct": {
+    "seconds": 13.49125,
+    "log": [
+      "setup_s 2.13737",
+      "depth 0 entries 1 paths 1 expected 1 s 2.13891",
+      "depth 1 entries 1 paths 16 expected 16 s 2.15389",
+      "depth 2 entries 6 paths 208 expected 208 s 2.16836",
+      "depth 3 entries 56 paths 2688 expected 2688 s 2.18329",
+      "depth 4 entries 726 paths 34752 expected 34752 s 2.19917",
+      "depth 5 entries 9364 paths 449280 expected 449280 s 2.21665",
+      "depth 6 entries 121112 paths 5808384 expected 5808384 s 2.24125",
+      "depth 7 entries 1564944 paths 75091968 expected 75091968 s 2.32318",
+      "depth 8 entries 20228390 paths 970804224 expected 970804224 s 3.09094",
+      "depth 9 entries 261493062 paths 12550754304 expected 12550754304 s 12.5387",
+      "resident_bytes 2270676408 s 12.741",
+      "rows 7673 solutions 8122 prep_ms 14.8663 lookup_ms 56.8576 replay_ms 14.1952 reference_ms 26.3081",
+      "rows 7673 solutions 8122 prep_ms 4.54058 lookup_ms 9.98212 replay_ms 14.0083 reference_ms 25.9993",
+      "rows 7673 solutions 8122 prep_ms 4.85621 lookup_ms 9.25088 replay_ms 14.0503 reference_ms 26.2019",
+      "rows 8358 solutions 17068 prep_ms 5.51592 lookup_ms 18.9843 replay_ms 28.1119 reference_ms 54.4281"
+    ]
+  },
+  "route_index_bytes": 2270676408,
+  "proposals": 8192,
+  "accepted_sha256": "52a58355b7f64db937c97dc11dc677c5d6d0195da70195222ebcbb956bb4f247",
+  "fresh": {
+    "queries": 7673,
+    "paths": 8122,
+    "forward": 7963,
+    "bodies": 7923,
+    "original_paths": 17,
+    "boundary_normal": 6520,
+    "shortest_paths": 7941,
+    "shortest_forward": 7843,
+    "inverse": 7963,
+    "inverse_lost": 0,
+    "raw_inverse": 7963,
+    "raw_inverse_lost": 0,
+    "multiplicities": {
+      "1": 7409,
+      "2": 200,
+      "3": 28,
+      "4": 13,
+      "5": 7,
+      "6": 5,
+      "7": 4,
+      "8": 1,
+      "9": 3,
+      "10": 1,
+      "13": 1,
+      "26": 1
+    },
+    "replay_s": 1.19958
+  },
+  "archive": {
+    "queries": 155,
+    "paths": 959,
+    "forward": 305,
+    "bodies": 251,
+    "original_paths": 74,
+    "boundary_normal": 607,
+    "shortest_paths": 233,
+    "shortest_forward": 204,
+    "inverse": 310,
+    "inverse_lost": 5,
+    "raw_inverse": 310,
+    "raw_inverse_lost": 5,
+    "multiplicities": {
+      "1": 100,
+      "2": 19,
+      "3": 14,
+      "4": 5,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 3,
+      "9": 1,
+      "14": 1,
+      "27": 1,
+      "28": 1,
+      "32": 1,
+      "41": 1,
+      "43": 1,
+      "47": 1,
+      "56": 1,
+      "192": 1,
+      "228": 1
+    },
+    "replay_s": 0.12838
+  },
+  "witness_sha256": "93eefced09cf10f60464d6b35c7f7c7878a651d475736177556cdc267c218c25",
+  "lean_sha256": "a6d1ae90045d7686718461608314bc85e8ec0553403369b5aa5ffc6c328bc6ae"
+}

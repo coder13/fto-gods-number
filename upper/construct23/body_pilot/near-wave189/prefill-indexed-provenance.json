@@ -1,0 +1,41 @@
+{
+  "d5cb994ab52171e3724e641237ff2855135199723ba0636c4a11847621c51fb0": {
+    "row": "indexed:60",
+    "corner": -1,
+    "entrance": [
+      5
+    ]
+  },
+  "54d3793bc800bf1e2d9f2317c71622ef106a537eec0219a92d38d03a38106f32": {
+    "row": "indexed:68",
+    "corner": -1,
+    "entrance": [
+      13,
+      8
+    ]
+  },
+  "4d02902eb99ac3796f97291412b351b69b338b0bafb3f9e0e981ddca7a07e863": {
+    "row": "indexed:128",
+    "corner": -1,
+    "entrance": [
+      11,
+      1
+    ]
+  },
+  "5db68cb874d1c0841d4c9ceaf51a40debc8f184406304ebd24ae3d40d7e8c050": {
+    "row": "indexed:68",
+    "corner": -1,
+    "entrance": [
+      15,
+      9
+    ]
+  },
+  "e1642f0259399515bb4161d524f8d575f7bc105f08162fba9f8517841127f2b6": {
+    "row": "indexed:128",
+    "corner": -1,
+    "entrance": [
+      3,
+      1
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+prior2_23 36 {23: 33, 22: 3} slices 4 B03 False
+new2_23 347 {18: 51, 21: 154, 22: 97, 23: 23, 20: 20, 19: 2} slices 10 B03 False
+prior2_21 0 {} slices 0 B03 False
+new2_21 227 {18: 51, 21: 154, 20: 20, 19: 2} slices 7 B03 False
+new5_21 59454 {21: 53512, 20: 5345, 19: 546, 18: 51} slices 24 B03 False
+overlap new5_21 with prior2_23 15

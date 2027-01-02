@@ -1,0 +1,30 @@
+{
+  "scope": "Arbitrary nontrivial corner-only visible residual after a charged arbitrary prefix; all solved frames. Native projection census.",
+  "normalized_halves_by_depth": {
+    "0": 1,
+    "1": 16,
+    "2": 208,
+    "3": 2688,
+    "4": 34752
+  },
+  "distinct_projected_keys": 37665,
+  "literal_halves": 69905,
+  "minimum_nontrivial_corner_cost": 9,
+  "legal_population": 376897600550338560000000,
+  "bounds": {
+    "21": {
+      "all_corner_residuals_upper": 4062968960079697524,
+      "one_turn_lift_upper": 69070472321354857908,
+      "fraction_after_lift": 0.00018326057852451036
+    },
+    "22": {
+      "all_corner_residuals_upper": 52526888434212083316,
+      "one_turn_lift_upper": 892957103381605416372,
+      "fraction_after_lift": 0.002369230003262761
+    }
+  },
+  "shared_bank22_upper": 6134617079769734112,
+  "combined22_upper": 58661505513981817428,
+  "combined_one_turn_lift_upper": 997245593737690896276,
+  "combined_lift_fraction_upper": 0.002645932455610044
+}

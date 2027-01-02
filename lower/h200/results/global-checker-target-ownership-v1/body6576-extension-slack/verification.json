@@ -1,0 +1,16 @@
+{
+  "lean_version": "4.37.1",
+  "exit_code": 0,
+  "source_sha256": "967e8a0091fec3ff449cee33776f028c4b138d420576de8bee4d47076e9e1a90",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "independent_native_replay": 59696,
+  "canonical_overlap": {
+    "body6576-splice-union": 0,
+    "body6576-bridge": 0,
+    "region64": 0
+  },
+  "scope": "Kernel checks packed source bounds and generic transport. Native audit checks target provenance; canonical targets are not individually instantiated in Lean."
+}

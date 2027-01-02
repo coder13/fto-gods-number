@@ -1,0 +1,667 @@
+{
+  "bodies": 94,
+  "fixed_body_rows": 1082880,
+  "full_state_orbits": 997162,
+  "raw_framed_states": 573972480,
+  "details": [
+    {
+      "row": 189,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 199,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 203,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 251,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 370,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 380,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 441,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 443,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 450,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 469,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 549,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 551,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 579,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 605,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 608,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 627,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 630,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 6,
+      "full_state_orbits": 1960,
+      "raw_framed_states": 1105920
+    },
+    {
+      "row": 632,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 6,
+      "full_state_orbits": 2022,
+      "raw_framed_states": 1105920
+    },
+    {
+      "row": 644,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 650,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 658,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 659,
+      "bundle": "waves-family-bundle",
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 110,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 132,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 138,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 388,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 40,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 402,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 403,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 413,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 476,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 63,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 65,
+      "bundle": "waves-family-bundle63",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 108,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 215,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 271,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 280,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 281,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 333,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 342,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 351,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 38,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 455,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 456,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 86,
+      "bundle": "near-wave67/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 93,
+      "bundle": "neighbor-wave75/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 431,
+      "bundle": "neighbor-wave80/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 213,
+      "bundle": "neighbor-wave83/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 162,
+      "bundle": "neighbor-wave84/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 14,
+      "bundle": "near-wave91/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 90,
+      "bundle": "near-wave92/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 158,
+      "bundle": "near-wave94/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 229,
+      "bundle": "near-wave94/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 186,
+      "bundle": "near-wave95/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 233,
+      "bundle": "neighbor-wave98/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 178,
+      "bundle": "neighbor-wave99/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 45,
+      "bundle": "neighbor-wave101/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 46,
+      "bundle": "neighbor-wave103/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 50,
+      "bundle": "neighbor-wave105/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 116,
+      "bundle": "neighbor-wave106/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 117,
+      "bundle": "neighbor-wave107/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 121,
+      "bundle": "neighbor-wave108/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 180,
+      "bundle": "neighbor-wave109/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 184,
+      "bundle": "neighbor-wave110/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 227,
+      "bundle": "neighbor-wave111/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 231,
+      "bundle": "neighbor-wave112/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 648,
+      "bundle": "neighbor-wave113/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 656,
+      "bundle": "neighbor-wave114/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 436,
+      "bundle": "neighbor-wave115/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 438,
+      "bundle": "neighbor-wave116/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 53,
+      "bundle": "neighbor-wave117/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 124,
+      "bundle": "neighbor-wave118/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 49,
+      "bundle": "neighbor-wave119/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 52,
+      "bundle": "neighbor-wave120/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 120,
+      "bundle": "neighbor-wave121/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 123,
+      "bundle": "neighbor-wave122/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 177,
+      "bundle": "neighbor-wave123/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 181,
+      "bundle": "neighbor-wave124/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 223,
+      "bundle": "neighbor-wave125/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 228,
+      "bundle": "neighbor-wave126/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 623,
+      "bundle": "neighbor-wave127/bundle",
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 636,
+      "bundle": "neighbor-wave128/bundle",
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 16,
+      "bundle": "neighbor-wave129/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 39,
+      "bundle": "neighbor-wave130/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 159,
+      "bundle": "neighbor-wave131/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 164,
+      "bundle": "neighbor-wave132/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 214,
+      "bundle": "neighbor-wave133/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 217,
+      "bundle": "neighbor-wave134/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 430,
+      "bundle": "neighbor-wave135/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 435,
+      "bundle": "neighbor-wave136/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 437,
+      "bundle": "neighbor-wave137/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 453,
+      "bundle": "neighbor-wave138/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 454,
+      "bundle": "neighbor-wave139/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 475,
+      "bundle": "neighbor-wave140/bundle",
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    }
+  ],
+  "scope": "Distinct from pinned completed-body inventories and local bundle. Other partial coverage may overlap. Hash audit assumes the recorded Lean checks."
+}

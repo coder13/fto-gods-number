@@ -1,0 +1,48 @@
+{
+  "pairs": 48,
+  "runs": [
+    {
+      "round": 0,
+      "workers": 1,
+      "seconds": 6.604354040930048,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    },
+    {
+      "round": 0,
+      "workers": 2,
+      "seconds": 3.8949452919187024,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    },
+    {
+      "round": 0,
+      "workers": 4,
+      "seconds": 2.7747122090077028,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    },
+    {
+      "round": 1,
+      "workers": 4,
+      "seconds": 3.0768268749816343,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    },
+    {
+      "round": 1,
+      "workers": 2,
+      "seconds": 4.088724708999507,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    },
+    {
+      "round": 1,
+      "workers": 1,
+      "seconds": 5.911099166958593,
+      "raw_union": 25595,
+      "union_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829"
+    }
+  ],
+  "scope": "CPU replay, export, process startup and union dedup. Same receipts and dual-model checks in every mode; search and generation excluded."
+}

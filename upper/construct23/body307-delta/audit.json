@@ -1,0 +1,11 @@
+{
+  "prior": 11424,
+  "delta": 15,
+  "bank": 11439,
+  "previous_indexed_overlap": 1,
+  "length_histogram": {
+    "23": 15
+  },
+  "remaining_bank": 81,
+  "scope": "Fixed row 307 only. Prior bank replay recorded in body307-11424/audit.json. No global novelty or full-body Lean theorem."
+}

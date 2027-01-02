@@ -1,0 +1,442 @@
+{
+  "scope": "Frozen three-pair reconstruction, dual replay, export and raw-key union. Excludes source generation and GPU. Setup includes compile and table generation.",
+  "archive_sha256": "368a05b9197f5865084a30e04dbd687a5f12b0c7d3749d42ff39deaadb053c77",
+  "setup": {
+    "scalar": 1.2214511251077056,
+    "chunk3": 1.32521129201632
+  },
+  "runs": [
+    {
+      "round": 0,
+      "mode": "scalar",
+      "seconds": 3.1863076669396833,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.3763320000143722,
+          "replay_s": 1.2297815839992836,
+          "export_dedup_s": 0.14655241603031754,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.6738299999851733,
+          "replay_s": 0.5730981250526384,
+          "export_dedup_s": 0.10073312500026077,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 1.0839347500586882,
+          "replay_s": 0.9030175410443917,
+          "export_dedup_s": 0.1809197919210419,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 0,
+      "mode": "chunkplay",
+      "seconds": 2.696160208899528,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.109374624909833,
+          "replay_s": 0.8037514169700444,
+          "export_dedup_s": 0.3056267079664394,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.7343357501085848,
+          "replay_s": 0.5632584590930492,
+          "export_dedup_s": 0.1710790409706533,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.776062082964927,
+          "replay_s": 0.6376313749933615,
+          "export_dedup_s": 0.13843229098711163,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 0,
+      "mode": "both",
+      "seconds": 2.4643510410096496,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 0.9982008329825476,
+          "replay_s": 0.8384966249577701,
+          "export_dedup_s": 0.1597057080361992,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.41489474999252707,
+          "replay_s": 0.31693558394908905,
+          "export_dedup_s": 0.09796050004661083,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.9874347089789808,
+          "replay_s": 0.800983874942176,
+          "export_dedup_s": 0.18645362497773021,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "both",
+      "seconds": 2.1853296670597047,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 0.7568270420888439,
+          "replay_s": 0.555870084092021,
+          "export_dedup_s": 0.2009600829333067,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.5408298749243841,
+          "replay_s": 0.41887304198462516,
+          "export_dedup_s": 0.1219580409815535,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.8209484999533743,
+          "replay_s": 0.6523552919970825,
+          "export_dedup_s": 0.16859508294146508,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "chunkplay",
+      "seconds": 3.0888352079782635,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.2699066249188036,
+          "replay_s": 0.8961946659255773,
+          "export_dedup_s": 0.37371425004675984,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.7782979579642415,
+          "replay_s": 0.575630999985151,
+          "export_dedup_s": 0.20266787498258054,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.9371222079498693,
+          "replay_s": 0.7630932499887422,
+          "export_dedup_s": 0.17403033294249326,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 1,
+      "mode": "scalar",
+      "seconds": 3.7410119170090184,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.605362708098255,
+          "replay_s": 1.343592958059162,
+          "export_dedup_s": 0.26177233399357647,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.7120826659956947,
+          "replay_s": 0.530246915994212,
+          "export_dedup_s": 0.18183737504296005,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 1.3427297919988632,
+          "replay_s": 1.1471701670670882,
+          "export_dedup_s": 0.19556162494700402,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 2,
+      "mode": "scalar",
+      "seconds": 4.199875583057292,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.362597583909519,
+          "replay_s": 1.066609499976039,
+          "export_dedup_s": 0.2959896249230951,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 1.0251412090146914,
+          "replay_s": 0.7834479589946568,
+          "export_dedup_s": 0.2416968330508098,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 1.722783416043967,
+          "replay_s": 1.5677496249554679,
+          "export_dedup_s": 0.1550353750353679,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 2,
+      "mode": "chunkplay",
+      "seconds": 2.1811939580366015,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 0.9250971670262516,
+          "replay_s": 0.7575814169831574,
+          "export_dedup_s": 0.16751683305483311,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.4877531250240281,
+          "replay_s": 0.36898262496106327,
+          "export_dedup_s": 0.11877208400983363,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.7176662910496816,
+          "replay_s": 0.5706465829862282,
+          "export_dedup_s": 0.1470211670966819,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    },
+    {
+      "round": 2,
+      "mode": "both",
+      "seconds": 2.5903677920578048,
+      "unique": 24937,
+      "pairs": [
+        {
+          "pair": 0,
+          "seconds": 1.0258540409849957,
+          "replay_s": 0.835551124997437,
+          "export_dedup_s": 0.19030437502078712,
+          "positions": 10261,
+          "fresh": 10261,
+          "overlap": 0,
+          "mask_sha256": [
+            "9e1a8120bcda8eab77decd25ef2d121426a91f0dfec4e7c780f9ce7cd8b41a05",
+            "51ae047128fccf4e7334daac9a65ae94b7855c694281057cc39c58f08589b27d"
+          ]
+        },
+        {
+          "pair": 1,
+          "seconds": 0.5265262920875102,
+          "replay_s": 0.40243304206524044,
+          "export_dedup_s": 0.1240943749435246,
+          "positions": 5372,
+          "fresh": 5372,
+          "overlap": 0,
+          "mask_sha256": [
+            "f0c13f496d573a2ff9c855ba77dcda76378b39bfe2c68e44296105666cfbc9b5",
+            "f347ed6cfb7a7242d4670f471640683cfe39a8ca119f983ab5e69357e62021ae"
+          ]
+        },
+        {
+          "pair": 38,
+          "seconds": 0.9681428750045598,
+          "replay_s": 0.7330168329644948,
+          "export_dedup_s": 0.23512758302967995,
+          "positions": 9304,
+          "fresh": 9304,
+          "overlap": 0,
+          "mask_sha256": [
+            "ed2e9a8ce78cc8928c997db7c95210d73b15234acc32e613e35d5bfc7ae98832",
+            "a0667d232da48c9db57796943af126b7dfc4ab1145e2fd74f0bfe338e7ac6cc8"
+          ]
+        }
+      ],
+      "union_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+    }
+  ]
+}

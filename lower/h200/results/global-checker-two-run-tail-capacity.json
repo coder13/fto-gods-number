@@ -1,0 +1,131 @@
+{
+  "stripe_population": 4257792000,
+  "center_transporter_max": 18,
+  "edge_pair_keys": [
+    6561,
+    6561
+  ],
+  "rows": [
+    {
+      "tail_budget": 2,
+      "states_per_head_order_upper": 1,
+      "necessary_head_orders": 4257792000,
+      "necessary_heads_if_both_orders": 2128896000
+    },
+    {
+      "tail_budget": 3,
+      "states_per_head_order_upper": 2,
+      "necessary_head_orders": 2128896000,
+      "necessary_heads_if_both_orders": 1064448000
+    },
+    {
+      "tail_budget": 4,
+      "states_per_head_order_upper": 13,
+      "necessary_head_orders": 327522462,
+      "necessary_heads_if_both_orders": 163761231
+    },
+    {
+      "tail_budget": 5,
+      "states_per_head_order_upper": 48,
+      "necessary_head_orders": 88704000,
+      "necessary_heads_if_both_orders": 44352000
+    },
+    {
+      "tail_budget": 6,
+      "states_per_head_order_upper": 238,
+      "necessary_head_orders": 17889883,
+      "necessary_heads_if_both_orders": 8944942
+    },
+    {
+      "tail_budget": 7,
+      "states_per_head_order_upper": 1104,
+      "necessary_head_orders": 3856696,
+      "necessary_heads_if_both_orders": 1928348
+    },
+    {
+      "tail_budget": 8,
+      "states_per_head_order_upper": 4866,
+      "necessary_head_orders": 875009,
+      "necessary_heads_if_both_orders": 437505
+    },
+    {
+      "tail_budget": 9,
+      "states_per_head_order_upper": 16703,
+      "necessary_head_orders": 254912,
+      "necessary_heads_if_both_orders": 127456
+    },
+    {
+      "tail_budget": 10,
+      "states_per_head_order_upper": 45939,
+      "necessary_head_orders": 92684,
+      "necessary_heads_if_both_orders": 46342
+    },
+    {
+      "tail_budget": 11,
+      "states_per_head_order_upper": 139584,
+      "necessary_head_orders": 30504,
+      "necessary_heads_if_both_orders": 15252
+    },
+    {
+      "tail_budget": 12,
+      "states_per_head_order_upper": 323082,
+      "necessary_head_orders": 13179,
+      "necessary_heads_if_both_orders": 6590
+    },
+    {
+      "tail_budget": 13,
+      "states_per_head_order_upper": 530262,
+      "necessary_head_orders": 8030,
+      "necessary_heads_if_both_orders": 4015
+    },
+    {
+      "tail_budget": 14,
+      "states_per_head_order_upper": 737514,
+      "necessary_head_orders": 5774,
+      "necessary_heads_if_both_orders": 2887
+    },
+    {
+      "tail_budget": 15,
+      "states_per_head_order_upper": 944442,
+      "necessary_head_orders": 4509,
+      "necessary_heads_if_both_orders": 2255
+    },
+    {
+      "tail_budget": 16,
+      "states_per_head_order_upper": 1149156,
+      "necessary_head_orders": 3706,
+      "necessary_heads_if_both_orders": 1853
+    },
+    {
+      "tail_budget": 17,
+      "states_per_head_order_upper": 1341936,
+      "necessary_head_orders": 3173,
+      "necessary_heads_if_both_orders": 1587
+    },
+    {
+      "tail_budget": 18,
+      "states_per_head_order_upper": 1485108,
+      "necessary_head_orders": 2867,
+      "necessary_heads_if_both_orders": 1434
+    },
+    {
+      "tail_budget": 19,
+      "states_per_head_order_upper": 1520370,
+      "necessary_head_orders": 2801,
+      "necessary_heads_if_both_orders": 1401
+    },
+    {
+      "tail_budget": 20,
+      "states_per_head_order_upper": 1520640,
+      "necessary_head_orders": 2800,
+      "necessary_heads_if_both_orders": 1400
+    },
+    {
+      "tail_budget": 21,
+      "states_per_head_order_upper": 1520640,
+      "necessary_head_orders": 2800,
+      "necessary_heads_if_both_orders": 1400
+    }
+  ],
+  "scope": "Fixed edge and selected center palette, arbitrary charged head, exactly two alternating nonempty terminal runs. Upper bounds count action pairs before full-state dedup. The native product census and center stabilizer bound are premises. No unrestricted exclusion."
+}

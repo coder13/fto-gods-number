@@ -1,0 +1,42 @@
+Wed Dec 30 11:44:58 MST 2026
+goal 1 slot 32364236
+goal 2 slot 35320678
+goal 3 slot 38287358
+goal 4 slot 64297426
+goal 5 slot 67264106
+goal 6 slot 85143209
+goal 7 slot 88099651
+goal 8 slot 401974792
+goal 9 slot 404931234
+goal 10 slot 445883015
+goal 19 slot 833644453
+mask 526334 weight 2592
+depth 1 seconds 4.930
+depth 2 seconds 9.859
+depth 3 seconds 14.786
+depth 4 seconds 19.714
+depth 5 seconds 24.643
+depth 6 seconds 29.572
+depth 7 seconds 34.500
+depth 8 seconds 39.422
+depth 9 seconds 42.708
+depth 10 seconds 42.878
+depth 11 seconds 42.913
+level 0 slots 11 weight 2592
+level 1 slots 81 weight 19260
+level 2 slots 873 weight 227664
+level 3 slots 9301 weight 2460564
+level 4 slots 101361 weight 26908488
+level 5 slots 1105719 weight 292569888
+level 6 slots 11878270 weight 3143480040
+level 7 slots 122483721 weight 32413430364
+level 8 slots 1012536361 weight 268017331068
+level 9 slots 2700223703 weight 715014740676
+level 10 slots 279353274 weight 73922100012
+level 11 slots 125 weight 9384
+level 12 slots 0 weight 0
+level 13 slots 0 weight 0
+level 14 slots 0 weight 0
+./jump/short-rank 526334 /tmp/fto32-audit-OMJSXf/short.bin  43.22s user 1.32s system 99% cpu 44.717 total
+rc=0
+Wed Dec 30 11:45:43 MST 2026

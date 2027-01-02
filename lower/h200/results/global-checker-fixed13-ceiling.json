@@ -1,0 +1,32 @@
+{
+  "normal_by_depth": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464
+  ],
+  "prefixes": 380001797278497,
+  "positions_mod_rotations": 31408133379194880000000,
+  "subgroup_order": 933120,
+  "symmetry_actions": {
+    "preserve": 288,
+    "exchange": 288
+  },
+  "rotations_preserve": 12,
+  "single_entry_both_sides_cap": 709174554153022241280,
+  "single_entry_percent": "2.25793282775215121702593240795",
+  "two_entry_both_sides_cap": 354587277076511120640,
+  "two_entry_percent": "1.12896641387607560851296620398",
+  "two_entry_fraction": "42222421919833/3739918336000000",
+  "full_site_bfs": true
+}

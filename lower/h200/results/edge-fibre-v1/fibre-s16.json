@@ -1,0 +1,27 @@
+{
+  "aborted": false,
+  "halves": 6295329,
+  "buckets": 748965,
+  "ordered_pairs": 128471326,
+  "max_bucket": 2977,
+  "distinct": 11146983,
+  "hist": [
+    1,
+    0,
+    0,
+    0,
+    96,
+    96,
+    2208,
+    5078,
+    46814,
+    105824,
+    1333126,
+    5741136,
+    3912604
+  ],
+  "native_projection_replays": 11146983,
+  "python_replays": 2722,
+  "seconds": 27.426,
+  "scope": "Constructive fixed-edge center-color bank from equal-edge half joins; corners are unconstrained. Samples 6+6 buckets at stride 16. No exhaustive full-state or symmetry count."
+}

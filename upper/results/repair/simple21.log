@@ -1,0 +1,13 @@
+sample 100000 seed 30112 budget 21 excursions 0
+depth 0 solved 93557 open 6443 probes 100000 cumulative 100000
+depth 1 solved 839 open 5604 probes 2114 cumulative 102114
+depth 2 solved 1452 open 4152 probes 12401 cumulative 114515
+depth 3 solved 1130 open 3022 probes 55854 cumulative 170369
+depth 4 solved 759 open 2263 probes 252428 cumulative 422797
+depth 5 solved 461 open 1802 probes 1256096 cumulative 1678893
+depth 6 solved 217 open 1585 probes 6886328 cumulative 8565221
+example 30267 7018 1390782
+example 31821 7534 8878257
+example 35262 8979 6502182
+example 19493 6037 6885951
+./jump/backfill jump/words.bin 100000 30112 21 6 0  6.95s user 0.47s system 99% cpu 7.442 total

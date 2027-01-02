@@ -1,0 +1,10 @@
+{
+  "target_sha256": "47a316d88254bdf08b634b265608674f0455ae5589376630e77078bc14122364",
+  "bodies": 10,
+  "symmetries": 576,
+  "forward_distinct": 2913,
+  "reverse_probes": 1572480,
+  "matched_bodies": 0,
+  "seconds": 1.884,
+  "scope": "All unrestricted words of length \u22643 forward and \u22642 backward; body projection only, all 576 symmetry images. Zero matches excludes this ordered product for these targets regardless of the corner bank."
+}

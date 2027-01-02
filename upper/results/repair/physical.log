@@ -1,0 +1,16 @@
+Wed Dec 30 11:16:48 MST 2026
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 1699198 pending 0
+groups 11 checked 17455206 pending 293
+groups 21 checked 32209803 pending 1309
+groups 31 checked 47087107 pending 1923
+groups 41 checked 61711216 pending 3126
+groups 51 checked 75775260 pending 4265
+groups 61 checked 90398013 pending 5272
+groups 71 checked 104424284 pending 5885
+groups 81 checked 118901155 pending 7726
+initial 118901155 verified 118893429 remaining 7726 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 589, 6139, 58186, 450578, 2995387, 18071484, 97311063]
+./thirty.xMC65BfZ/upper/target/release/anchors --repair-replay jump/words.bin  437.10s user 1.24s system 1120% cpu 39.130 total
+rc=0
+Wed Dec 30 11:17:27 MST 2026

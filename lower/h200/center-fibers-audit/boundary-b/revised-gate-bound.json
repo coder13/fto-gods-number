@@ -1,0 +1,155 @@
+{
+  "input_sha256": {
+    "selected.csv": "28d8c52470df48436eb3eccef318d348b1d8b6f6d3638753155d24a334421d12",
+    "terminal-residual-21.csv": "dc50bf762d7a6dbb2ff93f2f0e438859b6b5a7739d0dd39ce5ef525d397c4077"
+  },
+  "slice_population": 1019744590233600000,
+  "minimum_after": 324832690475425998,
+  "slices": [
+    {
+      "slice": 0,
+      "removed": 0,
+      "outside_both_before": 350214073858962185,
+      "outside_both_after": 350214073858962185
+    },
+    {
+      "slice": 1,
+      "removed": 0,
+      "outside_both_before": 347724708899202826,
+      "outside_both_after": 347724708899202826
+    },
+    {
+      "slice": 2,
+      "removed": 0,
+      "outside_both_before": 353415918674191619,
+      "outside_both_after": 353415918674191619
+    },
+    {
+      "slice": 3,
+      "removed": 0,
+      "outside_both_before": 356324560132714072,
+      "outside_both_after": 356324560132714072
+    },
+    {
+      "slice": 4,
+      "removed": 0,
+      "outside_both_before": 352524265543244405,
+      "outside_both_after": 352524265543244405
+    },
+    {
+      "slice": 5,
+      "removed": 0,
+      "outside_both_before": 352539864869140593,
+      "outside_both_after": 352539864869140593
+    },
+    {
+      "slice": 6,
+      "removed": 0,
+      "outside_both_before": 351356147415769289,
+      "outside_both_after": 351356147415769289
+    },
+    {
+      "slice": 7,
+      "removed": 0,
+      "outside_both_before": 324832690475425998,
+      "outside_both_after": 324832690475425998
+    },
+    {
+      "slice": 8,
+      "removed": 0,
+      "outside_both_before": 350582916861909131,
+      "outside_both_after": 350582916861909131
+    },
+    {
+      "slice": 9,
+      "removed": 0,
+      "outside_both_before": 350068045556125391,
+      "outside_both_after": 350068045556125391
+    },
+    {
+      "slice": 10,
+      "removed": 0,
+      "outside_both_before": 335858484013187361,
+      "outside_both_after": 335858484013187361
+    },
+    {
+      "slice": 11,
+      "removed": 0,
+      "outside_both_before": 346034621369055766,
+      "outside_both_after": 346034621369055766
+    },
+    {
+      "slice": 12,
+      "removed": 1,
+      "outside_both_before": 340776004037685165,
+      "outside_both_after": 340776004037685164
+    },
+    {
+      "slice": 13,
+      "removed": 0,
+      "outside_both_before": 343683075178892120,
+      "outside_both_after": 343683075178892120
+    },
+    {
+      "slice": 14,
+      "removed": 0,
+      "outside_both_before": 342528658258835764,
+      "outside_both_after": 342528658258835764
+    },
+    {
+      "slice": 15,
+      "removed": 0,
+      "outside_both_before": 343358144522541466,
+      "outside_both_after": 343358144522541466
+    },
+    {
+      "slice": 16,
+      "removed": 0,
+      "outside_both_before": 347607330121569570,
+      "outside_both_after": 347607330121569570
+    },
+    {
+      "slice": 17,
+      "removed": 0,
+      "outside_both_before": 343773732087164508,
+      "outside_both_after": 343773732087164508
+    },
+    {
+      "slice": 18,
+      "removed": 0,
+      "outside_both_before": 345453239178445597,
+      "outside_both_after": 345453239178445597
+    },
+    {
+      "slice": 19,
+      "removed": 0,
+      "outside_both_before": 336460752845209636,
+      "outside_both_after": 336460752845209636
+    },
+    {
+      "slice": 20,
+      "removed": 0,
+      "outside_both_before": 346720383162558389,
+      "outside_both_after": 346720383162558389
+    },
+    {
+      "slice": 21,
+      "removed": 0,
+      "outside_both_before": 344727428189224563,
+      "outside_both_after": 344727428189224563
+    },
+    {
+      "slice": 22,
+      "removed": 0,
+      "outside_both_before": 349703423868320847,
+      "outside_both_after": 349703423868320847
+    },
+    {
+      "slice": 23,
+      "removed": 0,
+      "outside_both_before": 344232326375852341,
+      "outside_both_after": 344232326375852341
+    }
+  ],
+  "scope": "Conditional on the frozen native bounds. One literal slice loses one B03 state. The excluded route union is at most seven runs or a head of at most 16 followed by one terminal run, at total cost at most 21."
+}

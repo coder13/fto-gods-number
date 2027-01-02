@@ -1,0 +1,12 @@
+{
+  "input_candidates": 1,
+  "input_targets": 1,
+  "new_targets": 1,
+  "max_span": 8,
+  "native": "candidates 1 changed 1 solved 1 windows 17",
+  "seconds": 0.361,
+  "scope": "Preselected near words, exact colored-state window joins through the requested span. All positives dual-replayed.",
+  "passed": true,
+  "original": "012345670123456701010125",
+  "solution": "01234567012345670182151"
+}

@@ -1,0 +1,15 @@
+{
+  "scramble": "57a4ad96d67ca73d628b6da0",
+  "depth": 23,
+  "variables": 5011,
+  "clauses": 155880,
+  "positive_controls": 192,
+  "orientations": 16,
+  "construction_replayed": true,
+  "solver_output": [
+    "timeout"
+  ],
+  "solver_stderr": "",
+  "exit_code": 0,
+  "seconds": 8.023
+}

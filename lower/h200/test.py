@@ -40,6 +40,7 @@ def main(engine, fast=False):
         witness([1,2,3],c)
     cases = [([0,2,1],4,2,1,3), (frame+[12,10,2],3,3,0,1),
              ([],2,0,2,5), ([8,6,13,12],3,1,2,2), ([],0,0,0,1), ([],4,2,2,3), ([0],4,1,2,4)]
+    cases.append(([],4,2,3,5))
     if fast:
         cases = cases[:1]
     with tempfile.TemporaryDirectory(dir=ROOT/'data') as tmp:
@@ -47,7 +48,7 @@ def main(engine, fast=False):
             dest = Path(tmp)/str(j)
             call('init','--base',fmt(w),'--depth',d,'--radius',r,'--split',k,
                  '--shards',n,'--batch',7,*(['--fast'] if fast else []),
-                 *(['--orbit'] if j>=5 else []))
+                 *(['--orbit'] if j>=5 else []), *(['--pair'] if j==7 else []))
             if not j and not fast:
                 call('work','--start',1,'--stride',2)
                 call('collect',fail=True)

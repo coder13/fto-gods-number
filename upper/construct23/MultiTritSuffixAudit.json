@@ -1,0 +1,1413 @@
+{
+  "lean_source_sha256": "418516bfecaa3f2d7fe8fc16b4b6a75434ada42ccc088de77f40496ac5db9525",
+  "prior_families": 81,
+  "additional_families": 96,
+  "corners_per_family": 11520,
+  "additional_fixed_frame_states": 1105920,
+  "combined_fixed_frame_states": 2039040,
+  "controls": [
+    {
+      "shift_word": [
+        5,
+        7
+      ],
+      "suffix": [
+        0,
+        6,
+        8,
+        6,
+        12
+      ],
+      "edge_hex": "1a1c2120221b23181f1e191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        12,
+        15,
+        9,
+        7,
+        1
+      ],
+      "edge_hex": "1a1e1c211f1b23182220191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5
+      ],
+      "suffix": [
+        3,
+        4,
+        9,
+        12,
+        1
+      ],
+      "edge_hex": "1a1e1c212218231b1f20191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5
+      ],
+      "suffix": [
+        12,
+        0,
+        12,
+        8,
+        12
+      ],
+      "edge_hex": "1a1e1c21221d23181f20191b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        2,
+        4,
+        2,
+        4,
+        7
+      ],
+      "edge_hex": "1a1e221c231b2018211f191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        7,
+        6
+      ],
+      "suffix": [
+        2,
+        12,
+        0,
+        4,
+        1
+      ],
+      "edge_hex": "1a1e23221f1d181b21201c19",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        7,
+        2
+      ],
+      "suffix": [
+        2,
+        3,
+        12,
+        0,
+        1
+      ],
+      "edge_hex": "1b1e181d1a231f2221201c19",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5
+      ],
+      "suffix": [
+        4,
+        11,
+        9,
+        4,
+        1
+      ],
+      "edge_hex": "1b1e1c1d221a23211f201918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        13,
+        2,
+        13,
+        14,
+        13
+      ],
+      "edge_hex": "1c1b1e22201f2318211a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4
+      ],
+      "suffix": [
+        11,
+        12,
+        13,
+        2,
+        5
+      ],
+      "edge_hex": "1c1e1f21201a231d1b221918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1,
+        3
+      ],
+      "suffix": [
+        15,
+        10,
+        14,
+        15,
+        2
+      ],
+      "edge_hex": "1c1e2120191b1f18231a221d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        6
+      ],
+      "suffix": [
+        12,
+        2,
+        8,
+        1,
+        0
+      ],
+      "edge_hex": "1c1e23211f1b18221a20191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        6
+      ],
+      "suffix": [
+        12,
+        0,
+        5,
+        8,
+        2
+      ],
+      "edge_hex": "1c1e23212018191f1a221b1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        6
+      ],
+      "suffix": [
+        2,
+        7,
+        8,
+        1,
+        0
+      ],
+      "edge_hex": "1c1e23221f1b211a2018191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        4,
+        14,
+        2,
+        14
+      ],
+      "edge_hex": "1c201e1a221b2318211f191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        12,
+        14,
+        2,
+        14
+      ],
+      "edge_hex": "1c201e1f221b23181a21191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        14,
+        15,
+        2,
+        14
+      ],
+      "edge_hex": "1c201e21191b22181f1a231d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        7,
+        14,
+        2,
+        14
+      ],
+      "edge_hex": "1c201e21231b19181f1a221d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        2
+      ],
+      "suffix": [
+        0,
+        5,
+        1,
+        2,
+        13
+      ],
+      "edge_hex": "1c21181b231a1f1d2022191e",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5
+      ],
+      "suffix": [
+        12,
+        1,
+        11,
+        9,
+        12
+      ],
+      "edge_hex": "1d1e1c1b221a23181f201921",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        11,
+        12,
+        8,
+        3,
+        0
+      ],
+      "edge_hex": "1d1e1c1b221a23201f211918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        4,
+        1,
+        3,
+        9,
+        4
+      ],
+      "edge_hex": "1d1e1c1b222023181f21191a",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5
+      ],
+      "suffix": [
+        11,
+        8,
+        11,
+        0,
+        4
+      ],
+      "edge_hex": "1d1e1c1b2221231a1f201918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        3
+      ],
+      "suffix": [
+        5,
+        10,
+        6,
+        12,
+        13
+      ],
+      "edge_hex": "1d201a1f221c231819211e1b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        7
+      ],
+      "suffix": [
+        12,
+        2,
+        12,
+        10,
+        4
+      ],
+      "edge_hex": "1e192120221b23181f1a1c1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1,
+        7
+      ],
+      "suffix": [
+        2,
+        12,
+        2,
+        4,
+        15
+      ],
+      "edge_hex": "1e1922201a1b2118231f1c1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5,
+        2
+      ],
+      "suffix": [
+        9,
+        8,
+        4,
+        15,
+        9
+      ],
+      "edge_hex": "1e1a1c23201d1b181f221921",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        4,
+        6,
+        2,
+        14
+      ],
+      "edge_hex": "1e1c201a221b2318211f191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        6,
+        12,
+        2,
+        14
+      ],
+      "edge_hex": "1e1c201f221b23181a21191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        6,
+        15,
+        2,
+        14
+      ],
+      "edge_hex": "1e1c2021191b22181f1a231d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        6,
+        7,
+        2,
+        14
+      ],
+      "edge_hex": "1e1c2021231b19181f1a221d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        7,
+        2
+      ],
+      "suffix": [
+        0,
+        1,
+        2,
+        14,
+        13
+      ],
+      "edge_hex": "1e1c211b23181a1d20221f19",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1,
+        7
+      ],
+      "suffix": [
+        10,
+        7,
+        9,
+        7,
+        1
+      ],
+      "edge_hex": "1f192220231b21181a1e1c1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1,
+        3
+      ],
+      "suffix": [
+        5,
+        0,
+        14,
+        10,
+        13
+      ],
+      "edge_hex": "1f1b221d21192318201a1e1c",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        5,
+        6,
+        5,
+        10,
+        5
+      ],
+      "edge_hex": "1f1c2220211e23181b1a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        13,
+        6,
+        5,
+        10,
+        15
+      ],
+      "edge_hex": "1f1c2220231b21181e1a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        15,
+        1,
+        12,
+        9,
+        15
+      ],
+      "edge_hex": "1f1e1c22231b2018211a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        10,
+        9,
+        7,
+        1,
+        15
+      ],
+      "edge_hex": "1f1e22201a1b21181c23191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        1,
+        3
+      ],
+      "suffix": [
+        5,
+        12,
+        0,
+        10,
+        13
+      ],
+      "edge_hex": "1f221d1b211a231819201e1c",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        13,
+        2,
+        14,
+        10,
+        5
+      ],
+      "edge_hex": "20181c21221b231f1e1a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        7
+      ],
+      "suffix": [
+        9,
+        10,
+        15,
+        2,
+        1
+      ],
+      "edge_hex": "20192321221b1a181f1e1c1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5,
+        3,
+        2
+      ],
+      "suffix": [
+        9,
+        8,
+        15,
+        9,
+        15
+      ],
+      "edge_hex": "201a191c1f1d23181b221e21",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        7,
+        2
+      ],
+      "suffix": [
+        4,
+        13,
+        0,
+        5,
+        12
+      ],
+      "edge_hex": "201a1e21221b1f23181d1c19",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        2,
+        5,
+        14,
+        13,
+        10
+      ],
+      "edge_hex": "201b1c212223181f1e1a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        13,
+        6,
+        5,
+        7,
+        14
+      ],
+      "edge_hex": "201e19211c1b1f18221a231d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        4,
+        15,
+        2,
+        14
+      ],
+      "edge_hex": "201e1c1a191b2218211f231d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        4,
+        7,
+        2,
+        14
+      ],
+      "edge_hex": "201e1c1a231b1918211f221d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        12,
+        15,
+        2,
+        14
+      ],
+      "edge_hex": "201e1c1f191b22181a21231d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        9,
+        10,
+        4,
+        2,
+        1
+      ],
+      "edge_hex": "201e1c1f221b1823211a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        10,
+        7,
+        12,
+        2,
+        14
+      ],
+      "edge_hex": "201e1c1f231b19181a21221d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        5,
+        11,
+        13,
+        7
+      ],
+      "edge_hex": "201e1c211d1b181f221a1923",
+      "turn_bound": 20
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        5,
+        11,
+        13,
+        3,
+        7
+      ],
+      "edge_hex": "201e1c211d1f1823221a191b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        5,
+        11,
+        13,
+        7,
+        11
+      ],
+      "edge_hex": "201e1c211d23181b221a191f",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        12,
+        2,
+        7,
+        10,
+        15
+      ],
+      "edge_hex": "201e1c211f1b23181a22191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        3,
+        7,
+        9,
+        11,
+        1
+      ],
+      "edge_hex": "201e1c211f1b231d221a1918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        11,
+        5,
+        11,
+        13,
+        7
+      ],
+      "edge_hex": "201e1c211f1d2318221a191b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5
+      ],
+      "suffix": [
+        3
+      ],
+      "edge_hex": "201e1c212218231d1f1a191b",
+      "turn_bound": 17
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        6
+      ],
+      "suffix": [
+        3,
+        1,
+        11,
+        15,
+        9
+      ],
+      "edge_hex": "201e1c21221a1b23181f191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        3,
+        1,
+        7,
+        9,
+        11
+      ],
+      "edge_hex": "201e1c21221b18231d1a191f",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        5,
+        3,
+        1,
+        13,
+        9
+      ],
+      "edge_hex": "201e1c21221b1f1d231a1918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        8,
+        2,
+        6,
+        10,
+        0
+      ],
+      "edge_hex": "201e1c21221b1f23191a1d18",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        10,
+        0,
+        4,
+        8,
+        2
+      ],
+      "edge_hex": "201e1c21221b1f231d18191a",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        11,
+        1,
+        15,
+        9
+      ],
+      "edge_hex": "201e1c21221d1b23181a191f",
+      "turn_bound": 20
+    },
+    {
+      "shift_word": [
+        5
+      ],
+      "suffix": [
+        11
+      ],
+      "edge_hex": "201e1c21221d231b1f1a1918",
+      "turn_bound": 17
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        3,
+        1,
+        7,
+        9,
+        3
+      ],
+      "edge_hex": "201e1c21221f181b1d1a1923",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        11,
+        1,
+        15,
+        9,
+        11
+      ],
+      "edge_hex": "201e1c21221f1b1d181a1923",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        2
+      ],
+      "suffix": [
+        11,
+        1,
+        7,
+        11,
+        9
+      ],
+      "edge_hex": "201e1c212223181f1a1b191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        2
+      ],
+      "suffix": [
+        3,
+        1,
+        7,
+        9
+      ],
+      "edge_hex": "201e1c212223181f1d1a191b",
+      "turn_bound": 20
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        11,
+        1,
+        15,
+        9,
+        3
+      ],
+      "edge_hex": "201e1c2122231b1f181a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        1,
+        10,
+        12,
+        2,
+        9
+      ],
+      "edge_hex": "201e1c23211b181f221a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        15,
+        13,
+        14,
+        5,
+        14
+      ],
+      "edge_hex": "201e22211f1b1918231a1c1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        2
+      ],
+      "suffix": [
+        2,
+        6,
+        2,
+        0,
+        2
+      ],
+      "edge_hex": "20211c1b221a1f23191d1e18",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        6
+      ],
+      "suffix": [
+        2,
+        9,
+        0,
+        1,
+        10
+      ],
+      "edge_hex": "20211c1d221b181f231a191e",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3,
+        2
+      ],
+      "suffix": [
+        4,
+        13,
+        11,
+        0,
+        5
+      ],
+      "edge_hex": "211a1923221b1f1e18201d1c",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        7
+      ],
+      "suffix": [
+        4,
+        0,
+        14,
+        8,
+        6
+      ],
+      "edge_hex": "211a1e1c221b23181f20191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        6
+      ],
+      "suffix": [
+        4,
+        2,
+        0,
+        12,
+        1
+      ],
+      "edge_hex": "211a231c1f1b181d2220191e",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5,
+        3,
+        6
+      ],
+      "suffix": [
+        4,
+        13,
+        10,
+        13,
+        2
+      ],
+      "edge_hex": "211c191b22181e1f23201d1a",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        4,
+        5,
+        3,
+        6
+      ],
+      "suffix": [
+        4,
+        10,
+        5,
+        2,
+        5
+      ],
+      "edge_hex": "211c191b221e1d1f2320181a",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5,
+        3
+      ],
+      "suffix": [
+        5,
+        12,
+        10,
+        12,
+        13
+      ],
+      "edge_hex": "211c1d1f221a231819201e1b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        0,
+        12,
+        8,
+        3,
+        4
+      ],
+      "edge_hex": "211e1c1b221823201f1d191a",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "edge_hex": "211e1c1b221a23181f1d1920",
+      "turn_bound": 20
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        0,
+        12,
+        8,
+        4,
+        11
+      ],
+      "edge_hex": "211e1c1b2220231a1f1d1918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        3,
+        15,
+        2,
+        15,
+        10
+      ],
+      "edge_hex": "211e1c2022181f1d231a191b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        0,
+        5
+      ],
+      "suffix": [
+        3,
+        0,
+        4,
+        8,
+        4
+      ],
+      "edge_hex": "211e1c202218231b1f1a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1
+      ],
+      "suffix": [
+        11,
+        15,
+        2,
+        15,
+        10
+      ],
+      "edge_hex": "211e1c20221d1f1b231a1918",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        6
+      ],
+      "suffix": [
+        0,
+        13,
+        15,
+        13,
+        8
+      ],
+      "edge_hex": "211e1c222318191f1b1a201d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        4,
+        8,
+        4,
+        0,
+        12
+      ],
+      "edge_hex": "2120191c221b23181f1a1e1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        4,
+        1,
+        12,
+        9,
+        4
+      ],
+      "edge_hex": "221e1c211a1b23181f20191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        7,
+        1,
+        4,
+        9,
+        7
+      ],
+      "edge_hex": "221e1c231f1b2018211a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        1,
+        3
+      ],
+      "suffix": [
+        1,
+        0,
+        1,
+        3,
+        1
+      ],
+      "edge_hex": "2220191d1c2123181f1a1e1b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [
+        5,
+        3
+      ],
+      "suffix": [
+        1,
+        8,
+        12,
+        0,
+        9
+      ],
+      "edge_hex": "222019211c1b23181f1a1e1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        2,
+        14,
+        15,
+        10,
+        7
+      ],
+      "edge_hex": "23191c22201b1e18211a1f1d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        15,
+        10,
+        4,
+        2,
+        12
+      ],
+      "edge_hex": "231e1c211f1b2018221a191d",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        2,
+        3,
+        15,
+        10,
+        15
+      ],
+      "edge_hex": "231e1c221f18211d201a191b",
+      "turn_bound": 21
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        2,
+        15,
+        10,
+        15
+      ],
+      "edge_hex": "231e1c221f1b2118201a191d",
+      "turn_bound": 20
+    },
+    {
+      "shift_word": [],
+      "suffix": [
+        2,
+        11,
+        15,
+        10,
+        15
+      ],
+      "edge_hex": "231e1c221f1d211b201a1918",
+      "turn_bound": 21
+    }
+  ],
+  "scope": "Fixed selected slice and frame, disjoint from the 81 translated families only. The Lean file proves the full physical statements."
+}

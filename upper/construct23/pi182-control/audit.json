@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "4fcb8e92f9007f64424250646da6399ee22a7ad0103151013d488cfbde4b4ec7",
+  "moves_matched": 16,
+  "goal_frames_matched": 12,
+  "head_replays": 692,
+  "head_lengths": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "h_moves": [
+    3,
+    4,
+    6,
+    7,
+    11,
+    12,
+    14,
+    15
+  ],
+  "partition_checks": 480,
+  "example_goal": 11,
+  "example_solution": "7bc0e37a65b7c3ec82cedfb",
+  "example_matches": [
+    {
+      "source": "last.txt",
+      "original_goal": 11,
+      "original_word": "37564a046b4f3de2fb68",
+      "transform": 0,
+      "goal": 11,
+      "tail": [
+        4,
+        3,
+        15
+      ]
+    }
+  ],
+  "scope": "Native model agreement, expanded prefix transports and one physical example only. No tail-bank or 933120-state census."
+}

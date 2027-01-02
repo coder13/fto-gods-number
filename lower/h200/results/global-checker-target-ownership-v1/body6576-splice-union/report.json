@@ -1,0 +1,21 @@
+{
+  "initial": 1763,
+  "base": 2020,
+  "initial_base_overlap": 1763,
+  "base_new": 257,
+  "branches": [
+    {
+      "branch": "body-splice-width6-closure-v1",
+      "sha256": "eb91b60ab5f9018cba4ebac6a76fc05f6bdbde24decce4c26f7b746476c8dce8",
+      "verified": 241,
+      "overlap_initial": 0,
+      "overlap_base": 0,
+      "new_to_union": 241
+    }
+  ],
+  "union": 2261,
+  "unknown": 9259,
+  "complete": false,
+  "scope": "Body-local positive replay and splice provenance; no global novelty claim.",
+  "union_sha256": "fece0cf3c5a88f7f383c13ecf7322ef54a0d0b7890175efedb7d9f25509b5981"
+}

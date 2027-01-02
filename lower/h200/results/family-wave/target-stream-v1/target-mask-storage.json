@@ -1,0 +1,59 @@
+{
+  "real": {
+    "dense": [
+      {
+        "ingest_s": 0.0012283750111237168,
+        "hash_s": 0.0019285419257357717,
+        "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+        "container_bytes": 3739792,
+        "bodies": 1180,
+        "sparse_bodies": 0
+      },
+      {
+        "ingest_s": 0.0006349579198285937,
+        "hash_s": 0.00211070803925395,
+        "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+        "container_bytes": 3739792,
+        "bodies": 1180,
+        "sparse_bodies": 0
+      }
+    ],
+    "adaptive": [
+      {
+        "ingest_s": 0.0002847079886123538,
+        "hash_s": 0.0022159169893711805,
+        "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+        "container_bytes": 301272,
+        "bodies": 1180,
+        "sparse_bodies": 1180
+      },
+      {
+        "ingest_s": 0.00025579100474715233,
+        "hash_s": 0.0026084999553859234,
+        "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+        "container_bytes": 301272,
+        "bodies": 1180,
+        "sparse_bodies": 1180
+      }
+    ]
+  },
+  "synthetic_dense_stress": {
+    "dense": {
+      "ingest_s": 0.14292145892977715,
+      "hash_s": 6.633310113102198e-05,
+      "digest": "0fa375ec36c7990dd50a5e77a7287f1003f2be5f6cf8de5508b77a9aa94385bf",
+      "container_bytes": 101584,
+      "bodies": 32,
+      "sparse_bodies": 0
+    },
+    "adaptive": {
+      "ingest_s": 0.11842595902271569,
+      "hash_s": 0.00016187492292374372,
+      "digest": "0fa375ec36c7990dd50a5e77a7287f1003f2be5f6cf8de5508b77a9aa94385bf",
+      "container_bytes": 101584,
+      "bodies": 32,
+      "sparse_bodies": 0
+    }
+  },
+  "scope": "Storage only. Real fixture uses supplied statuses; stress bits are synthetic. Container sizes exclude shared keys and integer objects."
+}

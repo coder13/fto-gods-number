@@ -1,0 +1,19 @@
+{
+  "body": "181921201c1e1d231b1a221f2626262929292525252727272828282424242b2b2b2a2a2a",
+  "canonical_body": "181921201c1e1d231b1a221f2626262929292525252727272828282424242b2b2b2a2a2a",
+  "ledger_uncompressed_sha256": "b318d024e2de1e2621d44c79b5ac2f49fab69a80612785a13616f38c02cedb01",
+  "proof_sha256": "0de1f59cb5b7daeb48a4896c5a28d1302c8403f9cb58f93d140d7e7d83a1e704",
+  "dual_replayed_corners": 11520,
+  "body_images": 576,
+  "body_stabilizer": 1,
+  "named_inventory_matching_rows": {
+    "gaps": 0,
+    "inverse": 0,
+    "refresh": 0,
+    "return": 0,
+    "ring": 0
+  },
+  "raw_framed_states": 6635520,
+  "rotation_classes_if_free": 552960,
+  "scope": "One body orbit. Named completed inventories only; historical partial coverage and other inventories are not reconciled. Rotation mass assumes the free rotation action of the census."
+}

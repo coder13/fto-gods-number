@@ -1,0 +1,53 @@
+{
+  "bodies": 5,
+  "distinct_full_state_orbits": 34596,
+  "reports": [
+    {
+      "body": "10",
+      "states": 3852,
+      "frozen_index": 0,
+      "frozen_panels": 0,
+      "frozen_global": 0,
+      "oriented_positions": 11520,
+      "lean_hashes": 7
+    },
+    {
+      "body": "17",
+      "states": 3852,
+      "frozen_index": 0,
+      "frozen_panels": 0,
+      "frozen_global": 0,
+      "oriented_positions": 11520,
+      "lean_hashes": 7
+    },
+    {
+      "body": "18",
+      "states": 3852,
+      "frozen_index": 0,
+      "frozen_panels": 0,
+      "frozen_global": 0,
+      "oriented_positions": 11520,
+      "lean_hashes": 7
+    },
+    {
+      "body": "6",
+      "states": 11520,
+      "frozen_index": 0,
+      "frozen_panels": 0,
+      "frozen_global": 0,
+      "oriented_positions": 11520,
+      "lean_hashes": 7
+    },
+    {
+      "body": "7",
+      "states": 11520,
+      "frozen_index": 0,
+      "frozen_panels": 0,
+      "frozen_global": 0,
+      "oriented_positions": 11520,
+      "lean_hashes": 7
+    }
+  ],
+  "seconds": 59.165,
+  "scope": "Only pinned inventories and earlier local bodies; live external inventories excluded."
+}

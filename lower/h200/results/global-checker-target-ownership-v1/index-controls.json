@@ -1,0 +1,43 @@
+{
+  "controls": [
+    {
+      "label": "solved",
+      "body": "18191a1b1c1d1e1f202122232424242525252626262727272828282929292a2a2a2b2b2b",
+      "body_stabilizer": 48,
+      "corner_classes": 286,
+      "corner_orbit_sizes": {
+        "1": 2,
+        "3": 6,
+        "6": 2,
+        "8": 4,
+        "12": 12,
+        "16": 2,
+        "24": 46,
+        "48": 212
+      },
+      "full_orbit_sizes": {
+        "12": 2,
+        "36": 6,
+        "72": 2,
+        "96": 4,
+        "144": 12,
+        "192": 2,
+        "288": 46,
+        "576": 212
+      }
+    },
+    {
+      "label": "ordinary",
+      "body": "18191e21201b1c221f1d231a242425242529292626282a2a2728282926252b2a2b2b2727",
+      "body_stabilizer": 1,
+      "corner_classes": 11520,
+      "corner_orbit_sizes": {
+        "1": 11520
+      },
+      "full_orbit_sizes": {
+        "576": 11520
+      }
+    }
+  ],
+  "scope": "Exact finite controls; no global enumeration."
+}

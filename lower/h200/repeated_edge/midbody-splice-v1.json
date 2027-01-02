@@ -1,0 +1,189 @@
+{
+  "scope": "One fixed-body archived ledger, deterministic train/holdout. Exact full physical body joins, at all cuts. No global credit.",
+  "rows": 8691,
+  "train": 2172,
+  "holdout": 6519,
+  "joined": 2175,
+  "train_recovered": 2172,
+  "holdout_recovered": 3,
+  "novel_vs_entire_ledger": 0,
+  "candidate_pairs": 51652,
+  "cuts": [
+    {
+      "cut": 0,
+      "body_groups": 1,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 1,
+      "body_groups": 16,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 2,
+      "body_groups": 207,
+      "multi_groups": 12,
+      "candidate_pairs": 2242,
+      "within_budget": 2242
+    },
+    {
+      "cut": 3,
+      "body_groups": 1117,
+      "multi_groups": 27,
+      "candidate_pairs": 2283,
+      "within_budget": 2283
+    },
+    {
+      "cut": 4,
+      "body_groups": 1665,
+      "multi_groups": 23,
+      "candidate_pairs": 2263,
+      "within_budget": 2263
+    },
+    {
+      "cut": 5,
+      "body_groups": 1848,
+      "multi_groups": 23,
+      "candidate_pairs": 2257,
+      "within_budget": 2257
+    },
+    {
+      "cut": 6,
+      "body_groups": 1966,
+      "multi_groups": 26,
+      "candidate_pairs": 2249,
+      "within_budget": 2249
+    },
+    {
+      "cut": 7,
+      "body_groups": 2047,
+      "multi_groups": 19,
+      "candidate_pairs": 2214,
+      "within_budget": 2214
+    },
+    {
+      "cut": 8,
+      "body_groups": 2102,
+      "multi_groups": 14,
+      "candidate_pairs": 2202,
+      "within_budget": 2202
+    },
+    {
+      "cut": 9,
+      "body_groups": 2129,
+      "multi_groups": 7,
+      "candidate_pairs": 2188,
+      "within_budget": 2188
+    },
+    {
+      "cut": 10,
+      "body_groups": 2141,
+      "multi_groups": 4,
+      "candidate_pairs": 2180,
+      "within_budget": 2180
+    },
+    {
+      "cut": 11,
+      "body_groups": 2151,
+      "multi_groups": 1,
+      "candidate_pairs": 2174,
+      "within_budget": 2174
+    },
+    {
+      "cut": 12,
+      "body_groups": 2156,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 13,
+      "body_groups": 2154,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 14,
+      "body_groups": 2152,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 15,
+      "body_groups": 2149,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 16,
+      "body_groups": 2146,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 17,
+      "body_groups": 2141,
+      "multi_groups": 0,
+      "candidate_pairs": 2172,
+      "within_budget": 2172
+    },
+    {
+      "cut": 18,
+      "body_groups": 2122,
+      "multi_groups": 0,
+      "candidate_pairs": 2171,
+      "within_budget": 2171
+    },
+    {
+      "cut": 19,
+      "body_groups": 2034,
+      "multi_groups": 0,
+      "candidate_pairs": 2168,
+      "within_budget": 2168
+    },
+    {
+      "cut": 20,
+      "body_groups": 1644,
+      "multi_groups": 0,
+      "candidate_pairs": 2161,
+      "within_budget": 2161
+    },
+    {
+      "cut": 21,
+      "body_groups": 887,
+      "multi_groups": 0,
+      "candidate_pairs": 2136,
+      "within_budget": 2136
+    },
+    {
+      "cut": 22,
+      "body_groups": 201,
+      "multi_groups": 0,
+      "candidate_pairs": 1995,
+      "within_budget": 1995
+    },
+    {
+      "cut": 23,
+      "body_groups": 12,
+      "multi_groups": 0,
+      "candidate_pairs": 1393,
+      "within_budget": 1393
+    }
+  ],
+  "seconds": {
+    "prepare": 0.5108797499997308,
+    "join": 1.1648587500003487,
+    "dual_verify": 0.969263332999617,
+    "total": 2.6450018329996965
+  },
+  "input_sha256": "e5709949b22bd2940bd8f047f18a956ad1cf1f1de4073e3497b1270d3a4abab0",
+  "joined_sha256": "5585139847777a3f6d55eb253bc63d527b21589d9b0bba07a05911162cd0bd7b"
+}

@@ -1,0 +1,25 @@
+K0 graph 208696 fixed 240 setup_s 2.80971
+shell 1 rows 2 elapsed_s 2.81661
+shell 2 rows 11 elapsed_s 2.82279
+shell 3 rows 112 elapsed_s 2.82896
+shell 4 rows 1450 elapsed_s 2.83535
+shell 5 rows 18682 elapsed_s 2.84215
+shell 6 rows 240543 elapsed_s 2.85286
+shell 7 rows 3091712 elapsed_s 2.88785
+shell 8 rows 39702508 elapsed_s 3.14234
+through 15 group 0 checks 28230623 elapsed_s 3.48113
+inward single 36826870 double 2875638 unknown 0 elapsed_s 5.67216
+axis components 92688 fixed 320 paired 46504
+covered edge-axis cells 834784
+extensions 2..3 tasks 46504 visits 347388859591 shorter 24959504465 longer 322429355126 smaller_side 145124297212 plans 1818677475
+visit quantiles 0%=3731376 10%=6323674 25%=6707603 50%=7209365 75%=7851886 90%=8705081 99%=12432084 100%=110495286
+planted comparisons 2916
+mode sparse inward 1 ranked 1 offset 448 count 1536 seed 0 threads 2
+done 32 elapsed_s 7.16143
+done 64 elapsed_s 8.34405
+done 96 elapsed_s 9.54805
+done 128 elapsed_s 10.7436
+done 160 elapsed_s 11.9297
+candidate 0 task 23993 elapsed_s 12.7547
+jobs 182 chunks 182 builds 1245037234 skipped_build 471660264 skipped_probe 100545168 preview 448564052 table_inputs 20892189 probes 448564052 filter 1744078 exact_center 24801 phase 15102 base 1 flip 0 other 0 other_flip 0 kernel_s 6.80845 elapsed_s 12.7675
+maxrss 1133576192

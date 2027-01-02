@@ -1,0 +1,17 @@
+{
+  "name": "fto-trial-3c6b9133e21ba6e6",
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "rate": "0.57",
+  "created": "2027-01-01T08:51:47.646712+00:00",
+  "stopAt": "2027-01-01T09:06:47.646712+00:00",
+  "watchdog": "2027-01-01T09:03:47.646712+00:00",
+  "payload_sha256": "11ec47e0f3b0512109997a891891cb175a12e0e98c506b63596ff6fad0bdc3cd",
+  "reserved_total_usd": "0.1550",
+  "id": "oiucik0z09ioe5",
+  "device": "NVIDIA RTX PRO 4000 Blackwell\nBuild cuda_12.8.r12.8/compiler.35583870_0",
+  "upload_s": 40.226723499945365,
+  "evidence_sha256": "993c2acf735fb06f8c163fda4a6367c851c5215ed630aa982497f730f2ff6cca",
+  "benchmark_rc": 0,
+  "deleted_verified": true,
+  "elapsed_s": 55.38076004199684
+}

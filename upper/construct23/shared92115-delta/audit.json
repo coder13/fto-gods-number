@@ -1,0 +1,121 @@
+{
+  "baseline_sha256": "24f9718c2e58044b4be5de03159e270590c42a8a5984e337c0fd58fa37b2fb55",
+  "trial_sha256": "a8b8d97325d589ccfd47d0745be87bb2ec8f0e7b418985ade2d4d5ef444ab2ca",
+  "counts": {
+    "rows": 92115,
+    "baseline_rows": 92020,
+    "geometric_replays": 95,
+    "new_native_replays": 95
+  },
+  "errors": [],
+  "per_task": [
+    {
+      "task": 0,
+      "before": 11520,
+      "added": 0,
+      "after": 11520,
+      "remaining": 0
+    },
+    {
+      "task": 1,
+      "before": 11515,
+      "added": 2,
+      "after": 11517,
+      "remaining": 3
+    },
+    {
+      "task": 2,
+      "before": 11518,
+      "added": 0,
+      "after": 11518,
+      "remaining": 2
+    },
+    {
+      "task": 3,
+      "before": 11481,
+      "added": 28,
+      "after": 11509,
+      "remaining": 11
+    },
+    {
+      "task": 4,
+      "before": 11515,
+      "added": 2,
+      "after": 11517,
+      "remaining": 3
+    },
+    {
+      "task": 5,
+      "before": 11490,
+      "added": 18,
+      "after": 11508,
+      "remaining": 12
+    },
+    {
+      "task": 6,
+      "before": 11496,
+      "added": 17,
+      "after": 11513,
+      "remaining": 7
+    },
+    {
+      "task": 7,
+      "before": 11485,
+      "added": 28,
+      "after": 11513,
+      "remaining": 7
+    }
+  ],
+  "before": 92020,
+  "added": 95,
+  "after": 92115,
+  "remaining": 45,
+  "new_tsv_sha256": "7a4cbd4afd31f7585c4448b755da9e68090435c1057c534a7127a16c0e900318",
+  "lean_sources_emitted": true,
+  "scope": "95 new fixed-frame full-state witnesses relative to shared92020. All new words native and geometric replayed and individual Lean within proofs checked. Remaining 45 are obligations. Existing 92,020 not rechecked.",
+  "source_json_sha256": "2b04374b0bda57c4bb0687fd518f6e0d4b08384e95195e029e0aff57fecade82",
+  "kernel_checked": 95,
+  "kernel_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "lean_sha256": {
+    "Part0.lean": "b0c93c5b6565b8fc7436b325a0cb2bc038bf982f9084fc4de5e9435f869c60cb",
+    "Part1.lean": "47da39891020399da6cb306900eb4afbc23728fedcf3930af4da2bf8966c85e2",
+    "Part10.lean": "34d143fbbd3bf73fbd80a4cb89ef4af326449fbb7a68c030bb68f7b675bd54d6",
+    "Part11.lean": "9c58f29e9bcfdedc3b1aaf556deaa4ccf47c1ade1b2fdb0a61103145fbda355d",
+    "Part12.lean": "35826f9f1221316d447a9dd3a10105cb140bb2775d8f8d65269c6e077c74c0cf",
+    "Part13.lean": "39546dc1a5d7244b361037838680543b96684ccffe21de2ce30fd5ca497d602b",
+    "Part14.lean": "c7b40299bdb79e135709448f94cb97ace0ce35ed56ee7d42bb04df28aa5368d5",
+    "Part15.lean": "b0c98e50739004be6c6558574da7d439214aa3450f28bd915e76079c1b8aa64e",
+    "Part2.lean": "72cbb52e08da78d1b92539d5edf32de0f86f1d2b36eb2d60fd529457999b5933",
+    "Part3.lean": "29a1589f05d297c43bc2806d0490f712aea17de56c518ed4af0d66940d9f5433",
+    "Part4.lean": "90efe2ff18c7c337520c14f79c500fd5481d5be4eabee58321092a029956cc0b",
+    "Part5.lean": "85713c0286a57e4abb2d444cd533d85dd13e56100aea91eda1b780dae8bd141b",
+    "Part6.lean": "36b5b3edc754083ad300f50a3ea175f93cf7c07afe02d89dff2eaf3c0cc56c82",
+    "Part7.lean": "b15b09b8e7b3b272827ae2385bda7715ef1ce75a334f5d5f9b7d40dacdfa171f",
+    "Part8.lean": "5edc4036742fabd0e40d342fdc8f3f411d1128394825c40838e21a826f849343",
+    "Part9.lean": "6aa18a8977e5175316d56227b7ad38729e25462f172e41c4dd54cf01dcfdb707"
+  },
+  "holes_sha256": "423d5f93d5990d297778223d9b7d724825edcc92b2b676076fc1c5a7b00af002",
+  "bridge_sha256": {
+    "BridgePart0.lean": "4f80a059da869dd3ed3f3fb2644f4e70f9add84c42f06d0132351aa479a49ea1",
+    "BridgePart1.lean": "0516c18ed6b9594db3f056be4ec4fd20e9e5510ce0efacebc1d198e6edf57293",
+    "BridgePart10.lean": "5c72dc519fd412f3b46560d3d589bee3a122a582c9a6f1cc26a648bfe46439fc",
+    "BridgePart11.lean": "54a41efe932d9968b3b20e23e96123396be5c459af50f86a1353c9ccd3e116cd",
+    "BridgePart12.lean": "53366e25a8e598a4d289da49e87a046885ae45eb3e5f6ddb0652dfbce3d45152",
+    "BridgePart13.lean": "11fd36510a3f8b586cf5112ee0e8afb1f2c4f6a73ad47022a75a028bc2c1d1f4",
+    "BridgePart14.lean": "5f2de4751bf68b32258898e14af1f8a6e29b72322a1491f6f7e162029ac63d80",
+    "BridgePart15.lean": "85d0d6a6f2b0298e499850a98d93efc7577f2d13ca042e0a74c5a270cc554865",
+    "BridgePart2.lean": "76c3920b16bdab0631927597905494a3136aebdbd5d1a5ce07984813bf073cce",
+    "BridgePart3.lean": "381623e1320c66308cb770b6f9d73fde4a5564c4c32b6cc065c726b59a739bcc",
+    "BridgePart4.lean": "7607babb15d75574e06b79aac91c0333d342ff08bc92eac8f9f68e7756dc2380",
+    "BridgePart5.lean": "a264eec0018fb02491ada44ec086fdf4aeae8a2daba7637f6bd6ae091a431671",
+    "BridgePart6.lean": "46e616846fec6b8b8983d897f0cd746f3c71465debc05634ef03b700da761e17",
+    "BridgePart7.lean": "c53c60d1dbf10528ef29dd661e51c91d59d28ee1e09df7c37a125e4b9435b42a",
+    "BridgePart8.lean": "a59de1d2cfb604e5d2a5f20cbf21c95330dd5a09f278eafabbda2dd7bb5b8d05",
+    "BridgePart9.lean": "b18c9b14e62903b9256a392af0a24fb19e72df3f157efa60829ee5191225abda",
+    "Criteria.lean": "06b7808a478ad6dfd73cb8f27794db0608472eb2fd04a06e56239c08455cd3c7"
+  },
+  "bridge_scope": "All 95 individual receipts linked to the exact join body/corner in Lean. Criteria proves exact remaining filter and residual equivalence conditional on checked 92020 range batches with the specified shape."
+}

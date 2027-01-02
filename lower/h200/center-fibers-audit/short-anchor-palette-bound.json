@@ -1,0 +1,91 @@
+{
+  "max_stabilizers": [
+    18,
+    18
+  ],
+  "abstract_partitions": [
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        10,
+        11
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        5,
+        6,
+        10
+      ],
+      [
+        7,
+        9,
+        11
+      ]
+    ]
+  ],
+  "visited": [
+    1900,
+    1900
+  ],
+  "full_slice": "1019744590233600000",
+  "bounds": [
+    {
+      "max_prefix": 0,
+      "upper_per_named_slice": "2122362777600",
+      "ratio": 2.0812689745319615e-06
+    },
+    {
+      "max_prefix": 1,
+      "upper_per_named_slice": "36080167219200",
+      "ratio": 3.5381572567043344e-05
+    },
+    {
+      "max_prefix": 2,
+      "upper_per_named_slice": "579405038284800",
+      "ratio": 0.0005681864300472255
+    },
+    {
+      "max_prefix": 3,
+      "upper_per_named_slice": "9272602975334400",
+      "ratio": 0.00909306414973014
+    },
+    {
+      "max_prefix": 4,
+      "upper_per_named_slice": "148363769968128000",
+      "ratio": 0.14549110766465678
+    },
+    {
+      "max_prefix": 5,
+      "upper_per_named_slice": "2373822441852825600",
+      "ratio": 2.327859803903483
+    }
+  ],
+  "seconds": 1.005,
+  "scope": "Conditional on the native group factorization and at most three occurrences of each center color. Counts all compatible tuples, ignoring cost and full state collisions."
+}

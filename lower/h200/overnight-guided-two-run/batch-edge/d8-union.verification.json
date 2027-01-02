@@ -1,0 +1,35 @@
+{
+  "scope": "Fixed edge and named palette, all opposite palettes and corners; exhaustive canonical base openings through logged depth plus deterministic edge bridge and two runs.",
+  "population": 4257792000,
+  "hist_0_unseen_1_le23_2_le22_3_le21": [
+    2812271166,
+    1035159418,
+    316731578,
+    93629838
+  ],
+  "le21": 93629838,
+  "le22": 410361416,
+  "le23": 1445520834,
+  "sample_dual_replayed": 3994,
+  "distinct_sample_cells": 3895,
+  "native": [
+    {
+      "event": "union",
+      "frames": 12
+    },
+    {
+      "event": "stop",
+      "hist": [
+        2812271166,
+        1035159418,
+        316731578,
+        93629838
+      ],
+      "elapsed_s": 42.000333
+    }
+  ],
+  "verification_seconds": 26.469333041999562,
+  "ledger_uncompressed_bytes": 1064448000,
+  "ledger_sha256": "397b948996cfb35171fefce9d699a72dd2a2e2c67027bf727482a6325878a46a",
+  "compressed_bytes": 773704195
+}

@@ -1,0 +1,68 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -390,11 +390,10 @@
+         check(counted==found,"lost hit");
+         rows.clear();
+     }
+-    // First Bloom gate normally retains only a few hundred nodes out of
+-    // a million. Accumulate them at this one layer to avoid launching
+-    // tiny kernels down the remaining levels for each incoming batch.
+-    // No partial batch survives the end of a shard.
+-    U pending=0;
++    // Accumulate sparse forward frontiers independently, starting at
++    // the first Bloom gate. Every destination has space for a partial
++    // batch plus the 16*batch worst-case output. No reverse buffering.
++    U pending[MAX_D+1]{};
+     void visit(Node* in, U size, U d, bool reverse) {
+         const U limit=reverse?radius:depth;
+         check(size>0 && size<=batch && d<limit,"batch bounds");
+@@ -402,8 +401,9 @@
+             check(seen[d]<=~L(0)-size,"count overflow");
+             seen[d]+=size;
+         }
+-        const bool gate=!reverse && radius && d+1+radius==depth;
+-        Node* dst=buf[d+1]+(gate ? pending : 0);
++        const bool gate=!reverse && radius && d+1<depth && d+1+radius>=depth;
++        U& waiting=pending[d+1];
++        Node* dst=buf[d+1]+(gate ? waiting : 0);
+         Counters c{};
+ #ifdef __CUDACC__
+         GPU(cudaMemset(deviceCount,0,sizeof(c)));
+@@ -426,10 +426,10 @@
+             for (U i=0; i<c.hits; ++i) emit(h[i],d+1);
+         }
+         if (gate) {
+-            pending+=c.kept;
+-            if (pending<batch) return;
+-            c.kept=pending;
+-            pending=0;
++            waiting+=c.kept;
++            if (waiting<batch) return;
++            c.kept=waiting;
++            waiting=0;
+         }
+         for (U pos=0; pos<c.kept; pos+=batch)
+             visit(buf[d+1]+pos,std::min(batch,c.kept-pos),d+1,reverse);
+@@ -493,13 +493,16 @@
+                 visit(buf[split],size,split,false);
+             }
+         }
+-        if (pending) {
+-            const U n=pending;
+-            pending=0;
+-            check(depth>radius && depth-radius>split && n<batch,"partial gate bounds");
+-            visit(buf[depth-radius],n,depth-radius,false);
++        // Drain shallow to deep. Visiting d can only append to deeper
++        // layers. No buffered nodes may cross a shard or body boundary.
++        for (U d=split+1; d<depth; ++d) {
++            if (!pending[d]) continue;
++            const U n=pending[d];
++            pending[d]=0;
++            check(radius && d+radius>=depth && n<batch,"partial gate bounds");
++            visit(buf[d],n,d,false);
+         }
+-        check(pending==0,"undrained gate");
++        for (U n:pending) check(!n,"undrained gate");
+         flushRows();
+         std::cout<<"done "<<shard<<' '<<found;
+         for (U d=split; d<depth; ++d) std::cout<<' '<<seen[d];

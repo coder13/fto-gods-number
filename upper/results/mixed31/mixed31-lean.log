@@ -1,0 +1,3 @@
+ℹ [15/16] Built Fto.Mixed31 (2.0s)
+info: Fto/Mixed31.lean:116:0: 'Fto.Sliced.Mixed31.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (16 jobs).

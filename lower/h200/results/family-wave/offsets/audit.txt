@@ -1,0 +1,3 @@
+suffixes 933120 elapsed 0.29545
+blocks 147 anchors 448 positions 137168640 outside 211092 shortcuts 148 zero 0 from12 35 from13 113 elapsed 0.499722
+blocks 125 anchors 393 positions 116640000 outside 131764 shortcuts 135 zero 6 from12 47 from13 88 elapsed 0.627974

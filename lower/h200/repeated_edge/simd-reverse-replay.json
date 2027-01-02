@@ -1,0 +1,169 @@
+{
+  "scope": "CPU dual-model reverse replay; includes process and chunk initialization. ARM64 uses NEON table lookups, other architectures use scalar fallback. No search or GPU timing.",
+  "records": 164176,
+  "distinct_input_rows": 10261,
+  "passes": 16,
+  "simd_scalar_permutations_checked": true,
+  "archive_sha256": "7349c63cf97ca2eb586103f7d1a1a3e898a59f375db1e2905d042a544c5750fe",
+  "records_sha256": "e34bd432e1e1afc5e86e507e70cafb321ec35fdb4d38cdbe06267ffae3ec752e",
+  "prepare_seconds": 0.0361632499989355,
+  "compile_seconds": {
+    "scalar": 0.49884066700178664,
+    "simd": 0.43627870899945265
+  },
+  "corruption_controls": 3,
+  "runs": [
+    {
+      "round": 0,
+      "variant": "scalar",
+      "chunk": 2,
+      "seconds": 0.11074191700026859
+    },
+    {
+      "round": 0,
+      "variant": "simd",
+      "chunk": 2,
+      "seconds": 0.02819399999862071
+    },
+    {
+      "round": 0,
+      "variant": "scalar",
+      "chunk": 3,
+      "seconds": 0.0838333749998128
+    },
+    {
+      "round": 0,
+      "variant": "simd",
+      "chunk": 3,
+      "seconds": 0.027993749998131534
+    },
+    {
+      "round": 0,
+      "variant": "scalar",
+      "chunk": 4,
+      "seconds": 0.08992312500049593
+    },
+    {
+      "round": 0,
+      "variant": "simd",
+      "chunk": 4,
+      "seconds": 0.0320286659989506
+    },
+    {
+      "round": 1,
+      "variant": "simd",
+      "chunk": 4,
+      "seconds": 0.03219708299729973
+    },
+    {
+      "round": 1,
+      "variant": "scalar",
+      "chunk": 4,
+      "seconds": 0.09094712500154856
+    },
+    {
+      "round": 1,
+      "variant": "simd",
+      "chunk": 3,
+      "seconds": 0.027711167000234127
+    },
+    {
+      "round": 1,
+      "variant": "scalar",
+      "chunk": 3,
+      "seconds": 0.08326204200056964
+    },
+    {
+      "round": 1,
+      "variant": "simd",
+      "chunk": 2,
+      "seconds": 0.027440375000878703
+    },
+    {
+      "round": 1,
+      "variant": "scalar",
+      "chunk": 2,
+      "seconds": 0.09662166700218222
+    },
+    {
+      "round": 2,
+      "variant": "scalar",
+      "chunk": 2,
+      "seconds": 0.09707345900096698
+    },
+    {
+      "round": 2,
+      "variant": "simd",
+      "chunk": 2,
+      "seconds": 0.02725954100242234
+    },
+    {
+      "round": 2,
+      "variant": "scalar",
+      "chunk": 3,
+      "seconds": 0.0833169170000474
+    },
+    {
+      "round": 2,
+      "variant": "simd",
+      "chunk": 3,
+      "seconds": 0.027766250001150183
+    },
+    {
+      "round": 2,
+      "variant": "scalar",
+      "chunk": 4,
+      "seconds": 0.08952162500281702
+    },
+    {
+      "round": 2,
+      "variant": "simd",
+      "chunk": 4,
+      "seconds": 0.03184208300081082
+    },
+    {
+      "round": 3,
+      "variant": "simd",
+      "chunk": 4,
+      "seconds": 0.03189070799999172
+    },
+    {
+      "round": 3,
+      "variant": "scalar",
+      "chunk": 4,
+      "seconds": 0.09014970799762523
+    },
+    {
+      "round": 3,
+      "variant": "simd",
+      "chunk": 3,
+      "seconds": 0.027828916998259956
+    },
+    {
+      "round": 3,
+      "variant": "scalar",
+      "chunk": 3,
+      "seconds": 0.08297383399985847
+    },
+    {
+      "round": 3,
+      "variant": "simd",
+      "chunk": 2,
+      "seconds": 0.027458083000965416
+    },
+    {
+      "round": 3,
+      "variant": "scalar",
+      "chunk": 2,
+      "seconds": 0.0972326669980248
+    }
+  ],
+  "median_seconds": {
+    "scalar-2": 0.09715306299949589,
+    "simd-2": 0.02744922900092206,
+    "scalar-3": 0.08328947950030852,
+    "simd-3": 0.02779758349970507,
+    "scalar-4": 0.09003641649906058,
+    "simd-4": 0.03195968699947116
+  }
+}

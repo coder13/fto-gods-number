@@ -1,0 +1,32 @@
+{
+  "full_symmetry_classes": 654336112126691174304,
+  "rows": [
+    {
+      "max_trailing_moves": 0,
+      "fixed_frame_upper": 18587459104305564142,
+      "class_fraction_upper": 0.028406592208236093
+    },
+    {
+      "max_trailing_moves": 1,
+      "fixed_frame_upper": 91727315559564506606,
+      "class_fraction_upper": 0.14018378912549528
+    },
+    {
+      "max_trailing_moves": 2,
+      "fixed_frame_upper": 348032618166024886254,
+      "class_fraction_upper": 0.531886612577237
+    },
+    {
+      "max_trailing_moves": 3,
+      "fixed_frame_upper": 1173566408664870729710,
+      "class_fraction_upper": 1
+    }
+  ],
+  "budget_caps": {
+    "20": 201546335571007286,
+    "21": 1001192588306485858,
+    "22": 4571241028453683904,
+    "23": 18587459104305564142
+  },
+  "scope": "One shortest outer edge path, one edge-fixing middle of length <=16 or the frozen center-conjugate bank, one of 225 corner paths, then at most s arbitrary moves. All products and words are overcounted; no unrestricted bound."
+}

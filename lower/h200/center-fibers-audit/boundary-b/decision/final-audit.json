@@ -1,0 +1,14 @@
+{
+  "shards": 24,
+  "journal_seconds": 11639.167,
+  "result_sha256": "b646f5afa292b2c34c724a02dd67ebe35e894a5c72eb820f69068903b89d5b9a",
+  "targets": {
+    "B03": "conditional_exclusion",
+    "B04": "witness",
+    "B06": "witness",
+    "B09": "witness",
+    "B0a": "witness",
+    "B0d": "witness"
+  },
+  "scope": "Receipts and witness replays checked. Exclusion depends on native search completeness and the project move model."
+}

@@ -1,0 +1,15 @@
+{
+  "source_classes": 477326,
+  "selected": 19889,
+  "stride": 24,
+  "offset": 0,
+  "groups": 291384,
+  "cross_pairs": 8,
+  "eligible_pairs": 7,
+  "raw_non_source_hits": 7,
+  "new_vs_source": 2,
+  "setup_s": 15.847928083967417,
+  "total_s": 16.021455999929458,
+  "witness_sha256": "4a9b8a6e8360ec21928192d18353dd39f9a2953ea14b3ef020ca4f801b2f336e",
+  "scope": "Symmetry-aligned intermediate body joins; canonicalized and dual-replayed. Novelty relative only to supplied source."
+}

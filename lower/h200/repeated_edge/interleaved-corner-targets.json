@@ -1,0 +1,18 @@
+{
+  "scope": "Two recorded nine-turn corner loops around an arbitrary normalized <=5-turn body scramble. Each new witness is checked in both models. Other partial ledgers not reconciled.",
+  "targets": 22046,
+  "positive_controls": 12,
+  "body_projection_targets": 166,
+  "body_alignments": 52128,
+  "distinct_matching_bodies": 112,
+  "corner_tests_including_controls": 97536,
+  "dual_verified_new": 0,
+  "witnesses": {},
+  "seconds": {
+    "prepare": 0.10532462500123074,
+    "projection": 1.1445691249973606,
+    "routes": 1.4451621670013992,
+    "verify": 1.0537662499991711,
+    "total": 3.748822249999648
+  }
+}

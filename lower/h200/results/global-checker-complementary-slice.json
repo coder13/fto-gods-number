@@ -1,0 +1,109 @@
+{
+  "input_sha256": [
+    "e59fed629a84f6e68f62ff62c8baf1944ef8a6f83691481136c9b71794f3fb93",
+    "cf19f5400d888f2c94a6556b7603d82db4b833560602d7ec84280d881f4ef5bd",
+    "eefe87e73e95fd46edface7de8fa8a5097d734fd5208e28d720cec2e9092f315",
+    "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd"
+  ],
+  "complete_at23_blocks": 864,
+  "orbit_sizes": [
+    288,
+    288,
+    288
+  ],
+  "selected_slice_intersections": {
+    "21": {
+      "per_named_slice": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11065,
+        11000,
+        0,
+        0,
+        0,
+        11520,
+        0,
+        0,
+        11520,
+        0,
+        10975,
+        0,
+        11520,
+        0,
+        0
+      ],
+      "both_sides": 0,
+      "union": 67600
+    },
+    "22": {
+      "per_named_slice": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11520,
+        11520,
+        0,
+        0,
+        0,
+        11520,
+        0,
+        0,
+        11520,
+        0,
+        11520,
+        0,
+        11520,
+        0,
+        0
+      ],
+      "both_sides": 0,
+      "union": 69120
+    },
+    "23": {
+      "per_named_slice": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11520,
+        11520,
+        0,
+        0,
+        0,
+        11520,
+        0,
+        0,
+        11520,
+        0,
+        11520,
+        0,
+        11520,
+        0,
+        0
+      ],
+      "both_sides": 0,
+      "union": 69120
+    }
+  },
+  "factor_controls": 32,
+  "seconds": 9.827,
+  "scope": "Only the three complete-at-23 B-block orbits and exact 24 named center slices. Counts use fixed-frame states and only pinned entry routes. No comparison with other catalogues."
+}

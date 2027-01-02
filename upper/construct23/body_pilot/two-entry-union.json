@@ -1,0 +1,805 @@
+{
+  "candidates": 29,
+  "complete_candidates": 7,
+  "reports": [
+    {
+      "body": "18191a1b1c1d1e1f20212223242925252624262529272a28282b272924262a272b2b282a",
+      "source_pairs": 4,
+      "oriented_offers": 64,
+      "best_single_missing": 5,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "657",
+          [
+            1,
+            14
+          ],
+          19
+        ],
+        [
+          "657",
+          [
+            1,
+            14
+          ],
+          79
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "18191a1b1c1d1e1f23222120242626252929262424272b2b282a2a2925252a28282b2727",
+      "source_pairs": 11,
+      "oriented_offers": 176,
+      "best_single_missing": 1,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "607",
+          [
+            2,
+            11
+          ],
+          136
+        ],
+        [
+          "607",
+          [
+            2,
+            11
+          ],
+          138
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "18191a1b1c1e211f23221d202424242529292626262b2b27282a2a2529252a2727282b28",
+      "source_pairs": 8,
+      "oriented_offers": 8,
+      "best_single_missing": 6,
+      "union_missing": 6,
+      "greedy_sources": [
+        [
+          "24",
+          [
+            13,
+            0
+          ],
+          229
+        ]
+      ],
+      "missing_indices": [
+        6817,
+        6841,
+        7009,
+        7392,
+        7416,
+        7576
+      ]
+    },
+    {
+      "body": "18191a1b1c1e221f20211d23242424252525262626272a2b27282a2929292b2827282b2a",
+      "source_pairs": 10,
+      "oriented_offers": 10,
+      "best_single_missing": 5,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "91",
+          [
+            12,
+            13
+          ],
+          448
+        ],
+        [
+          "91",
+          [
+            4,
+            13
+          ],
+          116
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "18191a1b1c1e221f20211d232424242525252626292a2b272828282629292a27272b2b2a",
+      "source_pairs": 10,
+      "oriented_offers": 10,
+      "best_single_missing": 3,
+      "union_missing": 1,
+      "greedy_sources": [
+        [
+          "80",
+          [
+            4,
+            13
+          ],
+          116
+        ],
+        [
+          "80",
+          [
+            13,
+            1
+          ],
+          19
+        ],
+        [
+          "80",
+          [
+            13,
+            2
+          ],
+          79
+        ]
+      ],
+      "missing_indices": [
+        7384
+      ]
+    },
+    {
+      "body": "18191b1a1c1d1f1e212023222424252525242626292727282828272929262a2a2b2b2b2a",
+      "source_pairs": 8,
+      "oriented_offers": 128,
+      "best_single_missing": 7,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "348",
+          [
+            11,
+            13
+          ],
+          74
+        ],
+        [
+          "284",
+          [
+            11,
+            5
+          ],
+          411
+        ],
+        [
+          "348",
+          [
+            11,
+            13
+          ],
+          217
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "18191b1a1c1e1f222120231d242626292525242529282b2a2727272924262b2a282b2a28",
+      "source_pairs": 4,
+      "oriented_offers": 4,
+      "best_single_missing": 6,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "578",
+          [
+            0,
+            15
+          ],
+          32
+        ],
+        [
+          "578",
+          [
+            7,
+            8
+          ],
+          241
+        ]
+      ],
+      "missing_indices": [
+        3643,
+        7496,
+        10912,
+        11189
+      ]
+    },
+    {
+      "body": "18191b1a1c1e1f222120231d2429292525242626292827272828272425262a2a2b2b2b2a",
+      "source_pairs": 8,
+      "oriented_offers": 8,
+      "best_single_missing": 7,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "348",
+          [
+            11,
+            5
+          ],
+          377
+        ],
+        [
+          "273",
+          [
+            11,
+            13
+          ],
+          231
+        ],
+        [
+          "284",
+          [
+            11,
+            13
+          ],
+          224
+        ]
+      ],
+      "missing_indices": [
+        2885,
+        3232,
+        10563,
+        10717
+      ]
+    },
+    {
+      "body": "18191e1f1a1b23201c22211d242925252926262529272b282a2728242624282b2a2b272a",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 4,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            8
+          ],
+          509
+        ]
+      ],
+      "missing_indices": [
+        3595,
+        5766,
+        7457,
+        9741
+      ]
+    },
+    {
+      "body": "18191e1f1a1d22231b1c2021242425262925262425272728282b2b2929262a2a2b2a2827",
+      "source_pairs": 10,
+      "oriented_offers": 10,
+      "best_single_missing": 2,
+      "union_missing": 2,
+      "greedy_sources": [
+        [
+          "216",
+          [
+            8,
+            15
+          ],
+          223
+        ]
+      ],
+      "missing_indices": [
+        11451,
+        11459
+      ]
+    },
+    {
+      "body": "18191e1f1a1d231b1c2221202426252629242625292b28272a2728292524282b2a2b272a",
+      "source_pairs": 2,
+      "oriented_offers": 6,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            10,
+            11
+          ],
+          12
+        ]
+      ],
+      "missing_indices": [
+        3013,
+        3193,
+        6530,
+        7275,
+        10491
+      ]
+    },
+    {
+      "body": "18191e1f1a1d231c221b2120262524292529242425272b2b2828272626292a282b2a2a27",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            11,
+            4
+          ],
+          228
+        ]
+      ],
+      "missing_indices": [
+        3217,
+        3240,
+        4370,
+        5626,
+        7421
+      ]
+    },
+    {
+      "body": "18191e1f1a1d23221b1c2120262524292524242529272b2a282b272626292a282b2a2827",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 4,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            11
+          ],
+          331
+        ]
+      ],
+      "missing_indices": [
+        3193,
+        4382,
+        5615,
+        7470
+      ]
+    },
+    {
+      "body": "18191e1f1a20231d1c22211b24242526262926252928272b2a2728292524282b2a2b272a",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            11,
+            0
+          ],
+          323
+        ]
+      ],
+      "missing_indices": [
+        33,
+        3179,
+        3257,
+        7213,
+        9456
+      ]
+    },
+    {
+      "body": "18191e1f1a20231d1c22211b24242625292926252928272b2a2728262524282b2a2b272a",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 4,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            0
+          ],
+          509
+        ]
+      ],
+      "missing_indices": [
+        3683,
+        6048,
+        6781,
+        10217
+      ]
+    },
+    {
+      "body": "18191e1f1a211d1b1c2223202426252629242625292b2a272a2728252429282a2b28272b",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 4,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            3
+          ],
+          388
+        ]
+      ],
+      "missing_indices": [
+        3099,
+        6628,
+        7072,
+        10116
+      ]
+    },
+    {
+      "body": "18191e1f1c1d1a1b232221202426252529242624292b28272a2728292526282b2a272a2b",
+      "source_pairs": 4,
+      "oriented_offers": 48,
+      "best_single_missing": 4,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            5
+          ],
+          259
+        ],
+        [
+          "640",
+          [
+            4,
+            5
+          ],
+          260
+        ],
+        [
+          "640",
+          [
+            4,
+            5
+          ],
+          290
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "18191e1f1c201a1d2322211b24242525292926242928272b2a2728262526282b2a272a2b",
+      "source_pairs": 2,
+      "oriented_offers": 6,
+      "best_single_missing": 4,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            4,
+            13
+          ],
+          332
+        ]
+      ],
+      "missing_indices": [
+        392,
+        3595,
+        6757,
+        8749
+      ]
+    },
+    {
+      "body": "18191e1f1c201a1d2322211b2625292624252429262b2827282a272524292a282b2b272a",
+      "source_pairs": 4,
+      "oriented_offers": 12,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            2,
+            3
+          ],
+          1
+        ]
+      ],
+      "missing_indices": [
+        2557,
+        3683,
+        4225,
+        5482,
+        7098
+      ]
+    },
+    {
+      "body": "18191e1f1c201d2123221a1b2625292924262429262b2828282a272524252a2a2b2b2727",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            11,
+            12
+          ],
+          324
+        ]
+      ],
+      "missing_indices": [
+        2761,
+        3191,
+        3503,
+        7394,
+        7977
+      ]
+    },
+    {
+      "body": "18191e1f22211d1c231b1a20262524242529242926272b2b2828282629252a2a2b2a2727",
+      "source_pairs": 3,
+      "oriented_offers": 3,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            11,
+            8
+          ],
+          324
+        ]
+      ],
+      "missing_indices": [
+        2119,
+        3353,
+        3357,
+        7032,
+        7935
+      ]
+    },
+    {
+      "body": "181920221a1d1c23211e1b1f2529242626252629242727272b2a28242529282b2a282b2a",
+      "source_pairs": 12,
+      "oriented_offers": 12,
+      "best_single_missing": 7,
+      "union_missing": 4,
+      "greedy_sources": [
+        [
+          "505",
+          [
+            3,
+            0
+          ],
+          372
+        ],
+        [
+          "505",
+          [
+            3,
+            4
+          ],
+          102
+        ]
+      ],
+      "missing_indices": [
+        3736,
+        3846,
+        5950,
+        6222
+      ]
+    },
+    {
+      "body": "181a1b221f1d211e1c202319252424262924262525272a2a28282729292627282b2a2b2b",
+      "source_pairs": 8,
+      "oriented_offers": 16,
+      "best_single_missing": 7,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "348",
+          [
+            11,
+            4
+          ],
+          219
+        ],
+        [
+          "348",
+          [
+            11,
+            4
+          ],
+          292
+        ],
+        [
+          "273",
+          [
+            11,
+            12
+          ],
+          32
+        ],
+        [
+          "273",
+          [
+            11,
+            12
+          ],
+          241
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "181a1b22211d1c1e1f202319252424262924262629272a2a28282725292527282b2b2a2b",
+      "source_pairs": 8,
+      "oriented_offers": 16,
+      "best_single_missing": 7,
+      "union_missing": 2,
+      "greedy_sources": [
+        [
+          "348",
+          [
+            11,
+            12
+          ],
+          219
+        ],
+        [
+          "348",
+          [
+            11,
+            12
+          ],
+          419
+        ],
+        [
+          "273",
+          [
+            11,
+            4
+          ],
+          26
+        ]
+      ],
+      "missing_indices": [
+        144,
+        4605
+      ]
+    },
+    {
+      "body": "181a1e201f1d231b22191c2126242525242426262927272828282a2929252a2b2b272b2a",
+      "source_pairs": 9,
+      "oriented_offers": 18,
+      "best_single_missing": 2,
+      "union_missing": 0,
+      "greedy_sources": [
+        [
+          "216",
+          [
+            15,
+            10
+          ],
+          302
+        ],
+        [
+          "216",
+          [
+            15,
+            10
+          ],
+          318
+        ]
+      ],
+      "missing_indices": []
+    },
+    {
+      "body": "181a1e211f1d221b23191c202626252524242624292b28272a272b29252928272a282a2b",
+      "source_pairs": 2,
+      "oriented_offers": 6,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "640",
+          [
+            12,
+            13
+          ],
+          275
+        ]
+      ],
+      "missing_indices": [
+        578,
+        3013,
+        3683,
+        7635,
+        9137
+      ]
+    },
+    {
+      "body": "181a1e211f20221d23191c1b26242525242926242928272b2a272b26252928272a282a2b",
+      "source_pairs": 2,
+      "oriented_offers": 6,
+      "best_single_missing": 5,
+      "union_missing": 5,
+      "greedy_sources": [
+        [
+          "616",
+          [
+            3,
+            10
+          ],
+          115
+        ]
+      ],
+      "missing_indices": [
+        392,
+        3595,
+        3683,
+        6757,
+        8749
+      ]
+    },
+    {
+      "body": "181a221b1e1f20231c21191d2529242925262624292727272828282524262a2a2a2b2b2b",
+      "source_pairs": 10,
+      "oriented_offers": 30,
+      "best_single_missing": 4,
+      "union_missing": 1,
+      "greedy_sources": [
+        [
+          "622",
+          [
+            2,
+            3
+          ],
+          198
+        ],
+        [
+          "635",
+          [
+            1,
+            14
+          ],
+          52
+        ]
+      ],
+      "missing_indices": [
+        6073
+      ]
+    },
+    {
+      "body": "181c1a1f1d1b231e2022192125252529292926262628272b282a272424242b2a282a2b27",
+      "source_pairs": 10,
+      "oriented_offers": 30,
+      "best_single_missing": 4,
+      "union_missing": 1,
+      "greedy_sources": [
+        [
+          "622",
+          [
+            2,
+            11
+          ],
+          250
+        ],
+        [
+          "635",
+          [
+            9,
+            14
+          ],
+          28
+        ]
+      ],
+      "missing_indices": [
+        5372
+      ]
+    }
+  ],
+  "seconds": 11.733,
+  "scope": "Conditional exact oriented union of screened offers only; no Lean credit."
+}

@@ -1,0 +1,188 @@
+{
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "cap": 100000,
+  "records": [
+    {
+      "label": "B04",
+      "tuples": 2496,
+      "complete": true,
+      "runs": 12,
+      "choices_per_run": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        24,
+        1,
+        1,
+        1,
+        1,
+        26
+      ],
+      "side_candidates": [
+        48,
+        52
+      ],
+      "side_center_passes": [
+        1,
+        1
+      ],
+      "joined_center_pairs": 1,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "020401070103050706020705060004020003010400060503",
+          "solution": "734f2f1c2d09ca46a5a30"
+        }
+      ]
+    },
+    {
+      "label": "B06",
+      "tuples": 576,
+      "complete": true,
+      "runs": 12,
+      "choices_per_run": [
+        18,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "side_candidates": [
+        4,
+        144
+      ],
+      "side_center_passes": [
+        1,
+        1
+      ],
+      "joined_center_pairs": 1,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "010400030103050703000605060207050004020601070204",
+          "solution": "9568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B09",
+      "tuples": 288,
+      "complete": true,
+      "runs": 13,
+      "choices_per_run": [
+        18,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "side_candidates": [
+        2,
+        144
+      ],
+      "side_center_passes": [
+        1,
+        1
+      ],
+      "joined_center_pairs": 1,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070006050307020401060004020003010405070103",
+          "solution": "6568b5c706b8c6ca0e4ef"
+        }
+      ]
+    },
+    {
+      "label": "B0a",
+      "tuples": 2592,
+      "complete": true,
+      "runs": 12,
+      "choices_per_run": [
+        6,
+        1,
+        1,
+        2,
+        1,
+        1,
+        18,
+        1,
+        1,
+        1,
+        6,
+        2
+      ],
+      "side_candidates": [
+        4,
+        648
+      ],
+      "side_center_passes": [
+        1,
+        1
+      ],
+      "joined_center_pairs": 1,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "000605030103050704000301060004020506020701070204",
+          "solution": "1acb7ab8cfec5f15617e4"
+        }
+      ]
+    },
+    {
+      "label": "B0d",
+      "tuples": 4608,
+      "complete": true,
+      "runs": 11,
+      "choices_per_run": [
+        1,
+        1,
+        24,
+        6,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "side_candidates": [
+        96,
+        48
+      ],
+      "side_center_passes": [
+        1,
+        1
+      ],
+      "joined_center_pairs": 1,
+      "distinct_corners": 1,
+      "words": [
+        {
+          "corner": "050602070004020603000605030104000507010301070204",
+          "solution": "adefa4b95fc2c3705a932"
+        }
+      ]
+    }
+  ],
+  "seconds": 2.184,
+  "scope": "Fixed observed trits, run prices, order and goal frame for one representative per saved label. Counts are corners at that fixed edge and center body; no global novelty or whole-slice claim."
+}

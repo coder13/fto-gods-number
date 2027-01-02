@@ -1,0 +1,9 @@
+Wed Dec 30 11:48:41 MST 2026
+canonical corner arrangements 960
+non-corner configurations 59964
+native transformations 576
+distinct orbits 1206466
+distinct canonical positions 57565440
+python3 -B "$base/thirty.xMC65BfZ/upper/extended_check.py" short-eleven  74.54s user 0.11s system 99% cpu 1:14.94 total
+rc=0
+Wed Dec 30 11:49:56 MST 2026

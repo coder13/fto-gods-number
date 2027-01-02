@@ -1,0 +1,30 @@
+{
+  "body": 6576,
+  "body_hex": "181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b",
+  "targets": 11520,
+  "verified": 1763,
+  "unknown": 9757,
+  "complete": false,
+  "lengths": {
+    "18": 2,
+    "19": 3,
+    "20": 24,
+    "21": 150,
+    "22": 488,
+    "23": 1096
+  },
+  "events": [
+    {
+      "source": "reused.tsv",
+      "new": 64,
+      "duplicates": 0
+    },
+    {
+      "source": "words.tsv",
+      "new": 1699,
+      "duplicates": 0
+    }
+  ],
+  "witness_sha256": "ca221c2b8cce5545792bf08d0033cf939507e9fea31c8487b3cbd9d6dc832b2a",
+  "scope": "Positive native and sticker replays only; no exclusion or Lean claim."
+}

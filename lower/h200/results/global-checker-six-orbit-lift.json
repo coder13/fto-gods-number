@@ -1,0 +1,50 @@
+{
+  "source": "global-checker-shared-six-8x32",
+  "source_sha256": "40a508b21677f0423f3398d4a84839ab138fb96fc9cbddfbe468a6be3f2209fa",
+  "prefixes": 128056,
+  "prefix_worst_price_histogram": {
+    "18": 1,
+    "22": 105,
+    "23": 327,
+    "24": 1870,
+    "25": 6046,
+    "26": 12460,
+    "27": 13593,
+    "28": 7582,
+    "29": 12602,
+    "30": 2383,
+    "31": 6919,
+    "32": 18938,
+    "33": 45230
+  },
+  "budgets": {
+    "21": {
+      "rectangles": 1,
+      "palette_orbits": 1,
+      "states": 11520,
+      "palettes": 11520,
+      "complete_palettes": 0,
+      "max_corners_per_palette": 1
+    },
+    "23": {
+      "rectangles": 573,
+      "palette_orbits": 23,
+      "states": 4700160,
+      "palettes": 181440,
+      "complete_palettes": 0,
+      "max_corners_per_palette": 102
+    }
+  },
+  "sample_predicted": {
+    "21": 2,
+    "23": 998
+  },
+  "sample_source": {
+    "21": 16458,
+    "23": 136579
+  },
+  "dual_replays": 32,
+  "setup_seconds": 2.677,
+  "total_seconds": 3.975,
+  "scope": "Exact disjoint rectangle union for this conservative prefix rule; native group and factor premises. No global novelty or unrestricted coverage."
+}

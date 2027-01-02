@@ -1,0 +1,52 @@
+{
+  "body": 6576,
+  "capacity": 11520,
+  "verified": 8678,
+  "unknown": 2842,
+  "prior": 2265,
+  "additional": 6413,
+  "sources": [
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-splice-union",
+      "sha256": "fece0cf3c5a88f7f383c13ecf7322ef54a0d0b7890175efedb7d9f25509b5981",
+      "rows": 2261,
+      "fresh": 2261,
+      "shorter_alternatives": 0
+    },
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-bridge",
+      "sha256": "6a159fcc09ea015e98a610d21b02b322a1a856d463e2af202542ec80699b034b",
+      "rows": 4,
+      "fresh": 4,
+      "shorter_alternatives": 0
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join-overlap-v1",
+      "sha256": "0ed132ddc6482b05c13e5e99b6ed1f7002627b05c5ceedae698cce57252ed9d4",
+      "rows": 8591,
+      "fresh": 6395,
+      "shorter_alternatives": 78
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join4-v1",
+      "sha256": "c8097cb4843f612f0ec014a2ba1508efd3bb218ce7c9363a16e8b6a610eb336f",
+      "rows": 35,
+      "fresh": 8,
+      "shorter_alternatives": 12
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join5-v1",
+      "sha256": "6d8be734238c6ae806b0d3b6f145294d0a8032fc64b835170e8ebaaa95effea7",
+      "rows": 43,
+      "fresh": 10,
+      "shorter_alternatives": 14
+    }
+  ],
+  "sha256": {
+    "union": "ec04f2f7da1ed4c8ad1d5e7bef845a0420e8a1072ab8da32e49d6542a7884335",
+    "additional": "0964a5b89f9c7eddf2c2c985a8f012c8bc8a827d248a711013a0f56ddba8e4d4",
+    "provenance": "2d622d24f5f2e3b41a63687c38f260ee5f62b2e0c73329e9a02d3bcb5ca035a6",
+    "lean": "440440c3c3730378093ea2078dae95158db6e3e026cdc94085c0d1a34de5847f"
+  },
+  "scope": "Frozen raw owned body only. Dual replay and exact key union. Lean source certifies the additional rows; source-to-literal linkage is checked by regeneration. No global union claim."
+}

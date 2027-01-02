@@ -1,0 +1,11 @@
+{
+  "sources": 2261,
+  "cuts": 53150,
+  "raw_mid_bodies": 34340,
+  "canonical_mid_bodies": 27514,
+  "prefix_states": 37096,
+  "largest_bucket": 2261,
+  "affordable_pairs": 5738827,
+  "seconds": 6.266958249965683,
+  "scope": "Preflight only. Pair count is not distinct new targets."
+}

@@ -1,0 +1,70 @@
+{
+  "edge_orbit_size": 144,
+  "edge_representative": "0001080904050b0a02030706",
+  "endpoint_tuple_upper_per_edge": {
+    "21": "261744524535112",
+    "23": "13863667386390312"
+  },
+  "legal_states_per_edge": "1573679923200000",
+  "outside_route_lower_entire_orbit": {
+    "21": "188918697407743872",
+    "23": "0"
+  },
+  "outside_route_lower_per_edge": {
+    "21": "1311935398664888",
+    "23": "0"
+  },
+  "pair_orbits": [
+    {
+      "edge": "0001080904050b0a02030706",
+      "endpoint_tuple_counts": {
+        "21": "25206540019088",
+        "23": "1259031281751168"
+      },
+      "goal": 0,
+      "pair_orbit_size": 144,
+      "trit_paths": 130320
+    },
+    {
+      "edge": "0004080a0501090b02070603",
+      "endpoint_tuple_counts": {
+        "21": "23235626968766",
+        "23": "1201617595416544"
+      },
+      "goal": 0,
+      "pair_orbit_size": 576,
+      "trit_paths": 130968
+    },
+    {
+      "edge": "0004090b0501080a03060702",
+      "endpoint_tuple_counts": {
+        "21": "20662470269528",
+        "23": "1119544310679894"
+      },
+      "goal": 0,
+      "pair_orbit_size": 576,
+      "trit_paths": 131616
+    },
+    {
+      "edge": "0100080905040b0a07060203",
+      "endpoint_tuple_counts": {
+        "21": "21191613795016",
+        "23": "1135380448561808"
+      },
+      "goal": 0,
+      "pair_orbit_size": 288,
+      "trit_paths": 131616
+    },
+    {
+      "edge": "02070401060300050b0a0908",
+      "endpoint_tuple_counts": {
+        "21": "18562367972816",
+        "23": "1049227583129776"
+      },
+      "goal": 0,
+      "pair_orbit_size": 144,
+      "trit_paths": 131616
+    }
+  ],
+  "scope": "Full-state endpoint tuple bound for at most seven runs, on the 144-edge orbit only."
+}

@@ -1,0 +1,65 @@
+{
+  "total_families": 56800010473823856,
+  "complete_native": 2541,
+  "incomplete": 56800010473821315,
+  "partially_covered": 4181049,
+  "untouched": 56800010469640266,
+  "positions_within_23": 563245048424,
+  "unknown_positions": 31408133378631634951576,
+  "covered_state_orbits": 11734448498,
+  "unknown_state_orbits": 654336112114956725806,
+  "added_since_refresh": 520050955620,
+  "symmetry_thresholds": {
+    "3": {
+      "remaining_orbits": 37146626,
+      "remaining_families": 2098678
+    },
+    "4": {
+      "remaining_orbits": 3148466,
+      "remaining_families": 210350
+    },
+    "6": {
+      "remaining_orbits": 10808,
+      "remaining_families": 2101
+    },
+    "8": {
+      "remaining_orbits": 0,
+      "remaining_families": 0
+    }
+  },
+  "near_complete_families": 663,
+  "near_complete_gaps": 34507,
+  "solved_body_ball": [
+    {
+      "radius": 0,
+      "families": 1,
+      "new": 0,
+      "positions": 11520
+    },
+    {
+      "radius": 1,
+      "families": 2,
+      "new": 1,
+      "positions": 195840
+    },
+    {
+      "radius": 2,
+      "families": 8,
+      "new": 7,
+      "positions": 2592000
+    },
+    {
+      "radius": 3,
+      "families": 64,
+      "new": 63,
+      "positions": 33557760
+    },
+    {
+      "radius": 4,
+      "families": 790,
+      "new": 789,
+      "positions": 433900800
+    }
+  ],
+  "additional_complete_outside_ball": []
+}

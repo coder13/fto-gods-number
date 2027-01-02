@@ -9,8 +9,25 @@ proof](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0).
 The [rank-ten census](results/run32/summary.txt) is complete. Lean checks
 the case split, the exceptional join and every individual solution in
 the final catalogue. [Run32.upper32](../lean/Fto/Run32.lean) exposes
-the four inputs still supplied outside the kernel. The separate
-[31-turn tests](THIRTY_ONE.md) concern specific families.
+the four inputs still supplied outside the kernel. The [29-turn
+catalogue proof and phase comparisons](STRETCH29.md) extend the earlier
+[31-turn tests](THIRTY_ONE.md) on selected families. A global bound below
+32 remains open in this project. The [latest 29–31 investigation](REPAIR.md)
+includes the two-sided exceptional case, a census of possible destinations
+and a complete 22-turn finish test on one of the 27 solver shapes.
+The [two-sided corner counts](CORNER_TAIL.md) refine the estimates for
+29–31 and include a kernel proof for every completion of a selected base.
+The [label 8 search](LABEL_EIGHT.md) now covers all 81 edge variants
+of one projected target family in 22 moves. Its companion counts use
+both face classes and choose between available finishes.
+The [mixed 31-turn search and H200 plan](MIXED31.md) tests all 960
+corners on each of 27,734 selected bases. A separate search across all
+eleven label 7 shapes raises the conditional minimum share within 31
+to 99.98521787%. The [long finish counts and H200 tests](LONG31.md)
+raise this conditional share to **99.98631433%**. The first full
+long cell checked 143,890,103 rows. In that cell, two extra moves
+give the same contribution to the current count as seven.
+The worst-case claim remains 32.
 
 ## Proof by cases
 

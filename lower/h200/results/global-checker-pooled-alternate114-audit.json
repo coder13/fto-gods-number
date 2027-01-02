@@ -1,0 +1,6 @@
+{
+  "witnesses": 221,
+  "evidence_sha256": "54934e3763f2e7c63a88e58892f87e189ecdf164e00899e7c1e880c637d77205",
+  "report_sha256": "ed66ba7ed6f430f82b06eaf65f1f6c85d875b26ce89dc91bd101fa48991751e4",
+  "scope": "Independent native and geometric replay of retrospective transfers."
+}

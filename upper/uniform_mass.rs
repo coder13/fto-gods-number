@@ -18,6 +18,7 @@ type Counts = [u64; DIM];
 struct Orbit {
     size: u64,
     depth10: u64,
+    long10: u64,
     depth11: u64,
     links: [usize; 81],
     hist: Counts,
@@ -36,6 +37,7 @@ fn read_joint() -> Vec<Orbit> {
         .map(|_| {
             let size = get() as u64;
             let mut depth10 = 0;
+            let mut long10 = 0;
             let mut depth11 = 0;
             for _ in 0..get() {
                 let mask = get();
@@ -44,12 +46,16 @@ fn read_joint() -> Vec<Orbit> {
                     depth11 += count;
                 } else {
                     depth10 += count;
+                    if mask & 526334 == 0 {
+                        long10 += count;
+                    }
                 }
             }
             let links = std::array::from_fn(|_| get() as usize);
             Orbit {
                 size,
                 depth10,
+                long10,
                 depth11,
                 links,
                 hist: [0; DIM],
@@ -149,9 +155,14 @@ fn main() {
             assert_eq!(syms().apply_a(g as usize, t as usize, &centres), centres);
         }
     }
-    if file == "--matrix" {
+    if file == "--matrix" || file == "--family-matrix" || file == "--short-matrix" {
         verify_links(&ix, &orbits, &oid);
-        return matrix(&ix, &orbits, &oid, &weights);
+        let input = if file != "--matrix" {
+            Some(std::env::args().nth(2).expect("pass family bits or packed short ranks"))
+        } else {
+            None
+        };
+        return matrix(&ix, &orbits, &oid, &weights, input, file == "--short-matrix");
     }
     let slots = {
         let data = fs::read("mask0.bin").unwrap();
@@ -451,20 +462,58 @@ fn audit_partners(
 
 // Classify the entire regular puzzle by the two entrance ranks. The
 // stored ranks suffice, regardless of whether a shorter entrance exists.
-fn matrix(ix: &AeSym, orbits: &[Orbit], oid: &[usize], weights: &[u64]) {
+fn matrix(ix: &AeSym, orbits: &[Orbit], oid: &[usize], weights: &[u64], bits: Option<String>, short: bool) {
     const D: usize = 12;
+    const S: usize = 15;
     let mut f = BufReader::new(File::open("ranks.bin").unwrap());
+    let mut extra = bits.map(|path| BufReader::new(File::open(path).unwrap()));
+    let mut marks = vec![0u8; N_ECOSET / 8];
+    let mut sec = vec![0u8; N_ECOSET / 2];
+    let mut joint = vec![[[0u64; S]; D]; if short { orbits.len() } else { 0 }];
+    // Optional path multiplicities in increasing slot order, short rank ten only.
+    let paths = if short { std::env::args().nth(3).map(|p| fs::read(p).unwrap()) } else { None };
+    let mut at = 0usize;
+    let mut ways = vec![0u8; N_ECOSET];
+    let mut multiplicity = vec![[[0u64; 256]; 2]; if paths.is_some() { orbits.len() } else { 0 }];
+    let mut long = vec![[0u64; 4]; orbits.len()];
     let mut raw = vec![0u8; N_ECOSET / 2];
     let mut count = vec![[0u64; D]; orbits.len()];
     let mut slots = [0u64; D];
     let mut stabilizers = 0u64;
     for (c, &w) in weights.iter().enumerate() {
         f.read_exact(&mut raw).unwrap();
+        if let Some(reader) = extra.as_mut() {
+            reader.read_exact(if short { &mut sec } else { &mut marks }).unwrap();
+        }
         let rank = |e: usize| (raw[e / 2] >> (4 * (e & 1)) & 15) as usize;
+        let srank = |e: usize| (sec[e / 2] >> (4 * (e & 1)) & 15) as usize;
+        let long_only = |e: usize| if short {
+            (7..=9).contains(&rank(e)) && srank(e) > rank(e)
+        } else {
+            (marks[e / 8] >> (e & 7)) & 1 != 0
+        };
         for (e, &i) in oid.iter().enumerate() {
             let d = rank(e);
             slots[d] += 1;
             count[i][d] += w;
+            if short {
+                let s = srank(e);
+                assert!(s >= d && s < S);
+                joint[i][d][s] += w;
+                if s == 10 {
+                    if let Some(p) = paths.as_ref() {
+                        let k = p[at] as usize;
+                        at += 1;
+                        assert_ne!(k, 0);
+                        ways[e] = k as u8;
+                        multiplicity[i][usize::from(d >= 9)][k] += w;
+                    }
+                }
+            }
+            if long_only(e) {
+                assert!((7..=9).contains(&d));
+                long[i][d - 7] += w;
+            }
         }
         // Equal ranks on all edges related by the centre stabilizer are
         // necessary to divide per-orbit counts by the edge orbit size.
@@ -474,11 +523,21 @@ fn matrix(ix: &AeSym, orbits: &[Orbit], oid: &[usize], weights: &[u64]) {
                 let y = moved_edge(x, b, g, t);
                 assert_eq!(oid[e], oid[y]);
                 assert_eq!(rank(e), rank(y), "centre {c} edge {e} -> {y}");
+                if short {
+                    assert_eq!(srank(e), srank(y), "short centre {c} edge {e} -> {y}");
+                    if paths.is_some() && srank(e) == 10 {
+                        assert_eq!(ways[e], ways[y], "path count centre {c} edge {e} -> {y}");
+                    }
+                }
+                assert_eq!(long_only(e), long_only(y), "centre {c} edge {e} -> {y}");
             }
             stabilizers += N_ECOSET as u64;
         }
     }
     assert_eq!(f.read(&mut [0]).unwrap(), 0);
+    if let Some(reader) = extra.as_mut() {
+        assert_eq!(reader.read(&mut [0]).unwrap(), 0);
+    }
     for (o, counts) in orbits.iter().zip(&mut count) {
         for n in counts.iter_mut() {
             assert_eq!(*n % o.size, 0);
@@ -523,5 +582,199 @@ fn matrix(ix: &AeSym, orbits: &[Orbit], oid: &[usize], weights: &[u64]) {
             "minimum {d} one {one} both {both} saved by choice {}",
             one - both
         );
+    }
+    if extra.is_some() {
+        for (k, o) in orbits.iter().enumerate() {
+            for n in &mut long[k][..3] {
+                assert_eq!(*n % o.size, 0);
+                *n /= o.size;
+            }
+            long[k][3] = o.long10;
+            for d in 7..=10 {
+                assert!(long[k][d - 7] <= count[k][d]);
+            }
+        }
+        let expected = [34760384016u64, 201089779452, 56215569576, 4836];
+        // Each lift fixes a shared physical edge permutation. The opposite
+        // centre choices are then two independent coordinates, and the
+        // 960 corner choices are free. No independence of finish success
+        // is needed. These counts concern the projection test only.
+        let join = |v: &[u64]| -> u128 {
+            orbits.iter().enumerate().map(|(i, o)| {
+                let other: u64 = o.links.iter().map(|&j| v[j]).sum();
+                u128::from(o.size) * u128::from(v[i]) * u128::from(other) * 960
+            }).sum()
+        };
+        for d in 7..=10 {
+            let only: Vec<_> = long.iter().map(|x| x[d - 7]).collect();
+            let mass: u64 = orbits.iter().zip(&only).map(|(o, x)| o.size * x).sum();
+            assert_eq!(mass, expected[d - 7]);
+            let layer: Vec<_> = count.iter().map(|x| x[d]).collect();
+            assert_eq!(join(&layer), pairs[d][d]);
+            println!("rank {d} long_only {mass} tied {} tied_both_long {}", pairs[d][d], join(&only));
+        }
+        for r in 7..=9 {
+            let mut unresolved: Vec<u64> = count.iter().map(|x| x[r..].iter().sum()).collect();
+            let base = pairs[r..].iter().flat_map(|v| &v[r..]).sum::<u128>();
+            assert_eq!(join(&unresolved), base);
+            let mut previous = base;
+            for d in r..=10 {
+                for (i, n) in unresolved.iter_mut().enumerate() {
+                    *n -= count[i][d] - long[i][d - 7];
+                }
+                let left = join(&unresolved);
+                assert!(left <= previous);
+                println!("budget {} short_through {d} original {base} remaining {left}", r + 22);
+                previous = left;
+            }
+        }
+        if short {
+            let mut weighted = [[0u64; S]; D];
+            for (i, o) in orbits.iter().enumerate() {
+                for (d, row) in joint[i].iter_mut().enumerate() {
+                    for (s, x) in row.iter_mut().enumerate() {
+                        weighted[d][s] += *x;
+                        assert_eq!(*x % o.size, 0);
+                        *x /= o.size;
+                    }
+                    assert_eq!(row.iter().sum::<u64>(), count[i][d]);
+                    if (7..=10).contains(&d) {
+                        assert_eq!(row[d+1..].iter().sum::<u64>(), long[i][d-7]);
+                    }
+                }
+            }
+            for (d, row) in weighted.iter().enumerate() {
+                println!("ordinary {d} short {row:?}");
+            }
+            let marginal: [u64; S] = std::array::from_fn(|s| weighted.iter().map(|v| v[s]).sum());
+            assert_eq!(marginal[0], 2592);
+            println!("short marginal {marginal:?}");
+            // Classes in priority order for the clipped corner counts.
+            // The blocker on the opposite side is a condition on centres
+            // and edges, independent of the chosen spatial corners.
+            let bins: Vec<[u64; 5]> = joint.iter().map(|a| {
+                [
+                    a[..9].iter().flatten().sum(),
+                    a[9][9],
+                    a[9][10..].iter().sum(),
+                    a[10][10],
+                    a[10][11..].iter().sum::<u64>() + a[11].iter().sum::<u64>(),
+                ]
+            }).collect();
+            let mut cross = [[0u128; 5]; 5];
+            for (i, o) in orbits.iter().enumerate() {
+                assert_eq!(bins[i].iter().sum::<u64>(), 369600);
+                for &j in &o.links {
+                    for (r, &x) in bins[i].iter().enumerate() {
+                        for (s, &y) in bins[j].iter().enumerate() {
+                            cross[r][s] += u128::from(o.size * x * y) * 960;
+                        }
+                    }
+                }
+            }
+            for (r, row) in cross.iter().enumerate() {
+                for (s, v) in row.iter().enumerate() {
+                    assert_eq!(*v, cross[s][r]);
+                }
+                let n = orbits.iter().zip(&bins).map(|(o, b)| o.size * b[r]).sum::<u64>();
+                assert_eq!(row.iter().sum::<u128>(), u128::from(n) * 81 * 369600 * 960);
+                println!("priority {r} projections {n} ordered {row:?}");
+            }
+            assert_eq!(cross.iter().flatten().sum::<u128>(), total);
+            assert_eq!(cross[4][4], 28800000);
+            // Keep the fine ordinary/short split on both sides. Ranks
+            // below seven already have a 29-turn route on their own.
+            let mut cells = vec![(0, 0)];
+            for d in 7..D {
+                for s in d..S {
+                    if weighted[d][s] != 0 {
+                        cells.push((d, s));
+                    }
+                }
+            }
+            let fine: Vec<Vec<u64>> = joint.iter().map(|a| {
+                cells.iter().map(|&(d, s)| {
+                    if d == 0 { a[..7].iter().flatten().sum() } else { a[d][s] }
+                }).collect()
+            }).collect();
+            let mut exact = vec![vec![0u128; cells.len()]; cells.len()];
+            for (i, o) in orbits.iter().enumerate() {
+                assert_eq!(fine[i].iter().sum::<u64>(), 369600);
+                for &j in &o.links {
+                    for (r, &x) in fine[i].iter().enumerate() {
+                        if x != 0 {
+                            for (p, &y) in fine[j].iter().enumerate() {
+                                exact[r][p] += u128::from(o.size * x * y) * 960;
+                            }
+                        }
+                    }
+                }
+            }
+            for (i, row) in exact.iter().enumerate() {
+                let (d, s) = cells[i];
+                for (j, x) in row.iter().enumerate() {
+                    assert_eq!(*x, exact[j][i]);
+                }
+                let n = if d == 0 { weighted[..7].iter().flatten().sum() } else { weighted[d][s] };
+                assert_eq!(row.iter().sum::<u128>(), u128::from(n) * 81 * 369600 * 960);
+                println!("fine {d} {s} projections {n} ordered {row:?}");
+            }
+            assert_eq!(exact.iter().flatten().sum::<u128>(), total);
+            if let Some(p) = paths.as_ref() {
+                assert_eq!(at, p.len());
+                assert_eq!(at, 279353274);
+                for (i, buckets) in multiplicity.iter_mut().enumerate() {
+                    for (j, v) in buckets.iter_mut().enumerate() {
+                        for x in v.iter_mut() {
+                            assert_eq!(*x % orbits[i].size, 0);
+                            *x /= orbits[i].size;
+                        }
+                        let rr = if j == 0 { 0..9 } else { 9..D };
+                        assert_eq!(v.iter().sum::<u64>(), rr.map(|d| joint[i][d][10]).sum::<u64>());
+                    }
+                }
+                // A side at short rank eleven has no ten-turn entrance.
+                for r in [0, 9] {
+                    let mut v: Vec<u64> = joint.iter().map(|a| {
+                        a[r..].iter().flat_map(|row| &row[11..]).sum()
+                    }).collect();
+                    for k in 0..=255 {
+                        for (i, x) in v.iter_mut().enumerate() {
+                            *x += multiplicity[i][1][k];
+                            if r == 0 { *x += multiplicity[i][0][k]; }
+                        }
+                        if k <= 8 || k.is_power_of_two() || k >= 254 {
+                            let mass: u64 = orbits.iter().zip(&v).map(|(o, x)| o.size * x).sum();
+                            let both = join(&v);
+                            println!("ordinary >= {r} short >= 10 capped_paths <= {k} projections {mass} both {both}");
+                            if k == 0 {
+                                assert_eq!(both, if r == 0 {57565440} else {46920960});
+                            } else if k == 255 {
+                                assert_eq!(both, if r == 0 {144843245622456238080} else {104574512581595550720});
+                            }
+                        }
+                    }
+                }
+            }
+            // Both sides must fail BOTH tests to survive. Holding the shared
+            // edge fixed is essential. The two ranks on one side are dependent.
+            for r in [0, 7, 8, 9, 10, 11] {
+                let mut previous = pairs[r..].iter().flat_map(|v| &v[r..]).sum::<u128>();
+                for s in 7..S {
+                    let v: Vec<u64> = joint.iter().map(|a| {
+                        a[r..].iter().flat_map(|row| &row[s+1..]).sum()
+                    }).collect();
+                    let mass: u64 = orbits.iter().zip(&v).map(|(o, x)| o.size * x).sum();
+                    let both = join(&v);
+                    assert!(both <= previous);
+                    if s < r {
+                        assert_eq!(both, previous);
+                    }
+                    println!("ordinary >= {r} short > {s} projections {mass} both {both}");
+                    previous = both;
+                    if mass == 0 { break; }
+                }
+            }
+        }
     }
 }

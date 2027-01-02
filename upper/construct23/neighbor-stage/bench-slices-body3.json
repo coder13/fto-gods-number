@@ -1,0 +1,101 @@
+{
+  "body": "1e1b191c1a1f1d18222021232524242925252626262727272828282429292a2a2a2b2b2b",
+  "lean": "4.37.1",
+  "ledger": "lower/h200/results/global-reverse3/dense15/body3/family.txt.gz",
+  "ledger_sha256": "f0622bdb741139c910e8e14b683662381f61002b723332438d988ff4eb68ca6d",
+  "scope": "serial kernel and olean output, prebuilt imports",
+  "variants": {
+    "1": {
+      "bytes": 553894,
+      "generation_seconds": 0.159,
+      "median_wall_seconds": 5.196,
+      "runs": [
+        {
+          "olean_bytes": 352616,
+          "peak_rss_bytes": 977403904,
+          "wall_seconds": 5.222
+        },
+        {
+          "olean_bytes": 352616,
+          "peak_rss_bytes": 989134848,
+          "wall_seconds": 5.196
+        },
+        {
+          "olean_bytes": 352616,
+          "peak_rss_bytes": 988315648,
+          "wall_seconds": 5.133
+        }
+      ],
+      "sha256": "29c9ffd1ed9fd24878050e5d834f4c331d23bc2a99543859ac65a04c75441da2"
+    },
+    "2": {
+      "bytes": 555240,
+      "generation_seconds": 0.461,
+      "median_wall_seconds": 4.079,
+      "runs": [
+        {
+          "olean_bytes": 497328,
+          "peak_rss_bytes": 865206272,
+          "wall_seconds": 4.142
+        },
+        {
+          "olean_bytes": 497328,
+          "peak_rss_bytes": 857440256,
+          "wall_seconds": 3.852
+        },
+        {
+          "olean_bytes": 497328,
+          "peak_rss_bytes": 859471872,
+          "wall_seconds": 4.079
+        }
+      ],
+      "sha256": "46efbeda16a775a0d40b11ff2df1e54d916176575d513692125e6ea2318f99f3"
+    },
+    "4": {
+      "bytes": 556396,
+      "generation_seconds": 0.451,
+      "median_wall_seconds": 3.916,
+      "runs": [
+        {
+          "olean_bytes": 672528,
+          "peak_rss_bytes": 750518272,
+          "wall_seconds": 4.482
+        },
+        {
+          "olean_bytes": 672528,
+          "peak_rss_bytes": 752631808,
+          "wall_seconds": 3.916
+        },
+        {
+          "olean_bytes": 672528,
+          "peak_rss_bytes": 756072448,
+          "wall_seconds": 3.74
+        }
+      ],
+      "sha256": "d08845a0b36776adda67a21e59f5538516dda3f6b54f5fe936f90c71573cb5c1"
+    },
+    "8": {
+      "bytes": 558881,
+      "generation_seconds": 0.452,
+      "median_wall_seconds": 6.418,
+      "runs": [
+        {
+          "olean_bytes": 1054696,
+          "peak_rss_bytes": 744734720,
+          "wall_seconds": 6.462
+        },
+        {
+          "olean_bytes": 1054696,
+          "peak_rss_bytes": 723599360,
+          "wall_seconds": 6.418
+        },
+        {
+          "olean_bytes": 1054696,
+          "peak_rss_bytes": 727973888,
+          "wall_seconds": 5.551
+        }
+      ],
+      "sha256": "b6671763cfdadaf74c265b11894bb02919996756c61037bdf3f866f74ca1149d"
+    }
+  }
+}

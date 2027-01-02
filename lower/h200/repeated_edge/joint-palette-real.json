@@ -1,0 +1,103 @@
+{
+  "scope": "Archived indexed positive solutions and deterministic perturbed prefixes. Bounded DFS depths 15\u201318, CPU only. No global yield or A40 speedup.",
+  "bank_sha256": "a7cf81b51023470ec01e51d34912a747edc1e6c28ec5da93af291bdfb0581945",
+  "bundle_manifest_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "source_states": 12535,
+  "starts": 37605,
+  "exact_prefixes": 12535,
+  "controls": 128,
+  "known_suffix_checks": 130,
+  "prepare_seconds": 2.1645979579989216,
+  "table_setup_seconds": 10.182851208001011,
+  "benchmark_seconds": 13.3790018339987,
+  "total_seconds": 25.726450999998633,
+  "runs": [
+    {
+      "joint": false,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.60782,
+      "cpu_seconds": 2.60263
+    },
+    {
+      "joint": true,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 1.93535,
+      "cpu_seconds": 1.92627
+    },
+    {
+      "joint": true,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 1.80827,
+      "cpu_seconds": 1.80825
+    },
+    {
+      "joint": false,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.55942,
+      "cpu_seconds": 2.55179
+    },
+    {
+      "joint": false,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.48138,
+      "cpu_seconds": 2.4812
+    },
+    {
+      "joint": true,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 1.689,
+      "cpu_seconds": 1.689
+    }
+  ],
+  "median_baseline_seconds": 2.55942,
+  "median_joint_seconds": 1.80827,
+  "median_speed_ratio": 1.415397036946916
+}

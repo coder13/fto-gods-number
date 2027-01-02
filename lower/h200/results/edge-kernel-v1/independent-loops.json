@@ -1,0 +1,87 @@
+{
+  "input_sha256": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+  "seeds": 1624,
+  "projected_layers": [
+    {
+      "depth": 0,
+      "projected_layer": 1,
+      "compatible_pairs": 208
+    },
+    {
+      "depth": 1,
+      "projected_layer": 16,
+      "compatible_pairs": 1792
+    },
+    {
+      "depth": 2,
+      "projected_layer": 208,
+      "compatible_pairs": 11776
+    },
+    {
+      "depth": 3,
+      "projected_layer": 2688,
+      "compatible_pairs": 79488
+    },
+    {
+      "depth": 4,
+      "projected_layer": 34752,
+      "compatible_pairs": 553344
+    },
+    {
+      "depth": 5,
+      "projected_layer": 448192,
+      "compatible_pairs": 3944576
+    },
+    {
+      "depth": 6,
+      "projected_layer": 5766720,
+      "compatible_pairs": 13651680
+    },
+    {
+      "depth": 7,
+      "trace_normal_spellings": 75091968,
+      "compatible_spellings": 96575040
+    },
+    {
+      "pair_depth": 0,
+      "compatible_pairs": 494080
+    },
+    {
+      "pair_depth": 1,
+      "compatible_pairs": 2796160
+    },
+    {
+      "pair_depth": 2,
+      "compatible_pairs": 563776
+    },
+    {
+      "pair_depth": 3,
+      "compatible_pairs": 1317120
+    },
+    {
+      "independent_loop_bank": 17915,
+      "affordable_ordered_products": 4178869
+    }
+  ],
+  "by_min_cost": {
+    "0": 1,
+    "8": 40,
+    "9": 72,
+    "10": 36,
+    "11": 12,
+    "12": 1464,
+    "14": 16290,
+    "16": 136186,
+    "17": 2880,
+    "18": 956812,
+    "19": 4368,
+    "20": 3880470,
+    "21": 201968,
+    "22": 9131930,
+    "23": 1943500
+  },
+  "distinct": 16276029,
+  "ambient_even_edge_permutations": 239500800,
+  "seconds": 40.875,
+  "scope": "Conjugates of one or two short seed loops and products of independently conjugated loops, subject to the 23-turn budget. All preserve solved corner and center colors. Pointwise seeds use edge-only projection; other seeds also require color compatibility. Costs are total seed length plus twice conjugator length. Edge-only coverage, not arbitrary full states."
+}

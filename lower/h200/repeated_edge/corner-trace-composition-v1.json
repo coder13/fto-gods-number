@@ -1,0 +1,28 @@
+{
+  "scope": "One or two supplied body-preserving scrambles, total \u226423; no shortest-distance claim.",
+  "input_sha256": "46b86ee02c02bb653acf1d3c4e02b1bd0578278b970599bac75b750e22850fd3",
+  "input_actions": 10601,
+  "actions": 10921,
+  "pair_tests": 136096,
+  "new_actions": 320,
+  "length_histogram": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354,
+    "14": 1071,
+    "18": 86,
+    "19": 22,
+    "20": 1212,
+    "21": 2704,
+    "22": 2187,
+    "23": 2824
+  },
+  "output_sha256": "270b2f6d69034d2d06a5ebe71cf3e38bc80dc45363bb2bbb3a81439519136ea9",
+  "seconds": {
+    "compose": 0.9280822500004433,
+    "verify": 0.8856451669998933,
+    "total": 1.8137276250017749
+  }
+}

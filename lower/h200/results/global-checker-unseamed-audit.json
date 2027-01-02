@@ -1,0 +1,21 @@
+{
+  "reports": [
+    {
+      "slice": 6,
+      "states": 11520,
+      "physical_sample_replays": 65,
+      "native_replays": 11520,
+      "sha256": "7bef89ff2a3df5a47bd5406856680ee8af75fedad526640417dd8b33e0869a05"
+    },
+    {
+      "slice": 20,
+      "states": 11520,
+      "physical_sample_replays": 65,
+      "native_replays": 11520,
+      "sha256": "eb9a6cf222dc8f0184d183891ec2234b1a11bb392180e9956d9d3b793af580f9"
+    }
+  ],
+  "distinct_states": 23040,
+  "seconds": 0.532,
+  "scope": "Native replay of every word and dual replay of a fixed stride sample. No Lean linkage or global overlap assertion."
+}

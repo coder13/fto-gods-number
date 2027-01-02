@@ -97,7 +97,7 @@ R' L' U' D' F' B' BR' BL'
 ```
 
 Each face turn is a 120-degree turn. The move tables are generated from the
-geometry in `src/move.cpp` and then used as compact table lookups.
+geometry in `native/src/move.cpp` and then used as compact table lookups.
 
 Important invariants:
 
@@ -143,35 +143,35 @@ two-center-orbit PDB.
 The reusable C++ library target is `fto_core`. It is built from:
 
 ```text
-src/move.cpp
+native/src/move.cpp
     geometric move-table generation and FtoState move application
 
-src/rank.cpp
+native/src/rank.cpp
     edge rank/unrank, vertex rank/unrank, center orbit rank/unrank
 
-src/pdb.cpp
+native/src/pdb.cpp
     CPU edge PDB generation, storage, validation, metadata, checkpoints
 
-src/pdb_cuda.cu
+native/src/pdb_cuda.cu
     CUDA edge PDB frontier expansion
 
-src/center_bridge.cpp
+native/src/center_bridge.cpp
     center-bridge projection ranking, CPU PDB generation, metadata
 
-src/center_bridge_cuda.cu
+native/src/center_bridge_cuda.cu
     CUDA center-bridge PDB generation
 
-src/ida.cpp
+native/src/ida.cpp
     in-memory vertex/center/center-pair PDBs, admissible heuristic, CPU IDA*
 
-src/candidate_score_cuda.cu
+native/src/candidate_score_cuda.cu
     CUDA candidate scoring, rank mutation, and bounded verifier suffix search
 
-src/alg.cpp
+native/src/alg.cpp
     move sequence parsing and formatting helpers
 ```
 
-Header entry points live under `include/fto/`.
+Header entry points live under `native/include/fto/`.
 
 ## Executable Map
 
@@ -300,8 +300,8 @@ admissible.
 
 ### GPU Candidate Path
 
-The CUDA candidate scorer is implemented in `src/candidate_score_cuda.cu` and
-exposed through `CandidateGpuScorer` in `include/fto/candidate_score.h`.
+The CUDA candidate scorer is implemented in `native/src/candidate_score_cuda.cu` and
+exposed through `CandidateGpuScorer` in `native/include/fto/candidate_score.h`.
 
 It can:
 
@@ -586,7 +586,7 @@ verifier is still checked by exact IDA*.
 The local monitor is:
 
 ```text
-python tools/fto_web_monitor.py --host 0.0.0.0 --port 8765
+python native/tools/fto_web_monitor.py --host 0.0.0.0 --port 8765
 ```
 
 It is read-only. It does not start, stop, or modify solver jobs.
@@ -620,7 +620,7 @@ Important API endpoints:
 /api/logs?path=...&tail_bytes=N
 ```
 
-The frontend is plain HTML/CSS/JS under `tools/web_monitor/`. It lazy-loads the
+The frontend is plain HTML/CSS/JS under `native/tools/web_monitor/`. It lazy-loads the
 heavier views so initial stats render quickly. It displays the app as separate
 stories:
 
@@ -732,7 +732,7 @@ lower19 proof:
 Core checks:
 
 ```text
-make.bat
+native\make.bat
 build/fto_tests.exe
 ctest --test-dir build --output-on-failure
 build/fto_handoff_manifest.exe --root . --verify --out data/handoff_manifest.txt

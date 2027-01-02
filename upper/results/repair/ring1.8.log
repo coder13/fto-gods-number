@@ -1,0 +1,7 @@
+Wed Dec 30 10:46:50 MST 2026
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 16459
+depth 8 covered 8733 open 7726 possible 7562775312 cpu_checked 78 seconds 88.2444
+./jump/factor jump/words.bin jump/ring1.7.brf 8 8 jump/ring1.8.brf 1  89.00s user 0.80s system 99% cpu 1:30.03 total
+rc=0
+Wed Dec 30 10:48:20 MST 2026

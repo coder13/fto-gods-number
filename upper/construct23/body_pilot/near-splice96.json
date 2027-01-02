@@ -1,0 +1,13 @@
+{
+  "sources": 7,
+  "probes": 308,
+  "new_indexed": 15,
+  "touched_rows": 12,
+  "seconds": 0.742,
+  "source_rounds": [
+    94,
+    95
+  ],
+  "third": false,
+  "scope": "One- and two-turn splice, optionally one further neighbor, against listed indexed hits. No live external inventories."
+}

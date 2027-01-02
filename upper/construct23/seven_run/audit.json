@@ -1,0 +1,87 @@
+{
+  "targets": 12,
+  "baseline_solved": 12,
+  "baseline_seven_or_more": 11,
+  "run_histogram": {
+    "6": 1,
+    "7": 1,
+    "8": 3,
+    "9": 2,
+    "10": 2,
+    "11": 2,
+    "13": 1
+  },
+  "length_histogram": {
+    "21": 2,
+    "22": 1,
+    "23": 9
+  },
+  "edge_first_solved": 0,
+  "edge_first_attempts": 48,
+  "edge_first_wall_seconds": 48.95266254094895,
+  "pinned_overlap": {},
+  "complete_body_matches": 0,
+  "records": [
+    {
+      "id": "2d025bb0106ea93f9d351d414cea523e27394a220d906483274ae3600da28528",
+      "length": 23,
+      "runs": 7
+    },
+    {
+      "id": "2e7432babd3f9c6da5ea50a66fa8645c565ce53b511aa5b1585fef36d5d58f1a",
+      "length": 23,
+      "runs": 11
+    },
+    {
+      "id": "35b531da6548a917a961bae5e5661894816c21e36082e48a5a4a6013a5c4b822",
+      "length": 21,
+      "runs": 8
+    },
+    {
+      "id": "3898bcf5431ef6d1dd1db96faa7f783d78b68ffe1f250e1a0ed5dc50437a4369",
+      "length": 23,
+      "runs": 8
+    },
+    {
+      "id": "4854c1b7f0b3153be7be04569932af557e3761b8a66e6a7bb113315b4c872c97",
+      "length": 23,
+      "runs": 8
+    },
+    {
+      "id": "61d54e701f8b8065211470e49c8354ae7ac96ee586473ebd7444d559f7ddea4a",
+      "length": 21,
+      "runs": 10
+    },
+    {
+      "id": "910e8cee8ab2f41cb785f2351d1c526181af5e5e23bd62f75bf3c22eba834399",
+      "length": 23,
+      "runs": 9
+    },
+    {
+      "id": "bcacbadbc9efd7da5458530c5e12b0214f5607dfb1807138232609331c680dd2",
+      "length": 23,
+      "runs": 13
+    },
+    {
+      "id": "c10d2155534632cc9198829605f774258b5fc5905bfc0f1ee3554762b10931ac",
+      "length": 23,
+      "runs": 11
+    },
+    {
+      "id": "cd66b8aafdf8f2f3d5303b5fccde40d0741f72038d7029e8a8d98f5090ac0b04",
+      "length": 23,
+      "runs": 9
+    },
+    {
+      "id": "cf4994203cd21957c73f70456dc990874b58ab9b383c332b97a3bbbeaf2837f6",
+      "length": 22,
+      "runs": 6
+    },
+    {
+      "id": "daf5981cc7fc541449a35dfc4ff8b4343c0dd17ab0ba834cc88a94d62ab80944",
+      "length": 23,
+      "runs": 10
+    }
+  ],
+  "scope": "Run count describes each supplied word. This is a scramble-conditioned panel, not a proof of distance or global novelty. Other live inventories are outside the audit."
+}

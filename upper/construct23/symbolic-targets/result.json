@@ -1,0 +1,25 @@
+{
+  "symmetries": 576,
+  "planted_controls": 576,
+  "input_hashes": {
+    "body_pilot/neighbor-wave209/screen.json": "d56a12fc0dfa42071f683fa2e529554a6ac7d9f6fc29e5a10221635932ca8f1d",
+    "body_pilot/neighbor-wave209/known.json": "321dd5bd3692af5a1c491b91965836ef99f8df2bac9adfa84ca3af2873724f76",
+    "universal-corners/actions.tsv": "003405e7f7a6560bf9179bf73da11c18a0372ce9656a3d23dfc267070895850a"
+  },
+  "targets": 276,
+  "bodies": 10,
+  "bank_states": 423,
+  "baseline_bank": 225,
+  "normalized_body_words": 486945,
+  "body_joins": 0,
+  "baseline_hits": 0,
+  "expanded_hits": 0,
+  "additional": 0,
+  "residual": 276,
+  "costs_seconds": {
+    "preparation": 0.217,
+    "search": 0.851,
+    "replay": 0.0
+  },
+  "scope": "Frozen wave-209 known residuals excluding completed candidate 0; symmetries and normalized u\u22645. Positive full-state witnesses only. Other historical partial inventories are not reconciled."
+}

@@ -1,0 +1,21 @@
+{
+  "initial": 438,
+  "verified_targets": 161,
+  "baseline_targets": 144,
+  "overlap": 144,
+  "additional": 17,
+  "baseline_only": 0,
+  "remaining": 277,
+  "newly_complete": [
+    46,
+    116,
+    178,
+    233
+  ],
+  "remaining_families": 44,
+  "new_families": 16,
+  "new_family_initial": 85,
+  "new_family_resolved": 24,
+  "new_family_remaining": 61,
+  "scope": "Conditional canonical targets in the frozen schedule; new families are a selected extension, not a uniform holdout."
+}

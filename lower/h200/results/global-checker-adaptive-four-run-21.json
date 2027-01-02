@@ -1,0 +1,58 @@
+{
+  "input_sha256": "70bc8c1303395118f0d66d89a97341c026bd07c430b634fd64d644e08880c460",
+  "target_body": "201e1c21221b23181f1a191d24242529292524262527272728282a292626282b2b2b2a2a",
+  "budget": 21,
+  "corner_population": 11520,
+  "covered": 423,
+  "holes": 11097,
+  "orders": [
+    {
+      "edge_tuples": 5,
+      "lower_bound_pass": 5,
+      "rs_pairs": 1840,
+      "ls_pairs": 1224,
+      "charged_products": 738,
+      "covered": 60
+    },
+    {
+      "edge_tuples": 6,
+      "lower_bound_pass": 6,
+      "rs_pairs": 1930,
+      "ls_pairs": 2146,
+      "charged_products": 383,
+      "covered": 365
+    }
+  ],
+  "cost_histogram": {
+    "15": 2,
+    "16": 3,
+    "17": 5,
+    "18": 15,
+    "19": 51,
+    "20": 120,
+    "21": 227
+  },
+  "ledger_sha256": "730ae0bfd1f30eec27c635bc4e28c46954f087a6839366cf421f8e62fbc3da45",
+  "dual_replayed": 423,
+  "planted_controls": [
+    {
+      "side": 0,
+      "known": 16,
+      "recovered": 16
+    },
+    {
+      "side": 1,
+      "known": 14,
+      "recovered": 14
+    }
+  ],
+  "shallow_control": {
+    "full_state_bfs_states": 37665,
+    "matched_corners": 1,
+    "depth": 4
+  },
+  "setup_seconds": 2.208,
+  "scan_seconds": 0.869,
+  "total_seconds": 5.669,
+  "scope": "Exact fixed-body membership for both four-run orders with arbitrary checkerboard runs, all frames, shortest run prices. No global exclusion."
+}

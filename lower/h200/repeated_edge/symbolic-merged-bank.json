@@ -1,0 +1,27 @@
+{
+  "scope": "All normalized body routes through depth 5 to the frozen residuals, combined with the supplied short corner bank. No global coverage inference.",
+  "input_sha256": {
+    "factors": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "indexed": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "body": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "loops": "6ad78daa39fd402508161754169c965506ecf86a762f62d0a75bc0c99d2e86b1",
+    "gap_index": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "targets": 22046,
+  "positive_controls": 32,
+  "body_projection_targets": 166,
+  "body_transporters": 7968,
+  "distinct_matching_bodies": 112,
+  "matching_body_routes_including_controls": 481,
+  "corner_tests_including_controls": 14208,
+  "bank_size": 579,
+  "dual_verified_new": 0,
+  "seconds": {
+    "prepare": 0.13936966700202902,
+    "projection": 2.796312291000504,
+    "routes": 1.3010637089973898,
+    "verify": 0.10691583300285856,
+    "total": 4.343661875001999
+  },
+  "witnesses": {}
+}

@@ -1,0 +1,49 @@
+{
+  "sources": 256,
+  "modes": {
+    "original": {
+      "attempted": 256,
+      "canonical": 256,
+      "incremental": 256,
+      "frozen_hits": {
+        "region_body": 256,
+        "indexed": 0,
+        "global_universe": 0
+      }
+    },
+    "inverse": {
+      "attempted": 256,
+      "canonical": 256,
+      "incremental": 256,
+      "frozen_hits": {
+        "region_body": 0,
+        "indexed": 0,
+        "global_universe": 0
+      }
+    },
+    "rotation": {
+      "attempted": 5530,
+      "canonical": 5507,
+      "incremental": 5507,
+      "frozen_hits": {
+        "region_body": 0,
+        "indexed": 0,
+        "global_universe": 0
+      }
+    },
+    "inverse_rotation": {
+      "attempted": 5530,
+      "canonical": 5507,
+      "incremental": 5507,
+      "frozen_hits": {
+        "region_body": 0,
+        "indexed": 0,
+        "global_universe": 0
+      }
+    }
+  },
+  "canonical_total": 11526,
+  "witnesses_sha256": "ac2def9507afdc12a5ae81deaa42b9f9106265d514e0650dfea0e6df5a388be8",
+  "wall_seconds": 7.941477666958235,
+  "scope": "Canonical unique states from cyclic shifts and inverse scrambles. Region hits count bodies only; no global proof credit or exhaustive coverage."
+}

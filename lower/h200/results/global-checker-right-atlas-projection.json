@@ -1,0 +1,177 @@
+{
+  "source_minimum": 8,
+  "reports": [
+    {
+      "slice": 12,
+      "upper": 103229339568576,
+      "uniform_upper": 104973869565954,
+      "population": 1019744590233600000,
+      "fraction": 0.0001012305831844899,
+      "rows": [
+        {
+          "suffix": 0,
+          "source_budget": 23,
+          "source_upper": 118001676,
+          "preserving_words": 1,
+          "swapping_words_max": 1,
+          "preserving_words_max": 1,
+          "uniform_upper": 236003352,
+          "upper": 236003352
+        },
+        {
+          "suffix": 1,
+          "source_budget": 22,
+          "source_upper": 118001676,
+          "preserving_words": 0,
+          "swapping_words_max": 3,
+          "preserving_words_max": 3,
+          "uniform_upper": 708010056,
+          "upper": 354005028
+        },
+        {
+          "suffix": 2,
+          "source_budget": 21,
+          "source_upper": 118001676,
+          "preserving_words": 3,
+          "swapping_words_max": 48,
+          "preserving_words_max": 48,
+          "uniform_upper": 11328160896,
+          "upper": 6018085476
+        },
+        {
+          "suffix": 3,
+          "source_budget": 20,
+          "source_upper": 118001676,
+          "preserving_words": 14,
+          "swapping_words_max": 108,
+          "preserving_words_max": 108,
+          "uniform_upper": 25488362016,
+          "upper": 14396204472
+        },
+        {
+          "suffix": 4,
+          "source_budget": 19,
+          "source_upper": 118001676,
+          "preserving_words": 267,
+          "swapping_words_max": 720,
+          "preserving_words_max": 720,
+          "uniform_upper": 169922413440,
+          "upper": 116467654212
+        },
+        {
+          "suffix": 5,
+          "source_budget": 18,
+          "source_upper": 118001676,
+          "preserving_words": 1070,
+          "swapping_words_max": 3132,
+          "preserving_words_max": 3132,
+          "uniform_upper": 739162498464,
+          "upper": 495843042552
+        },
+        {
+          "suffix": 6,
+          "source_budget": 17,
+          "source_upper": 70903,
+          "preserving_words": 12824,
+          "swapping_words_max": 33480,
+          "preserving_words_max": 33480,
+          "uniform_upper": 4747664880,
+          "upper": 3283092512
+        },
+        {
+          "suffix": 7,
+          "source_budget": 16,
+          "source_upper": 34285,
+          "preserving_words": 102516,
+          "swapping_words_max": 180357,
+          "preserving_words_max": 180357,
+          "uniform_upper": 12367079490,
+          "upper": 9698300805
+        },
+        {
+          "suffix": 8,
+          "source_budget": 15,
+          "source_upper": 11190,
+          "preserving_words": 1159666,
+          "swapping_words_max": 1951512,
+          "preserving_words_max": 1951512,
+          "uniform_upper": 43674838560,
+          "upper": 34814081820
+        },
+        {
+          "suffix": 9,
+          "source_budget": 14,
+          "source_upper": 3061,
+          "preserving_words": 12415130,
+          "swapping_words_max": 16584144,
+          "preserving_words_max": 16584144,
+          "uniform_upper": 101528129568,
+          "upper": 88766777714
+        },
+        {
+          "suffix": 10,
+          "source_budget": 13,
+          "source_upper": 526,
+          "preserving_words": 148083611,
+          "swapping_words_max": 184024272,
+          "preserving_words_max": 184024272,
+          "uniform_upper": 193593534144,
+          "upper": 174688746458
+        },
+        {
+          "suffix": 11,
+          "source_budget": 12,
+          "source_upper": 151,
+          "preserving_words": 1790878670,
+          "swapping_words_max": 2011512168,
+          "preserving_words_max": 2011512168,
+          "uniform_upper": 607476674736,
+          "upper": 574161016538
+        },
+        {
+          "suffix": 12,
+          "source_budget": 11,
+          "source_upper": 1,
+          "preserving_words": 22383239020,
+          "swapping_words_max": 24189900648,
+          "preserving_words_max": 24189900648,
+          "uniform_upper": 48379801296,
+          "upper": 46573139668
+        },
+        {
+          "suffix": 13,
+          "source_budget": 10,
+          "source_upper": 1,
+          "preserving_words": 282740837459,
+          "swapping_words_max": 298622363904,
+          "preserving_words_max": 298622363904,
+          "uniform_upper": 597244727808,
+          "upper": 581363201363
+        },
+        {
+          "suffix": 14,
+          "source_budget": 9,
+          "source_upper": 1,
+          "preserving_words": 3608378618854,
+          "swapping_words_max": 3745284835800,
+          "preserving_words_max": 3745284835800,
+          "uniform_upper": 7490569671600,
+          "upper": 7353663454654
+        },
+        {
+          "suffix": 15,
+          "source_budget": 8,
+          "source_upper": 1,
+          "preserving_words": 46265291764128,
+          "swapping_words_max": 47463720997824,
+          "preserving_words_max": 47463720997824,
+          "uniform_upper": 94927441995648,
+          "upper": 93729012761952
+        }
+      ]
+    }
+  ],
+  "native_seconds": 0.737,
+  "total_seconds": 1.12,
+  "scope": "One frozen frame-zero diagonal source; arbitrary additive right suffix and any paired symmetry. All side-swapping inputs relaxed to the most favorable balanced palette separately at each length. No seam discount or other source atlas."
+}

@@ -1,0 +1,97 @@
+{
+  "input_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "bodies": [
+    {
+      "slice": 6,
+      "sample": 1,
+      "body": "1821201c1d1b221f1e23191a25242926252526242427272728282a292926282b2b2b2a2a",
+      "orders": [
+        {
+          "start_side": 0,
+          "covered": 1356,
+          "counts": {
+            "edge_tuples": 126,
+            "double_pairs": 22795,
+            "charged_products": 1596
+          }
+        },
+        {
+          "start_side": 1,
+          "covered": 1000,
+          "counts": {
+            "edge_tuples": 130,
+            "double_pairs": 27985,
+            "charged_products": 1202
+          }
+        }
+      ],
+      "covered21": 123,
+      "covered23": 2239,
+      "holes21": 11397,
+      "holes23": 9281,
+      "cost_histogram": {
+        "18": 1,
+        "20": 19,
+        "21": 103,
+        "22": 447,
+        "23": 1669
+      },
+      "ledger_sha256": "7dd56f797c281daafb4b10e813fc5e3575f96eed4f6b802afc20a4170f18feff",
+      "dual_replayed": 2239
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "body": "231a1c1920181d21221b1f1e2529242429252626242727282b2a282926252a272a282b2b",
+      "orders": [
+        {
+          "start_side": 0,
+          "covered": 1350,
+          "counts": {
+            "edge_tuples": 172,
+            "double_pairs": 32053,
+            "charged_products": 1508
+          }
+        },
+        {
+          "start_side": 1,
+          "covered": 1101,
+          "counts": {
+            "edge_tuples": 187,
+            "double_pairs": 29326,
+            "charged_products": 1312
+          }
+        }
+      ],
+      "covered21": 89,
+      "covered23": 2311,
+      "holes21": 11431,
+      "holes23": 9209,
+      "cost_histogram": {
+        "19": 3,
+        "20": 8,
+        "21": 78,
+        "22": 402,
+        "23": 1820
+      },
+      "ledger_sha256": "5627cf309290893e78507efe59922795a954cae7a000d089605fe7131640815f",
+      "dual_replayed": 2311
+    }
+  ],
+  "planted_controls": [
+    {
+      "side": 0,
+      "known": 13,
+      "recovered": 13
+    },
+    {
+      "side": 1,
+      "known": 13,
+      "recovered": 13
+    }
+  ],
+  "setup_seconds": 4.162,
+  "scan_seconds": 28.102,
+  "total_seconds": 60.444,
+  "scope": "Exact five-run membership at <=23 for the two fixed bodies, both orders and all frames. All retained words dual-replayed. No unrestricted exclusion or slice-wide claim."
+}

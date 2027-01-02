@@ -1,0 +1,7 @@
+{
+  "source_sha256": "ac2def9507afdc12a5ae81deaa42b9f9106265d514e0650dfea0e6df5a388be8",
+  "selected": 256,
+  "witness_sha256": "c6a5c7224984c623bc101292d2a6f1ab558e7194bcb5ad0e644120ce71741499",
+  "provenance_sha256": "d809201f0c8ef7febf9a2f0166d6fb9671864db3f1d90aacbeb8c58908c5d7e3",
+  "scope": "One positive per source; no global novelty claim."
+}

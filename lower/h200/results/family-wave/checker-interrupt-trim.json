@@ -1,0 +1,64 @@
+{
+  "pattern_depth": 6,
+  "verified_shortlex_rules": 24540,
+  "rows": [
+    {
+      "side": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "patterns": 8,
+      "subgroup_ball": 63777,
+      "automaton_states": 47806,
+      "eligible_prefixes": [
+        1,
+        8,
+        108,
+        1392,
+        18000,
+        232232,
+        2989956,
+        38501562,
+        495857179,
+        6386042567,
+        82244451431,
+        1059206893012,
+        13641273166252
+      ],
+      "upper": 72416896342071897246480
+    },
+    {
+      "side": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "patterns": 8,
+      "subgroup_ball": 63777,
+      "automaton_states": 47806,
+      "eligible_prefixes": [
+        1,
+        8,
+        100,
+        1296,
+        16752,
+        216104,
+        2782452,
+        35834094,
+        461488121,
+        5943414546,
+        76543893026,
+        985790365171,
+        12695759429628
+      ],
+      "upper": 67397490732529366610472
+    }
+  ],
+  "upper": 139814387074601263856952,
+  "population": 31408133379194880000000,
+  "fraction": 4.451534428569893,
+  "scope": "Upper bound for <=12 setup then H* opposite? H*, total <=23. Assumes supplied suffix caps. No unrestricted distance claim."
+}

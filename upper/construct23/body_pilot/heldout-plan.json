@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "row": 204,
+    "body": "18191a1b1e1f20231c21221d2924242426292529262727272828282526252a2a2a2b2b2b",
+    "ledger_sha256": "08b822ea2113b44c3dd9a2d411f915defe2648edd4e3bc0a4178427f489e2758",
+    "lean_sha256": "b78bb331e8af688ad503fcf18d50355500d4ffc4ad3a94d1869fb314d50131fb"
+  },
+  "selection": "min SHA256(blind-parent-v1: || body) over frozen 82",
+  "target_body": "1a191c1b1e1f20231821221d2924242426292625292727272a2a282526252b2a2b2b2828",
+  "target_move": 2,
+  "target_selection": "min SHA256(blind-neighbor-v1: || canonical body) over one-turn neighbors, excluding parent and four prior target body orbits",
+  "planned_method": "Use the existing full parent ledger; same charged incoming-turn and prefix-ball-depth-5 transfer. Check native, geometric and Lean replay.",
+  "source_generation": "Pre-existing certificate; no new direct solve. Historical generation time is unmeasured in this experiment. Measure source decode/replay and transfer/Lean time separately.",
+  "scope": "Predeclared only. No transfer run or coverage measured."
+}

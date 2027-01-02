@@ -1,0 +1,48 @@
+{
+  "by_stabilizer_order": {
+    "1": {
+      "families": 8,
+      "representatives": 92160,
+      "plans": 1
+    },
+    "4": {
+      "families": 1,
+      "representatives": 2928,
+      "plans": 1
+    },
+    "6": {
+      "families": 1,
+      "representatives": 1960,
+      "plans": 1
+    },
+    "8": {
+      "families": 1334,
+      "representatives": 2000632,
+      "plans": 7
+    },
+    "12": {
+      "families": 62,
+      "representatives": 62216,
+      "plans": 3
+    },
+    "16": {
+      "families": 28,
+      "representatives": 22008,
+      "plans": 1
+    },
+    "24": {
+      "families": 10,
+      "representatives": 5168,
+      "plans": 7
+    },
+    "48": {
+      "families": 4,
+      "representatives": 1144,
+      "plans": 2
+    }
+  },
+  "families": 1448,
+  "representatives": 2188216,
+  "uncompressed_words": 16680960,
+  "body_assertions_sha256": "a11a13fa6a5f8d71412c9fad1a70b2381e76df5aabef01f15672289693e1b42f"
+}

@@ -1,0 +1,20 @@
+{
+  "pairs": 48,
+  "raw_union": 502236,
+  "selection": "maximum observed fixed row, then edge/side/row tie break",
+  "pair": "pair-06",
+  "edge": 80061,
+  "side": 0,
+  "fixed_row": "242425292625292526262429",
+  "fixed_row_orbit_size": 5760,
+  "observed_fixed_row": 2480,
+  "sectors": [
+    {
+      "opposite_orbit_size": 11520,
+      "targets": 132710400,
+      "observed": 2480,
+      "holes": 132707920
+    }
+  ],
+  "scope": "Frozen native masks only; no new search, no historical dedup or Lean proof."
+}

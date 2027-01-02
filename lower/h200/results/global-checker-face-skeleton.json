@@ -1,0 +1,30 @@
+{
+  "scope": "One B04 literal body; fixed known 21-slot face skeleton, each slot either sign or omitted. Exact union for this grammar only.",
+  "target_sha256": "4b5dd67eb3ed3ed017d5bbea42d14856c1457a121bb7920041fbd48c48c7724a",
+  "label": "B04",
+  "id": "04",
+  "skeleton": "734f2f1c2d09ca46a5a30",
+  "slots": 21,
+  "slot_assignments": 10460353203,
+  "assignments_per_side": [
+    177147,
+    59049
+  ],
+  "body_keys_left": 122067,
+  "raw_body_join_pairs": 1,
+  "pairs_by_goal": {
+    "2": 1
+  },
+  "corner_population": 11520,
+  "covered": 1,
+  "residual": 11519,
+  "witnessed_costs": {
+    "21": 1
+  },
+  "shallow_brute_control": true,
+  "known_target_covered": true,
+  "setup_seconds": 0.073,
+  "join_seconds": 1.64,
+  "total_seconds": 1.713,
+  "witness_sha256": "8de84cbaef1dbfc01072d2f17cb336aea99d26b7931696924a2fc40e21a51718"
+}

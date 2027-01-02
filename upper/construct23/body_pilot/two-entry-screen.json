@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "f899deb15e3f053972cb461463433e7e509c07f64ad93db9e6cd4a26870319c9",
+  "parents": 111,
+  "prefix_depth": 3,
+  "ball_depth": 4,
+  "ball_states": 37665,
+  "tested_parent_pairs": 24864,
+  "successful_parent_pairs": 40,
+  "new_candidate_body_orbits": 0,
+  "candidates": [],
+  "seconds": 11.202,
+  "scope": "Conditional full-body screen with exact short prefix actions. No new proof credit."
+}

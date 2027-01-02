@@ -1,0 +1,36 @@
+{
+  "fixed_frame_states": 1884233353606546,
+  "minimum_symmetry_classes": 3271238461123,
+  "cost_histogram": [
+    1,
+    16,
+    160,
+    1408,
+    11808,
+    92544,
+    663860,
+    4261760,
+    23173871,
+    91038234,
+    224048649,
+    849434270,
+    5336487235,
+    29947454558,
+    149393976150,
+    737998677530,
+    3449764642336,
+    15597498726970,
+    65360624134740,
+    238121350143026,
+    589954434307484,
+    675559792539836,
+    185851239153064,
+    109414780637036
+  ],
+  "scope": "Constructive ordered product with one middle witness per center pair. Different chosen middle witnesses may move corners; no additive union with the earlier nested product is asserted. Native histograms and replays are computational inputs, not a full Lean census.",
+  "input_sha256": {
+    "results/edge-fibre-v1/union56.json": "67f28cc6a484c2b88a86d4a64cfba2f6568750a4d2fcb62e3c6ea0e995a3e2ff",
+    "results/edge-fibre-v1/fibre56.json": "03214807a4853c2ea44a83ae4ef06de9bf32d1718c0410d67c976b6a9c49ec00",
+    "results/nested-factors-v1/edge-hist.json": "0c426e2ad6cbf10a3699cf5106335eee858d53ac715368d85c213034b51d2b3e"
+  }
+}

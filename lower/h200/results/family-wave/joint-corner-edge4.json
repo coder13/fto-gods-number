@@ -1,0 +1,20 @@
+{
+  "states": 136857600,
+  "maximum": 9,
+  "histogram": [
+    12,
+    192,
+    2496,
+    30096,
+    347472,
+    3654696,
+    28977996,
+    86344320,
+    17498796,
+    1524
+  ],
+  "named_edges": 4,
+  "corner_states": 11520,
+  "edge_states": 11880,
+  "scope": "Joint corners and named edges; centres ignored; 12 aligned solved frames."
+}

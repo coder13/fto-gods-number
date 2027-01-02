@@ -1,0 +1,7 @@
+{
+  "selected_two_move_endpoints": 96,
+  "reached_on_rewritten_control_paths": 0,
+  "witnesses": [],
+  "seconds": 9.628,
+  "scope": "Positive 21-turn examples only. A has recorded distance 23 conditional on its native depth-22 exclusion. No full-slice coverage follows."
+}

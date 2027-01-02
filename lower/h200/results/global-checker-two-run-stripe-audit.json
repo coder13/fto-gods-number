@@ -1,0 +1,42 @@
+{
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "baseline_sha256": {
+    "B03.tsv": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+    "global-checker-fixed-schedule-supply.tsv.gz": "5c23d56873839da5272d405e6877c2bf46b2916c96e76665f0db5db379f9e6d1",
+    "global-checker-fixed-schedule-supply-capped.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply-triple.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply-edge-pair.tsv.gz": "8528e9c660527abf62c11ebdfbf1ad5f699c4c433fdf7634eed66ef883a498b7"
+  },
+  "baseline_raw_states": 1520,
+  "receipts": 12,
+  "rows": {
+    "B04": {
+      "physical": 1,
+      "overlap": 1,
+      "new_orbits": 0
+    },
+    "B06": {
+      "physical": 2,
+      "overlap": 2,
+      "new_orbits": 0
+    },
+    "B09": {
+      "physical": 1,
+      "overlap": 1,
+      "new_orbits": 0
+    },
+    "B0a": {
+      "physical": 6,
+      "overlap": 6,
+      "new_orbits": 0
+    },
+    "B0d": {
+      "physical": 2,
+      "overlap": 2,
+      "new_orbits": 0
+    }
+  },
+  "distinct_paired_orbits": 12,
+  "novel_paired_orbits": 0,
+  "scope": "Native and geometric replay of all receipts. Orbit overlap against the named positive file, B03 and four schedule catalogues only. Other historical inventories are excluded."
+}

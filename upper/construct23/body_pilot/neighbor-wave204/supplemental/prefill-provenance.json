@@ -1,0 +1,225 @@
+{
+  "090531150584aeabba777fb0cd107befd7599dc83425a45cf65aa3cd8d0f87af": {
+    "row": "poolV29",
+    "corner": 10648,
+    "entrance": [
+      11
+    ]
+  },
+  "0a64094aa06191f77da6e255fe376b8fc51fc5e54d8bfe51d8763fbaefc6b90d": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      13,
+      3,
+      12
+    ]
+  },
+  "0dda950aa3efb43a373a1480f19326fe81dbbf005cd0e1bcf8dd4acd5a2b3722": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      13,
+      11,
+      7
+    ]
+  },
+  "10c09877d585803f2a7d536d754771c29ab51151583639a6d9416669fb8fd379": {
+    "row": "poolU5",
+    "corner": 3643,
+    "entrance": [
+      3,
+      15,
+      1,
+      2
+    ]
+  },
+  "12a18d4f2a792bf025f3ebd25f70c8ea43c200c82570457ceadb2222328bc2c0": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      13,
+      11,
+      4
+    ]
+  },
+  "1922fb7eea425c5c2db30118915fe0c709fae79cb163ede95703447c648973b5": {
+    "row": "poolV29",
+    "corner": 6190,
+    "entrance": [
+      3,
+      7,
+      12
+    ]
+  },
+  "1c1964b01ab80906c8b62b37d3959b268902121ebb05898c5d24e11cb08be5a5": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      13,
+      11,
+      4
+    ]
+  },
+  "4077a4ecba0ab07dc490bed62034059eb4298a7271a8c3778a0b4691296cb58c": {
+    "row": "poolV29",
+    "corner": 7037,
+    "entrance": [
+      11
+    ]
+  },
+  "47e2f2da445629e644368d67d09d680a36f3ae3f8b5f63dd4be7ca07a787596b": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      13,
+      11,
+      6
+    ]
+  },
+  "4de0bc43440b6bb6dc84d529c468134878422b904eac8796a48f75120fdf4055": {
+    "row": "poolV30",
+    "corner": 3643,
+    "entrance": [
+      3,
+      7,
+      11
+    ]
+  },
+  "52a97ed493f131f877cfde5f596c6d63fe5f990d8e1528c424a4163db83c1629": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      13,
+      3,
+      15
+    ]
+  },
+  "58436114ffc8b1ad8ae682c227c731c3f4322a4fae142b630a39e6ee24f97663": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      11,
+      7,
+      14
+    ]
+  },
+  "687b97f0f01a35a96b693a1af1df312c28cf20245ca44fd560a014ed33ed9e72": {
+    "row": "poolV29",
+    "corner": 7179,
+    "entrance": [
+      11
+    ]
+  },
+  "8aaf3b5f4af0ff724e76b475a5ac2a12ddff6bd123b3f6b02798867b244708ae": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      13,
+      3,
+      12
+    ]
+  },
+  "9106c11e0ada65d439842597a47903d7bbce24d89a416b595946ac7a9e3838c5": {
+    "row": "poolV29",
+    "corner": 10684,
+    "entrance": [
+      11
+    ]
+  },
+  "97900a966d988f48b2be5305131137983fd1930a63f11f37794ab3f981cad62c": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      13,
+      3,
+      14
+    ]
+  },
+  "991d642349dccf9ab8eee7bcc0a38c52397d235789ae95d4af6b8c29201e9da9": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      13,
+      11,
+      6
+    ]
+  },
+  "a1b375b652265f859c9c261d508b08ea5878eb13508848aeadc1e4b67e98da9e": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      3,
+      7,
+      11
+    ]
+  },
+  "ac07fd2efdb42db5d68c89cb688a50a7e43ef18ba18c8a60017e8fc1ebe4785e": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      3,
+      7,
+      11
+    ]
+  },
+  "c2cef636e3c451859e2d47102114d2cd3ebdaf9d3cfdd1363a5c6f6c0466bf57": {
+    "row": "poolV29",
+    "corner": 6190,
+    "entrance": [
+      11,
+      7,
+      12
+    ]
+  },
+  "d56ec7989f2763240c0b17735de7ea57f5bb41f250f508611bfca289aeb13626": {
+    "row": "poolV30",
+    "corner": 3256,
+    "entrance": [
+      3,
+      7,
+      14
+    ]
+  },
+  "d68d38509a0238a22dbf7688dedd2e1811f8df6484fe2d8ba5fbc0388fcec1ca": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      11,
+      7,
+      14
+    ]
+  },
+  "e14418be1c1624836b80f4a69f66ea697776fbf7e7ec24682cbef39f9e5d987b": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      13,
+      3,
+      14
+    ]
+  },
+  "eba08a7eb52e749e986f6864360f641003f98355a01320d28563e9ec45ca5543": {
+    "row": "poolV30",
+    "corner": 7341,
+    "entrance": [
+      3,
+      7,
+      14
+    ]
+  },
+  "f797afffada0c8507b00d81b1a754123a11c0fda5feb6cfd1a8a697fff1cc86a": {
+    "row": "poolV29",
+    "corner": 7457,
+    "entrance": [
+      11
+    ]
+  },
+  "fd6afd4624fa135a7cfc5100610a9d31c9b4141bd15baab75f22875fe20b1432": {
+    "row": "poolV29",
+    "corner": 1254,
+    "entrance": [
+      11
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "source_sha256": "6bf488313f989680e08597afd8232562176ce1a97dd9b189d8b9dbd805f527fc",
+  "scope": "exact raw-state comparison against present direct body6576 banks",
+  "external": 6,
+  "already_direct": 6,
+  "incremental": 0,
+  "records": [
+    {
+      "id": "e395d0e9e0632c223bbe6158f4b8516025435ecad7f8e8098d32dafc6b807c66",
+      "external_length": 23,
+      "direct_stage": "retry15.tsv"
+    },
+    {
+      "id": "2c6ad8d066e87bbc9a7e7e5b3487530142728a345fc842db0aaa04f4b2bc417e",
+      "external_length": 23,
+      "direct_stage": "retry15.tsv"
+    },
+    {
+      "id": "3a466021d4ed3596d3eba596db26ce9e86633d4435fb1556a228810395d70fe5",
+      "external_length": 23,
+      "direct_stage": "retry90.tsv"
+    },
+    {
+      "id": "63f0e52c2ed566757af00fbbc7e87a62f733f6d8158be5dcb21305ce106edf12",
+      "external_length": 23,
+      "direct_stage": "retry15.tsv"
+    },
+    {
+      "id": "e7dba75c36acf48541aa85e5862f86e315f5a8c3c9b9097ecffd0e8a257a581a",
+      "external_length": 23,
+      "direct_stage": "retry15.tsv"
+    },
+    {
+      "id": "6dcf05387a463374f55e24c22692ca24b8229394ac386343092c14a1c5771adc",
+      "external_length": 22,
+      "direct_stage": "retry15.tsv"
+    }
+  ]
+}

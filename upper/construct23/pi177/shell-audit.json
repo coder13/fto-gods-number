@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "hole_queries": 2304,
+    "hole_hits": 0,
+    "positive_controls": 128
+  },
+  "shell_data_sha256": "3ea758b8f3d50b936136baefcb0b31a15f35ff4814d8c67713059aed0f577a27",
+  "scope": "Native lookup of frozen Pi177 hole ranks in Lean ShellData radius 8. Positive controls truncate the unprefixed suffix to eight moves. No exhaustive Lean nonmembership theorem or global claim."
+}

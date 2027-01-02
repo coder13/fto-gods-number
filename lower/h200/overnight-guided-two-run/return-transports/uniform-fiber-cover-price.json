@@ -1,0 +1,12 @@
+{
+  "scope": "Full-state project-orbit obligations for the selected fixed-tail two-turn routing. Distinct canonical center fibers are disjoint. These are obligations, not states solved or a runtime estimate.",
+  "source_fibers": 616,
+  "population_per_raw_fiber": 2759049216000,
+  "budget_and_stabilizer_histogram": {
+    "21:1": 248,
+    "23:1": 368
+  },
+  "orbit_count_lower_bound": 1699574317056000,
+  "orbit_count_upper_bound": 1699574317056000,
+  "seconds": 0.088880709001387
+}

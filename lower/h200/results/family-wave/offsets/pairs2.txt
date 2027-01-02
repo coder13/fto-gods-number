@@ -1,0 +1,14 @@
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+side 0 conditions 663 signatures 4003
+side 1 conditions 979 signatures 4793
+cells 19186379 base 696374970 joins 713379 prepared 0.28321
+masks 10727 max9 431 max10 16 built 0.346762
+i 0 j 0 direct 660 possible 1395 impossible 9464 max_gaps 5 extra 787307510016 best 7451424000 calls 39551 elapsed 0.57979
+control 4612 tier 0 gaps 1 count 12936500 elapsed 0.820417
+control 7364 tier 0 gaps 1 count 0 elapsed 1.05554
+control 10442 tier 0 gaps 5 count 100 elapsed 1.28919
+i 0 j 1 direct 10864 possible 590 impossible 65 max_gaps 3 extra 3942195698880 best 36986808384 calls 21689 elapsed 1.78718
+control 367 tier 1 gaps 2 count 0 elapsed 2.40121
+control 3549 tier 1 gaps 1 count 64213209 elapsed 5.23394
+control 8407 tier 1 gaps 3 count 15400 elapsed 6.71462
+i 1 j 1 direct 11519 possible 0 impossible 0 max_gaps 0 extra 0 best 0 calls 0 elapsed 6.7152

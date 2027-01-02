@@ -1,0 +1,25 @@
+{
+  "target_sha256": "47a316d88254bdf08b634b265608674f0455ae5589376630e77078bc14122364",
+  "stage": 282,
+  "source_bodies": 282,
+  "short_source_bodies": 211,
+  "short_source_words": 16544,
+  "targets": 276,
+  "target_bodies": 10,
+  "prefixes": 2913,
+  "body_index_entries": 821466,
+  "reverse_probes": 1572480,
+  "body_joins": 11634,
+  "charged_hits": 0,
+  "reduced_boundary_hits": 154,
+  "rule_count": 6624,
+  "solved": 2,
+  "residual": 274,
+  "seconds": {
+    "source_prefill": 0.658,
+    "index": 1.308,
+    "join": 8.19,
+    "dual_replay": 0.0
+  },
+  "scope": "Frozen target panel, recorded source ledgers at stage 282, \u226423 recorded source + \u22645 entrance, using 6-to-5 labelled-site rewrites and commuting reductions. Full-state positives dual-replayed; no global novelty claim."
+}

@@ -1,0 +1,543 @@
+{
+  "scope": "Identity frame, raw \u226423 product; all shortest edge descents up to cap. Baseline full A+single B; expanded all frozen B shards. Truncated searches give lower bounds. Novelty is relative to this construction only.",
+  "seed": 20270101,
+  "cap": 20000,
+  "controls": 16,
+  "targets": 64,
+  "complete": 64,
+  "deterministic_baseline": 0,
+  "all_descents_baseline": 0,
+  "deterministic_expanded": 0,
+  "all_descents_expanded": 0,
+  "new_vs_all_descents_baseline": 0,
+  "witnesses": {},
+  "cases": [
+    {
+      "id": "index:2:2150",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:2:10862",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:42:6775",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:42:9640",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:75:115",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:95:9175",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:102:5805",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:113:7769",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:127:1969",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:145:8648",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:155:8320",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:166:6968",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:166:9738",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:166:10724",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:170:9834",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:176:10492",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:182:7067",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:246:9194",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:255:9224",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:269:3263",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:269:7345",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:282:1010",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:282:9655",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:283:3237",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:291:347",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:291:7085",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:307:10534",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:323:319",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:332:9473",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:335:1596",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:352:9353",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:356:4467",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:376:9833",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:411:6407",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:414:2637",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:428:11499",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:440:5442",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:440:7117",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:457:5267",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:466:11059",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:468:7319",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:468:8474",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:471:10144",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:481:3098",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:486:10570",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:490:4678",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:492:3607",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:492:4366",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:509:10564",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:512:3748",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:515:3265",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:523:8084",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:550:4449",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:563:34",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:563:2893",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:563:3352",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:565:453",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:565:5070",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:583:1141",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:585:4746",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:619:4398",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:626:4914",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:647:2885",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    },
+    {
+      "id": "index:655:5450",
+      "truncated": false,
+      "detbase": false,
+      "base": false,
+      "detexpanded": false,
+      "expanded": false
+    }
+  ],
+  "shard_manifest_verified": true,
+  "inputs": {
+    "lower/h200/results/global-checker-index-overlay-next193/remaining.tsv.gz": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "data/group/revisit/remaining.tsv": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "/private/tmp/fto-edge-dist.bin": "d55553747f2aed08313d56a0e23fe9fe5365c0763fc7a981a719ffc65eece313",
+    "/private/tmp/fto-center-costs.bin": "121019dd86cd8f27b6bda8b6e077af825826c905ef1a630a7f0697c100a3c256",
+    "/private/tmp/fto-edge-fibre56-full.bin": "a23a1b9036e41a5f88e61b0a1c5cc73664c02772edd11a21e4328c31a342b648",
+    "data/experiments/refresh-audit/multiplicity-full/shards.json": "8bc94e899af63d7a7b1e17bc298163ef8b675c650ac680f8ba7e661ab04acf15"
+  },
+  "seconds": {
+    "prepare": 1.0696126660004666,
+    "compile_scan": 8.393104334001691,
+    "verify": 0.1812909159998526,
+    "total": 9.644008999999642
+  }
+}

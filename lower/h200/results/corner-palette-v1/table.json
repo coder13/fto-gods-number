@@ -1,0 +1,91 @@
+{
+  "corner_representatives": 51,
+  "slots": 18849600,
+  "reached": 14788336,
+  "histogram": [
+    1,
+    2,
+    10,
+    109,
+    1314,
+    15114,
+    160505,
+    1388902,
+    6516976,
+    6439908,
+    265451,
+    44
+  ],
+  "raw_mass_histogram": [
+    12,
+    192,
+    2496,
+    31248,
+    377424,
+    4345404,
+    46204260,
+    399916788,
+    1876523076,
+    1854094896,
+    76288992,
+    7212
+  ],
+  "symmetries": 288,
+  "corner_states": 11520,
+  "palette_states": 369600,
+  "physical_samples_per_depth": 100,
+  "seed": 23,
+  "sample_histograms": {
+    "5": {
+      "1": 3,
+      "2": 3,
+      "3": 22,
+      "4": 18,
+      "5": 54
+    },
+    "10": {
+      "2": 1,
+      "3": 2,
+      "5": 6,
+      "6": 21,
+      "7": 27,
+      "8": 39,
+      "9": 4
+    },
+    "15": {
+      "6": 10,
+      "7": 27,
+      "8": 41,
+      "9": 21,
+      "10": 1
+    },
+    "20": {
+      "5": 1,
+      "6": 2,
+      "7": 20,
+      "8": 43,
+      "9": 32,
+      "10": 2
+    },
+    "23": {
+      "5": 2,
+      "6": 1,
+      "7": 12,
+      "8": 47,
+      "9": 36,
+      "10": 2
+    }
+  },
+  "explicit_shallow_mass": [
+    12,
+    192,
+    2496,
+    31248
+  ],
+  "comparison": null,
+  "native_bench": null,
+  "bench_starts": 0,
+  "comparison_scope": null,
+  "seconds": 93.029,
+  "scope": "Exact joint projection only. Native quotient BFS and edge/descent checks; no full-state coverage or Lean proof of the table."
+}

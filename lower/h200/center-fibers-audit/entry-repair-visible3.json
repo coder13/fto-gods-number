@@ -1,0 +1,3151 @@
+{
+  "receipts_sha256": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "width": 3,
+  "commute": false,
+  "windows": true,
+  "visible": true,
+  "lift": 0,
+  "shortlex": true,
+  "words": 2913,
+  "suffix_queries": {
+    "hits": 0,
+    "misses": 0,
+    "maxsize": null,
+    "currsize": 0
+  },
+  "intersections": 149,
+  "totals": {
+    "states": 1716480,
+    "old": 1584931,
+    "new": 1713538
+  },
+  "marginal": 128607,
+  "holes": 2942,
+  "rows": [
+    {
+      "receipt_line": 373,
+      "slice": 15,
+      "trit": 70,
+      "old": 10435,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 385,
+      "slice": 3,
+      "trit": 8,
+      "old": 10646,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 978,
+      "slice": 13,
+      "trit": 56,
+      "old": 10514,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 1434,
+      "slice": 11,
+      "trit": 43,
+      "old": 10745,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 1731,
+      "slice": 12,
+      "trit": 0,
+      "old": 10405,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 1769,
+      "slice": 14,
+      "trit": 2,
+      "old": 10646,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 2000,
+      "slice": 8,
+      "trit": 24,
+      "old": 10687,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 2589,
+      "slice": 22,
+      "trit": 51,
+      "old": 10668,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 3616,
+      "slice": 1,
+      "trit": 7,
+      "old": 10646,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 3636,
+      "slice": 9,
+      "trit": 60,
+      "old": 10601,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 4469,
+      "slice": 18,
+      "trit": 37,
+      "old": 10561,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5086,
+      "slice": 14,
+      "trit": 23,
+      "old": 10745,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5113,
+      "slice": 23,
+      "trit": 64,
+      "old": 10689,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5197,
+      "slice": 11,
+      "trit": 14,
+      "old": 10730,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 5491,
+      "slice": 3,
+      "trit": 69,
+      "old": 10435,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5559,
+      "slice": 3,
+      "trit": 15,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5781,
+      "slice": 23,
+      "trit": 8,
+      "old": 10646,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 5900,
+      "slice": 0,
+      "trit": 80,
+      "old": 10420,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 6073,
+      "slice": 18,
+      "trit": 34,
+      "old": 10650,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 6319,
+      "slice": 4,
+      "trit": 39,
+      "old": 10561,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 6350,
+      "slice": 10,
+      "trit": 24,
+      "old": 10730,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 7006,
+      "slice": 20,
+      "trit": 16,
+      "old": 10745,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7006,
+      "slice": 16,
+      "trit": 77,
+      "old": 10435,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7060,
+      "slice": 5,
+      "trit": 66,
+      "old": 10561,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7105,
+      "slice": 23,
+      "trit": 27,
+      "old": 10687,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7204,
+      "slice": 12,
+      "trit": 59,
+      "old": 10730,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7208,
+      "slice": 3,
+      "trit": 47,
+      "old": 10668,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 7409,
+      "slice": 15,
+      "trit": 20,
+      "old": 10731,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 7570,
+      "slice": 12,
+      "trit": 15,
+      "old": 10687,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 7875,
+      "slice": 15,
+      "trit": 3,
+      "old": 10646,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 7902,
+      "slice": 18,
+      "trit": 29,
+      "old": 10731,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 8459,
+      "slice": 8,
+      "trit": 1,
+      "old": 10405,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 8484,
+      "slice": 1,
+      "trit": 52,
+      "old": 10689,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 8712,
+      "slice": 15,
+      "trit": 63,
+      "old": 10730,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 8737,
+      "slice": 17,
+      "trit": 14,
+      "old": 10730,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 8737,
+      "slice": 21,
+      "trit": 43,
+      "old": 10745,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 8762,
+      "slice": 5,
+      "trit": 24,
+      "old": 10732,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 8831,
+      "slice": 5,
+      "trit": 65,
+      "old": 10227,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 8963,
+      "slice": 16,
+      "trit": 15,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 8963,
+      "slice": 20,
+      "trit": 76,
+      "old": 10561,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9034,
+      "slice": 21,
+      "trit": 69,
+      "old": 10561,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9034,
+      "slice": 17,
+      "trit": 72,
+      "old": 10435,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9256,
+      "slice": 17,
+      "trit": 38,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9256,
+      "slice": 21,
+      "trit": 70,
+      "old": 10601,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9282,
+      "slice": 23,
+      "trit": 38,
+      "old": 10732,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9361,
+      "slice": 12,
+      "trit": 16,
+      "old": 10745,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 9613,
+      "slice": 14,
+      "trit": 80,
+      "old": 10420,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 10148,
+      "slice": 14,
+      "trit": 32,
+      "old": 10731,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 10273,
+      "slice": 3,
+      "trit": 8,
+      "old": 10687,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 57,
+      "old": 10650,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 65,
+      "old": 10227,
+      "new": 11437,
+      "routes": 9
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 73,
+      "old": 10435,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 10500,
+      "slice": 12,
+      "trit": 50,
+      "old": 10650,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 10938,
+      "slice": 19,
+      "trit": 70,
+      "old": 10435,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 11065,
+      "slice": 10,
+      "trit": 44,
+      "old": 10601,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 11201,
+      "slice": 8,
+      "trit": 71,
+      "old": 10435,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 11986,
+      "slice": 22,
+      "trit": 35,
+      "old": 10689,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 12216,
+      "slice": 15,
+      "trit": 28,
+      "old": 10646,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 12349,
+      "slice": 5,
+      "trit": 62,
+      "old": 10668,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 12853,
+      "slice": 3,
+      "trit": 36,
+      "old": 10561,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "old": 10646,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "old": 10687,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 13294,
+      "slice": 15,
+      "trit": 63,
+      "old": 10730,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 13322,
+      "slice": 1,
+      "trit": 78,
+      "old": 10561,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 13512,
+      "slice": 23,
+      "trit": 23,
+      "old": 10731,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 13588,
+      "slice": 1,
+      "trit": 61,
+      "old": 10730,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 14391,
+      "slice": 0,
+      "trit": 42,
+      "old": 10601,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "old": 10420,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15066,
+      "slice": 13,
+      "trit": 51,
+      "old": 10668,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 15122,
+      "slice": 9,
+      "trit": 13,
+      "old": 10731,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15156,
+      "slice": 1,
+      "trit": 27,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15566,
+      "slice": 12,
+      "trit": 5,
+      "old": 10646,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15568,
+      "slice": 14,
+      "trit": 64,
+      "old": 10650,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 15647,
+      "slice": 15,
+      "trit": 20,
+      "old": 10689,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15824,
+      "slice": 4,
+      "trit": 19,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 31,
+      "old": 10731,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 43,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 55,
+      "old": 10650,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 16794,
+      "slice": 13,
+      "trit": 25,
+      "old": 10731,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 16806,
+      "slice": 20,
+      "trit": 37,
+      "old": 10561,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 16806,
+      "slice": 16,
+      "trit": 71,
+      "old": 10435,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 16983,
+      "slice": 20,
+      "trit": 7,
+      "old": 10646,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 16983,
+      "slice": 16,
+      "trit": 30,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 17033,
+      "slice": 14,
+      "trit": 37,
+      "old": 10732,
+      "new": 11519,
+      "routes": 9
+    },
+    {
+      "receipt_line": 17206,
+      "slice": 1,
+      "trit": 21,
+      "old": 10731,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 17900,
+      "slice": 3,
+      "trit": 38,
+      "old": 10561,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 18063,
+      "slice": 17,
+      "trit": 28,
+      "old": 10745,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 18063,
+      "slice": 21,
+      "trit": 63,
+      "old": 10601,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 18065,
+      "slice": 10,
+      "trit": 25,
+      "old": 10732,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 18460,
+      "slice": 14,
+      "trit": 13,
+      "old": 10646,
+      "new": 11520,
+      "routes": 129
+    },
+    {
+      "receipt_line": 18548,
+      "slice": 10,
+      "trit": 55,
+      "old": 10730,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19157,
+      "slice": 12,
+      "trit": 62,
+      "old": 10601,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19164,
+      "slice": 4,
+      "trit": 29,
+      "old": 10689,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19300,
+      "slice": 22,
+      "trit": 64,
+      "old": 10420,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19398,
+      "slice": 14,
+      "trit": 63,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19415,
+      "slice": 13,
+      "trit": 54,
+      "old": 10650,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 19416,
+      "slice": 23,
+      "trit": 51,
+      "old": 10732,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19647,
+      "slice": 9,
+      "trit": 1,
+      "old": 10635,
+      "new": 11423,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19670,
+      "slice": 22,
+      "trit": 12,
+      "old": 10731,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 19898,
+      "slice": 3,
+      "trit": 80,
+      "old": 10227,
+      "new": 11437,
+      "routes": 9
+    },
+    {
+      "receipt_line": 20635,
+      "slice": 14,
+      "trit": 10,
+      "old": 10731,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 20686,
+      "slice": 3,
+      "trit": 31,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 20939,
+      "slice": 1,
+      "trit": 68,
+      "old": 10601,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 20992,
+      "slice": 1,
+      "trit": 21,
+      "old": 10745,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21305,
+      "slice": 0,
+      "trit": 33,
+      "old": 10650,
+      "new": 11520,
+      "routes": 11
+    },
+    {
+      "receipt_line": 21341,
+      "slice": 22,
+      "trit": 76,
+      "old": 10227,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21599,
+      "slice": 2,
+      "trit": 12,
+      "old": 10731,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21627,
+      "slice": 8,
+      "trit": 14,
+      "old": 10732,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21780,
+      "slice": 3,
+      "trit": 13,
+      "old": 10646,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21822,
+      "slice": 12,
+      "trit": 22,
+      "old": 10732,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 21986,
+      "slice": 14,
+      "trit": 36,
+      "old": 10650,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 22030,
+      "slice": 22,
+      "trit": 80,
+      "old": 10420,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 22213,
+      "slice": 15,
+      "trit": 27,
+      "old": 10730,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 22629,
+      "slice": 3,
+      "trit": 47,
+      "old": 10650,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 22703,
+      "slice": 13,
+      "trit": 22,
+      "old": 10730,
+      "new": 11520,
+      "routes": 1747
+    },
+    {
+      "receipt_line": 23528,
+      "slice": 15,
+      "trit": 19,
+      "old": 10731,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 24068,
+      "slice": 23,
+      "trit": 25,
+      "old": 10731,
+      "new": 11519,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24315,
+      "slice": 5,
+      "trit": 40,
+      "old": 10668,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24364,
+      "slice": 22,
+      "trit": 2,
+      "old": 10635,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24586,
+      "slice": 11,
+      "trit": 15,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 5,
+      "old": 10687,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 11,
+      "old": 10646,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 17,
+      "old": 10731,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 29,
+      "old": 10745,
+      "new": 11520,
+      "routes": 60
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 41,
+      "old": 10689,
+      "new": 11520,
+      "routes": 60
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 53,
+      "old": 10650,
+      "new": 11520,
+      "routes": 60
+    },
+    {
+      "receipt_line": 25566,
+      "slice": 23,
+      "trit": 75,
+      "old": 10435,
+      "new": 11475,
+      "routes": 9
+    },
+    {
+      "receipt_line": 25572,
+      "slice": 19,
+      "trit": 73,
+      "old": 10227,
+      "new": 11505,
+      "routes": 10
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 8,
+      "old": 10646,
+      "new": 11493,
+      "routes": 9
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 14,
+      "old": 10732,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 20,
+      "old": 10689,
+      "new": 11503,
+      "routes": 9
+    },
+    {
+      "receipt_line": 26569,
+      "slice": 5,
+      "trit": 15,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 26589,
+      "slice": 1,
+      "trit": 42,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 26620,
+      "slice": 18,
+      "trit": 3,
+      "old": 10687,
+      "new": 11498,
+      "routes": 9
+    },
+    {
+      "receipt_line": 27075,
+      "slice": 1,
+      "trit": 52,
+      "old": 10650,
+      "new": 11472,
+      "routes": 9
+    },
+    {
+      "receipt_line": 27431,
+      "slice": 3,
+      "trit": 70,
+      "old": 10601,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 27587,
+      "slice": 19,
+      "trit": 72,
+      "old": 10561,
+      "new": 11454,
+      "routes": 9
+    },
+    {
+      "receipt_line": 27869,
+      "slice": 19,
+      "trit": 62,
+      "old": 10561,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 28352,
+      "slice": 19,
+      "trit": 28,
+      "old": 10689,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 28353,
+      "slice": 19,
+      "trit": 28,
+      "old": 10745,
+      "new": 11520,
+      "routes": 347
+    },
+    {
+      "receipt_line": 28354,
+      "slice": 19,
+      "trit": 28,
+      "old": 10745,
+      "new": 11519,
+      "routes": 57
+    },
+    {
+      "receipt_line": 28453,
+      "slice": 16,
+      "trit": 22,
+      "old": 10731,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 28453,
+      "slice": 20,
+      "trit": 58,
+      "old": 10668,
+      "new": 11520,
+      "routes": 57
+    },
+    {
+      "receipt_line": 28551,
+      "slice": 15,
+      "trit": 45,
+      "old": 10668,
+      "new": 11520,
+      "routes": 419
+    },
+    {
+      "receipt_line": 28727,
+      "slice": 5,
+      "trit": 55,
+      "old": 10668,
+      "new": 11512,
+      "routes": 10
+    },
+    {
+      "receipt_line": 29186,
+      "slice": 22,
+      "trit": 49,
+      "old": 10601,
+      "new": 11505,
+      "routes": 9
+    },
+    {
+      "receipt_line": 29458,
+      "slice": 8,
+      "trit": 38,
+      "old": 10732,
+      "new": 11520,
+      "routes": 345
+    },
+    {
+      "receipt_line": 29859,
+      "slice": 5,
+      "trit": 74,
+      "old": 10601,
+      "new": 11520,
+      "routes": 9
+    },
+    {
+      "receipt_line": 29890,
+      "slice": 22,
+      "trit": 55,
+      "old": 10730,
+      "new": 11505,
+      "routes": 9
+    }
+  ],
+  "samples": [
+    {
+      "receipt_line": 373,
+      "slice": 15,
+      "trit": 70,
+      "core": 2,
+      "state": "020600040207050603010400040107020503000601030507221a21181e231b1c1f20191d2629242924292625242727282b2b2a25262527282a282a2b",
+      "solution": "4f3c74e375ac0dc135a9",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 385,
+      "slice": 3,
+      "trit": 8,
+      "core": 33,
+      "state": "050300060207050604020600070204010104000305070103182319201d1c1b1e1f221a2124252625262425292927282b272b2a29242627282a2a2b28",
+      "solution": "cfe36cfcb65f9d681a62",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 978,
+      "slice": 13,
+      "trit": 56,
+      "core": 1,
+      "state": "020401070503000603050701030104000207050602060004182219201e1d1c1f231b1a2129252426252426262927272827282b252924282a2b2b2a2a",
+      "solution": "67ec764f3d7a6bed34925",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 1434,
+      "slice": 11,
+      "trit": 43,
+      "core": 3,
+      "state": "05070103000402060602070503000605010702040003010420191a1b1d221e211c181f23262425262924262925272728282b2b242925272a2a2b2a28",
+      "solution": "ef3c6cbcb1c907a457573",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 1731,
+      "slice": 12,
+      "trit": 0,
+      "core": 61,
+      "state": "05070103020600040400030107020401000605030207050618191a2022211d231e1c1f1b24262526292629252427272827282a252924282b2a2a2b2b",
+      "solution": "b6f467c6b2c72b879240c",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 1769,
+      "slice": 14,
+      "trit": 2,
+      "core": 35,
+      "state": "010702040206000403000605070103050003010402070506181f192023221d211e1c1a1b2526242425242929262727282a2a2b29252627282b282b2a",
+      "solution": "6f46cb7b90d48517bfaf",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 2000,
+      "slice": 8,
+      "trit": 24,
+      "core": 12,
+      "state": "01070204000402060301040003050701020705060503000618191a201e1d221b1f1c23212526292625242524292727282a282b2924262a2b272b282a",
+      "solution": "b7b6cf37e3426676a56a3",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 2589,
+      "slice": 22,
+      "trit": 51,
+      "core": 5,
+      "state": "010305070207050604000301060004020006050302040107201a191c1d1f212322181b1e2624252629242529252727282a2b282429262b272b282a2a",
+      "solution": "f34b6c3ecd7825c26f4f5",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 3616,
+      "slice": 1,
+      "trit": 7,
+      "core": 18,
+      "state": "0103050702060004030104000702040100060503020705061a191e1b1d2320221c181f2126292525292429252627282b272a282426242b272a2b2a28",
+      "solution": "b4eb67c7a136c1048af3",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 3636,
+      "slice": 9,
+      "trit": 60,
+      "core": 3,
+      "state": "0206000405030006060207050702040101040003050701031c1f1918202122231d1a1e1b2526292426242929252727282b282a2625242b2a272a282b",
+      "solution": "fc6bcfb4a1de02641279",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 4469,
+      "slice": 18,
+      "trit": 37,
+      "core": 15,
+      "state": "0006050305060207060004020702040100030104050701031c1a19181b1e2123221f201d242429262625292524272728272a2b2625292a2b2a28282b",
+      "solution": "46b643fcb83ac8d6de8cb",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 5086,
+      "slice": 14,
+      "trit": 23,
+      "core": 0,
+      "state": "0207050601070204060004020301040005070103050300062220231e1c211d1f1b18191a2626262525292429292727282a2a2b25242427282b282b2a",
+      "solution": "ef36463431ce0d0dbfa38",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 5113,
+      "slice": 23,
+      "trit": 64,
+      "core": 7,
+      "state": "0006050301040003060207050402060001030507020401071e1920181d211b1f1c22231a2926252529252624292727282b2a282424262a272a282b2b",
+      "solution": "764eb463c1ce5650fa7df",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 5197,
+      "slice": 11,
+      "trit": 14,
+      "core": 17,
+      "state": "00040206000301040701030507020401000605030207050618201c221f1a1b1e1d211923252424262629262529272728282b2b252429272a2a2b2a28",
+      "solution": "bf4fe36cb16534842ec17",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 5491,
+      "slice": 3,
+      "trit": 69,
+      "core": 0,
+      "state": "0506020705070103060503000702040100040206010400031f2023181d1b211e1c22191a29242529252626242927282b272b2a25242627282a2a2b28",
+      "solution": "b6fe4bf3e831d6df57c17",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 5559,
+      "slice": 3,
+      "trit": 15,
+      "core": 12,
+      "state": "0004020602040107040003010705060201030507050300062220231f1e1a1c211d18191b24262526242625292927282b272b2a24292527282a2a2b28",
+      "solution": "7b7c746cb94e415e9f6a0",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 5781,
+      "slice": 23,
+      "trit": 8,
+      "core": 23,
+      "state": "0204010700060503060207050402060001030507010400032219201b1f1a1c211d18231e2525262629292629242727282b2a282524242a272a282b2b",
+      "solution": "4b64ef3f537ac625293e",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 5900,
+      "slice": 0,
+      "trit": 80,
+      "core": 0,
+      "state": "0507010301040003070506020600040202040107050300061d2319181c1e211a1f22201b29252424242625292527282a272b282626292a272b2a2b28",
+      "solution": "7bec76cfb90ebf34381bf",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 6073,
+      "slice": 18,
+      "trit": 34,
+      "core": 0,
+      "state": "0507010300030104060004020702040102070506050300062223191c211b1d1e1f18201a292626252425242529272728272a2b2924262a2b2a28282b",
+      "solution": "64fbc73cb614dbe24176c",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 6319,
+      "slice": 4,
+      "trit": 39,
+      "core": 5,
+      "state": "0004020605030006030104000701030502070506020401071a201c181d1b1f1e212219232425292625262929242727282a2b282426252a2b272a2b28",
+      "solution": "4ef3c6cbcbed815cb21a6",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 6350,
+      "slice": 10,
+      "trit": 24,
+      "core": 12,
+      "state": "0503000602070506070103050401070200040206000301042219201b1d1e1f1c23181a21292624252629262524272728282a2a252429272b2b2a2b28",
+      "solution": "b7b6cf37ea1c15a05f4b",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 7006,
+      "slice": 20,
+      "trit": 16,
+      "core": 0,
+      "state": "0506020705070103030006050702040100040206000301041b2223181c201d1a1f1e19212629292425242625262727282a282b29252427282b2a2a2b",
+      "solution": "ebef4efb8379a512cfa0",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 7006,
+      "slice": 16,
+      "trit": 77,
+      "core": 1,
+      "state": "0506020700030104030006050701030500040206010702041b2319181d201f1a1c1e22212629252925292625262727282a282b2424242b27282b2a2a",
+      "solution": "e7b6fe4b8379a512cfa0",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 7060,
+      "slice": 5,
+      "trit": 66,
+      "core": 0,
+      "state": "02070506010305070401070204000301000402060503000620221a211b1c1d1e1f1819232926242525262425242727282b2a282926292b2a272b2a28",
+      "solution": "b4ec7be3c90afc9f2c2d7",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 7105,
+      "slice": 23,
+      "trit": 27,
+      "core": 11,
+      "state": "000402060003010407020401060207050006050301030507181a19201f231b1d1e21221c2625252929242524262727282b2a282926242a272a282b2b",
+      "solution": "c3cf34b4b5e8d0107c865",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 7204,
+      "slice": 12,
+      "trit": 59,
+      "core": 1,
+      "state": "0507010301070204030006050402060001040003020705061d221a181f231b211c20191e25262625242426292527272827282a292429282b2a2a2b2b",
+      "solution": "fc76b4f4353699a765ae4",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 7208,
+      "slice": 3,
+      "trit": 47,
+      "core": 5,
+      "state": "0003010405070103040107020602070505030006020600041d1a19181f1e1b231c20222129252524292425262927282b272b2a24262627282a2a2b28",
+      "solution": "b4fe36cbcb526b03c6b0d",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 7409,
+      "slice": 15,
+      "trit": 20,
+      "core": 3,
+      "state": "010702040506020707010305040206000503000600030104181f191a22201b1d211c231e2625292424292625292727282b2b2a24262527282a282a2b",
+      "solution": "e74fb6bc81daf2fc9a8d",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 7570,
+      "slice": 12,
+      "trit": 15,
+      "core": 38,
+      "state": "0207050602040107060004020305070105030006000301041b1a1920211f221d1c18231e25242526242924262927272827282a252629282b2a2a2b2b",
+      "solution": "c3fbe746ca8a76796ca5",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 7875,
+      "slice": 15,
+      "trit": 3,
+      "core": 40,
+      "state": "01070204010400030605030003050701050602070206000418231a1e201d211b221c191f2429242925262525262727282b2b2a24262927282a282a2b",
+      "solution": "6747473eb10aeb8caeb6",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 7902,
+      "slice": 18,
+      "trit": 29,
+      "core": 2,
+      "state": "0503000602070506070103050401070202060004010400031819231f221d1b211c1e201a242525242529262624272728272a2b2629292a2b2a28282b",
+      "solution": "f36c67bf41c7af1f5175",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 8459,
+      "slice": 8,
+      "trit": 1,
+      "core": 30,
+      "state": "000402060507010307020401030006050207050601040003181a19201e1f221d1b21231c2524252926242629292727282a282b2524262a2b272b282a",
+      "solution": "3f6cfe4f3282b6c839c3",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 8484,
+      "slice": 1,
+      "trit": 52,
+      "core": 0,
+      "state": "020401070507010303010400070506020206000400060503211a19181b1c1e1f2220231d25292526292924262427282b272a282524262b272a2b2a28",
+      "solution": "e43cf6fb4af60729b6de",
+      "goal_frame": 7
+    },
+    {
+      "receipt_line": 8712,
+      "slice": 15,
+      "trit": 63,
+      "core": 2,
+      "state": "0507010300060503040206000401070201040003020705061e1a1918221d1b211c20231f2925242626292526242727282b2b2a25242927282a282a2b",
+      "solution": "64ef3c6cbc118c1f5137c",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 8737,
+      "slice": 17,
+      "trit": 14,
+      "core": 17,
+      "state": "000605030104000306000402070103050506020702040107181923201e211c1f1b221a1d2924262424292625262727282b282a2529252a27282a2b2b",
+      "solution": "bf4fe36cbe84a5f23614",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 8737,
+      "slice": 21,
+      "trit": 43,
+      "core": 3,
+      "state": "050602070204010707010305040003010503000600040206181a19201b211e1f1c22231d2525242624252629292727282b282a29242627282a2b2b2a",
+      "solution": "3f3c67bf43e84a5f23614",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 8762,
+      "slice": 5,
+      "trit": 24,
+      "core": 12,
+      "state": "0003010401030507060503000702040102070506020600042019231f211e1c221b181a1d2626262924252429252727282b2a282524292b2a272b2a28",
+      "solution": "e3ce47b6c927bd86fdf6",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 8831,
+      "slice": 5,
+      "trit": 65,
+      "core": 0,
+      "state": "0207050601070204040003010300060501030507020600042019231c221e1b1f21181a1d2426242924262525252727282b2a282629292b2a272b2a28",
+      "solution": "76bf634fb57ef8eb5057b",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 8963,
+      "slice": 16,
+      "trit": 15,
+      "core": 12,
+      "state": "01070204010400030705060204020600000605030103050720231a1c221f1b1d2118191e2626292529262424292727282a282b2524252b27282b2a2a",
+      "solution": "7b7c746cb1dae71a1f476",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 8963,
+      "slice": 20,
+      "trit": 76,
+      "core": 0,
+      "state": "0503000601070204070506020305070102060004010400032019231c211f221d1b181a1e2926252629252524242727282a282b24292627282b2a2a2b",
+      "solution": "3f67c36b71dae71a1f476",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 9034,
+      "slice": 21,
+      "trit": 69,
+      "core": 0,
+      "state": "0207050605030006040206000400030101070204050701032019231c1b1e211f22181a1d2526252926252429262727282b282a24292427282a2b2b2a",
+      "solution": "b6fe4bf3e0e92896386df",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 9034,
+      "slice": 17,
+      "trit": 72,
+      "core": 0,
+      "state": "02070506050300060402060004000301010702040507010320231a1c211e221f1b18191d2526252926252429262727282b282a2429242a27282a2b2b",
+      "solution": "6f4e7c64b0e92896386df",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 9256,
+      "slice": 17,
+      "trit": 38,
+      "core": 2,
+      "state": "0207050600060503070103050702040100030104000402061d1923181c21221e1b201a1f2426242625242925252727282b282a2629292a27282a2b2b",
+      "solution": "bf63ec7cb1270c9561259",
+      "goal_frame": 11
+    },
+    {
+      "receipt_line": 9256,
+      "slice": 21,
+      "trit": 70,
+      "core": 3,
+      "state": "0204010700040206070506020605030000030104010305071d1a19181b211c1e2220231f2626252429252924252727282b282a24262927282a2b2b2a",
+      "solution": "767b67e471270c9561259",
+      "goal_frame": 11
+    },
+    {
+      "receipt_line": 9282,
+      "slice": 23,
+      "trit": 38,
+      "core": 2,
+      "state": "0507010302070506040206000400030101070204050300061d1923181c221b1e21201a1f2929252526262424262727282b2a282529242a272a282b2b",
+      "solution": "4634ebecb15ae13d6a85e",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 9361,
+      "slice": 12,
+      "trit": 16,
+      "core": 0,
+      "state": "0507010300040206040107020705060205030006000301041b231a181c1f1e1d2220192124292526252624262427272827282a292925282b2a2a2b2b",
+      "solution": "ef4efbfeb96bf5ea5b430",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 9613,
+      "slice": 14,
+      "trit": 80,
+      "core": 0,
+      "state": "050300060204010704000301060004020507010302070506191a1b22211d1e1f2318201c2426242429252625252727282a2a2b29262927282b282b2a",
+      "solution": "7bec76cfb993a539f14e",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 10148,
+      "slice": 14,
+      "trit": 32,
+      "core": 3,
+      "state": "00030104010702040701030506050300020705060004020618201a1c231f1e2219211b1d2926292524242924252727282a2a2b26262527282b282b2a",
+      "solution": "ef3fc64b9a1382d7a540",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10273,
+      "slice": 3,
+      "trit": 8,
+      "core": 9,
+      "state": "010702040207050607010305030006050003010402060004181b201c211f191e23221a1d29242425262625292627282b272b2a29252427282a2a2b28",
+      "solution": "3e43cf6f393d9297def9e",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 57,
+      "core": 1,
+      "state": "0006050301030507060207050401070201040003000402061c1b2022231e211d19181a1f24242426252629252927272728282b252629282a2a2a2b2b",
+      "solution": "ef6c7e4fc1d17d17ec74a",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 65,
+      "core": 5,
+      "state": "0003010402040107060207050605030002060004010305071c1b2022231d211f19181a1e29292626252529252427272728282b242426282a2a2a2b2b",
+      "solution": "764e7646b1d17d17ec74a",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10418,
+      "slice": 7,
+      "trit": 73,
+      "core": 18,
+      "state": "0103050700040206060207050301040005030006020401071c1b2022231f211e19181a1d26292624252425252427272728282b262929282a2a2a2b2b",
+      "solution": "ec3cfbc3c1d17d17ec74a",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10500,
+      "slice": 12,
+      "trit": 50,
+      "core": 0,
+      "state": "0207050600040206030006050305070101070204000301041e201a18221d191f231c1b2124262929292524242527272827282a252626282b2a2a2b2b",
+      "solution": "7ec34f34b69d81a954103",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 10938,
+      "slice": 19,
+      "trit": 70,
+      "core": 2,
+      "state": "010400030004020603050701030006050107020405060207191b20182322211d1e1c1a1f242425252629242526272728272b2a2629292b2a2b28282a",
+      "solution": "bc74e37b48a8757c590b6",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 11065,
+      "slice": 10,
+      "trit": 44,
+      "core": 1,
+      "state": "0503000605070103070204010705060200040206010400031e211a182219231d1f1c1b20292526262425242924272728282a2a292625272b2b2a2b28",
+      "solution": "eb7cbec35824934bc868",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 11201,
+      "slice": 8,
+      "trit": 71,
+      "core": 0,
+      "state": "0207050602060004060503000701030502040107000301041c1f1a1e2019221d23181b212926242425252929262727282a282b2425262a2b272b282a",
+      "solution": "b64ef3c6cb50256a02490",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 11986,
+      "slice": 22,
+      "trit": 35,
+      "core": 0,
+      "state": "020600040207050606050300030507010003010401070204181a1c20221f191d211b231e2929252526292424262727282a2b282625242b272b282a2a",
+      "solution": "7e74bc6bcac2e03fc7db1",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 12216,
+      "slice": 15,
+      "trit": 28,
+      "core": 1,
+      "state": "0103050705060207060004020300060500030104010702041b231a18221f1e211c191d202424292629242626252727282b2b2a25292527282a282a2b",
+      "solution": "e43cf6fb4070d783a42b9",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 12349,
+      "slice": 5,
+      "trit": 62,
+      "core": 1,
+      "state": "0006050302060004030104000702040105060207050701031c1a1d222123191f1b18201e2524292629292526242727282b2a282625242b2a272b2a28",
+      "solution": "e74f3c7bcdeb50e82c62f",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 12853,
+      "slice": 3,
+      "trit": 36,
+      "core": 17,
+      "state": "000402060503000606020705070103050204010701040003191a1f1e1d1b22201c18212325252926292425292427282b272b2a24262627282a2a2b28",
+      "solution": "c3ec7cbcb9d9fadc6cac2",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 21,
+      "state": "010702040206000406020705030104000507010300060503181f201c21191b1e23221a1d2924252926262926242727282a282b24252527282b2a2a2b",
+      "solution": "fcbc7bc6bd150d2024013",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 18,
+      "state": "02040107000605030402060003050701020705060003010418201a1c1b19231e21221f1d2925252529242924262727282a282b2624262b27282b2a2a",
+      "solution": "b4eb67c7bd150d2024013",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 13294,
+      "slice": 15,
+      "trit": 63,
+      "core": 2,
+      "state": "05070103010702040600040207050602000301040503000618231a20191d1e221c1b1f212426262925242929252727282b2b2a26242527282a282a2b",
+      "solution": "64ef3c6cbd900346d648",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 13322,
+      "slice": 1,
+      "trit": 78,
+      "core": 0,
+      "state": "050602070003010403000605040107020103050700040206201f231b1c211d1e19181a2229252625242626242527282b272a282929242b272a2b2a28",
+      "solution": "7b4f37e43d8ae79a7e2df",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 13512,
+      "slice": 23,
+      "trit": 23,
+      "core": 6,
+      "state": "050701030104000303000605040206000207050601070204201a1f1b23191d221e181c212924242925292526242727282b2a282526262a272a282b2b",
+      "solution": "f64b47ef35c0befdfb5c2",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 13588,
+      "slice": 1,
+      "trit": 61,
+      "core": 1,
+      "state": "020705060107020407010305040206000003010400060503221f20181e231c1d1b211a1925242529262629252427282b272a282629242b272a2b2a28",
+      "solution": "c6fb43ecece5240c8dbde",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 14391,
+      "slice": 0,
+      "trit": 42,
+      "core": 8,
+      "state": "050701030003010406000402060503000107020405060207201a211c221e1b1f1d18231929262624292425292527282a272b282625242a272b2a2b28",
+      "solution": "fe47374350c21bfeab4b",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 0,
+      "state": "0507010301070204060503000705060200040206000301041e222021231f1d191b181a1c292524242626292926272728272b2a2525242b2a2b28282a",
+      "solution": "764e7646b16bd86fbcab0",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 15066,
+      "slice": 13,
+      "trit": 51,
+      "core": 5,
+      "state": "010305070004020606050300070506020104000301070204181c1b1d201f212319221e1a24252524262929262427272827282b262925282a2b2b2a2a",
+      "solution": "c3e46f34b5c85154e85b9",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 15122,
+      "slice": 9,
+      "trit": 13,
+      "core": 6,
+      "state": "000402060506020703000605040003010107020401030507181d1b1a211e191c20221f232425252624292524262727282b282a2629292b2a272a282b",
+      "solution": "b4eb67c7388de729243c",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 15156,
+      "slice": 1,
+      "trit": 27,
+      "core": 11,
+      "state": "050300060107020407010305060207050003010400040206191d1b18202321221e1a1f1c26262524252926252927282b272a282429242b272a2b2a28",
+      "solution": "c3e46f3439a56578a6d60",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 15566,
+      "slice": 12,
+      "trit": 5,
+      "core": 52,
+      "state": "020401070207050603050701040206000503000601040003181b201a221f1921231e1d1c26262924242926252927272827282a242525282b2a2a2b2b",
+      "solution": "b6c67bf4b05b1b541bc8b",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 15568,
+      "slice": 14,
+      "trit": 64,
+      "core": 0,
+      "state": "0506020705030006060004020400030102040107010305071e1b2018231f2221191a1d1c2629262529252924242727282a2a2b26252427282b282b2a",
+      "solution": "6bfbc3fbcb15992e401d2",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 15647,
+      "slice": 15,
+      "trit": 20,
+      "core": 30,
+      "state": "00060503010702040602070506000402010400030103050718201f1a211c221e231d1b192929252525262426242727282b2b2a26292427282a282a2b",
+      "solution": "3fce4fbe31484a7e15fb9",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 15824,
+      "slice": 4,
+      "trit": 19,
+      "core": 10,
+      "state": "0004020601070204060503000400030101030507020705061c1b20221a1d212319181f1e2926252926242529252727282a2b282624242a2b272a2b28",
+      "solution": "6bc37e743d12356a9c2f9",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 31,
+      "core": 10,
+      "state": "0103050702070506060503000400030100040206010702041c201e1a211d191f23181b2225292426292429242627272728282a262525282b2b2b2a2a",
+      "solution": "fbfbf63730e861b8a8f1f",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 43,
+      "core": 3,
+      "state": "0506020701040003040107020300060500040206050701031c201e1a211f192223181b1d26242925242526242627272728282a292925282b2b2b2a2a",
+      "solution": "e3f3636fb0e861b8a8f1f",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 15840,
+      "slice": 6,
+      "trit": 55,
+      "core": 0,
+      "state": "0204010701040003030507010300060500040206020705061c201e1a2122191d23181b1f24242625292624252627272728282a292925282b2b2b2a2a",
+      "solution": "736bc634e0e861b8a8f1f",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 16794,
+      "slice": 13,
+      "trit": 25,
+      "core": 14,
+      "state": "0506020700040206070103050401070205030006010400031d1c1f2219231b1e2118201a29292924252425262627272827282b262425282a2b2b2a2a",
+      "solution": "eb7e4f643da8325b7ea4a",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 16806,
+      "slice": 20,
+      "trit": 37,
+      "core": 7,
+      "state": "00030104000605030600040206020705010305070204010722202318191e1f1b211d1c1a2924242526262629242727282a282b29252527282b2a2a2b",
+      "solution": "b47ce3f4fb8e85396f98d",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 16806,
+      "slice": 16,
+      "trit": 71,
+      "core": 0,
+      "state": "00030104020600040305070106020705000605030204010722231c181f1e211b191d201a2924242924262625292727282a282b2625252b27282b2a2a",
+      "solution": "e4efef46cb8e85396f98d",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 16983,
+      "slice": 20,
+      "trit": 7,
+      "core": 28,
+      "state": "0204010701030507040003010705060200040206050300061820232221191d1e1f1b1c1a2929252429262524242727282a282b26262527282b2a2a2b",
+      "solution": "4676763cb590185fc1a09",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 16983,
+      "slice": 16,
+      "trit": 30,
+      "core": 10,
+      "state": "02040107000301040701030503000605000402060207050618231c221d191f1e211b201a2926262924292526242727282a282b2425252b27282b2a2a",
+      "solution": "e47b6c636590185fc1a09",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 17033,
+      "slice": 14,
+      "trit": 37,
+      "core": 3,
+      "state": "010305070006050307050602040003010107020400040206212220181b1f1a191d1e1c232924262429262525262727282a2a2b29252427282b282b2a",
+      "solution": "6f63cb7cb16709474bf16",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 17206,
+      "slice": 1,
+      "trit": 21,
+      "core": 2,
+      "state": "05060207000402060300060504000301010305070107020422202318191a1f1e211b1d1c29252426242925262627282b272a282924252b272a2b2a28",
+      "solution": "7cb46f634529e05747653",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 17900,
+      "slice": 3,
+      "trit": 38,
+      "core": 7,
+      "state": "050602070204010707010305040003010006050302060004212322181b1a1c191d1f201e26242425252626292927282b272b2a24292527282a2a2b28",
+      "solution": "6f4e7c64b782ed73d0f62",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 18063,
+      "slice": 17,
+      "trit": 28,
+      "core": 0,
+      "state": "0107020402070506030006050600040201040003010305071c1f181b231d211e22191a202426252529242629262727282b282a2429252a27282a2b2b",
+      "solution": "eceb7ebcb2579ce51dc39",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 18063,
+      "slice": 21,
+      "trit": 63,
+      "core": 1,
+      "state": "0107020401030507030006050705060201040003020600041c1a1f1b221d231e211918202424292529262629262727282b282a24252527282a2b2b2a",
+      "solution": "e46f34b6c2579ce51dc39",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 18065,
+      "slice": 10,
+      "trit": 25,
+      "core": 45,
+      "state": "0506020700030104030006050305070100040206020401071c181a1b211d221e23191f20292925262926252524272728282a2a242624272b2b2a2b28",
+      "solution": "34f3c74e30c0120603dfb",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 18460,
+      "slice": 14,
+      "trit": 13,
+      "core": 6,
+      "state": "000301040207050607020401060004020006050301030507191a181c211d1b1f221e20232924252526292624252727282a2a2b29242627282b282b2a",
+      "solution": "b4eb67c732a6dfd752e7",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 18548,
+      "slice": 10,
+      "trit": 55,
+      "core": 4,
+      "state": "05030006050602070701030504000301010702040206000421201a1c23221b1d1e19181f292424292625252926272728282a2a242526272b2b2a2b28",
+      "solution": "b6b4fe36cbaa1b0caef1f",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 19157,
+      "slice": 12,
+      "trit": 62,
+      "core": 1,
+      "state": "0107020401040003060004020701030500060503020705061c1b1a23181d211e22191f2025252629242924262527272827282a242629282b2a2a2b2b",
+      "solution": "e74f3c7b4a593cb137ec9",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 19164,
+      "slice": 4,
+      "trit": 29,
+      "core": 2,
+      "state": "000605030206000403010400030507010107020402070506231b1a19221d181e211c1f202424252929242926262727282a2b282625252a2b272a2b28",
+      "solution": "f36c67bf4a579ce51dc39",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 19300,
+      "slice": 22,
+      "trit": 64,
+      "core": 0,
+      "state": "0104000305060207030006050402060001030507010702041b231a19181e211f221c201d2529242925262426262727282a2b282529242b272b282a2a",
+      "solution": "fbcb6bfbc209bef6d84fc",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 19398,
+      "slice": 14,
+      "trit": 63,
+      "core": 9,
+      "state": "050300060107020407050602060004020104000301030507191a211b231f18221e1c201d2529292524242425292727282a2a2b26262627282b282b2a",
+      "solution": "f46c6364b1a72706f0409",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 19415,
+      "slice": 13,
+      "trit": 54,
+      "core": 0,
+      "state": "0503000602040107040206000305070101040003020705061b1a211c181d1e201f19232229292426262925242527272827282b262425282a2b2b2a2a",
+      "solution": "73ef437cb61fac387de42",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 19416,
+      "slice": 23,
+      "trit": 51,
+      "core": 5,
+      "state": "050701030207050606050300060004020107020401040003191a211b1f2018221e1c231d2929242925252524262727282b2a282426262a272a282b2b",
+      "solution": "c3e46f343a76502f17134",
+      "goal_frame": 3
+    },
+    {
+      "receipt_line": 19647,
+      "slice": 9,
+      "trit": 1,
+      "core": 158,
+      "state": "020600040503000606020705070103050107020401040003191a22201c1d211b181e231f2926242525242429252727282b282a2629262b2a272a282b",
+      "solution": "b4ecf637a89dca904e79",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 19670,
+      "slice": 22,
+      "trit": 12,
+      "core": 20,
+      "state": "05060207000301040402060003050701020401070503000619231a201e1c211f181b221d2424262429292525262727282a2b282926252b272b282a2a",
+      "solution": "43c3463cb11daa7429ea",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 19898,
+      "slice": 3,
+      "trit": 80,
+      "core": 2,
+      "state": "00030104000605030602070503050701000402060107020420231f191c18211d221a1b1e24262629242925252627282b272b2a29252427282a2a2b28",
+      "solution": "6bfbc3fbca6506cd769b4",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 20635,
+      "slice": 14,
+      "trit": 10,
+      "core": 19,
+      "state": "010305070207050604000301040206000006050301070204221d1821191e201c1b1a1f232925292625242624262727282a2a2b24292527282b282b2a",
+      "solution": "bc6cf37eb213a5f356851",
+      "goal_frame": 6
+    },
+    {
+      "receipt_line": 20686,
+      "slice": 3,
+      "trit": 31,
+      "core": 20,
+      "state": "05070103050300060705060204020600000301040204010723201d1a191f1b1e2122181c26242629292524242527282b272b2a29252627282a2a2b28",
+      "solution": "67be476c329af8eb9fd64",
+      "goal_frame": 3
+    },
+    {
+      "receipt_line": 20939,
+      "slice": 1,
+      "trit": 68,
+      "core": 2,
+      "state": "0003010402070506060503000702040100040206050701031a231f20221e191b211c181d24252529262925262627282b272a282424292b272a2b2a28",
+      "solution": "cf3cb6cbc01fc605720ac",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 20992,
+      "slice": 1,
+      "trit": 21,
+      "core": 0,
+      "state": "0204010705070103040206000602070500060503000301041a1823211e1d221c191b1f2026262925292525242627282b272a282424292b272a2b2a28",
+      "solution": "7673637c304fa7c62390b",
+      "goal_frame": 7
+    },
+    {
+      "receipt_line": 21305,
+      "slice": 0,
+      "trit": 33,
+      "core": 0,
+      "state": "020705060107020403000605030507010003010400040206201e1f1c22211d23181a191b25242625242629292627282a272b282924252a272b2a2b28",
+      "solution": "c3fe74bc3224372478327",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 21341,
+      "slice": 22,
+      "trit": 76,
+      "core": 0,
+      "state": "0206000400060503040107020301040002070506050701031a2319201821221d1f1c1e1b2626292424252529252727282a2b282924262b272b282a2a",
+      "solution": "67e3f6b73d352316593e4",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 21599,
+      "slice": 2,
+      "trit": 12,
+      "core": 15,
+      "state": "0103050705030006070506020402060000030104010702041a1d19201c1f2322181b1e2124262925242624252527282a272a2b29292627282b2b2a28",
+      "solution": "f34be7ecbae4e1a678bef",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 21627,
+      "slice": 8,
+      "trit": 14,
+      "core": 22,
+      "state": "0006050302040107060004020301040002070506050701031a191e2018221c211d1b1f232426252529292526292727282a282b2624242a2b272b282a",
+      "solution": "be43cf6fbd89ae06935a4",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 21780,
+      "slice": 3,
+      "trit": 13,
+      "core": 4,
+      "state": "0003010405060207060503000600040201030507020401071c1f191a22211b18201e231d24252425252929262627282b272b2a24262927282a2a2b28",
+      "solution": "6bc37e74b0246f5978cbc",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 21822,
+      "slice": 12,
+      "trit": 22,
+      "core": 10,
+      "state": "0206000400060503040003010401070201030507020705062019231c211d221e181a1b1f26262529262424252927272827282a242529282b2a2a2b2b",
+      "solution": "6346bcbeca54aefd3e386",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 21986,
+      "slice": 14,
+      "trit": 36,
+      "core": 0,
+      "state": "000605030207050603010400060004020107020401030507211b1e1a1c221d1918201f232524262924292429252727282a2a2b26252627282b282b2a",
+      "solution": "3ecb64bc8b2fd2904105",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 22030,
+      "slice": 22,
+      "trit": 80,
+      "core": 0,
+      "state": "050300060207050606000402040107020003010401030507221b201a181d191f231c211e2624252425292626252727282a2b282429292b272b282a2a",
+      "solution": "74bfe47ecbafa8141043c",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 22213,
+      "slice": 15,
+      "trit": 27,
+      "core": 12,
+      "state": "0006050301040003060004020401070201030507020705061e1d211b231f1819221a201c2424292529252626252727282b2b2a26292427282a282a2b",
+      "solution": "cec3c6fb4145817605eb4",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 22629,
+      "slice": 3,
+      "trit": 47,
+      "core": 0,
+      "state": "050701030107020406020705030104000206000400060503201a181b1d211f231c1e192226252429292626252427282b272b2a25242927282a2a2b28",
+      "solution": "4efc67cf3b82484a1b8f",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 22703,
+      "slice": 13,
+      "trit": 22,
+      "core": 13,
+      "state": "050701030107020404020600060207050104000300060503211a18201d231e221c1b191f29242526292924252427272827282b262625282a2b2b2a2a",
+      "solution": "e3f67c3638f03ec2e058",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 23528,
+      "slice": 15,
+      "trit": 19,
+      "core": 11,
+      "state": "0204010700030104060004020605030005060207010305071e2018231a191c221d1b1f212529252429262926252727282b2b2a24262427282a282a2b",
+      "solution": "3cfb47bfb8797a9ca5979",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 24068,
+      "slice": 23,
+      "trit": 25,
+      "core": 14,
+      "state": "0507010302040107060004020300060502070506010400031e221a1b1c231d211920181f2425262929242926242727282b2a282525262a272a282b2b",
+      "solution": "ebebe43631aeffd264597",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 24315,
+      "slice": 5,
+      "trit": 40,
+      "core": 5,
+      "state": "0503000602040107030104000600040201030507020705061b20181e1c221f191a21231d2929242626292424252727282b2a282625252b2a272b2a28",
+      "solution": "f4e7c64b85ec0ce3e532",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 24364,
+      "slice": 22,
+      "trit": 2,
+      "core": 182,
+      "state": "0003010402070506040206000702040105070103000605031e1918201c1d1f221a1b23212529262524262924252727282a2b282426292b272b282a2a",
+      "solution": "4637bfceb21be8a765065",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 24586,
+      "slice": 11,
+      "trit": 15,
+      "core": 12,
+      "state": "050300060204010704020600030104000506020701030507201823211d1e221f191b1a1c242625252429252629272728282b2b262429272a2a2b2a28",
+      "solution": "3c3fe74bc9c81a9f9ce5a",
+      "goal_frame": 5
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 5,
+      "core": 32,
+      "state": "0207050605030006030104000402060001030507010702041b1823201c21221d191f1a1e25292625242424292927272728282b262625282a2a2a2b2b",
+      "solution": "4363fc7624b68238c6d8",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 11,
+      "core": 4,
+      "state": "0207050601030507030006050402060000030104010702041b1823201c1d221e191f1a2125292625262424252427272728282b292629282a2a2a2b2b",
+      "solution": "b7cb46f624b68238c6d8",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 24692,
+      "slice": 7,
+      "trit": 17,
+      "core": 14,
+      "state": "0204010702070506030104000305070100060503000402061b1823201c1e2221191f1a1d24292625242926292527272728282b242526282a2a2a2b2b",
+      "solution": "36c67bf424b68238c6d8",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 29,
+      "core": 0,
+      "state": "0006050305060207030507010301040001070204000402061b19201c211f1823221e1a1d24292926242525252627272728282b262429282a2a2a2b2b",
+      "solution": "f436346432ce43f27e2e",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 41,
+      "core": 0,
+      "state": "0006050305060207030507010301040001070204000402061b19201c2123181d221e1a1f24292926242525252627272728282b262429282a2a2a2b2b",
+      "solution": "f36c67bf4b2ce43f27e2e",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 25555,
+      "slice": 7,
+      "trit": 53,
+      "core": 0,
+      "state": "0006050305060207030507010301040001070204000402061b19201c211d181f221e1a2324292926242525252627272728282b262429282a2a2a2b2b",
+      "solution": "7cef46fe32ce43f27e2e",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 25566,
+      "slice": 23,
+      "trit": 75,
+      "core": 1,
+      "state": "0206000402070506030006050301040002040107010305071c201a1e211d181f221b19232624252525292429262727282b2a282629242a272a282b2b",
+      "solution": "f4b7cf6bc136fab9365a6",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 25572,
+      "slice": 19,
+      "trit": 73,
+      "core": 0,
+      "state": "0206000402040107060207050605030005070103010400031c192022211e181d231b1a1f262625292624242529272728272b2a2524292b2a2b28282a",
+      "solution": "7c3ce47ba6c3725b48174",
+      "goal_frame": 9
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 8,
+      "core": 23,
+      "state": "0003010402040107030006050600040205060207050701031b1a211c1823191d20221e1f26242625292924292527272728282a252624282b2b2b2a2a",
+      "solution": "c7ec3ecebd6523cb624fe",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 14,
+      "core": 22,
+      "state": "0206000402070506030006050701030501040003020401071b1a211c181d191f20221e2326292525292524292627272728282a242624282b2b2b2a2a",
+      "solution": "be43cf6fbd6523cb624fe",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 26295,
+      "slice": 6,
+      "trit": 20,
+      "core": 3,
+      "state": "0206000402040107030006050705060201040003050701031b1a211c181f192320221e1d26242625292924292627272728282a252524282b2b2b2a2a",
+      "solution": "3e43cf6fbd6523cb624fe",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 26569,
+      "slice": 5,
+      "trit": 15,
+      "core": 12,
+      "state": "0103050700030104030006050600040202070506020401071c23201e221d191f181b1a212524292529242629252727282b2a282624262b2a272b2a28",
+      "solution": "3c3fe74bc134dad7e7b92",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 26589,
+      "slice": 1,
+      "trit": 42,
+      "core": 7,
+      "state": "000605030507010306000402070204010506020700030104231d1c2218211f1e1a1b201926292925252429252427282b272a282624262b272a2b2a28",
+      "solution": "434e4743ca0902568579b",
+      "goal_frame": 7
+    },
+    {
+      "receipt_line": 26620,
+      "slice": 18,
+      "trit": 3,
+      "core": 20,
+      "state": "0507010300060503060207050400030102040107020600041d201c1e221f2319181b211a262929242529252524272728272a2b2626242a2b2a28282b",
+      "solution": "36f46be741a9752d60490",
+      "goal_frame": 8
+    },
+    {
+      "receipt_line": 27075,
+      "slice": 1,
+      "trit": 52,
+      "core": 1,
+      "state": "0004020601070204060503000701030502070506000301041c1819231b1f211d22201a1e29262426252524292427282b272a282529262b272a2b2a28",
+      "solution": "74fe476c3a0e4975752fc",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 27431,
+      "slice": 3,
+      "trit": 70,
+      "core": 0,
+      "state": "0006050302070506040003010401070201030507020600041c181d21191e221f23201a1b26292529242525262927282b272b2a24262427282a2a2b28",
+      "solution": "c7c3ef47bc20b8cec94bd",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 27587,
+      "slice": 19,
+      "trit": 72,
+      "core": 1,
+      "state": "0506020700030104060004020300060505070103020401071c181f1e1a1b22211d201923262426262925242929272728272b2a2524252b2a2b28282a",
+      "solution": "fbcb6bfbc9c06c3592018",
+      "goal_frame": 0
+    },
+    {
+      "receipt_line": 27869,
+      "slice": 19,
+      "trit": 62,
+      "core": 1,
+      "state": "020705060206000403010400030006050204010701030507211820231b1f1e22191c1a1d262524292529262425272728272b2a2629242b2a2b28282a",
+      "solution": "e74f3c7b482a6412e03",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 28352,
+      "slice": 19,
+      "trit": 28,
+      "core": 1,
+      "state": "0503000601040003060207050401070202060004010305071c1a1e1f1823221b1d201921242525252929262924272728272b2a2426262b2a2b28282a",
+      "solution": "e43cf6fb426f6de346c6",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 28353,
+      "slice": 19,
+      "trit": 28,
+      "core": 0,
+      "state": "0506020700040206030006050401070200030104010305071c1a1e1f1823221b1d201921262525242929242925272728272b2a2626242b2a2b28282a",
+      "solution": "eceb7ebcb2fed34bc63",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 28354,
+      "slice": 19,
+      "trit": 28,
+      "core": 0,
+      "state": "0506020705030006040107020305070100040206000301041c1a1e1f1823221b1d201921252924292925262626272728272b2a2425242b2a2b28282a",
+      "solution": "eceb7ebcb24efdcfe37e",
+      "goal_frame": 10
+    },
+    {
+      "receipt_line": 28453,
+      "slice": 16,
+      "trit": 22,
+      "core": 13,
+      "state": "050300060207050604010702030104000206000401030507231d192021221a1e181c1b1f2925242426262529242727282a282b2926252b27282b2a2a",
+      "solution": "e3f67c363d44732c9d70c",
+      "goal_frame": 11
+    },
+    {
+      "receipt_line": 28453,
+      "slice": 20,
+      "trit": 58,
+      "core": 1,
+      "state": "050300060204010706000402030104000207050601030507231b1d201822211e1a1c191f2925242924262525292727282a282b26262427282b2a2a2b",
+      "solution": "4e4b76ce3d7b2bc9d70c",
+      "goal_frame": 11
+    },
+    {
+      "receipt_line": 28551,
+      "slice": 15,
+      "trit": 45,
+      "core": 7,
+      "state": "0107020401040003070103050402060005060207000605031c231a1e181f221d1b2019212426242525262929242727282b2b2a25262927282a282a2b",
+      "solution": "6ce3434e4bc076b6d842",
+      "goal_frame": 4
+    },
+    {
+      "receipt_line": 28727,
+      "slice": 5,
+      "trit": 55,
+      "core": 3,
+      "state": "000605030506020707020401030507010003010400040206201a1b1c231d181f1922211e2925252626292925242727282b2a282424262b2a272b2a28",
+      "solution": "f63e4b6cba4603af2590e",
+      "goal_frame": 1
+    },
+    {
+      "receipt_line": 29186,
+      "slice": 22,
+      "trit": 49,
+      "core": 5,
+      "state": "01070204050701030602070506000402010400030503000622182321191a1f201b1d1c1e2426252524262929242727282a2b282925262b272b282a2a",
+      "solution": "3f3c74e4b81796c025b40",
+      "goal_frame": 3
+    },
+    {
+      "receipt_line": 29458,
+      "slice": 8,
+      "trit": 38,
+      "core": 2,
+      "state": "0507010302040107070506020402060005030006000301042219181e1b1a1c211d201f232425242629262529242727282a282b2526292a2b272b282a",
+      "solution": "7be46f46ce8dfd9364b1",
+      "goal_frame": 2
+    },
+    {
+      "receipt_line": 29859,
+      "slice": 5,
+      "trit": 74,
+      "core": 1,
+      "state": "01040003000605030402060006020705010305070204010720182322191c1e1f1b211a1d2426262429252525292727282b2a282426292b2a272b2a28",
+      "solution": "c6b4ec7be23c3ca9602fb",
+      "goal_frame": 7
+    },
+    {
+      "receipt_line": 29890,
+      "slice": 22,
+      "trit": 55,
+      "core": 9,
+      "state": "010702040003010406020705030006050103050702060004202319221d1e181a1c211b1f2426252926242929242727282a2b282525262b272b282a2a",
+      "solution": "3f3c67bf4aed05206a586",
+      "goal_frame": 0
+    }
+  ],
+  "dual_replayed_intersections": 149,
+  "shortlex_witnesses": [
+    {
+      "receipt_line": 7204,
+      "slice": 12,
+      "trit": 59,
+      "core": 11516,
+      "state": "0107020402060004030507010602070500030104050300061d221a181f231b211c20191e25262926252429262927272827282a242425282b2a2a2b2b",
+      "solution": "3fe3c3e3cb5316a765ae4"
+    },
+    {
+      "receipt_line": 9361,
+      "slice": 12,
+      "trit": 16,
+      "core": 1928,
+      "state": "0206000405030006030507010702040105060207000301041b231a181c1f1e1d2220192129262525242626242927272827282a242529282b2a2a2b2b",
+      "solution": "fc3c6cb7349bf5ea5b430"
+    },
+    {
+      "receipt_line": 9361,
+      "slice": 12,
+      "trit": 16,
+      "core": 11519,
+      "state": "0103050702060004070204010602070500060503010400031b231a181c1f1e1d2220192124292629262524252527272827282a262924282b2a2a2b2b",
+      "solution": "c3cebceb4b9bf5ea5b430"
+    },
+    {
+      "receipt_line": 12216,
+      "slice": 15,
+      "trit": 28,
+      "core": 11513,
+      "state": "0507010301040003060503000401070200040206020705061b231a18221f1e211c191d202629252529262424262727282b2b2a25242927282a282a2b",
+      "solution": "637c6f67cb87d783a42b9"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 493,
+      "state": "050602070004020606050300070103050204010700030104181f201c21191b1e23221a1d2624252426242625292727282a282b29252927282b2a2a2b",
+      "solution": "f3f63cfb4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 501,
+      "state": "050300060107020406020705070103050004020600030104181f201c21191b1e23221a1d2624252926242526292727282a282b29252427282b2a2a2b",
+      "solution": "ef4be373cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 777,
+      "state": "050300060207050607020401060004020507010300030104181f201c21191b1e23221a1d2624252629242529242727282a282b26292527282b2a2a2b",
+      "solution": "3764fe464b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 801,
+      "state": "050300060507010307020401030104000506020700040206181f201c21191b1e23221a1d2624242529292529262727282a282b24252627282b2a2a2b",
+      "solution": "e746fb6bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 1633,
+      "state": "010702040004020604000301070103050506020700060503181f201c21191b1e23221a1d2924252425262924262727282a282b29252627282b2a2a2b",
+      "solution": "e7ef6c3e4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 1654,
+      "state": "000301040004020607020401060503000506020701030507181f201c21191b1e23221a1d2526242429252429262727282a282b29252627282b2a2a2b",
+      "solution": "bebecbc3cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 2712,
+      "state": "050300060004020607020401070103050506020700030104181f201c21191b1e23221a1d2624252429242529262727282a282b29252627282b2a2a2b",
+      "solution": "e43634b64b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 7392,
+      "state": "050300060507010306000402030104000204010705060207181f201c21191b1e23221a1d2624262524262529292727282a282b24252927282b2a2a2b",
+      "solution": "73ce34ebfb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 7450,
+      "state": "020705060204010703010400030006050103050702060004181f201c21191b1e23221a1d2625292924242625252727282a282b29262427282b2a2a2b",
+      "solution": "cf3ec676cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 7490,
+      "state": "010702040104000303050701060004020506020700060503181f201c21191b1e23221a1d2924252425262924262727282a282b25292627282b2a2a2b",
+      "solution": "bc63fc37cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 7612,
+      "state": "010400030506020706000402070103050503000601070204181f201c21191b1e23221a1d2424292624292529252727282a282b26252627282b2a2a2b",
+      "solution": "43ec3ceb4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 7943,
+      "state": "010305070104000303000605040206000506020701070204181f201c21191b1e23221a1d2429292425292526262727282a282b25242627282b2a2a2b",
+      "solution": "be73cf34eb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 8507,
+      "state": "050300060104000306020705070204010004020601030507181f201c21191b1e23221a1d2629242426252526292727282a282b25292427282b2a2a2b",
+      "solution": "73c3cf6bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 8943,
+      "state": "010702040207050606000402070103050104000300060503181f201c21191b1e23221a1d2924252624262929252727282a282b26252427282b2a2a2b",
+      "solution": "cfe763e4eb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 9798,
+      "state": "050300060104000306000402060207050107020405070103181f201c21191b1e23221a1d2626252424242529292727282a282b25262927282b2a2a2b",
+      "solution": "e43e3cfb7b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 10113,
+      "state": "020600040507010306050300030104000506020701070204181f201c21191b1e23221a1d2924292526292425262727282a282b24252627282b2a2a2b",
+      "solution": "37be4ef3cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 10710,
+      "state": "000301040503000606020705070103050004020601070204181f201c21191b1e23221a1d2524292626292426292727282a282b25252427282b2a2a2b",
+      "solution": "367b4bfbcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11388,
+      "state": "020401070103050706000402030006050104000305060207181f201c21191b1e23221a1d2925262424262929252727282a282b25262427282b2a2a2b",
+      "solution": "43c74efecb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11430,
+      "state": "020600040503000607050602040003010103050701070204181f201c21191b1e23221a1d2925292626292426252727282a282b25242427282b2a2a2b",
+      "solution": "ebfe3c734b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11441,
+      "state": "020705060104000303050701070204010206000405030006181f201c21191b1e23221a1d2629262425252624242727282a282b25292927282b2a2a2b",
+      "solution": "73e34bfbec0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11513,
+      "state": "020705060103050704000301030006050206000401070204181f201c21191b1e23221a1d2625292425292624242727282a282b25262927282b2a2a2b",
+      "solution": "ecec743f4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11514,
+      "state": "020600040104000304010702030006050103050705060207181f201c21191b1e23221a1d2925262429262429252727282a282b25262427282b2a2a2b",
+      "solution": "3f3f3ef3eb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11515,
+      "state": "020705060206000403050701030006050104000301070204181f201c21191b1e23221a1d2625292925292624252727282a282b24262427282b2a2a2b",
+      "solution": "4fbe4e7b4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11516,
+      "state": "020401070104000307050602030006050103050700040206181f201c21191b1e23221a1d2925242426292926252727282a282b25262427282b2a2a2b",
+      "solution": "e4f467364b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11517,
+      "state": "020705060503000606000402070204010103050701040003181f201c21191b1e23221a1d2629242624252629252727282a282b25292427282b2a2a2b",
+      "solution": "7bce7e3c7c0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11518,
+      "state": "020705060107020406000402040003010103050705030006181f201c21191b1e23221a1d2625262924252629252727282a282b29242427282b2a2a2b",
+      "solution": "73eb76476c0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 20,
+      "trit": 6,
+      "core": 11519,
+      "state": "020705060104000306000402030006050103050701070204181f201c21191b1e23221a1d2625292424292629252727282a282b25262427282b2a2a2b",
+      "solution": "47e73c676b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 678,
+      "state": "00030104010305070402060006020705010702040006050318201a1c1b19231e21221f1d2526252429262424292727282a282b2526292b27282b2a2a",
+      "solution": "3efe74efcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 688,
+      "state": "00040206010305070400030107020401020705060006050318201a1c1b19231e21221f1d2429252425262924262727282a282b2529262b27282b2a2a",
+      "solution": "76c37beb430a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 1017,
+      "state": "01070204020705060400030106000402050701030006050318201a1c1b19231e21221f1d2924252625262924242727282a282b2629252b27282b2a2a",
+      "solution": "befc67cfc30a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 1030,
+      "state": "01070204000605030400030103050701020600040506020718201a1c1b19231e21221f1d2925262525262924242727282a282b2624292b27282b2a2a",
+      "solution": "ef3e47ecfb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 1477,
+      "state": "05030006010305070702040106020705020600040003010418201a1c1b19231e21221f1d2626252429242529242727282a282b2526292b27282b2a2a",
+      "solution": "7e76f4b7c30a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 1486,
+      "state": "01070204000301040605030006020705020600040507010318201a1c1b19231e21221f1d2926252526242925242727282a282b2426292b27282b2a2a",
+      "solution": "36c3cbefcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 3561,
+      "state": "01070204010305070400030106020705020600040006050318201a1c1b19231e21221f1d2926252425262924242727282a282b2526292b27282b2a2a",
+      "solution": "e3737b46cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 7477,
+      "state": "00060503010400030600040204010702010305070207050618201a1c1b19231e21221f1d2529262424262629252727282a282b2529242b27282b2a2a",
+      "solution": "bcf36c3ecb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 7865,
+      "state": "02070506010305070702040106000402000605030003010418201a1c1b19231e21221f1d2624252429242629262727282a282b2529252b27282b2a2a",
+      "solution": "b46bce4fcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 8207,
+      "state": "00030104000605030705060203050701020600040107020418201a1c1b19231e21221f1d2525292526292426242727282a282b2624292b27282b2a2a",
+      "solution": "c3ebe3fe4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 8279,
+      "state": "02070506000605030400030103050701010702040004020618201a1c1b19231e21221f1d2625242525292624292727282a282b2624292b27282b2a2a",
+      "solution": "e4f6beb6cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 9156,
+      "state": "02070506000402060400030103000605020401070103050718201a1c1b19231e21221f1d2625242425252624292727282a282b2926292b27282b2a2a",
+      "solution": "e3c3cf6bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 9477,
+      "state": "01040003050602070701030503000605020600040107020418201a1c1b19231e21221f1d2425292624292525242727282a282b2626292b27282b2a2a",
+      "solution": "4b473c37cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 9603,
+      "state": "02070506010305070300060504020600000301040107020418201a1c1b19231e21221f1d2629292425292626242727282a282b2524252b27282b2a2a",
+      "solution": "7c3fc3fbcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 9671,
+      "state": "05070103020705060702040103000605020600040003010418201a1c1b19231e21221f1d2525252629242429242727282a282b2626292b27282b2a2a",
+      "solution": "47e7c643cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 10014,
+      "state": "00040206010702040400030103000605020705060507010318201a1c1b19231e21221f1d2425252925242924262727282a282b2926262b27282b2a2a",
+      "solution": "6b76b647cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11011,
+      "state": "00040206010305070605030004000301020705060107020418201a1c1b19231e21221f1d2425292426292925262727282a282b2524262b27282b2a2a",
+      "solution": "c3ef4ece4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11430,
+      "state": "02060004050300060705060204000301010305070107020418201a1c1b19231e21221f1d2925292626292426252727282a282b2524242b27282b2a2a",
+      "solution": "f6cb6c6bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11435,
+      "state": "05070103010702040600040203000605050602070104000318201a1c1b19231e21221f1d2525242924252429262727282a282b2926262b27282b2a2a",
+      "solution": "b7cec67bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11459,
+      "state": "02070506010400030401070207010305000605030004020618201a1c1b19231e21221f1d2624242429292629262727282a282b2525252b27282b2a2a",
+      "solution": "ebc76c7bcb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11511,
+      "state": "05030006010400030600040207010305050602070107020418201a1c1b19231e21221f1d2624292424292529262727282a282b2525262b27282b2a2a",
+      "solution": "46fbcfb7eb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11512,
+      "state": "05070103010400030600040207050602000605030107020418201a1c1b19231e21221f1d2526292424292429262727282a282b2526252b27282b2a2a",
+      "solution": "37b47b4b4b0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11514,
+      "state": "02060004010400030401070203000605010305070506020718201a1c1b19231e21221f1d2925262429262429252727282a282b2526242b27282b2a2a",
+      "solution": "7bc7cfb7cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11516,
+      "state": "02040107010400030705060203000605010305070004020618201a1c1b19231e21221f1d2925242426292926252727282a282b2526242b27282b2a2a",
+      "solution": "bf6cb6c6cb0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11517,
+      "state": "02070506050300060600040207020401010305070104000318201a1c1b19231e21221f1d2629242624252629252727282a282b2529242b27282b2a2a",
+      "solution": "76becb7cbc0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11518,
+      "state": "02070506010702040600040204000301010305070503000618201a1c1b19231e21221f1d2625262924252629252727282a282b2924242b27282b2a2a",
+      "solution": "cb76bceb7c0a50154013"
+    },
+    {
+      "receipt_line": 13177,
+      "slice": 16,
+      "trit": 7,
+      "core": 11519,
+      "state": "02070506010400030600040203000605010305070107020418201a1c1b19231e21221f1d2625292424292629252727282a282b2526242b27282b2a2a",
+      "solution": "7bc6fbf4eb0a50154013"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 246,
+      "state": "0003010402060004060503000701030505060207010702041e222021231f1d191b181a1c242924262625262925272728272b2a2429252b2a2b28282a",
+      "solution": "3f6f3e73cb1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 258,
+      "state": "0206000401070204040003010701030505030006050602071e222021231f1d191b181a1c262925242425242629272728272b2a2529262b2a2b28282a",
+      "solution": "c6f4f6c76b1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 272,
+      "state": "0206000400060503030507010401070205060207000301041e222021231f1d191b181a1c262424292926242925272728272b2a2625252b2a2b28282a",
+      "solution": "4647467c6b1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 8503,
+      "state": "0206000401040003040107020701030505060207000605031e222021231f1d191b181a1c262929262426242525272728272b2a2429252b2a2b28282a",
+      "solution": "bcb7cfbf4b1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 11511,
+      "state": "0506020702040107030006050402060005070103010400031e222021231f1d191b181a1c252626252924252629272728272b2a2424292b2a2b28282a",
+      "solution": "3f646c6bcb1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 11513,
+      "state": "0103050702060004040107020602070505030006010400031e222021231f1d191b181a1c292526262424292529272728272b2a2425262b2a2b28282a",
+      "solution": "b4b6bcefcb1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 11516,
+      "state": "0003010402040107030507010602070502060004000605031e222021231f1d191b181a1c242529252926262924272728272b2a2425262b2a2b28282a",
+      "solution": "7bebe7becb1bd86fbcab0"
+    },
+    {
+      "receipt_line": 14549,
+      "slice": 19,
+      "trit": 35,
+      "core": 11518,
+      "state": "0103050701040003030006050401070202060004050602071e222021231f1d191b181a1c292425262925292624272728272b2a2425262b2a2b28282a",
+      "solution": "4febfe7cec1bd86fbcab0"
+    },
+    {
+      "receipt_line": 17033,
+      "slice": 14,
+      "trit": 37,
+      "core": 1866,
+      "state": "000605030103050707050602040003010206000402040107212220181b1f1a191d1e1c232424262929242925262727282a2a2b25252627282b282b2a",
+      "solution": "6b67c36fcb1079474bf16"
+    },
+    {
+      "receipt_line": 17033,
+      "slice": 14,
+      "trit": 37,
+      "core": 2545,
+      "state": "000402060204010706050300070506020104000305070103212220181b1f1a191d1e1c232629252629292624242727282a2a2b24252527282b282b2a",
+      "solution": "6bf343eb7b1079474bf16"
+    },
+    {
+      "receipt_line": 17033,
+      "slice": 14,
+      "trit": 37,
+      "core": 2845,
+      "state": "000402060207050607010305040003010006050302040107212220181b1f1a191d1e1c232624262529242625292727282a2a2b29252427282b282b2a",
+      "solution": "c3c7e4f6c31079474bf16"
+    },
+    {
+      "receipt_line": 24068,
+      "slice": 23,
+      "trit": 25,
+      "core": 1389,
+      "state": "0507010300060503070506020400030102040107000402061e221a1b1c231d211920181f2424292524262926252727282b2a282526292a272a282b2b",
+      "solution": "4f3c7b436b1ae7d264597"
+    },
+    {
+      "receipt_line": 24068,
+      "slice": 23,
+      "trit": 25,
+      "core": 11519,
+      "state": "0103050700060503070204010301040000040206050602071e221a1b1c231d211920181f2926242529262425262727282b2a282524292a272a282b2b",
+      "solution": "7b6b67e74b1ae7d264597"
+    },
+    {
+      "receipt_line": 28453,
+      "slice": 16,
+      "trit": 22,
+      "core": 11514,
+      "state": "000402060104000304010702070103050506020705030006231d192021221a1e181c1b1f2424292526252529242727282a282b2626292b27282b2a2a",
+      "solution": "6f3e736bcbcd732c9d70c"
+    },
+    {
+      "receipt_line": 29859,
+      "slice": 5,
+      "trit": 74,
+      "core": 0,
+      "state": "01040003050602070402060004010702010305070006050320182322191c1e1f1b211a1d2425242629242525292727282b2a282626292b2a272b2a28",
+      "solution": "c73fe4b7bc2c3ca9602fb"
+    }
+  ],
+  "seconds": 12.402691125000274,
+  "scope": "Exact within selected archived block/trit intersections for the chosen local replacements and B-only tails. No global novelty claim."
+}

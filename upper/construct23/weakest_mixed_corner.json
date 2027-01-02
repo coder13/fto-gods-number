@@ -1,0 +1,25 @@
+{
+  "slice": 1,
+  "selection": "minimum states in frozen single-anchor survey",
+  "anchor_state": "0103050705030006060004020400030102070506010702041e231f1a221d1b211819201c29242625242525292627282b272a282426292b272a2b2a28",
+  "anchor_solution": "68b8d92f1",
+  "anchor_cost": 9,
+  "verified_distinct": 894,
+  "full_cost_histogram": {
+    "9": 1,
+    "21": 202,
+    "22": 192,
+    "23": 499
+  },
+  "frozen_bank_states": 24463,
+  "frozen_overlap": 0,
+  "new_vs_frozen": 894,
+  "source_sha256": {
+    "short-anchor-survey.json": "f5a0f069ddf2fab2ecb864336af8e0797596c41efa5f484718301a6fc7cc2949",
+    "corner-certificate.json.gz": "3d775ec2b4a78e76f87546c68b512149c12b4ae8838c904c803907c31c9d6912",
+    "global-checker-guard-slice-witnesses.tsv.gz": "4af79fa95e55bcd6e0cc6cea40e3e34e4ee77e04ddf0636deb328d3ee2a463e7"
+  },
+  "receipts_sha256": "6d9ffb03adaa8a20e67df46f7bd25f5997310b8cd6a72c206830812f57380064",
+  "seconds": 0.116,
+  "scope": "One physical endpoint, labelled-body-fixed loops <=15, total <=23. Native and independent geometric replay for every receipt. Other route families and symmetry orbits are not subtracted."
+}

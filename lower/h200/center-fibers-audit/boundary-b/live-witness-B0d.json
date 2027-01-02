@@ -1,0 +1,14 @@
+{
+  "target": "B0d",
+  "witness": {
+    "id": "B0d",
+    "state": "050602070006050307020401060004020003010405070103181a1b22201d1f1c211e231924292629252625242627272827282a242529282b2a2a2b2b",
+    "scramble": "5864bc85364ae40be0da8a809",
+    "solution": "d9bfd6ca1fe5e4701da45",
+    "turns": 21,
+    "frame": 4
+  },
+  "source": "Native shared decision 09/07",
+  "scope": "Positive 21-turn witness, dual-replayed.",
+  "native_meet": "meet 2 198065 472820204039671508 23 264 0 10 10056501047510 0 0 0 11 36741650541596"
+}

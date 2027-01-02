@@ -1,0 +1,13 @@
+ℹ [17/32] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/32] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/32] Replayed Fto.Lower.Mixed
+info: Fto/Lower/Mixed.lean:106:0: 'Fto.Lower.Mixed.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/32] Built Fto.Lower.Singletons (14s)
+info: Fto/Lower/Singletons.lean:47:0: 'Fto.Lower.Mixed.legal0' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Singletons.lean:48:0: 'Fto.Lower.Mixed.fixed0' depends on axioms: [propext]
+info: Fto/Lower/Singletons.lean:65:0: 'Fto.Lower.Mixed.legal1' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Singletons.lean:66:0: 'Fto.Lower.Mixed.fixed1' depends on axioms: [propext]
+info: Fto/Lower/Singletons.lean:67:0: 'Fto.Lower.Mixed.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (32 jobs).

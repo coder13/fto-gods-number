@@ -1,0 +1,17 @@
+{
+  "index": 3,
+  "body": "1e1b191c1a1f1d18222021232524242925252626262727272828282429292a2a2a2b2b2b",
+  "known": 11480,
+  "panel_gaps": [
+    59,
+    59,
+    40,
+    54,
+    55,
+    59,
+    46,
+    54
+  ],
+  "targets_sha256": "16e5f5a195698c91aa285135bad0645314aa874f8628b9e86c381b7f4ce5320a",
+  "verified_uncompressed_sha256": "952bba908f95e51bb1be6ed2880c47c68c355f351018764516e87f5914780cfb"
+}

@@ -22,11 +22,11 @@ fn gather(p: &[usize], a: &[usize; 12]) -> Perm {
     }
     q
 }
-fn action(p: &[usize]) -> State {
+pub(super) fn action(p: &[usize]) -> State {
     let d = defs();
     (gather(p, &d.a_pos), gather(p, &d.edge_slots.map(|a| a[0])))
 }
-fn step(s: State, m: State) -> State {
+pub(super) fn step(s: State, m: State) -> State {
     (m.0.map(|i| s.0[i as usize]), m.1.map(|i| s.1[i as usize]))
 }
 /// Recompute the final pattern even if the prefix temporarily leaves T.

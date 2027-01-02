@@ -1,0 +1,95 @@
+{
+  "setup": 1.0965850420034258,
+  "cases": [
+    {
+      "words": [
+        "0"
+      ],
+      "heads": 933120,
+      "tags": 27,
+      "channels": 1,
+      "active_records": 193,
+      "overlap": 0,
+      "blocks": 5211,
+      "holes_in_touched_tags": 9973989,
+      "positions": 4862488320,
+      "seconds": 0.03847450000466779,
+      "controls": 8
+    },
+    {
+      "words": [
+        "01",
+        "10"
+      ],
+      "heads": 1866176,
+      "tags": 162,
+      "channels": 2,
+      "active_records": 8114,
+      "overlap": 0,
+      "blocks": 657234,
+      "holes_in_touched_tags": 59217966,
+      "positions": 613278190080,
+      "seconds": 0.026542792002146598,
+      "controls": 16
+    },
+    {
+      "words": [
+        "012",
+        "021",
+        "102",
+        "120",
+        "201",
+        "210"
+      ],
+      "heads": 5583786,
+      "tags": 486,
+      "channels": 6,
+      "active_records": 61686,
+      "overlap": 0,
+      "blocks": 4985346,
+      "holes_in_touched_tags": 174640254,
+      "positions": 4651926059520,
+      "seconds": 0.0933758330065757,
+      "controls": 48
+    },
+    {
+      "words": [
+        "0125",
+        "0152",
+        "0215",
+        "0251",
+        "0512",
+        "0521",
+        "1025",
+        "1052",
+        "1205",
+        "1250",
+        "1502",
+        "1520",
+        "2015",
+        "2051",
+        "2105",
+        "2150",
+        "2501",
+        "2510",
+        "5012",
+        "5021",
+        "5102",
+        "5120",
+        "5201",
+        "5210"
+      ],
+      "heads": 18344520,
+      "tags": 1944,
+      "channels": 24,
+      "active_records": 256872,
+      "overlap": 0,
+      "blocks": 17259264,
+      "holes_in_touched_tags": 701243136,
+      "positions": 16104964423680,
+      "seconds": 1.1918424160030554,
+      "controls": 192
+    }
+  ],
+  "total": 2.4796983749984065
+}

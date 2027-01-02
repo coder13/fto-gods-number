@@ -1,0 +1,19 @@
+{
+  "rows": [
+    14,
+    199,
+    455,
+    659
+  ],
+  "pairs": 224,
+  "source_pair_masks": 896,
+  "setup_seconds": 0.279,
+  "batched_full_seconds": 0.553,
+  "reference_early_seconds": 1.059,
+  "full_reference_checks": 8,
+  "full_reference_seconds": 2.1,
+  "dual_replayed": 36,
+  "replay_seconds": 1.421,
+  "passing_pairs": 0,
+  "scope": "Four frozen source families, all 224 ordered entrances. Early reference tests only full coverage, batched computes complete masks. No global credit."
+}

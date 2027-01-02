@@ -1,0 +1,5 @@
+rows 3 normalized keys 1 potential hits 3 candidates 2
+split 0 + 10 + 6 sides 1 247343
+split 1 + 10 + 5 sides 16 32740
+split 2 + 10 + 4 sides 176 4280
+split 3 + 10 + 3 sides 1600 556

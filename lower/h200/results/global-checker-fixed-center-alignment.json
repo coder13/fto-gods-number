@@ -1,0 +1,129 @@
+{
+  "scope": "One named center pair; prescribed center-first alignments and transferred edge loops.",
+  "initial_scramble": "3643728c24a0",
+  "centers": "242524292526292629272b272a2b28252426272a2a2b2828",
+  "fiber_size": 2759049216000,
+  "return_inventories": {
+    "11": {
+      "pairs": 717393,
+      "sha256": "4135f77137f74cf744f48ceeb1cc8e7b8f834ce09b0df6274e56a79f5269493d"
+    },
+    "12": {
+      "pairs": 7850193,
+      "sha256": "f5923ca916416aeb746075a96dc666c79b0816cd6481b562b8fcbf4a75990253"
+    }
+  },
+  "norm6_squared": 7653609,
+  "return_upper": {
+    "11": 717393,
+    "12": 7850193,
+    "13": 1477343121,
+    "14": 24989229969
+  },
+  "center_sample_pairs_le11": 246,
+  "center_sample_pairs_by_frame": [
+    17,
+    18,
+    19,
+    18,
+    23,
+    20,
+    30,
+    25,
+    4,
+    28,
+    19,
+    25
+  ],
+  "center_sample_pairs_by_depth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    25,
+    215
+  ],
+  "best_alignment_within_11": {
+    "turns": 9,
+    "frame": 6,
+    "word": "ea35fb75c"
+  },
+  "alignments_by_frame": [
+    "2895a14efc",
+    "c9c34f9fde",
+    "2b9650f2c98",
+    "8e412f5610",
+    "103fcdfd34",
+    "3847501a698",
+    "ea35fb75c",
+    "0af5fe283",
+    "c83416738da",
+    "e4a903e186",
+    "b8bc589834",
+    "516d843482"
+  ],
+  "bounds": [
+    {
+      "min_alignment_cost": 9,
+      "remaining_upper": 14,
+      "per_alignment_upper": 24989229969,
+      "alignments_for_10pct": 12,
+      "alignments_for_50pct": 56,
+      "alignments_for_full": 111
+    },
+    {
+      "min_alignment_cost": 10,
+      "remaining_upper": 13,
+      "per_alignment_upper": 1477343121,
+      "alignments_for_10pct": 187,
+      "alignments_for_50pct": 934,
+      "alignments_for_full": 1868
+    },
+    {
+      "min_alignment_cost": 11,
+      "remaining_upper": 12,
+      "per_alignment_upper": 7850193,
+      "alignments_for_10pct": 35147,
+      "alignments_for_50pct": 175732,
+      "alignments_for_full": 351463
+    },
+    {
+      "min_alignment_cost": 12,
+      "remaining_upper": 11,
+      "per_alignment_upper": 717393,
+      "alignments_for_10pct": 384594,
+      "alignments_for_50pct": 1922970,
+      "alignments_for_full": 3845939
+    }
+  ],
+  "all_short_alignment_upper": 188556749334,
+  "all_short_alignment_fraction": 0.0683412054560465,
+  "short_alignment_complement_lower": 2570492466666,
+  "edge_bank_sha256": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+  "bank_size": 1625,
+  "distinct_alignment_actions": 174,
+  "transferred_products": 282750,
+  "distinct_union": 282406,
+  "duplicate_products": 344,
+  "witnessed_cost_histogram": {
+    "9": 2,
+    "10": 9,
+    "11": 163,
+    "17": 80,
+    "18": 504,
+    "19": 7189,
+    "20": 11939,
+    "21": 8810,
+    "22": 15098,
+    "23": 238612
+  },
+  "native_certified_products": 282750,
+  "dual_replayed_products": 457,
+  "seconds": 4.679
+}

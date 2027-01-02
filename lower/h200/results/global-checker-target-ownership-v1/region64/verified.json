@@ -1,0 +1,30 @@
+{
+  "setup_seconds": 2.866762417019345,
+  "verification_seconds": 0.02601487492211163,
+  "target_bodies": 8192,
+  "target_positions": 94371840,
+  "verified": {
+    "occurrences": 0,
+    "unique": 0,
+    "tail_counts": {},
+    "source_blocks": 0,
+    "distinct_alignment_keys": 0
+  },
+  "controls": {
+    "occurrences": 41,
+    "unique": 41,
+    "tail_counts": {
+      "direct": 33,
+      "paired": 8
+    },
+    "source_blocks": 16,
+    "distinct_alignment_keys": 41
+  },
+  "planted_controls_found": 16,
+  "unresolved": 94371840,
+  "source_sha256": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+  "hits_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "proven_mask_sha256": "39a7bc45d5c0655748d4b80aad69c437895628a627368999ef8ea4f583c158ff",
+  "witness_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Frozen independent region only. Positive witnesses replayed in both models. Missing hits are unresolved."
+}

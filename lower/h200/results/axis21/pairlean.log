@@ -1,0 +1,10 @@
+ℹ [17/30] Replayed Fto.Lower.Axis21
+info: Fto/Lower/Axis21.lean:28:0: 'Fto.Lower.Axis21.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Axis21.lean:29:0: 'Fto.Lower.Axis21.atMost' depends on axioms: [propext, Quot.sound]
+ℹ [19/30] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/30] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/30] Built Fto.Lower.Axis21Pairs (4.1s)
+info: Fto/Lower/Axis21Pairs.lean:65:0: 'Fto.Lower.Axis21.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (30 jobs).

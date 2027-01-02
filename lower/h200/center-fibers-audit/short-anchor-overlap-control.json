@@ -1,0 +1,129 @@
+{
+  "bank_states": 24463,
+  "eligible": 24463,
+  "overlap": 99,
+  "slices": [
+    {
+      "slice": 0,
+      "overlap": 0,
+      "new_vs_frozen": 85545415
+    },
+    {
+      "slice": 1,
+      "overlap": 0,
+      "new_vs_frozen": 87521225
+    },
+    {
+      "slice": 2,
+      "overlap": 0,
+      "new_vs_frozen": 89461625
+    },
+    {
+      "slice": 3,
+      "overlap": 0,
+      "new_vs_frozen": 71688346
+    },
+    {
+      "slice": 4,
+      "overlap": 0,
+      "new_vs_frozen": 100902068
+    },
+    {
+      "slice": 5,
+      "overlap": 0,
+      "new_vs_frozen": 100152163
+    },
+    {
+      "slice": 6,
+      "overlap": 0,
+      "new_vs_frozen": 104084527
+    },
+    {
+      "slice": 7,
+      "overlap": 99,
+      "new_vs_frozen": 106695752
+    },
+    {
+      "slice": 8,
+      "overlap": 0,
+      "new_vs_frozen": 98172149
+    },
+    {
+      "slice": 9,
+      "overlap": 0,
+      "new_vs_frozen": 101607685
+    },
+    {
+      "slice": 10,
+      "overlap": 0,
+      "new_vs_frozen": 129000448
+    },
+    {
+      "slice": 11,
+      "overlap": 0,
+      "new_vs_frozen": 94782960
+    },
+    {
+      "slice": 12,
+      "overlap": 0,
+      "new_vs_frozen": 115539852
+    },
+    {
+      "slice": 13,
+      "overlap": 0,
+      "new_vs_frozen": 114079961
+    },
+    {
+      "slice": 14,
+      "overlap": 0,
+      "new_vs_frozen": 113379979
+    },
+    {
+      "slice": 15,
+      "overlap": 0,
+      "new_vs_frozen": 113669921
+    },
+    {
+      "slice": 16,
+      "overlap": 0,
+      "new_vs_frozen": 123965979
+    },
+    {
+      "slice": 17,
+      "overlap": 0,
+      "new_vs_frozen": 123838622
+    },
+    {
+      "slice": 18,
+      "overlap": 0,
+      "new_vs_frozen": 81800527
+    },
+    {
+      "slice": 19,
+      "overlap": 0,
+      "new_vs_frozen": 98211655
+    },
+    {
+      "slice": 20,
+      "overlap": 0,
+      "new_vs_frozen": 123645202
+    },
+    {
+      "slice": 21,
+      "overlap": 0,
+      "new_vs_frozen": 124137833
+    },
+    {
+      "slice": 22,
+      "overlap": 0,
+      "new_vs_frozen": 121039814
+    },
+    {
+      "slice": 23,
+      "overlap": 0,
+      "new_vs_frozen": 85372650
+    }
+  ],
+  "seconds": 3.946,
+  "scope": "Each selected slice uses its own winning anchor. Only the frozen bank is reconciled. Other inventories and other anchors may overlap."
+}

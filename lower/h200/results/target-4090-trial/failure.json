@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rate_usd_per_hour": 0.89,
+  "elapsed_seconds": 24.8299925,
+  "deleted_verified": true,
+  "failure": "nvcc rejected a device-only __popc call from host/device edge_bound",
+  "gpu_search_executed": false,
+  "billing_read": "No rows returned at last check; billing may lag",
+  "estimated_gpu_usd": 0.00614,
+  "conservative_first_trial_reserve_usd": 0.02,
+  "retry": "No pod created. Secure 4090 stock unconfirmed: global list briefly reported LOW in EUR-IS-2, but get and Iceland-filtered reads reported NONE or omitted the GPU.",
+  "active_inventory_verified_empty": true
+}

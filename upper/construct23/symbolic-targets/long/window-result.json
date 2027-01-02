@@ -1,0 +1,9 @@
+{
+  "input_candidates": 544,
+  "input_targets": 272,
+  "new_targets": 0,
+  "max_span": 7,
+  "native": "candidates 544 changed 0 solved 0 windows 20144",
+  "seconds": 3.881,
+  "scope": "Preselected near words, exact colored-state window joins through the requested span. All positives dual-replayed."
+}

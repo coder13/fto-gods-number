@@ -1,0 +1,18 @@
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 157254 all-file outside 157254 ranks {(10, 10): 83128, (10, 11): 71198, (11, 11): 2928}
+ranks (10, 10) entrance 10 alternate solved 55615
+ranks (10, 10) entrance 10 first solved 27488
+ranks (10, 10) entrance 10 other side solved 21
+ranks (10, 10) entrance 11 alternate solved 2
+ranks (10, 10) entrance 11 first solved 1
+ranks (10, 10) entrance 11 other side solved 1
+ranks (10, 11) entrance 10 alternate solved 43645
+ranks (10, 11) entrance 10 first solved 22537
+ranks (10, 11) entrance 11 alternate solved 4668
+ranks (10, 11) entrance 11 first solved 325
+ranks (10, 11) entrance 11 other side solved 23
+ranks (11, 11) entrance 11 alternate solved 2598
+ranks (11, 11) entrance 11 first solved 327
+ranks (11, 11) entrance 11 other side solved 3
+tested 742720 endpoints, solved 157254/157254 lengths {19: 1, 20: 2, 21: 3, 22: 20, 23: 66, 24: 305, 25: 1172, 26: 4220, 27: 13175, 28: 37826, 29: 100464}

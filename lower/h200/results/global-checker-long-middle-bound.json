@@ -1,0 +1,91 @@
+{
+  "scope": "Upper bound with one fixed anchor per slice, either price 21 or 23. Counts all normalized middles, all trits and cores, with actual end distances. Overlaps and unreachable target palettes are ignored. Anchor counts assume ideal disjointness and anchors of the indicated cost.",
+  "full_slice": 1019744590233600000,
+  "normalized_word_counts": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872,
+    58600166661292032,
+    757594863925198848,
+    9794340367037890560,
+    126623222771557072896,
+    1637010757663139561472,
+    21163607765216359612416,
+    273607422274553990086656,
+    3537252360477244196388864,
+    45730317393021578237706240,
+    591210837041985869209141248
+  ],
+  "distinct_left_price_histograms": 331,
+  "limits": {
+    "21_anchor0": {
+      "middle5": 33126250865664,
+      "fraction5": 3.2484850797860606e-05,
+      "minimum_depth_for_10pct": 10,
+      "minimum_depth_for_50pct": 11,
+      "minimum_depth_for_full": 11,
+      "optimistic_anchor_count_for_10pct": 3079,
+      "optimistic_anchor_count_for_full": 30784
+    },
+    "21_anchor2": {
+      "middle5": 9692952679360,
+      "fraction5": 9.50527492098739e-06,
+      "minimum_depth_for_10pct": 10,
+      "minimum_depth_for_50pct": 11,
+      "minimum_depth_for_full": 11,
+      "optimistic_anchor_count_for_10pct": 10521,
+      "optimistic_anchor_count_for_full": 105205
+    },
+    "23_anchor0": {
+      "middle5": 36803937496320,
+      "fraction5": 3.60913289943407e-05,
+      "minimum_depth_for_10pct": 9,
+      "minimum_depth_for_50pct": 10,
+      "minimum_depth_for_full": 10,
+      "optimistic_anchor_count_for_10pct": 2771,
+      "optimistic_anchor_count_for_full": 27708
+    },
+    "23_anchor2": {
+      "middle5": 33126250865664,
+      "fraction5": 3.2484850797860606e-05,
+      "minimum_depth_for_10pct": 10,
+      "minimum_depth_for_50pct": 11,
+      "minimum_depth_for_full": 11,
+      "optimistic_anchor_count_for_10pct": 3079,
+      "optimistic_anchor_count_for_full": 30784
+    }
+  },
+  "short_anchor_union": {
+    "scope": "All goal frames and anchors through two turns, all normalized middles through five, A-middle-B order. Stabilizer multiplicity included. Union bounded by sum, without overlap discount.",
+    "anchors": 2700,
+    "anchor_cost_stabilizer_histogram": {
+      "0_1": 12,
+      "1_1": 192,
+      "2_1": 2208,
+      "2_2": 288
+    },
+    "limits": {
+      "21": {
+        "states_upper": 31254641845487616,
+        "fraction_upper": 0.030649480413843525
+      },
+      "23": {
+        "states_upper": 99721216471882752,
+        "fraction_upper": 0.09779038538369585
+      }
+    }
+  },
+  "seconds": 9.162
+}

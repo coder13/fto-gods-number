@@ -1,0 +1,125 @@
+{
+  "profile": [
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3
+  ],
+  "head_minimum": 18,
+  "edge_control": {
+    "tuples": 256,
+    "matches": 1
+  },
+  "targets": [
+    {
+      "target": "planted",
+      "edge_schedules": 1979,
+      "checks": [
+        {
+          "trits": [
+            33,
+            9,
+            33,
+            9,
+            33,
+            9,
+            33,
+            33
+          ],
+          "hit": true,
+          "cost": 21,
+          "solution": "ecba98cba98cba98cba98",
+          "stats": {
+            "half_nodes": 138,
+            "center_rows": 2,
+            "products": 1,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            50,
+            17,
+            50,
+            30,
+            33,
+            9,
+            43,
+            55
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            48,
+            27,
+            62,
+            18,
+            33,
+            9,
+            44,
+            54
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        },
+        {
+          "trits": [
+            55,
+            17,
+            46,
+            29,
+            33,
+            9,
+            44,
+            55
+          ],
+          "hit": false,
+          "cost": null,
+          "solution": null,
+          "stats": {
+            "half_nodes": 138,
+            "complete": true,
+            "edge_match": true
+          }
+        }
+      ]
+    },
+    {
+      "target": "B04",
+      "edge_schedules": 2204,
+      "tested": 2204,
+      "complete": true,
+      "hits": [],
+      "corner_population": 11520,
+      "distinct_corners": 0,
+      "repeated_corner_offers": 0,
+      "dual_replays": 0,
+      "censored": 0,
+      "half_nodes": 304152,
+      "center_rows": 9,
+      "products": 0
+    }
+  ],
+  "receipts": [],
+  "seconds": 16.23,
+  "scope": "One exact trit-minimum price profile, fixed frames. Edge schedules counted exactly; at most four schedules per target checked. Work-capped joins do not exclude other schedules or routes."
+}

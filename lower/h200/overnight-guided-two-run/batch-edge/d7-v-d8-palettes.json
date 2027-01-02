@@ -1,0 +1,135 @@
+{
+  "palettes": 369600,
+  "corners_each": 11520,
+  "thresholds": {
+    "21": {
+      "min": 118,
+      "p10": 189,
+      "median": 240,
+      "p90": 329,
+      "max": 2497,
+      "zero_palettes": 0,
+      "full_palettes": 0,
+      "sum": 93629838,
+      "new_sum": 61941396,
+      "worst": [
+        {
+          "palette_index": 304893,
+          "base": 33,
+          "union": 118,
+          "new": 85
+        },
+        {
+          "palette_index": 190189,
+          "base": 37,
+          "union": 120,
+          "new": 83
+        },
+        {
+          "palette_index": 311700,
+          "base": 45,
+          "union": 120,
+          "new": 75
+        },
+        {
+          "palette_index": 110384,
+          "base": 38,
+          "union": 121,
+          "new": 83
+        },
+        {
+          "palette_index": 261732,
+          "base": 41,
+          "union": 123,
+          "new": 82
+        }
+      ]
+    },
+    "22": {
+      "min": 650,
+      "p10": 906,
+      "median": 1077,
+      "p90": 1351,
+      "max": 4807,
+      "zero_palettes": 0,
+      "full_palettes": 0,
+      "sum": 410361416,
+      "new_sum": 279096568,
+      "worst": [
+        {
+          "palette_index": 312929,
+          "base": 221,
+          "union": 650,
+          "new": 429
+        },
+        {
+          "palette_index": 217723,
+          "base": 215,
+          "union": 672,
+          "new": 457
+        },
+        {
+          "palette_index": 312925,
+          "base": 207,
+          "union": 679,
+          "new": 472
+        },
+        {
+          "palette_index": 311700,
+          "base": 224,
+          "union": 683,
+          "new": 459
+        },
+        {
+          "palette_index": 304893,
+          "base": 179,
+          "union": 687,
+          "new": 508
+        }
+      ]
+    },
+    "23": {
+      "min": 2819,
+      "p10": 3440,
+      "median": 3854,
+      "p90": 4455,
+      "max": 7814,
+      "zero_palettes": 0,
+      "full_palettes": 0,
+      "sum": 1445520834,
+      "new_sum": 988355881,
+      "worst": [
+        {
+          "palette_index": 312929,
+          "base": 871,
+          "union": 2819,
+          "new": 1948
+        },
+        {
+          "palette_index": 304893,
+          "base": 809,
+          "union": 2850,
+          "new": 2041
+        },
+        {
+          "palette_index": 97616,
+          "base": 838,
+          "union": 2866,
+          "new": 2028
+        },
+        {
+          "palette_index": 217723,
+          "base": 851,
+          "union": 2882,
+          "new": 2031
+        },
+        {
+          "palette_index": 311943,
+          "base": 856,
+          "union": 2883,
+          "new": 2027
+        }
+      ]
+    }
+  }
+}

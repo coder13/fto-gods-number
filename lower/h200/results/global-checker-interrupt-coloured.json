@@ -1,0 +1,23 @@
+{
+  "source_occurrences": 7464705,
+  "suffix_union_caps": [
+    1,
+    17,
+    177,
+    1521,
+    11889,
+    87449,
+    608609,
+    3974320,
+    23824019,
+    129278207,
+    643859048,
+    2894421000
+  ],
+  "prefix_scramble_cap": 29393241312033,
+  "position_population": 31408133379194880000000,
+  "both_sides_upper": 170152829823231735786000,
+  "upper_fraction": 5.417476669783343,
+  "scope": "Upper bound on the colored suffix union for the given language; prefix multiplication and side summation are upper bounds. Native computation, not a Lean proof or a diameter certificate.",
+  "normalization_keys": 41689
+}

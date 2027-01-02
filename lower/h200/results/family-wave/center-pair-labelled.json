@@ -1,0 +1,42 @@
+{
+  "quotient_states": 474387120,
+  "a_representatives": 1396,
+  "maximum": 12,
+  "farthest_a_code": 90090,
+  "farthest_b_code": 11269440,
+  "histogram": [
+    1,
+    2,
+    10,
+    112,
+    1432,
+    18060,
+    228265,
+    2882760,
+    34402688,
+    258532676,
+    178307715,
+    13397,
+    2
+  ],
+  "descent": [
+    0,
+    1,
+    4,
+    7,
+    4,
+    15,
+    1,
+    10,
+    14,
+    8,
+    15,
+    10
+  ],
+  "goal_a_code": 16688448,
+  "goal_b_code": 16688448,
+  "symmetries": 288,
+  "raw_states": 136604160000,
+  "physical_farthest": "01040003020705060600040207020401050701030006050323191c20221d18211a1e1b1f2626262929292525252727272828282424242b2b2b2a2a2a",
+  "scope": "Both named centre palettes; all solved frames; corners and edges ignored."
+}

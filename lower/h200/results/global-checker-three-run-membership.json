@@ -1,0 +1,69 @@
+{
+  "seams": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "shallow_endpoint_budget": 3,
+  "shallow_distinct_states": 4041,
+  "positive_shallow_checks": 24,
+  "random_shallow_checks": 12,
+  "full_budget": 21,
+  "full_controls": [
+    {
+      "state": "01030507000301040605030006000402050602070204010720231f191d1b211a1c181e22252625242929252624282a28272b282426292a2b2a2b2727",
+      "solution": "85058b8fc7638b21d20e2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "000301040103050704020600060207050107020400060503181e1b1f221d191c2021231a2524252924292624262a2b282a272b2925262b282728272a",
+      "solution": "8ad12b874bec8bad158e2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "0004020605060207030006050400030102040107050701031b1e1d22212318201a1c1f19262924262525252429272b282b28272624292a272a2a2b28",
+      "solution": "898a9b83efbc8b51d20e2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "0006050302060004070506020401070201030507010400031d18211f23191a1b1c1e202229292429262425252528282a2a2a2b2624262727272b282b",
+      "solution": "028a9b84ec648bd1d9ae2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "01040003020600040701030507050602050300060204010721221d1c1b1a1f1e201823192926242625242625292b2a282a272729242527282a282b2b",
+      "solution": "290d9b83cecb8b9d1d0e2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "050602070003010403050701030006050204010700040206182220231f1e1b1a1d21191c252924252926262924282a272727282425262a2b2a2b2b28",
+      "solution": "0ad09b8b467e8b1590de2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    },
+    {
+      "state": "000402060003010403050701030006050207050601070204211d1a231e201b1f181c22192924292525242926262a272a282b2724252628272b282a2b",
+      "solution": "8ad0ab84bcbc8b50de2",
+      "route_cost": 17,
+      "anchor_cost": 2
+    },
+    {
+      "state": "00060503050701030702040107050602020600040104000321231f1b201d1c221a18191e26262524262524292927272a2b2a2a252429282b27282b28",
+      "solution": "59858b83f63f8bd21d0e2",
+      "route_cost": 19,
+      "anchor_cost": 2
+    }
+  ],
+  "seconds": 4.254,
+  "scope": "Exact membership and minimum cost for one fixed anchor and fixed U,V in the stated route language. No claim about untested target states or whole-slice coverage."
+}

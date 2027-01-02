@@ -1,0 +1,16 @@
+{
+  "task": 2,
+  "body": "18191b1a1c1e1f212223201d2424292924252626292a272b2a2b2826252528272a2b2728",
+  "rows": 11520,
+  "histogram": {
+    "22": 2168,
+    "23": 9164,
+    "21": 156,
+    "20": 29,
+    "18": 1,
+    "19": 2
+  },
+  "canonical_sha256": "f32cd1b07179237a9bf9b07ac36c61ba998548b871e3de35f73a14e0f9c94239",
+  "lean_sha256": "9681598f8dd0876cd564316d205f1465302cea86a1708829c886fa36fbf2811b",
+  "status": "Native all-lane replay passed. Full Lean kernel evaluation pending."
+}

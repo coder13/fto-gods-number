@@ -1,0 +1,200 @@
+{
+  "scope": "Exact intersections of unpriced edge projections for the 49 retained middle cosets. Zero implies full-state disjointness. Positive counts do not establish full-state overlap.",
+  "edge_projection_size": 321489,
+  "distinct_relative_edges": 41,
+  "slices": [
+    {
+      "slice": 0,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 0
+      }
+    },
+    {
+      "slice": 1,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 891
+      }
+    },
+    {
+      "slice": 2,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 405
+      }
+    },
+    {
+      "slice": 3,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 243
+      }
+    },
+    {
+      "slice": 4,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 0
+      }
+    },
+    {
+      "slice": 5,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 0
+      }
+    },
+    {
+      "slice": 6,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 2268
+      }
+    },
+    {
+      "slice": 7,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 405
+      }
+    },
+    {
+      "slice": 8,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 81
+      }
+    },
+    {
+      "slice": 9,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 81
+      }
+    },
+    {
+      "slice": 10,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1458
+      }
+    },
+    {
+      "slice": 11,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 324
+      }
+    },
+    {
+      "slice": 12,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 0
+      }
+    },
+    {
+      "slice": 13,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1377
+      }
+    },
+    {
+      "slice": 14,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 243
+      }
+    },
+    {
+      "slice": 15,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1296
+      }
+    },
+    {
+      "slice": 16,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 729
+      }
+    },
+    {
+      "slice": 17,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 0
+      }
+    },
+    {
+      "slice": 18,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 243
+      }
+    },
+    {
+      "slice": 19,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1782
+      }
+    },
+    {
+      "slice": 20,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 729
+      }
+    },
+    {
+      "slice": 21,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 2916
+      }
+    },
+    {
+      "slice": 22,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1053
+      }
+    },
+    {
+      "slice": 23,
+      "edge_intersections": {
+        "solved_short": 0,
+        "solved_three": 0,
+        "short_three": 1053
+      }
+    }
+  ],
+  "seconds": 3.596
+}

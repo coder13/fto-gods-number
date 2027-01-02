@@ -1,0 +1,13 @@
+{
+  "scope": "Physical center-site replay only. Source slices must be proved on full states independently.",
+  "sources": [
+    2303,
+    29
+  ],
+  "checked": 864,
+  "tail_cost_hist": {
+    "1": 96,
+    "2": 768
+  },
+  "seconds": 6.580047875002492
+}

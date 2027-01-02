@@ -1,0 +1,83 @@
+{
+  "inputs": {
+    "panel": "d00cc5a39ceccf89461f9d471bf248d8bfd6348d1c16305fcbb57f4082ed6671",
+    "heldout": "e09cb9075a5b8fff3ef8732aa4a755aa88d217cf2027a9f9902372838d080409",
+    "probes": "1ae87e0e72e27d9aeb719211fd487ea9fe7ec172ac5f5992b9aaa729bace6bcc",
+    "first": "dcc117e096e0d0f17f05548279a007269810e263782840a8c7f19bd53667a41c"
+  },
+  "tables": {
+    "test.tsv": "4592f6758b0443f86ba5c6d8afd951ec81bfcef401d95092553cbd72c14a83c0",
+    "wide1.panels": "40e885f87a69bf9b47d1bef4b56b2c9d7a686a1cc4f9d60a7b4960327f8fabda",
+    "wide1.volume": "784e38d9fdecd146ababf787d0a3028ca4d769e29b04c7bc9d335d26a2ded843"
+  },
+  "fixed_edge_families": 136604160000,
+  "products": 16694550232176,
+  "minimum": [
+    9178,
+    1425752267
+  ],
+  "maximum": [
+    1584,
+    1477860489
+  ],
+  "tested_families": 1135411200,
+  "probes": [
+    1189,
+    11216,
+    7653,
+    2980,
+    5556,
+    2464
+  ],
+  "totals": [
+    [
+      12167608,
+      9500852,
+      9500852
+    ],
+    [
+      12147675,
+      9485125,
+      82890
+    ],
+    [
+      12016963,
+      9391213,
+      727
+    ],
+    [
+      11935556,
+      9336210,
+      11
+    ],
+    [
+      11978987,
+      9370993,
+      0
+    ],
+    [
+      11988173,
+      9370016,
+      0
+    ]
+  ],
+  "distinct_starts": 56454409,
+  "aligned_hits": 877465,
+  "other_hits": 3799125,
+  "controls": {
+    "direct": [
+      "faad79c2360fef76fcb6a304339e43100fc66fc118cad4e8c85b0c928ad58947",
+      "4edac39d40ea61ba99743e1701f99ce3bba343e6f52653dc7447a11c3c378f1b"
+    ],
+    "held": [
+      "61fb4017922731ef80dc176b668ba56efbbd83ada4c77913f6b6de93203b0d80",
+      "2aa3d4c00650d86272d598be170b4bebaef8385f0817fdbabbf4e8a638192df3"
+    ]
+  },
+  "survivor": [
+    7944857,
+    49,
+    73,
+    122
+  ]
+}

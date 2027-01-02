@@ -1,0 +1,62 @@
+{
+  "description": "Source identifiers refer to the frozen target ledgers. The one missing row was solved by a local 30-second-per-position CPU helper attempt; all final ledgers replay independently.",
+  "helper_source_sha256": "155afc2ace5bbe6b98f22662340533cfea9a3c5464add099fff8148a00ff58dc",
+  "certificates": {
+    "3842e09998eee3a3d6db021703c60c869ce93abb9fb794f409bf44dbda4136eb": {
+      "source": 56,
+      "move": 3,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "6be72645292cb97db7ce8d48bc596859ab928920f4b857cd78b5b7ce3436603d": {
+      "source": 1241,
+      "move": 0,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "6c3d7c538f0e759bac772461a1381eb3cd298233b8fcfdd7e5feeebb448047b8": {
+      "source": 1237,
+      "move": 0,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "6cf22acfb9c2042bd6905f502c2ec8a955ee4797b72ccf92c1359d85472de8a9": {
+      "source": 56,
+      "move": 0,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "6fb29eb8a85e9b9c906e52fd7f6fc1598a37b4dc3333bd656e24f1a40841b5b3": {
+      "source": 803,
+      "move": 0,
+      "seeded_rows": 11519,
+      "missing_indices": "1142",
+      "method": "transfer and local CPU"
+    },
+    "81bec6a29701af212a9386386e464a1e0c9f4458acba93c060e6d2bdd9e15f63": {
+      "source": 44,
+      "move": 3,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "f7d78ec829f47f00543bc4ee3d0950b477af4fb577ca83e4a4d6387f1cfbeb3b": {
+      "source": 1241,
+      "move": 8,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    },
+    "ff17d794ce6222d51a8a12720c6b0de2182f434a99067a45c8ba892168335b4d": {
+      "source": 1237,
+      "move": 8,
+      "seeded_rows": 11520,
+      "missing_indices": "-",
+      "method": "transfer"
+    }
+  }
+}

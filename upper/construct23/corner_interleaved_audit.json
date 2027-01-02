@@ -1,0 +1,11 @@
+{
+  "table_sha256": "dac5d39090565fb8036bb19edbae355d088a521c95447c4cb74dec8e1626803c",
+  "distinct_replayed_scores": 12651,
+  "head_lengths": {
+    "5": 5354,
+    "6": 5533,
+    "7": 1764
+  },
+  "fixed_frame_A_tail_states": 11804901120,
+  "scope": "native physical replay, not a kernel count"
+}

@@ -1,0 +1,25 @@
+{
+  "slice": 0,
+  "generators": 1201,
+  "pure_center": {
+    "distinct": 985,
+    "candidate_pairs": 2737,
+    "distinct_fixed_parts": 817,
+    "min_cost_hist": {
+      "0": 1,
+      "10": 240,
+      "11": 48,
+      "12": 696
+    }
+  },
+  "pure_corner": {
+    "distinct": 1,
+    "candidate_pairs": 1201,
+    "distinct_fixed_parts": 1201,
+    "min_cost_hist": {
+      "0": 1
+    }
+  },
+  "seconds": 0.013397208000242244,
+  "scope": "Pairs of existing edge-identity, named-palette-preserving words. Pure corner actions fix the initial opposite coloring, not necessarily its positions. Costs are sums of physical word lengths."
+}

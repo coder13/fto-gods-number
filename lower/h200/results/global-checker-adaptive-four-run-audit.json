@@ -1,0 +1,13 @@
+{
+  "projected_core_max_multiplicity": [
+    1,
+    1
+  ],
+  "replayed": {
+    "21": 423,
+    "23": 1147
+  },
+  "extra_at_23": 724,
+  "seconds": 2.221,
+  "scope": "Fixed-body physical replay and finite projection checks; no global union."
+}

@@ -1,0 +1,28 @@
+{
+  "depth": 10,
+  "radius": 6,
+  "side": 0,
+  "suffix_rows": 6295329,
+  "setup_seconds": 0.35485,
+  "receipt_sha256": "92bb32a372a9002be9be3b5a263e8ce021ce85b67a6e722ebce40dd31a3740f7",
+  "model_sha256": "8a6d79d743c1b312f6200ffef85448f5d58b5f7bd0f83b2c0c4a80243d37f6a1",
+  "search_seconds": 0.0414222,
+  "check_seconds": 1.1454873330658302,
+  "raw_hits": 83416,
+  "control_hits": 50,
+  "hit_sha256": "0e30060734ba985f0568e58f7b194a6270cb9c028f29cb569bc53f1dc9f788d9",
+  "groups": [
+    {
+      "scramble": "010ad96d",
+      "prefixes": 34752,
+      "pairs": 127345,
+      "hits": 83416,
+      "seconds": 0.0414222,
+      "templates": 12689,
+      "bodies": 47523,
+      "positions": 51379,
+      "inverse": 51600,
+      "inverse_lost_if_first_only": 827
+    }
+  ]
+}

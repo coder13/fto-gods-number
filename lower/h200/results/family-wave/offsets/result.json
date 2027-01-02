@@ -1,0 +1,168 @@
+{
+  "levels": [
+    {
+      "level": 0,
+      "joins": 97694514,
+      "pairs": 39249,
+      "rules": 7419,
+      "covered": 2019,
+      "exact": 0,
+      "a_free": 0,
+      "b_free": 1617,
+      "direct_joins": 97694514
+    },
+    {
+      "level": 1,
+      "joins": 554241,
+      "pairs": 4827,
+      "rules": 633,
+      "covered": 32,
+      "exact": 0,
+      "a_free": 0,
+      "b_free": 90,
+      "direct_joins": 618158703
+    }
+  ],
+  "palettes": {
+    "checked": 19186379,
+    "palettes": 136604160000
+  },
+  "masks": {
+    "masks": 10727,
+    "max9": 431,
+    "max10": 16
+  },
+  "tiers": [
+    {
+      "tier": 0,
+      "helped": 69566812416,
+      "repairs": 2329571266560,
+      "max": 431,
+      "attaining": 1728
+    },
+    {
+      "tier": 1,
+      "helped": 46456480512,
+      "repairs": 65124330624,
+      "max": 16,
+      "attaining": 172800
+    }
+  ],
+  "pairs": [
+    {
+      "i": 0,
+      "j": 0,
+      "direct": 660,
+      "possible": 1395,
+      "impossible": 9464,
+      "max_gaps": 5,
+      "extra": 787307510016,
+      "best": 7451424000,
+      "calls": 39551
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "direct": 10864,
+      "possible": 590,
+      "impossible": 65,
+      "max_gaps": 3,
+      "extra": 3942195698880,
+      "best": 36986808384,
+      "calls": 21689
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "direct": 11519,
+      "possible": 0,
+      "impossible": 0,
+      "max_gaps": 0,
+      "extra": 0,
+      "best": 0,
+      "calls": 0
+    }
+  ],
+  "groups": [
+    {
+      "blocks": 12345151,
+      "starts": 12855170,
+      "old": 127431,
+      "gaps": 28029865987,
+      "hits": 184735285,
+      "new": 147,
+      "single": 184646666,
+      "multi": 88619,
+      "zero": 5516476,
+      "lookups": 12765244
+    },
+    {
+      "blocks": 16608494,
+      "starts": 17135684,
+      "old": 193874,
+      "gaps": 37521879450,
+      "hits": 275735629,
+      "new": 125,
+      "single": 275647496,
+      "multi": 88133,
+      "zero": 7877015,
+      "lookups": 16983659
+    }
+  ],
+  "filtered": [
+    {
+      "tested": 12345151,
+      "starts": 12855170,
+      "old": 127431,
+      "new": 147,
+      "singles": 11965394,
+      "pairs": 231047,
+      "lookups": 174586
+    },
+    {
+      "tested": 16608494,
+      "starts": 17135684,
+      "old": 193874,
+      "new": 125,
+      "singles": 16161410,
+      "pairs": 225890,
+      "lookups": 197018
+    }
+  ],
+  "audits": [
+    {
+      "blocks": 147,
+      "anchors": 448,
+      "positions": 137168640,
+      "outside": 211092,
+      "shortcuts": 148,
+      "zero": 0,
+      "from12": 35,
+      "from13": 113
+    },
+    {
+      "blocks": 125,
+      "anchors": 393,
+      "positions": 116640000,
+      "outside": 131764,
+      "shortcuts": 135,
+      "zero": 6,
+      "from12": 47,
+      "from13": 88
+    }
+  ],
+  "totals": {
+    "blocks": 28953645,
+    "starts": 29990854,
+    "old": 321305,
+    "gaps": 65551745437,
+    "hits": 460470914,
+    "new": 272,
+    "single": 460294162,
+    "multi": 176752,
+    "zero": 13393491,
+    "lookups": 29748903,
+    "complete": 321577,
+    "remaining": 65091274523
+  }
+}

@@ -1,0 +1,64 @@
+verified shell 1 rows 1 tie changes 0
+verified shell 2 rows 6 tie changes 0
+verified shell 3 rows 56 tie changes 4
+verified shell 4 rows 726 tie changes 62
+verified shell 5 rows 9341 tie changes 286
+verified shell 6 rows 120275 tie changes 2246
+verified shell 7 rows 1545862 tie changes 12262
+verified shell 8 rows 19851275 tie changes 95872
+joint width 4 builds_each 39895861 probes 106754335 skipped_each 37719862 dropped 126933967 build_s 6.68743 probe_s 2.42071 total_s 9.10813
+partition 10610 qualified 94807 exact 3176 matches 6 distinct 5
+partition 9940 qualified 91841 exact 1870 matches 3 distinct 1
+partition 9680 qualified 101222 exact 12526 matches 12 distinct 3
+partition 9318 qualified 93742 exact 2082 matches 2 distinct 1
+mode 2 builds 39895861 probes 106754335 qualified 156307 exact 3176 matches 6 build_s 1.4728 total_s 3.02342
+mode 2 builds 39895861 probes 106754335 qualified 152754 exact 1870 matches 3 build_s 1.25233 total_s 2.42387
+mode 2 builds 39895861 probes 106754335 qualified 159408 exact 12526 matches 12 build_s 1.77024 total_s 3.60675
+mode 2 builds 39895861 probes 106754335 qualified 152849 exact 2082 matches 2 build_s 1.52168 total_s 2.78834
+controls passed sequential_s 11.8424 speedup 1.3002
+peak worker bytes 1298186240
+batch 1 tasks 128 offset 0 started_s 31.3915
+completed 64 elapsed_s 49.7224
+peak worker bytes 1318305792
+completed 128 elapsed_s 68.8742
+peak worker bytes 1318305792
+joint width 4 builds_each 139494043 probes 330136098 skipped_each 127152766 dropped 359759739 build_s 27.7148 probe_s 9.76235 total_s 37.4771
+partition 8852 qualified 216704 exact 16758 matches 17 distinct 4
+partition 9646 qualified 216428 exact 20145 matches 29 distinct 5
+partition 7842 qualified 277658 exact 108275 matches 291 distinct 7
+partition 8832 qualified 238178 exact 12858 matches 15 distinct 4
+peak worker bytes 1318305792
+batch 2 tasks 128 offset 0 started_s 69.2787
+completed 64 elapsed_s 101.137
+peak worker bytes 1335001088
+completed 128 elapsed_s 117.702
+peak worker bytes 1403617280
+joint width 4 builds_each 163929729 probes 378846446 skipped_each 150426934 dropped 438632066 build_s 35.2963 probe_s 13.1173 total_s 48.4136
+partition 7800 qualified 306549 exact 6798 matches 2 distinct 2
+partition 7144 qualified 302184 exact 6241 matches 1 distinct 1
+partition 7856 qualified 317500 exact 7990 matches 5 distinct 4
+partition 5994 qualified 382962 exact 27357 matches 7 distinct 3
+peak worker bytes 1403650048
+batch 3 tasks 128 offset 0 started_s 118.011
+completed 64 elapsed_s 146.757
+peak worker bytes 1460977664
+completed 128 elapsed_s 201.497
+peak worker bytes 1460977664
+joint width 4 builds_each 152778632 probes 397451269 skipped_each 140620540 dropped 461127767 build_s 56.7908 probe_s 26.6852 total_s 83.4759
+partition 7556 qualified 288993 exact 7179 matches 7 distinct 4
+partition 8036 qualified 346015 exact 6530 matches 1 distinct 1
+partition 6650 qualified 333549 exact 6707 matches 1 distinct 1
+partition 6608 qualified 342681 exact 7995 matches 4 distinct 3
+peak worker bytes 1460977664
+batch 4 tasks 128 offset 0 started_s 202.348
+completed 64 elapsed_s 250.882
+peak worker bytes 1460977664
+completed 128 elapsed_s 283.392
+peak worker bytes 1460977664
+joint width 4 builds_each 151206074 probes 381303302 skipped_each 137963742 dropped 448709713 build_s 55.3659 probe_s 25.6675 total_s 81.0334
+partition 7520 qualified 244155 exact 12904 matches 4 distinct 3
+partition 7898 qualified 292413 exact 9022 matches 1 distinct 1
+partition 7370 qualified 287589 exact 6080 matches 3 distinct 3
+partition 6730 qualified 309887 exact 8816 matches 4 distinct 4
+peak worker bytes 1460977664
+all checks passed seconds 283.392

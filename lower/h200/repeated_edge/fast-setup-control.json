@@ -1,0 +1,11 @@
+{
+  "scope": "All 96 frozen jobs, all prepared rows and transporters. CPU only, timings include digesting results.",
+  "body_generation_seconds": 2.983874792000279,
+  "seconds": {
+    "reference": 4.9703376249999565,
+    "fast": 1.0384464999988268,
+    "fast-repeat": 0.9871197500015114,
+    "reference-repeat": 4.924257749999015
+  },
+  "sha256": "682b3ac35e0ba0f78ffb2912291e0cc99456d3f93e4034656c618f00e384a1db"
+}

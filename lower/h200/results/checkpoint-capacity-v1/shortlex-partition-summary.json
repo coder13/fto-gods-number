@@ -1,0 +1,603 @@
+{
+  "scope": "Corner-exact checkpoint with at least q matching sites of one palette.",
+  "thresholds": [
+    {
+      "matching_sites": 0,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 3358865337106465409987088,
+          "percent_upper_bound": 891.187774133323
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 6727789441298829377075040,
+          "percent_upper_bound": 1785.0443811462428
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 9991790171282461650209280,
+          "percent_upper_bound": 2651.062292965687
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 13988330392614889683505392,
+          "percent_upper_bound": 3711.4405536648155
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 17051742527692861070156664,
+          "percent_upper_bound": 4524.237485936296
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 22892917062247894693842336,
+          "percent_upper_bound": 6074.041604090899
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 25708567165796208480003360,
+          "percent_upper_bound": 6821.101309283226
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 36501792542433486813047904,
+          "percent_upper_bound": 9684.80364139604
+        }
+      ]
+    },
+    {
+      "matching_sites": 1,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 3321244987605580665754512,
+          "percent_upper_bound": 881.2061904230653
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 6652961703063138816519840,
+          "percent_upper_bound": 1765.1907821510706
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 9883102947827502864397248,
+          "percent_upper_bound": 2622.224958024776
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 13840548576296920960149936,
+          "percent_upper_bound": 3672.2304827855683
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 16870986506082296611903032,
+          "percent_upper_bound": 4476.278565171975
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 22671926142783420404667168,
+          "percent_upper_bound": 6015.4073970432055
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 25450080770884734614757600,
+          "percent_upper_bound": 6752.518650615716
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 36203465206106793236382624,
+          "percent_upper_bound": 9605.650222565278
+        }
+      ]
+    },
+    {
+      "matching_sites": 2,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 3124687313257082325686160,
+          "percent_upper_bound": 829.0547110659433
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 6261820848843523731493920,
+          "percent_upper_bound": 1661.4117043197236
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 9308047429277955894950208,
+          "percent_upper_bound": 2469.6488955319765
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 13061649903773841850709808,
+          "percent_upper_bound": 3465.569927933071
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 15944174124499492424177400,
+          "percent_upper_bound": 4230.372945123057
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 21568510883152262177401824,
+          "percent_upper_bound": 5722.64478512422
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 24194421137578202121862944,
+          "percent_upper_bound": 6419.3619440001685
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 34788737282813243479846368,
+          "percent_upper_bound": 9230.288872100911
+        }
+      ]
+    },
+    {
+      "matching_sites": 3,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 2673542895132036593220624,
+          "percent_upper_bound": 709.3552442966421
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 5362379860298496471605664,
+          "percent_upper_bound": 1422.768373284535
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 7980022829556364077680832,
+          "percent_upper_bound": 2117.29202252922
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 11249447460845899516571376,
+          "percent_upper_bound": 2984.7490258414155
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 13793043029083654896683064,
+          "percent_upper_bound": 3659.6261183258584
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 19034991919869779163892896,
+          "percent_upper_bound": 5050.441258335222
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 21365055133129064339306784,
+          "percent_upper_bound": 5668.663080351858
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 31655228945570213103855648,
+          "percent_upper_bound": 8398.89373117469
+        }
+      ]
+    },
+    {
+      "matching_sites": 4,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 2019215537229078125541648,
+          "percent_upper_bound": 535.746455875723
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 4063802858124520072368672,
+          "percent_upper_bound": 1078.2246562967325
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 6067567748184819835176000,
+          "percent_upper_bound": 1609.871683800872
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 8646321163693343798885616,
+          "percent_upper_bound": 2294.0769989164573
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 10613062369591584374880504,
+          "percent_upper_bound": 2815.9007523779924
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 14926038023999554270816032,
+          "percent_upper_bound": 3960.236945580137
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 16891227028608409412858592,
+          "percent_upper_bound": 4481.648862700152
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 26812817824248156891204576,
+          "percent_upper_bound": 7114.085572605557
+        }
+      ]
+    },
+    {
+      "matching_sites": 5,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 1327925082937156947393552,
+          "percent_upper_bound": 352.3304688058896
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 2693092424558511522786336,
+          "percent_upper_bound": 714.542204733092
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 4058722067208904430646336,
+          "percent_upper_bound": 1076.8766002443203
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 5920981615800234248633136,
+          "percent_upper_bound": 1570.9788566322873
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 7366573963764246138094584,
+          "percent_upper_bound": 1954.529281430213
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 10943439898912022737401696,
+          "percent_upper_bound": 2903.5578584030845
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 12588342014763278824072032,
+          "percent_upper_bound": 3339.9899591777785
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 22192580065129096204332576,
+          "percent_upper_bound": 5888.2253515872535
+        }
+      ]
+    },
+    {
+      "matching_sites": 6,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 744688188129275683200144,
+          "percent_upper_bound": 197.58369038218774
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 1530173642909069889101664,
+          "percent_upper_bound": 405.99187701772047
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 2337442574241380113428480,
+          "percent_upper_bound": 620.1797440016312
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 3548426873325681130536240,
+          "percent_upper_bound": 941.483009747034
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 4501524185628117360151032,
+          "percent_upper_bound": 1194.3626542209552
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 7346377121383896006714912,
+          "percent_upper_bound": 1949.1705732954676
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 8782064351979382948618080,
+          "percent_upper_bound": 2330.0929321799827
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 18183651946233020872975584,
+          "percent_upper_bound": 4824.560283663681
+        }
+      ]
+    },
+    {
+      "matching_sites": 7,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 357759405296237341528848,
+          "percent_upper_bound": 94.92217641445421
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 749817965336283804791520,
+          "percent_upper_bound": 198.94474367611102
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 1165552532990324280633600,
+          "percent_upper_bound": 309.2491253031081
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 1853348784747608961316080,
+          "percent_upper_bound": 491.7380163846586
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 2380814903653600281188472,
+          "percent_upper_bound": 631.6874663508552
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 4113272715481796245783200,
+          "percent_upper_bound": 1091.350199490704
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 4473729187990048568589984,
+          "percent_upper_bound": 1186.98797271662
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 8426138615659807618032864,
+          "percent_upper_bound": 2235.6572722554147
+        }
+      ]
+    },
+    {
+      "matching_sites": 8,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 142598801968973255113488,
+          "percent_upper_bound": 37.83489249089229
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 304789395956399724674016,
+          "percent_upper_bound": 80.86795870054682
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 480296884657853359486080,
+          "percent_upper_bound": 127.43431742641322
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 802322528298579510680880,
+          "percent_upper_bound": 212.87546726937072
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 1045341700493225820127416,
+          "percent_upper_bound": 277.35429967366156
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 2056029815042113737259872,
+          "percent_upper_bound": 545.5141693764934
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 2375980111035719782997472,
+          "percent_upper_bound": 630.4046795645182
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 6291243761663490750607392,
+          "percent_upper_bound": 1669.2183108826214
+        }
+      ]
+    },
+    {
+      "matching_sites": 9,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 49676884685017040198160,
+          "percent_upper_bound": 13.180472524229344
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 112312795899657612237408,
+          "percent_upper_bound": 29.79928652654213
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 186985655538391376545536,
+          "percent_upper_bound": 49.611792504212964
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 356771002239366545766384,
+          "percent_upper_bound": 94.65992930663832
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 513341513024423487140088,
+          "percent_upper_bound": 136.20185224709633
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 1266689391508650165734880,
+          "percent_upper_bound": 336.08316679624784
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 1573027453951264851760224,
+          "percent_upper_bound": 417.3620239700016
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 5476172964124351687125984,
+          "percent_upper_bound": 1452.9604211138915
+        }
+      ]
+    },
+    {
+      "matching_sites": 10,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 16723736271399703969680,
+          "percent_upper_bound": 4.437209535688216
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 38297274716590718064096,
+          "percent_upper_bound": 10.161188253963353
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 64672605382674739883904,
+          "percent_upper_bound": 17.159197959403578
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 126058447161556721071920,
+          "percent_upper_bound": 33.446338468986966
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 186377936549496352849080,
+          "percent_upper_bound": 49.450550037291535
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 472571840088497914172064,
+          "percent_upper_bound": 125.3846772700218
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 476334596671989072196512,
+          "percent_upper_bound": 126.38302710774877
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 514194490769657963356128,
+          "percent_upper_bound": 136.42816776197066
+        }
+      ]
+    },
+    {
+      "matching_sites": 11,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 1513533661290346487568,
+          "percent_upper_bound": 0.4015768896061726
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 3837765812563691349024,
+          "percent_upper_bound": 1.0182515906070668
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 7123092208562063685312,
+          "percent_upper_bound": 1.8899277146262174
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 16747847068988825969328,
+          "percent_upper_bound": 4.443606710293179
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 23922737350587821282616,
+          "percent_upper_bound": 6.347277699740276
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 61811734060896327457632,
+          "percent_upper_bound": 16.40013997718214
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 64725336678694841491296,
+          "percent_upper_bound": 17.173188840731317
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 101891588329271170205472,
+          "percent_upper_bound": 27.034289467614293
+        }
+      ]
+    },
+    {
+      "matching_sites": 12,
+      "population": 376897600550338560000000,
+      "partition_windows": [
+        {
+          "phase_limit": 12,
+          "capacity_upper_bound": 1513533661290346487568,
+          "percent_upper_bound": 0.4015768896061726
+        },
+        {
+          "phase_limit": 13,
+          "capacity_upper_bound": 3837765812563691349024,
+          "percent_upper_bound": 1.0182515906070668
+        },
+        {
+          "phase_limit": 14,
+          "capacity_upper_bound": 7123092208562063685312,
+          "percent_upper_bound": 1.8899277146262174
+        },
+        {
+          "phase_limit": 15,
+          "capacity_upper_bound": 16747847068988825969328,
+          "percent_upper_bound": 4.443606710293179
+        },
+        {
+          "phase_limit": 16,
+          "capacity_upper_bound": 23922737350587821282616,
+          "percent_upper_bound": 6.347277699740276
+        },
+        {
+          "phase_limit": 17,
+          "capacity_upper_bound": 61811734060896327457632,
+          "percent_upper_bound": 16.40013997718214
+        },
+        {
+          "phase_limit": 18,
+          "capacity_upper_bound": 64725336678694841491296,
+          "percent_upper_bound": 17.173188840731317
+        },
+        {
+          "phase_limit": 19,
+          "capacity_upper_bound": 101891588329271170205472,
+          "percent_upper_bound": 27.034289467614293
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "group_sizes": [
+    81,
+    81
+  ],
+  "length2_common_nonidentity": 0,
+  "length3_common_products": [
+    0,
+    0
+  ],
+  "length4_distinct_shared_products": 18,
+  "length4_direct_commutations": 16,
+  "relations": [
+    {
+      "a": 3,
+      "b": 5,
+      "b_prime": 5,
+      "a_prime": 3,
+      "direct_commutation": true,
+      "product": "00020a03070506090804010b"
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "b_prime": 5,
+      "a_prime": 4,
+      "direct_commutation": true,
+      "product": "00020a03090506040807010b"
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "b_prime": 7,
+      "a_prime": 1,
+      "direct_commutation": true,
+      "product": "0003020b0605080704090a01"
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "b_prime": 8,
+      "a_prime": 1,
+      "direct_commutation": true,
+      "product": "0003020b0805040706090a01"
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "b_prime": 6,
+      "a_prime": 3,
+      "direct_commutation": true,
+      "product": "000a0103070506090804020b"
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "b_prime": 6,
+      "a_prime": 4,
+      "direct_commutation": true,
+      "product": "000a0103090506040807020b"
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "b_prime": 7,
+      "a_prime": 2,
+      "direct_commutation": true,
+      "product": "000b02010605080704090a03"
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "b_prime": 8,
+      "a_prime": 2,
+      "direct_commutation": true,
+      "product": "000b02010805040706090a03"
+    },
+    {
+      "a": 80,
+      "b": 65,
+      "b_prime": 80,
+      "a_prime": 65,
+      "direct_commutation": false,
+      "product": "010006070504020309080b0a"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "b_prime": 1,
+      "a_prime": 5,
+      "direct_commutation": true,
+      "product": "020108030407060b00090a05"
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "b_prime": 2,
+      "a_prime": 5,
+      "direct_commutation": true,
+      "product": "02010803040b060500090a07"
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "b_prime": 3,
+      "a_prime": 7,
+      "direct_commutation": true,
+      "product": "0301020904060a070800050b"
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "b_prime": 3,
+      "a_prime": 8,
+      "direct_commutation": true,
+      "product": "03010209040a05070800060b"
+    },
+    {
+      "a": 65,
+      "b": 80,
+      "b_prime": 65,
+      "a_prime": 80,
+      "direct_commutation": false,
+      "product": "04050302000107060a0b0809"
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "b_prime": 1,
+      "a_prime": 6,
+      "direct_commutation": true,
+      "product": "080100030407060b02090a05"
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "b_prime": 2,
+      "a_prime": 6,
+      "direct_commutation": true,
+      "product": "08010003040b060502090a07"
+    },
+    {
+      "a": 7,
+      "b": 4,
+      "b_prime": 4,
+      "a_prime": 7,
+      "direct_commutation": true,
+      "product": "0901020004060a070803050b"
+    },
+    {
+      "a": 8,
+      "b": 4,
+      "b_prime": 4,
+      "a_prime": 8,
+      "direct_commutation": true,
+      "product": "09010200040a05070803060b"
+    }
+  ],
+  "indexing": "BFS order from factor(), using face turns in A or B order, with both directions per face. Products use model.step order.",
+  "scope": "Nonidentity edge trits in alternating runs. Equalities concern the edge projection only."
+}

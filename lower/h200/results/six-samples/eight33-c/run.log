@@ -1,0 +1,17 @@
+shell 1 rows 1 elapsed_s 0.600366
+shell 2 rows 6 elapsed_s 0.60782
+shell 3 rows 56 elapsed_s 0.615115
+shell 4 rows 726 elapsed_s 0.622342
+shell 5 rows 9341 elapsed_s 0.629919
+shell 6 rows 120275 elapsed_s 0.638799
+shell 7 rows 1545862 elapsed_s 0.656538
+shell 8 rows 19851275 elapsed_s 0.749854
+shell 9 rows 254942326 elapsed_s 1.72213
+positive sample only, available 413964 start 1024 take 2048
+peak table capacity per worker bytes 33554432
+completed 128 elapsed_s 8.81523
+completed 256 elapsed_s 13.8514
+completed 384 elapsed_s 19.507
+candidate 33 edge 53062 elapsed_s 22.6814
+sample jobs 471 builds 547909581 probes 8084201927 qualified 8109658 exact center hits 8762 elapsed_s 22.6816
+verified [(33, 23)]

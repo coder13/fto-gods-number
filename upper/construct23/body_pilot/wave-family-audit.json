@@ -1,0 +1,164 @@
+{
+  "bodies": 22,
+  "prior_body_overlap": 0,
+  "fixed_body_rows": 253440,
+  "full_state_orbits": 183058,
+  "raw_framed_states": 105062400,
+  "details": [
+    {
+      "row": 189,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 199,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 203,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 251,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 370,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 380,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 441,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 443,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 450,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 469,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 549,
+      "body_images": 288,
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 551,
+      "body_images": 288,
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 579,
+      "body_images": 288,
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 605,
+      "body_images": 288,
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 608,
+      "body_images": 288,
+      "stabilizer": 2,
+      "full_state_orbits": 5856,
+      "raw_framed_states": 3317760
+    },
+    {
+      "row": 627,
+      "body_images": 192,
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 630,
+      "body_images": 96,
+      "stabilizer": 6,
+      "full_state_orbits": 1960,
+      "raw_framed_states": 1105920
+    },
+    {
+      "row": 632,
+      "body_images": 96,
+      "stabilizer": 6,
+      "full_state_orbits": 2022,
+      "raw_framed_states": 1105920
+    },
+    {
+      "row": 644,
+      "body_images": 192,
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    },
+    {
+      "row": 650,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 658,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 659,
+      "body_images": 192,
+      "stabilizer": 3,
+      "full_state_orbits": 3852,
+      "raw_framed_states": 2211840
+    }
+  ],
+  "scope": "Full-family Lean certificates; counts relative to pinned complete-body inventories only. Other partial coverage may overlap. Raw framed states include all body images in the project action."
+}

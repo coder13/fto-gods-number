@@ -1,0 +1,647 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 1,
+      "upper": 8268,
+      "percent": 2.1936992933696652e-18
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 2,
+      "upper": 2848332,
+      "percent": 7.557309985101845e-16
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 3,
+      "upper": 978889548,
+      "percent": 2.597229450573961e-13
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 4,
+      "upper": 336437936460,
+      "percent": 8.926507782717106e-11
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 5,
+      "upper": 115631387714892,
+      "percent": 3.067978876651093e-08
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 6,
+      "upper": 39741704172799308,
+      "percent": 1.0544430135604272e-05
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 7,
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 21,
+      "runs": 8,
+      "upper": 908055689503992251724,
+      "percent": 0.24092901843314124
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 1,
+      "upper": 8268,
+      "percent": 2.1936992933696652e-18
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 2,
+      "upper": 2848332,
+      "percent": 7.557309985101845e-16
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 3,
+      "upper": 978889548,
+      "percent": 2.597229450573961e-13
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 4,
+      "upper": 336437936460,
+      "percent": 8.926507782717106e-11
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 5,
+      "upper": 115631387714892,
+      "percent": 3.067978876651093e-08
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 6,
+      "upper": 39741704172799308,
+      "percent": 1.0544430135604272e-05
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 7,
+      "upper": 13658947488733988172,
+      "percent": 0.0036240473456953448
+    },
+    {
+      "short_cap": 3,
+      "max_long": 0,
+      "budget": 23,
+      "runs": 8,
+      "upper": 3558556425023234311500,
+      "percent": 0.9441706234868833
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 2,
+      "upper": 15427215732,
+      "percent": 4.093211447744289e-12
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 3,
+      "upper": 7943538374004,
+      "percent": 2.1076118188083448e-09
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 4,
+      "upper": 3633663171262068,
+      "percent": 9.640982500170506e-07
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 5,
+      "upper": 1555840081098757236,
+      "percent": 0.0004128018004961957
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 6,
+      "upper": 219157714962149395572,
+      "percent": 0.05814781379402245
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 7,
+      "upper": 5233719787205041417332,
+      "percent": 1.3886317608716174
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 8,
+      "upper": 47938950341942848924788,
+      "percent": 12.719356735607583
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 2,
+      "upper": 15427215732,
+      "percent": 4.093211447744289e-12
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 3,
+      "upper": 7943538374004,
+      "percent": 2.1076118188083448e-09
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 4,
+      "upper": 3633663171262068,
+      "percent": 9.640982500170506e-07
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 5,
+      "upper": 1557912524076405876,
+      "percent": 0.0004133516694724435
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 6,
+      "upper": 592405792669205908596,
+      "percent": 0.15717950759150137
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 7,
+      "upper": 45954393986327598165108,
+      "percent": 12.192806194368414
+    },
+    {
+      "short_cap": 3,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 8,
+      "upper": 872012067625386818808948,
+      "percent": 231.36577849052148
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 2,
+      "upper": 20897088006156,
+      "percent": 5.544500144241427e-09
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 3,
+      "upper": 21482780711520972,
+      "percent": 5.699898508282417e-06
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 4,
+      "upper": 8024687451954347340,
+      "percent": 0.002129142621294711
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 5,
+      "upper": 401110263672843375948,
+      "percent": 0.10642420198142677
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 6,
+      "upper": 6347817463112229748044,
+      "percent": 1.6842286748027235
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 7,
+      "upper": 48180760945006184000844,
+      "percent": 12.783514905548238
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 21,
+      "runs": 8,
+      "upper": 215336631716752145370444,
+      "percent": 57.13398848979717
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 2,
+      "upper": 20897088030732,
+      "percent": 5.5445001507620315e-09
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 3,
+      "upper": 21500764739659596,
+      "percent": 5.704670103567811e-06
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 4,
+      "upper": 14365993780557170124,
+      "percent": 0.0038116437354815272
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 5,
+      "upper": 2670407640963101726412,
+      "percent": 0.7085233859445708
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 6,
+      "upper": 91972062367938274848972,
+      "percent": 24.40240060792174
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 7,
+      "upper": 1218065951845962058236108,
+      "percent": 323.18219857790706
+    },
+    {
+      "short_cap": 3,
+      "max_long": 2,
+      "budget": 23,
+      "runs": 8,
+      "upper": 8430977243056272384491724,
+      "percent": 2236.9410765007588
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 2,
+      "upper": 92723641716,
+      "percent": 2.4601812688806386e-11
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 3,
+      "upper": 287977482699636,
+      "percent": 7.640735368947345e-08
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 4,
+      "upper": 793836124480626804,
+      "percent": 0.00021062382018921923
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 5,
+      "upper": 242870056338946805364,
+      "percent": 0.06443926838067228
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 6,
+      "upper": 5841564542675850110580,
+      "percent": 1.5499075966910139
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 7,
+      "upper": 48216860427999670191732,
+      "percent": 12.793092966788418
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 8,
+      "upper": 215963907763186981471860,
+      "percent": 57.300419914544605
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 2,
+      "upper": 92723641716,
+      "percent": 2.4601812688806386e-11
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 3,
+      "upper": 287977482699636,
+      "percent": 7.640735368947345e-08
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 4,
+      "upper": 795076948459675764,
+      "percent": 0.0002109530406398767
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 5,
+      "upper": 1242246896712302481012,
+      "percent": 0.3295979849429653
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 6,
+      "upper": 91013677072950138513012,
+      "percent": 24.14811793443464
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 7,
+      "upper": 1394283187259486385751668,
+      "percent": 369.9368701800121
+    },
+    {
+      "short_cap": 4,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 8,
+      "upper": 9486673091429397085881972,
+      "percent": 2517.042580684287
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 2,
+      "upper": 532628075508,
+      "percent": 1.413190412277146e-10
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 3,
+      "upper": 9540480596416500,
+      "percent": 2.5313190061400433e-06
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 4,
+      "upper": 36723912360713363700,
+      "percent": 0.009743737372456025
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 5,
+      "upper": 1495832720819645531892,
+      "percent": 0.3968804042889792
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 6,
+      "upper": 15631469680068304727796,
+      "percent": 4.1474049336593115
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 7,
+      "upper": 83686689869732243967732,
+      "percent": 22.204091972868643
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 21,
+      "runs": 8,
+      "upper": 295047553173147802193652,
+      "percent": 78.28321346231047
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 1,
+      "upper": 22394868,
+      "percent": 5.9418972069069816e-15
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 2,
+      "upper": 532628075508,
+      "percent": 1.413190412277146e-10
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 3,
+      "upper": 9540480596416500,
+      "percent": 2.5313190061400433e-06
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 4,
+      "upper": 136240270441403752692,
+      "percent": 0.03614782111705364
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 5,
+      "upper": 25593644433039646369524,
+      "percent": 6.790609543724424
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 6,
+      "upper": 479883574094876751793908,
+      "percent": 127.32465619153852
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 7,
+      "upper": 3703598878031140261801716,
+      "percent": 982.6538753823895
+    },
+    {
+      "short_cap": 5,
+      "max_long": 1,
+      "budget": 23,
+      "runs": 8,
+      "upper": 17054972471789018584182516,
+      "percent": 4525.094467803902
+    }
+  ],
+  "seconds": 14.728,
+  "scope": "All alternating routes with at most k nonidentity runs and at most M runs priced above L. Safe slides preserve the long-run count. Counts tuples, not distinct states; native prices and legal-product census are computational premises."
+}

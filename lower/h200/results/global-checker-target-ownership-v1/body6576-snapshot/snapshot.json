@@ -1,0 +1,23 @@
+{
+  "body": 6576,
+  "created_utc": "2027-01-01T05:18:35.754313+00:00",
+  "source": "upper/construct23/body_pilot/body6576",
+  "files": {
+    "targets.tsv": {
+      "sha256": "fca4db3bf6abbfbef70020bf75e5b2f8318516f45fb1bb8d5c75e6033a26ce2c",
+      "bytes": 2142720,
+      "rows": 11520
+    },
+    "reused.tsv": {
+      "sha256": "a57575dfd5155f20428dd7c4224cb381b482128820763bac2dacc96760a70b65",
+      "bytes": 5673,
+      "rows": 64
+    },
+    "words.tsv": {
+      "sha256": "a937e1d84e8db7a98117a5d8c8560b27101d5220e124dc98b0deb7c121fe452c",
+      "bytes": 150352,
+      "rows": 1699
+    }
+  },
+  "scope": "Complete rows from each file; files need not be simultaneous."
+}

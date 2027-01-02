@@ -1,0 +1,10 @@
+{
+  "body": 6576,
+  "capacity": 11520,
+  "verified": 8691,
+  "remaining": 2829,
+  "union_sha256": "2fc8556f05357038428676cf4f63941343db5caf72602b1c65f0eb32dbabb8e2",
+  "mask_sha256": "afc15c85239da96a23f538301d1a591760fd136c36880adc58850405b8b18906",
+  "remaining_sha256": "1debf06f6c01b99867bb93390357e010b83e89c6970662a8bcd51cde07a372ed",
+  "scope": "Frozen raw body coordinates. Mask bit i%8 in byte i//8 is one for a verified corner. Remaining means no witness in this snapshot; not a distance exclusion."
+}

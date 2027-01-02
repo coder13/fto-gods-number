@@ -10,11 +10,11 @@ import sys
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 import time
 from model import (ROOT, DATA, GEN, allow, frames, moves, play, require, solved,
-                   tables, undo, witness, corner_tree, stabilizer, close_corners)
+                   tables, undo, witness, corner_tree, stabilizer, seconds, close_corners)
 
 HERE = Path(__file__).resolve().parent
 DIGITS = "0123456789abcdef"
-PLAN_KEYS = set('schema base depth radius split shards batch fast orbit engine sources'.split())
+PLAN_KEYS = set('schema base depth radius split shards batch fast orbit pair engine sources'.split())
 
 
 def encode(x):
@@ -63,6 +63,11 @@ def ways(last, rem):
 
 
 def ordinal(w):
+    return _ordinal(tuple(w))
+
+
+@lru_cache(65536)
+def _ordinal(w):
     rank, prev = 0, -1
     for i, m in enumerate(w):
         rank += sum(ways(j, len(w)-1-i) for j in range(m)
@@ -99,10 +104,12 @@ def fmt(w):
 
 
 def validate(p):
-    require(set(p) == PLAN_KEYS and p['schema'] == 'corner-batch-2', 'unknown plan')
+    require(set(p) == PLAN_KEYS and p['schema'] == 'corner-batch-3', 'unknown plan')
     parse(p['base'])
     require(type(p['orbit']) is bool and (not p['orbit'] or p['split'] >= 2),
             'orbit mode needs split >= 2')
+    require(type(p['pair']) is bool and (not p['pair'] or
+            (p['orbit'] and p['split'] >= 3 and seconds(p['base']))), 'bad pair plan')
     require(p['sources'] == sources(), 'model or program changed')
     d, r, k, n, b = (p[x] for x in ('depth','radius','split','shards','batch'))
     require(all(type(x) is int for x in (d,r,k,n,b)) and type(p['fast']) is bool, 'types')
@@ -113,6 +120,8 @@ def validate(p):
 
 def prefix_count(p):
     k = p['split']
+    if p['pair']:
+        return len(seconds(p['base']))*ways(-1,k-2)
     if p['orbit']:
         return len(stabilizer(p['base'])[1])*ways(-1,k-1)
     return ways(-1,k)
@@ -120,6 +129,9 @@ def prefix_count(p):
 
 def preceding(p, count, extra):
     k = p['split']
+    if p['pair']:
+        full,rem = divmod(count,ways(-1,k-2))
+        return full*ways(-1,k-2+extra)+cumulative(rem,k-2,extra)
     if p['orbit']:
         full,rem = divmod(count,ways(-1,k-1))
         return full*ways(-1,k-1+extra)+cumulative(rem,k-1,extra)
@@ -131,19 +143,37 @@ def bounds(p, i):
     return n*i//p['shards'], n*(i+1)//p['shards'], n
 
 
-def hit(p, i, f, raw, root):
+# A permutation indexes the preceding row. Compose inverse moves from
+# right to left, then index the goal frame once. The receipt auditor
+# independently replays retained words with the ordinary move loop.
+_INVERSE = tuple(moves[m ^ 8] + bytes(196) for m in range(16))
+_FRAME = tuple(f + bytes(196) for f in frames)
+
+
+def inverse_start(f, w):
+    indices = bytes(range(60))
+    for m in w:
+        indices = indices.translate(_INVERSE[m])
+    return indices.translate(_FRAME[f])
+
+
+def hit(p, i, f, raw, root, *, fast=False):
     w = parse(raw)
     require(0 <= f < 12 and len(w) <= p['depth'], 'hit out of range')
-    tail = w[1:] if p['orbit'] else w
+    tail = w[2:] if p['pair'] else w[1:] if p['orbit'] else w
     require(all(allow[16*a+b] for a,b in zip(tail,tail[1:])), 'illegal normal word')
     k = p['split']
     a,b,_ = bounds(p,i)
     rank = ordinal(w[:k])
-    if p['orbit'] and w:
+    if p['pair'] and w:
+        require(w[0]==0, 'first move')
+        if len(w)>1:
+            rank = seconds(p['base']).index(w[1])*ways(-1,k-2) + ordinal(w[2:k])
+    elif p['orbit'] and w:
         reps = stabilizer(p['base'])[1]
         rank = reps.index(w[0])*ways(-1,k-1) + ordinal(w[1:k])
     require((i == 0 if len(w)<k else a <= rank < b), 'wrong hit shard')
-    x = play(frames[f], undo(w))
+    x = inverse_start(f,w) if fast else play(frames[f], undo(w))
     require(x[24:] == root[24:] and x[:24] in corner_tree(), 'false hit')
     return x[:24].hex()
 
@@ -181,7 +211,47 @@ def take(stream, tag):
     return fields[1:]
 
 
-def worker(args,p,root,indices):
+def execute_shard(proc,args,p,root,i,start):
+    print(i,file=proc.stdin,flush=True)
+    idx,*begin = map(int,take(proc.stdout,'begin'))
+    require(idx==i, 'wrong header')
+    hits, total = {}, 0
+    while True:
+        line = proc.stdout.readline()
+        require(line.endswith('\n'), 'worker stopped before done')
+        fields = line.split()
+        if fields[0] == 'done':
+            idx, n, *counts = map(int,fields[1:])
+            require(idx == i and n == total, 'bad footer')
+            break
+        if getattr(args,'merge',False):
+            tag,f,w,n,key=fields
+            require(tag=='merged' and int(n)>0 and key not in hits,'bad merged hit')
+        else:
+            tag,f,w=fields
+            n,key=1,None
+            require(tag=='hit','bad worker output')
+        c = hit(p,i,int(f),w,root,fast=True)
+        require(key is None or key==c,'merged corner mismatch')
+        # Keep deterministic shortest word per covered corner.
+        rank = (0 if w == "-" else len(w)), w, int(f)
+        if c not in hits or rank < hits[c]:
+            hits[c] = rank
+        total += int(n)
+    rec = dict(plan=sha(encode(p)), shard=i, begin=begin, count=total,
+               expanded=counts, hits={c:[f,w] for c,(_,w,f) in hits.items()})
+    check_receipt(p,i,rec,root)
+    path = receipt(args.dir,i)
+    if args.replay:
+        require(read(path) == rec, f'replay mismatch at {i}')
+    else:
+        write(path,rec)
+    print(json.dumps(dict(shard=i,hits=total,corners=len(hits),
+                          expanded=counts,elapsed=time.monotonic()-start)),flush=True)
+    return rec
+
+
+def worker(args,p,root,indices,on_shard=None):
     todo = []
     for i in indices:
         path = receipt(args.dir,i)
@@ -201,41 +271,16 @@ def worker(args,p,root,indices):
                 ('depth','radius','split','shards','batch')] + [str(int(p['fast']))]
         if p['orbit']:
             cmd.append(str(sum(1<<m for m in stabilizer(p['base'])[1])))
+        if p['pair']:
+            cmd.append(str(sum(1<<m for m in seconds(p['base']))))
         start = time.monotonic()
         with subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                               text=True) as proc:
             try:
                 for i in todo:
-                    print(i,file=proc.stdin,flush=True)
-                    idx,*begin = map(int,take(proc.stdout,'begin'))
-                    require(idx==i, 'wrong header')
-                    hits, total = {}, 0
-                    while True:
-                        line = proc.stdout.readline()
-                        require(line.endswith('\n'), 'worker stopped before done')
-                        fields = line.split()
-                        if fields[0] == 'done':
-                            idx, n, *counts = map(int,fields[1:])
-                            require(idx == i and n == total, 'bad footer')
-                            break
-                        tag,f,w = fields
-                        require(tag=='hit', 'bad worker output')
-                        c = hit(p,i,int(f),w,root)
-                        # Keep deterministic shortest word per covered corner.
-                        rank = len(parse(w)),w,int(f)
-                        if c not in hits or rank < hits[c]:
-                            hits[c] = rank
-                        total += 1
-                    rec = dict(plan=sha(encode(p)), shard=i, begin=begin, count=total,
-                               expanded=counts, hits={c:[f,w] for c,(_,w,f) in hits.items()})
-                    check_receipt(p,i,rec,root)
-                    path = receipt(args.dir,i)
-                    if args.replay:
-                        require(read(path) == rec, f'replay mismatch at {i}')
-                    else:
-                        write(path,rec)
-                    print(json.dumps(dict(shard=i,hits=total,corners=len(hits),
-                                          expanded=counts,elapsed=time.monotonic()-start)),flush=True)
+                    rec=execute_shard(proc,args,p,root,i,start)
+                    if on_shard and not on_shard(i, rec):
+                        break
                 proc.stdin.close()
                 require(not proc.stdout.read() and proc.wait() == 0,'worker failure')
             finally:
@@ -276,6 +321,7 @@ def main():
             for opt in ('depth','split','shards','radius','batch'):
                 a.add_argument('--'+opt,type=int,required=True)
             a.add_argument('--orbit',action='store_true',help='reduce first move under body stabilizer')
+            a.add_argument('--pair',action='store_true',help='also reduce second turns, requires --orbit')
             a.add_argument('--fast',action='store_true',help='build the full edge orbit index')
         if name == 'work':
             a.add_argument('--start',type=int,default=0)
@@ -285,13 +331,14 @@ def main():
     args = cli.parse_args()
     path = args.dir/'plan.json'
     if args.action == 'init':
-        p = {k:getattr(args,k) for k in ('depth','split','shards','radius','batch','base','fast','orbit')}
-        p.update(schema='corner-batch-2',engine=digest(args.engine),sources=sources())
+        p = {k:getattr(args,k) for k in ('depth','split','shards','radius','batch','base','fast','orbit','pair')}
+        p.update(schema='corner-batch-3',engine=digest(args.engine),sources=sources())
         validate(p)
         tables()
         args.dir.mkdir(parents=True,exist_ok=False)
         write(path,p)
         print(json.dumps(dict(plan=sha(encode(p)),prefixes=prefix_count(p),
+                              seconds=seconds(p['base']) if p['pair'] else None,
                               first=list(stabilizer(p['base'])[1]) if p['orbit'] else list(range(16)),
                               unfiltered_leaves=preceding(p,prefix_count(p),
                                   max(0,p['depth']-p['radius']-p['split'])))))

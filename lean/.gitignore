@@ -1,1 +1,6 @@
 .lake/
+# Generated from upper/results/repair/far29.tsv.gz by upper/short_eleven.py.
+Fto/FarPages/
+Fto/Far29.lean
+Fto/OnePages/
+Fto/One29.lean

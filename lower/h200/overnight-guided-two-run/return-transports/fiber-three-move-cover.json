@@ -1,0 +1,31 @@
+{
+  "scope": "Center-pair projection only. Source fibers require independent full-state proofs at 23 minus their maximum assigned tail cost.",
+  "targets": 864,
+  "projected_words": 2913,
+  "routes": 2516832,
+  "source_orbits": 2456342,
+  "source_target_degree_histogram": {
+    "1": 2400792,
+    "2": 53536,
+    "3": 1986,
+    "4": 28
+  },
+  "distinct_multi_target_masks": 24543,
+  "maximum_source_gain": 4,
+  "component_size_histogram": {
+    "864": 1
+  },
+  "feasible_greedy_sources": 343,
+  "dual_lower_bound": 292,
+  "dual_scale": 1000000,
+  "dual_weight_sum": 292000000,
+  "source_required_budget_histogram": {
+    "20": 342,
+    "21": 1
+  },
+  "assigned_tail_cost_histogram": {
+    "3": 838,
+    "2": 26
+  },
+  "seconds": 7.147472374999779
+}

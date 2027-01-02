@@ -1,0 +1,14 @@
+[
+  {
+    "file": "Part0.lean",
+    "sha256": "1bf564a6934c87c73a027c434371d33e856d5a6ffa2476dbf4f1e197a0b7e833",
+    "seconds": 0.507,
+    "output": "'Fto.Construct23.Batcha6ce3f5573dd.Part0.receipt99' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part1.lean",
+    "sha256": "7091a55939f2ef10cff7a9d7d82a0731f990e7306e24146c2502aace9df114ec",
+    "seconds": 0.263,
+    "output": "'Fto.Construct23.Batcha6ce3f5573dd.Part1.receipt413' depends on axioms: [propext, Quot.sound]"
+  }
+]

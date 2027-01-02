@@ -1,0 +1,77 @@
+{
+  "scope": "Unpriced edge and both center palettes only; corners unrestricted.",
+  "rows": [
+    {
+      "edge": "0001080904050b0a02030706",
+      "goal": 0,
+      "start_board": 0,
+      "edge_trits": [
+        58,
+        25,
+        15,
+        4,
+        28,
+        54
+      ],
+      "side_saturated_orbits": [
+        66,
+        66
+      ],
+      "turns_in_edge_word": 13
+    },
+    {
+      "edge": "0001080904060b050203070a",
+      "goal": 0,
+      "start_board": 0,
+      "edge_trits": [
+        4,
+        25,
+        15,
+        4,
+        28,
+        54
+      ],
+      "side_saturated_orbits": [
+        66,
+        66
+      ],
+      "turns_in_edge_word": 12
+    },
+    {
+      "edge": "0001080a0405090b02060307",
+      "goal": 0,
+      "start_board": 0,
+      "edge_trits": [
+        69,
+        65,
+        21,
+        4,
+        21,
+        22
+      ],
+      "side_saturated_orbits": [
+        66,
+        66
+      ],
+      "turns_in_edge_word": 15
+    },
+    {
+      "edge": "0002010307080b0405090a06",
+      "goal": 0,
+      "start_board": 0,
+      "edge_trits": [
+        22,
+        5,
+        69,
+        1,
+        62,
+        37
+      ],
+      "side_saturated_orbits": [
+        66,
+        66
+      ],
+      "turns_in_edge_word": 15
+    }
+  ]
+}

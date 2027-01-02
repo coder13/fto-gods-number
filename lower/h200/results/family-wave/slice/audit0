@@ -1,0 +1,10 @@
+paths 15433778 starts 12855170 short 44723 single10 716660 single9 11248734 multiple 335034 anchors 799850 largest 169
+init 0.228668 first 6.15441 check 20.2027 group 0.856333
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+rank_s 0.00126854 compile_s 0.00773642 indexed_s 0.0819868
+general_products 6195121 general_s 1.24698
+indexed_probes 896485 scalar_probes 666550579 scalar_s 10.0123
+deltas 10841
+class 0 blocks 266558 pair 2201 closed 25722 misses 8811449 added 654651413
+class 1 blocks 52370 pair 37759 closed 40880 misses 22492 added 1653348
+class 2 blocks 16106 pair 16106 closed 16106 misses 0 added 515392

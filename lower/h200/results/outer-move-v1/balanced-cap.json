@@ -1,0 +1,59 @@
+{
+  "balanced_seam_upper": [
+    1,
+    0,
+    13,
+    0,
+    247,
+    192,
+    5460,
+    13632,
+    163020,
+    762528,
+    6316284,
+    40323648,
+    283665642,
+    2162588304,
+    14225095287,
+    120005068368,
+    773301881313
+  ],
+  "rows": [
+    {
+      "max_trailing_moves": 0,
+      "orbit_upper": 194167978959807600,
+      "fraction_upper": 0.00029674042951524155
+    },
+    {
+      "max_trailing_moves": 1,
+      "orbit_upper": 852637124932549840,
+      "fraction_upper": 0.0013030568069387924
+    },
+    {
+      "max_trailing_moves": 2,
+      "orbit_upper": 2523843209986270016,
+      "fraction_upper": 0.0038571051837310317
+    },
+    {
+      "max_trailing_moves": 3,
+      "orbit_upper": 6664526687169797696,
+      "fraction_upper": 0.01018517328274773
+    },
+    {
+      "max_trailing_moves": 4,
+      "orbit_upper": 17771929907978763008,
+      "fraction_upper": 0.027160246207743766
+    },
+    {
+      "max_trailing_moves": 5,
+      "orbit_upper": 63546525338002196128,
+      "fraction_upper": 0.09711602975948613
+    },
+    {
+      "max_trailing_moves": 6,
+      "orbit_upper": 379233650157866764528,
+      "fraction_upper": 0.57957010644774
+    }
+  ],
+  "scope": "Equivariant outer paths, shortest labelled middle action <=16, 225 corner paths, and arbitrary labelled tails <=s. The separate center bank is bounded by 48 raw transports. Native census inputs."
+}

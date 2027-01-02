@@ -1,0 +1,9 @@
+{
+  "stage": 114,
+  "limit": 64,
+  "identical_reports": true,
+  "incremental_seconds": 52.594,
+  "full_seconds": 653.914,
+  "candidates": 16,
+  "scope": "Same source hashes and candidate reports. Passing pair counts differ because the incremental pass filters candidate bodies before checking offers."
+}

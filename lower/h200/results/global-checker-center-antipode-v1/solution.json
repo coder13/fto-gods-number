@@ -1,0 +1,11 @@
+{
+  "id": "center-antipode",
+  "state": "00040206010305070401070203000605050602070003010418191a1b1c1d1e1f202122232626262929292525252727272828282424242b2b2b2a2a2a",
+  "solution": "36ced139be7e94efa0d0d02",
+  "turns": 23,
+  "frame": 0,
+  "case_sha256": "723ac86931de5d6d0aceb5775334660da0d56f6405d4c2b3fc00bc8ffd7f3716",
+  "projection_sha256": "46fd658286d7973627ac82ab396e450ed447b6499df19cbd9144a7b1dc18f1fb",
+  "recipes_sha256": "62d5d19f47f549e02645e428a70891594a78c548a709cb4d7fc54fc0174f9c04",
+  "scope": "One legal centre-projection antipode with solved corners and edges. Positive 23-turn witness, no optimality claim."
+}

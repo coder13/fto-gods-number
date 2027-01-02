@@ -1,0 +1,20 @@
+checked 576 maps, eight classes of 72
+four lift controls passed
+radius 0 shell 1 probes 8 hits 0 elapsed_s 1.06798
+radius 1 shell 1 probes 8 hits 0 elapsed_s 1.08196
+radius 2 shell 6 probes 48 hits 0 elapsed_s 1.09593
+radius 3 shell 56 probes 448 hits 0 elapsed_s 1.10916
+radius 4 shell 726 probes 5808 hits 0 elapsed_s 1.12236
+radius 5 shell 9341 probes 74728 hits 0 elapsed_s 1.13752
+radius 6 shell 120275 probes 962200 hits 0 elapsed_s 1.16188
+radius 7 shell 1545862 probes 12366896 hits 0 elapsed_s 1.31479
+radius 8 shell 19851275 probes 158810200 hits 0 elapsed_s 2.78698
+radius 9 shell 254942326 probes 2039538608 hits 0 elapsed_s 23.5004
+no intersection through 19
+buckets 65536 elapsed_s 28.2838
+buckets 131072 elapsed_s 37.2452
+buckets 196608 elapsed_s 53.3451
+buckets 262144 elapsed_s 74.1494
+buckets 327680 elapsed_s 112.35
+buckets 393216 elapsed_s 147.053
+even 20 probes 17004087217 hits 0 elapsed_s 163.141

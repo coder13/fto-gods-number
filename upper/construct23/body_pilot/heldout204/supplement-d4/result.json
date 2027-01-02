@@ -1,0 +1,16 @@
+{
+  "initial": 10554,
+  "initial_missing": 966,
+  "routes": 56,
+  "source_bodies": 15,
+  "additional": 4,
+  "remaining": 962,
+  "owners": {
+    "140": 1,
+    "73": 1,
+    "135": 1,
+    "104": 1
+  },
+  "seconds": 4.348,
+  "scope": "Post-hoc multi-parent supplement; excludes source construction and Lean replay."
+}

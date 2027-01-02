@@ -1,0 +1,10 @@
+{
+  "source_archive_sha256": "3949cc0f2a149bb9b4b10972f609d722e170dad4387faca8361810dd068076c7",
+  "source_bodies": 1448,
+  "prior_body_orbits": 3325,
+  "tested_nonprior_moves": 21242,
+  "candidate_bodies": 0,
+  "candidates": [],
+  "seconds": 29.152,
+  "scope": "Geometry and word-length screen only. No proof credit before replay and Lean."
+}

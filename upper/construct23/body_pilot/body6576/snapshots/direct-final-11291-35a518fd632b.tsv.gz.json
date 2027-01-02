@@ -1,0 +1,6 @@
+{
+  "rows": 11291,
+  "sha256_uncompressed": "35a518fd632b7158fb7a9d86d3c022a906d024b3794f5fb9a68e1d90617e1e5d",
+  "source": "completed 3s first pass, excludes 64 calibration and retries",
+  "targets_sha256": "fca4db3bf6abbfbef70020bf75e5b2f8318516f45fb1bb8d5c75e6033a26ce2c"
+}

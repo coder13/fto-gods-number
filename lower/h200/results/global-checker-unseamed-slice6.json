@@ -1,0 +1,76 @@
+{
+  "slice": 6,
+  "anchor": "",
+  "anchor_frame": 1,
+  "cores": [
+    694,
+    4
+  ],
+  "trits": [
+    43,
+    4,
+    4
+  ],
+  "middle_core_free": true,
+  "states": 11520,
+  "prices": {
+    "6": 1,
+    "8": 6,
+    "9": 12,
+    "10": 147,
+    "11": 546,
+    "12": 2728,
+    "13": 5942,
+    "14": 2111,
+    "15": 27
+  },
+  "dual_checks": 72,
+  "artifact": {
+    "rows": 11520,
+    "uncompressed_sha256": "7bef89ff2a3df5a47bd5406856680ee8af75fedad526640417dd8b33e0869a05"
+  },
+  "overlap_two_run": [
+    36,
+    0
+  ],
+  "overlap_two_run_joint": 36,
+  "overlap_frozen": 0,
+  "marginal_vs_two_run_and_frozen": 11484,
+  "build_seconds": 3.028,
+  "seconds": 15.595,
+  "examples": [
+    {
+      "state": "020600040003010404010702030507010207050605030006201e1c21221b23181f1a191d29292926262625252527272728282a242424282b2b2b2a2a",
+      "solution": "1434b434b0d20"
+    },
+    {
+      "state": "020600040003010403050701060503000207050601070204201e1c21221b23181f1a191d29242426292925252527272728282a262624282b2b2b2a2a",
+      "solution": "1fecefcfe0d20"
+    },
+    {
+      "state": "020600040003010406050300040107020207050605070103201e1c21221b23181f1a191d29262626242425252527272728282a292924282b2b2b2a2a",
+      "solution": "16f64e7e0d20"
+    },
+    {
+      "state": "010702040004020603010400030507010207050605030006201e1c21221b23181f1a191d26292625252629292527272728282a242424282b2b2b2a2a",
+      "solution": "143cbc3cb0d20"
+    },
+    {
+      "state": "010400030204010704020600030507010207050605030006201e1c21221b23181f1a191d25292529292626262527272728282a242424282b2b2b2a2a",
+      "solution": "140d20"
+    },
+    {
+      "state": "050602070003010404010702060004020507010305030006201e1c21221b23181f1a191d25252926262624252427272728282a242929282b2b2b2a2a",
+      "solution": "1bfcfbcbf0d20"
+    },
+    {
+      "state": "010305070003010404010702060207050004020605030006201e1c21221b23181f1a191d24242926262629252927272728282a242525282b2b2b2a2a",
+      "solution": "1b7b43f30d20"
+    },
+    {
+      "state": "020600040503000604010702030507010104000305060207201e1c21221b23181f1a191d29292924262425262627272728282a252425282b2b2b2a2a",
+      "solution": "1ebcbeceb0d20"
+    }
+  ],
+  "scope": "One fixed-trit, fixed-A-core unseamed fiber, budget 21. Comparison uses both retained depth-5 two-run catalogues at this survey anchor and the frozen bank only. Other anchors and historical inventories are not reconciled."
+}

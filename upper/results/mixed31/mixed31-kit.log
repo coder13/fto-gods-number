@@ -1,0 +1,23 @@
+byte match 21-1-g8.f31
+byte match 22-0-g8.f31
+byte match 22-1-g8.f31
+byte match 22-24-g8.f31
+files 39 shifts 327525120 queries 655050240 mismatches 0
+RuntimeError: insufficient free device memory including reserve
+{
+  "score_seconds": 0.3478157142857143,
+  "cache_queries": 0,
+  "first": {
+    "score_seconds": 0.08483528571428571,
+    "cache_queries": 0
+  },
+  "sparse": {
+    "score_seconds": 0.07848171428571428,
+    "cache_queries": 0
+  },
+  "preferred_direct": "inverse",
+  "profile": "scores",
+  "physical_seconds": null,
+  "reused_reference": true,
+  "total_seconds": 48.14821554813534
+}

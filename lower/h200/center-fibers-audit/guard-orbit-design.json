@@ -1,0 +1,303 @@
+{
+  "scope": "All unions of paired-symmetry orbits of monochromatic center triples containing the original guard. Center projection only.",
+  "orbit_representatives": [
+    [
+      36,
+      37,
+      38
+    ],
+    [
+      36,
+      37,
+      39
+    ],
+    [
+      36,
+      37,
+      41
+    ],
+    [
+      36,
+      37,
+      42
+    ],
+    [
+      36,
+      37,
+      43
+    ],
+    [
+      36,
+      37,
+      44
+    ],
+    [
+      36,
+      39,
+      42
+    ],
+    [
+      36,
+      39,
+      43
+    ],
+    [
+      36,
+      39,
+      44
+    ],
+    [
+      36,
+      40,
+      42
+    ],
+    [
+      36,
+      40,
+      44
+    ],
+    [
+      36,
+      40,
+      53
+    ],
+    [
+      36,
+      41,
+      43
+    ]
+  ],
+  "orbit_sizes": [
+    8,
+    48,
+    24,
+    48,
+    48,
+    48,
+    24,
+    48,
+    48,
+    48,
+    24,
+    8,
+    16
+  ],
+  "base_orbit": 10,
+  "base": {
+    "orbit_ids": [
+      10
+    ],
+    "triples": 24,
+    "side_partition_counts": [
+      3073,
+      14207,
+      15399,
+      15400
+    ],
+    "palette_pairs_within": [
+      49078120896,
+      135784368576,
+      136604159424,
+      136604160000
+    ],
+    "guard_fraction": 0.359272520661157
+  },
+  "asymmetric_single_addition": {
+    "extra_triple": [
+      45,
+      50,
+      58
+    ],
+    "candidate_triples": 168,
+    "original_side_guard_partitions": 3073,
+    "extended_side_guard_partitions": 3299,
+    "guard_palette_pairs": 50682800448,
+    "guard_fraction": 0.3710194510035419,
+    "scope": "One extra triple on one side. Not invariant under the full symmetry group.",
+    "best_by_orbit": [
+      {
+        "orbit": 0,
+        "extra_triple": [
+          45,
+          46,
+          47
+        ],
+        "guard_palette_pairs": 50867409600,
+        "guard_fraction": 0.372370867768595
+      },
+      {
+        "orbit": 1,
+        "extra_triple": [
+          45,
+          46,
+          48
+        ],
+        "guard_palette_pairs": 50796406080,
+        "guard_fraction": 0.37185109208972844
+      },
+      {
+        "orbit": 2,
+        "extra_triple": [
+          45,
+          46,
+          50
+        ],
+        "guard_palette_pairs": 50732502912,
+        "guard_fraction": 0.37138329397874853
+      },
+      {
+        "orbit": 3,
+        "extra_triple": [
+          45,
+          46,
+          55
+        ],
+        "guard_palette_pairs": 50796406080,
+        "guard_fraction": 0.37185109208972844
+      },
+      {
+        "orbit": 4,
+        "extra_triple": [
+          45,
+          46,
+          54
+        ],
+        "guard_palette_pairs": 50796406080,
+        "guard_fraction": 0.37185109208972844
+      },
+      {
+        "orbit": 5,
+        "extra_triple": [
+          45,
+          46,
+          56
+        ],
+        "guard_palette_pairs": 50732502912,
+        "guard_fraction": 0.37138329397874853
+      },
+      {
+        "orbit": 7,
+        "extra_triple": [
+          45,
+          48,
+          55
+        ],
+        "guard_palette_pairs": 50732502912,
+        "guard_fraction": 0.37138329397874853
+      },
+      {
+        "orbit": 8,
+        "extra_triple": [
+          45,
+          48,
+          56
+        ],
+        "guard_palette_pairs": 50732502912,
+        "guard_fraction": 0.37138329397874853
+      },
+      {
+        "orbit": 12,
+        "extra_triple": [
+          45,
+          50,
+          58
+        ],
+        "guard_palette_pairs": 50682800448,
+        "guard_fraction": 0.3710194510035419
+      }
+    ]
+  },
+  "optimal_by_max_radius": {
+    "3": {
+      "orbit_ids": [
+        10
+      ],
+      "triples": 24,
+      "side_partition_counts": [
+        3073,
+        14207,
+        15399,
+        15400
+      ],
+      "palette_pairs_within": [
+        49078120896,
+        135784368576,
+        136604159424,
+        136604160000
+      ],
+      "guard_fraction": 0.359272520661157
+    },
+    "2": {
+      "orbit_ids": [
+        0,
+        10
+      ],
+      "triples": 32,
+      "side_partition_counts": [
+        4024,
+        15038,
+        15400,
+        15400
+      ],
+      "palette_pairs_within": [
+        62062055424,
+        136528678656,
+        136604160000,
+        136604160000
+      ],
+      "guard_fraction": 0.4543203912970147
+    },
+    "1": {
+      "orbit_ids": [
+        4,
+        10,
+        11
+      ],
+      "triples": 80,
+      "side_partition_counts": [
+        8490,
+        15400,
+        15400,
+        15400
+      ],
+      "palette_pairs_within": [
+        109101254400,
+        136604160000,
+        136604160000,
+        136604160000
+      ],
+      "guard_fraction": 0.798667144543768
+    },
+    "0": {
+      "orbit_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "triples": 416,
+      "side_partition_counts": [
+        15400,
+        15400,
+        15400,
+        15400
+      ],
+      "palette_pairs_within": [
+        136604160000,
+        136604160000,
+        136604160000,
+        136604160000
+      ],
+      "guard_fraction": 1.0
+    }
+  },
+  "caveat": "Minimizes guard size among symmetric orbit unions. No solution bound for the enlarged guard is established."
+}

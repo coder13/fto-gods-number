@@ -1,0 +1,21 @@
+edge quotient 52600 setup_s 2.07737
+both target controls passed
+radius 0 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 2.08572
+radius 1 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 2.08625
+radius 2 states 6 shared probes 0 hits31 0 hits32 0 elapsed_s 2.08687
+radius 3 states 56 shared probes 0 hits31 0 hits32 0 elapsed_s 2.08747
+radius 4 states 726 shared probes 0 hits31 0 hits32 0 elapsed_s 2.08844
+radius 5 states 9341 shared probes 1058 hits31 0 hits32 0 elapsed_s 2.09086
+radius 6 states 120275 shared probes 166493 hits31 0 hits32 0 elapsed_s 2.10233
+radius 7 states 1545862 shared probes 10513247 hits31 0 hits32 0 elapsed_s 2.2532
+radius 8 states 19851275 shared probes 176657957 hits31 0 hits32 0 elapsed_s 4.29203
+radius 9 states 254942325 shared probes 2253821059 hits31 0 hits32 0 elapsed_s 19.645
+nonempty bucket pairs 1024/26542 elapsed_s 65.7148
+candidate 31 bucket 14382 elapsed_s 86.3556
+nonempty bucket pairs 2048/26542 elapsed_s 127.061
+candidate 32 bucket 15665 elapsed_s 136.385
+candidate 32 bucket 16315 elapsed_s 172.802
+Stopped early after both targets replayed. No exclusion through 22.
+verified 31 a049b0ec3e28173d37da43 22
+verified 32 49a1a9dec528b5e7582748 22
+verified 32 cb45861f9851a3f1d3186c 22

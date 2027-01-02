@@ -1,0 +1,10 @@
+indexed 8759808
+ball 0 states 933088 old_B 0 old_A 0 both 0 new_orbits 933088
+ball 1 states 933088 old_B 0 old_A 0 both 0 new_orbits 933088
+ball 2 states 933088 old_B 0 old_A 0 both 0 new_orbits 933088
+witness 3 668656 A 30152 229
+ball 3 states 933088 old_B 0 old_A 1 both 0 new_orbits 933087
+total 3732352 old_B 0 old_A 1 both 0 new_full_symmetry_orbits 3732351 edge_cache 523
+real 9.69
+user 8.53
+sys 0.53

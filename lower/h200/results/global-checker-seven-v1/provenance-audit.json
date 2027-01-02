@@ -1,0 +1,7 @@
+{
+  "rows": 26578,
+  "lean_action_bijection": 576,
+  "source_bodies": 7,
+  "sha256_lean_export": "3feb0b8ee7bc82ff207461baaab19621b928c180b6667203dc2af86a5250e445",
+  "scope": "Native coordinate linkage to checked Lean orbit theorem; the TSV parser and schedule indexing are not formalized."
+}

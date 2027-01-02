@@ -1,0 +1,63 @@
+{
+  "report_sha256": "4c7ce4eb17a652e4239de75c9f2d3a0a720a799d9bd7d264c9dd64905ee2425f",
+  "sources": [
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-splice-union/witnesses.tsv.gz",
+      "sha256": "9cb6961f0bc3de65df33481f8b46f23979f3ec59b1dff58f5c1390492a0f0427",
+      "rows": 2261,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-bridge/witnesses.tsv.gz",
+      "sha256": "3482d94bdc8ff1094bb03f2bdc099fc104715c94b749aae3ba804b48ec1a6288",
+      "rows": 4,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-refresh/union.tsv.gz",
+      "sha256": "8a8ff8f48a22be445c941c1aa6cbd09cfb0f4a3515721bbbe5b756c8c859d392",
+      "rows": 8678,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/global-checker-target-ownership-v1/body6576-projected/union.tsv.gz",
+      "sha256": "e5709949b22bd2940bd8f047f18a956ad1cf1f1de4073e3497b1270d3a4abab0",
+      "rows": 8691,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join-overlap-v1/snapshot.tsv.gz",
+      "sha256": "e13733287a062c336c4aa14b65566c38a3664cd03930ed5f66eb6dd8c94b68ab",
+      "rows": 8591,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join4-v1/witnesses.tsv.gz",
+      "sha256": "f06bd2577717c8278516b1b4329215813888567df630728241736e0be6dd595e",
+      "rows": 35,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    },
+    {
+      "source": "lower/h200/results/family-wave/body-join5-v1/witnesses.tsv.gz",
+      "sha256": "c5a31778260339e510493f8976ee2b7dd11965447ca9beb73477743314175aa0",
+      "rows": 43,
+      "matching_rows": 0,
+      "distinct_pooled_targets": 0,
+      "new_pooled_targets": 0
+    }
+  ],
+  "pooled_targets_previously_in_sparse_union": 0,
+  "scope": "Overlap with the seven listed sparse witness inventories only. Matching witnesses are replayed natively before and after transport. Other historical partial inventories are not included."
+}

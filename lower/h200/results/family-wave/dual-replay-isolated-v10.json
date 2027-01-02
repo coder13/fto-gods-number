@@ -1,0 +1,34 @@
+{
+  "scope": "Dual replay only on frozen v2 serial witnesses; no search or GPU timing.",
+  "archive_sha256": "368a05b9197f5865084a30e04dbd687a5f12b0c7d3749d42ff39deaadb053c77",
+  "records_sha256": "ceb3d0336bbeeafeddf0eb6972e601b36ec95bfd8fa5df3dcdafa58a59097d8a",
+  "prepare_seconds": 0.01904133299831301,
+  "compile_seconds": 2.188282374991104,
+  "corruption_controls": 3,
+  "runs": [
+    {
+      "round": 0,
+      "variant": "python",
+      "seconds": 2.056391458027065,
+      "count": 24937
+    },
+    {
+      "round": 0,
+      "variant": "native",
+      "seconds": 0.13726166705600917,
+      "count": 24937
+    },
+    {
+      "round": 1,
+      "variant": "native",
+      "seconds": 0.09557645895984024,
+      "count": 24937
+    },
+    {
+      "round": 1,
+      "variant": "python",
+      "seconds": 1.993341916007921,
+      "count": 24937
+    }
+  ]
+}

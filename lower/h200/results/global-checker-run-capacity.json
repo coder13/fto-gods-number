@@ -1,0 +1,92 @@
+{
+  "histogram": {
+    "0": 1,
+    "1": 8,
+    "2": 48,
+    "3": 288,
+    "4": 1728,
+    "5": 9896,
+    "6": 51808,
+    "7": 220111,
+    "8": 480467,
+    "9": 166276,
+    "10": 2457,
+    "11": 32
+  },
+  "rows": [
+    {
+      "runs": 4,
+      "budget": 21,
+      "padded_representations": 174175113334665444072,
+      "representations": 168184854571035104436,
+      "universe": 376897600550338560000000,
+      "fraction": "14015404547586258703/31408133379194880000000",
+      "percent": 0.04462349
+    },
+    {
+      "runs": 4,
+      "budget": 23,
+      "padded_representations": 3044631838790617202856,
+      "representations": 3015274364072554526628,
+      "universe": 376897600550338560000000,
+      "fraction": "35896123381816125317/4486876197027840000000",
+      "percent": 0.80002482
+    },
+    {
+      "runs": 5,
+      "budget": 21,
+      "padded_representations": 3554265555969410256672,
+      "representations": 2871542442736216618164,
+      "universe": 376897600550338560000000,
+      "fraction": "26588355951261264983/3489792597688320000000",
+      "percent": 0.76188929
+    },
+    {
+      "runs": 5,
+      "budget": 23,
+      "padded_representations": 93506316857898739377792,
+      "representations": 81396290346735414238116,
+      "universe": 376897600550338560000000,
+      "fraction": "6783024195561284519843/31408133379194880000000",
+      "percent": 21.59639388
+    },
+    {
+      "runs": 6,
+      "budget": 21,
+      "padded_representations": 39492911824918851278352,
+      "representations": 23611552329634928637108,
+      "universe": 376897600550338560000000,
+      "fraction": "1967629360802910719759/31408133379194880000000",
+      "percent": 6.26471283
+    },
+    {
+      "runs": 6,
+      "budget": 23,
+      "padded_representations": 1341338633261702573031120,
+      "representations": 907170783300984933800868,
+      "universe": 376897600550338560000000,
+      "fraction": "75597565275082077816739/31408133379194880000000",
+      "percent": 240.69423153
+    },
+    {
+      "runs": 7,
+      "budget": 21,
+      "padded_representations": 305940201379782260634720,
+      "representations": 121714705532230710310068,
+      "universe": 376897600550338560000000,
+      "fraction": "1448984589669413217977/4486876197027840000000",
+      "percent": 32.29383932
+    },
+    {
+      "runs": 7,
+      "budget": 23,
+      "padded_representations": 12571919684370190939721520,
+      "representations": 5947133078905529320168356,
+      "universe": 376897600550338560000000,
+      "fraction": "495594423242127443347363/31408133379194880000000",
+      "percent": 1577.91746889
+    }
+  ],
+  "seconds": 1.639,
+  "scope": "Upper bounds on distinct fixed-frame visible states covered by at most k alternating checkerboard runs, counting all representations and all 12 goal frames. Legal-product census and native subgroup BFS are computational premises. An upper bound above 100% is inconclusive."
+}

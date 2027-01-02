@@ -1,0 +1,13 @@
+{
+  "oriented_states": 4,
+  "distinct_full_state_orbits": 4,
+  "overlap_frozen_index": 0,
+  "overlap_frozen_panels": 0,
+  "overlap_frozen_global": 0,
+  "scope": "Frozen residual23 inventories only; other workers\u2019 changing coverage excluded.",
+  "lean_compiled": true,
+  "lean_seconds": {
+    "Heldout204ExtraPart0": 3.051
+  },
+  "seconds": 3.616
+}

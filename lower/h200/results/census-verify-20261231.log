@@ -1,0 +1,644 @@
+all triples frozenset({25, 35, 29}) 220
+all triples frozenset({51, 37, 39}) 220
+all triples frozenset({48, 57, 55}) 220
+Counter({(0, 0, 0): 238, (972, 11664, 18): 64, (36, 108, 6): 64, (3840, 102400, 32): 36, (192, 1280, 8): 36, (192, 4096, 8): 36, (3840, 369600, 192): 36, (0, 24, 0): 32, (23040, 1638400, 64): 9, (4608, 369600, 64): 9, (0, 576, 0): 8, (0, 369600, 0): 6, (239500800, 136604160000, 11520): 1, (23040, 369600, 192): 1})
+edge classes 416888
+body classes 56800010473823856 state classes 654336112126691174304
+catalogue IDs, orbits, bodies, positions 1438 1438 100452 96433920
+radius, normal words through radius, upper bound on fraction
+0 1 3.0703486525524937e-15
+1 17 5.219592709339239e-14
+2 225 6.908284468243111e-13
+3 2913 8.943925624885413e-12
+4 37665 1.1564468199838968e-10
+5 486945 1.4950909246171741e-09
+6 6295329 1.932885491252464e-08
+7 81387297 2.498873776788396e-07
+8 1052191521 3.230594818729509e-06
+9 13602945825 4.176578638453332e-05
+10 175861648161 0.000539956574466787
+11 2273575127841 0.006980668330243478
+12 29393241312033 0.09024749885655081
+...
+----------------------------------------------------------------------
+Ran 3 tests in 1.387s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.082s
+
+OK
+{'new_canonical_bodies': 8, 'new_oriented_bodies': 4608, 'new_positions_mod_rotations': 4423680}
+verified 295ef4d1ad12d1c716ad 20 frame 0
+verified 52e9f495a95295c76d1a 20 frame 0
+verified 4e79a0c6f46f6f8261cf 20 frame 0
+verified 749ea07e7ec7e4821f6c 20 frame 0
+complete solved body (11520, 23, 384, 'ea46e0e134f2f3d50f3c3ab72337ccf9ce2fb356b419570c701c0ce1eb486ab4')
+site subgroup conjugacy classes [(6, 3), (8, 7), (12, 2), (16, 1), (24, 3), (48, 1)]
+direct body classes [(6, 2114), (8, 1334), (12, 62), (16, 28), (24, 10), (48, 4)]
+covered high-order bodies 1438 missing []
+solved-body corner orbits [(1, 212), (2, 46), (3, 2), (4, 12), (6, 4), (8, 2), (16, 6), (48, 2)]
+edge_classes_by_stabilizer order >= 1 [(1, 414834), (2, 1779), (3, 150), (4, 86), (6, 17), (8, 13), (12, 4), (16, 2), (24, 1), (48, 2)]
+body_classes_by_stabilizer order >= 1 [(1, 56800008982917374), (2, 1488795982), (3, 1888458), (4, 218490), (6, 2114), (8, 1334), (12, 62), (16, 28), (24, 10), (48, 4)]
+full_state_classes_by_stabilizer order >= 1 [(1, 654336112006441760108), (2, 120212221692), (3, 34006116), (4, 3159188), (6, 12004), (8, 14796), (12, 124), (16, 248), (24, 20), (48, 8)]
+covered_body_classes_by_stabilizer order >= 1 [(1, 8), (4, 1), (8, 1334), (12, 62), (16, 28), (24, 10), (48, 4)]
+covered_full_state_classes_by_stabilizer order >= 1 [(1, 2039064), (2, 109784), (3, 784), (4, 21300), (6, 128), (8, 14796), (12, 124), (16, 248), (24, 20), (48, 8)]
+remaining_body_classes_by_stabilizer order >= 1 [(1, 56800008982917366), (2, 1488795982), (3, 1888458), (4, 218489), (6, 2114)]
+remaining_full_state_classes_by_stabilizer order >= 1 [(1, 654336112006439721044), (2, 120212111908), (3, 34005332), (4, 3137888), (6, 11876)]
+...
+----------------------------------------------------------------------
+Ran 3 tests in 2.742s
+
+OK
+11519 0e97a7ed2f3d10c25097f556af4b28056eb61b02934d133ce5e93d15d41d1e0a [(0, 1), (9, 16), (11, 96), (12, 348), (13, 354), (14, 1071), (15, 774), (16, 564), (17, 48), (18, 208), (19, 379), (20, 1311), (21, 4114), (22, 1851), (23, 384)]
+verified []
+verified [(34, 23)]
+verified [(33, 23)]
+verified [(10486, 23), (10487, 23), (10489, 23), (10491, 23), (10488, 23)]
+verified [(35, 23)]
+verified [(1082, 23), (1087, 23), (1088, 23), (1086, 23)]
+verified [(10510, 23), (10515, 23), (10513, 23), (1077, 23), (10511, 23), (1076, 23)]
+sample witnesses 18
+10493a replayed [10493, 10494]
+1074a replayed []
+1074b replayed []
+10493b replayed [10493, 10494]
+1074c replayed [1074]
+1074d replayed [1074, 1079]
+1081a replayed [1081, 1085]
+1083a replayed [1083, 1084]
+1089a replayed [1089, 1090]
+10512a replayed [10512]
+10514a replayed [10514]
+verified K0 samples 12
+mixed sample additions [10614, 10661, 10663, 11344, 11345]
+multi sample additions 168
+joint-control new [] overlap [1081, 1083, 1084, 1085]
+joint-compare new [] overlap [1081, 1083, 1084, 1085]
+1075a new [] overlap [1075, 1077]
+1075b new [1075] overlap [1076, 1077]
+1075c new [1078] overlap [1077]
+1080a new [1080] overlap [1082]
+10490a new [] overlap [10491]
+10490b new [10490] overlap []
+new verified axis samples 4
+checked lifted orientations 95008 in 850 groups
+order-six words 728 of 11876 total positions within 23 103340056
+stream 1 single inward trials 192 retained 156
+stream 2 single inward trials 2496 retained 2016
+stream 3 single inward trials 32256 retained 26064
+10614 after two lifts of one colored row: 8 images each, 2 common
+normal-word bound [1, 1, 6, 56, 726, 9360, 121016, 1564416, 20225128]
+verified 0579e38d9cf9421463854aeb 24 frame 0
+radius 3 layers [1, 1, 6, 56] total 64 all probes 1088 ordered probes 611 exact exceptions 32 crossing found False
+radius 5 layers [1, 1, 6, 56, 726, 9341] total 10131 all probes 172227 ordered probes 92113 exact exceptions 4505 crossing found False
+0 414498 238280688
+1 1872 1073664
+2 20 10368
+3 0 0
+4 478 134496
+5 0 0
+6 0 0
+7 0 0
+8 20 1584
+short 1 16
+short 2 192
+short 3 1056
+short 4 6336
+2097713479680 18485773392
+
+direct short word and equivariance checks passed
+parents 43815002112 prior children 566449251840 upper bound 307878600727 saving >= 0.4564762867513438
+radius 0 unpruned 17 exceptions 0 hits 0 seconds 4.95e-05
+0 1 | states probes exceptions hits edge-cache bfs_s screen_s 1 17 0 0 7 9.334e-06 1.1791e-05
+Python full-row comparison passed 0
+radius 1 unpruned 34 exceptions 1 hits 0 seconds 5.3417e-05
+1 1 1 | states probes exceptions hits edge-cache bfs_s screen_s 2 27 0 0 8 1.9709e-05 2.2291e-05
+Python full-row comparison passed 1
+radius 2 unpruned 136 exceptions 5 hits 0 seconds 9.4041e-05
+2 1 1 6 | states probes exceptions hits edge-cache bfs_s screen_s 8 85 3 0 14 3.2875e-05 3.8541e-05
+Python full-row comparison passed 2
+radius 3 unpruned 1088 exceptions 51 hits 0 seconds 0.000232208
+3 1 1 6 56 | states probes exceptions hits edge-cache bfs_s screen_s 64 611 32 0 44 7.95e-05 0.000163708
+Python full-row comparison passed 3
+radius 4 unpruned 13430 exceptions 618 hits 0 seconds 0.00212508
+4 1 1 6 56 726 | states probes exceptions hits edge-cache bfs_s screen_s 790 7277 354 0 298 0.000377708 0.00189246
+Python full-row comparison passed 4
+radius 5 unpruned 172227 exceptions 8062 hits 0 seconds 0.0227091
+5 1 1 6 56 726 9341 | states probes exceptions hits edge-cache bfs_s screen_s 10131 92113 4505 0 2204 0.00333621 0.0166529
+Python full-row comparison passed 5
+radius 6 unpruned 2216902 exceptions 101512 hits 0 seconds 0.366616
+6 1 1 6 56 726 9341 120275 | states probes exceptions hits edge-cache bfs_s screen_s 130406 1180084 56859 0 15586 0.0616968 0.255155
+radius 7 unpruned 28496556 exceptions 1303018 hits 0 seconds 5.77335
+7 1 1 6 56 726 9341 120275 1545862 | states probes exceptions hits edge-cache bfs_s screen_s 1676268 15128835 726756 0 93607 1.16547 4.46775
+zero-turn and one-turn positive controls passed in both orientations with one bit
+rules Counter({7: 33218, 6: 23396, 5: 944})
+exact 1 1
+exact 2 6
+exact 3 56
+exact 4 726
+exact 5 9341
+exact 6 120275
+bound 7 1550031
+bound 8 19953889
+bound 9 256881049
+bound 10 3307128524
+bound 11 42576596980
+cumulative 46162240879
+inverse classes 1168
+verified [(9595, 23)]
+......
+----------------------------------------------------------------------
+Ran 6 tests in 3.581s
+
+OK
+pair 33 34
+edge orbits 208696 fixed 960 build_s 6.14929
+stabilizer 1 edges 207248
+stabilizer 2 edges 1076
+stabilizer 3 edges 304
+stabilizer 4 edges 36
+stabilizer 6 edges 16
+stabilizer 12 edges 8
+stabilizer 24 edges 8
+full action minima and stabilizers checked 240417792
+ordinary reversed and balanced 3339136 oriented 1668734
+translated reversed and balanced 3339136 oriented 1668716
+directly checked depth 0 raw 1 quotient 1
+directly checked depth 1 raw 16 quotient 2
+directly checked depth 2 raw 225 quotient 11
+directly checked depth 3 raw 2913 quotient 112
+pair 1074 1079
+edge orbits 208696 fixed 960 build_s 5.49398
+stabilizer 1 edges 207248
+stabilizer 2 edges 1076
+stabilizer 3 edges 304
+stabilizer 4 edges 36
+stabilizer 6 edges 16
+stabilizer 12 edges 8
+stabilizer 24 edges 8
+full action minima and stabilizers checked 240417792
+ordinary reversed and balanced 3339136 oriented 1668734
+translated reversed and balanced 3339136 oriented 1668716
+directly checked depth 0 raw 1 quotient 1
+directly checked depth 1 raw 16 quotient 2
+directly checked depth 2 raw 225 quotient 11
+directly checked depth 3 raw 2913 quotient 112
+pair 10493 10494
+edge orbits 208740 fixed 0 build_s 4.38097
+stabilizer 1 edges 207212
+stabilizer 2 edges 1136
+stabilizer 3 edges 308
+stabilizer 4 edges 58
+stabilizer 6 edges 8
+stabilizer 8 edges 4
+stabilizer 12 edges 10
+stabilizer 24 edges 4
+full action minima and stabilizers checked 240468480
+ordinary reversed and balanced 3339840 oriented 1668306
+translated reversed and balanced 3339840 oriented 1668610
+directly checked depth 0 raw 1 quotient 1
+directly checked depth 1 raw 16 quotient 2
+directly checked depth 2 raw 225 quotient 11
+directly checked depth 3 raw 2913 quotient 112
+1 turns 16 with inward face 14
+2 turns 208 with inward face 180
+3 turns 2688 with inward face 2328
+4 turns 34752 with inward face 30096
+central axis patterns 16788
+build weight 1 effective weighted rows/sec 123323930
+unpruned 23 nominal rows 2764565037056 projection hours 6.23
+normal 23 nominal rows 1486461899520 projection hours 3.35
+inward 23 nominal rows 1287314119392 projection hours 2.9
+axis 20-23 nominal rows 344935389504 projection hours 0.78
+axis + inward 20-23 nominal rows 298721670192 projection hours 0.67
+build weight 4 effective weighted rows/sec 210432240
+unpruned 23 nominal rows 2764565037056 projection hours 4.29
+normal 23 nominal rows 1486461899520 projection hours 2.38
+inward 23 nominal rows 1287314119392 projection hours 2.07
+axis 20-23 nominal rows 344935389504 projection hours 1.14
+axis + inward 20-23 nominal rows 298721670192 projection hours 0.99
+verified 1918
+orbits 1960 inverse pairs 792
+lower/h200/results/six-body33/words.tsv rows 1918 union 1944 missing 16
+lower/h200/results/six-body33/fixed.tsv rows 6 union 1946 missing 14
+lower/h200/results/six-body33/cpu.tsv rows 10 union 1957 missing 3
+lower/h200/results/six-body33/deeper.tsv rows 3 union 1960 missing 0
+missing 0 Counter() rows covered 11520
+(-1, 'e0c2bd91d7f1238bfa6c154893a5882787f60ebdc13ecdcaec337668bfd2f617', '181920221c1d21231b1f1a1e2626262929292525252a2a2a2b2b2b242424282828272727', 11520, 23, 11503, '8c1edfe6b35078cf1d87e7b6d87a0da147c46a8567e6e7864adc428bdc7c3b0f')
+verified complete body Neighbore0c2bd91d7f1238b
+planted zero-turn and one-turn crossings passed
+ordinary shells [1, 1, 6, 56] quotient shells [1, 1, 6, 56] queries checked 1088
+planted zero-turn and one-turn crossings passed
+ordinary shells [1, 1, 6, 56] quotient shells [1, 1, 6, 56] queries checked 1088
+common H, edge orbits 52600 target-fixed edge orbits 484
+Burnside edge orbits and target-fixed orbits 52600 484
+edge orbits 52600 fixed 484 build_s 2.44428
+stabilizer 1 edges 51456
+stabilizer 2 edges 930
+stabilizer 3 edges 72
+stabilizer 4 edges 104
+stabilizer 6 edges 12
+stabilizer 8 edges 8
+stabilizer 12 edges 2
+stabilizer 16 edges 12
+stabilizer 48 edges 4
+full action minima and stabilizers checked 242380800
+ordinary reversed and balanced 841600 oriented 420172
+translated reversed and balanced 841600 oriented 420088
+edge quotient 52600 setup_s 3.20834
+both target controls passed
+radius 0 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 3.24275
+radius 1 states 1 shared probes 0 hits31 0 hits32 0 elapsed_s 3.24504
+radius 2 states 6 shared probes 0 hits31 0 hits32 0 elapsed_s 3.24811
+radius 3 states 56 shared probes 0 hits31 0 hits32 0 elapsed_s 3.25137
+radius 4 states 726 shared probes 0 hits31 0 hits32 0 elapsed_s 3.25463
+radius 5 states 9341 shared probes 1058 hits31 0 hits32 0 elapsed_s 3.26056
+radius 6 states 120275 shared probes 166493 hits31 0 hits32 0 elapsed_s 3.26599
+nonempty bucket pairs 1024/26542 elapsed_s 3.3007
+nonempty bucket pairs 2048/26542 elapsed_s 3.32201
+nonempty bucket pairs 3072/26542 elapsed_s 3.35151
+nonempty bucket pairs 4096/26542 elapsed_s 3.3786
+nonempty bucket pairs 5120/26542 elapsed_s 3.4093
+nonempty bucket pairs 6144/26542 elapsed_s 3.43942
+nonempty bucket pairs 7168/26542 elapsed_s 3.46806
+nonempty bucket pairs 8192/26542 elapsed_s 3.49809
+nonempty bucket pairs 9216/26542 elapsed_s 3.52059
+nonempty bucket pairs 10240/26542 elapsed_s 3.5503
+nonempty bucket pairs 11264/26542 elapsed_s 3.58481
+nonempty bucket pairs 12288/26542 elapsed_s 3.62466
+nonempty bucket pairs 13312/26542 elapsed_s 3.65803
+nonempty bucket pairs 14336/26542 elapsed_s 3.69501
+nonempty bucket pairs 15360/26542 elapsed_s 3.72032
+nonempty bucket pairs 16384/26542 elapsed_s 3.76355
+nonempty bucket pairs 17408/26542 elapsed_s 3.79932
+nonempty bucket pairs 18432/26542 elapsed_s 3.83009
+nonempty bucket pairs 19456/26542 elapsed_s 3.87169
+nonempty bucket pairs 20480/26542 elapsed_s 3.91699
+nonempty bucket pairs 21504/26542 elapsed_s 3.94656
+nonempty bucket pairs 22528/26542 elapsed_s 3.97808
+nonempty bucket pairs 23552/26542 elapsed_s 4.01551
+nonempty bucket pairs 24576/26542 elapsed_s 4.04839
+nonempty bucket pairs 25600/26542 elapsed_s 4.0822
+streamed layers 2 successor comparisons 17508865 hits31 0 hits32 0 elapsed_s 4.12068
+full rows agree through radius 4 790
+verified 31 a049b0ec3e28173d37da43 22
+verified 32 49a1a9dec528b5e7582748 22
+verified 32 cb45861f9851a3f1d3186c 22
+depth zero zero-refined both index smaller occupied corner-smaller orig-hits hits
+-1 1 1 0 0 0 0 0 1 1
+-2 2 0 2 1 1 2 1 2 1
+0 1 0 0 0 0 0 0 0 0
+1 1 0 1 1 1 0 0 0 0
+2 6 0 10 5 5 0 0 0 0
+3 56 0 178 94 86 0 0 0 0
+4 726 0 3739 1892 1400 3 2 0 0
+5 9341 4 64578 31174 22137 129 65 0 0
+6 120275 106 1057517 525887 342066 3444 1713 0 0
+setup seconds 1.98681
+seeded crossings passed
+radius 0 shell 1 cumulative 1 probes 1 hits 0 screen_s 0.00118221 elapsed_s 2.00089
+unoriented 1 hits 0
+expanded 16 elapsed_s 0.0138218
+radius 1 shell 1 cumulative 2 probes 2 hits 0 screen_s 0.00113321 elapsed_s 2.01847
+unoriented 2 hits 0
+expanded 16 elapsed_s 0.0185158
+radius 2 shell 6 cumulative 8 probes 11 hits 0 screen_s 0.00136329 elapsed_s 2.04108
+unoriented 16 hits 0
+expanded 96 elapsed_s 0.0173002
+radius 3 shell 56 cumulative 64 probes 150 hits 0 screen_s 0.00129867 elapsed_s 2.06162
+unoriented 234 hits 0
+expanded 896 elapsed_s 0.0170812
+radius 4 shell 726 cumulative 790 probes 2618 hits 0 screen_s 0.00181296 elapsed_s 2.08269
+unoriented 4465 hits 0
+expanded 11616 elapsed_s 0.0224328
+radius 5 shell 9341 cumulative 10131 probes 40515 hits 0 screen_s 0.001995 elapsed_s 2.11012
+unoriented 73919 hits 0
+expanded 149456 elapsed_s 0.0275294
+radius 6 shell 120275 cumulative 130406 probes 646162 hits 0 screen_s 0.00828429 elapsed_s 2.14888
+unoriented 1177792 hits 0
+expanded 1924400 elapsed_s 0.0471275
+radius 7 shell 1545862 cumulative 1676268 probes 10408376 hits 0 screen_s 0.09193 elapsed_s 2.30242
+unoriented 19165013 hits 0
+bridge buckets 32768/416888 elapsed_s 2.91778
+bridge buckets 65536/416888 elapsed_s 3.22804
+bridge buckets 98304/416888 elapsed_s 3.54207
+bridge buckets 131072/416888 elapsed_s 3.85512
+bridge buckets 163840/416888 elapsed_s 4.15014
+bridge buckets 196608/416888 elapsed_s 4.45424
+bridge buckets 229376/416888 elapsed_s 4.72606
+bridge buckets 262145/416888 elapsed_s 5.17916
+bridge buckets 294912/416888 elapsed_s 5.48873
+bridge buckets 327681/416888 elapsed_s 5.87318
+bridge buckets 360448/416888 elapsed_s 6.44702
+bridge buckets 393216/416888 elapsed_s 6.89456
+bridge candidates 420474464 distinct 276469079 hits 0
+checked through 18 elapsed_s 7.19154
+verified 10131 decoded orbit representatives against Python
+ℹ [19/66] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/66] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/66] Replayed Fto.Lower.Mixed
+info: Fto/Lower/Mixed.lean:106:0: 'Fto.Lower.Mixed.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/66] Replayed Fto.Lower.Twist
+info: Fto/Lower/Twist.lean:136:0: 'Fto.Lower.Twist.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:137:0: 'Fto.Lower.Twist.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:138:0: 'Fto.Lower.Twist.address' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:139:0: 'Fto.Lower.Twist.singleton' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:140:0: 'Fto.Lower.Twist.raw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:141:0: 'Fto.Lower.Twist.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/66] Replayed Fto.Lower.TwistCycle
+info: Fto/Lower/TwistCycle.lean:232:0: 'Fto.Lower.Twist.flipped_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:233:0: 'Fto.Lower.Twist.closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:234:0: 'Fto.Lower.Twist.ordered_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:235:0: 'Fto.Lower.Twist.cycling_fails' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:236:0: 'Fto.Lower.Twist.ordered_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/66] Replayed Fto.Lower.TwistBall
+info: Fto/Lower/TwistBall.lean:118:0: 'Fto.Lower.Twist.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:119:0: 'Fto.Lower.Twist.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:120:0: 'Fto.Lower.Twist.excludeOriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:121:0: 'Fto.Lower.Twist.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/66] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/66] Replayed Fto.Lower.OrderSixBall
+info: Fto/Lower/OrderSixBall.lean:269:0: 'Fto.Lower.OrderSixBall.lift_at' depends on axioms: [propext, Classical.choice]
+info: Fto/Lower/OrderSixBall.lean:270:0: 'Fto.Lower.OrderSixBall.ordered_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:307:0: 'Fto.Lower.OrderSixBall.solved23' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:336:0: 'Fto.Lower.OrderSixBall.frame_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:337:0: 'Fto.Lower.OrderSixBall.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:338:0: 'Fto.Lower.OrderSixBall.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:339:0: 'Fto.Lower.OrderSixBall.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:340:0: 'Fto.Lower.OrderSixBall.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/OrderSixBall.lean:341:0: 'Fto.Lower.OrderSixBall.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/66] Replayed Fto.Lower.TwoFronts
+info: Fto/Lower/TwoFronts.lean:182:0: 'Fto.Lower.TwoFronts.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwoFronts.lean:183:0: 'Fto.Lower.TwoFronts.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwoFronts.lean:184:0: 'Fto.Lower.TwoFronts.exclude_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [57/66] Replayed Fto.Lower.TwistShell
+info: Fto/Lower/TwistShell.lean:66:0: 'Fto.Lower.Twist.layerStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistShell.lean:67:0: 'Fto.Lower.Twist.exactEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistShell.lean:68:0: 'Fto.Lower.Twist.towardStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistShell.lean:69:0: 'Fto.Lower.Twist.exactOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/66] Replayed Fto.Lower.TwistPlanes
+info: Fto/Lower/TwistPlanes.lean:250:0: 'Fto.Lower.Twist.Planes.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistPlanes.lean:251:0: 'Fto.Lower.Twist.Planes.exclude_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/66] Replayed Fto.Lower.TwistPacked8
+info: Fto/Lower/TwistPacked8.lean:343:0: 'Fto.Lower.Twist.Planes.Depth8.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/66] Replayed Fto.Lower.TwistPacked9
+info: Fto/Lower/TwistPacked9.lean:581:0: 'Fto.Lower.Twist.Planes.Depth9.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [65/66] Replayed Fto.Lower.TwistPacked10
+info: Fto/Lower/TwistPacked10.lean:1373:0: 'Fto.Lower.Twist.Planes.Depth10.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (66 jobs).
+ℹ [17/58] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/58] Replayed Fto.Lower.TwoFronts
+info: Fto/Lower/TwoFronts.lean:182:0: 'Fto.Lower.TwoFronts.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwoFronts.lean:183:0: 'Fto.Lower.TwoFronts.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwoFronts.lean:184:0: 'Fto.Lower.TwoFronts.exclude_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/58] Replayed Fto.Lower.LiftedJoin
+info: Fto/Lower/LiftedJoin.lean:65:0: 'Fto.Lower.LiftedJoin.cover' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/LiftedJoin.lean:66:0: 'Fto.Lower.LiftedJoin.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/58] Replayed Fto.Lower.LiftedFrames
+info: Fto/Lower/LiftedFrames.lean:132:0: 'Fto.Lower.LiftedFrames.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/58] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/58] Replayed Fto.Lower.MixedLift
+info: Fto/Lower/MixedLift.lean:188:0: 'Fto.Lower.MixedLift.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/58] Built Fto.Examples.LiftedZero (8.3s)
+info: Fto/Examples/LiftedZero.lean:52:0: 'Fto.Examples.LiftedZero.legal_start' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/LiftedZero.lean:53:0: 'Fto.Examples.LiftedZero.covers' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/LiftedZero.lean:54:0: 'Fto.Examples.LiftedZero.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/58] Replayed Fto.Lower.MixedPrefix
+info: Fto/Lower/MixedPrefix.lean:197:0: 'Fto.Lower.MixedPrefix.shortestPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/58] Replayed Fto.Lower.MixedCount
+info: Fto/Lower/MixedCount.lean:115:0: 'Fto.Lower.MixedCount.memRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/MixedCount.lean:116:0: 'Fto.Lower.MixedCount.sizeRange' depends on axioms: [propext, Quot.sound]
+ℹ [49/58] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/58] Replayed Fto.Lower.UniversalJoin
+info: Fto/Lower/UniversalJoin.lean:136:0: 'Fto.Lower.UniversalJoin.rightSize' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/UniversalJoin.lean:137:0: 'Fto.Lower.UniversalJoin.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [57/58] Built Fto.Lower.ThresholdCover (400ms)
+info: Fto/Lower/ThresholdCover.lean:245:0: 'Fto.Lower.ThresholdCover.familyWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/ThresholdCover.lean:246:0: 'Fto.Lower.ThresholdCover.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/ThresholdCover.lean:247:0: 'Fto.Lower.ThresholdCover.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (58 jobs).
+ℹ [14/90] Replayed Fto.Examples.OrderSix
+info: Fto/Examples/OrderSix.lean:106:0: 'Fto.Examples.OrderSix.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/90] Replayed Fto.Lower.OrderSixOrbit
+info: Fto/Lower/OrderSixOrbit.lean:17:0: 'Fto.Lower.OrderSixOrbit.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (188 jobs).
+ℹ [18/174] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/174] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/174] Replayed Fto.Lower.Mixed
+info: Fto/Lower/Mixed.lean:106:0: 'Fto.Lower.Mixed.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [36/174] Replayed Fto.Lower.Twist
+info: Fto/Lower/Twist.lean:136:0: 'Fto.Lower.Twist.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:137:0: 'Fto.Lower.Twist.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:138:0: 'Fto.Lower.Twist.address' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:139:0: 'Fto.Lower.Twist.singleton' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:140:0: 'Fto.Lower.Twist.raw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:141:0: 'Fto.Lower.Twist.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [38/174] Replayed Fto.Lower.TwistCycle
+info: Fto/Lower/TwistCycle.lean:232:0: 'Fto.Lower.Twist.flipped_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:233:0: 'Fto.Lower.Twist.closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:234:0: 'Fto.Lower.Twist.ordered_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:235:0: 'Fto.Lower.Twist.cycling_fails' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:236:0: 'Fto.Lower.Twist.ordered_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/174] Replayed Fto.Lower.TwistBall
+info: Fto/Lower/TwistBall.lean:118:0: 'Fto.Lower.Twist.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:119:0: 'Fto.Lower.Twist.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:120:0: 'Fto.Lower.Twist.excludeOriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:121:0: 'Fto.Lower.Twist.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [205/248] Replayed Fto.Examples.OrderSix
+info: Fto/Examples/OrderSix.lean:106:0: 'Fto.Examples.OrderSix.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [207/248] Replayed Fto.Lower.OrderSixOrbit
+info: Fto/Lower/OrderSixOrbit.lean:17:0: 'Fto.Lower.OrderSixOrbit.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [223/248] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [225/248] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [229/248] Replayed Fto.Examples.BodyOrbit
+info: Fto/Examples/BodyOrbit.lean:100:0: 'Fto.Examples.BodyOrbit.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [243/248] Replayed Fto.Examples.Neighbore0c2bd91d7f1238b
+info: Fto/Examples/Neighbore0c2bd91d7f1238b.lean:105:0: 'Fto.Examples.Neighbore0c2bd91d7f1238b.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [245/248] Replayed Fto.Lower.Body33
+info: Fto/Lower/Body33.lean:25:0: 'Fto.Lower.Body33.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Body33.lean:26:0: 'Fto.Lower.Body33.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (248 jobs).
+ℹ [17/76] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/76] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/76] Replayed Fto.Lower.Mixed
+info: Fto/Lower/Mixed.lean:106:0: 'Fto.Lower.Mixed.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/76] Replayed Fto.Lower.Twist
+info: Fto/Lower/Twist.lean:136:0: 'Fto.Lower.Twist.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:137:0: 'Fto.Lower.Twist.reachable' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:138:0: 'Fto.Lower.Twist.address' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:139:0: 'Fto.Lower.Twist.singleton' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Twist.lean:140:0: 'Fto.Lower.Twist.raw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Twist.lean:141:0: 'Fto.Lower.Twist.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/76] Replayed Fto.Lower.TwistCycle
+info: Fto/Lower/TwistCycle.lean:232:0: 'Fto.Lower.Twist.flipped_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:233:0: 'Fto.Lower.Twist.closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:234:0: 'Fto.Lower.Twist.ordered_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:235:0: 'Fto.Lower.Twist.cycling_fails' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/TwistCycle.lean:236:0: 'Fto.Lower.Twist.ordered_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/76] Replayed Fto.Lower.TwistBall
+info: Fto/Lower/TwistBall.lean:118:0: 'Fto.Lower.Twist.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:119:0: 'Fto.Lower.Twist.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:120:0: 'Fto.Lower.Twist.excludeOriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistBall.lean:121:0: 'Fto.Lower.Twist.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/76] Replayed Fto.Lower.TwistKey
+info: Fto/Lower/TwistKey.lean:182:0: 'Fto.Lower.TwistKey.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistKey.lean:183:0: 'Fto.Lower.TwistKey.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/76] Replayed Fto.Lower.TwistFilter
+info: Fto/Lower/TwistFilter.lean:90:0: 'Fto.Lower.Twist.Layers.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistFilter.lean:91:0: 'Fto.Lower.Twist.filter_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/76] Replayed Fto.Lower.TwistPrefix
+info: Fto/Lower/TwistPrefix.lean:140:0: 'Fto.Lower.Twist.Least.normalWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistPrefix.lean:141:0: 'Fto.Lower.Twist.least_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistPrefix.lean:142:0: 'Fto.Lower.Twist.least_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistPrefix.lean:143:0: 'Fto.Lower.Twist.Least.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/TwistPrefix.lean:144:0: 'Fto.Lower.Twist.Least.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [47/76] Replayed Fto.Lower.TwistGate
+info: Fto/Lower/TwistGate.lean:535:0: 'Fto.Lower.Twist.notSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/76] Replayed Fto.Examples.OrderSix
+info: Fto/Examples/OrderSix.lean:106:0: 'Fto.Examples.OrderSix.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/76] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/76] Replayed Fto.Examples.ConditionalMin
+info: Fto/Examples/ConditionalMin.lean:12:0: 'Fto.Examples.ConditionalMin.solved0' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/ConditionalMin.lean:17:0: 'Fto.Examples.ConditionalMin.solved1' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/ConditionalMin.lean:22:0: 'Fto.Examples.ConditionalMin.solved2' depends on axioms: [propext, Quot.sound]
+ℹ [61/76] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [73/76] Replayed Fto.Examples.SolvedRows
+info: Fto/Examples/SolvedRows.lean:127:0: 'Fto.Examples.SolvedRows.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/SolvedRows.lean:128:0: 'Fto.Examples.SolvedRows.remaining' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/SolvedRows.lean:129:0: 'Fto.Examples.SolvedRows.complete_if' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [75/76] Replayed Fto.Examples.TwistCase
+info: Fto/Examples/TwistCase.lean:82:0: 'Fto.Examples.TwistCase.twenty' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/TwistCase.lean:83:0: 'Fto.Examples.TwistCase.solved_body_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/TwistCase.lean:84:0: 'Fto.Examples.TwistCase.branch_found' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/TwistCase.lean:85:0: 'Fto.Examples.TwistCase.incumbent' depends on axioms: [propext, Quot.sound]
+info: Fto/Examples/TwistCase.lean:86:0: 'Fto.Examples.TwistCase.solved_body_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/TwistCase.lean:87:0: 'Fto.Examples.TwistCase.solved_body_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/TwistCase.lean:88:0: 'Fto.Examples.TwistCase.solved_body_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (76 jobs).
+ℹ [17/56] Replayed Fto.Lower.BodyCensus
+info: Fto/Lower/BodyCensus.lean:39:0: 'Fto.Lower.BodyCensus.bodyPopulation_value' does not depend on any axioms
+info: Fto/Lower/BodyCensus.lean:40:0: 'Fto.Lower.BodyCensus.positionPopulation_value' does not depend on any axioms
+info: Fto/Lower/BodyCensus.lean:41:0: 'Fto.Lower.BodyCensus.upper_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/56] Replayed Fto.Lower.Reverse
+info: Fto/Lower/Reverse.lean:156:0: 'Fto.Lower.seeded_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/56] Replayed Fto.Lower.Shared
+info: Fto/Lower/Shared.lean:106:0: 'Fto.Lower.Shared.of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Shared.lean:107:0: 'Fto.Lower.Shared.of_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/Shared.lean:108:0: 'Fto.Lower.Shared.graft' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Shared.lean:109:0: 'Fto.Lower.Shared.extend' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Shared.lean:110:0: 'Fto.Lower.Shared.join' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/Shared.lean:162:0: 'Fto.Lower.Shared.Example.split_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/56] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/56] Replayed Fto.Lower.SharedOrbit
+info: Fto/Lower/SharedOrbit.lean:85:0: 'Fto.Lower.Shared.transport' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/SharedOrbit.lean:86:0: 'Fto.Lower.Shared.transport_bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Lower/SharedOrbit.lean:147:0: 'Fto.Lower.Shared.OrbitExample.distinct' depends on axioms: [propext, Quot.sound]
+info: Fto/Lower/SharedOrbit.lean:148:0: 'Fto.Lower.Shared.OrbitExample.sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/56] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/56] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/56] Replayed Fto.Lower.SharedPositive
+info: Fto/Lower/SharedPositive.lean:94:0: 'Fto.Lower.SharedPositive.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/56] Replayed Fto.Lower.SharedPositiveMap
+info: Fto/Lower/SharedPositiveMap.lean:34:0: 'Fto.Lower.SharedPositive.Example.fortyEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (56 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor3842e09998eee3a3
+info: Fto/Examples/Neighbor3842e09998eee3a3.lean:105:0: 'Fto.Examples.Neighbor3842e09998eee3a3.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor6be72645292cb97d
+info: Fto/Examples/Neighbor6be72645292cb97d.lean:105:0: 'Fto.Examples.Neighbor6be72645292cb97d.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor6c3d7c538f0e759b
+info: Fto/Examples/Neighbor6c3d7c538f0e759b.lean:105:0: 'Fto.Examples.Neighbor6c3d7c538f0e759b.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor6cf22acfb9c2042b
+info: Fto/Examples/Neighbor6cf22acfb9c2042b.lean:105:0: 'Fto.Examples.Neighbor6cf22acfb9c2042b.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor6fb29eb8a85e9b9c
+info: Fto/Examples/Neighbor6fb29eb8a85e9b9c.lean:105:0: 'Fto.Examples.Neighbor6fb29eb8a85e9b9c.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighbor81bec6a29701af21
+info: Fto/Examples/Neighbor81bec6a29701af21.lean:105:0: 'Fto.Examples.Neighbor81bec6a29701af21.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighborf7d78ec829f47f00
+info: Fto/Examples/Neighborf7d78ec829f47f00.lean:105:0: 'Fto.Examples.Neighborf7d78ec829f47f00.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).
+ℹ [23/40] Replayed Fto.DiameterCertificate
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/40] Replayed Fto.FamilyCertificate
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/40] Replayed Fto.Examples.Neighborff17d794ce6222d5
+info: Fto/Examples/Neighborff17d794ce6222d5.lean:105:0: 'Fto.Examples.Neighborff17d794ce6222d5.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).

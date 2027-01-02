@@ -1,0 +1,74 @@
+{
+  "scope": "Eight actual bodies, four sampled corners each, legal random 11-turn prefixes; twelve-turn suffix searches. Fixed-prefix scope only. No global credit.",
+  "seed": 14920270101,
+  "jobs": 32,
+  "input_sha256": "e831c9875d9b09cd7b87b7bbce6b1e1686498dfbf6b7680b87b25d0f2a56d326",
+  "tables": {
+    "edge_center_pattern.bin": "d57c00cc30d0064e213b29bd22c86bfb85c0b3e4d7adbb10587fb2ebcf4483be",
+    "corner_edge_colour_pattern.bin": "b60e2a681a0f4fdb0a52b74875603fc7493841caa9a8b176c6930ba0575aa1fd",
+    "joint-dist": "286ddbc0079195eefc408a53684b452e27c56cbef0eb903e564944a137b9689b",
+    "weighted-R": "4be1ffdcbac5174c7decef245558c8b1b4443130ceabdb271f139918139f2676"
+  },
+  "mask_sha256": "cdc2c59098c0865aa456917529b788b14819fbb46b8b9b0afb8716b3ef6e8268",
+  "cap_per_target": 1000000,
+  "setup_seconds": 0.9856227919990488,
+  "search_all_runs_seconds": 4.1721661660012614,
+  "verification_and_controls_seconds": 0.27830445899962797,
+  "median_seconds": {
+    "0": 1.21474,
+    "2": 0.7667015
+  },
+  "ratio": 1.5843714926865278,
+  "verified_distinct_roots": 0,
+  "runs": [
+    {
+      "mode": 0,
+      "seconds": 1.22747,
+      "cpu_seconds": 1.22731,
+      "nodes": 3333862,
+      "mask_checks": 0,
+      "mask_cuts": 0,
+      "found": 0,
+      "exhausted": 32,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 2,
+      "seconds": 0.772649,
+      "cpu_seconds": 0.772654,
+      "nodes": 1912040,
+      "mask_checks": 433234,
+      "mask_cuts": 250724,
+      "found": 0,
+      "exhausted": 32,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 2,
+      "seconds": 0.760754,
+      "cpu_seconds": 0.760589,
+      "nodes": 1912040,
+      "mask_checks": 433234,
+      "mask_cuts": 250724,
+      "found": 0,
+      "exhausted": 32,
+      "capped": 0,
+      "hits": []
+    },
+    {
+      "mode": 0,
+      "seconds": 1.20201,
+      "cpu_seconds": 1.20174,
+      "nodes": 3333862,
+      "mask_checks": 0,
+      "mask_cuts": 0,
+      "found": 0,
+      "exhausted": 32,
+      "capped": 0,
+      "hits": []
+    }
+  ],
+  "positive_controls": 16
+}

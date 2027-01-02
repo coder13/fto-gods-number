@@ -1,0 +1,119 @@
+{
+  "corner_representatives": 51,
+  "slots": 18849600,
+  "reached": 14788336,
+  "histogram": [
+    1,
+    2,
+    10,
+    109,
+    1314,
+    15114,
+    160505,
+    1388902,
+    6516976,
+    6439908,
+    265451,
+    44
+  ],
+  "raw_mass_histogram": [
+    12,
+    192,
+    2496,
+    31248,
+    377424,
+    4345404,
+    46204260,
+    399916788,
+    1876523076,
+    1854094896,
+    76288992,
+    7212
+  ],
+  "symmetries": 288,
+  "corner_states": 11520,
+  "palette_states": 369600,
+  "physical_samples_per_depth": 100,
+  "seed": 23,
+  "sample_histograms": {
+    "5": {
+      "1": 3,
+      "2": 3,
+      "3": 22,
+      "4": 18,
+      "5": 54
+    },
+    "10": {
+      "2": 1,
+      "3": 2,
+      "5": 6,
+      "6": 21,
+      "7": 27,
+      "8": 39,
+      "9": 4
+    },
+    "15": {
+      "6": 10,
+      "7": 27,
+      "8": 41,
+      "9": 21,
+      "10": 1
+    },
+    "20": {
+      "5": 1,
+      "6": 2,
+      "7": 20,
+      "8": 43,
+      "9": 32,
+      "10": 2
+    },
+    "23": {
+      "5": 2,
+      "6": 1,
+      "7": 12,
+      "8": 47,
+      "9": 36,
+      "10": 2
+    }
+  },
+  "comparison": {
+    "5": {
+      "joint_stronger": 0,
+      "baseline_stronger": 0,
+      "equal": 100,
+      "extra_cut_at_remaining_budget": 0,
+      "combined_cut": 0
+    },
+    "10": {
+      "joint_stronger": 31,
+      "baseline_stronger": 7,
+      "equal": 62,
+      "extra_cut_at_remaining_budget": 0,
+      "combined_cut": 0
+    },
+    "15": {
+      "joint_stronger": 54,
+      "baseline_stronger": 4,
+      "equal": 42,
+      "extra_cut_at_remaining_budget": 46,
+      "combined_cut": 46
+    },
+    "20": {
+      "joint_stronger": 68,
+      "baseline_stronger": 2,
+      "equal": 30,
+      "extra_cut_at_remaining_budget": 0,
+      "combined_cut": 100
+    },
+    "23": {
+      "joint_stronger": 67,
+      "baseline_stronger": 1,
+      "equal": 32,
+      "extra_cut_at_remaining_budget": 0,
+      "combined_cut": 100
+    }
+  },
+  "comparison_scope": "Maximum of corner/one-edge/one-colour and two-edge/one-palette tables over all 576 symmetries versus joint corner/palette over both sides. Random walks, not production search.",
+  "seconds": 148.528,
+  "scope": "Exact joint projection only. Native quotient BFS and edge/descent checks; no full-state coverage or Lean proof of the table."
+}

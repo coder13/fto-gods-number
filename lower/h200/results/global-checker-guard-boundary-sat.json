@@ -1,0 +1,22 @@
+{
+  "scope": "Bounded positive-only test. No UNSAT certificate is checked.",
+  "solver_seconds_per_target": 3,
+  "results": [
+    {
+      "index": 0,
+      "status": "timeout",
+      "exit": 0,
+      "variables": 4593,
+      "clauses": 142548,
+      "seconds": 3.064
+    },
+    {
+      "index": 1,
+      "status": "timeout",
+      "exit": 0,
+      "variables": 4593,
+      "clauses": 142548,
+      "seconds": 3.077
+    }
+  ]
+}

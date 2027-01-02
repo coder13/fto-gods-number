@@ -1,0 +1,395 @@
+{
+  "03a0d24c44b4866783ee663a7866ec9ce3b404b2af66d8d95cf9291be80d1fde": {
+    "row": "indexed:654",
+    "corner": -1,
+    "entrance": [
+      11,
+      15,
+      3,
+      10
+    ]
+  },
+  "047fb407456f0f5e8f803b891e8cda9b8d9eb4d799e12dd868af9ed8494eab1f": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      7
+    ]
+  },
+  "049cb40ed39e00a87be81b5ac04915744b98914cc35c13902f7e7f479fb091f6": {
+    "row": "poolU5",
+    "corner": 7377,
+    "entrance": [
+      11,
+      15,
+      1,
+      2
+    ]
+  },
+  "11b6af6eb4225a990be154609bafdfa81d4ffa838e3602e08b9f10bc83aba349": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      11,
+      14
+    ]
+  },
+  "1834ae3f2679004ae165ba84d0e4037de11509a82fa8a6a6ca1812176b187434": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      7
+    ]
+  },
+  "238b2a52fff7696bf9b813b675109804be05c0a201742c2813fb85c86db69ad1": {
+    "row": "654",
+    "corner": 9607,
+    "entrance": [
+      15,
+      11,
+      0,
+      15
+    ]
+  },
+  "2434cef3ff0253cbfd4c506ced041769487e05aff8c1ccd935f99f6fabe7bdfa": {
+    "row": "poolU2",
+    "corner": 8113,
+    "entrance": [
+      15,
+      11,
+      5,
+      6
+    ]
+  },
+  "2828f2aad1fd1cdfd4b9c31f0ee4268e499bd921d1d3db77d2f8d5d85f3b0692": {
+    "row": "poolU5",
+    "corner": 10064,
+    "entrance": [
+      15,
+      11,
+      1,
+      0
+    ]
+  },
+  "2a9439e0264ddd5c30ea916d37594746bcecb9a7ec87adfed77e41880e6f3774": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      7
+    ]
+  },
+  "2b7b17e6d50b771de32d3ce4bfc5bf08ec14c047ababfade260d7161b2b1b080": {
+    "row": "654",
+    "corner": 9607,
+    "entrance": [
+      15,
+      11,
+      1,
+      14
+    ]
+  },
+  "36fe08236b5b3ddfc6e79b129e3933fa6dac9bf344c344742e9424fbf217478e": {
+    "row": "654",
+    "corner": 9607,
+    "entrance": [
+      11,
+      15,
+      2,
+      11
+    ]
+  },
+  "4356f9b8cb357d5dd52d093c3fdf743365f02acc38b0fe9eff82489a8faf819c": {
+    "row": "poolU5",
+    "corner": 2859,
+    "entrance": [
+      15,
+      11,
+      1,
+      0
+    ]
+  },
+  "44007c4b20ae8b39251157639466f7d5a69997aadc4e6de94ecdd2e217e5f078": {
+    "row": "poolU2",
+    "corner": 11330,
+    "entrance": [
+      15,
+      11,
+      1,
+      4
+    ]
+  },
+  "46c54c77860763f546d39a1307aaf655d1696a2d594c7b89ec172df513b86c86": {
+    "row": "poolU5",
+    "corner": 3247,
+    "entrance": [
+      11,
+      15,
+      2,
+      1
+    ]
+  },
+  "526d130cba38345ed434800485cffec664cd08913dfef3bf5c46b695efa18bc3": {
+    "row": "indexed:654",
+    "corner": -1,
+    "entrance": [
+      11,
+      0,
+      7
+    ]
+  },
+  "5430f59b6303dc2d81f84dfa67d2d48480f5450427b1a38ba12a3562ff1aa171": {
+    "row": "poolU5",
+    "corner": 3247,
+    "entrance": [
+      15,
+      11,
+      1,
+      0
+    ]
+  },
+  "63fca9a86169cc8c186eef9587934e522da0209409f251b5825b297800e670e1": {
+    "row": "185",
+    "corner": 5522,
+    "entrance": [
+      11,
+      15,
+      2,
+      0
+    ]
+  },
+  "6a877da2aa7a19eae4d0e2b9ad8aff50acde0f52557e67e2693322acc3210e9f": {
+    "row": "indexed:232",
+    "corner": -1,
+    "entrance": [
+      11,
+      15,
+      2,
+      8
+    ]
+  },
+  "7458196a1ed063757138e435fbf80a6e3137595f47fd3018dfa0b49fbb19dba3": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      11,
+      14
+    ]
+  },
+  "77e061bc8d24db743a65d579974bcba2762cc683a4f10eab41e8c0949b80280a": {
+    "row": "poolU5",
+    "corner": 9921,
+    "entrance": [
+      15,
+      11,
+      0,
+      1
+    ]
+  },
+  "822202d072f9f1e89376666bc403e389f264a22b319e618108c47341865601bd": {
+    "row": "indexed:654",
+    "corner": -1,
+    "entrance": [
+      11,
+      15,
+      4,
+      13
+    ]
+  },
+  "888d11524051e3c9cba66dfdbc7f0f5ee4b42324fdee973477b21b2246827b6a": {
+    "row": "202",
+    "corner": 10517,
+    "entrance": [
+      15,
+      3,
+      12
+    ]
+  },
+  "9264e6cc4d8a18a693279bff34489467fdfbeed61ece3806f909fd4b3f006b89": {
+    "row": "241",
+    "corner": 3038,
+    "entrance": [
+      7
+    ]
+  },
+  "9b24435321b50990d2f4290d5668dc127ea63b39df41363ad75430ad2ddda299": {
+    "row": "poolU5",
+    "corner": 3247,
+    "entrance": [
+      15,
+      11,
+      0,
+      1
+    ]
+  },
+  "ae02f490d92f0b492cfc3ece2008618e7181f17cc4b86653c89ea088f0544713": {
+    "row": "poolU2",
+    "corner": 8113,
+    "entrance": [
+      15,
+      11,
+      1,
+      4
+    ]
+  },
+  "b0eb1756acfbf87c78fcd94f93ab8852e9e4a5ca9a8a9b467e36a68d06d17a56": {
+    "row": "647",
+    "corner": 6801,
+    "entrance": [
+      15,
+      11,
+      0,
+      7
+    ]
+  },
+  "b31b23ab1d75321c760f704ef31e98a081f28ce76b1a766b38d5d641d3e4dda2": {
+    "row": "indexed:241",
+    "corner": -1,
+    "entrance": [
+      7
+    ]
+  },
+  "baf598f38c5d3ff339f6925d21afd03a8a9f939e3af4c7afcb780d2ceaae4c07": {
+    "row": "190",
+    "corner": 7300,
+    "entrance": [
+      12,
+      14,
+      4,
+      6
+    ]
+  },
+  "bc7ba23a0c35af2eac131f414b5ff30748071971b924dde0feb534bb8364d3a7": {
+    "row": "poolU5",
+    "corner": 3247,
+    "entrance": [
+      11,
+      15,
+      1,
+      2
+    ]
+  },
+  "bcdd006766d833a7e65cadaa795f7506230968639e38dfaeb9ff4dd7d2ba7f3e": {
+    "row": "647",
+    "corner": 6309,
+    "entrance": [
+      11,
+      15,
+      2,
+      3
+    ]
+  },
+  "bf0883846d707fefd26effc12c261f85155d1275056cb0b5a2f824270663fe07": {
+    "row": "indexed:647",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      1,
+      6
+    ]
+  },
+  "d04caced4643e4d1e05227946d825264f86c08298102834e154c991b1831203c": {
+    "row": "indexed:185",
+    "corner": -1,
+    "entrance": [
+      11,
+      15,
+      2,
+      0
+    ]
+  },
+  "d2728532ae7b693b1c197e40dd44885a45cc8b2b25a3229e2c385dde8e437964": {
+    "row": "poolU5",
+    "corner": 3643,
+    "entrance": [
+      11,
+      15,
+      1,
+      2
+    ]
+  },
+  "d86bfe1b48cedf47705cfc6d4a8f78a9d27ff9f275ad8eacf792dff6f151b5e1": {
+    "row": "poolU2",
+    "corner": 8113,
+    "entrance": [
+      11,
+      15,
+      2,
+      4
+    ]
+  },
+  "dbacc309e05495ce44ac56cbcc42b6525480694c096dc54f200845cbf1bb8299": {
+    "row": "indexed:647",
+    "corner": -1,
+    "entrance": [
+      11,
+      15,
+      2,
+      3
+    ]
+  },
+  "df7f3b1d934d7f65700d4ed0dd87e8832515b87e009b502784968b874a135982": {
+    "row": "poolU5",
+    "corner": 568,
+    "entrance": [
+      15,
+      11,
+      0,
+      1
+    ]
+  },
+  "e3541c7a024a2476f514c50aff6a31d6beeaf42c194ccb0b904c13f4b22c5aaa": {
+    "row": "poolU5",
+    "corner": 568,
+    "entrance": [
+      11,
+      15,
+      1,
+      2
+    ]
+  },
+  "e4cf9f00c01a271e58f635ca3c8d1653fc3e31c5578176d69371a3f557927f62": {
+    "row": "176",
+    "corner": 3384,
+    "entrance": [
+      11,
+      15,
+      1,
+      0
+    ]
+  },
+  "f04aed21935689b90d15472b3e2bb29c085db9f1f0729335a7f2ce5de01c958d": {
+    "row": "indexed:557",
+    "corner": -1,
+    "entrance": [
+      0
+    ]
+  },
+  "f18ff3bc23d01460c2a91d2ddce07c8e2dd2116593dda977c6803cf349f15936": {
+    "row": "indexed:557",
+    "corner": -1,
+    "entrance": [
+      7
+    ]
+  },
+  "f78b85f2bd721fc4c9e0e65454dd044d80145ffcf0bd559bf9d2be94bf56c0b8": {
+    "row": "indexed:232",
+    "corner": -1,
+    "entrance": [
+      15,
+      11,
+      1,
+      10
+    ]
+  },
+  "f9d80b1cf3812d094e8b52068e2fe8150cb3a4ead8a387379539b848c6ed540c": {
+    "row": "654",
+    "corner": 9607,
+    "entrance": [
+      11,
+      15,
+      1,
+      14
+    ]
+  }
+}

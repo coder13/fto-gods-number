@@ -1,0 +1,10 @@
+{
+  "shallow_tuples": 19456,
+  "shallow_distinct": 6069,
+  "shallow_by_price": {
+    "3": 477,
+    "4": 5592
+  },
+  "frozen_uncompressed_sha256": "f113ad657f95d36ebc45a8a61af53ead6297fdca12a7610e58d0cf040187c514",
+  "result": "Independent literal enumeration agrees through price four."
+}

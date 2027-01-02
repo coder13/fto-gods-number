@@ -21,7 +21,7 @@
 // exclusively for its machine-readable per-slot counts.
 macro_rules! progress {
     ($($arg:tt)*) => {
-        if matches!(std::env::args().nth(1).as_deref(), Some("--finish" | "--point-replay" | "--probe31")) {
+        if matches!(std::env::args().nth(1).as_deref(), Some("--finish" | "--point-replay" | "--probe31" | "--repair-replay" | "--rare-replay")) {
             eprintln!($($arg)*)
         } else {
             println!($($arg)*)
@@ -1094,8 +1094,20 @@ mod transfer;
 mod transport;
 fn main() {
     match std::env::args().nth(1).as_deref() {
+        Some("--fmc31") => return transfer::repair_replay::fmc31::run(),
         Some("--point-replay") => return transfer::point_replay::run(),
         Some("--probe31") => return transfer::probe31::run(),
+        Some("--repair-replay" | "--rare-replay") => return transfer::repair_replay::run(),
+        Some("--centre-map") => {
+            // Same pullback as repair_replay::start. One permutation of
+            // opposite centre sites per corner arrangement, in index order.
+            use std::io::Write;
+            let mut out = std::fs::File::create_new(std::env::args().nth(2).unwrap()).unwrap();
+            for p in transfer::corner_inverse(space()) {
+                out.write_all(&inverse(p)).unwrap();
+            }
+            return;
+        }
         Some("--finish") => return transfer::uniform_finish::run(),
         Some("--transfer" | "--transport" | "--partial" | "--lazy" | "--spatial") => {
             return transfer::run()

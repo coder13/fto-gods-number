@@ -1,0 +1,53 @@
+{
+  "snapshot_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "width": 6,
+  "initial": 2020,
+  "new": 241,
+  "covered": 2261,
+  "uncovered": 9259,
+  "rounds": [
+    {
+      "round": 1,
+      "sources": 2020,
+      "new": 213,
+      "total": 2233,
+      "native_wall_seconds": 1.29050137498416,
+      "native_cpu_seconds": 1.2605229999999998,
+      "replay_seconds": 0.009733416954986751,
+      "summary": "sources 2020 windows 242382 candidates 14625578 body_matches 245007 novel_occurrences 825 unique 213"
+    },
+    {
+      "round": 2,
+      "sources": 213,
+      "new": 24,
+      "total": 2257,
+      "native_wall_seconds": 0.44949829194229096,
+      "native_cpu_seconds": 0.44514200000000004,
+      "replay_seconds": 0.0012384159490466118,
+      "summary": "sources 213 windows 25629 candidates 1520836 body_matches 28057 novel_occurrences 91 unique 24"
+    },
+    {
+      "round": 3,
+      "sources": 24,
+      "new": 4,
+      "total": 2261,
+      "native_wall_seconds": 0.3047347089741379,
+      "native_cpu_seconds": 0.30233399999999994,
+      "replay_seconds": 0.00035316694993525743,
+      "summary": "sources 24 windows 2928 candidates 161942 body_matches 3286 novel_occurrences 21 unique 4"
+    },
+    {
+      "round": 4,
+      "sources": 4,
+      "new": 0,
+      "total": 2261,
+      "native_wall_seconds": 0.29372291604522616,
+      "native_cpu_seconds": 0.2913930000000002,
+      "replay_seconds": 9.887490887194872e-05,
+      "summary": "sources 4 windows 480 candidates 35966 body_matches 534 novel_occurrences 0 unique 0"
+    }
+  ],
+  "added_sha256": "eb91b60ab5f9018cba4ebac6a76fc05f6bdbde24decce4c26f7b746476c8dce8",
+  "total_wall_seconds": 2.360388624947518,
+  "scope": "One body, positive-only. All additions replayed in both models. No live-inventory overlap check or global proof credit."
+}

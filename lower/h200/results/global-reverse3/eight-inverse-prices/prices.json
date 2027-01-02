@@ -1,0 +1,152 @@
+[
+  {
+    "first": "2",
+    "direction": "inverse",
+    "routes": 1095,
+    "products": 516349901,
+    "probes": 6366376,
+    "allocations": 29565,
+    "over_budget": 6249,
+    "sha256": "4482bfa0c9c8c0151a64600db71ccd78baae65dacb176ca00e78c49fb2b232d0"
+  },
+  {
+    "first": "5",
+    "direction": "inverse",
+    "routes": 1169,
+    "products": 607915254,
+    "probes": 7170395,
+    "allocations": 31527,
+    "over_budget": 5262,
+    "sha256": "cbe3c4237260a767ba12c9a7123c064389be83ab1a89488abb3cc926519782d0"
+  },
+  {
+    "first": "b",
+    "direction": "inverse",
+    "routes": 1273,
+    "products": 709367907,
+    "probes": 7813302,
+    "allocations": 34317,
+    "over_budget": 6182,
+    "sha256": "1a915aff3d7da38ad35c378bea4ad3d184598f05cd9af70a03a89766be5ebcdf"
+  },
+  {
+    "first": "f",
+    "direction": "inverse",
+    "routes": 1338,
+    "products": 689460658,
+    "probes": 8097001,
+    "allocations": 36108,
+    "over_budget": 7033,
+    "sha256": "26e688955de6b18a3c881fbe1f1e6507a5ea035099a5403e4073edec7265fb84"
+  },
+  {
+    "first": "4",
+    "direction": "inverse",
+    "routes": 1465,
+    "products": 722400597,
+    "probes": 8821398,
+    "allocations": 39537,
+    "over_budget": 6881,
+    "sha256": "1b63c1a465d218359074058b2886288e47eb2a1d0f9b8631549f83138e00338a"
+  },
+  {
+    "first": "7",
+    "direction": "inverse",
+    "routes": 1453,
+    "products": 857748425,
+    "probes": 9098076,
+    "allocations": 39159,
+    "over_budget": 7229,
+    "sha256": "19893ce7670314e073fdedde07d5105a6841ab6c937297a74a36665f17242bb5"
+  },
+  {
+    "first": "0",
+    "direction": "inverse",
+    "routes": 1587,
+    "products": 807655630,
+    "probes": 9382400,
+    "allocations": 42849,
+    "over_budget": 8293,
+    "sha256": "2faa951657a7e781735c6ba84817df8e0f6154f3995135cb94cb1d3a795dd1d4"
+  },
+  {
+    "first": "e",
+    "direction": "inverse",
+    "routes": 1497,
+    "products": 909464425,
+    "probes": 9676219,
+    "allocations": 40275,
+    "over_budget": 7310,
+    "sha256": "f6f73dda120b6542ae879bc2e8affc5bfa380c2c3379509810ca3bde70040426"
+  },
+  {
+    "first": "9",
+    "direction": "inverse",
+    "routes": 1686,
+    "products": 866333566,
+    "probes": 10226351,
+    "allocations": 45486,
+    "over_budget": 8639,
+    "sha256": "846c50a3b84350293c61ec90f67a7f2685614932df73f76da789701824be50ee"
+  },
+  {
+    "first": "1",
+    "direction": "inverse",
+    "routes": 1852,
+    "products": 929748246,
+    "probes": 11054655,
+    "allocations": 49950,
+    "over_budget": 9978,
+    "sha256": "f2faf0c75c6c1c9b85458deef375b76f76b7012d8f70966a9a4f4953fb2acdda"
+  },
+  {
+    "first": "6",
+    "direction": "inverse",
+    "routes": 1631,
+    "products": 1296742011,
+    "probes": 11664161,
+    "allocations": 43875,
+    "over_budget": 7340,
+    "sha256": "d2ea786e67e280201f0e15394e525f902be0ce9a28b0eca238ceb8261e279eb3"
+  },
+  {
+    "first": "a",
+    "direction": "inverse",
+    "routes": 1995,
+    "products": 1128881483,
+    "probes": 12680545,
+    "allocations": 53721,
+    "over_budget": 9050,
+    "sha256": "71e56da7f194927038cf0a0c8356e7daa53356a2f4dbbaa949193c57ebdbb469"
+  },
+  {
+    "first": "d",
+    "direction": "inverse",
+    "routes": 2115,
+    "products": 1224878488,
+    "probes": 13072600,
+    "allocations": 56889,
+    "over_budget": 11032,
+    "sha256": "49c952ce807836733032e2a4f005238475584655ceaeeaac1436b1255d9951b9"
+  },
+  {
+    "first": "8",
+    "direction": "inverse",
+    "routes": 2425,
+    "products": 1289678822,
+    "probes": 14500204,
+    "allocations": 65331,
+    "over_budget": 12087,
+    "sha256": "3126dc2069bcf16d440763f7f8e95325e92782f28227f678bf9c4b7ea1e6b766"
+  },
+  {
+    "first": "c",
+    "direction": "inverse",
+    "routes": 2561,
+    "products": 1964565796,
+    "probes": 17357008,
+    "allocations": 68409,
+    "over_budget": 12533,
+    "sha256": "505048790c05698a4cd43d9229f2940e4695b3233a42191cd3cdad87d2ee7910"
+  }
+]

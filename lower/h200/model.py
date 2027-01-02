@@ -165,3 +165,21 @@ def close_corners(base, covered):
             require(y in corner_tree(), 'stabilizer image')
             out.add(y.hex())
     return out
+
+
+@lru_cache(None)
+def seconds(base):
+    """After reducing to first turn 0, take orbits fixing that turn."""
+    group, first = stabilizer(base)
+    require(first == (0,), 'pair mode needs a transitive first move action')
+    reps = set()
+    for p,c in group:
+        inv = bytes(p.index(i) for i in identity)
+        t = tuple(moves.index(step(inv, step(m,p))) for m in moves)
+        if t[0] == 0:
+            require(t[8] == 8, 'inverse mismatch')
+            reps.add(t)
+    # Same-face pairs collapse to one turn or the empty word.
+    out = tuple(sorted({min(t[m] for t in reps) for m in range(16) if m%8}))
+    require({t[m] for m in out for t in reps} == set(range(16))-{0,8}, 'pair coverage')
+    return out

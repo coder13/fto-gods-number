@@ -1,0 +1,6 @@
+{
+  "prior_sha256": "6581bad3d5289c515bd4f754b57fa53719c0f8ca4c9c6bc2ce8739c3893d9da2",
+  "delta_sha256": "e80563587ad0de24c129386ec99719bd06e2d5c9c426f8dac2d51e21703de885",
+  "reconstructed_sha256": "62fe2099d604286021ce1ee5036e64594abfbdca8799134be5fc57fbe4e0f9fd",
+  "source": "data/experiments/month/body6/total-11439.tsv"
+}

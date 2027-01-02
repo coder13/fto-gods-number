@@ -1,0 +1,195 @@
+{
+  "scope": "One free edge and one named palette; all opposite palettes and corners; 12 frames, all locally reduced \u22648 base openings, deterministic \u22643 edge bridge, two checkerboard runs.",
+  "per_frame_wall_seconds": [
+    69.932393708,
+    90.91809833299885,
+    101.51497179199941,
+    109.6052378330005,
+    93.81939704199976,
+    103.35338879099982,
+    94.74563466699874,
+    116.94877974999872,
+    119.55474945899914,
+    93.78039245900072,
+    122.71061924999958,
+    103.77447520799979
+  ],
+  "total_frame_wall_seconds": 1220.658138291995,
+  "merge_wall_seconds": 42.000333,
+  "verify_wall_seconds": 26.469333041999562,
+  "compare_wall_seconds": 7.4705837500005146,
+  "palette_stats_wall_seconds": 7.049807790999694,
+  "finalize_wall_seconds": 16.215423624998948,
+  "union_hist": [
+    2812271166,
+    1035159418,
+    316731578,
+    93629838
+  ],
+  "comparison": {
+    "bytes": 1064448000,
+    "matrix": [
+      [
+        2812271166,
+        733662021,
+        199917971,
+        54775889
+      ],
+      [
+        0,
+        301497397,
+        19108545,
+        5294163
+      ],
+      [
+        0,
+        0,
+        97705062,
+        1871344
+      ],
+      [
+        0,
+        0,
+        0,
+        31688442
+      ]
+    ],
+    "seconds": 7.464022
+  },
+  "palette_stats": {
+    "palettes": 369600,
+    "corners_each": 11520,
+    "thresholds": {
+      "21": {
+        "min": 118,
+        "p10": 189,
+        "median": 240,
+        "p90": 329,
+        "max": 2497,
+        "zero_palettes": 0,
+        "full_palettes": 0,
+        "sum": 93629838,
+        "new_sum": 61941396,
+        "worst": [
+          {
+            "palette_index": 304893,
+            "base": 33,
+            "union": 118,
+            "new": 85
+          },
+          {
+            "palette_index": 190189,
+            "base": 37,
+            "union": 120,
+            "new": 83
+          },
+          {
+            "palette_index": 311700,
+            "base": 45,
+            "union": 120,
+            "new": 75
+          },
+          {
+            "palette_index": 110384,
+            "base": 38,
+            "union": 121,
+            "new": 83
+          },
+          {
+            "palette_index": 261732,
+            "base": 41,
+            "union": 123,
+            "new": 82
+          }
+        ]
+      },
+      "22": {
+        "min": 650,
+        "p10": 906,
+        "median": 1077,
+        "p90": 1351,
+        "max": 4807,
+        "zero_palettes": 0,
+        "full_palettes": 0,
+        "sum": 410361416,
+        "new_sum": 279096568,
+        "worst": [
+          {
+            "palette_index": 312929,
+            "base": 221,
+            "union": 650,
+            "new": 429
+          },
+          {
+            "palette_index": 217723,
+            "base": 215,
+            "union": 672,
+            "new": 457
+          },
+          {
+            "palette_index": 312925,
+            "base": 207,
+            "union": 679,
+            "new": 472
+          },
+          {
+            "palette_index": 311700,
+            "base": 224,
+            "union": 683,
+            "new": 459
+          },
+          {
+            "palette_index": 304893,
+            "base": 179,
+            "union": 687,
+            "new": 508
+          }
+        ]
+      },
+      "23": {
+        "min": 2819,
+        "p10": 3440,
+        "median": 3854,
+        "p90": 4455,
+        "max": 7814,
+        "zero_palettes": 0,
+        "full_palettes": 0,
+        "sum": 1445520834,
+        "new_sum": 988355881,
+        "worst": [
+          {
+            "palette_index": 312929,
+            "base": 871,
+            "union": 2819,
+            "new": 1948
+          },
+          {
+            "palette_index": 304893,
+            "base": 809,
+            "union": 2850,
+            "new": 2041
+          },
+          {
+            "palette_index": 97616,
+            "base": 838,
+            "union": 2866,
+            "new": 2028
+          },
+          {
+            "palette_index": 217723,
+            "base": 851,
+            "union": 2882,
+            "new": 2031
+          },
+          {
+            "palette_index": 311943,
+            "base": 856,
+            "union": 2883,
+            "new": 2027
+          }
+        ]
+      }
+    }
+  },
+  "limits": "No full-slice proof, global novelty, or GPU completion estimate. The actual fixed palette has trivial stabilizer within its side, so no nonidentity paired symmetry transports the bucket within this same named slice."
+}

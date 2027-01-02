@@ -1,0 +1,11 @@
+{
+  "sources": 766,
+  "ideals": 18293,
+  "nonprefix_ideals": 922,
+  "attempts": 14752,
+  "added": 11057,
+  "bodies": 10402,
+  "witness_sha256": "3a3b6a9ee48f5b932885e9f24da3235329b39d401c1945baa19a6a8dc534635c",
+  "seconds": 6.272932125022635,
+  "scope": "Vs interior, shortlex, boundary-extension and source baseline. No global credit."
+}

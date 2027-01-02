@@ -1,0 +1,2 @@
+rules 993339 sufficient 903417 free 1683 prepared 1.68442
+active 141879 positive 136878 whole 1635 half 1635 boxes 651237 joint 4536 longest 2 peak 83 branches 31734 empty 324 single 584319513918528 total 592223213009664 elapsed 12.121

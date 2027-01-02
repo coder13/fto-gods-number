@@ -1,0 +1,21 @@
+{
+  "1ffa49e12eaeb7c98d4bf2cc4ee9b16185e2c65f0fac178a367f0ad39dff98f0": "neighbor-wave129/16:9496:entrance=(13, 1)",
+  "329a559a36bd287e4b90f4d71ff39736fe101e66acd47c35ed9ef6242dcc20f1": "neighbor-wave130/39:10730:entrance=(5,)",
+  "383b0cb1ad0651e8e2c1cbf6850c0cbd5ec46d3f5cc0f58b61784041c4c0bd11": "neighbor-wave130/39:9876:entrance=(5,)",
+  "3a8909c0ef5e67808c36e702d7f46b92540d821913bd8da49393684b1c578874": "neighbor-wave130/39:6290:entrance=(5,)",
+  "505892ad6e524e9885b8401929094595eb1080a9a7babf9f75a03ffbd2c7b149": "neighbor-wave130/39:9492:entrance=(5,)",
+  "511e66df31bfb7279e96a78be79e18dfca7f991191fccbc9d13ee01b23c0a61a": "neighbor-wave130/39:9500:entrance=(5,)",
+  "6642ca88fc6b80bacf40b744b2dfb5029f6573541640cdfa999c9c35fa81a2a8": "round72_hits.tsv:164:5308",
+  "7e0fd04f2899aca021e65afb2b2adb827f8eb4e6ead427a83accb479632628d8": "neighbor-wave130/39:863:entrance=(5,)",
+  "9d339cda954e8ff2717506702daabfdcd2c27f5ad136d5eb70722d63dbcf7e67": "round100_hits.tsv:164:8608",
+  "a31e0453f537a9a6a04620639e8ebee3365bd33d85dfcea5685114d9a4b36c03": "neighbor-wave130/39:3830:entrance=(5,)",
+  "a7a868476903c87ee6604ce0dc136095c0cee1a7937bcf968d6689a0ddc68be9": "round72_hits.tsv:164:1038",
+  "af3bce8c63407661a665b161840d9b54864c5814ad830312e19f7dd24e2b0705": "neighbor-wave130/39:1227:entrance=(5,)",
+  "b35c93626c8c43ffefc152523c5f29e2c6bcfaf44718d93a45d3b7b7359afcf0": "neighbor-wave129/16:1909:entrance=(13, 1)",
+  "b569375524cd601a8c3624d9f322967ebb2df6183d903667ef6525262da7db75": "neighbor-wave130/39:11515:entrance=(5,)",
+  "bed24bd590aa369ef8a10bf1fcf2f68cfd83a57eaf9613ed96a5d7c082f49196": "round72_hits.tsv:164:74",
+  "d356e9c5e34f047a0c3ac212764b5c424c55b9c8255a0e8abf51358dcacaf402": "neighbor-wave130/39:5584:entrance=(5,)",
+  "f04ff9821ea861491a734dea528100daef1c24d59565e5158befb9bf80e417ad": "round100_hits.tsv:164:1851",
+  "fb8d92d08a2c6fbeb9140daf26a16973d69d7dd77932c8d969650efff833244d": "round100_hits.tsv:164:1756",
+  "fc6edfa35243ecb9eb3315feb8a022b86d853d54d753207abb53040a66fce534": "neighbor-wave130/39:10551:entrance=(5,)"
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Bounded positive-only indexed body join. Hash hits are checked against full projected bodies and solutions dual-replayed.",
+  "bank_sha256": "a7cf81b51023470ec01e51d34912a747edc1e6c28ec5da93af291bdfb0581945",
+  "remaining_sha256": "f3e120d2c44a35d0c17a2bead495c87c28d1f3fb2564ecd558440e82adbb83c0",
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "forward": 4,
+  "reverse": 5,
+  "pending": 72,
+  "indexed_bodies": 663,
+  "known": 12535,
+  "native": {
+    "forward_nodes": 37665,
+    "reverse_nodes": 322844535,
+    "records": 21695040,
+    "hash_matches": 0,
+    "setup_seconds": 1.3637184169983811,
+    "total_seconds": 108.0190211249992
+  },
+  "exact_body_routes": 0,
+  "source_hits": 0,
+  "solved": 0,
+  "remaining": 72,
+  "offers_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "total_seconds": 112.02745320800022
+}

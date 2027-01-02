@@ -1,0 +1,24 @@
+{
+  "input_sha256": "b7666a90ebcbf5777163d7056424f488ce6968800197636cf935005d43690b9f",
+  "bank_sha256": "6581bad3d5289c515bd4f754b57fa53719c0f8ca4c9c6bc2ce8739c3893d9da2",
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "indexed_gaps": 115,
+  "verified": 115,
+  "source_counts": {
+    "join": 114,
+    "archive": 1
+  },
+  "length_histogram": {
+    "21": 1,
+    "23": 94,
+    "22": 19,
+    "20": 1
+  },
+  "archive_sources": {
+    "1293": [
+      "wave_direct.tsv",
+      "wave_gaps.tsv"
+    ]
+  },
+  "scope": "Original indexed row 307 gaps only. All 115 dual replayed. Other corners in the fixed body are outside this certificate."
+}

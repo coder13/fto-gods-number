@@ -1,0 +1,140 @@
+{
+  "common_corner_setup_s": 0.0595052499556914,
+  "pipeline": {
+    "wall_s": 0.1429984160931781,
+    "merge_s": 0.0013664659345522523,
+    "verification_s": 0.02647266013082117,
+    "hash_s": 0.001555709051899612,
+    "bodies": 1180,
+    "seen": 1180,
+    "proven": 732,
+    "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+    "increments": [
+      [
+        "0000-0",
+        0
+      ],
+      [
+        "0000-1",
+        129
+      ],
+      [
+        "0000-2",
+        129
+      ],
+      [
+        "0000-3",
+        108
+      ],
+      [
+        "0001-0",
+        0
+      ],
+      [
+        "0001-1",
+        129
+      ],
+      [
+        "0001-2",
+        129
+      ],
+      [
+        "0001-3",
+        108
+      ]
+    ]
+  },
+  "serial": {
+    "wall_s": 0.028763665934093297,
+    "merge_s": 0.0011612892849370837,
+    "verification_s": 0.02534433570690453,
+    "hash_s": 0.0014154589734971523,
+    "bodies": 1180,
+    "seen": 1180,
+    "proven": 732,
+    "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+    "increments": [
+      [
+        "0000-0",
+        0
+      ],
+      [
+        "0000-1",
+        129
+      ],
+      [
+        "0000-2",
+        129
+      ],
+      [
+        "0000-3",
+        108
+      ],
+      [
+        "0001-0",
+        0
+      ],
+      [
+        "0001-1",
+        129
+      ],
+      [
+        "0001-2",
+        129
+      ],
+      [
+        "0001-3",
+        108
+      ]
+    ]
+  },
+  "reverse": {
+    "wall_s": 0.02814895799383521,
+    "merge_s": 0.0011353897862136364,
+    "verification_s": 0.024857193347997963,
+    "hash_s": 0.0014507499290630221,
+    "bodies": 1180,
+    "seen": 1180,
+    "proven": 732,
+    "digest": "643eec97d73232e8519d2d5647825f983ef09885f3bc58d0ff2ba67ad11b927e",
+    "increments": [
+      [
+        "0001-3",
+        129
+      ],
+      [
+        "0001-2",
+        129
+      ],
+      [
+        "0001-1",
+        108
+      ],
+      [
+        "0001-0",
+        0
+      ],
+      [
+        "0000-3",
+        129
+      ],
+      [
+        "0000-2",
+        129
+      ],
+      [
+        "0000-1",
+        108
+      ],
+      [
+        "0000-0",
+        0
+      ]
+    ]
+  },
+  "speedup": 0.43588798964500264,
+  "repeated_source_new_bits": 0,
+  "reverse_equal": true,
+  "global_masks_equal": true,
+  "scope": "Frozen finite target-format receipts. Includes decompression, merge, dual replay and mask hashing; excludes upstream generation and file output. CPU only."
+}

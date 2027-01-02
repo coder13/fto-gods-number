@@ -1,0 +1,11 @@
+Wed Dec 30 10:37:44 MST 2026
+ring 1 keys [0,369600) budget 22 input 118901155
+depth 0 covered 37158609 open 81742546 possible 118901155 cpu_checked 5184 seconds 4.95357
+depth 1 covered 23187741 open 58554805 possible 58649406 cpu_checked 1920 seconds 1.54736
+depth 2 covered 36680514 open 21874291 possible 254788764 cpu_checked 5184 seconds 23.4408
+depth 3 covered 15872978 open 6001313 possible 699191154 cpu_checked 5184 seconds 62.8608
+depth 4 covered 4480937 open 1520376 possible 1207285116 cpu_checked 5184 seconds 95.6415
+depth 5 covered 1268235 open 252141 possible 2194050906 cpu_checked 5184 seconds 147.145
+./jump/repair jump/words.bin jump/ring1.brf 0 5 jump/ring1.5.brf 64  335.64s user 1.14s system 99% cpu 5:37.55 total
+rc=0
+Wed Dec 30 10:43:22 MST 2026

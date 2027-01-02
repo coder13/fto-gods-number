@@ -1,0 +1,26 @@
+{
+  "depth": 4,
+  "source_bodies": 112,
+  "owners": [
+    "6576"
+  ],
+  "paths": [
+    {
+      "depth": 1,
+      "owner": "6576",
+      "count": 1
+    },
+    {
+      "depth": 3,
+      "owner": "6576",
+      "count": 2
+    },
+    {
+      "depth": 4,
+      "owner": "6576",
+      "count": 4
+    }
+  ],
+  "seconds": 0.142,
+  "scope": "Oriented body matches to the frozen full-body bundle and 6576, modulo project symmetry."
+}

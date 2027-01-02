@@ -1,0 +1,20 @@
+{
+  "side": 0,
+  "body": "23201e191c1a1b21221d181f24242425252526262627282a272b282929292a272b2a2b28",
+  "palette": "27282a272b282a272b2a2b28",
+  "palette_stabilizer": 1,
+  "source_edge_orbit": 1,
+  "even_edge_permutations": 239500800,
+  "edge_bucket_orbits": 239500800,
+  "fixed_count_histogram": {
+    "239500800": 1
+  },
+  "elements": [
+    {
+      "group_index": 0,
+      "fixed_even_edges": 239500800,
+      "edge_image": "b8614239a507"
+    }
+  ],
+  "scope": "Edge buckets within this fixed named palette, under its paired-symmetry stabilizer. Assumes the legal census permits every even edge permutation. This counts bucket orbits, not solved states or completion time."
+}

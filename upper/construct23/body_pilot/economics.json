@@ -1,0 +1,23 @@
+{
+  "source_stage_seconds": 5421.018,
+  "transfer_seconds": [
+    2.38,
+    2.26,
+    2.42,
+    2.28
+  ],
+  "certificate_and_replay_seconds": [
+    171.43,
+    207.45,
+    181.43,
+    203.12
+  ],
+  "incremental_stage_seconds": 772.77,
+  "serial_stage_sum_seconds": 6193.788,
+  "neighbor_states": 21440,
+  "source_states": 11520,
+  "total_states": 32960,
+  "incremental_states_per_second": 27.744,
+  "source_inclusive_states_per_second": 5.321,
+  "scope": "Measured stage sum, excluding preparation, manual work, failed initial Lean builds and shared calibration allocation. Source construction charged once."
+}

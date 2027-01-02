@@ -1,0 +1,12 @@
+{
+  "depth": 4,
+  "unpruned_targets": 151,
+  "native_targets": 151,
+  "native_stats": {
+    "nodes": 37665,
+    "matches": 150,
+    "setup_seconds": 0.7572734999994282,
+    "total_seconds": 0.9291547919983714
+  },
+  "scope": "Shallow projected endpoint equality, not global completeness."
+}

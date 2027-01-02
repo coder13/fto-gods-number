@@ -1,0 +1,38 @@
+{
+  "paired_32": {
+    "21": {
+      "two": 6719,
+      "eight": 12791,
+      "added": 6072,
+      "lost": 0,
+      "cheaper_on_existing": 132,
+      "denominator": 368640,
+      "remaining": 355849,
+      "complete": 0,
+      "min_per_palette": 14,
+      "max_per_palette": 1521
+    },
+    "23": {
+      "two": 60540,
+      "eight": 118552,
+      "added": 58012,
+      "lost": 0,
+      "cheaper_on_existing": 5352,
+      "denominator": 368640,
+      "remaining": 250088,
+      "complete": 0,
+      "min_per_palette": 390,
+      "max_per_palette": 8222
+    }
+  },
+  "sample256": {
+    "denominator": 2949120,
+    "states21": 45381,
+    "states23": 466251,
+    "remaining23": 2482869,
+    "chosen_left_triples": 7565,
+    "chosen_left_triples_reused_across_palettes": 4449,
+    "max_palettes_per_chosen_left_triple": 256
+  },
+  "scope": "Counts on frozen sampled palettes only. No global union or completeness claim."
+}

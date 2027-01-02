@@ -1,0 +1,13 @@
+{
+  "target": "B09",
+  "witness": {
+    "id": "B09",
+    "state": "000301040503000604010702030507010506020700040206191b1a21231c1e1d221f20182625242529242926242b2b2a2b2a282629252a2728282727",
+    "scramble": "2843eb826439c30ec0a989809",
+    "solution": "6568b5c706b8c6ca0e4ef",
+    "turns": 21,
+    "frame": 3
+  },
+  "source": "B06 edited witness",
+  "scope": "Positive 21-turn witness, dual-replayed."
+}

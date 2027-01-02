@@ -1,0 +1,4 @@
+setup 0.245076 replay 2.94261 split 0.265999
+first blocks 12345151 old 958637 fresh 1 gaps 0 repairs 0 multi 266558 visits 11387385 digest 145771076158710 elapsed 0.700948
+all blocks 12345151 old 958637 fresh 1 gaps 1091672944 repairs 83271 multi 266558 visits 1091672944 digest 145771076158710 elapsed 23.2189
+total 27.3736

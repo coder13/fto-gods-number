@@ -1,0 +1,111 @@
+{
+  "capacity": {
+    "any_through14": 4560021567341970,
+    "complete_through14": 2375011232990610,
+    "complete_through15": 15973227230414226,
+    "blocks_one_side": 33659265024000000
+  },
+  "groups": [
+    {
+      "source": {
+        "paths": 15433778,
+        "starts": 12855170,
+        "short": 44723,
+        "single10": 716660,
+        "single9": 11248734,
+        "multiple": 335034,
+        "anchors": 799850,
+        "largest": 169
+      },
+      "classes": [
+        {
+          "class": 0,
+          "blocks": 266558,
+          "pair": 2201,
+          "closed": 25722,
+          "misses": 8811449,
+          "added": 654651413
+        },
+        {
+          "class": 1,
+          "blocks": 52370,
+          "pair": 37759,
+          "closed": 40880,
+          "misses": 22492,
+          "added": 1653348
+        },
+        {
+          "class": 2,
+          "blocks": 16106,
+          "pair": 16106,
+          "closed": 16106,
+          "misses": 0,
+          "added": 515392
+        }
+      ],
+      "differences": 10841,
+      "indexed_queries": 896485,
+      "direct_queries": 666550579,
+      "complete": 127431,
+      "total": 12345151,
+      "missing": 28029865987,
+      "covered": 11491477435133,
+      "chosen_seconds": 7.33040276,
+      "estimated_general_seconds": 22.61793634
+    },
+    {
+      "source": {
+        "paths": 21878151,
+        "starts": 17135684,
+        "short": 100416,
+        "single10": 1103773,
+        "single9": 15057637,
+        "multiple": 346668,
+        "anchors": 822249,
+        "largest": 65
+      },
+      "classes": [
+        {
+          "class": 0,
+          "blocks": 270461,
+          "pair": 3525,
+          "closed": 30386,
+          "misses": 8079871,
+          "added": 665097558
+        },
+        {
+          "class": 1,
+          "blocks": 62277,
+          "pair": 45760,
+          "closed": 49142,
+          "misses": 20350,
+          "added": 1972514
+        },
+        {
+          "class": 2,
+          "blocks": 13930,
+          "pair": 13930,
+          "closed": 13930,
+          "misses": 0,
+          "added": 445760
+        }
+      ],
+      "differences": 11330,
+      "indexed_queries": 1113718,
+      "direct_queries": 676729771,
+      "complete": 193874,
+      "total": 16608494,
+      "missing": 37521879450,
+      "covered": 15460196041830,
+      "chosen_seconds": 13.92471867,
+      "estimated_general_seconds": 23.23001567
+    }
+  ],
+  "distinct_edge_orbits": 162,
+  "complete": 321305,
+  "complete_position_orbits": 299816121600,
+  "all_position_orbits": 26951673476963,
+  "blocks_per_second": 15116.592,
+  "million_required_per_second": 116872.448,
+  "month_required_per_second": 270538074.099
+}

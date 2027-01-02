@@ -1,0 +1,26 @@
+shell 1 rows 1 elapsed_s 1.99605
+shell 2 rows 6 elapsed_s 2.02319
+shell 3 rows 56 elapsed_s 2.05139
+shell 4 rows 726 elapsed_s 2.06954
+shell 5 rows 9341 elapsed_s 2.09138
+shell 6 rows 120275 elapsed_s 2.11501
+shell 7 rows 1545862 elapsed_s 2.15142
+shell 8 rows 19851275 elapsed_s 2.51341
+shell 9 rows 254942326 elapsed_s 5.82416
+positive sample only, available 413964 start 0 take 1024
+candidate 10510 edge 375847 elapsed_s 10.9677
+candidate 10515 edge 1135 elapsed_s 16.0801
+completed 128 elapsed_s 21.9561
+completed 256 elapsed_s 27.2456
+candidate 10513 edge 388973 elapsed_s 27.8933
+completed 384 elapsed_s 31.2755
+candidate 1077 edge 59965 elapsed_s 32.9882
+completed 512 elapsed_s 35.9375
+candidate 10511 edge 85716 elapsed_s 38.2446
+completed 640 elapsed_s 40.9294
+completed 768 elapsed_s 47.4098
+completed 896 elapsed_s 53.0762
+candidate 1076 edge 47598 elapsed_s 55.0117
+completed 1024 elapsed_s 57.5382
+sample jobs 1024 builds 2712783990 probes 5886998584 qualified 27997032 exact center hits 29566 elapsed_s 57.5383
+verified [(10510, 23), (10515, 23), (10513, 23), (1077, 23), (10511, 23), (1076, 23)]

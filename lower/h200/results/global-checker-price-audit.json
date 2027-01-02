@@ -1,0 +1,21 @@
+{
+  "physical_bfs_actions": 1866240,
+  "price_bins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "slices_checked": 24,
+  "bounds_checked": 96,
+  "seconds": 49.481,
+  "scope": "Independent physical projection BFS and alternate price convolution. Checks corrected three-run bounds only."
+}

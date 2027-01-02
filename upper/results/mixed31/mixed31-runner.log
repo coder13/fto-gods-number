@@ -1,0 +1,27 @@
+{"payload": 0, "stripes": 0, "gpu_bytes": 833061864, "scratch_bytes": 2147483648}
+NVIDIA GeForce RTX 3050, 1067
+start build-finish31
+start build-finish31_cuda
+start build-mixed31
+start build-mixed31_cuda
+passed build-mixed31 1.258 seconds
+passed build-finish31_cuda 2.201 seconds
+passed build-finish31 3.301 seconds
+passed build-mixed31_cuda 4.986 seconds
+start rust
+passed rust 32.84 seconds
+verified 7 inputs
+start mixed31-export
+passed mixed31-export 4.028 seconds
+start mixed31-reference
+passed mixed31-reference 6.762 seconds
+start mixed31-replay
+NVIDIA GeForce RTX 3050, 1067
+start gpu
+passed gpu 6.168 seconds
+passed mixed31-replay 107.008 seconds
+start mixed31-late
+passed mixed31-late 5.017 seconds
+start mixed31-check
+passed mixed31-check 2.214 seconds
+{"score_seconds": 0.4097742857142857, "cache_queries": 0, "first": {"score_seconds": 0.09674057142857143, "cache_queries": 0}, "profile": "scores", "physical_seconds": 114.2392216976732, "reused_reference": false, "total_seconds": 164.33014769665897}

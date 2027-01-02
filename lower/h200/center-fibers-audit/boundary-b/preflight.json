@@ -1,0 +1,134 @@
+{
+  "03": {
+    "native_join_seconds": 1.67243,
+    "peak_native_rss_bytes": 3195125760,
+    "native_setup_seconds": 4.70342,
+    "native_wall_seconds": 6.713,
+    "config": [
+      8,
+      2,
+      3,
+      8,
+      "normal",
+      0,
+      64,
+      6500,
+      7
+    ],
+    "verified": {
+      "status": "partial",
+      "depth": 21,
+      "remaining": 7,
+      "completed_buckets": 64,
+      "checked": [
+        64,
+        64,
+        64
+      ],
+      "hits": {},
+      "declared_global": [
+        216004539696,
+        57898346017
+      ],
+      "actual_visits": [
+        94218465,
+        26707593
+      ]
+    },
+    "candidate_sha256": "a7d939121eb11d84e13069602d9775c050bf081859359b5e36ee2c23fb32d59d",
+    "output_hashes": {
+      "run.log": "cc2e6598e534b437462da748e735ddb6a705778b3cb9efde9a3b7a2c2dfa2d9d",
+      "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "buckets.tsv": "417192db1107a886c84b15aa850a08cae66bbcdbd9ff354ec23cfac32769eafc"
+    }
+  },
+  "09": {
+    "native_join_seconds": 1.69764,
+    "peak_native_rss_bytes": 3144433664,
+    "native_setup_seconds": 3.86384,
+    "native_wall_seconds": 5.944,
+    "config": [
+      8,
+      2,
+      3,
+      8,
+      "normal",
+      0,
+      64,
+      6500,
+      7
+    ],
+    "verified": {
+      "status": "partial",
+      "depth": 21,
+      "remaining": 7,
+      "completed_buckets": 64,
+      "checked": [
+        64,
+        64,
+        64
+      ],
+      "hits": {},
+      "declared_global": [
+        216004539696,
+        57898346017
+      ],
+      "actual_visits": [
+        96224526,
+        26707593
+      ]
+    },
+    "candidate_sha256": "e1df7aa3daf859fbc88e98162d52239b29c97f66bcb04a3376d15d22d656cc5e",
+    "output_hashes": {
+      "run.log": "666140f7f559ec5313c5e1fd469ce1661a21ab9e5b859c293b1387b30fe79812",
+      "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "buckets.tsv": "39e1843fec75ca8d938e66d461a107943d81f032885b839288bd931905102b8c"
+    }
+  },
+  "direct": {
+    "native_join_seconds": 1.12221,
+    "peak_native_rss_bytes": 3008970752,
+    "native_setup_seconds": 7.94687,
+    "native_wall_seconds": 9.372,
+    "config": [
+      8,
+      2,
+      3,
+      2,
+      "replay",
+      6514,
+      1,
+      1,
+      7
+    ],
+    "verified": {
+      "status": "partial",
+      "depth": 21,
+      "remaining": 7,
+      "completed_buckets": 1,
+      "checked": [
+        1,
+        1,
+        1
+      ],
+      "hits": {},
+      "declared_global": [
+        216004539696,
+        57898346017
+      ],
+      "actual_visits": [
+        2421159,
+        1540632
+      ]
+    },
+    "candidate_sha256": "a7d939121eb11d84e13069602d9775c050bf081859359b5e36ee2c23fb32d59d",
+    "output_hashes": {
+      "run.log": "49e9b784991cb6e4be02efbb38a0ea1ebbfbcc9d54d11d46634134ef8ad333ce",
+      "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "buckets.tsv": "f966c89b4824762edf3c25f21e3f9f453033811beab5bf28207393f234aeab09"
+    }
+  },
+  "scope": "64 stratified buckets per group at depth 21, plus one full-site replay bucket. No exclusion. Native join time excludes setup, compile and Python verification.",
+  "planted": "Known boundary1 bucket, same target repeated three times, all three witnesses dual-replayed.",
+  "shallow": "Depth 6 all 416888 buckets checked with replay mode for group 03; no hit, but no shared nonempty buckets. Not evidence at depth 21."
+}

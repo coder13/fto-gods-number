@@ -1,0 +1,49 @@
+{
+  "scope": "Conditional on native A22 exclusion, each listed state needs at least 21 turns. A known_21 word certifies equality; absence is unresolved.",
+  "states": 2,
+  "by_slice": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "certified_exact21": 0,
+  "rows": [
+    {
+      "slice": 12,
+      "state": "010400030006050307020401070103050207050602060004181a1b22201d1f1c211e231924292629252625242627272827282a242529282b2a2a2b2b",
+      "control": "01030507000402060300060504010702020705060104000318191b1a1c1d1f1e212023222926242629252524262a2b272b2a2824252927282a28272b",
+      "control_to_state": "09",
+      "control_transport": 425,
+      "known_21": null
+    },
+    {
+      "slice": 12,
+      "state": "0104000300060503070204010701030502070506020600041e1a20221d1b1f1c2123181924292629252625242627272827282a242529282b2a2a2b2b",
+      "control": "0104000302070506040206000701030505030006010702041e1a20221f1b21231c1d18192429262924252526292a2728272a2b262524282b2a2b2827",
+      "control_to_state": "f9",
+      "control_transport": 143,
+      "known_21": null
+    }
+  ]
+}

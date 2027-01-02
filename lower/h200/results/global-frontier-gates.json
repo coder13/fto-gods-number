@@ -1,0 +1,134 @@
+{
+  "sha256": {
+    "gates": "88c140da93da5ca16d9f772073077f1b8dd5ba6c04686e8009a55aeab1f251fa",
+    "middle": "cd34eb6ea9d01065c93000427a19e13c67de287eeb9a76f7da36ab4ca83d91b9",
+    "probe": "e7c8434327d0f9fd75af6ea15104028f7c58c9dc12b7c194a3df4629af39feca",
+    "distinct": "c1daaf978b88c1bd052a0df271c5d52302814ad9915e09e34c236d3a523b141a",
+    "recount": "d54da96b41e522745ad767ea6d315c61c850114b67cd44c98c02700d65f92e2f"
+  },
+  "all_positions": 31408133379194880000000,
+  "required_per_pair": 132434362368000,
+  "required_for_four": 529737449472000,
+  "optimistic_necessary_counts": {
+    "11-11": {
+      "min_groups_overall": 35,
+      "min_groups_for_four": 49,
+      "rare_volume_at_global_cut": 462363100135536,
+      "home_ceiling": 37480644692832319785,
+      "home_ceiling_for_four": 504590178240
+    },
+    "12-12": {
+      "min_groups_overall": 205,
+      "min_groups_for_four": 265,
+      "rare_volume_at_global_cut": 449606018067360,
+      "home_ceiling": 18272179918002563001,
+      "home_ceiling_for_four": 195582615696
+    },
+    "13-13": {
+      "min_groups_overall": 656,
+      "min_groups_for_four": 703,
+      "rare_volume_at_global_cut": 430576289766864,
+      "home_ceiling": 8505593809750342377,
+      "home_ceiling_for_four": 53395243728
+    },
+    "14-14": {
+      "min_groups_overall": 1262,
+      "min_groups_for_four": 499,
+      "rare_volume_at_global_cut": 398709372334848,
+      "home_ceiling": 4246449132387418425,
+      "home_ceiling_for_four": 0
+    },
+    "15-15": {
+      "min_groups_overall": 1684,
+      "min_groups_for_four": 216,
+      "rare_volume_at_global_cut": 352246045251552,
+      "home_ceiling": 2147352095267970633,
+      "home_ceiling_for_four": 0
+    },
+    "16-16": {
+      "min_groups_overall": 1943,
+      "min_groups_for_four": 68,
+      "rare_volume_at_global_cut": 288447002681136,
+      "home_ceiling": 1180945246662459081,
+      "home_ceiling_for_four": 0
+    },
+    "13-15": {
+      "min_groups_overall": 224,
+      "min_groups_for_four": 129,
+      "rare_volume_at_global_cut": 386784609047280,
+      "home_ceiling": 13913021083237088841,
+      "home_ceiling_for_four": 53395243728
+    },
+    "11-16": {
+      "min_groups_overall": 20,
+      "min_groups_for_four": 24,
+      "rare_volume_at_global_cut": 433366384341120,
+      "home_ceiling": 66368196687186332361,
+      "home_ceiling_for_four": 713663524800
+    }
+  },
+  "controls": {
+    "64": {
+      "normal_prefixes": 1332607552,
+      "normal_pairs_or_paths": 39169655350173564273216,
+      "four_paths": 576291901150272,
+      "weakest_pair_rank": 217985912,
+      "distance": 9,
+      "minimum_paths": 135170632334586,
+      "insufficient_pairs": 0,
+      "unreachable_by_strategy_at_least": 0
+    },
+    "256": {
+      "normal_prefixes": 2449525168,
+      "normal_pairs_or_paths": 71999484362922174746544,
+      "four_paths": 1089360002117904,
+      "weakest_pair_rank": 221079353,
+      "distance": 9,
+      "minimum_paths": 258026693080064,
+      "insufficient_pairs": 0,
+      "unreachable_by_strategy_at_least": 0
+    },
+    "unrestricted": {
+      "normal_prefixes": 1,
+      "normal_pairs_or_paths": 49564115032967165567896353,
+      "four_paths": 832120792025435664,
+      "weakest_pair_rank": 221079353,
+      "distance": 9,
+      "minimum_paths": 207367142254105224,
+      "insufficient_pairs": 0,
+      "unreachable_by_strategy_at_least": 0
+    }
+  },
+  "after_deduplication": {
+    "64": {
+      "distinct_prefixes": 68903636,
+      "removed": 1263703916,
+      "max_positions": 2025301200224484251988,
+      "four_paths": 30138571381776,
+      "weakest_pair_rank": 221079353,
+      "distance": 9,
+      "minimum_paths": 7097274428328,
+      "insufficient_pairs": 237159999,
+      "unreachable_by_strategy_at_least": 29382832263246052974876
+    },
+    "256": {
+      "distinct_prefixes": 229082804,
+      "removed": 2220442364,
+      "max_positions": 6733486138409158580532,
+      "four_paths": 103677383295984,
+      "weakest_pair_rank": 221079353,
+      "distance": 9,
+      "minimum_paths": 24680577667272,
+      "insufficient_pairs": 237158081,
+      "unreachable_by_strategy_at_least": 24674756966851259176224
+    }
+  },
+  "necessary_for_any_11_12_selection": {
+    "continuations": 29393241312033,
+    "min_distinct_prefixes": 1068549503,
+    "highest_measured_mixed_score": 81496463673568363872,
+    "unmeasured_mixed_cap": 323117371772282179920,
+    "required_mixed": 62816266758389760000000,
+    "min_intermediate_orbits": 195
+  }
+}

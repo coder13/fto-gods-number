@@ -1,0 +1,37 @@
+{
+  "trits": 81,
+  "native_action_matches": 81,
+  "centre_action_matches": 81,
+  "prices_t0_by_q": [
+    11423,
+    8911,
+    3020,
+    817,
+    97,
+    49,
+    1,
+    1,
+    1,
+    1
+  ],
+  "total_prices_by_q": [
+    930631,
+    764355,
+    283888,
+    63777,
+    11969,
+    2073,
+    345,
+    57,
+    9,
+    1
+  ],
+  "stress_totals_match": true,
+  "sha256": {
+    "fto-native-trits.tsv": "421c52eb328594a4ab3bd917ba1bbb352b2ec8f261f3e8446960267dbcb780a3",
+    "pair.in": "a11113e1d6c7735a26f82823b05a2f1046816d0db5917fef9dc2a2e77de2d80f",
+    "stresslift.in": "10eccc800af2dd6303d7de415dba8ef62f7fb65673570dfcd7df5a8a4c1614a3",
+    "stress.json": "0afc56cb4956060a107c7348505fbbc0c7cc591d2ea4749d87ed94565311e845"
+  },
+  "bfs_distances_independently_verified": false
+}

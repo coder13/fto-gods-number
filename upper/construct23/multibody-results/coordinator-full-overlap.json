@@ -1,0 +1,18 @@
+{
+  "coordinator_edge_matches": 177,
+  "matching_edge_middle_pairs": 17169,
+  "full_state_intersection": 291873,
+  "ours": 24752945,
+  "seconds": 17.745,
+  "scope": "Exact fixed-frame intersection with coordinator Concrete.lean ordered product; native audit using separately injective factors. No symmetry quotient or global novelty claim.",
+  "inputs_sha256": {
+    "Concrete.lean": "ad80003927c089bbeadebf254a015b040adc5ed563839f990a6f077fadbd600f",
+    "MultiBody.lean": "d4185215feaf41a6d7224aa86c5e2641353e1edfa96f1ec6a68b102c7817feb5",
+    "model.py": "0b407963ad6336fa477b2bb99430c0c5fd6a941c2d622dce2dab5a428ac3ccbd",
+    "Data.lean": "680c3b0dd5005ae7a9ce7b0ad0aac4bbf252cd70c6c12d4bfbd8f9660ab2ca07"
+  },
+  "coordinator_product": 28311681,
+  "union": 52772753,
+  "additional_over_coordinator": 24461072,
+  "verification": "Native exact overlap; individual products kernel-checked. The union count has not been kernel-checked."
+}

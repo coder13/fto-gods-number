@@ -1,0 +1,9 @@
+{
+  "shallow_words": 2706,
+  "max_depth": 3,
+  "palettes_checked": 369600,
+  "constructive_slices_checked": 24,
+  "frontier_le_unfiltered": true,
+  "constructive_union_le_frontier_bound": true,
+  "scope": "Independent shallow frontier check and inequalities against the depth-one AB ledger."
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "CPU subprocess end-to-end including input and output, same 65,552 tasks, 16 planted controls. Mode 0 original, 1 corner-zero goal gate. GPU variant not compiled or measured. No new coverage.",
+  "runs": [
+    {
+      "mode": 0,
+      "wall_s": 3.7986442080000415,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    },
+    {
+      "mode": 1,
+      "wall_s": 2.463348583001789,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    },
+    {
+      "mode": 1,
+      "wall_s": 2.3872402909983066,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    },
+    {
+      "mode": 0,
+      "wall_s": 3.6300807910010917,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    },
+    {
+      "mode": 0,
+      "wall_s": 3.5035633749976114,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    },
+    {
+      "mode": 1,
+      "wall_s": 2.3867503330002364,
+      "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+    }
+  ],
+  "median_s": {
+    "0": 3.6300807910010917,
+    "1": 2.3872402909983066
+  }
+}

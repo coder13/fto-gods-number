@@ -1,0 +1,3 @@
+ℹ [17/18] Built Fto.Matched (3.6s)
+info: Fto/Matched.lean:115:0: 'Fto.Sliced.Matched.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18 jobs).

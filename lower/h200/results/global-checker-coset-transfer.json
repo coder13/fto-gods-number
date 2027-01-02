@@ -1,0 +1,58 @@
+{
+  "heads": 2547,
+  "cosets": 2546,
+  "head_count_histogram": {
+    "1": 2545,
+    "2": 1
+  },
+  "named_cosets_by_target_trit_count": {
+    "1": 2546
+  },
+  "named_slice": 12,
+  "named_slice_population": 1019744590233600000,
+  "covered_named_slice": {
+    "21": 29030455,
+    "23": 29329144
+  },
+  "duplicate_head_excess": {
+    "21": 11520,
+    "23": 11520
+  },
+  "residual_named_slice": {
+    "21": 1019744590204569545,
+    "23": 1019744590204270856
+  },
+  "max_named_price_in_generated_cosets": 24,
+  "selected_multihead_count": 2,
+  "multihead_gain_over_best": {
+    "21": 0,
+    "23": 0
+  },
+  "multihead_details": [
+    {
+      "head_lengths": [
+        7,
+        7
+      ],
+      "gain_over_best_head": {
+        "21": 0,
+        "23": 0
+      }
+    }
+  ],
+  "restricted_over_budget_example": {
+    "state": "01030507010702040300060506020705000402060104000318231a191c221d1f20211e1b29252625292424262527272827282a262429282b2a2a2b2b",
+    "restricted_cost": 24,
+    "solution": "cfc7bc7bfb8b1d28958a8358"
+  },
+  "outside_selected_coset_example": {
+    "state": "00040206010305070401070203000605050602070003010418191a1b1c1d1e1f2021222324292429252625262627272827282a242529282b2a2a2b2b",
+    "solution": "63eb6be398109018",
+    "length": 16,
+    "different_canonical": "00040206010305070401070203000605050602070003010418191a1b1c1d1e1f2021222324292429252625262627272827282a242529282b2a2a2b2b"
+  },
+  "dual_replays": 17,
+  "setup_seconds": 3.657,
+  "total_seconds": 4.672,
+  "scope": "Exact union of generated B cosets on named palette 12. Heads come from prefixes through three, three A trits, two seams, and candidate B trits 0/1. Other heads remain open."
+}

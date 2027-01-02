@@ -1,0 +1,105 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -155,24 +155,50 @@
+     }
+     return mix(best ^ (L(rep)*0x9e3779b97f4a7c15ULL));
+ }
+-struct Filter { U* words; L blocks; };
++#if defined(FTO_COMPACT) || defined(FTO_H200) || (defined(FTO_A100) == defined(FTO_L40S))
++#error "Choose exactly one midrange profile"
++#endif
++struct Filter { U* words; L blocks; U probes; };
++HD L blockIndex(L hash, L blocks) {
++#ifdef __CUDA_ARCH__
++    return __umul64hi(hash,blocks);
++#else
++    return L((__uint128_t(hash)*blocks)>>64);
++#endif
++}
+ struct Tables {
+     const Model* t;
+     Map map;
+     Filter f[MAX_R+1];
+ };
+-// 256-bit aligned block. Two bits in each lane. Writers and readers run
++// 256-bit aligned block. One or two probes per lane. Writers and readers run
+ // in disjoint phases. No lossy eviction, bounded collision rate not assumed.
+ HD bool bloom(Filter f, L hash, bool write) {
+-    U* p=f.words+8*(hash%f.blocks);
+-    L a=mix(hash+1), b=mix(hash+2);
++    U* p=f.words+8*blockIndex(hash,f.blocks);
++    L a=mix(hash+1);
+     U miss=0;
++#ifdef FTO_L40S
++    if (f.probes==4) {
++        // One bit per 64-bit pair, four 32-bit atomics per insertion.
++        for (U i=0; i<4; ++i) {
++            U bit=U(a>>(6*i))&63;
++            U* lane=p+2*i+(bit>>5);
++            U mask=1u<<(bit&31);
++            if (write) {
++#ifdef __CUDA_ARCH__
++                atomicOr(lane,mask);
++#else
++                *lane|=mask;
++#endif
++            } else miss|=(*lane&mask)^mask;
++        }
++        return miss==0;
++    }
++#endif
++    L b=f.probes==16 ? mix(hash+2) : 0;
+     for (U i=0; i<8; ++i) {
+-        U mask=(1u<<((a>>(5*i))&31))|(1u<<((b>>(5*i))&31));
+-#ifdef FTO_COMPACT
+-        // Eight probes at radius ten to avoid saturating the smaller filter.
+-        if (f.blocks==4608ull*32768) mask=1u<<((a>>(5*i))&31);
+-#endif
++        U mask=1u<<((a>>(5*i))&31);
++        if (f.probes==16) mask|=1u<<((b>>(5*i))&31);
+         if (write) {
+ #ifdef __CUDA_ARCH__
+             atomicOr(p+i,mask);
+@@ -259,15 +285,12 @@
+         }
+         tables.t=allocate<Model>(1,&model);
+         // Fixed sizes keep the filter layout reproducible across restarts.
+-#ifdef FTO_COMPACT
+-        check(radius<=10,"compact build supports radius through ten");
+-        constexpr L mib[]={0,1,1,1,1,1,1,4,96,768,4608};
+-#else
+-#ifdef FTO_H200
+-        constexpr L mib[]={0,1,1,1,1,1,1,4,96,1536,12288,122880};
+-#else
+-        constexpr L mib[]={0,1,1,1,1,1,1,4,96,1536,12288,112640};
+-#endif
++#ifdef FTO_A100
++        constexpr L mib[]={0,1,1,1,1,1,1,4,96,768,7680,68400};
++        constexpr U outer=8;
++#else
++        constexpr L mib[]={0,1,1,1,1,1,1,4,96,768,5120,35840};
++        constexpr U outer=4;
+ #endif
+ #ifdef __CUDACC__
+         if (radius==11) {
+@@ -290,7 +313,7 @@
+ #else
+             std::fill_n(p,blocks*8,0u);
+ #endif
+-            tables.f[i]={p,blocks};
++            tables.f[i]={p,blocks,i==11 ? outer : i>=9 ? 8u : 16u};
+         }
+         // Each input contributes at most sixteen records to either output.
+         // Reuse buffers only after all descendants in that slice return.
+@@ -415,9 +438,9 @@
+                 auto f=tables.f[r];
+ #ifdef __CUDACC__
+                 U block[8];
+-                U* p=f.words+8*(h%f.blocks);
++                U* p=f.words+8*blockIndex(h,f.blocks);
+                 GPU(cudaMemcpy(block,p,sizeof(block),cudaMemcpyDeviceToHost));
+-                bloom({block,1},h,true);
++                bloom({block,1,f.probes},h,true);
+                 GPU(cudaMemcpy(p,block,sizeof(block),cudaMemcpyHostToDevice));
+ #else
+                 bloom(f,h,true);

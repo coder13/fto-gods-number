@@ -1,0 +1,322 @@
+{
+  "options": [
+    {
+      "1": {
+        "trits": 8,
+        "actions": 8,
+        "max_cores_per_trit": 1
+      },
+      "2": {
+        "trits": 24,
+        "actions": 48,
+        "max_cores_per_trit": 2
+      },
+      "3": {
+        "trits": 64,
+        "actions": 288,
+        "max_cores_per_trit": 6
+      },
+      "4": {
+        "trits": 81,
+        "actions": 1728,
+        "max_cores_per_trit": 48
+      }
+    },
+    {
+      "1": {
+        "trits": 8,
+        "actions": 8,
+        "max_cores_per_trit": 1
+      },
+      "2": {
+        "trits": 24,
+        "actions": 48,
+        "max_cores_per_trit": 2
+      },
+      "3": {
+        "trits": 64,
+        "actions": 288,
+        "max_cores_per_trit": 6
+      },
+      "4": {
+        "trits": 81,
+        "actions": 1728,
+        "max_cores_per_trit": 48
+      }
+    }
+  ],
+  "edge_states": 239500800,
+  "rows": [
+    {
+      "label": "B04",
+      "first_board": 0,
+      "prices": [
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "split": 6,
+      "left_trit_tuples": 6291456,
+      "right_trit_tuples": 26873856,
+      "raw_half_tuples": 33165312,
+      "full_trit_tuples": 169075682574336,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "1358954496/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "43184/15"
+    },
+    {
+      "label": "B04",
+      "first_board": 1,
+      "prices": [
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "split": 6,
+      "left_trit_tuples": 6291456,
+      "right_trit_tuples": 26873856,
+      "raw_half_tuples": 33165312,
+      "full_trit_tuples": 169075682574336,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "1358954496/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "43184/15"
+    },
+    {
+      "label": "B06",
+      "first_board": 0,
+      "prices": [
+        4,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "split": 5,
+      "left_trit_tuples": 23887872,
+      "right_trit_tuples": 18874368,
+      "raw_half_tuples": 42762240,
+      "full_trit_tuples": 450868486864896,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "3623878656/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "3712"
+    },
+    {
+      "label": "B06",
+      "first_board": 1,
+      "prices": [
+        4,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "split": 5,
+      "left_trit_tuples": 23887872,
+      "right_trit_tuples": 18874368,
+      "raw_half_tuples": 42762240,
+      "full_trit_tuples": 450868486864896,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "3623878656/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "3712"
+    },
+    {
+      "label": "B09",
+      "first_board": 0,
+      "prices": [
+        4,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "split": 5,
+      "left_trit_tuples": 23887872,
+      "right_trit_tuples": 50331648,
+      "raw_half_tuples": 74219520,
+      "full_trit_tuples": 1202315964973056,
+      "full_action_tuples": 923378661099307008,
+      "mean_edge_matching_trit_tuples": "9663676416/1925",
+      "mean_edge_matching_action_tuples": "7421703487488/1925",
+      "raw_half_tuples_per_corner_if_shared": "19328/3"
+    },
+    {
+      "label": "B09",
+      "first_board": 1,
+      "prices": [
+        4,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "split": 5,
+      "left_trit_tuples": 23887872,
+      "right_trit_tuples": 50331648,
+      "raw_half_tuples": 74219520,
+      "full_trit_tuples": 1202315964973056,
+      "full_action_tuples": 923378661099307008,
+      "mean_edge_matching_trit_tuples": "9663676416/1925",
+      "mean_edge_matching_action_tuples": "7421703487488/1925",
+      "raw_half_tuples_per_corner_if_shared": "19328/3"
+    },
+    {
+      "label": "B0a",
+      "first_board": 0,
+      "prices": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "split": 6,
+      "left_trit_tuples": 6291456,
+      "right_trit_tuples": 63700992,
+      "raw_half_tuples": 69992448,
+      "full_trit_tuples": 400771988324352,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "3221225472/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "91136/15"
+    },
+    {
+      "label": "B0a",
+      "first_board": 1,
+      "prices": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "split": 6,
+      "left_trit_tuples": 6291456,
+      "right_trit_tuples": 63700992,
+      "raw_half_tuples": 69992448,
+      "full_trit_tuples": 400771988324352,
+      "full_action_tuples": 692533995824480256,
+      "mean_edge_matching_trit_tuples": "3221225472/1925",
+      "mean_edge_matching_action_tuples": "5566277615616/1925",
+      "raw_half_tuples_per_corner_if_shared": "91136/15"
+    },
+    {
+      "label": "B0d",
+      "first_board": 0,
+      "prices": [
+        1,
+        1,
+        4,
+        3,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "split": 5,
+      "left_trit_tuples": 2654208,
+      "right_trit_tuples": 63700992,
+      "raw_half_tuples": 66355200,
+      "full_trit_tuples": 169075682574336,
+      "full_action_tuples": 519400496868360192,
+      "mean_edge_matching_trit_tuples": "1358954496/1925",
+      "mean_edge_matching_action_tuples": "4174708211712/1925",
+      "raw_half_tuples_per_corner_if_shared": "5760"
+    },
+    {
+      "label": "B0d",
+      "first_board": 1,
+      "prices": [
+        1,
+        1,
+        4,
+        3,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "split": 5,
+      "left_trit_tuples": 2654208,
+      "right_trit_tuples": 63700992,
+      "raw_half_tuples": 66355200,
+      "full_trit_tuples": 169075682574336,
+      "full_action_tuples": 519400496868360192,
+      "mean_edge_matching_trit_tuples": "1358954496/1925",
+      "mean_edge_matching_action_tuples": "4174708211712/1925",
+      "raw_half_tuples_per_corner_if_shared": "5760"
+    }
+  ],
+  "scope": "Raw enumeration sizes for a fixed ordered price profile and contiguous split. No edge joins or full solutions searched."
+}

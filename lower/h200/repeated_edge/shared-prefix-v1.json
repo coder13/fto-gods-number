@@ -1,0 +1,48 @@
+{
+  "scope": "Shared prefix and suffix banks, one body transporter per meeting. Positive-only, bounded archived sources.",
+  "source_rows": [
+    8691,
+    5799,
+    5069,
+    5801
+  ],
+  "cuts": [
+    8,
+    11,
+    14
+  ],
+  "unique_prefixes": 73768,
+  "donor_bodies": 43193,
+  "matched_prefixes": 25286,
+  "candidate_pairs": 26602,
+  "joined": 8790,
+  "known": 8691,
+  "novel": 99,
+  "remaining_hits": [
+    "010305070003010404020600060207050503000602040107181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b",
+    "010305070003010406020705060004020107020405030006181a1c2022211b1e191f231d2629262425262524292a282a2a2828242925272b27272b2b"
+  ],
+  "seconds": {
+    "prepare": 33.61269741700016,
+    "join": 30.236195082999984,
+    "dual_verify": 2.0374827920004464,
+    "total": 65.89172566700108
+  },
+  "target_sha256": "e5709949b22bd2940bd8f047f18a956ad1cf1f1de4073e3497b1270d3a4abab0",
+  "donor_sha256": [
+    {
+      "words": "98c50db84825f68486a47a2d9e10f27a2bc44590afa82f7eb737fd56a2bd5114",
+      "selection": "977f9578b0da59a6c393b3c41b7550bf79d08c28f32d9c9a7265e72208a7f86d"
+    },
+    {
+      "words": "e408b2f6ce0e8f80aa874fdd52e60ae1368338cb79ab82f14683db1aabcd718b",
+      "selection": "cb928750e0f4ac32f893c9e3391e32c6e4b0072f852371284f737cefcbb2359e"
+    },
+    {
+      "words": "5360dd7693652ab747b901fc338a738d77345e0b882e41c846537a600420e998",
+      "selection": "ef38775adffc28d9f79b96ec7269aa3233e685e46da216b29e4f5c7a778d48f5"
+    }
+  ],
+  "remaining_sha256": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+  "evidence_sha256": "a9eea9344c16ce40fa6bcf497039683be411ba3415ec771ce9627765df76eb07"
+}

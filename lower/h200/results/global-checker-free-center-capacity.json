@@ -1,0 +1,48 @@
+{
+  "source_sha256": {
+    "global-checker-schedule-capacity.json": "febe51fbab0bd0a5d985c992fbe91fe955dd68fb48ab85cc8ba81dc740b8e0f5",
+    "global-checker-budget-flexible-trits.json": "6223f35ac1a6d156006f97a50015dc57de9b1d6522073362d875e74e85eea722"
+  },
+  "budget": 21,
+  "free_trits_at_most": 5,
+  "runs_at_least": 8,
+  "center_stabilizer_upper": 18,
+  "distinct_trit_price_types": 9,
+  "free_polynomial": [
+    0,
+    8,
+    48,
+    288,
+    1728,
+    9896,
+    51808,
+    220111,
+    480467,
+    166276,
+    2457,
+    32
+  ],
+  "constrained_free_polynomial": [
+    0,
+    8,
+    48,
+    288,
+    1410,
+    1458,
+    1458,
+    1458,
+    1458,
+    1458,
+    1362,
+    32
+  ],
+  "k8_upper": 771134264190323712,
+  "k9_upper": 174059054347076608,
+  "k10_to_21_upper": 88083300171157504,
+  "template_upper": 771134264190323712,
+  "slice_population": 1019744590233600000,
+  "minimum_uncovered_in_slice_minus_B03": 248610326043276287,
+  "minimum_hard_region": 324832690475425998,
+  "necessary_templates_for_full_slice_minus_B03": 2,
+  "scope": "One frame, starting board, at most five free trit positions, all remaining trits fixed, at least eight nonempty runs, total shortest subgroup price at most 21. The selected center palette is fixed after designated-side transport. Upper bounds count action tuples, not distinct solutions. No new coverage or unrestricted exclusion."
+}

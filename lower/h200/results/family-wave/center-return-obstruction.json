@@ -1,0 +1,46 @@
+{
+  "half_depths": [
+    5,
+    6
+  ],
+  "compatible_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pairs_by_frame": [
+    689745,
+    8752,
+    8752,
+    8752,
+    174,
+    174,
+    174,
+    174,
+    174,
+    174,
+    174,
+    174
+  ],
+  "small_keys": 474019,
+  "matching_pairs_upper": 717393,
+  "full_group_order": 158260810061489362698240000000,
+  "schreier_checks": 25974,
+  "center_action_upper": 57360633200640000,
+  "center_site_kernel_lower": 2759049216000,
+  "shallow_control": [
+    3,
+    4
+  ],
+  "seconds": 4.521,
+  "scope": "Uniform 11-turn bound for centre-solved residuals only. Counts route pairs with multiplicity; not a global distance-24 certificate."
+}

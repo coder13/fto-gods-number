@@ -1,0 +1,5 @@
+ℹ [25/28] Replayed Fto.Lower.Stabilizer
+info: Fto/Lower/Stabilizer.lean:189:0: 'Fto.Lower.pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/28] Built Fto.Lower.Mixed (1.9s)
+info: Fto/Lower/Mixed.lean:106:0: 'Fto.Lower.Mixed.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (28 jobs).

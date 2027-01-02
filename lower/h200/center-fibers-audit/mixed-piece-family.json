@@ -1,0 +1,61 @@
+{
+  "anchor": "solved followed by moves 6ac",
+  "anchor_cost": 3,
+  "families": [
+    {
+      "side": "A",
+      "distinct_states": 933120,
+      "internal_cost_histogram": {
+        "0": 1,
+        "1": 8,
+        "2": 48,
+        "3": 288,
+        "4": 1728,
+        "5": 9896,
+        "6": 51808,
+        "7": 220111,
+        "8": 480467,
+        "9": 166276,
+        "10": 2457,
+        "11": 32
+      },
+      "affordable_at_total_budget": {
+        "8": 11969,
+        "10": 283888,
+        "12": 930631,
+        "14": 933120,
+        "21": 933120,
+        "23": 933120
+      },
+      "dual_replayed": 45
+    },
+    {
+      "side": "B",
+      "distinct_states": 933120,
+      "internal_cost_histogram": {
+        "0": 1,
+        "1": 8,
+        "2": 48,
+        "3": 288,
+        "4": 1728,
+        "5": 9896,
+        "6": 51808,
+        "7": 220111,
+        "8": 480467,
+        "9": 166276,
+        "10": 2457,
+        "11": 32
+      },
+      "affordable_at_total_budget": {
+        "8": 11969,
+        "10": 283888,
+        "12": 930631,
+        "14": 933120,
+        "21": 933120,
+        "23": 933120
+      },
+      "dual_replayed": 45
+    }
+  ],
+  "scope": "Each side separately; no union or global coverage claim."
+}

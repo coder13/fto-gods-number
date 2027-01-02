@@ -1,0 +1,26 @@
+{
+  "half_layers": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384
+  ],
+  "half_count": 6295329,
+  "short_pairs": 5893842526785,
+  "kernel_counts": [
+    5136,
+    6736,
+    93084
+  ],
+  "fixed_frame_upper": 3057410596101854517,
+  "fixed_frame_domain": 376897600550338560000000,
+  "twelve_frame_upper": 36688927153222254204,
+  "fraction_numerator": 5392258546916851,
+  "fraction_denominator": 55393533296640000000,
+  "fraction": 9.734454955311415e-05,
+  "source_sha256": "fa8f54cbc4f4672622fe0b277511063bd47ce5c23027a300a1cf5dc4ad9efa68",
+  "scope": "Upper bound for two normalized halves of depth <=6 with one inventoried center action in any of three slots, at total cost <=23. Domain uses the project's computational legal-product census. No bound on unrestricted solutions."
+}

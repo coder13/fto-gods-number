@@ -1,0 +1,118 @@
+{
+  "source_slice": 12,
+  "source_edge": "201b18231c1d1e1f1a212219",
+  "source21": 15856667,
+  "source23": 118001676,
+  "named_slice_count": 24,
+  "side_preserving_symmetries": 288,
+  "palette_variants": 6912,
+  "extension_words": 241,
+  "matching_routes_by_cost": {
+    "0": 288,
+    "2": 1728
+  },
+  "new_buckets": 6,
+  "buckets_by_min_extension": {
+    "2": 6
+  },
+  "buckets_by_slice": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 1,
+    "11": 0,
+    "12": 3,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 1,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "transferred_states": 95140002,
+  "union_with_source23": 213141678,
+  "replayed_source_words": 4,
+  "replayed_transfers": 24,
+  "seconds": 2.222,
+  "scope": "One image per distinct literal named-slice/edge bucket; native conditional source count. Exact selected image union, not exhaustive routes or historical novelty.",
+  "routes": [
+    {
+      "slice": 6,
+      "edge": "231a1c2120221d191f1b1e18",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        4,
+        2
+      ],
+      "inverse_post_of": 246
+    },
+    {
+      "slice": 10,
+      "edge": "2318191a1d201c211b221f1e",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        10,
+        7
+      ],
+      "inverse_post_of": 242
+    },
+    {
+      "slice": 12,
+      "edge": "191a1b201e1f2122231d1c18",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        1,
+        10
+      ],
+      "inverse_post_of": 151
+    },
+    {
+      "slice": 12,
+      "edge": "1f1d211e1a1b23201c181922",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        5,
+        10
+      ],
+      "inverse_post_of": 233
+    },
+    {
+      "slice": 12,
+      "edge": "1f1e2122202319181c1a1b1d",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        1,
+        13
+      ],
+      "inverse_post_of": 115
+    },
+    {
+      "slice": 17,
+      "edge": "1f19181b1d1a201e1c222321",
+      "cost": 2,
+      "pre": 0,
+      "extension": [
+        15,
+        10
+      ],
+      "inverse_post_of": 232
+    }
+  ]
+}

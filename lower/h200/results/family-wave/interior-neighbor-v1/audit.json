@@ -1,0 +1,10 @@
+{
+  "dual_verified": 189867,
+  "frozen_overlap": {
+    "indexed": 0,
+    "complete_body": 0,
+    "global_universe": 0
+  },
+  "seconds": 82.2994608329609,
+  "scope": "Frozen pilot indexes only; no exhaustive historical dedup."
+}

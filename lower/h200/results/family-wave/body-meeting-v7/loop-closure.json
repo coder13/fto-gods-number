@@ -1,0 +1,11 @@
+{
+  "source": 10904,
+  "short_loops": 486,
+  "tested_products": 91814,
+  "new_states": 0,
+  "shortened": 0,
+  "covered": 10904,
+  "total_s": 0.6268256669864058,
+  "sha256": "ae8847db5aa475c178dded5f7e8f48f7bb1b41e53c5ee2dd58cc2b61e8860437",
+  "scope": "Fixed solved body and solved frame only; concatenated supplied loops with move-count sum at most 23."
+}

@@ -1,0 +1,27 @@
+{
+  "depth": 2,
+  "source_count": 2869,
+  "suffix_sources": 2261,
+  "source_sha256": "fece0cf3c5a88f7f383c13ecf7322ef54a0d0b7890175efedb7d9f25509b5981",
+  "bank_sha256": [
+    "5ab8c1db0e907cda2ca128b859e860d3703d5c701beb19af2e06f46ef73c7e90",
+    "30ceb515fc3a6598bc5aea7afb68dddc1ded8e1e555fcb378bb39b780ebf7c22"
+  ],
+  "probes": [
+    51292,
+    789216,
+    11999488
+  ],
+  "affordable_pairs": [
+    5738825,
+    6473018,
+    18086036
+  ],
+  "known_body": 2261,
+  "new_targets": 4,
+  "unknown_body": 9255,
+  "witness_sha256": "6a159fcc09ea015e98a610d21b02b322a1a856d463e2af202542ec80699b034b",
+  "provenance_sha256": "54b64b611abc543096cb88dc716f3f2e4a91484f41587734ec12d1715d363157",
+  "seconds": 47.17526254092809,
+  "scope": "Raw intermediate body joins only; no global novelty or Lean claim."
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 239923,
+  "results": [
+    {
+      "side": "A",
+      "controls": 128,
+      "literal_false_negatives": 126,
+      "multiset_false_negatives": 0,
+      "example": {
+        "prefix": "6d0c95762e26eb8efd4ee94c",
+        "route": "8a15d2858"
+      }
+    },
+    {
+      "side": "B",
+      "controls": 128,
+      "literal_false_negatives": 125,
+      "multiset_false_negatives": 0,
+      "example": {
+        "prefix": "dae6a208fbc3a85d1a3ca497",
+        "route": "737e44f"
+      }
+    }
+  ],
+  "scope": "Synthetic legal positive controls; not a corrected historical overlap count."
+}

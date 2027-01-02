@@ -1,0 +1,19 @@
+six-run panel {'le21': 25508, 'le22': 141747, 'le23': 455252, 'old4': 3998, 'products': 1712098}
+le21 25508 4.612991898148148 240 533.0 1077 11/0 9/1
+le22 141747 25.63422309027778 1726 2930.0 4747 20/1 9/1
+le23 455252 82.33000578703704 7628 9624.5 10854 20/1 9/1
+panel/join.log [1368102.0, 1712098.0, 2159314854.0, 2016314.0, 77.571]
+tail/join.log [5902873.0, 281849.0, 1584062322.0, 661211.0, 75.224]
+family-here/timings.log [54469.0, 61871.0, 81293900.0, 73039.0, 2.932]
+family-here/check.log [54469.0, 61871.0, 5005178775.0, 73039.0, 89.479]
+family-here/timings-extended.log [455966.0, 140505.0, 450438960.0, 294142.0, 19.62]
+distinct bodies with symmetry 27648
+Pi [(19, 1), (20, 7), (21, 53), (22, 37), (23, 94)] six [(21, 4), (22, 43), (23, 113)]
+depth,Pi,six,intersection,union,new 21 61 4 2 63 ['s1_n0_c6682', 's2_n0_c6887']
+depth,Pi,six,intersection,union,new 22 98 47 26 119 ['s10_n0_c6764', 's12_n1_c5057', 's14_n1_c3562', 's14_n1_c5807', 's14_n1_c8585', 's16_n1_c10828', 's17_n0_c1304', 's18_n1_c5454', 's1_n0_c6682', 's20_n0_c11309', 's20_n0_c1723', 's22_n1_c1694', 's23_n0_c6324', 's2_n0_c3854', 's2_n0_c6887', 's3_n1_c7182', 's4_n0_c1680', 's4_n1_c7776', 's8_n0_c9460', 's8_n1_c11096', 's8_n1_c3175']
+depth,Pi,six,intersection,union,new 23 192 160 160 192 []
+Pi witnesses outside six-run paths [('s0_n0_c11388', 21), ('s0_n1_c5845', 23), ('s1_n0_c1543', 21), ('s1_n0_c6407', 23)]
+panel workload proportion 0.8222429800724638
+including repairs, depth Pi joined intersection union new 21 61 5 2 64 ['s1_n0_c6682', 's20_n1_c1561', 's2_n0_c6887']
+including repairs, depth Pi joined intersection union new 22 98 55 30 123 ['s10_n0_c6764', 's12_n1_c5057', 's14_n1_c3562', 's14_n1_c5807', 's14_n1_c8585', 's16_n1_c10828', 's17_n0_c1304', 's18_n1_c5454', 's1_n0_c6682', 's20_n0_c11309', 's20_n0_c1723', 's20_n1_c10004', 's20_n1_c6198', 's22_n1_c1694', 's23_n0_c6324', 's23_n1_c2475', 's2_n0_c3854', 's2_n0_c6887', 's3_n1_c7182', 's4_n0_c1680', 's4_n1_c7776', 's4_n1_c9217', 's8_n0_c9460', 's8_n1_c11096', 's8_n1_c3175']
+including repairs, depth Pi joined intersection union new 23 192 162 162 192 []

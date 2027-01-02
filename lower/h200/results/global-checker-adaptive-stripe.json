@@ -1,0 +1,35 @@
+{
+  "target_edge": "201e1c21221b23181f1a191d",
+  "fixed_side": 0,
+  "fixed_palette": "000000010102010303030202",
+  "variable_palette_population": 369600,
+  "orbit_counts": [
+    66,
+    66
+  ],
+  "orders": [
+    {
+      "order": 0,
+      "edge_tuples": 5,
+      "fixed_side_possible": 5
+    },
+    {
+      "order": 1,
+      "edge_tuples": 6,
+      "fixed_side_possible": 6
+    }
+  ],
+  "projected_upper": {
+    "21": 369600,
+    "23": 369600
+  },
+  "projected_impossible": {
+    "21": 0,
+    "23": 0
+  },
+  "includes_test_body": true,
+  "setup_seconds": 3.088,
+  "scan_seconds": 4.294,
+  "total_seconds": 7.402,
+  "scope": "Necessary center projection only, ignoring exact core prices and corners. No full-state solves or global exclusions."
+}

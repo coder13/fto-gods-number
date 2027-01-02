@@ -1,0 +1,390 @@
+{
+  "dual_replayed": 64,
+  "seconds": 1.555318917002296,
+  "rows": [
+    {
+      "source": 3859282049,
+      "destination": 1096786050,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4069328091,
+      "destination": 1108584409,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 927432845,
+      "destination": 3417434763,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4066390540,
+      "destination": 1615579665,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3859281844,
+      "destination": 1096785840,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4069328186,
+      "destination": 1108584505,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 927432557,
+      "destination": 3417434481,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 10883346,
+      "destination": 1853806861,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 6992525,
+      "destination": 1841759881,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4066390420,
+      "destination": 1615579537,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3829146029,
+      "destination": 1086786986,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2608532673,
+      "destination": 3364394431,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2166413966,
+      "destination": 1367340685,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 1102849275,
+      "destination": 1366519039,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 3616955079,
+      "destination": 2206895567,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 751170903,
+      "destination": 2685494111,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1083374057,
+      "destination": 1070367983,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 1427603189,
+      "destination": 2209615347,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 6892096,
+      "destination": 4066620734,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1819443289,
+      "destination": 3174725211,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 11996061,
+      "destination": 3500252062,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2608532853,
+      "destination": 3364394607,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 396158018,
+      "destination": 346380105,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 4006861272,
+      "destination": 2672649443,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2601082369,
+      "destination": 341895175,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 178609439,
+      "destination": 2089270555,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1491705055,
+      "destination": 4246897370,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3677411759,
+      "destination": 3659820713,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 1840135135,
+      "destination": 3554172892,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 662155476,
+      "destination": 349260767,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2750824177,
+      "destination": 213094907,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4008911461,
+      "destination": 737980269,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 871880436,
+      "destination": 2545218047,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2471283566,
+      "destination": 1079287410,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 436435580,
+      "destination": 1780750463,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 817424539,
+      "destination": 1410658463,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2604904041,
+      "destination": 3358358117,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 593035389,
+      "destination": 2540836990,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2604903570,
+      "destination": 3358357649,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 12176159,
+      "destination": 1364428317,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1819501281,
+      "destination": 2671543522,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 266923941,
+      "destination": 4151467936,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2091479357,
+      "destination": 754940480,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3842355297,
+      "destination": 2458423132,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3859282049,
+      "destination": 1707357952,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4069328091,
+      "destination": 4189551182,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 927432845,
+      "destination": 3049520043,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4066390540,
+      "destination": 1991293422,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3859281844,
+      "destination": 1707357844,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4069328186,
+      "destination": 4189551183,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 927432557,
+      "destination": 3049520623,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 10883346,
+      "destination": 2283985937,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 6992525,
+      "destination": 3428846475,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 4066390420,
+      "destination": 1991293315,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 3829146029,
+      "destination": 1759911629,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2608532673,
+      "destination": 2462228961,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 2166413966,
+      "destination": 1070735546,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 1102849275,
+      "destination": 2351237608,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 3616955079,
+      "destination": 1452105363,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 751170903,
+      "destination": 772286871,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1083374057,
+      "destination": 3357491453,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 1427603189,
+      "destination": 3507711399,
+      "tier": 2,
+      "charged_length": 22
+    },
+    {
+      "source": 6892096,
+      "destination": 1271039378,
+      "tier": 1,
+      "charged_length": 23
+    },
+    {
+      "source": 1819443289,
+      "destination": 1607302200,
+      "tier": 1,
+      "charged_length": 23
+    }
+  ]
+}

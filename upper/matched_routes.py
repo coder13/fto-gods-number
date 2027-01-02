@@ -1,0 +1,132 @@
+"""Compare 9-turn ordinary and 10-turn short routes on identical starts.
+
+Use --runs to audit the original search outputs. The default mode checks
+the saved outcome masks and replays the 2,785 fallback solutions. Counts
+of misses depend on the search, even if all positive witnesses verify.
+"""
+import argparse
+from collections import Counter
+from contextlib import redirect_stdout
+import gzip
+from hashlib import sha256
+from pathlib import Path
+import re
+
+from convert import record
+from repair_verify import verified_records
+from sliced import batch
+
+
+def trial(folder, name, starts, bound):
+    log = (folder / (name+'.log')).read_text()
+    short = name.endswith('-10')
+    depth = 9 if name.endswith('-9') or name in ('hard1', 'hard256', 'free9') else 10
+    cap = 1 if name.startswith('k') or name == 'hard1' else 256 if name == 'hard256' else 2**64-1
+    assert f'bound {bound} depth {depth} cap {cap} policy Flexible' in log.splitlines()
+    assert ('short entrances only' in log) == short
+    misses = {}
+    for line in log.splitlines():
+        if line.startswith('uncovered '):
+            _, a, b, raw = line.split()
+            assert raw not in misses
+            misses[raw] = tuple(sorted((int(a), int(b))))
+    hits = (folder / (name+'.tsv')).read_bytes()
+    labels = []
+    for line in hits.decode('ascii').splitlines():
+        _, word, _ = record(line)
+        assert len(word) <= bound
+        labels.append(line.split('\t')[0])
+    assert set(misses) <= set(starts)
+    assert labels == [s for s in starts if s not in misses]
+    (tests, solved, size), = re.findall(r'^tested (\d+) endpoints, solved (\d+)/(\d+) ', log, re.M)
+    assert int(solved) == len(labels) and int(size) == len(starts)
+    print(name, 'tested', tests, 'verified', len(labels), 'misses', len(misses),
+          'hit sha256', sha256(hits).hexdigest(), flush=True)
+    return misses
+
+
+def measure(folder, data, starts):
+    masks = bytearray(len(starts))
+    for k in range(29, 32):
+        for d in (9, 10):
+            missing = trial(folder, f'k{k}-{d}', starts, k)
+            for i, label in enumerate(starts):
+                if label in missing:
+                    masks[i] |= 1 << (2*(k-29) + d-9)
+    (data / 'route-misses.bin').write_bytes(masks)
+    raw_stress = (folder / 'sole31-left.txt').read_bytes()
+    assert sha256(raw_stress).hexdigest() == '43ecb95857f4ec5aa4d6c1b7bb43344c45a16b8a4a4a139fbe2798ac7a681ffd'
+    stress = raw_stress.decode('ascii').splitlines()
+    assert len(stress) == len(set(stress)) == 11785
+    first = trial(folder, 'hard1', stress, 31)
+    more = trial(folder, 'hard256', stress, 31)
+    assert len(first) == 2806 and len(more) == 2785 and more.keys() <= first.keys()
+    left = (folder / 'left.txt').read_text().splitlines()
+    assert left == list(more) == sorted(more)
+    assert trial(folder, 'free9', left, 31) == more
+    assert Counter(more.values()) == {(9, 9): 1, (9, 10): 124, (10, 10): 2660}
+    print('remaining ordinary ranks', sorted(Counter(more.values()).items()))
+    for k, name in [(31, 'free10'), (30, 'left30'), (29, 'left29')]:
+        assert not trial(folder, name, left, k)
+    words = (folder / 'left29.tsv').read_bytes()
+    (data / 'matched29.tsv.gz').write_bytes(gzip.compress(words, mtime=0))
+
+
+def check(data, lean, runs):
+    source = gzip.decompress((data / 'ten29.tsv.gz').read_bytes())
+    assert sha256(source).hexdigest() == '7cf64f2d73b1dd42b78108e97deb8aa8fe1d8663b7b7a9e157cb058926548d90'
+    starts = [line.split('\t')[0] for line in source.decode('ascii').splitlines()]
+    assert len(starts) == len(set(starts)) == 27734
+    if runs:
+        measure(runs, data, starts)
+    masks = (data / 'route-misses.bin').read_bytes()
+    assert sha256(masks).hexdigest() == '7b7100607cef51f8d90f34d3da4b612593e27b2c36ef879552e128378058810b'
+    assert len(masks) == len(starts) and max(masks) < 64
+    # Missing at a higher budget implies missing at a lower budget,
+    # for each of the two fixed choices of entrance separately.
+    assert all((m >> 2) & ~m == 0 for m in masks)
+    for i, expected in enumerate([(5808,11006,2379), (945,2265,74), (396,24,0)]):
+        counts = Counter((m >> (2*i)) & 3 for m in masks)
+        a, b, both = counts[1]+counts[3], counts[2]+counts[3], counts[3]
+        assert (a,b,both) == expected
+        print('budget', 29+i, 'nine missing', a, 'ten missing', b,
+              'both missing', both, 'either works', len(starts)-both)
+    raw = gzip.decompress((data / 'matched29.tsv.gz').read_bytes())
+    assert sha256(raw).hexdigest() == '37676a91ff2fead9dbfcd9da6dd667bf716a621cb678f50e4e89f2699fb63f5c'
+    records = verified_records(raw.decode('ascii').splitlines(), 2785, bound=29)
+    print('fallback words', len(records), 'sha256', sha256(raw).hexdigest())
+    if lean:
+        with lean.open('w') as output, redirect_stdout(output):
+            print('''import Fto.Stretch
+import Fto.Orbit
+-- Generated by upper/matched_routes.py
+namespace Fto.Sliced.Matched
+set_option maxHeartbeats 100000000
+set_option maxRecDepth 8192''')
+            batch(sorted(records), 'fallback')
+            print('''
+theorem count : fallback.count = 2785 := by decide +kernel
+
+theorem replay : Stretch.Short fallback :=
+  Stretch.replay fallback fallback.frames fallback.words fallbackChecked (by decide +kernel)
+
+def listed (s : State) := ∃ i : Fin fallback.count, s = lane fallback.start i.val
+
+theorem solved : ∀ s, Orbit.From listed s → within s 29 := by
+  apply Orbit.expand
+  rintro _ ⟨i, rfl⟩
+  exact replay i
+
+end Fto.Sliced.Matched
+#print axioms Fto.Sliced.Matched.solved''')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('data', type=Path, nargs='?', default=Path(__file__).resolve().parent/'results/repair')
+    parser.add_argument('--runs', type=Path)
+    parser.add_argument('--lean', type=Path)
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit('enable Python assertions')
+    check(args.data, args.lean, args.runs)

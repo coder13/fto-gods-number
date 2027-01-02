@@ -1,0 +1,22 @@
+{
+  "conditions": 8469,
+  "unconditional_actions": 689,
+  "max_actions": 1869,
+  "min_actions": 689,
+  "word_costs": {
+    "0": 1,
+    "9": 16,
+    "11": 9,
+    "12": 1,
+    "13": 288,
+    "16": 58,
+    "17": 55,
+    "18": 322,
+    "19": 119,
+    "20": 580,
+    "21": 434,
+    "22": 6464,
+    "23": 122
+  },
+  "scope": "All listed words independently replayed in native and geometric models. Each mask requires the indicated center faces to be monochromatic. Counts are distinct labelled corner actions."
+}

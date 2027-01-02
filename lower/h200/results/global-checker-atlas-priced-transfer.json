@@ -1,0 +1,59 @@
+{
+  "route_keys": {
+    "B04": 36,
+    "B06": 36,
+    "B09": 0,
+    "B0a": 0,
+    "B0d": 0
+  },
+  "projected_candidates_before_price": {
+    "B04": 152,
+    "B06": 152,
+    "B09": 0,
+    "B0a": 0,
+    "B0d": 0
+  },
+  "minimum_total_price": {
+    "B04": 24,
+    "B06": 24,
+    "B09": null,
+    "B0a": null,
+    "B0d": null
+  },
+  "priced_candidates": {
+    "B04": 0,
+    "B06": 0,
+    "B09": 0,
+    "B0a": 0,
+    "B0d": 0
+  },
+  "setup_seconds": 2.017,
+  "source_formula_replays": 524,
+  "core_generator_arc_checks": 92160,
+  "recipe_base_checks": 262,
+  "input_sha256": {
+    "global-checker-guard-selected-slices.json": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+    "global-checker-palette-atlas-slices-recipes.tsv.gz": "9a15315fe8db3aa7aa3c77e0a542ede1092c7d4acd80f521b838249c62a30d7b",
+    "global-checker-stripe-residual-gate.json": "03e87ce7bae7f2a192c66fe44a367e33b13883e896576932c6959d481c510933"
+  },
+  "geometric_over_budget_controls": 2,
+  "controls_sha256": "dd5e84413b035848a67db2415917fb3d6dfcd1b9558bc4b4a4a9e31745787c9b",
+  "distinct_prices": {
+    "B04": {},
+    "B06": {},
+    "B09": {},
+    "B0a": {},
+    "B0d": {}
+  },
+  "additions_vs_b9ee": {
+    "B04": {},
+    "B06": {},
+    "B09": {},
+    "B0a": {},
+    "B0d": {}
+  },
+  "native_replays": 0,
+  "geometric_samples": 0,
+  "total_seconds": 3.577,
+  "scope": "Only the 262 frozen atlas recipes, every B core and paired symmetry, followed by exactly six moves whose edge action hits one of the five stripes. All such routes are side-swapping. Minimum prices are witnessed, not distances. Marginal compares only b9ee price masks; B03 is not credited as a new solve."
+}

@@ -1,0 +1,69 @@
+{
+  "source_families": 48,
+  "candidate_body_orbits": 556,
+  "complete_candidates": 0,
+  "best": [
+    {
+      "body": "18191a1b1c20211e23221d1f2426252924242629252b2a2828272b2529262a2728272a2b",
+      "missing": 15,
+      "routes": 1
+    },
+    {
+      "body": "181a1f231b20211c221d191e2524252626242925262b2b2b282827242929272a27282a2a",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "181a1c1e191f211b20231d222626292424242526252a2b2b272b2825292928282a27272a",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "181a1b1f1d23191e20221c212626252929292426242a2b2a2a27282425252b27272b2828",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "181a211e1b1c1f2320191d2226262924242425262528282b272b2725292927282a2b2a2a",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "18191a1b1e1f20231c21221d2625252626292529292727272828282424242a2a2a2b2b2b",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "181a221b1e23201d1c21191f2924262526252429242727272828282926252a2a2a2b2b2b",
+      "missing": 1131,
+      "routes": 3
+    },
+    {
+      "body": "181a221b1e23201d1c21191f2924252626292425242727272828282926252a2a2a2b2b2b",
+      "missing": 1151,
+      "routes": 3
+    },
+    {
+      "body": "181c1a1f1e1b2322201d1921252525292929262626272a272a2b2824242427282b2b282a",
+      "missing": 1151,
+      "routes": 3
+    },
+    {
+      "body": "181a1f231b1c211e221d19202524292526242925262b2b2b282827242629272a27282a2a",
+      "missing": 1152,
+      "routes": 3
+    },
+    {
+      "body": "18191f211e1b2322201d1a1c2424252929292526252b2a28272b2a2426262b272828272a",
+      "missing": 1152,
+      "routes": 3
+    },
+    {
+      "body": "18191c1f1d1b231e20221a21242425292929252625272b2a2a2728242626282b272b282a",
+      "missing": 1152,
+      "routes": 3
+    }
+  ],
+  "seconds": 7.589,
+  "scope": "One-turn entrance and commuting-prefix cancellation from listed certified families. Excludes pinned completed bodies. Uncovered corners remain unknown."
+}

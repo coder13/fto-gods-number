@@ -1,0 +1,553 @@
+{
+  "search": {
+    "two_universal": {
+      "tested": 200704,
+      "within_23": 0
+    },
+    "universal_local_both_orders": {
+      "tested": 14336,
+      "within_23": 410
+    },
+    "three_local": {
+      "tested": 4096,
+      "within_23": 544
+    },
+    "four_local": {
+      "tested": 65536,
+      "within_23": 11536
+    },
+    "five_local": {
+      "tested": 1048576,
+      "within_23": 21904
+    },
+    "universal_two_local_all_orders": {
+      "tested": 344064,
+      "within_23": 23574
+    }
+  },
+  "old_conditions": 673,
+  "new_conditions": 8469,
+  "mask_histogram": [
+    {
+      "before": 449,
+      "additional": 240,
+      "masks": 1
+    },
+    {
+      "before": 449,
+      "additional": 295,
+      "masks": 1
+    },
+    {
+      "before": 449,
+      "additional": 297,
+      "masks": 1
+    },
+    {
+      "before": 449,
+      "additional": 298,
+      "masks": 1
+    },
+    {
+      "before": 449,
+      "additional": 299,
+      "masks": 4
+    },
+    {
+      "before": 449,
+      "additional": 301,
+      "masks": 1
+    },
+    {
+      "before": 453,
+      "additional": 458,
+      "masks": 3
+    },
+    {
+      "before": 453,
+      "additional": 461,
+      "masks": 1
+    },
+    {
+      "before": 453,
+      "additional": 462,
+      "masks": 2
+    },
+    {
+      "before": 453,
+      "additional": 464,
+      "masks": 2
+    },
+    {
+      "before": 453,
+      "additional": 465,
+      "masks": 4
+    },
+    {
+      "before": 453,
+      "additional": 476,
+      "masks": 2
+    },
+    {
+      "before": 453,
+      "additional": 478,
+      "masks": 2
+    },
+    {
+      "before": 457,
+      "additional": 466,
+      "masks": 2
+    },
+    {
+      "before": 457,
+      "additional": 470,
+      "masks": 1
+    },
+    {
+      "before": 457,
+      "additional": 472,
+      "masks": 3
+    },
+    {
+      "before": 457,
+      "additional": 473,
+      "masks": 2
+    },
+    {
+      "before": 457,
+      "additional": 474,
+      "masks": 1
+    },
+    {
+      "before": 457,
+      "additional": 475,
+      "masks": 1
+    },
+    {
+      "before": 457,
+      "additional": 476,
+      "masks": 1
+    },
+    {
+      "before": 457,
+      "additional": 478,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 640,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 642,
+      "masks": 2
+    },
+    {
+      "before": 465,
+      "additional": 644,
+      "masks": 3
+    },
+    {
+      "before": 465,
+      "additional": 645,
+      "masks": 3
+    },
+    {
+      "before": 465,
+      "additional": 646,
+      "masks": 8
+    },
+    {
+      "before": 465,
+      "additional": 647,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 649,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 650,
+      "masks": 3
+    },
+    {
+      "before": 465,
+      "additional": 651,
+      "masks": 3
+    },
+    {
+      "before": 465,
+      "additional": 652,
+      "masks": 2
+    },
+    {
+      "before": 465,
+      "additional": 654,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 655,
+      "masks": 1
+    },
+    {
+      "before": 465,
+      "additional": 656,
+      "masks": 2
+    },
+    {
+      "before": 465,
+      "additional": 657,
+      "masks": 2
+    },
+    {
+      "before": 465,
+      "additional": 658,
+      "masks": 3
+    },
+    {
+      "before": 465,
+      "additional": 659,
+      "masks": 5
+    },
+    {
+      "before": 465,
+      "additional": 660,
+      "masks": 4
+    },
+    {
+      "before": 465,
+      "additional": 661,
+      "masks": 2
+    },
+    {
+      "before": 465,
+      "additional": 662,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 637,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 639,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 640,
+      "masks": 2
+    },
+    {
+      "before": 473,
+      "additional": 642,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 644,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 654,
+      "masks": 1
+    },
+    {
+      "before": 473,
+      "additional": 655,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 803,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 804,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 806,
+      "masks": 2
+    },
+    {
+      "before": 481,
+      "additional": 809,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 816,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 817,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 818,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 819,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 820,
+      "masks": 6
+    },
+    {
+      "before": 481,
+      "additional": 821,
+      "masks": 3
+    },
+    {
+      "before": 481,
+      "additional": 822,
+      "masks": 5
+    },
+    {
+      "before": 481,
+      "additional": 823,
+      "masks": 2
+    },
+    {
+      "before": 481,
+      "additional": 824,
+      "masks": 5
+    },
+    {
+      "before": 481,
+      "additional": 832,
+      "masks": 1
+    },
+    {
+      "before": 481,
+      "additional": 833,
+      "masks": 4
+    },
+    {
+      "before": 481,
+      "additional": 834,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 804,
+      "masks": 2
+    },
+    {
+      "before": 485,
+      "additional": 805,
+      "masks": 2
+    },
+    {
+      "before": 485,
+      "additional": 806,
+      "masks": 2
+    },
+    {
+      "before": 485,
+      "additional": 807,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 808,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 809,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 810,
+      "masks": 2
+    },
+    {
+      "before": 485,
+      "additional": 811,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 812,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 813,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 818,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 819,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 820,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 821,
+      "masks": 3
+    },
+    {
+      "before": 485,
+      "additional": 824,
+      "masks": 1
+    },
+    {
+      "before": 485,
+      "additional": 825,
+      "masks": 1
+    },
+    {
+      "before": 497,
+      "additional": 765,
+      "masks": 1
+    },
+    {
+      "before": 497,
+      "additional": 766,
+      "masks": 1
+    },
+    {
+      "before": 505,
+      "additional": 947,
+      "masks": 4
+    },
+    {
+      "before": 505,
+      "additional": 949,
+      "masks": 5
+    },
+    {
+      "before": 505,
+      "additional": 950,
+      "masks": 2
+    },
+    {
+      "before": 505,
+      "additional": 951,
+      "masks": 2
+    },
+    {
+      "before": 505,
+      "additional": 952,
+      "masks": 3
+    },
+    {
+      "before": 505,
+      "additional": 953,
+      "masks": 2
+    },
+    {
+      "before": 505,
+      "additional": 961,
+      "masks": 20
+    },
+    {
+      "before": 505,
+      "additional": 962,
+      "masks": 3
+    },
+    {
+      "before": 505,
+      "additional": 963,
+      "masks": 1
+    },
+    {
+      "before": 505,
+      "additional": 973,
+      "masks": 6
+    },
+    {
+      "before": 513,
+      "additional": 937,
+      "masks": 1
+    },
+    {
+      "before": 513,
+      "additional": 938,
+      "masks": 4
+    },
+    {
+      "before": 513,
+      "additional": 939,
+      "masks": 1
+    },
+    {
+      "before": 513,
+      "additional": 940,
+      "masks": 2
+    },
+    {
+      "before": 533,
+      "additional": 1065,
+      "masks": 7
+    },
+    {
+      "before": 533,
+      "additional": 1068,
+      "masks": 2
+    },
+    {
+      "before": 533,
+      "additional": 1077,
+      "masks": 4
+    },
+    {
+      "before": 533,
+      "additional": 1080,
+      "masks": 2
+    },
+    {
+      "before": 533,
+      "additional": 1089,
+      "masks": 1
+    },
+    {
+      "before": 537,
+      "additional": 1072,
+      "masks": 12
+    },
+    {
+      "before": 569,
+      "additional": 1168,
+      "masks": 6
+    },
+    {
+      "before": 569,
+      "additional": 1180,
+      "masks": 2
+    },
+    {
+      "before": 609,
+      "additional": 1260,
+      "masks": 1
+    }
+  ],
+  "scope": "Only the listed sequences of universal and local macros, reduced by the existing sound same-face/commuting simplifier. Face mask conditions are sufficient for preservation of colored centers. No global coverage claim."
+}

@@ -1,0 +1,4 @@
+transitions 7464960 elapsed 0.628494
+universal 1683 through12 660 checks 4188987 elapsed 1.61362
+blocks 5831 alternatives 5833 multiple 2 gaps 14513359 elapsed 6.78071
+blocks 6521 alternatives 6551 multiple 30 gaps 16230769 elapsed 13.713

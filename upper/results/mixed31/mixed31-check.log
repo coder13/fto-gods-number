@@ -1,0 +1,2 @@
+distinct 475 lengths [(25, 1), (26, 5), (27, 10), (28, 27), (29, 63), (30, 136), (31, 233)] geometric and native replay passed
+base count 27734 fixed corners 26624640 reported physical replays 26624165 additional words 475

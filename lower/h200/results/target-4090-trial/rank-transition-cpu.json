@@ -1,0 +1,41 @@
+{
+  "setup_seconds": 0.0294838,
+  "transition_bytes": 42577920,
+  "runs": [
+    {
+      "mode": 0,
+      "seconds": 2.39494,
+      "nodes": 64716400
+    },
+    {
+      "mode": 1,
+      "seconds": 2.44243,
+      "nodes": 64716400
+    },
+    {
+      "mode": 1,
+      "seconds": 2.35132,
+      "nodes": 64716400
+    },
+    {
+      "mode": 0,
+      "seconds": 2.34443,
+      "nodes": 64716400
+    },
+    {
+      "mode": 0,
+      "seconds": 2.34175,
+      "nodes": 64716400
+    },
+    {
+      "mode": 1,
+      "seconds": 2.32985,
+      "nodes": 64716400
+    }
+  ],
+  "scope": "CPU-only, all 65,552 tasks. Mode 0 corner-gated baseline; mode 1 carries six-edge ranks. Every output compared byte-for-byte. Setup excluded from runs. No GPU speed or coverage claim.",
+  "median_seconds": {
+    "0": 2.34443,
+    "1": 2.35132
+  }
+}

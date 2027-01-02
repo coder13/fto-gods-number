@@ -1,0 +1,55 @@
+{
+  "census": {
+    "active": 141879,
+    "positive": 136878,
+    "whole": 1635,
+    "half": 1635,
+    "boxes": 651237,
+    "joint": 4536,
+    "longest": 2,
+    "peak": 83,
+    "branches": 31734,
+    "empty": 324,
+    "single": 584319513918528,
+    "total": 592223213009664
+  },
+  "possible": 46030137753600000,
+  "universal": {
+    "free": 1635,
+    "pairs": 60
+  },
+  "panels": [
+    {
+      "blocks": 39665,
+      "quick": 4969,
+      "joint": 75,
+      "overlap": 4152
+    },
+    {
+      "blocks": 45889,
+      "quick": 6584,
+      "joint": 72,
+      "overlap": 4769
+    }
+  ],
+  "scans": {
+    "blocks": 230034313,
+    "old": 20920679,
+    "checked": 111510134,
+    "new": 85554,
+    "joint": 147,
+    "gaps": 400143980555,
+    "repaired": 186236253
+  },
+  "verified_pairs": 85701,
+  "plans": {
+    "plans": 10720,
+    "direct": 26682080,
+    "shifted": 300768,
+    "secondary": 1016
+  },
+  "new_beyond_fold": 76633,
+  "complete": 21009664,
+  "position_orbits_at_least": 19595231688960,
+  "position_orbits_at_most": 19604537671680
+}

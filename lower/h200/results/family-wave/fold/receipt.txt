@@ -1,0 +1,6 @@
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+rules 993339 sufficient 903417 free 1683 prepared 0.931506
+blocks 12345151 old 1058897 gaps 21103526297 checked 9975882 passing 20927 normal_checked 5827328 via12 464 via13 5365 joint 2 free 1652 normal 4120 new 5831 repaired 12388765 digest 12305900113858940547
+replay 2.15455 sort 1.19273 probe 1.25169 elapsed 4.59897
+blocks 16608494 old 1331778 gaps 29963996078 checked 14544661 passing 39932 normal_checked 8421429 via12 455 via13 6036 joint 30 free 2404 normal 4695 new 6521 repaired 13370886 digest 13848516496175323593
+replay 3.56699 sort 1.74255 probe 2.02078 elapsed 7.33032

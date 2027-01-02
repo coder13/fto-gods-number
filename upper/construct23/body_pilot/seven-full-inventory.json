@@ -1,0 +1,95 @@
+{
+  "manifest": "lower/h200/results/global-return-completed.tsv",
+  "sha256": "4945d937807b42aee12e3710c9f5dd1c708f475c7c1f102e7e7e819067c39bd2",
+  "schedule_report": "lower/h200/results/global-checker-seven-v1/report.json",
+  "matches": 7,
+  "bodies": 7,
+  "net_new_keys": 0,
+  "results": [
+    {
+      "id": "0",
+      "canonical_body": "18191a1b1c1d1e1f20212223242925252624262529272a28282b272924262a272b2b282a",
+      "match": {
+        "row_zero_based": 101,
+        "body": "18191a1b1c1d1e1f20212223242925252624262529272a28282b272924262a272b2b282a",
+        "number": 16,
+        "kind": "original"
+      },
+      "scheduled_keys": 786,
+      "net_new_keys": 0
+    },
+    {
+      "id": "1",
+      "canonical_body": "18191a1b1c1d1e1f23222120242626252929262424272b2b282a2a2925252a28282b2727",
+      "match": {
+        "row_zero_based": 276,
+        "body": "18191a1b1c1d1e1f23222120242626252929262424272b2b282a2a2925252a28282b2727",
+        "number": 16,
+        "kind": "original"
+      },
+      "scheduled_keys": 786,
+      "net_new_keys": 0
+    },
+    {
+      "id": "3",
+      "canonical_body": "18191a1b1c1e221f20211d23242424252525262626272a2b27282a2929292b2827282b2a",
+      "match": {
+        "row_zero_based": 472,
+        "body": "18191a1b1c1e221f20211d23242424252525262626272a2b27282a2929292b2827282b2a",
+        "number": 1,
+        "kind": "derived"
+      },
+      "scheduled_keys": 11520,
+      "net_new_keys": 0
+    },
+    {
+      "id": "5",
+      "canonical_body": "18191b1a1c1d1f1e212023222424252525242626292727282828272929262a2a2b2b2b2a",
+      "match": {
+        "row_zero_based": 984,
+        "body": "18191b1a1c1d1f1e212023222424252525242626292727282828272929262a2a2b2b2b2a",
+        "number": 16,
+        "kind": "original"
+      },
+      "scheduled_keys": 786,
+      "net_new_keys": 0
+    },
+    {
+      "id": "16",
+      "canonical_body": "18191e1f1c1d1a1b232221202426252529242624292b28272a2728292526282b2a272a2b",
+      "match": {
+        "row_zero_based": 1504,
+        "body": "18191e1f1c1d1a1b232221202426252529242624292b28272a2728292526282b2a272a2b",
+        "number": 12,
+        "kind": "original"
+      },
+      "scheduled_keys": 988,
+      "net_new_keys": 0
+    },
+    {
+      "id": "22",
+      "canonical_body": "181a1b221f1d211e1c202319252424262924262525272a2a28282729292627282b2a2b2b",
+      "match": {
+        "row_zero_based": 2252,
+        "body": "181a1b221f1d211e1c202319252424262924262525272a2a28282729292627282b2a2b2b",
+        "number": 2,
+        "kind": "derived"
+      },
+      "scheduled_keys": 5856,
+      "net_new_keys": 0
+    },
+    {
+      "id": "24",
+      "canonical_body": "181a1e201f1d231b22191c2126242525242426262927272828282a2929252a2b2b272b2a",
+      "match": {
+        "row_zero_based": 2361,
+        "body": "181a1e201f1d231b22191c2126242525242426262927272828282a2929252a2b2b272b2a",
+        "number": 2,
+        "kind": "derived"
+      },
+      "scheduled_keys": 5856,
+      "net_new_keys": 0
+    }
+  ],
+  "scope": "Full-body overlap only, assuming the completed-body inventory. Alternate Lean certificates remain valid."
+}

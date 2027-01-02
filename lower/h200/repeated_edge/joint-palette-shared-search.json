@@ -1,0 +1,289 @@
+{
+  "scope": "Bounded full-state suffix search after shared 15-turn prefixes. Four bodies with two random prefixes each and two guided bodies. No global credit; hits can overlap known solutions and each other.",
+  "region_hashes": {
+    "bodies.tsv": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+    "targets.tsv": "a333bf06443429131e0795047eede46abf3384203ac912d29f987f663fff8356",
+    "provenance.tsv": "7431267b8512eddb8194495243642565733b4c68787604d39f6bfeb9971c5aaf"
+  },
+  "bundle_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "guided_sha256": "332bb9d89470ab996443200c043da40332fbfc8bb892afa8f206be5ed7d08f25",
+  "jobs": [
+    {
+      "body": 0,
+      "prefix": [
+        7,
+        13,
+        9,
+        12,
+        14,
+        0,
+        15,
+        4,
+        6,
+        12,
+        1,
+        5,
+        9,
+        8,
+        4
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 0,
+      "prefix": [
+        14,
+        12,
+        8,
+        4,
+        2,
+        3,
+        1,
+        15,
+        5,
+        10,
+        0,
+        15,
+        10,
+        13,
+        3
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 2048,
+      "prefix": [
+        7,
+        13,
+        9,
+        12,
+        14,
+        0,
+        15,
+        4,
+        6,
+        12,
+        1,
+        5,
+        9,
+        8,
+        4
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 2048,
+      "prefix": [
+        14,
+        12,
+        8,
+        4,
+        2,
+        3,
+        1,
+        15,
+        5,
+        10,
+        0,
+        15,
+        10,
+        13,
+        3
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 4096,
+      "prefix": [
+        7,
+        13,
+        9,
+        12,
+        14,
+        0,
+        15,
+        4,
+        6,
+        12,
+        1,
+        5,
+        9,
+        8,
+        4
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 4096,
+      "prefix": [
+        14,
+        12,
+        8,
+        4,
+        2,
+        3,
+        1,
+        15,
+        5,
+        10,
+        0,
+        15,
+        10,
+        13,
+        3
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 6144,
+      "prefix": [
+        7,
+        13,
+        9,
+        12,
+        14,
+        0,
+        15,
+        4,
+        6,
+        12,
+        1,
+        5,
+        9,
+        8,
+        4
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 6144,
+      "prefix": [
+        14,
+        12,
+        8,
+        4,
+        2,
+        3,
+        1,
+        15,
+        5,
+        10,
+        0,
+        15,
+        10,
+        13,
+        3
+      ],
+      "kind": "random"
+    },
+    {
+      "body": 4329,
+      "prefix": [
+        10,
+        15,
+        14,
+        7,
+        4,
+        11,
+        14,
+        2,
+        7,
+        12,
+        1,
+        7,
+        5,
+        0,
+        3
+      ],
+      "kind": "guided"
+    },
+    {
+      "body": 5487,
+      "prefix": [
+        3,
+        6,
+        11,
+        13,
+        6,
+        10,
+        3,
+        1,
+        2,
+        6,
+        13,
+        11,
+        7,
+        4,
+        2
+      ],
+      "kind": "guided"
+    }
+  ],
+  "cap_per_target": 20000,
+  "total_node_cap": 5000000,
+  "targets_per_run": 115200,
+  "prepare_seconds": 0.01693662499928905,
+  "setup_seconds": 9.622042083999986,
+  "search_seconds": 1.4107706659997348,
+  "replay_seconds": 0.00021816700063936878,
+  "unique_replayed_targets": 2,
+  "median_direct_seconds": 0.2849635,
+  "median_cached_seconds": 0.27595000000000003,
+  "speed_ratio": 1.032663526001087,
+  "runs": [
+    {
+      "cached": false,
+      "nodes": 1002674,
+      "found": 2,
+      "exhausted": 115198,
+      "capped": 0,
+      "cached_root_cuts": 0,
+      "seconds": 0.283249,
+      "cpu_seconds": 0.283257
+    },
+    {
+      "cached": true,
+      "nodes": 1002674,
+      "found": 2,
+      "exhausted": 115198,
+      "capped": 0,
+      "cached_root_cuts": 79002,
+      "seconds": 0.277761,
+      "cpu_seconds": 0.277596
+    },
+    {
+      "cached": true,
+      "nodes": 1002674,
+      "found": 2,
+      "exhausted": 115198,
+      "capped": 0,
+      "cached_root_cuts": 79002,
+      "seconds": 0.274139,
+      "cpu_seconds": 0.273931
+    },
+    {
+      "cached": false,
+      "nodes": 1002674,
+      "found": 2,
+      "exhausted": 115198,
+      "capped": 0,
+      "cached_root_cuts": 0,
+      "seconds": 0.286678,
+      "cpu_seconds": 0.286616
+    }
+  ],
+  "hits": [
+    {
+      "job": 8,
+      "corner": 3741,
+      "target": "3cc38a122d30b4af811fab45abee4955874f4685f6d2a79cc1886284e8520923",
+      "solution": "afe74be27c17503c2982509"
+    },
+    {
+      "job": 9,
+      "corner": 10400,
+      "target": "09792eb269b81965177a3cffc1f5a5e7cdf9d363117a7546fb62a175bafb33f2",
+      "solution": "36bd6a3126db7424b47c6be"
+    }
+  ]
+}

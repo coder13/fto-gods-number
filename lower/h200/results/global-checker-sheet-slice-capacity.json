@@ -1,0 +1,790 @@
+{
+  "named_slice_population": 1019744590233600000,
+  "unpriced_upper_per_unit": 75582720,
+  "rows": [
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 0,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 1,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 2,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 3,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 4,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 5,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 6,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 7,
+      "upper_per_unit": 75582208,
+      "units_for_10pct": 1349186029,
+      "units_for_50pct": 6745930142,
+      "units_for_full": 13491860284
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 8,
+      "upper_per_unit": 75541872,
+      "units_for_10pct": 1349906434,
+      "units_for_50pct": 6749532169,
+      "units_for_full": 13499064337
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 9,
+      "upper_per_unit": 72802064,
+      "units_for_10pct": 1400708352,
+      "units_for_50pct": 7003541756,
+      "units_for_full": 14007083512
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 10,
+      "upper_per_unit": 59734536,
+      "units_for_10pct": 1707127332,
+      "units_for_50pct": 8535636657,
+      "units_for_full": 17071273313
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 11,
+      "upper_per_unit": 36827504,
+      "units_for_10pct": 2768975574,
+      "units_for_50pct": 13844877870,
+      "units_for_full": 27689755739
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 12,
+      "upper_per_unit": 16091151,
+      "units_for_10pct": 6337300485,
+      "units_for_50pct": 31686502421,
+      "units_for_full": 63373004842
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 13,
+      "upper_per_unit": 4982283,
+      "units_for_10pct": 20467416047,
+      "units_for_50pct": 102337080234,
+      "units_for_full": 204674160467
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 14,
+      "upper_per_unit": 1153216,
+      "units_for_10pct": 88426156959,
+      "units_for_50pct": 442130784794,
+      "units_for_full": 884261569588
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 15,
+      "upper_per_unit": 221233,
+      "units_for_10pct": 460936926333,
+      "units_for_50pct": 2304684631664,
+      "units_for_full": 4609369263327
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 16,
+      "upper_per_unit": 38801,
+      "units_for_10pct": 2628139971222,
+      "units_for_50pct": 13140699856107,
+      "units_for_full": 26281399712214
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 17,
+      "upper_per_unit": 6505,
+      "units_for_10pct": 15676319603899,
+      "units_for_50pct": 78381598019493,
+      "units_for_full": 156763196038986
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 18,
+      "upper_per_unit": 1049,
+      "units_for_10pct": 97211114416931,
+      "units_for_50pct": 486055572084653,
+      "units_for_full": 972111144169305
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 19,
+      "upper_per_unit": 153,
+      "units_for_10pct": 666499732178824,
+      "units_for_50pct": 3332498660894118,
+      "units_for_full": 6664997321788236
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 20,
+      "upper_per_unit": 17,
+      "units_for_10pct": 5998497589609412,
+      "units_for_50pct": 29992487948047059,
+      "units_for_full": 59984975896094118
+    },
+    {
+      "budget": 21,
+      "charged_prefix_and_seam": 21,
+      "upper_per_unit": 1,
+      "units_for_10pct": 101974459023360000,
+      "units_for_50pct": 509872295116800000,
+      "units_for_full": 1019744590233600000
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 0,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 1,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 2,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 3,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 4,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 5,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 6,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 7,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 8,
+      "upper_per_unit": 75582720,
+      "units_for_10pct": 1349176889,
+      "units_for_50pct": 6745884445,
+      "units_for_full": 13491768889
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 9,
+      "upper_per_unit": 75582208,
+      "units_for_10pct": 1349186029,
+      "units_for_50pct": 6745930142,
+      "units_for_full": 13491860284
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 10,
+      "upper_per_unit": 75541872,
+      "units_for_10pct": 1349906434,
+      "units_for_50pct": 6749532169,
+      "units_for_full": 13499064337
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 11,
+      "upper_per_unit": 72802064,
+      "units_for_10pct": 1400708352,
+      "units_for_50pct": 7003541756,
+      "units_for_full": 14007083512
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 12,
+      "upper_per_unit": 59734536,
+      "units_for_10pct": 1707127332,
+      "units_for_50pct": 8535636657,
+      "units_for_full": 17071273313
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 13,
+      "upper_per_unit": 36827504,
+      "units_for_10pct": 2768975574,
+      "units_for_50pct": 13844877870,
+      "units_for_full": 27689755739
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 14,
+      "upper_per_unit": 16091151,
+      "units_for_10pct": 6337300485,
+      "units_for_50pct": 31686502421,
+      "units_for_full": 63373004842
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 15,
+      "upper_per_unit": 4982283,
+      "units_for_10pct": 20467416047,
+      "units_for_50pct": 102337080234,
+      "units_for_full": 204674160467
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 16,
+      "upper_per_unit": 1153216,
+      "units_for_10pct": 88426156959,
+      "units_for_50pct": 442130784794,
+      "units_for_full": 884261569588
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 17,
+      "upper_per_unit": 221233,
+      "units_for_10pct": 460936926333,
+      "units_for_50pct": 2304684631664,
+      "units_for_full": 4609369263327
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 18,
+      "upper_per_unit": 38801,
+      "units_for_10pct": 2628139971222,
+      "units_for_50pct": 13140699856107,
+      "units_for_full": 26281399712214
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 19,
+      "upper_per_unit": 6505,
+      "units_for_10pct": 15676319603899,
+      "units_for_50pct": 78381598019493,
+      "units_for_full": 156763196038986
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 20,
+      "upper_per_unit": 1049,
+      "units_for_10pct": 97211114416931,
+      "units_for_50pct": 486055572084653,
+      "units_for_full": 972111144169305
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 21,
+      "upper_per_unit": 153,
+      "units_for_10pct": 666499732178824,
+      "units_for_50pct": 3332498660894118,
+      "units_for_full": 6664997321788236
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 22,
+      "upper_per_unit": 17,
+      "units_for_10pct": 5998497589609412,
+      "units_for_50pct": 29992487948047059,
+      "units_for_full": 59984975896094118
+    },
+    {
+      "budget": 23,
+      "charged_prefix_and_seam": 23,
+      "upper_per_unit": 1,
+      "units_for_10pct": 101974459023360000,
+      "units_for_50pct": 509872295116800000,
+      "units_for_full": 1019744590233600000
+    }
+  ],
+  "grammar": [
+    {
+      "budget": 21,
+      "seam": "empty",
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 1813985280
+        },
+        {
+          "max_prefix": 1,
+          "upper": 30837749760
+        },
+        {
+          "max_prefix": 2,
+          "upper": 437170452480
+        },
+        {
+          "max_prefix": 3,
+          "upper": 6125828290560
+        },
+        {
+          "max_prefix": 4,
+          "upper": 85767038023680
+        },
+        {
+          "max_prefix": 5,
+          "upper": 1200743974287360
+        },
+        {
+          "max_prefix": 6,
+          "upper": 16810421081978880
+        },
+        {
+          "max_prefix": 7,
+          "upper": 235344420222646272
+        },
+        {
+          "max_prefix": 8,
+          "upper": 3293187655898609664
+        },
+        {
+          "max_prefix": 9,
+          "upper": 44550335549176657920
+        },
+        {
+          "max_prefix": 10,
+          "upper": 518474704029125031936
+        },
+        {
+          "max_prefix": 11,
+          "upper": 4609045057877672835072
+        },
+        {
+          "max_prefix": 12,
+          "upper": 29631316275568825448448
+        },
+        {
+          "max_prefix": 13,
+          "upper": 138097920754644747663360
+        },
+        {
+          "max_prefix": 14,
+          "upper": 489582557920616303671296
+        },
+        {
+          "max_prefix": 15,
+          "upper": 1433586118639468100302848
+        },
+        {
+          "max_prefix": 16,
+          "upper": 3751486026123118188017664
+        },
+        {
+          "max_prefix": 17,
+          "upper": 9191839227703902536054784
+        },
+        {
+          "max_prefix": 18,
+          "upper": 21474241551826177545320448
+        },
+        {
+          "max_prefix": 19,
+          "upper": 46554227994409507449845760
+        },
+        {
+          "max_prefix": 20,
+          "upper": 85567540238428020634662912
+        },
+        {
+          "max_prefix": 21,
+          "upper": 117696150321737384433924096
+        }
+      ],
+      "first_not_vetoed": {
+        "10": 7,
+        "50": 8,
+        "100": 8
+      }
+    },
+    {
+      "budget": 21,
+      "seam": "empty_or_any_BA",
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 117909043200
+        },
+        {
+          "max_prefix": 1,
+          "upper": 2004453734400
+        },
+        {
+          "max_prefix": 2,
+          "upper": 28416079411200
+        },
+        {
+          "max_prefix": 3,
+          "upper": 398178838886400
+        },
+        {
+          "max_prefix": 4,
+          "upper": 5574857471539200
+        },
+        {
+          "max_prefix": 5,
+          "upper": 78047874943531008
+        },
+        {
+          "max_prefix": 6,
+          "upper": 1092136975945414656
+        },
+        {
+          "max_prefix": 7,
+          "upper": 14782392736156465152
+        },
+        {
+          "max_prefix": 8,
+          "upper": 172591050169366591488
+        },
+        {
+          "max_prefix": 9,
+          "upper": 1549544640135639840768
+        },
+        {
+          "max_prefix": 10,
+          "upper": 10194006549086168659968
+        },
+        {
+          "max_prefix": 11,
+          "upper": 49702243671612568614912
+        },
+        {
+          "max_prefix": 12,
+          "upper": 189495008657784229312512
+        },
+        {
+          "max_prefix": 13,
+          "upper": 606207673779750534100992
+        },
+        {
+          "max_prefix": 14,
+          "upper": 1714557586858750690179072
+        },
+        {
+          "max_prefix": 15,
+          "upper": 4435003009318266763720704
+        },
+        {
+          "max_prefix": 16,
+          "upper": 10763483267535720936093696
+        },
+        {
+          "max_prefix": 17,
+          "upper": 24393219797306980354996224
+        },
+        {
+          "max_prefix": 18,
+          "upper": 49414662854169994363385856
+        },
+        {
+          "max_prefix": 19,
+          "upper": 84985624017833932855425024
+        },
+        {
+          "max_prefix": 20,
+          "upper": 123998936261852446040242176
+        },
+        {
+          "max_prefix": 21,
+          "upper": 156127546345161809839503360
+        }
+      ],
+      "first_not_vetoed": {
+        "10": 6,
+        "50": 6,
+        "100": 6
+      }
+    },
+    {
+      "budget": 23,
+      "seam": "empty",
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 1813985280
+        },
+        {
+          "max_prefix": 1,
+          "upper": 30837749760
+        },
+        {
+          "max_prefix": 2,
+          "upper": 437170452480
+        },
+        {
+          "max_prefix": 3,
+          "upper": 6125828290560
+        },
+        {
+          "max_prefix": 4,
+          "upper": 85767038023680
+        },
+        {
+          "max_prefix": 5,
+          "upper": 1200743974287360
+        },
+        {
+          "max_prefix": 6,
+          "upper": 16810421081978880
+        },
+        {
+          "max_prefix": 7,
+          "upper": 235345900589660160
+        },
+        {
+          "max_prefix": 8,
+          "upper": 3294842613697198080
+        },
+        {
+          "max_prefix": 9,
+          "upper": 46127506445268006912
+        },
+        {
+          "max_prefix": 10,
+          "upper": 645464780637756831744
+        },
+        {
+          "max_prefix": 11,
+          "upper": 8731865767720254289920
+        },
+        {
+          "max_prefix": 12,
+          "upper": 101621041989790135597056
+        },
+        {
+          "max_prefix": 13,
+          "upper": 903372831344105505011712
+        },
+        {
+          "max_prefix": 14,
+          "upper": 5807737990011571417233408
+        },
+        {
+          "max_prefix": 15,
+          "upper": 27067192467910452171356160
+        },
+        {
+          "max_prefix": 16,
+          "upper": 95958181352440877148911616
+        },
+        {
+          "max_prefix": 17,
+          "upper": 280982879253335829288695808
+        },
+        {
+          "max_prefix": 18,
+          "upper": 735291261120131246480799744
+        },
+        {
+          "max_prefix": 19,
+          "upper": 1801600488629964978696075264
+        },
+        {
+          "max_prefix": 20,
+          "upper": 4208951344157930880512145408
+        },
+        {
+          "max_prefix": 21,
+          "upper": 9124628686904263541799106560
+        },
+        {
+          "max_prefix": 22,
+          "upper": 16771237886731892126023268352
+        },
+        {
+          "max_prefix": 23,
+          "upper": 23068445463060527430678460416
+        }
+      ],
+      "first_not_vetoed": {
+        "10": 7,
+        "50": 8,
+        "100": 8
+      }
+    },
+    {
+      "budget": 23,
+      "seam": "empty_or_any_BA",
+      "rows": [
+        {
+          "max_prefix": 0,
+          "upper": 117909043200
+        },
+        {
+          "max_prefix": 1,
+          "upper": 2004453734400
+        },
+        {
+          "max_prefix": 2,
+          "upper": 28416079411200
+        },
+        {
+          "max_prefix": 3,
+          "upper": 398178838886400
+        },
+        {
+          "max_prefix": 4,
+          "upper": 5574857471539200
+        },
+        {
+          "max_prefix": 5,
+          "upper": 78048358328678400
+        },
+        {
+          "max_prefix": 6,
+          "upper": 1092677370328627200
+        },
+        {
+          "max_prefix": 7,
+          "upper": 15297388794839021568
+        },
+        {
+          "max_prefix": 8,
+          "upper": 214058852591208216576
+        },
+        {
+          "max_prefix": 9,
+          "upper": 2897348981592574113792
+        },
+        {
+          "max_prefix": 10,
+          "upper": 33827845838501758875648
+        },
+        {
+          "max_prefix": 11,
+          "upper": 303710749471891315734528
+        },
+        {
+          "max_prefix": 12,
+          "upper": 1998025283626194964297728
+        },
+        {
+          "max_prefix": 13,
+          "upper": 9741639759641369355466752
+        },
+        {
+          "max_prefix": 14,
+          "upper": 37141021696931014852196352
+        },
+        {
+          "max_prefix": 15,
+          "upper": 118816704060836410590738432
+        },
+        {
+          "max_prefix": 16,
+          "upper": 336053287024320441182042112
+        },
+        {
+          "max_prefix": 17,
+          "upper": 869260589826385591596201984
+        },
+        {
+          "max_prefix": 18,
+          "upper": 2109642720437006609381308416
+        },
+        {
+          "max_prefix": 19,
+          "upper": 4781071080272173455486203904
+        },
+        {
+          "max_prefix": 20,
+          "upper": 9685273919417324201130571776
+        },
+        {
+          "max_prefix": 21,
+          "upper": 16657182307495456145570248704
+        },
+        {
+          "max_prefix": 22,
+          "upper": 24303791507323084729794410496
+        },
+        {
+          "max_prefix": 23,
+          "upper": 30600999083651720034449602560
+        }
+      ],
+      "first_not_vetoed": {
+        "10": 6,
+        "50": 6,
+        "100": 6
+      }
+    }
+  ],
+  "seconds": 1.922,
+  "scope": "Upper for free active-palette sheets only. A unit fixes the prefix, seam, order and goal frame, and permits all trits. Price minima ignore reachability and overlap; no coverage is asserted."
+}

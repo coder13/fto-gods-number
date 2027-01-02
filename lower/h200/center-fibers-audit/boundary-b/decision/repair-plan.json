@@ -1,0 +1,10 @@
+{
+  "seed_plan": "1d4f295f50288d6044df97f664e3b813776589c3292f631f47865604f833e7f8",
+  "source": {
+    "multi_v2.cpp": "dc556d7ca846e22b3fe09c7f75f08a8ed0d3fdf67dd6bdf38cf562299baeddae",
+    "shared_v2.py": "30bffe0eef7db563ad6ffc1970d5a4cd06ed3f8c5051e1a52248bf635b183de7",
+    "audit_v2.py": "b7d1d61c47e7172f6cf76cc96c523ef41c6c230bbdf6fb2185c1b7bfe5ad8688",
+    "seeded_v2.py": "0df6476aeef617c6867fe9c10dcca3b118c18fe246530ddfb9b52cafdbb41200"
+  },
+  "reason": "Right probes repeat for each left build batch; verify a positive multiple."
+}

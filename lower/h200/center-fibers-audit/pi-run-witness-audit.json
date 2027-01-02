@@ -1,0 +1,112 @@
+{
+  "source_sha256": "7562030600c36c561956d752a1fbfd1b5c24b76efd22313017f8535314a3b5a8",
+  "witnesses": 16,
+  "outside_five_run_language": 13,
+  "witness_run_histogram": {
+    "5": 1,
+    "7": 3,
+    "8": 2,
+    "9": 6,
+    "10": 2,
+    "11": 2
+  },
+  "rows": [
+    {
+      "id": "s6_n1_c720",
+      "cost": 21,
+      "witness_runs": 7,
+      "five_run_cost": null
+    },
+    {
+      "id": "s6_n1_c2160",
+      "cost": 23,
+      "witness_runs": 9,
+      "five_run_cost": null
+    },
+    {
+      "id": "s6_n1_c3600",
+      "cost": 23,
+      "witness_runs": 9,
+      "five_run_cost": 22
+    },
+    {
+      "id": "s6_n1_c5040",
+      "cost": 23,
+      "witness_runs": 10,
+      "five_run_cost": null
+    },
+    {
+      "id": "s6_n1_c6480",
+      "cost": 22,
+      "witness_runs": 9,
+      "five_run_cost": null
+    },
+    {
+      "id": "s6_n1_c7920",
+      "cost": 21,
+      "witness_runs": 11,
+      "five_run_cost": 23
+    },
+    {
+      "id": "s6_n1_c9360",
+      "cost": 23,
+      "witness_runs": 11,
+      "five_run_cost": null
+    },
+    {
+      "id": "s6_n1_c10800",
+      "cost": 22,
+      "witness_runs": 8,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c720",
+      "cost": 22,
+      "witness_runs": 7,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c2160",
+      "cost": 23,
+      "witness_runs": 9,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c3600",
+      "cost": 23,
+      "witness_runs": 8,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c5040",
+      "cost": 22,
+      "witness_runs": 10,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c6480",
+      "cost": 23,
+      "witness_runs": 7,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c7920",
+      "cost": 23,
+      "witness_runs": 9,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c9360",
+      "cost": 23,
+      "witness_runs": 9,
+      "five_run_cost": null
+    },
+    {
+      "id": "s23_n1_c10800",
+      "cost": 23,
+      "witness_runs": 5,
+      "five_run_cost": 23
+    }
+  ],
+  "scope": "Conditional on the native five-run join completeness, missing entries need at least six runs within 23. This does not bound unrestricted distance below 24 or establish general coverage. All witness words are dual-replayed."
+}

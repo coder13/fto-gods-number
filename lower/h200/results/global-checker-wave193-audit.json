@@ -1,0 +1,246 @@
+{
+  "round": 193,
+  "complete_bodies": 24,
+  "new_witnesses": 581,
+  "distinct_complete_classes": 276480,
+  "complete_rotation_classes": 13271040,
+  "new_classes_vs_index": 581,
+  "new_rotation_classes_vs_index": 27888,
+  "sources_sha256": {
+    "plan.json": "d62ed27d07d6d2a36b6a9288f5998347418a58494999ea5440ed282ad6f8c43c",
+    "targets.tsv": "6eb7093ddee97b5fefa48414294ab4ac97ee1b396558fc92ba4e8d3ab42e20ab",
+    "prefill.tsv": "48bbc0479ac8d8173cc60a5246294e84042b441189e19d4d31a472132950d411",
+    "direct-parallel-15-0s.tsv": "50d5bd8658126b39faf852b3afa5fd3b5dbd9e55c9c10838dfa3790361c783b4",
+    "direct-parallel-15-1s.tsv": "23eafde4023b858aceafc1db78bffc69cafdf4a890a39c96d3dbb0ed24566a20",
+    "direct-parallel-15-2s.tsv": "49f95b737f3f20f554ba794bdf93c01d2a13fbf1549be9bcb9ae721305b166af",
+    "direct-parallel-15-3s.tsv": "9ac08c07d0103c7163a44d10dce857dd0cdf7edfef6b001ad015f26020384cc2",
+    "direct-parallel-3-0s.tsv": "a6244112ebd0fb2dd0de2d4df4825d5f2f796b9c427a281d33ca3a1d84538855",
+    "direct-parallel-3-1s.tsv": "8ebe3264fb2d808171d9c66a85c0f7227ce1a1cd9a62a837c893056c4010fc73",
+    "direct-parallel-3-2s.tsv": "3c0345cc8325c4dbb8995e26db62966cc5215c7dcfa39a11f0e838724f065d6d",
+    "direct-parallel-3-3s.tsv": "ed691de0bcf7ee2ef51e91f8136f891158eb255aacbb39da2bb3a72d891b47e9",
+    "direct-parallel-90-0s.tsv": "8e6d1f67f16153b34e3829f958b90140b5fed81122a7892b2615906de992c7c9",
+    "direct-parallel-90-1s.tsv": "2ecee37d990caf827dae12f389c436faee40bab4498e69a6b6c013685818dc0d",
+    "direct-parallel-90-2s.tsv": "05fe8ea4b3c9b464c5afaff5b722474ae084ef9b893402c47149f2fb87d660de",
+    "direct-parallel-90-3s.tsv": "6347961084244f03942be8b6a404933ad286b2d34519209eca34eeb15b4f0281",
+    "global-return-gaps.tsv": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "rows": [
+    {
+      "row": 239,
+      "body": "18191a1b1e23201d1c21221f2525242925262926242827282727282624292b2b2a2b2a2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 21,
+      "new_raw_mass": 12096
+    },
+    {
+      "row": 295,
+      "body": "18191b1a1c1e1f212223201d242529262525262924282b2728272a2429262a2b28272b2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 21,
+      "new_raw_mass": 12096
+    },
+    {
+      "row": 519,
+      "body": "181920231a1d1c21221f1e1b2424252629242626292727282828272529252a2a2b2b2a2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 21,
+      "new_raw_mass": 12096
+    },
+    {
+      "row": 488,
+      "body": "181920211c221a231e1f1d1b2924252625242624292a2828282a2726292527272b2b2b2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 22,
+      "new_raw_mass": 12672
+    },
+    {
+      "row": 536,
+      "body": "181921201c1e231d1b1a1f222425252925292626262727272828282424292a2a2a2b2b2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 22,
+      "new_raw_mass": 12672
+    },
+    {
+      "row": 96,
+      "body": "18191a1b1c1e221f20211d2324262625292926242428282a2b282b252925272a27272b2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 23,
+      "new_raw_mass": 13248
+    },
+    {
+      "row": 98,
+      "body": "18191a1b1c1e221f20211d232426262529292624242b2a272727282529252b28282a2a2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 23,
+      "new_raw_mass": 13248
+    },
+    {
+      "row": 167,
+      "body": "18191a1b1d1e1f202322211c2429252429242626262b272b2828282925252a2a2a2b2727",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 23,
+      "new_raw_mass": 13248
+    },
+    {
+      "row": 236,
+      "body": "18191a1b1e23201d1c21221f2429252526292625292b2b27282a2a2426242a2828272b27",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 23,
+      "new_raw_mass": 13248
+    },
+    {
+      "row": 241,
+      "body": "18191a1b1e23201d1c21221f2529242524262929252727272828282426262a2a2a2b2b2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 23,
+      "new_raw_mass": 13248
+    },
+    {
+      "row": 18,
+      "body": "18191a1b1c1e211f23221d202424262529252626242b2b2728282a2929252a272b28272a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 24,
+      "new_raw_mass": 13824
+    },
+    {
+      "row": 21,
+      "body": "18191a1b1c1e211f23221d20242624252529262426272b2b282a282529292a27272a2b28",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 24,
+      "new_raw_mass": 13824
+    },
+    {
+      "row": 74,
+      "body": "18191a1b1c1e221d2021231f29262629252425262528282a2b282b24242927272a272b2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 25,
+      "new_raw_mass": 14400
+    },
+    {
+      "row": 112,
+      "body": "18191a1b1c1e222320211f1d242925262926262424272b2b282a2a2529252a2b27282728",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 25,
+      "new_raw_mass": 14400
+    },
+    {
+      "row": 174,
+      "body": "18191a1b1e1f20231c21221d2424252629262625292b272b282a2a2925242a2828272b27",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 25,
+      "new_raw_mass": 14400
+    },
+    {
+      "row": 310,
+      "body": "18191b1a1c1e1f212223201d292426252424252629282a272b272a292625272b28282b2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 25,
+      "new_raw_mass": 14400
+    },
+    {
+      "row": 194,
+      "body": "18191a1b1e1f20231c21221d2526262426252924242728282727282529292b2b2a2b2a2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 26,
+      "new_raw_mass": 14976
+    },
+    {
+      "row": 240,
+      "body": "18191a1b1e23201d1c21221f2525292626262924242827282727282524292b2b2a2b2a2a",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 26,
+      "new_raw_mass": 14976
+    },
+    {
+      "row": 432,
+      "body": "18191e1f1a1b23201c22211d2524292626242924252b282727282a2925262b2a28272a2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 26,
+      "new_raw_mass": 14976
+    },
+    {
+      "row": 478,
+      "body": "18191e1f22211d1c231b1a202524262529242926242a282a272b282925262b2728272a2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 26,
+      "new_raw_mass": 14976
+    },
+    {
+      "row": 484,
+      "body": "181920211c1a1d231e1f221b2924252625242624292a2b28282a27252629272a282b2b27",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 26,
+      "new_raw_mass": 14976
+    },
+    {
+      "row": 7,
+      "body": "18191a1b1c1e201f22231d212429252526242625292a2b28282b272629242a272a2b2827",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 27,
+      "new_raw_mass": 15552
+    },
+    {
+      "row": 58,
+      "body": "18191a1b1c1e221d2021231f2525242624262929262b2a282727282925242b28272a2a2b",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 27,
+      "new_raw_mass": 15552
+    },
+    {
+      "row": 151,
+      "body": "18191a1b1c1e231f21201d222429252526242625292a2b28282b272629242a272a2b2827",
+      "stabilizer": 1,
+      "classes": 11520,
+      "raw_mass": 6635520,
+      "new_classes": 27,
+      "new_raw_mass": 15552
+    }
+  ],
+  "scope": "New witnesses dual-replayed. Full bodies and novelty conditional on the frozen non-gap census and prior indexed hits. Other historical partial inventories are not deduplicated. No global coverage claim."
+}

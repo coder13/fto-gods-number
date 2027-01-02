@@ -1,0 +1,56 @@
+[
+  {
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dataset": "248862",
+    "rate_usd_h": 0.57,
+    "device_ms": 4.7844999999999995,
+    "wall_s": 0.2786037039477378,
+    "device_usd_per_million_token_scan": 7.575458333333332e-07,
+    "wall_usd_per_million_token_scan": 4.4112253125058485e-05
+  },
+  {
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dataset": "99549",
+    "rate_usd_h": 0.57,
+    "device_ms": 4.1065000000000005,
+    "wall_s": 0.2715147560229525,
+    "device_usd_per_million_token_scan": 6.501958333333334e-07,
+    "wall_usd_per_million_token_scan": 4.298983637030081e-05
+  },
+  {
+    "gpu": "NVIDIA RTX A6000",
+    "dataset": "248862",
+    "rate_usd_h": 0.69,
+    "device_ms": 4.782,
+    "wall_s": 0.44871708599384874,
+    "device_usd_per_million_token_scan": 9.165499999999999e-07,
+    "wall_usd_per_million_token_scan": 8.600410814882099e-05
+  },
+  {
+    "gpu": "NVIDIA RTX A6000",
+    "dataset": "99549",
+    "rate_usd_h": 0.69,
+    "device_ms": 4.157,
+    "wall_s": 0.3111984309507534,
+    "device_usd_per_million_token_scan": 7.967583333333333e-07,
+    "wall_usd_per_million_token_scan": 5.964636593222773e-05
+  },
+  {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "dataset": "248862",
+    "rate_usd_h": 0.89,
+    "device_ms": 2.67,
+    "wall_s": 0.2798944539972581,
+    "device_usd_per_million_token_scan": 6.600833333333333e-07,
+    "wall_usd_per_million_token_scan": 6.91961289048777e-05
+  },
+  {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "dataset": "99549",
+    "rate_usd_h": 0.89,
+    "device_ms": 2.327,
+    "wall_s": 0.2837764820433222,
+    "device_usd_per_million_token_scan": 5.752861111111111e-07,
+    "wall_usd_per_million_token_scan": 7.015585250515465e-05
+  }
+]

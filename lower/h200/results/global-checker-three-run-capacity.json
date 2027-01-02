@@ -1,0 +1,329 @@
+{
+  "scope": "Fixed seams and the survey anchor for each slice. Counts all priced triples of checkerboard actions satisfying S0. Other coordinates and collisions can only reduce distinct coverage.",
+  "full_slice": 1019744590233600000,
+  "seams": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "slices": [
+    {
+      "slice": 0,
+      "anchor_cost": 2,
+      "outer_core_pairs": 33456,
+      "tuple_upper": {
+        "21": 98599689,
+        "23": 1808296237
+      },
+      "fraction_upper": {
+        "21": 9.669057325169342e-11,
+        "23": 1.7732834812938415e-09
+      }
+    },
+    {
+      "slice": 1,
+      "anchor_cost": 2,
+      "outer_core_pairs": 33456,
+      "tuple_upper": {
+        "21": 98232372,
+        "23": 1830071508
+      },
+      "fraction_upper": {
+        "21": 9.633036834987987e-11,
+        "23": 1.7946371331872158e-09
+      }
+    },
+    {
+      "slice": 2,
+      "anchor_cost": 2,
+      "outer_core_pairs": 28384,
+      "tuple_upper": {
+        "21": 79929548,
+        "23": 1533183721
+      },
+      "fraction_upper": {
+        "21": 7.838192893152782e-11,
+        "23": 1.503497773544239e-09
+      }
+    },
+    {
+      "slice": 3,
+      "anchor_cost": 2,
+      "outer_core_pairs": 28384,
+      "tuple_upper": {
+        "21": 77589842,
+        "23": 1519816461
+      },
+      "fraction_upper": {
+        "21": 7.608752499704455e-11,
+        "23": 1.4903893343056078e-09
+      }
+    },
+    {
+      "slice": 4,
+      "anchor_cost": 2,
+      "outer_core_pairs": 28384,
+      "tuple_upper": {
+        "21": 77356609,
+        "23": 1521437621
+      },
+      "fraction_upper": {
+        "21": 7.585880792197131e-11,
+        "23": 1.4919791049359465e-09
+      }
+    },
+    {
+      "slice": 5,
+      "anchor_cost": 0,
+      "outer_core_pairs": 24624,
+      "tuple_upper": {
+        "21": 1309741825,
+        "23": 19521819050
+      },
+      "fraction_upper": {
+        "21": 1.2843822242783051e-09,
+        "23": 1.9143831932982358e-08
+      }
+    },
+    {
+      "slice": 6,
+      "anchor_cost": 0,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 1574404138,
+        "23": 23377350422
+      },
+      "fraction_upper": {
+        "21": 1.5439200688864063e-09,
+        "23": 2.2924711389392893e-08
+      }
+    },
+    {
+      "slice": 7,
+      "anchor_cost": 2,
+      "outer_core_pairs": 27696,
+      "tuple_upper": {
+        "21": 76895012,
+        "23": 1478786088
+      },
+      "fraction_upper": {
+        "21": 7.540614849683598e-11,
+        "23": 1.4501534032764461e-09
+      }
+    },
+    {
+      "slice": 8,
+      "anchor_cost": 2,
+      "outer_core_pairs": 25504,
+      "tuple_upper": {
+        "21": 67465347,
+        "23": 1368180125
+      },
+      "fraction_upper": {
+        "21": 6.615906340287153e-11,
+        "23": 1.341689024980835e-09
+      }
+    },
+    {
+      "slice": 9,
+      "anchor_cost": 2,
+      "outer_core_pairs": 25504,
+      "tuple_upper": {
+        "21": 69166451,
+        "23": 1374607712
+      },
+      "fraction_upper": {
+        "21": 6.782723013431781e-11,
+        "23": 1.3479921591789067e-09
+      }
+    },
+    {
+      "slice": 10,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 83425613,
+        "23": 1601633662
+      },
+      "fraction_upper": {
+        "21": 8.18103021079907e-11,
+        "23": 1.5706223669527902e-09
+      }
+    },
+    {
+      "slice": 11,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 83431928,
+        "23": 1590550981
+      },
+      "fraction_upper": {
+        "21": 8.181649483513089e-11,
+        "23": 1.5597542720335897e-09
+      }
+    },
+    {
+      "slice": 12,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 81928022,
+        "23": 1593433219
+      },
+      "fraction_upper": {
+        "21": 8.034170789886924e-11,
+        "23": 1.5625807033062868e-09
+      }
+    },
+    {
+      "slice": 13,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 81108285,
+        "23": 1594425647
+      },
+      "fraction_upper": {
+        "21": 7.953784288418726e-11,
+        "23": 1.5635539156277885e-09
+      }
+    },
+    {
+      "slice": 14,
+      "anchor_cost": 2,
+      "outer_core_pairs": 21424,
+      "tuple_upper": {
+        "21": 58758879,
+        "23": 1154005764
+      },
+      "fraction_upper": {
+        "21": 5.7621172559042154e-11,
+        "23": 1.1316615700169038e-09
+      }
+    },
+    {
+      "slice": 15,
+      "anchor_cost": 2,
+      "outer_core_pairs": 21424,
+      "tuple_upper": {
+        "21": 62294527,
+        "23": 1160024084
+      },
+      "fraction_upper": {
+        "21": 6.108836231798961e-11,
+        "23": 1.1375633615612172e-09
+      }
+    },
+    {
+      "slice": 16,
+      "anchor_cost": 2,
+      "outer_core_pairs": 27696,
+      "tuple_upper": {
+        "21": 76004339,
+        "23": 1491918787
+      },
+      "fraction_upper": {
+        "21": 7.453272096554016e-11,
+        "23": 1.4630318231531247e-09
+      }
+    },
+    {
+      "slice": 17,
+      "anchor_cost": 2,
+      "outer_core_pairs": 27696,
+      "tuple_upper": {
+        "21": 78492362,
+        "23": 1496205096
+      },
+      "fraction_upper": {
+        "21": 7.697257014329364e-11,
+        "23": 1.4672351393962815e-09
+      }
+    },
+    {
+      "slice": 18,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 80653985,
+        "23": 1585515825
+      },
+      "fraction_upper": {
+        "21": 7.909233917242358e-11,
+        "23": 1.5548166081830302e-09
+      }
+    },
+    {
+      "slice": 19,
+      "anchor_cost": 2,
+      "outer_core_pairs": 29672,
+      "tuple_upper": {
+        "21": 80480801,
+        "23": 1581689481
+      },
+      "fraction_upper": {
+        "21": 7.892250841121275e-11,
+        "23": 1.551064350964266e-09
+      }
+    },
+    {
+      "slice": 20,
+      "anchor_cost": 2,
+      "outer_core_pairs": 26704,
+      "tuple_upper": {
+        "21": 70168420,
+        "23": 1407087443
+      },
+      "fraction_upper": {
+        "21": 6.88097987202129e-11,
+        "23": 1.3798430082160756e-09
+      }
+    },
+    {
+      "slice": 21,
+      "anchor_cost": 2,
+      "outer_core_pairs": 26704,
+      "tuple_upper": {
+        "21": 71431308,
+        "23": 1413088660
+      },
+      "fraction_upper": {
+        "21": 7.004823431682705e-11,
+        "23": 1.3857280279136307e-09
+      }
+    },
+    {
+      "slice": 22,
+      "anchor_cost": 2,
+      "outer_core_pairs": 44256,
+      "tuple_upper": {
+        "21": 126422614,
+        "23": 2373225216
+      },
+      "fraction_upper": {
+        "21": 1.2397478271597351e-10,
+        "23": 2.3272741417106697e-09
+      }
+    },
+    {
+      "slice": 23,
+      "anchor_cost": 2,
+      "outer_core_pairs": 44256,
+      "tuple_upper": {
+        "21": 126823479,
+        "23": 2373651368
+      },
+      "fraction_upper": {
+        "21": 1.2436788605169032e-10,
+        "23": 2.3276920424321656e-09
+      }
+    }
+  ],
+  "seconds": 18.602
+}

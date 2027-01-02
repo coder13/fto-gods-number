@@ -1,0 +1,22 @@
+{
+  "2389d2c62196c489366b471c045d8e7be2fdce0dfbc5b22758feedc533bfec6d": {
+    "row": "poolW2075",
+    "corner": 1805,
+    "entrance": [
+      9,
+      5,
+      1,
+      4
+    ]
+  },
+  "599bdea99d42a760002aab4e97467bf4cd767ebd105f047d5325c2d4f4b85555": {
+    "row": "indexed:399",
+    "corner": -1,
+    "entrance": [
+      5,
+      9,
+      13,
+      2
+    ]
+  }
+}

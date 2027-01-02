@@ -1,0 +1,25 @@
+{
+  "alignments": 45,
+  "root_groups": 40,
+  "individual_tail_misses": {
+    "12": 10,
+    "13": 20,
+    "15": 2,
+    "16": 4,
+    "22": 1,
+    "32": 8
+  },
+  "changed_groups": [
+    {
+      "before": 32,
+      "after": 13,
+      "groups": 2
+    }
+  ],
+  "newly_closed": 0,
+  "input_sha256": {
+    "tokens.txt": "d93108981fee657d52277addccbe37badf37d0f8a06d41f26bc4aa97eecfb617",
+    "joins.tsv": "fe1a5a15c444d7582016d807fec3b67be82e09739e5bce4ebb2ee96272da0c1f"
+  },
+  "scope": "Only the frozen 13+two-turn extension bank and prior 14-turn joins; no global claim."
+}

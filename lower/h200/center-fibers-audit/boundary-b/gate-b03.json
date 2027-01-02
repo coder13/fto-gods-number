@@ -1,0 +1,76 @@
+{
+  "exceptions": [
+    "B03"
+  ],
+  "fixed_side": 0,
+  "deleted_endpoints": 288,
+  "lost_starts": 1728,
+  "coverage": {
+    "direct_bypass": 1728
+  },
+  "arrival_masks": [
+    {
+      "names": [
+        "B03"
+      ],
+      "count": 1728
+    }
+  ],
+  "certificates": [
+    {
+      "start": "0003010402040107070506020600040205070103000605031b221d231f1c19211e18201a2924252524242625262827272a2b2a2629292b2b2828272a",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "3ebf0da0d14ecfb681d7b73"
+    },
+    {
+      "start": "010400030004020606020705070103050107020400060503221e1f2319201c211b181d1a2526252926242924252b28272b272a292426282a28272a2b",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "130590cd1dfb8607bfc3e4b"
+    },
+    {
+      "start": "05030006050602070301040003050701020600040107020423221d18191e20211f1b1c1a242426292625252924272a272a2a2b2526292b282728282b",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "c2bd0186746fc0a9e4fbfcb"
+    },
+    {
+      "start": "0207050600040206060503000400030101030507010702041a231d1819201c211f1b1e222429262926252425242b2b2728272b2925262a2a2a272828",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "e749b4b46315151ced8d0d"
+    },
+    {
+      "start": "0207050600040206040107020701030501040003000605031b1e222319201c211f181d1a2526252926242425292b28272a2b2a292426272a2b272828",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "a3c8fca1f9adb8ed15a8525"
+    },
+    {
+      "start": "0503000602070506040107020600040201030507000301041b211d22191a1c201f181e23242929252629262524282a2a272b2b242526272b2a272828",
+      "orbit_size": 288,
+      "status": "direct_bypass",
+      "arrivals": [
+        "B03"
+      ],
+      "word": "f434b1a515f64bf820247e9"
+    }
+  ],
+  "scope": "Conditional gate only. All T outside the listed orbits still requires a 21-turn proof."
+}

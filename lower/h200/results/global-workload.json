@@ -1,0 +1,37 @@
+{
+  "total_families": 56800010473823856,
+  "complete_native": 1724,
+  "new_complete_by_stabilizer": {
+    "1": 134,
+    "2": 9,
+    "3": 133
+  },
+  "gap_families_lean": 54,
+  "ring_families_lean": 7,
+  "previous_batch_pending": 42,
+  "previous_batch_open_families": 24,
+  "near_complete_families_by_missing_orbits": {
+    "1": 11,
+    "2": 9,
+    "3": 3,
+    "4": 1,
+    "6": 2
+  },
+  "incomplete": 56800010473822132,
+  "partially_covered": 1581430,
+  "untouched": 56800010472240702,
+  "monochrome_already_paired": 4,
+  "positions_within_23": 38420543740,
+  "unknown_positions": 31408133379156459456260,
+  "covered_state_orbits": 800599615,
+  "unknown_state_orbits": 654336112125890574689,
+  "paired_scan_inputs_before_coverage": 28779218471614428,
+  "paired_palette_batches_before_coverage": 49963930438166,
+  "type_paired_batches_before_coverage": 49706853773504,
+  "sample_seconds_per_opening": 1.3622223280835897,
+  "normal_openings_without_symmetry": 34752,
+  "extrapolated_A40_hours_without_symmetry_per_full_scan": 13.149986207100252,
+  "extrapolated_A40_hours_separate": 7.469193542939108e+17,
+  "extrapolated_A40_hours_bidirectional": 3.784463259528545e+17,
+  "scenario_A40_hours_if_batch_costs_one_full_scan": 653644441519926.8
+}

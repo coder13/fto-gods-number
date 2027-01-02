@@ -1,0 +1,14 @@
+{
+  "group": "03",
+  "target": "B06",
+  "native_meeting": "meet 2 16639 36457581508412748 46 108 0 10 2580242004908 0 0 0 11 75905161593154",
+  "witness": {
+    "id": "B06",
+    "state": "050602070107020403000605030507010003010402060004181a1b221c1e1f192120231d242425262929252426282a27272a2b252629282b2a28272b",
+    "scramble": "5864bc85364ae40be0da8a803",
+    "solution": "a138c1e703c8e3ed0b6bf",
+    "turns": 21,
+    "frame": 2
+  },
+  "scope": "Positive \u226421 witness, dual-replayed. Exact distance conditional on the separate depth-22 control exclusion."
+}

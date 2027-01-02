@@ -1,0 +1,375 @@
+batch 1
+shape 1 from 0 through 7 rows 5000165
+depth 0 covered 1565291 open 3434874 probes 5000165 elapsed 2.87987
+depth 1 covered 3326919 open 107955 probes 4065265 elapsed 3.89946
+depth 2 covered 87641 open 20314 probes 352853 elapsed 3.9774
+depth 3 covered 17726 open 2588 probes 511328 elapsed 4.07374
+depth 4 covered 2308 open 280 probes 540799 elapsed 4.22964
+depth 5 covered 260 open 20 probes 428078 elapsed 4.55813
+depth 6 covered 19 open 1 probes 286525 elapsed 5.02034
+depth 7 covered 1 open 0 probes 91927 elapsed 5.0619
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 1699198 pending 0
+groups 11 checked 5000165 pending 0
+groups 21 checked 5000165 pending 0
+groups 31 checked 5000165 pending 0
+groups 41 checked 5000165 pending 0
+groups 51 checked 5000165 pending 0
+groups 61 checked 5000165 pending 0
+groups 71 checked 5000165 pending 0
+groups 81 checked 5000165 pending 0
+initial 5000165 verified 5000165 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 306, 1597, 7312, 42928, 223035, 945670, 3779316]
+shape 1 initial 5000165 after5 20 traced 20 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 20 verified 20 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 18]
+b813b646f9f479e6b88b0e136d2a6dd9a523cdec681ce1991f68b246aa97ef5d  s1.brf
+3a4b4ae622cb92e74625ec9612e06391c1661a117b352585459b8f69f41fae65  s1.bin
+af5b3bba75270ed52e31e3c7c5895a98b493acb844f50d2f2b8b39a3d53a243b  s1.end
+408b39aa7816f876e256a9d0c1e5227c59de570e2180da20abca0d7624bfcb8e  s1.cut
+bb6eb33a9f1224834027a7972c6c427ee8a0dd9f47e55d27b92cd8dc33685222  s1.trace
+batch 2
+shape 2 from 0 through 7 rows 18071605
+depth 0 covered 0 open 18071605 probes 18071605 elapsed 2.6651
+depth 1 covered 17438901 open 632704 probes 22950445 elapsed 7.40486
+depth 2 covered 481583 open 151121 probes 2257682 elapsed 7.78983
+depth 3 covered 131146 open 19975 probes 3636394 elapsed 8.60052
+depth 4 covered 18121 open 1854 probes 3891228 elapsed 9.68331
+depth 5 covered 1655 open 199 probes 2658165 elapsed 10.729
+depth 6 covered 181 open 18 probes 2064954 elapsed 13.771
+depth 7 covered 15 open 3 probes 1576128 elapsed 15.7576
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 5884820 pending 1
+groups 11 checked 18071605 pending 3
+groups 21 checked 18071605 pending 3
+groups 31 checked 18071605 pending 3
+groups 41 checked 18071605 pending 3
+groups 51 checked 18071605 pending 3
+groups 61 checked 18071605 pending 3
+groups 71 checked 18071605 pending 3
+groups 81 checked 18071605 pending 3
+initial 18071605 verified 18071602 remaining 3 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 31, 3259, 26659, 157983, 831080, 3646010, 13406579]
+shape 2 from 8 through 9 rows 3
+depth 8 covered 3 open 0 probes 811072 elapsed 1.54149
+shape 2 initial 18071605 after5 199 traced 199 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 199 verified 199 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 14, 184]
+0134d8690e7b55c741c0ffa695276134b2538df0c0f84537e09fd49721f52f92  s2.brf
+ea510f702634ac8425a98be944b9dee7e32d20ecb07faae97ad816cab35a9dd1  s2.bin
+23cd1a1482068b960ecce2994cfcbf73f669ec08467cf5105a9fc4554d38fd54  s2.end
+884a24d91d728bc969288c365ed25284391aa1223ef14f470a62c824e06782b8  s2.cut
+7776d7abf3909303f9965902343eb8f2c246dcc5d7520cd31b8d367113008904  s2.trace
+batch 3
+shape 3 from 0 through 7 rows 17865596
+depth 0 covered 0 open 17865596 probes 17865596 elapsed 3.17084
+depth 1 covered 17234659 open 630937 probes 19262629 elapsed 13.4643
+depth 2 covered 480723 open 150214 probes 2246072 elapsed 13.8936
+depth 3 covered 130493 open 19721 probes 3608249 elapsed 14.7207
+depth 4 covered 17845 open 1876 probes 3825396 elapsed 15.8061
+depth 5 covered 1705 open 171 probes 2858885 elapsed 16.6771
+depth 6 covered 156 open 15 probes 2110932 elapsed 19.3467
+depth 7 covered 13 open 2 probes 1572728 elapsed 20.2299
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 5807383 pending 0
+groups 11 checked 17865596 pending 2
+groups 21 checked 17865596 pending 2
+groups 31 checked 17865596 pending 2
+groups 41 checked 17865596 pending 2
+groups 51 checked 17865596 pending 2
+groups 61 checked 17865596 pending 2
+groups 71 checked 17865596 pending 2
+groups 81 checked 17865596 pending 2
+initial 17865596 verified 17865594 remaining 2 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 103, 5811, 42456, 217672, 956510, 3733029, 12910011]
+shape 3 from 8 through 9 rows 2
+depth 8 covered 2 open 0 probes 822480 elapsed 1.88885
+shape 3 initial 17865596 after5 171 traced 171 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 171 verified 171 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 161]
+995c61f4e16ec905a386584175b8f6cecd1e6f84142cd769347904fc6c90bd8a  s3.brf
+37ebaca85fe44d032d24f6f7952fcc9d56ec636b58153da2b4327a489088cf27  s3.bin
+cfe02e942c8480227904b88dec94439433b96bd6da8abee57d761a796d8ba871  s3.end
+7cf37339509a35a3a4f807d6348dcbf6ce5395cc323a84aa1edf166ccd81fccc  s3.cut
+048c2602f5c233510e424ed9cf788aacea7ba49cd52bff5492f274023653bab9  s3.trace
+batch 4
+shape 4 from 0 through 7 rows 38172957
+depth 0 covered 0 open 38172957 probes 38172957 elapsed 2.73268
+depth 1 covered 36790938 open 1382019 probes 50942964 elapsed 11.4565
+depth 2 covered 992596 open 389423 probes 5250297 elapsed 12.3375
+depth 3 covered 333949 open 55474 probes 9982358 elapsed 14.0658
+depth 4 covered 50297 open 5177 probes 10629230 elapsed 16.4942
+depth 5 covered 4602 open 575 probes 7480983 elapsed 18.43
+depth 6 covered 514 open 61 probes 6382950 elapsed 21.2057
+depth 7 covered 48 open 13 probes 5736562 elapsed 24.2212
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 12760970 pending 3
+groups 11 checked 38172957 pending 13
+groups 21 checked 38172957 pending 13
+groups 31 checked 38172957 pending 13
+groups 41 checked 38172957 pending 13
+groups 51 checked 38172957 pending 13
+groups 61 checked 38172957 pending 13
+groups 71 checked 38172957 pending 13
+groups 81 checked 38172957 pending 13
+initial 38172957 verified 38172944 remaining 13 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 23, 5504, 47808, 292186, 1566220, 7221465, 29039738]
+shape 4 from 8 through 9 rows 13
+depth 8 covered 12 open 1 probes 8048468 elapsed 2.96858
+depth 9 covered 0 open 1 probes 7827144 elapsed 4.58527
+shape 4 from 10 through 10 rows 1
+depth 10 covered 1 open 0 probes 14607723 elapsed 7.53708
+shape 4 initial 38172957 after5 575 traced 575 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 575 verified 575 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 31, 541]
+43d187f67c15220256fc9a7ef0fe45da344a3224593defd08463a9b556da4320  s4.brf
+1f3b47685ff95f9a01bff7ce1b78e43d46a90ad5387a518939d0b9555dbb2be7  s4.bin
+4e3071030df29672835d91e275ad4c1a50db370028dfb192c01471fcacc4825a  s4.end
+d3088d9b80d0ab9bf854e7585f1c6173ec89048fd7c042760703b47240697133  s4.cut
+352caebc1ffd460312b79b35e634a6a8064c576d97e8bb1d2695be4bea090864  s4.trace
+batch 5
+shape 5 from 0 through 7 rows 40301395
+depth 0 covered 0 open 40301395 probes 40301395 elapsed 2.72526
+depth 1 covered 38876929 open 1424466 probes 43087716 elapsed 17.6678
+depth 2 covered 1024585 open 399881 probes 5400851 elapsed 18.6103
+depth 3 covered 343205 open 56676 probes 10222559 elapsed 20.4576
+depth 4 covered 51299 open 5377 probes 10793547 elapsed 22.9344
+depth 5 covered 4774 open 603 probes 8183208 elapsed 24.9167
+depth 6 covered 532 open 71 probes 7151788 elapsed 28.1074
+depth 7 covered 57 open 14 probes 7512376 elapsed 31.8305
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 13490932 pending 7
+groups 11 checked 40301395 pending 14
+groups 21 checked 40301395 pending 14
+groups 31 checked 40301395 pending 14
+groups 41 checked 40301395 pending 14
+groups 51 checked 40301395 pending 14
+groups 61 checked 40301395 pending 14
+groups 71 checked 40301395 pending 14
+groups 81 checked 40301395 pending 14
+initial 40301395 verified 40301381 remaining 14 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 197, 13965, 105211, 543704, 2331985, 8624215, 28682104]
+shape 5 from 8 through 9 rows 14
+depth 8 covered 13 open 1 probes 8562806 elapsed 2.56773
+depth 9 covered 1 open 0 probes 1959821 elapsed 2.94009
+shape 5 initial 40301395 after5 603 traced 603 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 603 verified 603 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 39, 560]
+9e93332bdae4e939d3249e3858e618365778b43136b8af5cc4cf7b6d6545767c  s5.brf
+a6053d13b50092577a5ffd71ac8d0202ae24ad202ba7976e988934a77fc1a36c  s5.bin
+d986faf127d02ac2bce799eadd3e58771676c796a0be2a17cd6853c087b502ff  s5.end
+dd2b299dba13d8c21efbc8970cf8fecdc3da03ed84d49d113406ceff4065102d  s5.cut
+0737d772a69b4be84959250126d9b7efd5526dea22b8a44793395715d3f3249f  s5.trace
+batch 6
+shape 6 from 0 through 7 rows 38335835
+depth 0 covered 0 open 38335835 probes 38335835 elapsed 2.7298
+depth 1 covered 36958686 open 1377149 probes 51022550 elapsed 11.6873
+depth 2 covered 999853 open 377296 probes 5168227 elapsed 12.4043
+depth 3 covered 322883 open 54413 probes 9706308 elapsed 14.1574
+depth 4 covered 49431 open 4982 probes 10287965 elapsed 16.7097
+depth 5 covered 4440 open 542 probes 6947216 elapsed 18.4902
+depth 6 covered 477 open 65 probes 5937606 elapsed 20.9422
+depth 7 covered 56 open 9 probes 6077336 elapsed 24.0511
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 12821018 pending 1
+groups 11 checked 38335835 pending 9
+groups 21 checked 38335835 pending 9
+groups 31 checked 38335835 pending 9
+groups 41 checked 38335835 pending 9
+groups 51 checked 38335835 pending 9
+groups 61 checked 38335835 pending 9
+groups 71 checked 38335835 pending 9
+groups 81 checked 38335835 pending 9
+initial 38335835 verified 38335826 remaining 9 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 35, 5577, 47850, 294285, 1574248, 7259983, 29153848]
+shape 6 from 8 through 9 rows 9
+depth 8 covered 8 open 1 probes 6622720 elapsed 2.60629
+depth 9 covered 1 open 0 probes 5027007 elapsed 3.542
+shape 6 initial 38335835 after5 542 traced 542 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 542 verified 542 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 28, 508]
+48c2ecb89dcd9fc977bb55e7ebe2929d8e601ab01e39a800d2f11a7ae7518a07  s6.brf
+936ddf02bbe9b0a1a8d8380085b6a4e929d0fdf8be4d94fafc855840e697d0a7  s6.bin
+436d5dcc6b93a1c49707651f473edf1cb086e24d7f0bc4e1ce6320015c613bf0  s6.end
+15220e24a90c36fd43ce82dd9316458f138b67c426a83413cece544291697ffd  s6.cut
+91265c75f593ccc6a26b95e7ad421660a5a95d6ecf96ca29f040d1bd712cc57c  s6.trace
+batch 7
+shape 7 from 0 through 7 rows 29795415
+depth 0 covered 0 open 29795415 probes 29795415 elapsed 2.1698
+depth 1 covered 28735873 open 1059542 probes 39086110 elapsed 9.12495
+depth 2 covered 752238 open 307304 probes 4052169 elapsed 9.65904
+depth 3 covered 264179 open 43125 probes 7943385 elapsed 11.0804
+depth 4 covered 39349 open 3776 probes 6812834 elapsed 13.293
+depth 5 covered 3384 open 392 probes 4749768 elapsed 14.5912
+depth 6 covered 356 open 36 probes 3295119 elapsed 16.4827
+depth 7 covered 29 open 7 probes 2843940 elapsed 17.9704
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 9967086 pending 1
+groups 11 checked 29795415 pending 7
+groups 21 checked 29795415 pending 7
+groups 31 checked 29795415 pending 7
+groups 41 checked 29795415 pending 7
+groups 51 checked 29795415 pending 7
+groups 61 checked 29795415 pending 7
+groups 71 checked 29795415 pending 7
+groups 81 checked 29795415 pending 7
+initial 29795415 verified 29795408 remaining 7 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 4275, 36762, 227900, 1235744, 5681453, 22609252]
+shape 7 from 8 through 9 rows 7
+depth 8 covered 6 open 1 probes 2330153 elapsed 3.36345
+depth 9 covered 1 open 0 probes 1254111 elapsed 3.94542
+shape 7 initial 29795415 after5 392 traced 392 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 392 verified 392 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 30, 360]
+c208fe32f18066aeb95efe62a32e932c313d25d5cb1cafc4dc299357c229ca65  s7.brf
+c68aa0a6c713826bd67b8606e0bbad89c5fab1b6946061dd181eaf6a136abdcc  s7.bin
+fba9dc225718dcc45b170aca052561690fba98e26adde5b9d391edf7497defc8  s7.end
+2e6fdab851f0684b52f378f69ee3ade1c7b2605d73157e7e36743349ebcb0091  s7.cut
+b233cc2356a8b91599e1df26dad8f04d9252727778dab9a90bc65d7ff4d92b41  s7.trace
+batch 8
+shape 8 from 0 through 7 rows 37434493
+depth 0 covered 0 open 37434493 probes 37434493 elapsed 2.36592
+depth 1 covered 36114967 open 1319526 probes 39994252 elapsed 14.5256
+depth 2 covered 905274 open 414252 probes 5120842 elapsed 15.32
+depth 3 covered 347353 open 66899 probes 11027594 elapsed 17.174
+depth 4 covered 60703 open 6196 probes 10760780 elapsed 20.3505
+depth 5 covered 5544 open 652 probes 7489487 elapsed 22.3514
+depth 6 covered 568 open 84 probes 5973175 elapsed 24.5264
+depth 7 covered 69 open 15 probes 6703926 elapsed 27.8389
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 0 pending 0
+groups 21 checked 12497308 pending 6
+groups 31 checked 12497308 pending 6
+groups 41 checked 12497308 pending 6
+groups 51 checked 24929469 pending 12
+groups 61 checked 24929469 pending 12
+groups 71 checked 37434493 pending 15
+groups 81 checked 37434493 pending 15
+initial 37434493 verified 37434478 remaining 15 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 337, 13484, 99868, 516415, 2211908, 8076096, 26516365]
+shape 8 from 8 through 9 rows 15
+depth 8 covered 13 open 2 probes 7709817 elapsed 4.69516
+depth 9 covered 1 open 1 probes 9512400 elapsed 9.13735
+shape 8 from 10 through 10 rows 1
+depth 10 covered 1 open 0 probes 648240 elapsed 2.51122
+shape 8 initial 37434493 after5 652 traced 652 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 652 verified 652 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 43, 604]
+441da3a11cdc2bcbdb351b84f67cd6b4f9ace23de8f87417b60ab95560a116fe  s8.brf
+46dfa741062aceb2f2ea957a825a792778470ca7902c96f46451157c21dab0d7  s8.bin
+bd4e89f23375b36f5f430e9061131a0b5ca6c716468e000667f21507c2fcb28a  s8.end
+0fac12de6921ee9366f724709223a6c84b43312a0c023569fefef5d40cf1b4b1  s8.cut
+9b98d17300422aa15aae52a3f8c773ce2a098e841822e45e8dde24458dd844b9  s8.trace
+batch 10
+shape 10 from 0 through 7 rows 57501877
+depth 0 covered 7366812 open 50135065 probes 57501877 elapsed 5.53371
+depth 1 covered 48435772 open 1699293 probes 53474480 elapsed 25.4821
+depth 2 covered 1156655 open 542638 probes 6586627 elapsed 26.9222
+depth 3 covered 451428 open 91210 probes 15190135 elapsed 29.798
+depth 4 covered 82100 open 9110 probes 15623911 elapsed 34.8481
+depth 5 covered 8069 open 1041 probes 11861168 elapsed 38.3186
+depth 6 covered 884 open 157 probes 9789736 elapsed 41.7118
+depth 7 covered 124 open 33 probes 13874823 elapsed 46.5698
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 19087106 pending 7
+groups 11 checked 19087106 pending 7
+groups 21 checked 19087106 pending 7
+groups 31 checked 38274495 pending 23
+groups 41 checked 38274495 pending 23
+groups 51 checked 38274495 pending 23
+groups 61 checked 57501877 pending 33
+groups 71 checked 57501877 pending 33
+groups 81 checked 57501877 pending 33
+initial 57501877 verified 57501844 remaining 33 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 1417, 19833, 131912, 706416, 3135065, 11923859, 41583334]
+shape 10 from 8 through 9 rows 33
+depth 8 covered 20 open 13 probes 20801970 elapsed 4.45367
+depth 9 covered 13 open 0 probes 39029866 elapsed 8.91664
+shape 10 initial 57501877 after5 1041 traced 1041 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 1041 verified 1041 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 47, 992]
+dfd012cdf5fbd58cc52d0f1dc01b6d4876a63547492c91a8b01d43cc335b73f3  s10.brf
+600956f23d61bde1085e57f03fbe11e77a2935d3cee90511d01aa9ec62fa786a  s10.bin
+e096b476b873e5fd97382d6451db84d99bc3690e18f91ecb5f232e05a7427395  s10.end
+c7bb9ec9088636a724063a1a698decf3b19b45a986566a68036a7a0fe9602009  s10.cut
+573216679c994cf208a6f1c9510bb6639045503417a7f4c908098d8248c0000a  s10.trace
+batch 11
+shape 11 from 0 through 7 rows 40887418
+depth 0 covered 0 open 40887418 probes 40887418 elapsed 2.66396
+depth 1 covered 39490099 open 1397319 probes 43673625 elapsed 18.5528
+depth 2 covered 958357 open 438962 probes 5370803 elapsed 19.4893
+depth 3 covered 367836 open 71126 probes 12048239 elapsed 21.8791
+depth 4 covered 64339 open 6787 probes 11744951 elapsed 26.1413
+depth 5 covered 6100 open 687 probes 8293915 elapsed 28.6535
+depth 6 covered 606 open 81 probes 6159017 elapsed 31.1544
+depth 7 covered 66 open 15 probes 5919479 elapsed 34.6284
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 13560830 pending 3
+groups 11 checked 13560830 pending 3
+groups 21 checked 13560830 pending 3
+groups 31 checked 27212305 pending 10
+groups 41 checked 27212305 pending 10
+groups 51 checked 27212305 pending 10
+groups 61 checked 40887418 pending 15
+groups 71 checked 40887418 pending 15
+groups 81 checked 40887418 pending 15
+initial 40887418 verified 40887403 remaining 15 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 253, 14259, 109026, 563679, 2413889, 8827702, 28958591]
+shape 11 from 8 through 9 rows 15
+depth 8 covered 14 open 1 probes 4130418 elapsed 3.98402
+depth 9 covered 1 open 0 probes 2696197 elapsed 5.10509
+shape 11 initial 40887418 after5 687 traced 687 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 687 verified 687 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 57, 626]
+3f2df6244bf07eaccb16226751192600ec807804715973990a48e5636dedb46e  s11.brf
+f70f3637d66b087d51af7e1b3a0de66039f4b572454932230d1afc5597c5d482  s11.bin
+c0ce27fa75be2b0203c602e0dd46a2aa17cfa93bf1c8c694cc70deb53c4da5dc  s11.end
+65ea928459a7141a4f16b983df74df6ccf314d398829cada28d738f89c4b872a  s11.cut
+f23c1d42b4a844a4ef1ae4b7d8e96f720c2b036282d8c764097ade845545c4d0  s11.trace
+batch 19
+shape 19 from 0 through 7 rows 50898829
+depth 0 covered 6804162 open 44094667 probes 50898829 elapsed 4.88077
+depth 1 covered 42487297 open 1607370 probes 59309768 elapsed 18.7308
+depth 2 covered 1092598 open 514772 probes 6239458 elapsed 20.0308
+depth 3 covered 428416 open 86356 probes 14314827 elapsed 22.3622
+depth 4 covered 77499 open 8857 probes 14681998 elapsed 26.6451
+depth 5 covered 7849 open 1008 probes 11125794 elapsed 29.7832
+depth 6 covered 877 open 131 probes 9141379 elapsed 32.7086
+depth 7 covered 103 open 28 probes 9570806 elapsed 36.578
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+groups 1 checked 0 pending 0
+groups 11 checked 16870794 pending 8
+groups 21 checked 16870794 pending 8
+groups 31 checked 33878922 pending 16
+groups 41 checked 33878922 pending 16
+groups 51 checked 33878922 pending 16
+groups 61 checked 50898829 pending 28
+groups 71 checked 50898829 pending 28
+groups 81 checked 50898829 pending 28
+initial 50898829 verified 50898801 remaining 28 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 1351, 8147, 49315, 329609, 1874768, 9013061, 39622539]
+shape 19 from 8 through 9 rows 28
+depth 8 covered 26 open 2 probes 12303863 elapsed 4.00731
+depth 9 covered 0 open 2 probes 15654288 elapsed 7.22437
+shape 19 from 10 through 10 rows 2
+depth 10 covered 2 open 0 probes 25068164 elapsed 4.17802
+shape 19 initial 50898829 after5 1008 traced 1008 remaining 0
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+initial 1008 verified 1008 remaining 0 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 50, 952]
+d702f76443583ed48c306fd0ae8f6095e5e14a1b89c6cb3d101c3ad58d71c9fb  s19.brf
+7a6413f4f35d8fc6c506bee3fa92632e5ef4a98a97289b57c50e5c49944ba9f4  s19.bin
+965c5e906eb3aef3be6156159f888bd49f1b69647b4f4ac728d38d7e8269756c  s19.end
+48df98bc839aa420e565f82b5e801d75026700b2489905c2d95ae7d2f50bcc63  s19.cut
+298cc371c4c9f328414c699861b5d65c7eeb325962c6d9999042c76fae404f01  s19.trace

@@ -1,0 +1,14 @@
+{
+  "source": "Coordination thread free-extreme and pilot",
+  "inputs": {
+    "targets.tsv": "7e8aa82f52033990ffbb145bbd0759084bb6df3d04176aa3c54ebc064d328705",
+    "solutions.tsv": "7dd7e965fde5798d19ecb71d52a6f6ce6343c05086872e21706af6bb2d9a5118",
+    "retry-solutions.tsv": "1e7127c44df07fc31ab2a391d930c85e961ccfaa512d4c16e0caa891246f7662",
+    "pilot-targets.tsv": "89b1fae080f6aa4249b39ba694dedb32ed5cc94dc779cdebaa23dc2fec639787",
+    "pilot-solutions.tsv": "02747683fe5a0202aae2d31ff112bd5defe394d81327ee18a3e7b3105a4afef1",
+    "pilot-retry-solutions.tsv": "7c2ef5ed591157768b8f847c764ea3ca3d6f7b52ce01a1de69969775693fefb8"
+  },
+  "joined_sha256": "e6c1758983bec9ec900341e6356336184c6b7390d4b54a8a2f4e1b5c84d65454",
+  "rows": 164,
+  "scope": "Positive witnesses only; no global novelty claim."
+}

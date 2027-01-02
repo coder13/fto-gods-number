@@ -1,0 +1,55 @@
+{
+  "scope": "Four fixed bodies, all 11,520 corner actions each. Full edge-first vs body-cache equality, 128 reference controls. CPU key computation only, excludes body generation.",
+  "states": 46080,
+  "runs": {
+    "edge1": {
+      "seconds": 1.6206679580009222,
+      "edge_cache": {
+        "hits": 46076,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      }
+    },
+    "body1": {
+      "seconds": 0.9171506250004313,
+      "edge_cache": {
+        "hits": 0,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      },
+      "body_cache": {
+        "hits": 46076,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      }
+    },
+    "body2": {
+      "seconds": 0.9161433749995922,
+      "edge_cache": {
+        "hits": 0,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      },
+      "body_cache": {
+        "hits": 46076,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      }
+    },
+    "edge2": {
+      "seconds": 1.627673875000255,
+      "edge_cache": {
+        "hits": 46076,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      }
+    }
+  },
+  "key_sha256": "a782428c69ac997e8e75934bc2520319103ceff7ece5d493d1006c7b639f3a1e"
+}

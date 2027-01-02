@@ -1,0 +1,33 @@
+Wed Dec 30 10:31:01 MST 2026
+matched at 22 keys 9979200 complete 8298487 witnesses 160324319
+shape 0 complete 80647 missing 3966099319 weight 1
+shape 1 complete 55432 missing 5845711687 weight 8
+shape 2 complete 37485 missing 9073656761 weight 24
+shape 3 complete 37120 missing 8963366357 weight 24
+shape 4 complete 28141 missing 13168702049 weight 24
+shape 5 complete 27392 missing 13422351752 weight 24
+shape 6 complete 27759 missing 13174028641 weight 24
+shape 7 complete 31074 missing 11723910355 weight 24
+shape 8 complete 27578 missing 13940860360 weight 24
+shape 9 complete 20898 missing 25843194468 weight 24
+shape 10 complete 23790 missing 16934790590 weight 8
+shape 11 complete 26278 missing 14426344843 weight 24
+shape 12 complete 15228 missing 36327088416 weight 24
+shape 13 complete 17570 missing 32296572956 weight 24
+shape 14 complete 20587 missing 26366031744 weight 12
+shape 15 complete 17085 missing 30418881699 weight 12
+shape 16 complete 19482 missing 27065358865 weight 12
+shape 17 complete 15310 missing 35064416495 weight 24
+shape 18 complete 15456 missing 35965156241 weight 24
+shape 19 complete 24982 missing 16107463852 weight 8
+shape 20 complete 14907 missing 35049257171 weight 24
+shape 21 complete 14138 missing 42127490075 weight 6
+shape 22 complete 16285 missing 32669607028 weight 12
+shape 23 complete 16635 missing 33184058960 weight 24
+shape 24 complete 13567 missing 40059296198 weight 3
+shape 25 complete 13473 missing 40375528006 weight 12
+shape 26 complete 14642 missing 40265328179 weight 6
+budget 21 complete 672941 of 9979200 weighted missing 10771300694373 of 158645329920000
+./jump/score21 relative.bin anchors.bin  jump/words.bin jump/score21.bin  870.03s user 1.22s system 99% cpu 14:33.32 total
+rc=0
+Wed Dec 30 10:45:34 MST 2026

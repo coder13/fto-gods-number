@@ -1,0 +1,23 @@
+{
+  "scope": "Selected reversed product: solved * inverse(short route) * inverse(loop). Exact full-colour matching in all 576 frames; positive-only scoped results.",
+  "inputs": {
+    "factors": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "indexed": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "body": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "loops": "524c3d3b1ab44b02e19148be433d056a87ef93de6732f681d02832ed953c3fa9",
+    "gap_index": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "targets": 22046,
+  "loops": 1977,
+  "controls": 32,
+  "matches": 1126,
+  "dual_verified_new": 0,
+  "native": "targets 22078 routes 486001 edges 104209 aligned_edges 161088 matches 1126",
+  "seconds": {
+    "prepare": 0.24488908300190815,
+    "compile_scan": 55.64826337499835,
+    "replay": 0.08712208300130442,
+    "total": 55.98027491600078
+  },
+  "witnesses": {}
+}

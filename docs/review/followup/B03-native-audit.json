@@ -1,0 +1,90 @@
+{
+  "shards": 24,
+  "targets": {
+    "03": {
+      "B03": {
+        "status": "conditional_exclusion",
+        "checked": 416888,
+        "declared": [
+          216004539696,
+          57898346017
+        ]
+      },
+      "B04": {
+        "status": "witness",
+        "checked": 232093,
+        "declared": [
+          122295659658,
+          32854709231
+        ],
+        "witness": {
+          "id": "B04",
+          "state": "0207050600060503040107020402060001040003050701031c1f1e23181b1a1d202122192929262524242629252b272a2a27282625242b28272b2a28",
+          "scramble": "1836ce81436db60cb09d8d803",
+          "solution": "763f1f5b1a0db93492960",
+          "turns": 21,
+          "frame": 1
+        }
+      },
+      "B06": {
+        "status": "witness",
+        "checked": 16645,
+        "declared": [
+          9485902016,
+          3501736936
+        ],
+        "witness": {
+          "id": "B06",
+          "state": "050602070107020403000605030507010003010402060004181a1b221c1e1f192120231d242425262929252426282a27272a2b252629282b2a28272b",
+          "scramble": "5864bc85364ae40be0da8a803",
+          "solution": "a138c1e703c8e3ed0b6bf",
+          "turns": 21,
+          "frame": 2
+        }
+      }
+    },
+    "09": {
+      "B09": {
+        "status": "unknown",
+        "checked": 0,
+        "declared": [
+          0,
+          0
+        ]
+      },
+      "B0a": {
+        "status": "witness",
+        "checked": 78659,
+        "declared": [
+          44066482720,
+          12718884848
+        ],
+        "witness": {
+          "id": "B0a",
+          "state": "0207050601070204060503000701030501040003020600041c1f1e2321191a18201b221d2924252426252629252a2a2b2a2b272926242b2827272828",
+          "scramble": "1836ce81436db60cb09d8d809",
+          "solution": "59be79e8bfcb2f52457c3",
+          "turns": 21,
+          "frame": 4
+        }
+      },
+      "B0d": {
+        "status": "witness",
+        "checked": 198074,
+        "declared": [
+          106446538908,
+          28800020347
+        ],
+        "witness": {
+          "id": "B0d",
+          "state": "050602070006050307020401060004020003010405070103181a1b22201d1f1c211e231924292629252625242627272827282a242529282b2a2a2b2b",
+          "scramble": "5864bc85364ae40be0da8a809",
+          "solution": "d9bfd6ca1fe5e4701da45",
+          "turns": 21,
+          "frame": 4
+        }
+      }
+    }
+  },
+  "scope": "Native conditional decisions for the six B targets only. Partial ranges and timeouts are unknown."
+}

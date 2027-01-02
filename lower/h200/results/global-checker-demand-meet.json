@@ -1,0 +1,606 @@
+{
+  "queue_sha256": "b5d1e6acd40160179ec1ff382c630c142fa6a691107f181721667fc2c1dfab93",
+  "scores_sha256": "da64436e33417124719d27960488a356beffb4f4f86029033a5ffdb36ee28eb1",
+  "tsv_sha256": "1b5628466c5c03190eae49fcaac871e42022f71c2828c6525995fab788fa7fa3",
+  "input": 5206,
+  "families": 310,
+  "solved": 135,
+  "remaining": 5071,
+  "totals": {
+    "pilot": {
+      "groups": 2,
+      "distinct": 6,
+      "expanded": 240808708,
+      "left": 60202177,
+      "right": 37311929,
+      "matched": 5457,
+      "restored": 21828,
+      "rows": 14690
+    },
+    "chosen": {
+      "groups": 12,
+      "distinct": 74,
+      "expanded": 1862005112,
+      "left": 465501278,
+      "right": 419522253,
+      "matched": 79178,
+      "restored": 316712,
+      "rows": 180251
+    },
+    "control": {
+      "groups": 12,
+      "distinct": 58,
+      "expanded": 2336516060,
+      "left": 584129015,
+      "right": 298000068,
+      "matched": 73584,
+      "restored": 294336,
+      "rows": 170641
+    }
+  },
+  "lengths": [
+    [
+      20,
+      2
+    ],
+    [
+      21,
+      3
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      23,
+      122
+    ]
+  ],
+  "groups": [
+    {
+      "group": 248862,
+      "plans": 3720,
+      "expanded": 124539916,
+      "left": 31134979,
+      "right": 15433778,
+      "matched": 2216,
+      "restored": 8864,
+      "rows": 6239,
+      "receipt_sha256": "eec743e18c867ed97c797abd5d075a511a30e37eb653ea13ee4d624cd710d2ef",
+      "arm": "pilot",
+      "ids": [
+        1745
+      ]
+    },
+    {
+      "group": 99549,
+      "plans": 3724,
+      "expanded": 116268792,
+      "left": 29067198,
+      "right": 21878151,
+      "matched": 3241,
+      "restored": 12964,
+      "rows": 8451,
+      "receipt_sha256": "eb9a79b7b0b537a55976a9cabdc09de3c266c5a0e49419042618d5ea5ff6a322",
+      "arm": "pilot",
+      "ids": [
+        1146,
+        1627,
+        3075,
+        4049,
+        5052
+      ]
+    },
+    {
+      "group": 15479,
+      "plans": 3720,
+      "expanded": 157994828,
+      "left": 39498707,
+      "right": 36288328,
+      "matched": 4814,
+      "restored": 19256,
+      "rows": 11589,
+      "receipt_sha256": "5bc709834d04ac5dbacbfa41d1a34ec8a62447eeec3f1c2786178946f8edb775",
+      "arm": "chosen",
+      "ids": [
+        2536,
+        3155,
+        3728
+      ]
+    },
+    {
+      "group": 319448,
+      "plans": 3720,
+      "expanded": 197774176,
+      "left": 49443544,
+      "right": 24423009,
+      "matched": 4762,
+      "restored": 19048,
+      "rows": 12776,
+      "receipt_sha256": "3b74df5706ce5d8bb7424c1e53e75ad6943b4b4bbbf26815b5ccce2d0afa65b3",
+      "arm": "control",
+      "ids": [
+        1888,
+        3463
+      ]
+    },
+    {
+      "group": 15191,
+      "plans": 3720,
+      "expanded": 162098216,
+      "left": 40524554,
+      "right": 34244870,
+      "matched": 13763,
+      "restored": 55052,
+      "rows": 22293,
+      "receipt_sha256": "f40717e8591ce4b9998cac3844c49e56cc95c7fc0fb53a26a48d6fabf25b87d2",
+      "arm": "chosen",
+      "ids": [
+        1383,
+        1866,
+        2186,
+        2287,
+        2691,
+        2836,
+        2984,
+        3274,
+        3652,
+        3771,
+        3960,
+        4512,
+        5125
+      ]
+    },
+    {
+      "group": 166522,
+      "plans": 3720,
+      "expanded": 215741988,
+      "left": 53935497,
+      "right": 20071212,
+      "matched": 4771,
+      "restored": 19084,
+      "rows": 12437,
+      "receipt_sha256": "48e5c03770ff30e1000b5c7c97a9a89e59d2336ba7e349061ac03a2a93217ed9",
+      "arm": "control",
+      "ids": [
+        1022,
+        1251,
+        2305,
+        2971,
+        4043,
+        4880
+      ]
+    },
+    {
+      "group": 387306,
+      "plans": 3720,
+      "expanded": 148587944,
+      "left": 37146986,
+      "right": 36197323,
+      "matched": 4761,
+      "restored": 19044,
+      "rows": 11750,
+      "receipt_sha256": "8b7d8d68ab3a7a9cc40a0df1ee0b9e0c5daa644fe21c5c82dbc3b78675b8f698",
+      "arm": "chosen",
+      "ids": [
+        254,
+        1642,
+        3722,
+        5118,
+        5163
+      ]
+    },
+    {
+      "group": 174702,
+      "plans": 3720,
+      "expanded": 152252064,
+      "left": 38063016,
+      "right": 34468177,
+      "matched": 11081,
+      "restored": 44324,
+      "rows": 17572,
+      "receipt_sha256": "dbdd6f6670979dce6f4c85b7bd0a24b60ad45864e200cd23c2501a29e49e9609",
+      "arm": "control",
+      "ids": [
+        166,
+        2464,
+        2989,
+        3752
+      ]
+    },
+    {
+      "group": 257104,
+      "plans": 3723,
+      "expanded": 143192128,
+      "left": 35798032,
+      "right": 38413095,
+      "matched": 5595,
+      "restored": 22380,
+      "rows": 13071,
+      "receipt_sha256": "4f9e026ef97ed8af565b08aaa1d18d4c4716392b576d8846fcbd10dceeab7410",
+      "arm": "chosen",
+      "ids": [
+        183,
+        2994,
+        3305,
+        3573,
+        3920
+      ]
+    },
+    {
+      "group": 98583,
+      "plans": 3723,
+      "expanded": 200293788,
+      "left": 50073447,
+      "right": 23690001,
+      "matched": 5286,
+      "restored": 21144,
+      "rows": 13447,
+      "receipt_sha256": "a1b92bd3ae01e5b480cd560d44d14b2f87aeba85cc642cb05aaee3699f8c5e1c",
+      "arm": "control",
+      "ids": [
+        3657,
+        4050,
+        4179,
+        4318
+      ]
+    },
+    {
+      "group": 68789,
+      "plans": 3721,
+      "expanded": 164647060,
+      "left": 41161765,
+      "right": 33058826,
+      "matched": 5828,
+      "restored": 23312,
+      "rows": 14608,
+      "receipt_sha256": "6090d46d7127a057c0d03895a395fed4172433dd3e43c71f69e36c7ab469c4fe",
+      "arm": "chosen",
+      "ids": [
+        753,
+        1240,
+        2207,
+        2295,
+        2736,
+        3160,
+        4486
+      ]
+    },
+    {
+      "group": 369511,
+      "plans": 3720,
+      "expanded": 230652752,
+      "left": 57663188,
+      "right": 17335193,
+      "matched": 5321,
+      "restored": 21284,
+      "rows": 13187,
+      "receipt_sha256": "e45c082a31645860e36f68ba51a3b5aeb5e17e971e5257e784f6b64ec9276b65",
+      "arm": "control",
+      "ids": [
+        736,
+        1323,
+        2024
+      ]
+    },
+    {
+      "group": 180590,
+      "plans": 3720,
+      "expanded": 165191732,
+      "left": 41297933,
+      "right": 31123241,
+      "matched": 6301,
+      "restored": 25204,
+      "rows": 16655,
+      "receipt_sha256": "c3061fd6b78f62d7a7c4aae2444b2958d9e5d18e6600b2100b1ffb90ea24ed25",
+      "arm": "chosen",
+      "ids": [
+        816,
+        1143,
+        2201,
+        3032,
+        4179
+      ]
+    },
+    {
+      "group": 93574,
+      "plans": 3720,
+      "expanded": 196411416,
+      "left": 49102854,
+      "right": 22897681,
+      "matched": 6542,
+      "restored": 26168,
+      "rows": 15039,
+      "receipt_sha256": "377edb463b7d514fb0d25b1dc345558d91c94a76ac0f8a90aa126848711e7c54",
+      "arm": "control",
+      "ids": [
+        1810,
+        2437,
+        4911
+      ]
+    },
+    {
+      "group": 108637,
+      "plans": 3720,
+      "expanded": 158471476,
+      "left": 39617869,
+      "right": 34269797,
+      "matched": 6425,
+      "restored": 25700,
+      "rows": 15414,
+      "receipt_sha256": "fa42f6da8dfe4dc9d11b20fcf12353be7ac3dc60f5b3a4edca1d49fd139ade2f",
+      "arm": "chosen",
+      "ids": [
+        238,
+        1189,
+        1705,
+        3185,
+        3724,
+        3813,
+        4200,
+        4238
+      ]
+    },
+    {
+      "group": 10064,
+      "plans": 3721,
+      "expanded": 146970632,
+      "left": 36742658,
+      "right": 36399727,
+      "matched": 5746,
+      "restored": 22984,
+      "rows": 14302,
+      "receipt_sha256": "b5a564ba038728e26d7f079820fa4815afd20ff2599ffa14a294c3afb2cc1adc",
+      "arm": "control",
+      "ids": [
+        3274,
+        4888
+      ]
+    },
+    {
+      "group": 237178,
+      "plans": 3721,
+      "expanded": 155107100,
+      "left": 38776775,
+      "right": 33696118,
+      "matched": 7340,
+      "restored": 29360,
+      "rows": 15966,
+      "receipt_sha256": "86e1ee647fbcae0e7a752ceded65fe02697097d20c79d8a1498f5a70ed418d73",
+      "arm": "chosen",
+      "ids": [
+        1616,
+        2565,
+        2849,
+        2999,
+        3621,
+        5079,
+        5189
+      ]
+    },
+    {
+      "group": 154545,
+      "plans": 3720,
+      "expanded": 192848424,
+      "left": 48212106,
+      "right": 25544135,
+      "matched": 6365,
+      "restored": 25460,
+      "rows": 15870,
+      "receipt_sha256": "43ae36b8e6e2ae8d53fb5339853dd720c3d56bc05bf0b0fc905c548efdddbf49",
+      "arm": "control",
+      "ids": [
+        303,
+        1189,
+        1809,
+        1971,
+        4045,
+        4764
+      ]
+    },
+    {
+      "group": 412284,
+      "plans": 3720,
+      "expanded": 150190580,
+      "left": 37547645,
+      "right": 34810698,
+      "matched": 7781,
+      "restored": 31124,
+      "rows": 18359,
+      "receipt_sha256": "c3f956d1f7768b8436903929aab3737cd09782b6cc18d0e0a6f3eff23e89f04e",
+      "arm": "chosen",
+      "ids": [
+        1618,
+        2873,
+        3890,
+        4048,
+        4084
+      ]
+    },
+    {
+      "group": 255026,
+      "plans": 3720,
+      "expanded": 193959404,
+      "left": 48489851,
+      "right": 25370646,
+      "matched": 6200,
+      "restored": 24800,
+      "rows": 14420,
+      "receipt_sha256": "74d904f75418e67749dff9e2f2459783b43020c3846ed19cb782241b83eceaed",
+      "arm": "control",
+      "ids": [
+        714,
+        920,
+        2374,
+        2392,
+        3453,
+        3610,
+        3620,
+        3707,
+        3901,
+        4153,
+        5033
+      ]
+    },
+    {
+      "group": 257233,
+      "plans": 3744,
+      "expanded": 148138912,
+      "left": 37034728,
+      "right": 36623983,
+      "matched": 5436,
+      "restored": 21744,
+      "rows": 13325,
+      "receipt_sha256": "2f650779a762a7570e9dfaa47c37133dea0aa6bbd0ac3667a000fd330a1236c2",
+      "arm": "chosen",
+      "ids": [
+        299,
+        1593,
+        1828
+      ]
+    },
+    {
+      "group": 75929,
+      "plans": 3720,
+      "expanded": 216043664,
+      "left": 54010916,
+      "right": 20294010,
+      "matched": 5486,
+      "restored": 21944,
+      "rows": 13950,
+      "receipt_sha256": "889fc08d2c3cac2e5d4d749fce294230a842ea8bbd99494d95e3367f3357f313",
+      "arm": "control",
+      "ids": [
+        317,
+        1184,
+        2194,
+        2579,
+        2868,
+        2940,
+        3229,
+        4037,
+        4413
+      ]
+    },
+    {
+      "group": 82075,
+      "plans": 3720,
+      "expanded": 156188452,
+      "left": 39047113,
+      "right": 35554896,
+      "matched": 6313,
+      "restored": 25252,
+      "rows": 14967,
+      "receipt_sha256": "7b7ac1351f115d1b95e5afeb9e84636a5b438a09976d56f01784f67ae81c7d56",
+      "arm": "chosen",
+      "ids": [
+        225,
+        305,
+        1189,
+        2422,
+        2681,
+        3927,
+        4307,
+        4475
+      ]
+    },
+    {
+      "group": 91528,
+      "plans": 3724,
+      "expanded": 225073804,
+      "left": 56268451,
+      "right": 17302491,
+      "matched": 4595,
+      "restored": 18380,
+      "rows": 12045,
+      "receipt_sha256": "20bc794dfd9055ed0cb5c14682bb8b847c1078417537dbbe8700ff12c7d04b95",
+      "arm": "control",
+      "ids": [
+        1122,
+        1189,
+        1442,
+        3182,
+        4117
+      ]
+    },
+    {
+      "group": 663,
+      "plans": 3720,
+      "expanded": 152196684,
+      "left": 38049171,
+      "right": 35241078,
+      "matched": 4821,
+      "restored": 19284,
+      "rows": 12254,
+      "receipt_sha256": "6c3aafa3fb0b5964823020f10f4484214f69b83cb4e46e36004e86a037017eaf",
+      "arm": "chosen",
+      "ids": [
+        320,
+        1036,
+        1892,
+        2175,
+        4387,
+        4972
+      ]
+    },
+    {
+      "group": 294586,
+      "plans": 3720,
+      "expanded": 168493948,
+      "left": 42123487,
+      "right": 30203786,
+      "matched": 7429,
+      "restored": 29716,
+      "rows": 15596,
+      "receipt_sha256": "5591ceacbdb384fa7a7ffbf68d52304239b17136f510b52c3e079a71bde85175",
+      "arm": "control",
+      "ids": [
+        1939,
+        2889,
+        3027,
+        3150
+      ]
+    }
+  ],
+  "union": {
+    "panel_snapshot": "b23e634bd553a3837b992296b03ad4cd809538a2d1129ce32d0ca29a5262415c",
+    "raw_starts": 344303,
+    "classes": 86637,
+    "ledger_sha256": "2b5c5f9f1c7e3620227230a60dd0e95577a00e5b0444a3fb8d9ee7dda5ff9f5c",
+    "classes_sha256": "17aad88c9e3b67480f55b067eba2b0691cce77c157e3104b404a8c2e772af035",
+    "max_covered_rows_per_body": 4469,
+    "overlap": 0,
+    "additional_by_order": {
+      "1": 85598,
+      "2": 872,
+      "4": 167
+    },
+    "additional_positions": 4131636,
+    "union_classes": 121325194,
+    "union_positions": 5819300104,
+    "union_by_order": {
+      "1": 121169786,
+      "2": 114094,
+      "3": 3280,
+      "4": 21718,
+      "6": 1120,
+      "8": 14796,
+      "12": 124,
+      "16": 248,
+      "24": 20,
+      "48": 8
+    },
+    "symmetric_remaining": 3148354
+  },
+  "free_control": {
+    "group": 248862,
+    "plans": 2690,
+    "expanded": 28318566,
+    "left": 28318566,
+    "right": 15433778,
+    "matched": 2996,
+    "restored": 2996,
+    "rows": 2057,
+    "receipt_sha256": "fdef9fb719a38bf3e70fcc895fb7a4ac9685ad870b969049ef488f483674a559"
+  }
+}

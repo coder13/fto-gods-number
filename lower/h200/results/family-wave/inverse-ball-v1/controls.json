@@ -1,0 +1,20 @@
+[
+  {
+    "control": "self",
+    "count": 933088,
+    "algebra_s": 0.05862891592551023,
+    "direct_s": 0.5689570000395179
+  },
+  {
+    "control": "A generator",
+    "count": 933056,
+    "algebra_s": 0.060663333046250045,
+    "direct_s": 0.5576115420553833
+  },
+  {
+    "control": "A/B identity",
+    "count": 1,
+    "algebra_s": 0.06349583307746798,
+    "direct_s": 0.3720020001055673
+  }
+]

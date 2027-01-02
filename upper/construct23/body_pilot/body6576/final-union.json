@@ -1,0 +1,30 @@
+{
+  "direct": 11520,
+  "external_distinct": 102,
+  "overlap": 102,
+  "additional": 0,
+  "final_union": 11520,
+  "files": {
+    "increment.tsv": {
+      "sha256": "f6db95dcaf3cb8a21258db1db8e5c7ee0b85b75b68d28ab5702213674c26714a",
+      "raw_matches": 5,
+      "additional_to_direct": 0
+    },
+    "r18-replayed.tsv": {
+      "sha256": "faa3cdd69c08c0651a597bf4b720cd9cbfb07dc42008b42e981dc215b2f0f646",
+      "raw_matches": 13,
+      "additional_to_direct": 0
+    },
+    "retry-snapshot.tsv": {
+      "sha256": "433a655cf9e0872f7e23750e4b063b5bb21b4c10b6c62862ec9e7c8cb5c45d20",
+      "raw_matches": 86,
+      "additional_to_direct": 0
+    },
+    "timeout-solutions.tsv": {
+      "sha256": "6bf488313f989680e08597afd8232562176ce1a97dd9b189d8b9dbd805f527fc",
+      "raw_matches": 6,
+      "additional_to_direct": 0
+    }
+  },
+  "scope": "Raw full-state equality against the completed body; external files are frozen copies."
+}

@@ -1,0 +1,181 @@
+{
+  "distinct": 322560,
+  "edge_stabilizers": {
+    "1": 559,
+    "2": 1
+  },
+  "panel_sha256": "41195c3b60436e90e45dab641710905f1797b49f185aa4d8a2d8126a8bb7b95e",
+  "control_sha256": "b162801dc8262ba07192ecfb9f0af0db668dc1a8f4ec0428b891961780b36b25",
+  "baseline": {
+    "width": 576,
+    "families": 576,
+    "left": 357564672,
+    "right": 15433778,
+    "matched": 43720,
+    "hits": 26707,
+    "prepare": 0.0294409,
+    "right_build": 0.874496,
+    "join": 7.34168,
+    "elapsed": 8.2608,
+    "setup": 1.38263,
+    "ball_end": 10.0965
+  },
+  "single": {
+    "templates": 1,
+    "families": 576,
+    "left": 620772,
+    "compatible": 33597,
+    "pairs": 43720,
+    "hits": 26707,
+    "home": 50,
+    "elapsed": 1.38883,
+    "setup": 9.75729,
+    "right": 15433778,
+    "patterns": 11742358,
+    "build": 1.32569
+  },
+  "audit": [
+    29.6351,
+    39.9048,
+    69.6758
+  ],
+  "fast": [
+    15.3987,
+    20.4831,
+    36.0105
+  ],
+  "counts_sha256": "ecebd19558bd4adbcb2ef599787cdcb0779664d25f2801f0f4caed98b6f471ef",
+  "coverage": [
+    {
+      "hits": 12256662,
+      "touched": 322560,
+      "closed": 0,
+      "remaining": 3703634538,
+      "minimum_missing": 11203,
+      "median_missing": 11484.0,
+      "maximum_missing": 11515
+    },
+    {
+      "hits": 16388364,
+      "touched": 322560,
+      "closed": 0,
+      "remaining": 3699502836,
+      "minimum_missing": 10510,
+      "median_missing": 11472.0,
+      "maximum_missing": 11512
+    },
+    {
+      "hits": 28586589,
+      "touched": 322560,
+      "closed": 0,
+      "remaining": 3687304611,
+      "minimum_missing": 10446,
+      "median_missing": 11435.0,
+      "maximum_missing": 11499
+    }
+  ],
+  "overlap": 58437,
+  "incremental": 16329927,
+  "248862": {
+    "templates": 560,
+    "families": 322560,
+    "left": 288445439,
+    "compatible": 14276899,
+    "pairs": 18754538,
+    "hits": 12256662,
+    "home": 21151,
+    "elapsed": 43.0784,
+    "setup": 10.6664,
+    "right": 15433778,
+    "patterns": 11742358,
+    "build": 1.26204,
+    "sha256": "af8df775addd117d75807ee4014ac880d686f08e0663d686b5bc011d9ee13d4a",
+    "parallel": {
+      "templates": 560,
+      "families": 322560,
+      "left": 288445439,
+      "compatible": 14276899,
+      "pairs": 18754538,
+      "hits": 12256662,
+      "home": 21151,
+      "elapsed": 10.8455,
+      "setup": 9.52594,
+      "right": 15433778,
+      "patterns": 11742358,
+      "build": 1.21671
+    }
+  },
+  "99549": {
+    "templates": 560,
+    "families": 322560,
+    "left": 291231855,
+    "compatible": 17692220,
+    "pairs": 26737996,
+    "hits": 16388364,
+    "home": 28353,
+    "elapsed": 40.0757,
+    "setup": 10.7854,
+    "right": 21878151,
+    "patterns": 14384512,
+    "build": 2.18086,
+    "sha256": "56f3c71129bfb3789bce617e642b13c2ddfeda9a88ea01a52d13a0e142732c54",
+    "parallel": {
+      "templates": 560,
+      "families": 322560,
+      "left": 291231855,
+      "compatible": 17692220,
+      "pairs": 26737996,
+      "hits": 16388364,
+      "home": 28353,
+      "elapsed": 9.70707,
+      "setup": 10.0427,
+      "right": 21878151,
+      "patterns": 14384512,
+      "build": 1.08725
+    }
+  },
+  "other_trials": {
+    "baseline": {
+      "width": 576,
+      "families": 576,
+      "left": 357564672,
+      "right": 15433778,
+      "matched": 43720,
+      "hits": 26707,
+      "prepare": 0.0363365,
+      "right_build": 1.46701,
+      "join": 9.33698,
+      "elapsed": 10.8552,
+      "setup": 1.49693,
+      "ball_end": 11.9935
+    },
+    "single_concurrent": {
+      "templates": 1,
+      "families": 576,
+      "left": 620772,
+      "compatible": 33597,
+      "pairs": 43720,
+      "hits": 26707,
+      "home": 50,
+      "elapsed": 9.9812,
+      "setup": 17.2714,
+      "right": 15433778,
+      "patterns": 11742358,
+      "build": 5.75541
+    },
+    "parallel_99549_concurrent": {
+      "templates": 560,
+      "families": 322560,
+      "left": 291231855,
+      "compatible": 17692220,
+      "pairs": 26737996,
+      "hits": 16388364,
+      "home": 28353,
+      "elapsed": 22.7417,
+      "setup": 13.136,
+      "right": 21878151,
+      "patterns": 14384512,
+      "build": 2.04487
+    }
+  }
+}

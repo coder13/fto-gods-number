@@ -1,0 +1,54 @@
+{
+  "scope": "Local CPU depth-seven body scan. Setup includes rule validation and native compilation. No GPU speedup inferred.",
+  "positive_control_targets": 299,
+  "positive_control_recovered": 299,
+  "image_count": 341184,
+  "runs": [
+    {
+      "name": "plain1",
+      "seconds": 11.411987999999837,
+      "nodes": 81387297,
+      "matches": 0,
+      "skipped_rules": [],
+      "setup_seconds": 1.2396842090001883,
+      "total_seconds": 10.861298124998939
+    },
+    {
+      "name": "filtered1",
+      "seconds": 11.66567033299907,
+      "nodes": 80594065,
+      "matches": 0,
+      "skipped_rules": [
+        163134,
+        149864
+      ],
+      "setup_seconds": 1.7891570000010688,
+      "total_seconds": 11.396378833000199
+    },
+    {
+      "name": "filtered2",
+      "seconds": 11.62529320899921,
+      "nodes": 80594065,
+      "matches": 0,
+      "skipped_rules": [
+        163134,
+        149864
+      ],
+      "setup_seconds": 1.8797472500009462,
+      "total_seconds": 11.365348167000775
+    },
+    {
+      "name": "plain2",
+      "seconds": 12.148838959001296,
+      "nodes": 81387297,
+      "matches": 0,
+      "skipped_rules": [],
+      "setup_seconds": 1.2077049170002283,
+      "total_seconds": 11.889012792000358
+    }
+  ],
+  "rule_sha256": [
+    "3740da8c16fcda35c05867f9bbe43c8f02bb8a86e3924b1328cd2708b1b1866e",
+    "4862f38e04dc4def8b49fb9c2b48e15cc97d1241344b5c3de5ef8ddaefbca4fb"
+  ]
+}

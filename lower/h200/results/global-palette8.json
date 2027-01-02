@@ -1,0 +1,45 @@
+{
+  "depth": 8,
+  "radius": 5,
+  "fast": false,
+  "scramble": "010ad",
+  "repeat": 1,
+  "shared": {
+    "setup": 0.055709,
+    "search": [
+      0.0872149
+    ],
+    "audit": 0.005806,
+    "expanded": [
+      208,
+      262,
+      275,
+      275,
+      275,
+      67
+    ],
+    "hits": 50,
+    "positions": 10,
+    "assignments": 10,
+    "digest": "4ee1284ff7213e6f2bd6fe8974128749fda249667816c0c46965de95fbf644b9"
+  },
+  "separate": {
+    "setup": 0.0595221,
+    "search": [
+      7.4973
+    ],
+    "audit": 0.004971,
+    "expanded": [
+      119808,
+      272,
+      275,
+      275,
+      275,
+      67
+    ],
+    "hits": 50,
+    "positions": 10,
+    "assignments": 10,
+    "digest": "4ee1284ff7213e6f2bd6fe8974128749fda249667816c0c46965de95fbf644b9"
+  }
+}

@@ -1,0 +1,6 @@
+ℹ [29/32] Replayed Fto.LabelEightTail
+info: Fto/LabelEightTail.lean:107:0: 'Fto.Sliced.LabelEight.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/32] Built Fto.LabelEight (425ms)
+info: Fto/LabelEight.lean:87:0: 'Fto.Physical.LabelEight.allEdges' depends on axioms: [propext, Quot.sound]
+info: Fto/LabelEight.lean:88:0: 'Fto.Physical.LabelEight.entrance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (32 jobs).

@@ -1,0 +1,127 @@
+{
+  "input_sha256": "e2c8da6693052b35bf79474a1d2e4a98e2797731ab25fea475cafa6d558af984",
+  "counts": {
+    "targets": 3259,
+    "interleaved_score_hits": 10,
+    "multi_segment_score_hits": 26
+  },
+  "strata": {
+    "1/4": {
+      "targets": 1
+    },
+    "1/5": {
+      "targets": 14
+    },
+    "1/6": {
+      "targets": 99
+    },
+    "1/7": {
+      "targets": 584,
+      "multi_segment_score_hits": 3
+    },
+    "1/8": {
+      "targets": 1730,
+      "multi_segment_score_hits": 16,
+      "interleaved_score_hits": 5
+    },
+    "1/9": {
+      "targets": 640,
+      "interleaved_score_hits": 4,
+      "multi_segment_score_hits": 5
+    },
+    "1/10": {
+      "targets": 4
+    },
+    "2/6": {
+      "targets": 5
+    },
+    "2/7": {
+      "targets": 6,
+      "multi_segment_score_hits": 1
+    },
+    "2/8": {
+      "targets": 43
+    },
+    "2/9": {
+      "targets": 38
+    },
+    "2/10": {
+      "targets": 4
+    },
+    "3/4": {
+      "targets": 2
+    },
+    "3/5": {
+      "targets": 3
+    },
+    "3/6": {
+      "targets": 1
+    },
+    "3/7": {
+      "targets": 2
+    },
+    "3/8": {
+      "targets": 4
+    },
+    "3/9": {
+      "targets": 22
+    },
+    "3/10": {
+      "targets": 2
+    },
+    "4/5": {
+      "targets": 1
+    },
+    "4/6": {
+      "targets": 1
+    },
+    "4/8": {
+      "targets": 12,
+      "interleaved_score_hits": 1
+    },
+    "4/9": {
+      "targets": 15,
+      "multi_segment_score_hits": 1
+    },
+    "4/10": {
+      "targets": 7
+    },
+    "6/8": {
+      "targets": 1
+    },
+    "6/9": {
+      "targets": 2
+    },
+    "6/10": {
+      "targets": 2
+    },
+    "8/7": {
+      "targets": 1
+    },
+    "8/8": {
+      "targets": 1
+    },
+    "8/9": {
+      "targets": 2
+    },
+    "8/10": {
+      "targets": 5
+    },
+    "12/4": {
+      "targets": 1
+    },
+    "12/8": {
+      "targets": 1
+    },
+    "12/10": {
+      "targets": 1
+    },
+    "16/8": {
+      "targets": 1
+    },
+    "48/0": {
+      "targets": 1
+    }
+  },
+  "scope": "fixed-frame selected heads and final A tails; first verified owner only; no global or holdout inference"
+}

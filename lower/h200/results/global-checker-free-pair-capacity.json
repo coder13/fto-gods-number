@@ -1,0 +1,123 @@
+{
+  "budget": 21,
+  "fixed_trit_cumulative": [
+    1,
+    1,
+    2,
+    7,
+    49,
+    168,
+    823,
+    3588,
+    9564,
+    11505,
+    11520,
+    11520
+  ],
+  "free_trit_cumulative": [
+    1,
+    9,
+    57,
+    345,
+    2073,
+    11969,
+    63777,
+    283888,
+    764355,
+    930631,
+    933088,
+    933120
+  ],
+  "oriented_palette_orbit_sizes": [
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576,
+    576
+  ],
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "gate_sha256": "c915cdd188e3185bce96efdccd471ddc72c3d8ae839364a61d13cc3594b5bf9f",
+  "slice_population": 1019744590233600000,
+  "minimum_hard_region": 324832690475425998,
+  "maximum_raw_tuples": 216991212240,
+  "necessary_templates_full_slice": 4699475,
+  "necessary_templates_hard_region": 1496986,
+  "rows": [
+    {
+      "runs": 8,
+      "raw_tuple_upper": 216991212240
+    },
+    {
+      "runs": 9,
+      "raw_tuple_upper": 80592396544
+    },
+    {
+      "runs": 10,
+      "raw_tuple_upper": 18105524976
+    },
+    {
+      "runs": 11,
+      "raw_tuple_upper": 4067505729
+    },
+    {
+      "runs": 12,
+      "raw_tuple_upper": 763346913
+    },
+    {
+      "runs": 13,
+      "raw_tuple_upper": 143256961
+    },
+    {
+      "runs": 14,
+      "raw_tuple_upper": 24811737
+    },
+    {
+      "runs": 15,
+      "raw_tuple_upper": 4297329
+    },
+    {
+      "runs": 16,
+      "raw_tuple_upper": 715185
+    },
+    {
+      "runs": 17,
+      "raw_tuple_upper": 119025
+    },
+    {
+      "runs": 18,
+      "raw_tuple_upper": 19665
+    },
+    {
+      "runs": 19,
+      "raw_tuple_upper": 3249
+    },
+    {
+      "runs": 20,
+      "raw_tuple_upper": 513
+    },
+    {
+      "runs": 21,
+      "raw_tuple_upper": 81
+    }
+  ],
+  "scope": "One frame, initial board, fixed trits except one adjacent free pair, and per-run caps totaling at most 21. Only transports mapping the designated selected side and palette to the target are counted. Upper bounds ignore center and edge filtering."
+}

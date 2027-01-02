@@ -1,0 +1,45 @@
+{
+  "terminal_rules": 336084,
+  "terminal_sha256": "aa5d44867f52e1a5e9c7605bf03785c11c6965ebd75b178c573c43b8d9ddecbc",
+  "automaton_states": 390645,
+  "ending_A_by_length": [
+    "0",
+    "8",
+    "96",
+    "1248",
+    "16080",
+    "205724",
+    "2654999",
+    "34275355",
+    "442456682",
+    "5711521678",
+    "73728285032",
+    "951735978920",
+    "12285670406620",
+    "158591981412801",
+    "2047215638268742",
+    "26426883836320081"
+  ],
+  "positions": "31408133379194880000000",
+  "bounds": [
+    {
+      "depth": 13,
+      "coset_upper": "171909307215244",
+      "either_side_upper": "320824025497376962560",
+      "fraction": 0.01021467979723668
+    },
+    {
+      "depth": 14,
+      "coset_upper": "2219124945483986",
+      "either_side_upper": "4141419738260034032640",
+      "fraction": 0.13185819380795674
+    },
+    {
+      "depth": 15,
+      "coset_upper": "28646008781804067",
+      "either_side_upper": "53460327428954021998080",
+      "fraction": 1.7021173077533724
+    }
+  ],
+  "scope": "Either single checkerboard continuation after a prefix of at most d arbitrary turns, with unlimited continuation. Overlap ignored."
+}

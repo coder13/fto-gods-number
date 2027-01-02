@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "body": "1e1b191c1a1f1d18222021232524242625252426262727272828282929292a2a2a2b2b2b",
+      "sha256": "a5a0c039cdea75f7085bca8da4eb871839308b49281da6fc283f7d5a210d61ed",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232624242425252526262727272828282929292a2a2a2b2b2b",
+      "sha256": "2ebb967cc9450c709763d7348d1ffddf85be9fbd79593d74a19758690ac00cae",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232524242925252626262727272828282429292a2a2a2b2b2b",
+      "sha256": "f0622bdb741139c910e8e14b683662381f61002b723332438d988ff4eb68ca6d",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232924242425252626262727272828282529292a2a2a2b2b2b",
+      "sha256": "55675c601d6bb3fe4d93721a95e0219ff7a9b2b1fcfc8f7e73b92c17ec1afd16",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232624242525252926262727272828282429292a2a2a2b2b2b",
+      "sha256": "92b4de94ec084ff9efa1220d5837d9edb31820b4b67fffe2c69c843e8a7d10be",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232924242525252426262727272828282629292a2a2a2b2b2b",
+      "sha256": "6d40a5f9236657edb91416e7e01f30434c2faee6d0abe446761d3e15b4da3d52",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232424242625252926262727272828282529292a2a2a2b2b2b",
+      "sha256": "1350941241f6a45db6e077b96d2e02a6ccce27bf0c4885b0c0b5f9a70ae98bad",
+      "distinct_words": 11520
+    },
+    {
+      "body": "1e1b191c1a1f1d18222021232424242925252526262727272828282629292a2a2a2b2b2b",
+      "sha256": "f3e8778d0019715070cd4a5e069d79e2c4c81992849a3d5b5d4e91a1ece32f22",
+      "distinct_words": 11520
+    }
+  ],
+  "distinct_words": 92160,
+  "word_body_multiplicity": {
+    "1": 92160
+  },
+  "scope": "Literal words only. Equivalent actions and symmetries are not canonicalized."
+}

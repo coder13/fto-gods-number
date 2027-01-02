@@ -1,0 +1,121 @@
+{
+  "manifest_sha256": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+  "source_witnesses": 50,
+  "tested_prefixes": 1100,
+  "distinct_states": 1056,
+  "selected_named_slice_representatives": 24,
+  "slices_with_positive_seed": 14,
+  "missing_slices": [
+    1,
+    3,
+    5,
+    8,
+    10,
+    14,
+    15,
+    17,
+    20,
+    23
+  ],
+  "hits": [
+    {
+      "slice": 0,
+      "source": "single-target/ext125",
+      "state": "01040003050701030602070503000605010702040206000418191c1d1b1f1e222123201a25262926242429252527282a272b282429262a272b2a2b28",
+      "solution": "e7c52590",
+      "goal_frame": 2
+    },
+    {
+      "slice": 2,
+      "source": "single-target-peaks/pair42",
+      "state": "02060004050602070400030104010702000605030507010323211b1e181c19221d201f1a25242526242529292627282a272a2b26292427282b2b2a28",
+      "solution": "0f56034fa1512d0",
+      "goal_frame": 6
+    },
+    {
+      "slice": 4,
+      "source": "single-target/ext685",
+      "state": "0206000400030104030507010300060502070506020401071d1c1f2022192118231b1a1e2525262629252924242727282a2b282426292a2b272a2b28",
+      "solution": "bfae1a9025",
+      "goal_frame": 6
+    },
+    {
+      "slice": 6,
+      "source": "single-target/ext706",
+      "state": "0107020401040003030507010605030000040206020705061c221a1f231e1b18201d192126252929262625292527272728282a242424282b2b2b2a2a",
+      "solution": "9c043612d158b47",
+      "goal_frame": 8
+    },
+    {
+      "slice": 7,
+      "source": "single-target/A",
+      "state": "000301040503000603050701070204010206000405060207181b211e2223191d1c201a1f24242929262625252927272728282b242526282a2a2a2b2b",
+      "solution": "6ac",
+      "goal_frame": 4
+    },
+    {
+      "slice": 9,
+      "source": "single-target-peaks/pair40",
+      "state": "0503000601040003040107020602070501030507020600041f1c2019181e221a211b231d2425242426262925252727282b282a2926292b2a272a282b",
+      "solution": "cb9f68bfa989d",
+      "goal_frame": 2
+    },
+    {
+      "slice": 11,
+      "source": "single-target-peaks/pair10",
+      "state": "0103050701070204060004020605030002070506000301042122191a181d23201c1e1f1b242429292924262526272728282b2b262525272a2a2b2a28",
+      "solution": "3702d689acbf464",
+      "goal_frame": 0
+    },
+    {
+      "slice": 12,
+      "source": "single-target/ext576",
+      "state": "000301040503000604010702030507010506020700040206181b1a231c1d1e1f2021221924242425252526262627272827282a292929282b2a2a2b2b",
+      "solution": "9010",
+      "goal_frame": 0
+    },
+    {
+      "slice": 13,
+      "source": "single-target/ext648",
+      "state": "0003010405060207030006050305070101070204020600041e1f1b2320191d211a1c221825292526242926242527272827282b292426282a2b2b2a2a",
+      "solution": "9c67b431397a0d1a5",
+      "goal_frame": 5
+    },
+    {
+      "slice": 16,
+      "source": "single-target/ext0",
+      "state": "0103050705030006040206000400030102070506020401071d22211c23201e181b1a191f2924252624262525262727282a282b2924292b27282b2a2a",
+      "solution": "62d0b73d1201",
+      "goal_frame": 9
+    },
+    {
+      "slice": 18,
+      "source": "single-target-peaks/pair10",
+      "state": "0507010300060503070506020400030101070204020600041e20191a1b181c1f22211d23262525292929242425272728272a2b2626242a2b2a28282b",
+      "solution": "bfcd81b520674ebe",
+      "goal_frame": 8
+    },
+    {
+      "slice": 19,
+      "source": "single-target-peaks/pair39",
+      "state": "0103050700030104070204010300060502070506000402061b18231a1e1f2122191d1c20262626292929242424272728272b2a2525252b2a2b28282a",
+      "solution": "59a5",
+      "goal_frame": 2
+    },
+    {
+      "slice": 21,
+      "source": "single-target/ext564",
+      "state": "0006050301030507040107020301040002070506000402062023191c181e221a1b211d1f2424252625252626242727282b282a29292927282a2b2b2a",
+      "solution": "d8415a1d95",
+      "goal_frame": 9
+    },
+    {
+      "slice": 22,
+      "source": "single-target/ext575",
+      "state": "0004020601030507060503000401070201040003050602071e1a201f2122181c191b231d2529292629262424242727282a2b282526252b272b282a2a",
+      "solution": "c68382bf367be",
+      "goal_frame": 7
+    }
+  ],
+  "scope": "Individual <=21 states only; no whole-slice coverage or exclusions."
+}

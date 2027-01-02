@@ -1,0 +1,17 @@
+{
+  "name": "fto-trial-56ff9169a7af0bbf",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rate": "0.89",
+  "created": "2027-01-01T08:54:17.049853+00:00",
+  "stopAt": "2027-01-01T09:09:17.049853+00:00",
+  "watchdog": "2027-01-01T09:06:17.049853+00:00",
+  "payload_sha256": "11ec47e0f3b0512109997a891891cb175a12e0e98c506b63596ff6fad0bdc3cd",
+  "reserved_total_usd": "0.5750",
+  "id": "v5gw1hro192ubz",
+  "device": "NVIDIA GeForce RTX 4090\nBuild cuda_12.8.r12.8/compiler.35583870_0",
+  "upload_s": 38.16071266599465,
+  "evidence_sha256": "3fe7178f9cbbe9e0bde75a7e4142f97c0c6153642bcebfe250c18425bca89fff",
+  "benchmark_rc": 0,
+  "deleted_verified": true,
+  "elapsed_s": 52.47029204107821
+}

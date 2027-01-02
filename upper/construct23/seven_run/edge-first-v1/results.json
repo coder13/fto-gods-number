@@ -1,0 +1,290 @@
+{
+  "panel": "1d2e55e8349384dc8a1de7ecb734d558d1c5cebaf7d92a4e52aa465ec2be61cd",
+  "bank": "3ce28c7093c89dacf7a5ccc9b6e11be5f046d5ee5422dc3308e2925364d204c4",
+  "budget_ms": 1000,
+  "paths_per_target": 4,
+  "targets": 12,
+  "solved": 0,
+  "normalization_seconds": 0.05344974994659424,
+  "solver_seconds": 48.02219541813247,
+  "wall_seconds": 48.95266254094895,
+  "records": [
+    {
+      "id": "4854c1b7f0b3153be7be04569932af557e3761b8a66e6a7bb113315b4c872c97",
+      "edge_class": "0198465b32a7",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "b5e9b02e27",
+          "found": false
+        },
+        {
+          "prefix": "3c2c25bdc3",
+          "found": false
+        },
+        {
+          "prefix": "b95e2b0e27",
+          "found": false
+        },
+        {
+          "prefix": "352cbd2c23",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "bcacbadbc9efd7da5458530c5e12b0214f5607dfb1807138232609331c680dd2",
+      "edge_class": "0198465b32a7",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "b5e9b02e27",
+          "found": false
+        },
+        {
+          "prefix": "3c2c25bdc3",
+          "found": false
+        },
+        {
+          "prefix": "b95e2b0e27",
+          "found": false
+        },
+        {
+          "prefix": "352cbd2c23",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "2e7432babd3f9c6da5ea50a66fa8645c565ce53b511aa5b1585fef36d5d58f1a",
+      "edge_class": "0198465b32a7",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "b5e9b02e27",
+          "found": false
+        },
+        {
+          "prefix": "3c2c25bdc3",
+          "found": false
+        },
+        {
+          "prefix": "b95e2b0e27",
+          "found": false
+        },
+        {
+          "prefix": "352cbd2c23",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "35b531da6548a917a961bae5e5661894816c21e36082e48a5a4a6013a5c4b822",
+      "edge_class": "0231784b956a",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "c043d7d794",
+          "found": false
+        },
+        {
+          "prefix": "e048c5f5f2",
+          "found": false
+        },
+        {
+          "prefix": "471b8d3713",
+          "found": false
+        },
+        {
+          "prefix": "1412fb9420",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "cd66b8aafdf8f2f3d5303b5fccde40d0741f72038d7029e8a8d98f5090ac0b04",
+      "edge_class": "0198465b32a7",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "b5e9b02e27",
+          "found": false
+        },
+        {
+          "prefix": "3c2c25bdc3",
+          "found": false
+        },
+        {
+          "prefix": "b95e2b0e27",
+          "found": false
+        },
+        {
+          "prefix": "352cbd2c23",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "daf5981cc7fc541449a35dfc4ff8b4343c0dd17ab0ba834cc88a94d62ab80944",
+      "edge_class": "0231784b956a",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "c043d7d794",
+          "found": false
+        },
+        {
+          "prefix": "e048c5f5f2",
+          "found": false
+        },
+        {
+          "prefix": "471b8d3713",
+          "found": false
+        },
+        {
+          "prefix": "1412fb9420",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "c10d2155534632cc9198829605f774258b5fc5905bfc0f1ee3554762b10931ac",
+      "edge_class": "018945ba2376",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "e539fad7b0",
+          "found": false
+        },
+        {
+          "prefix": "0b7a9fd31c",
+          "found": false
+        },
+        {
+          "prefix": "16dcf9b57a",
+          "found": false
+        },
+        {
+          "prefix": "84f0ed32d3",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "910e8cee8ab2f41cb785f2351d1c526181af5e5e23bd62f75bf3c22eba834399",
+      "edge_class": "018945ba2376",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "e539fad7b0",
+          "found": false
+        },
+        {
+          "prefix": "0b7a9fd31c",
+          "found": false
+        },
+        {
+          "prefix": "16dcf9b57a",
+          "found": false
+        },
+        {
+          "prefix": "84f0ed32d3",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "2d025bb0106ea93f9d351d414cea523e27394a220d906483274ae3600da28528",
+      "edge_class": "018945ba2376",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "e539fad7b0",
+          "found": false
+        },
+        {
+          "prefix": "0b7a9fd31c",
+          "found": false
+        },
+        {
+          "prefix": "16dcf9b57a",
+          "found": false
+        },
+        {
+          "prefix": "84f0ed32d3",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "61d54e701f8b8065211470e49c8354ae7ac96ee586473ebd7444d559f7ddea4a",
+      "edge_class": "018945ba2376",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "e539fad7b0",
+          "found": false
+        },
+        {
+          "prefix": "0b7a9fd31c",
+          "found": false
+        },
+        {
+          "prefix": "16dcf9b57a",
+          "found": false
+        },
+        {
+          "prefix": "84f0ed32d3",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "cf4994203cd21957c73f70456dc990874b58ab9b383c332b97a3bbbeaf2837f6",
+      "edge_class": "0231784b956a",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "c043d7d794",
+          "found": false
+        },
+        {
+          "prefix": "e048c5f5f2",
+          "found": false
+        },
+        {
+          "prefix": "471b8d3713",
+          "found": false
+        },
+        {
+          "prefix": "1412fb9420",
+          "found": false
+        }
+      ]
+    },
+    {
+      "id": "3898bcf5431ef6d1dd1db96faa7f783d78b68ffe1f250e1a0ed5dc50437a4369",
+      "edge_class": "0231784b956a",
+      "word": null,
+      "attempts": [
+        {
+          "prefix": "c043d7d794",
+          "found": false
+        },
+        {
+          "prefix": "e048c5f5f2",
+          "found": false
+        },
+        {
+          "prefix": "471b8d3713",
+          "found": false
+        },
+        {
+          "prefix": "1412fb9420",
+          "found": false
+        }
+      ]
+    }
+  ],
+  "scope": "Positive-only edge-first search. Four preselected paths per target. Misses do not exclude 23."
+}

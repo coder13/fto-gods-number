@@ -1,0 +1,10 @@
+{
+  "Slice23Sample1": {
+    "at_23": 3498,
+    "body": "231a1c1920181d21221b1f1e2529242429252626242727282b2a282926252a272a282b2b",
+    "lean_sha256": "18d763b7cda0217b6732db075a85555ccb10a95a84d30430a0d1449be9b8aedb",
+    "ledger_sha256": "91706809f08ce0b9c1939d9ed2bc0cbcca9842da5c269e5fecfaa0962a2c844d",
+    "max_length": 23,
+    "rows": 11520
+  }
+}

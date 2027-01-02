@@ -1,0 +1,9 @@
+{
+  "sha256": "6965a487665d43fc0ec02731415fdefc60a8f086a27ec11a8f56f4a8b384b608",
+  "device": "NVIDIA A40",
+  "price_per_hour": 0.59,
+  "phase": "complete",
+  "created": "2027-01-02T04:20:53Z",
+  "started": "2027-01-02T04:21:43Z",
+  "stop": "2027-01-03T03:35:55Z"
+}

@@ -1,0 +1,1166 @@
+{
+  "scope": "six selected source rows, sixteen turns each",
+  "sources": [
+    0,
+    1,
+    2,
+    3,
+    1000,
+    100000
+  ],
+  "arcs": 96,
+  "records": [
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 0,
+      "slot": 0,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        1
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 8,
+      "slot": 1,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        7
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 7,
+      "slot": 2,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 15,
+      "slot": 3,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        13
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 1,
+      "slot": 4,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        5
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 9,
+      "slot": 5,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        12
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 6,
+      "slot": 6,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        4
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 14,
+      "slot": 7,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        15
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 2,
+      "slot": 8,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        2
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 10,
+      "slot": 9,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        10
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 3,
+      "slot": 10,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        14
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 11,
+      "slot": 11,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        30
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 4,
+      "slot": 12,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        8
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 12,
+      "slot": 13,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        23
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 5,
+      "slot": 14,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 0,
+      "edge": "0123456789ab",
+      "move": 13,
+      "slot": 15,
+      "destination": "012346a7895b",
+      "symmetry": [
+        0,
+        3
+      ],
+      "destination_id": 350
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 0,
+      "slot": 0,
+      "destination": "01234687b95a",
+      "symmetry": [
+        0,
+        34
+      ],
+      "destination_id": 236
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 8,
+      "slot": 1,
+      "destination": "012346b7a958",
+      "symmetry": [
+        0,
+        27
+      ],
+      "destination_id": 416
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 7,
+      "slot": 2,
+      "destination": "012346a79b58",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 354
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 15,
+      "slot": 3,
+      "destination": "012346a7b859",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 356
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 1,
+      "slot": 4,
+      "destination": "01234697a85b",
+      "symmetry": [
+        0,
+        37
+      ],
+      "destination_id": 293
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 9,
+      "slot": 5,
+      "destination": "012346978b5a",
+      "symmetry": [
+        0,
+        12
+      ],
+      "destination_id": 291
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 6,
+      "slot": 6,
+      "destination": "012346b78a59",
+      "symmetry": [
+        0,
+        4
+      ],
+      "destination_id": 410
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 14,
+      "slot": 7,
+      "destination": "012346879a5b",
+      "symmetry": [
+        0,
+        44
+      ],
+      "destination_id": 230
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 2,
+      "slot": 8,
+      "destination": "012346a79b58",
+      "symmetry": [
+        0,
+        2
+      ],
+      "destination_id": 354
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 10,
+      "slot": 9,
+      "destination": "012346a7b859",
+      "symmetry": [
+        0,
+        28
+      ],
+      "destination_id": 356
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 3,
+      "slot": 10,
+      "destination": "01234687b95a",
+      "symmetry": [
+        0,
+        35
+      ],
+      "destination_id": 236
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 11,
+      "slot": 11,
+      "destination": "012346b7a958",
+      "symmetry": [
+        0,
+        30
+      ],
+      "destination_id": 416
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 4,
+      "slot": 12,
+      "destination": "01234697a85b",
+      "symmetry": [
+        0,
+        46
+      ],
+      "destination_id": 293
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 12,
+      "slot": 13,
+      "destination": "012346978b5a",
+      "symmetry": [
+        0,
+        29
+      ],
+      "destination_id": 291
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 5,
+      "slot": 14,
+      "destination": "012346b78a59",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 410
+    },
+    {
+      "source": 1,
+      "edge": "012345678ab9",
+      "move": 13,
+      "slot": 15,
+      "destination": "012346879a5b",
+      "symmetry": [
+        0,
+        38
+      ],
+      "destination_id": 230
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 0,
+      "slot": 0,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        34
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 8,
+      "slot": 1,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        27
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 7,
+      "slot": 2,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 15,
+      "slot": 3,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 1,
+      "slot": 4,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        37
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 9,
+      "slot": 5,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        12
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 6,
+      "slot": 6,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        4
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 14,
+      "slot": 7,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        44
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 2,
+      "slot": 8,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        2
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 10,
+      "slot": 9,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        28
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 3,
+      "slot": 10,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        35
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 11,
+      "slot": 11,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        30
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 4,
+      "slot": 12,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        46
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 12,
+      "slot": 13,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        29
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 5,
+      "slot": 14,
+      "destination": "012346b7985a",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 412
+    },
+    {
+      "source": 2,
+      "edge": "0123456798ba",
+      "move": 13,
+      "slot": 15,
+      "destination": "01234687ab59",
+      "symmetry": [
+        0,
+        38
+      ],
+      "destination_id": 234
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 0,
+      "slot": 0,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        34
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 8,
+      "slot": 1,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        27
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 7,
+      "slot": 2,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 15,
+      "slot": 3,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 1,
+      "slot": 4,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        37
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 9,
+      "slot": 5,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        12
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 6,
+      "slot": 6,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        4
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 14,
+      "slot": 7,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        44
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 2,
+      "slot": 8,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        2
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 10,
+      "slot": 9,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        28
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 3,
+      "slot": 10,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        35
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 11,
+      "slot": 11,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        30
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 4,
+      "slot": 12,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        46
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 12,
+      "slot": 13,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        29
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 5,
+      "slot": 14,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 3,
+      "edge": "01234567ba98",
+      "move": 13,
+      "slot": 15,
+      "destination": "01234697ba58",
+      "symmetry": [
+        0,
+        38
+      ],
+      "destination_id": 297
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 0,
+      "slot": 0,
+      "destination": "01247a58369b",
+      "symmetry": [
+        0,
+        45
+      ],
+      "destination_id": 11805
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 8,
+      "slot": 1,
+      "destination": "012479a8365b",
+      "symmetry": [
+        0,
+        45
+      ],
+      "destination_id": 11640
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 7,
+      "slot": 2,
+      "destination": "0123698a574b",
+      "symmetry": [
+        0,
+        30
+      ],
+      "destination_id": 2206
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 15,
+      "slot": 3,
+      "destination": "01235a48b976",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 1598
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 1,
+      "slot": 4,
+      "destination": "012389ab6574",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 2523
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 9,
+      "slot": 5,
+      "destination": "0123698ba574",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 2224
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 6,
+      "slot": 6,
+      "destination": "01247b9536a8",
+      "symmetry": [
+        0,
+        45
+      ],
+      "destination_id": 12324
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 14,
+      "slot": 7,
+      "destination": "0124789b36a5",
+      "symmetry": [
+        0,
+        45
+      ],
+      "destination_id": 11241
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 2,
+      "slot": 8,
+      "destination": "0243859a761b",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 370950
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 10,
+      "slot": 9,
+      "destination": "0273a96b8514",
+      "symmetry": [
+        0,
+        36
+      ],
+      "destination_id": 408467
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 3,
+      "slot": 10,
+      "destination": "012348b6597a",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 717
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 11,
+      "slot": 11,
+      "destination": "012346ba5978",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 443
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 4,
+      "slot": 12,
+      "destination": "0129587b34a6",
+      "symmetry": [
+        4,
+        1
+      ],
+      "destination_id": 63606
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 12,
+      "slot": 13,
+      "destination": "0258147b6a93",
+      "symmetry": [
+        5,
+        44
+      ],
+      "destination_id": 393958
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 5,
+      "slot": 14,
+      "destination": "01234a96857b",
+      "symmetry": [
+        0,
+        35
+      ],
+      "destination_id": 946
+    },
+    {
+      "source": 1000,
+      "edge": "01234ab85976",
+      "move": 13,
+      "slot": 15,
+      "destination": "0123469b857a",
+      "symmetry": [
+        0,
+        35
+      ],
+      "destination_id": 328
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 0,
+      "slot": 0,
+      "destination": "017863924b5a",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 241384
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 8,
+      "slot": 1,
+      "destination": "0178b396425a",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 245101
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 7,
+      "slot": 2,
+      "destination": "0137598b462a",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 103400
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 15,
+      "slot": 3,
+      "destination": "0137582b469a",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 102984
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 1,
+      "slot": 4,
+      "destination": "01375b9a4682",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 104071
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 9,
+      "slot": 5,
+      "destination": "01375a92468b",
+      "symmetry": [
+        0,
+        11
+      ],
+      "destination_id": 103707
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 6,
+      "slot": 6,
+      "destination": "01782a93465b",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 237993
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 14,
+      "slot": 7,
+      "destination": "01782b9a4653",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 238266
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 2,
+      "slot": 8,
+      "destination": "013649b57a28",
+      "symmetry": [
+        4,
+        6
+      ],
+      "destination_id": 95027
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 10,
+      "slot": 9,
+      "destination": "0178295b463a",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 237739
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 3,
+      "slot": 10,
+      "destination": "013729b6a854",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 100929
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 11,
+      "slot": 11,
+      "destination": "013726b4a859",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 100313
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 4,
+      "slot": 12,
+      "destination": "0138b546a792",
+      "symmetry": [
+        4,
+        14
+      ],
+      "destination_id": 120268
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 12,
+      "slot": 13,
+      "destination": "0178934b265a",
+      "symmetry": [
+        3,
+        42
+      ],
+      "destination_id": 242580
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 5,
+      "slot": 14,
+      "destination": "01372b59a846",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 101369
+    },
+    {
+      "source": 100000,
+      "edge": "013724b9a856",
+      "move": 13,
+      "slot": 15,
+      "destination": "01372549a8b6",
+      "symmetry": [
+        0,
+        0
+      ],
+      "destination_id": 100018
+    }
+  ]
+}

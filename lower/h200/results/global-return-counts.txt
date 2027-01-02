@@ -1,0 +1,29 @@
+shortened complete.txt 378832 390490
+shortened new.txt 0 0
+individual individual.tsv 13691 13691
+individual splice.tsv 4283 12
+within_21 6475 1 224188428 4684005
+within_22 74181 86 3298399647 68802111
+forward 930302 1752 43084058592 897757055
+level neighbor.txt 0 bodies 1 offered 11520 prior 1 other_root 0 special 0 simple 0
+level neighbor.txt 1 bodies 7 offered 11520 prior 7 other_root 0 special 0 simple 0
+level neighbor.txt 2 bodies 56 offered 11520 prior 56 other_root 0 special 0 simple 0
+level neighbor.txt 3 bodies 726 offered 11520 prior 73 other_root 0 special 653 simple 0
+level returns.txt 0 bodies 1 offered 11520 prior 0 other_root 1 special 0 simple 0
+level returns.txt 1 bodies 1 offered 11520 prior 0 other_root 1 special 0 simple 0
+level returns.txt 2 bodies 6 offered 11520 prior 0 other_root 6 special 0 simple 0
+level returns.txt 3 bodies 56 offered 11520 prior 0 other_root 56 special 0 simple 0
+level returns.txt 4 bodies 726 offered 11456 prior 0 other_root 726 special 0 simple 0
+level returns.txt 5 bodies 9338 offered 11290 prior 63 other_root 0 special 1 simple 9274
+level returns.txt 6 bodies 120159 offered 9696 prior 314 other_root 0 special 35 simple 119810
+level returns.txt 7 bodies 1542670 offered 6184 prior 772 other_root 0 special 40 simple 1541858
+level anchor.txt 0 bodies 1 offered 11520 prior 1 other_root 0 special 0 simple 0
+level anchor.txt 1 bodies 2 offered 11520 prior 2 other_root 0 special 0 simple 0
+level anchor.txt 2 bodies 20 offered 11520 prior 20 other_root 0 special 0 simple 0
+level anchor.txt 3 bodies 224 offered 9573 prior 224 other_root 0 special 0 simple 0
+level anchor.txt 4 bodies 2899 offered 2679 prior 2899 other_root 0 special 0 simple 0
+level anchor.txt 5 bodies 37255 offered 378 prior 37255 other_root 0 special 0 simple 0
+level anchor.txt 6 bodies 478088 offered 36 prior 0 other_root 0 special 84 simple 478004
+inverse 1104659 93 116941599 2445115
+union 2034644 2541 43959965096 916009262
+disjoint 2148946 0 519285083328 10818439236

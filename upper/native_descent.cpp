@@ -1,5 +1,7 @@
 // Compile with c++ -std=c++17 -O3 -pthread, then run in the repo root:
 // ./native-descent data/upper/ranks.bin 3
+// An optional third argument selects a nonempty seed mask and checks
+// exact distances, including every arc and all ranks through 14.
 // Read the actual Lean centre witnesses. Neither cover.bin nor the
 // solver's tables nor the GPU's transition code enter this comparison.
 #define FTO_EDGE_CODEC_ONLY
@@ -73,7 +75,9 @@ std::vector<U> readSeeds() {
 }
 
 using Counts = std::array<uint64_t, 12>;
-void verify(const char *file, U threads) {
+#ifndef FTO_DESCENT_CODEC_ONLY
+template <bool exact> void verify(const char *file, U threads, U selected) {
+    using Histogram = std::array<uint64_t, exact ? 15 : 12>;
     require(threads && threads <= 64, "worker count");
     const auto data = literals("lean/Fto/Data.lean");
     const auto gen = literals("lean/Fto/Generators.lean");
@@ -108,11 +112,14 @@ void verify(const char *file, U threads) {
     require(in.read(reinterpret_cast<char *>(d.data()), d.size() * 4).good() &&
                 in.peek() == std::char_traits<char>::eof(),
             "rank file");
-    for (U q : seeds)
-        require(q / 8 < d.size() && !(d[q / 8] >> (4 * (q % 8)) & 15), "nonzero seed", q);
+    for (U k = 0; k < seeds.size(); ++k) {
+        U q = seeds[k];
+        require(q / 8 < d.size() && (!(d[q / 8] >> (4 * (q % 8)) & 15) == bool(selected & (1u << k))),
+                "wrong seed status", q);
+    }
     std::atomic<U> next(0);
     auto worker = [&] {
-        Counts hist{};
+        Histogram hist{};
         for (;;) {
             U c = next.fetch_add(1);
             if (c >= classes)
@@ -136,20 +143,31 @@ void verify(const char *file, U threads) {
                 U x = d[c * ranks + e], live = 0;
                 for (U b = 0; b < 8; ++b) {
                     U v = x >> (4 * b) & 15;
-                    require(v < 12, "invalid rank", c, e);
+                    require(v < hist.size(), "invalid rank", c, e);
                     ++hist[v];
-                    if (v && v < 10)
+                    if (v && (exact || v < 10))
                         live |= 1u << b;
                 }
-                for (U m = 0; live && m < 16; ++m) {
+                for (U m = 0; (exact || live) && m < 16; ++m) {
                     auto &arc = arcs[m];
                     U t = moves[m].base[e];
                     U j = arc.frame->base[t >> 3] ^ arc.frame->delta[t & 7];
                     U y = arc.row[j >> 3];
-                    for (U mask = live; mask; mask &= mask - 1) {
-                        U b = __builtin_ctz(mask), lane = (j & 7) ^ arc.delta[b];
-                        if ((y >> (4 * lane) & 15) < (x >> (4 * b) & 15))
-                            live ^= 1u << b;
+                    if constexpr (exact) {
+                        // All positive distances have a descent, and one turn
+                        // can never shorten the remaining distance by two.
+                        for (U b = 0; b < 8; ++b) {
+                            U lane = (j & 7) ^ arc.delta[b];
+                            U a = (x >> (4 * b)) & 15, z = (y >> (4 * lane)) & 15;
+                            require(a <= z + 1 && z <= a + 1, "nonunit arc", (c * ranks + e) * 8 + b, m);
+                            live &= ~(U(z < a) << b);
+                        }
+                    } else {
+                        for (U mask = live; mask; mask &= mask - 1) {
+                            U b = __builtin_ctz(mask), lane = (j & 7) ^ arc.delta[b];
+                            if ((y >> (4 * lane) & 15) < (x >> (4 * b) & 15))
+                                live ^= 1u << b;
+                        }
                     }
                 }
                 require(!live, "no decreasing physical turn at packed index, live mask",
@@ -160,33 +178,50 @@ void verify(const char *file, U threads) {
         }
         return hist;
     };
-    std::vector<std::future<Counts>> jobs;
+    std::vector<std::future<Histogram>> jobs;
     for (U i = 0; i < threads; ++i)
         jobs.push_back(std::async(std::launch::async, worker));
-    Counts hist{};
+    Histogram hist{};
     for (auto &f : jobs) {
         auto h = f.get();
         for (U i = 0; i < h.size(); ++i)
             hist[i] += h[i];
     }
-    require(hist[0] == seeds.size() && hist[10] == 25085166 && hist[11] == 3, "histogram");
+    require(hist[0] == U(__builtin_popcount(selected)), "zero set");
+    if (!exact)
+        require(hist[10] == 25085166 && hist[11] == 3, "histogram");
     uint64_t shallow = 0;
     for (U i = 0; i < hist.size(); ++i) {
         std::cout << "rank " << i << " slots " << hist[i] << '\n';
         if (i && i < 10)
             shallow += hist[i];
     }
+    if (exact) {
+        std::cout << "mask " << selected << " slots " << 8ull * d.size() << " arcs "
+                  << 128ull * d.size() << " exact distances, failures 0\n";
+        return;
+    }
     require(shallow == 4102607604ULL, "shallow count");
     std::cout << "matched all 27 Lean seeds, checked " << classes << " rows, " << shallow
               << " shallow descents, failures 0\n";
 }
+#endif
 } // namespace
+#ifndef FTO_DESCENT_CODEC_ONLY
 int main(int argc, char **argv) {
     try {
-        require(argc == 3, "native-descent RANKS WORKERS");
-        verify(argv[1], std::stoul(argv[2]));
+        require(argc == 3 || argc == 4, "native-descent RANKS WORKERS [SEED_MASK]");
+        if (argc == 4) {
+            size_t n;
+            auto mask = std::stoul(argv[3], &n);
+            require(!argv[3][n] && mask && mask < (1ul << 27), "seed mask");
+            verify<true>(argv[1], std::stoul(argv[2]), mask);
+        } else {
+            verify<false>(argv[1], std::stoul(argv[2]), (1u << 27) - 1);
+        }
     } catch (const std::exception &e) {
         std::cerr << e.what() << '\n';
         return 1;
     }
 }
+#endif

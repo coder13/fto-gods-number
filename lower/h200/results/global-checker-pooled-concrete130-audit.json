@@ -1,0 +1,11 @@
+{
+  "theorems": 202,
+  "source_sha256": "03c171b9ef5a75bb99d63178dd021dd4b2e06d3632ea12542be777c74822c6a1",
+  "evidence_sha256": "e71f4ca4fdfa4ca0909a8ac49485687fd22fc698a0e20ae56e09d90887f00fe1",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Kernel-checked concrete target bounds from independently checked source scrambles, transfer and symmetry. Does not establish global coverage."
+}

@@ -1,0 +1,82 @@
+{
+  "workers": {
+    "runpod-next": {
+      "first_start_s": 90.898,
+      "families": 217,
+      "mean_s": 186.813,
+      "median_s": 165.47,
+      "p90_s": 334.6,
+      "max_s": 820.72117,
+      "families_per_search_hour": 19.271,
+      "median_openings": 120,
+      "median_available": 4347
+    },
+    "runpod-parallel1": {
+      "first_start_s": 92.499,
+      "families": 217,
+      "mean_s": 124.253,
+      "median_s": 110.826,
+      "p90_s": 211.472,
+      "max_s": 384.979918,
+      "families_per_search_hour": 28.973,
+      "median_openings": 78,
+      "median_available": 4347
+    },
+    "runpod-six/worker3": {
+      "first_start_s": 76.213,
+      "families": 211,
+      "mean_s": 102.334,
+      "median_s": 85.126,
+      "p90_s": 193.246,
+      "max_s": 400.801715,
+      "families_per_search_hour": 35.179,
+      "median_openings": 71,
+      "median_available": 4347
+    },
+    "runpod-six/worker4": {
+      "first_start_s": 93.694,
+      "families": 211,
+      "mean_s": 125.634,
+      "median_s": 105.525,
+      "p90_s": 223.755,
+      "max_s": 594.992342,
+      "families_per_search_hour": 28.655,
+      "median_openings": 75,
+      "median_available": 4347
+    },
+    "runpod-six/worker5": {
+      "first_start_s": 86.788,
+      "families": 210,
+      "mean_s": 123.443,
+      "median_s": 108.918,
+      "p90_s": 214.893,
+      "max_s": 425.810243,
+      "families_per_search_hour": 29.163,
+      "median_openings": 77.5,
+      "median_available": 4347.0
+    },
+    "runpod-six/worker6": {
+      "first_start_s": 85.706,
+      "families": 210,
+      "mean_s": 118.982,
+      "median_s": 107.838,
+      "p90_s": 208.862,
+      "max_s": 371.761,
+      "families_per_search_hour": 30.257,
+      "median_openings": 77.5,
+      "median_available": 4347.0
+    }
+  },
+  "total": {
+    "families": 1276,
+    "mean_s": 130.495,
+    "median_s": 110.004,
+    "p90_s": 233.799,
+    "max_s": 820.72117,
+    "families_per_search_hour": 27.587,
+    "median_openings": 81.0,
+    "median_available": 4347.0
+  },
+  "distinct": 1276,
+  "repeated": []
+}

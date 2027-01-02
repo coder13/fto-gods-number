@@ -1,0 +1,8 @@
+queries 8358 paths 17068 explicit_ms 111.565 one_ms 9.25587 triple_ms 4.56421 grouped_ms 3.70733 expand_ms 3.79617
+queries 8358 paths 17068 explicit_ms 108.529 one_ms 9.36608 triple_ms 4.49721 grouped_ms 3.84642 expand_ms 2.56887
+queries 8358 paths 17068 explicit_ms 105.321 one_ms 9.29133 triple_ms 4.45583 grouped_ms 3.61617 expand_ms 2.524
+queries 8358 paths 17068 explicit_ms 105.192 one_ms 9.41929 triple_ms 4.46867 grouped_ms 3.701 expand_ms 2.53337
+queries 65536 paths 129176 explicit_ms 816.084 one_ms 71.2699 triple_ms 33.789 grouped_ms 28.466 expand_ms 23.4936
+queries 65536 paths 129176 explicit_ms 800.277 one_ms 71.4817 triple_ms 33.7681 grouped_ms 28.0573 expand_ms 19.2003
+queries 65536 paths 129176 explicit_ms 800.045 one_ms 70.8851 triple_ms 33.6082 grouped_ms 27.631 expand_ms 19.1034
+queries 65536 paths 129176 explicit_ms 799.038 one_ms 71.1439 triple_ms 33.3442 grouped_ms 28.0035 expand_ms 19.6886

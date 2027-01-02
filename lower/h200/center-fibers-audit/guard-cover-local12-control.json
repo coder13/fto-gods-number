@@ -1,0 +1,9 @@
+{
+  "selected_side_partitions": [
+    288,
+    288
+  ],
+  "distance23_control_conflicts": 0,
+  "examples": [],
+  "scope": "Assumes the recorded exhaustive 22-turn exclusion for A. A conflict contradicts a universal <=21 solution claim for the selected slices."
+}

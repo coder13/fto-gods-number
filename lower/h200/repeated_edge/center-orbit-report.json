@@ -1,0 +1,127 @@
+{
+  "scope": "CPU-only pooled scanner, includes index construction, input and output; CUDA path is uncompiled and unmeasured.",
+  "stages": [
+    {
+      "pair": 0,
+      "edge": 24967,
+      "jobs": [
+        [
+          223564,
+          2,
+          40
+        ],
+        [
+          341135,
+          7,
+          47
+        ]
+      ],
+      "sides": [
+        1,
+        0
+      ],
+      "seed": 20261231,
+      "limit_tokens": 1000000,
+      "source_sha256": [
+        "3b9b08cdf5c0287725c3dd3233e0141f19d830f636b7c200a3b30733ab6346a4",
+        "d9f8a91de3594d540ac86795e3d89e67f8d691e12b7c2b53c553d897a2c3aee8"
+      ],
+      "seconds": 0.7577644590001
+    },
+    {
+      "pair": 38,
+      "edge": 324721,
+      "jobs": [
+        [
+          52452,
+          4,
+          68
+        ],
+        [
+          106284,
+          2,
+          14
+        ]
+      ],
+      "sides": [
+        1,
+        0
+      ],
+      "seed": 20261269,
+      "limit_tokens": 1000000,
+      "source_sha256": [
+        "e50af9a110d75cda14431a6dd3a5a0035cbb3793ab3ce3723eb71c36ea1facfe",
+        "c7df3736dd720fb5ae08991c33b6c4daad05d879f7f75d244f6b73bed0254a3d"
+      ],
+      "seconds": 0.7120150840000861
+    }
+  ],
+  "builds": {
+    "baseline": 3.9400590420009394,
+    "orbit": 5.074503124998955
+  },
+  "seconds": {
+    "baseline": [
+      7.444247916999302,
+      7.206601625000985,
+      7.480851000000257
+    ],
+    "orbit": [
+      1.9070239579996269,
+      1.7343656249995547,
+      1.915592208999442
+    ]
+  },
+  "output_hashes": [
+    [
+      "40339eb2ca7c1d237c2f68e2a50c1901340504b32a53bd48a3959eff7300e8da",
+      297
+    ],
+    [
+      "1712ec1138cb4f83302663dac86316ea3eeee99795ef3314a06e76134eedfbfb",
+      279
+    ],
+    [
+      "a4a9b75a6a942c0fa33e0458e99ba888e563563d568bd96843ea2c17c48b7149",
+      373
+    ],
+    [
+      "6cec315d052952aa45064154043f921742fd00aa272f5c407bca82e917c6dbcb",
+      226
+    ]
+  ],
+  "verification": {
+    "seconds": 2.8414635000008275,
+    "unique_panel_positions": 914,
+    "pairs": [
+      {
+        "seconds": 0.39034162500138336,
+        "replay_s": 0.346854749999693,
+        "export_dedup_s": 0.043488666000484955,
+        "positions": 434,
+        "fresh": 434,
+        "overlap": 0,
+        "mask_sha256": [
+          "10e652d783536765101bc601dc50e060c306fef68973878a4f00d98266135c5d",
+          "1865b9afaf144a6f06a3273032dc5a9721bb1a7255b3416a20121f8802a5152f"
+        ]
+      },
+      {
+        "seconds": 0.2409191250008007,
+        "replay_s": 0.12261941699944146,
+        "export_dedup_s": 0.11830179200114799,
+        "positions": 480,
+        "fresh": 480,
+        "overlap": 0,
+        "mask_sha256": [
+          "afc791910c5938974b4e5392e11eea3089617d4c0c388e4b9f1a618a72b54ce5",
+          "1bf07d5b01adab03f853b8627d1245deb440fe3e15049096a65f977f5123aadd"
+        ]
+      }
+    ],
+    "scope": "No global credit. Union is within this panel only."
+  },
+  "median_ratios": {
+    "orbit": 3.903594333868751
+  }
+}

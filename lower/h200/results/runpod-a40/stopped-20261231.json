@@ -1,0 +1,32 @@
+{
+  "recorded_at_utc": "2026-12-31T15:12:52.081537+00:00",
+  "reason": "Assigned families already independently verified; compute no longer needed.",
+  "pods": [
+    {
+      "name": "fto-trial-ac2429525815fcb5",
+      "confirmed_status": "EXITED"
+    },
+    {
+      "name": "fto-trial-f15519dbace14f97",
+      "confirmed_status": "EXITED"
+    },
+    {
+      "name": "fto-trial-b682fb399c181b3b",
+      "confirmed_status": "EXITED"
+    },
+    {
+      "name": "fto-trial-ab1dc10c3f6a9123",
+      "confirmed_status": "EXITED"
+    },
+    {
+      "name": "fto-trial-c072478b88c57875",
+      "confirmed_status": "EXITED"
+    },
+    {
+      "name": "fto-trial-732b97a2d0f25308",
+      "confirmed_status": "EXITED"
+    }
+  ],
+  "action": "stop",
+  "deleted": false
+}

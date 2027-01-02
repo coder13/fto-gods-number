@@ -1,0 +1,45 @@
+[
+  {
+    "depth": 0,
+    "prefixes": 1,
+    "edges": 1,
+    "queries": 140,
+    "bodies": 6,
+    "full": 140
+  },
+  {
+    "depth": 1,
+    "prefixes": 16,
+    "edges": 16,
+    "queries": 2240,
+    "bodies": 96,
+    "full": 2240
+  },
+  {
+    "depth": 2,
+    "prefixes": 208,
+    "edges": 160,
+    "queries": 29120,
+    "bodies": 1246,
+    "full": 29119,
+    "tied_bodies": 2
+  },
+  {
+    "depth": 3,
+    "prefixes": 2688,
+    "edges": 1472,
+    "queries": 376320,
+    "bodies": 16090,
+    "full": 376302,
+    "tied_bodies": 38
+  },
+  {
+    "depth": 4,
+    "prefixes": 34752,
+    "edges": 12721,
+    "queries": 4865280,
+    "bodies": 207700,
+    "full": 4864899,
+    "tied_bodies": 780
+  }
+]

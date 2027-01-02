@@ -68,3 +68,11 @@ path = "opposite.rs"
 [[bin]]
 name = "replay-orbit"
 path = "replay_orbit.rs"
+
+[[bin]]
+name = "target-cpu"
+path = "target_cpu.rs"
+
+[[bin]]
+name = "edge-tail"
+path = "edge_tail.rs"

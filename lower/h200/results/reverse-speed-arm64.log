@@ -1,0 +1,59 @@
+From lower/h200 on little-endian ARM64 with dot-product support:
+c++ -std=c++17 -O3 -march=native reverse_speed.cpp -o reverse_speed_test
+python3 -B -c 'import model,sys;sys.stdout.buffer.write(model.tables())' | ./reverse_speed_test
+python3 -B -c 'import model,sys;sys.stdout.buffer.write(model.tables())' | /usr/bin/time -l ./reverse_speed_test full
+The first run freezes descriptors. Full times expansion from 11 to 12 turns,
+including move checks, child creation, goal tests, edge ranking, real table
+access, centre hashing, synthetic A40-style 128 MiB filter and survivor writes.
+Setup and differential checks are outside the timed layer. Tiled variants
+prefetch edge and filter addresses in groups of 64. All use one CPU thread.
+arm64
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+Target: arm64-apple-darwin25.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+732683e97c6708f64f8a08fb70f5db418c46fbcfa7e00a52a6c786d342365283  reverse_speed.cpp
+80a3aa3027369dc3c70fc8b7dfd2e17c1719273e68247d1d30ee2c88ff58e0a8  engine.cu
+0b407963ad6336fa477b2bb99430c0c5fd6a941c2d622dce2dab5a428ac3ccbd  model.py
+32768 keys, 104 tied, 3607 admitted
+scalar 14.6878 NEON 7.68267 ns/row
+scalar 14.6592 NEON 7.71117 ns/row
+scalar 14.6587 NEON 7.72055 ns/row
+scalar 14.6742 NEON 7.73642 ns/row
+scalar 14.6574 NEON 7.68932 ns/row
+scalar 14.6829 NEON 7.71242 ns/row
+edge orbits 416888 stabilizers 419592
+edge entries 239500800 filter bytes 134217728 synthetic inserts 170036822 parents 131072 legal children 1695592 ties 5628 kept 88019 goals 0
+ns/legal child: scalar NEON tiled-scalar tiled-NEON
+244.722 162.569 44.0775 31.9793
+164.331 198.367 38.267 31.6638
+167.468 151.696 38.628 28.4732
+186.756 148.293 37.6314 29.0885
+164.87 149.937 38.0178 28.5003
+159.71 145.934 36.1082 27.2462
+155.464 136.517 36.9382 27.6426
+155.204 136.313 36.9738 27.534
+All direct keys and ordered outputs matched.
+       19.67 real        18.39 user         0.75 sys
+time: sysctl kern.clockrate: Operation not permitted
+
+Repeat for peak RSS on macOS (time -l could not report memory in the sandbox).
+python3 -B -c 'import model,resource,subprocess;subprocess.run(["./reverse_speed_test","full"],input=model.tables(),check=True);print("Peak RSS bytes",resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)'
+edge orbits 416888 stabilizers 419592
+edge entries 239500800 filter bytes 134217728 synthetic inserts 170036822 parents 131072 legal children 1695592 ties 5628 kept 88019 goals 0
+ns/legal child: scalar NEON tiled-scalar tiled-NEON
+179.167 139.089 37.0424 31.3192
+176.439 135.43 36.5733 28.1629
+194.821 147.362 47.0606 35.4421
+163.809 142.185 37.5042 31.0889
+177.598 137.426 41.1614 27.6606
+163.075 145.176 38.0681 27.4781
+158.788 138.056 36.0179 27.5166
+164.281 154.842 36.1074 27.9057
+All direct keys and ordered outputs matched.
+Peak RSS bytes 1120518144
+Medians of 16 passes across both runs, ns per child and ms per 1,695,592-child layer
+scalar 164.601 279.095
+NEON 145.555 246.802
+tiled-scalar 37.568 63.7
+tiled-NEON 28.318 48.016

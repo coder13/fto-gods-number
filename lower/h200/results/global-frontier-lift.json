@@ -1,0 +1,213 @@
+{
+  "seed_digest": "557ae5137c69141ac93eff585b4c02a7a549c3bafca5f0aee334a4f57e1d751d",
+  "home_rows": 37494,
+  "rows": [
+    {
+      "depth": 0,
+      "plain": 37494,
+      "completions": 37494,
+      "named": 223,
+      "full": 1,
+      "projections": 1,
+      "positions": 37494
+    },
+    {
+      "depth": 1,
+      "plain": 37494,
+      "completions": 37494,
+      "named": 223,
+      "full": 1,
+      "projections": 16,
+      "positions": 599904
+    },
+    {
+      "depth": 2,
+      "plain": 37494,
+      "completions": 37494,
+      "named": 223,
+      "full": 1,
+      "projections": 208,
+      "positions": 7798752
+    },
+    {
+      "depth": 3,
+      "plain": 37494,
+      "completions": 37494,
+      "named": 223,
+      "full": 1,
+      "projections": 2688,
+      "positions": 100783872
+    },
+    {
+      "depth": 4,
+      "plain": 37430,
+      "completions": 37446,
+      "named": 223,
+      "full": 0,
+      "projections": 34752,
+      "positions": 1301323392
+    },
+    {
+      "depth": 5,
+      "plain": 37264,
+      "completions": 37325,
+      "named": 223,
+      "full": 0,
+      "projections": 446432,
+      "positions": 16663074400
+    },
+    {
+      "depth": 6,
+      "plain": 35670,
+      "completions": 35964,
+      "named": 223,
+      "full": 0,
+      "projections": 5698120,
+      "positions": 204927187680
+    },
+    {
+      "depth": 7,
+      "plain": 32158,
+      "completions": 32830,
+      "named": 223,
+      "full": 0,
+      "projections": 72580984,
+      "positions": 2382833704720
+    },
+    {
+      "depth": 8,
+      "plain": 29450,
+      "completions": 30089,
+      "named": 223,
+      "full": 0,
+      "projections": 924810046,
+      "positions": 27826609474094
+    },
+    {
+      "depth": 9,
+      "plain": 27860,
+      "completions": 28268,
+      "named": 223,
+      "full": 0,
+      "projections": 11736567812,
+      "positions": 331769298909616
+    },
+    {
+      "depth": 10,
+      "plain": 6569,
+      "completions": 10838,
+      "named": 103,
+      "full": 0,
+      "projections": 147926905496,
+      "positions": 1603231801765648
+    },
+    {
+      "depth": 11,
+      "plain": 1699,
+      "completions": 5045,
+      "named": 78,
+      "full": 0,
+      "projections": 1850086357580,
+      "positions": 9333685673991100
+    }
+  ],
+  "route_capacity": [
+    {
+      "setup": 11,
+      "completions": 5045,
+      "named": 78,
+      "largest_single_family": 752,
+      "routes_for_all": 1316
+    },
+    {
+      "setup": 12,
+      "completions": 1074,
+      "named": 47,
+      "largest_single_family": 284,
+      "routes_for_all": 6179
+    },
+    {
+      "setup": 13,
+      "completions": 286,
+      "named": 32,
+      "largest_single_family": 128,
+      "routes_for_all": 23202
+    },
+    {
+      "setup": 14,
+      "completions": 81,
+      "named": 26,
+      "largest_single_family": 32,
+      "routes_for_all": 81920
+    },
+    {
+      "setup": 15,
+      "completions": 18,
+      "named": 12,
+      "largest_single_family": 7,
+      "routes_for_all": 368640
+    },
+    {
+      "setup": 16,
+      "completions": 14,
+      "named": 11,
+      "largest_single_family": 4,
+      "routes_for_all": 473966
+    },
+    {
+      "setup": 17,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 18,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 19,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 20,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 21,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 22,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    },
+    {
+      "setup": 23,
+      "completions": 1,
+      "named": 1,
+      "largest_single_family": 1,
+      "routes_for_all": 6635520
+    }
+  ],
+  "constructed_positions": 11299119218650672,
+  "named_bodies_mod_rotations": 162384258613485,
+  "full_bodies_mod_rotations": 2913,
+  "projections_mod_rotations": 2010753404135,
+  "uniform_floor": 10144250923861075,
+  "remaining_outside_construction": 31408122080075661349328
+}

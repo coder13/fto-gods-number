@@ -1,0 +1,33 @@
+bound 32 outside the 23-turn shortcut 1155720372584474880 0.003680%
+bound 31 outside the 23-turn shortcut 8546949121628460337920 27.212534%
+bound 30 outside the 23-turn shortcut 27335126070407543097600 87.031998%
+bound 29 outside the 23-turn shortcut 30990152880908771443200 98.669197%
+D checkpoint distances [(0, 1), (1, 6), (2, 54), (3, 489), (4, 3771), (5, 20376), (6, 52063), (7, 19834), (8, 204), (9, 2)]
+R,L,B,D only distances [(0, 1), (1, 8), (2, 48), (3, 288), (4, 1728), (5, 9896), (6, 51808), (7, 220111), (8, 480467), (9, 166276), (10, 2457), (11, 32)]
+Fixed D checkpoint states 3893570253619200000 required middle words 4172636160000
+middle cap 9 words at most 20828703 entry coverage at most 0.000499%
+fixed-frame adaptive 9+9+11 at most 13602945825 * 20828703 * 933120 = 264382493179797653472000 of 376897600550338560000000 70.147035%
+middle cap 10 words at most 157935135 entry coverage at most 0.003785%
+middle cap 11 words at most 1197555231 entry coverage at most 0.028700%
+middle cap 14 words at most 522090520095 entry coverage at most 12.512246%
+middle cap 15 words at most 3958790888991 entry coverage at most 94.875056%
+middle cap 16 words at most 30017831575071 entry coverage at most 100.000000%
+Sum of independent fixed-frame maxima at least 9 + 16 + 11 = 36
+direct four-face entrance 14 words per side at most 2280010783670985 one side 6.7738% both sides 13.5476% upper limits
+direct four-face entrance 15 words per side at most 29476442778518217 one side 87.5730% both sides 100.0000% upper limits
+direct four-face entrance 16 words per side at most 381077442746270409 one side 100.0000% both sides 100.0000% upper limits
+flex budget 29 visits 5346 replayed 4037 open 0 sha256 bdb845677392907ca8248d9c25f5f65ce9d859c3267d4707636a115804ea4064
+14+15 budget 29 visits 86453 replayed 3768 open 269 sha256 71261fbdf4fa2361d6b6198e1fe428b8d349929d87001f11e0449a4890d407d5
+15+14 budget 29 visits 24063 replayed 4015 open 22 sha256 e6d79e89ff43abb6648a10a40687828fdc05d633db0ba21dc891259b61245858
+9+9+11 budget 29 visits 57430 replayed 3790 open 247 sha256 efe94c1a96aac2c1a960f9f6d4fb461be13f9a8627408da696b2a2e8492ea4d4
+10+9+10 budget 29 visits 181619 replayed 3530 open 507 sha256 83c72d810708f41868936e4ecf2dca5748438332c2529bb1004f099d8d494c3a
+11+11+11 budget 29 visits 65154 replayed 4019 open 18 sha256 8cc8bd4901f77d2018ec15b4bcd04208db78e239f96bf1e4096cca201af749c4
+flex30 budget 30 visits 4197 replayed 4037 open 0 sha256 0f9a75a785d1f249ba478ff3adb79b746c3a3f25f3671a2527bf5f66372a0245
+15+15 budget 30 visits 11669 replayed 4036 open 1 sha256 98eb9560497b4a1e80e79d5f6ed59ed3ead281ff92093b3e1cf8abf86a009225
+10+10+10 budget 30 visits 180986 replayed 3534 open 503 sha256 3f8516c404b118cd8627c0c04dcb7b56f51daa9382a0cc11d40abd45167791c6
+flex31 budget 31 visits 4061 replayed 4037 open 0 sha256 aa4aa43524d16907a420646ac83999434b932c5cd1bcf9e838e4a9869581defa
+15+16 budget 31 visits 9407 replayed 4036 open 1 sha256 967fa185372fd939ea986dde25812e08e30f12334ac20e252cf2c5d0992aba82
+16+15 budget 31 visits 5088 replayed 4037 open 0 sha256 ca5897431aa66c81ae436457949be7109196645e89d9abc3b961b8835edb479b
+10+10+11 budget 31 visits 62881 replayed 4012 open 25 sha256 6e01dd1f75c40f0e2c9e996c01feffae000054c8ed1858ad7e19699fb1cc981c
+common misses 15+14 and 14+15 5
+common misses 15+14 and 11+11+11 0

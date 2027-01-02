@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "records": 516078,
+    "keys": 516078,
+    "missing21": 624
+  },
+  "sha256": "835e13c2df8dbbba8c15f315eb7ea4dd83e0048be6d40f1fbf4d83926684cce8",
+  "seconds": 13.752,
+  "scope": "Every retained key and its exact price intersection checked using full-site permutations. Exhaustiveness of candidate discovery remains a producer premise."
+}

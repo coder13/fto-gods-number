@@ -1,0 +1,15 @@
+{
+  "scope": "CPU canonicalization of deterministic legal states. No new coverage or GPU timing.",
+  "states": 1025,
+  "distinct_states": 316,
+  "reference_seconds": 1.9602744999992865,
+  "edge_first_cold_seconds": 0.3803476249995583,
+  "edge_first_warm_seconds": 0.1433630829997128,
+  "cache": {
+    "hits": 1734,
+    "misses": 316,
+    "maxsize": 32768,
+    "currsize": 316
+  },
+  "keys_sha256": "9b2590e68177f29943986c36a6e4f8c345c902b49f3af6f07419df7800fc7c44"
+}

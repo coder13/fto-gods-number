@@ -1,0 +1,152 @@
+{
+  "cap": 7,
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "budget": 21,
+      "runs": 1,
+      "upper": 6813300,
+      "percent": 1.807732389394719e-15
+    },
+    {
+      "budget": 21,
+      "runs": 2,
+      "upper": 1934210703756,
+      "percent": 5.131926286958853e-10
+    },
+    {
+      "budget": 21,
+      "runs": 3,
+      "upper": 549081852350311668,
+      "percent": 0.00014568462403277523
+    },
+    {
+      "budget": 21,
+      "runs": 4,
+      "upper": 115442842828507272948,
+      "percent": 0.030629763272554632
+    },
+    {
+      "budget": 21,
+      "runs": 5,
+      "upper": 2239315867503637641972,
+      "percent": 0.5941443681874949
+    },
+    {
+      "budget": 21,
+      "runs": 6,
+      "upper": 18403691481984967158516,
+      "percent": 4.882942065726143
+    },
+    {
+      "budget": 21,
+      "runs": 7,
+      "upper": 90654740294825146264308,
+      "percent": 24.052883372686072
+    },
+    {
+      "budget": 21,
+      "runs": 8,
+      "upper": 312509871857994706791156,
+      "percent": 82.91638667947842
+    },
+    {
+      "budget": 21,
+      "runs": 9,
+      "upper": 820956334983033975810804,
+      "percent": 217.81946443391772
+    },
+    {
+      "budget": 21,
+      "runs": 10,
+      "upper": 1733477890638055986506484,
+      "percent": 459.93338458691835
+    },
+    {
+      "budget": 21,
+      "runs": 11,
+      "upper": 3053740133767923319253748,
+      "percent": 810.2307176561781
+    },
+    {
+      "budget": 21,
+      "runs": 12,
+      "upper": 4620359371748932482312948,
+      "percent": 1225.892487774497
+    },
+    {
+      "budget": 23,
+      "runs": 1,
+      "upper": 6813300,
+      "percent": 1.807732389394719e-15
+    },
+    {
+      "budget": 23,
+      "runs": 2,
+      "upper": 1934210703756,
+      "percent": 5.131926286958853e-10
+    },
+    {
+      "budget": 23,
+      "runs": 3,
+      "upper": 549081852350311668,
+      "percent": 0.00014568462403277523
+    },
+    {
+      "budget": 23,
+      "runs": 4,
+      "upper": 1705163965251540830964,
+      "percent": 0.4524210190676973
+    },
+    {
+      "budget": 23,
+      "runs": 5,
+      "upper": 59234441369373365037300,
+      "percent": 15.71632222727881
+    },
+    {
+      "budget": 23,
+      "runs": 6,
+      "upper": 689753606409532946235636,
+      "percent": 183.00822435652765
+    },
+    {
+      "budget": 23,
+      "runs": 7,
+      "upper": 4404467819861183315296500,
+      "percent": 1168.6112656142848
+    },
+    {
+      "budget": 23,
+      "runs": 8,
+      "upper": 18793655367433152603767028,
+      "percent": 4986.408865429502
+    },
+    {
+      "budget": 23,
+      "runs": 9,
+      "upper": 59429144324727449592676596,
+      "percent": 15767.981605069963
+    },
+    {
+      "budget": 23,
+      "runs": 10,
+      "upper": 148231530263809410812494068,
+      "percent": 39329.39080730804
+    },
+    {
+      "budget": 23,
+      "runs": 11,
+      "upper": 304018399695756188455682292,
+      "percent": 80663.39484566482
+    },
+    {
+      "budget": 23,
+      "runs": 12,
+      "upper": 528556210939431345841651956,
+      "percent": 140238.67760570612
+    }
+  ],
+  "seconds": 11.059,
+  "scope": "At most k alternating nonempty runs, each priced at most 7. Normalize minimum cost, fewest runs, then lexicographically smallest run lengths within this capped language. A slide is required only when the source retains a move and the destination has spare capacity. Counts tuples, not unique physical states. Native prices and census are computational premises."
+}

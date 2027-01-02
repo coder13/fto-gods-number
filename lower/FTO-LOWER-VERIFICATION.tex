@@ -1,0 +1,1491 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{xcolor,hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\definecolor{ink}{HTML}{18334A}
+\definecolor{link}{HTML}{176384}
+\hypersetup{colorlinks=true,linkcolor=link,urlcolor=link,citecolor=link,
+  pdfauthor={Cailyn Sinclair},
+  pdftitle={Face-Turning Octahedron: Lower-Bound Verification}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Face-Turning Octahedron}
+\fancyhead[R]{\small Verification report}
+\fancyfoot[L]{\small Research draft}
+\fancyfoot[R]{\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{definition}[proposition]{Definition}
+\newtheorem{remark}[proposition]{Remark}
+\newtheorem{lemma}[proposition]{Lemma}
+\newcommand{\Lean}[1]{\texttt{#1}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Legal}{\mathcal{L}}
+\newcommand{\repo}{https://github.com/coder13/fto-gods-number/blob/main/}
+\title{\textcolor{ink}{Face-Turning Octahedron\\Lower-Bound Verification}\\
+  \large A computational search and Lean certificate report}
+\author{Cailyn Sinclair}
+\date{31 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a search for a legal Face-Turning Octahedron position requiring
+at least 24 face turns. A frozen audit verifies supplied solutions of length
+at most 23 for 1,438 selected families. We extend that set to 1,448
+families and prove a 23-turn bound for each in Lean. A shared symmetry
+calculation reduces 16,680,960 corner rows to 2,188,216 word checks.
+Our extended census covers all 15,196
+full-state symmetry classes with stabiliser order at least eight.
+The last case, the six-corner twist, has a 20-turn solution.
+We find it by meeting two ten-turn paths in a single search from
+the solved frames. Lean verifies the solution and proves a 23-turn
+bound for every legal corner arrangement with solved edges and centres.
+Including individual starts outside the full families, we account for
+103,340,056 positions modulo rotations with solutions through 23.
+These results do not establish a new global bound. A certified exclusion
+of all solutions through 23 turns for one legal state remains outstanding.
+The exact diameter is likewise open in this report.
+\end{abstract}
+\noindent\textbf{Keywords.} twisty puzzles, diameter, computational group theory,
+Lean 4, certificate verification.
+
+\section{Statement of the problem}
+Each of the eight faces admits a turn by 120 degrees in either direction.
+Let $M$ be the resulting set of 16 directed moves. Each move has cost one.
+Rotations of the whole puzzle are free and same-colour centres are
+interchangeable. Let $\Legal$ be the legal states, and let $G$ be the set
+of 12 solved frames in the native model.
+
+\begin{definition}
+For $s\in\Legal$, set
+\[
+  \dist(s)=\min\{\lvert w\rvert : w\in M^*,\; s\cdot w\in G\}.
+\]
+The God's number in this metric is $D=\max_{s\in\Legal}\dist(s)$.
+\end{definition}
+
+The repository's existing computer-assisted result gives $D\leq 32$
+\cite{fto32}. To show $D\geq 24$, it suffices to exhibit one legal state
+$s$ for which no word of length at most 23 reaches any frame in $G$.
+An additional 24-turn solution would show that this particular state has
+distance exactly 24. To establish $D=23$, one instead needs a universal
+23-turn bound and a legal state with distance at least 23.
+
+\section{Representation and search}
+The Lean model uses 60 sites. The first 24 encode the corners and the
+remaining 36 form the noncorner body. Write $B(s)$ for the restriction
+to those 36 sites. We group the selected states by $B(s)$ and enumerate
+the corner rows over each body. The checked corner table has 11,520 rows.
+The selection contains 1,438 families, of which 1,357 enter the priority
+queue. It is a search collection,
+and no proof identifies it with the full legal state space.
+
+For each family, the search supplies a word for each corner row it solves.
+GPU searches and a CPU witness bank contribute words. An independent
+replay checks each word in both the native site model and a physical
+sticker model. The audit also checks the body against the catalogue
+entry and the 23-turn budget. A word of length $k$ proves
+$\dist(s)\leq k$. It gives no lower bound on $\dist(s)$.
+
+\begin{remark}
+An unsuccessful capped search cannot establish that no shorter word
+exists. A negative certificate must cover every word of the required
+length, including all solved frames. Search ordering and pruning need
+separate soundness and completeness arguments.
+\end{remark}
+
+\section{Why the search can be reduced}
+The following reductions explain the proof obligations of the search.
+They do not assume that a particular CUDA execution visited every
+required node. The corresponding Lean statements are in
+\Lean{Fto.Lower.Normal}, \Lean{Fto.Lower.Batch} and
+\Lean{Fto.Lower.Search}.
+
+\subsection{Normal words}
+Number the directed turns from 0 to 15, with the two directions of a
+face having the same face number. Each face turn has order three.
+Two turns on the same face therefore cancel or combine into one.
+The move tables also verify commutation for four pairs of opposite
+faces. We forbid consecutive turns on the same face and order each
+commuting pair by face number. Call a word satisfying these local
+conditions \emph{normal}.
+
+\begin{lemma}[Normalisation]
+For any state $s$ and word $w$, there is a normal word $v$ with
+$\lvert v\rvert\leq\lvert w\rvert$ and $s\cdot v=s\cdot w$.
+\end{lemma}
+\begin{proof}
+Choose a shortest word with the required endpoint. Among words of that
+length choose one minimising the sum of face numbers weighted by their
+positions from the right. Adjacent turns on the same face would shorten
+the word. An inverted commuting pair can be exchanged without changing
+the endpoint, and the exchange strictly decreases the weighted sum.
+Both contradict the choice of word. The Lean proof checks the relevant
+move identities on the finite site tables.
+\end{proof}
+
+Normalisation preserves the endpoint, including its frame. Consequently
+enumerating normal words is sufficient for an exclusion through a given
+depth. The orbit search retains a first move and normalises the remaining
+tail. When a symmetry changes face numbers, normalisation is applied
+again to the transformed tail. One cannot assume that the original
+ordering is preserved by every symmetry.
+
+\subsection{The body and the corner key}
+Let $C(s)$ be the corner restriction and $B(s)$ the remaining
+restriction, each padded with zeroes outside its sites. Every move
+preserves the two site sets. Thus $B(s\cdot w)=B(s)\cdot w$ and
+$C(s\cdot w)=C(s)\cdot w$. For a solved frame $g\in G$ define the
+initial corner key
+\[
+  K(g,w)=C(g)\cdot w^{-1}.
+\]
+Here $w^{-1}$ reverses the word and inverts each turn.
+
+\begin{lemma}[Batch equivalence]
+For a fixed body $b=B(s)$ and budget $n$, the state $s$ is solvable
+within $n$ turns if and only if there exist a normal word $w$ and
+$g\in G$ such that
+\[
+  \lvert w\rvert\leq n,\qquad b\cdot w=B(g),\qquad C(s)=K(g,w).
+\]
+\end{lemma}
+\begin{proof}
+If $s$ has a solution, normalise it without changing its endpoint.
+Projecting the endpoint gives the body equality. Applying the inverse
+word to its corner projection gives the key equality. Conversely,
+the two equalities reconstruct both parts of $s\cdot w$, so that
+endpoint is $g$. The Lean theorem is \Lean{Fto.Lower.batch\_iff}.
+\end{proof}
+
+This equivalence explains the batch search. A word taking the body to
+a solved body identifies one possible initial corner key. A hit can
+therefore supply solutions for many starting states without solving
+each state from scratch. The body match alone is insufficient. The
+corner key must also match the candidate.
+
+\subsection{Symmetry and safe pruning}
+The native symmetry machinery uses indexed transformations of sites and
+colours that preserve the move graph and permute solved frames. The
+implementation enumerates 576 indices. A particular state can have
+fewer distinct images. For a fixed body, its stabiliser consists of
+the transformations that leave that body unchanged. Such a
+transformation transports a solution to another corner completion of
+the same body, with the same length.
+
+The first-turn reduction keeps a representative from every orbit of
+directed moves under the body stabiliser. After a first move, the
+remaining search may normalise the tail independently. The
+\Lean{minimal\_represents} theorem establishes the representative
+property. The \Lean{representative\_complete} and
+\Lean{expanded\_rows} theorems account for transporting the resulting
+keys back to the original body.
+
+A pruning test at remaining depth $d$ is safe if it accepts every
+projected state that can reach any solved body within $d$ turns.
+In Lean this is the predicate \Lean{Safe}. A lookup may accept extra
+states. Rejecting a reachable state can invalidate an exclusion.
+The \Lean{Seeded} and \Lean{Stable} hypotheses provide one route to
+proving safety. They require coverage of the seed paths and
+invariance of the lookup under the relevant transformations.
+The \Lean{suffix\_hit} theorem then gives the required implication
+for every solved frame and every permitted suffix.
+
+\begin{proposition}[Completeness of a certified tree]
+Suppose a search tree records every matching solved body at each
+visited node, includes every allowed child, and prunes only with a
+safe test. Its reported key set contains $C(s)$ whenever $s$ is
+solvable within the budget.
+\end{proposition}
+\begin{proof}
+Take a normal solution supplied by batch equivalence. At each prefix,
+the remaining suffix reaches a solved body, so the safe test passes.
+Normality permits the next edge. Induction on the remaining length
+reaches a node that records the matching frame and hence its key.
+This is the content of \Lean{tree\_complete}. With first-turn symmetry
+reduction, one must also prove completeness of the representative
+trees and expand their keys by the body stabiliser.
+\end{proof}
+
+\begin{proposition}[Exclusion criterion]
+Let $s$ be legal and let $O$ contain all keys produced by a certified
+complete search through depth 23 for $B(s)$. If $C(s)\notin O$, then
+$\dist(s)\geq24$ and $D\geq24$.
+\end{proposition}
+\begin{proof}
+If $s$ had a solution of length at most 23, batch equivalence and
+tree completeness would put its key in $O$. This contradicts the
+assumption. The maximum distance over legal states is at least the
+distance of $s$. The Lean statements are \Lean{exclude23} and, for
+the symmetry route, \Lean{exclude23\_orbit}. They require proofs of
+the tree and safety hypotheses.
+\end{proof}
+
+\subsection{Dividing the work}
+For a prefix numbering from $0$ to $N-1$ and $q>0$ workers, worker
+$i$ owns the half-open interval
+\[
+  \left[\left\lfloor\frac{iN}{q}\right\rfloor,
+  \left\lfloor\frac{(i+1)N}{q}\right\rfloor\right).
+\]
+Adjacent intervals share an endpoint, and their union is $[0,N)$.
+The \Lean{join\_slices} theorem composes certified subtrees for these
+intervals. To apply it to a run, the numbering must cover every
+required prefix and each owned subtree must be certified. Matching
+node counts or a list of completed shard names does not prove either
+condition.
+
+\subsection{Search procedure and evidence}
+For each selected body, the search enumerates prefixes of normal
+words. A prefix can be represented by its rank in a common
+numbering. The search continues on the projected body, testing
+for agreement with a solved body at every relevant depth. When a
+word $w$ reaches a solved body, each matching frame $g$ yields the
+key $K(g,w)$. The word is a positive solution for the state
+determined by that key and the original body.
+
+The deployed target plans use a budget of 23, a split depth of 4
+and a radius setting of 11. Their shard counts depend on the body
+stabiliser and the plan. These are implementation parameters.
+They are not assumptions of the completeness proposition.
+The search also accepts words from earlier pilot runs and a CPU
+bank. The ledger retains a shortest supplied word for each key
+after symmetry expansion. This is a minimum over the supplied
+words alone.
+
+For a positive ledger, the following checks suffice to establish
+the claimed upper bound for its enumerated rows.
+\begin{enumerate}
+\item Reconstruct the body from the catalogue scramble and check
+the ledger header against it.
+\item Enumerate the corner keys in the agreed lexicographic order.
+Check that there is exactly one word per key and that its length
+is at most 23.
+\item Apply each word in the native model and compare the endpoint
+with the 12 solved frames.
+\item Reconstruct the physical sticker state and apply the same
+directed turns in the independent sticker model. Check the
+endpoint there as well.
+\end{enumerate}
+The resulting evidence is reusable even if the search engine changes.
+The general fixed-body theorem in Section~\ref{sec:cert} supplies
+the separate argument that a checked corner table covers all legal
+states over a body.
+
+\section{Frozen evidence}
+Table~\ref{tab:audit} records the independently replayed snapshot.
+The row count includes each selected family's rows separately. The symmetry
+audit below verifies that these selected body orbits are disjoint.
+
+\begin{table}[ht]
+\centering
+\caption{Positive evidence in the 31 December snapshot.}
+\label{tab:audit}
+\begin{tabular}{lr}
+\toprule
+Pilot families & 81 \\
+Additional families & 1,357 \\
+Total audited families & 1,438 \\
+Rows per family & 11,520 \\
+Audited family rows & 16,565,760 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The frozen list, replay log and SHA-256 manifest are in
+\path{lower/h200/results/audits/20261231-1427/}. The pilot handoff archive
+and index are in \path{lower/h200/results/pilot24/}. The replay script
+checks the underlying words. The log and hashes support reproduction
+of the audit and do not themselves constitute a mathematical proof.
+
+\subsection{What the counts measure}
+The frozen ledger records a verified upper limit on the supplied word
+length for each family. In 79 families the recorded limit is 22 and
+in 1,359 it is 23. Some entries use a conservative limit of 23 even if
+all supplied words happen to be shorter. Figure~\ref{fig:words} displays
+the recorded limits. Neither category reports the maximum
+\emph{optimal} distance in the family.
+
+\begin{figure}[ht]
+\centering
+\begin{tabular}{rll}
+Recorded bound 22 & \rule{5.52mm}{2.4mm} & 79 \\
+Recorded bound 23 & \rule{95mm}{2.4mm} & 1,359
+\end{tabular}
+\caption{Audited families by recorded solution-length bound. The bar
+lengths are proportional to family counts.}
+\label{fig:words}
+\end{figure}
+
+\subsection{Selection and scheduling}
+The 81 pilot families are separate from the 1,357 entries in the
+priority queue. Table~\ref{tab:groups} shows the queue groups and
+the number in each group included in this frozen audit. The grouping
+uses earlier capped-search misses and a symmetry-order score.
+These are scheduling signals. They carry no exclusion guarantee.
+
+\begin{table}[ht]
+\centering
+\caption{Priority groups at the frozen audit.}
+\label{tab:groups}
+\begin{tabular}{lrr}
+\toprule
+Group & Queued & Audited \\
+\midrule
+A & 29 & 29 \\
+Symmetry & 26 & 26 \\
+B & 195 & 195 \\
+C & 339 & 339 \\
+D & 741 & 741 \\
+E & 27 & 27 \\
+\midrule
+Total & 1,357 & 1,357 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first group contains entries with at least five earlier misses.
+Among the rest, the symmetry group takes entries with symmetry score
+at least 12. Groups B and C then take entries with at least two and
+exactly one miss, respectively. The remaining entries are separated
+by the recorded fixed-case count into D and E. Within a group the
+ordering uses the recorded miss count, fixed-case count, symmetry
+score and catalogue index. This ordering is heuristic.
+
+\subsection{Scope of the selected families}
+The queue is complete, but it is not a cover of the legal state space.
+The 1,438 selected bodies are distinct. Applying all 576 native
+symmetry transformations to them gives 100,452 distinct bodies. A
+one-turn state, obtained by applying native move 0 to solved, has a
+body outside this set. The reproducible check is
+\path{lower/h200/coverage_probe.py}, with its output in
+\path{lower/h200/results/selected-coverage-probe-v2.json}.
+The check concerns direct membership after the listed symmetries.
+It makes no claim about reaching a selected body by a longer route.
+
+The existing 32-turn report gives about $3.14\times 10^{22}$ positions
+in its reference-corner convention. The count is not directly comparable
+to the native row count above, which retains twelve solved frames.
+The selected search was designed to find a difficult legal position.
+It cannot establish a universal 23-turn solution bound. That would
+require a separate coverage argument for all legal positions and
+verified solutions or reductions for every case.
+
+\subsection{State census and neighbouring families}
+The noncorner sites split into an edge block and two centre blocks of
+12 sites each. All moves are even on each block. The reachability check
+in \path{lower/h200/body_census.py} constructs a three-cycle supported
+on each block and checks that conjugation reaches all 220 triples in
+that block. These cycles generate the corresponding alternating groups.
+Centre labels occur three times each in each block. The resulting
+number of oriented bodies is
+\[
+ \frac{12!}{2}\left(\frac{12!}{(3!)^4}\right)^2
+ =32\,716\,805\,603\,328\,000\,000.
+\]
+Corner-only words reach 11,520 rows and the census checks closure
+under every move. The corner action of any fixed word is bijective,
+so all these rows can be combined with any reachable body. The 12
+site rotations act freely because the edge labels are distinct.
+Dividing the product by 12 gives
+$31\,408\,133\,379\,194\,880\,000\,000$ positions up to rotations.
+The Python census checks the reachability and closure computations.
+The arithmetic and reachability argument are described in
+\path{lower/h200/BODY_CENSUS.md}.
+
+Burnside's lemma applied to the 576 native actions gives
+56,800,010,473,823,856 body orbits and
+654,336,112,126,691,174,304 full position orbits. The actions already
+include the 12 rotations. The script counts fixed edges by cycle type,
+fixed centres by a colour-multiplicity dynamic programme, and fixed
+corner rows by enumeration. These numerical results are checked in
+Python. The conditional Lean theorem
+\Lean{Fto.Lower.BodyCensus.upper\_of\_product} states the coverage
+obligation for a product of body and corner sets.
+
+A neighbour construction reuses positive words. If a state has a
+solution of length at most 22, each adjacent state has a solution
+of length at most 23 by undoing the extra turn. For a 23-turn word,
+the same conclusion holds when its first turn is on the neighbour's
+face. It also holds when a commuting first turn lets the second
+turn combine with the extra turn. The construction transports words
+under the native symmetries and independently replays the resulting
+ledgers. Seven new canonical bodies were completed by transfer alone.
+A local CPU search supplied the one missing row of an eighth body.
+Their 4,608 distinct oriented images give 4,423,680 positions up to rotations.
+Together with the frozen collection this gives 100,857,600 positions
+up to rotations. Lean checks the eight fixed-body certificates generated
+from the independently checked ledgers. The broader neighbour scan
+seeded 26,821,664 of 31,357,440 rows across 2,722 candidate bodies.
+We count only the eight complete ledgers from that scan.
+The independent audit and hashes are in
+\path{lower/h200/results/neighbors-20261231/}.
+
+\section{Which symmetry classes are covered?}
+The stabiliser of a state is a subgroup of the stabiliser of its body.
+Looking at body symmetry alone can therefore include many corner
+completions with much less symmetry. To count full states, first fix
+one of the 416,888 edge representatives and let $H$ be its stabiliser.
+For every subgroup $K\le H$, count the centre assignments fixed by
+$K$ and multiply by the number of corner rows fixed by $K$. Call this
+product $F(K)$. On a centre orbit the colour chosen at one site
+determines all others. Reject conflicting choices and keep a running
+count of how often each colour occurs. The final multiplicities must
+all be three.
+
+Every assignment fixed by $K$ has a unique exact stabiliser containing it.
+Processing subgroups from largest to smallest therefore gives
+\[
+ E(K)=F(K)-\sum_{K<J\le H} E(J).
+\]
+Multiply by $576/|H|$ to include all orientations of the edge row.
+After summing over edge representatives, divide each order-$k$ total
+by $576/k$ to count classes. A second program constructs fixed bodies
+directly for orders at least six. It uses subgroup incidences for orders
+three and four and the population and Burnside totals for orders one and
+two. The two calculations agree. Both are computational checks outside Lean.
+
+\begin{table}[ht]
+\centering\small
+\caption{Full-state symmetry classes by stabiliser order. The right column
+counts classes without a verified word through 23 in this audit.}
+\label{tab:stabilizers}
+\begin{tabular}{rrr}
+\toprule
+Order & All classes & Unclassified at 23 \\
+\midrule
+1 & 654,336,112,006,441,760,108 & 654,336,112,006,439,669,721 \\
+2 & 120,212,221,692 & 120,212,111,845 \\
+3 & 34,006,116 & 34,005,326 \\
+4 & 3,159,188 & 3,137,888 \\
+6 & 12,004 & 11,148 \\
+8 & 14,796 & 0 \\
+12 & 124 & 0 \\
+16 & 248 & 0 \\
+24 & 20 & 0 \\
+48 & 8 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+There are 1,438 body classes with stabiliser order at least eight.
+The repeated number is a coincidence. The frozen 1,438-family catalogue
+contains 1,437 of them and one order-four body. The absent high-order
+body has solved edges and centres. Its 11,520 corner rows fall into
+286 orbits. We combined short words that restore the body with a
+bounded CPU search and replayed the results. The initial certificate
+covered 11,519 rows. The last row, 7,664 in zero-based order,
+twists all six corners in place. Its orbit over this body is a singleton.
+Section~\ref{sec:twist} supplies the missing word. Lean now verifies
+the 23-turn bound for all 11,520 rows.
+
+\subsection{From classes to positions}
+The 2,114 bodies of order six contribute $1,912\cdot6+202\cdot2
+=11,876$ classes of the same order. These are exactly the corner
+rows fixed by every member of the body stabiliser. The other 128
+order-six classes occur over more symmetric bodies and were already
+covered. A two-thread pilot allowed 200 milliseconds per case for the
+first 512 representatives in the walk-score order. It returned 80
+verified words. For four additional representatives we could invert
+a word because every centre triple had a single colour under the inverse
+assignment. We replayed the four new words independently. These 84 successes
+formed the pilot set.
+
+We then looked for short words that preserve a symmetry of a target.
+For central inversion, a turn and its opposite image commute. Playing
+both gives a two-turn block invariant under inversion. For a threefold
+rotation $P$ we used a different construction. Whenever two short
+words $X,Y$ have $X^{-1}PX=Y^{-1}PY$, the product $XY^{-1}$ commutes
+with $P$. We compared full permutations to check each block, combined
+blocks within the turn budget and replayed hits in both puzzle models.
+This search favours solutions with a particular structure. Its misses
+are not evidence of large distance.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Search in order of accounting & New classes & Running total\\
+\midrule
+Pilot with inverse transfers & 84 & 84\\
+Opposite-face pairs & 77 & 161\\
+Pairs of threefold-invariant blocks & 246 & 407\\
+One or two extra inversion blocks & 43 & 450\\
+Longer products of threefold-invariant blocks & 43 & 493\\
+Further CPU words and inverse transfers & 26 & 519\\
+Shared search on entries 31 and 32 & 2 & 521\\
+Sampled 11- and 12-turn paths & 18 & 539\\
+Two searches on reversible quotients & 4 & 543\\
+Shared search on three mixed centre assignments & 5 & 548\\
+Three further pairs and two individual starts & 8 & 556\\
+Shared searches over several centre partitions & 168 & 724\\
+Opposite-axis joins & 4 & 728\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the third search supplied 254 words but eight were for
+classes already counted. We matched both queue index and full start,
+retained one supplied word per class and checked all 728 in Lean.
+The theorem \Lean{OrderSixOrbit.covered} extends the bound to every
+image generated by the six checked symmetries. Each image is also legal.
+The proof in \Lean{OrderSixLegal.lean} reaches its final solved frame and
+then follows the solution backwards. The count of distinct
+images is computational. There are 11,148 unclassified entries in this queue.
+
+A separate ranking experiment fixed the corner row and minimised the
+mean number of matching noncorner sites over normal walks that solved
+the corners. A dynamic programme enforces even edge parity and centre
+multiplicities. The minima at budgets 22 and 23 yielded the same three
+symmetry classes. Two were in the catalogue. A 23-turn word for the
+third adds one order-two class. All three words replay in Lean.
+
+\subsection{Sharing a search across colour assignments}
+On each of the two alternating face classes, four centre colours each
+occupy three of twelve sites. Forgetting the colour names gives
+$12!/((3!)^4\,4!)=15{,}400$ partitions per face class. For one fixed
+edge row and two partitions, a single search can serve
+$(4!)^2=576$ different assignments. Their solutions still have to be
+recorded separately. A bit for each assignment and corner row takes
+$576\cdot11{,}520/8=829{,}440$ bytes. The first verified word of
+length at most 23 sets its bit. An unset bit means unknown.
+
+Two sampled batches produced 24,403 and 25,034 distinct starts.
+All 1,152 bodies received some solutions, but none received all
+11,520. We replayed these words on the native and physical models and
+checked 25 blocks in Lean. Their common edge row has trivial stabiliser
+and lies outside the edge orbits of the complete families. Thus no two
+of these distinct starts are symmetry images of each other.
+
+A class of order $k$ contributes $48/k$ positions modulo free rotations.
+Six of the 728 order-six representatives belong to the family of entry
+33 (Section~\ref{sec:collect}). The direct total, counting them once,
+is
+\[
+100{,}961{,}280+(728-6)\cdot8+24+49{,}437\cdot48=103{,}340{,}056.
+\]
+This leaves 31,408,133,379,194,776,659,944 positions without a
+23-turn certificate in this particular accounting.
+
+\subsection{A separate lower bound on the size of the ball}
+A second computation counts groups of positions without storing a
+shortest path for each. Let $A$ and $B$ be the two subgroups generated
+by the respective alternating face classes. Each has 933,120 elements.
+We form products $a m b$ with $a\in A$, $b\in B$ and a middle word $m$
+of length at most seven. We count only triples whose total length is at
+most 23. For each middle word we align edges, discard ambiguous
+alignments and group centre assignments that might coincide. Charging
+an upper bound for all possible collisions gives a conservative count
+of distinct positions. The derivation, including the separate count of
+bodies, is in \path{lower/h200/six_axis_volume.md}.
+
+This gives at least 10,021,778,012,440,981,319 positions modulo rotations
+within 23 turns, about $0.03191\%$ of the puzzle. The separate body count
+reaches at least one corner arrangement on $60.56\%$ of bodies. The
+large difference matters because a body has 11,520 possible corner
+arrangements. These computational bounds overlap the direct certificates.
+The enumeration has not been verified in Lean.
+
+\section{Solving the six-corner twist}\label{sec:twist}
+Let $S$ denote solved and let $\tau$ rotate each corner in its slot
+by half a turn. On the first 24 sites this toggles bit 1 of the site
+index. It fixes the other 36 sites. The target is $T=\tau S$.
+The Lean proofs establish legality, $\tau^2=1$ and commutation with
+every directed move. Our initial symmetric search gave a 24-turn
+solution. The full midpoint search below shortened it by four turns.
+Here is a word taking $T$ to frame zero, with one native turn
+per hexadecimal digit. The space at the centre marks the join.
+\[
+  \mathtt{295ef4d1ad}\quad\mathtt{12d1c716ad}.
+\]
+\Lean{TwistCase.twenty} checks this word directly.
+\Lean{TwistCase.solved\_body\_23} combines it with the other rows.
+Thus this family cannot supply an example requiring 24 moves.
+
+\begin{proposition}
+Write $B_d$ for all states within $d$ turns of any solved frame. Then
+$\dist(T)\le 2d+1$ if and only if some $x\in B_d$ satisfies
+\[
+  \tau x\in B_d \qquad\text{or}\qquad
+  (\tau x)\cdot m\in B_d\quad\text{for some }m\in M .
+\]
+\end{proposition}
+\begin{proof}
+Take up to $d$ initial turns of a solution and apply the same prefix
+to $S$, obtaining $x$. Its inverse returns $x$ to $S$. Commutation
+puts the solution at $\tau x$ after the prefix, with at most $d+1$
+turns left. Conversely, reverse a path from $x$ to a solved frame,
+apply $\tau$, and append the indicated route to a goal. This starts
+at a flipped solved frame. A frame change carries it to $T$ and
+preserves length and the set of goals.
+\end{proof}
+
+\subsection{Checking each crossing once when possible}
+If $y=(\tau x)\cdot m$, then $x=(\tau y)\cdot m^{-1}$. To choose a
+direction, carry $m$ to native turn zero by symmetry and take the least
+tuple of labels on its nine stationary edges over all such maps.
+Compare this tuple with the one for $m^{-1}$. Keep the smaller direction
+and both on a tie. The two scores exchange places at the other endpoint.
+Lean proves this exchange and invariance under the symmetry generators.
+A separate reversal rule orders the first and last pairs, retaining
+568 of 1,248 pair combinations. The two rules choose orientations
+independently. Imposing both could lose a solution.
+
+A counting experiment bounds the number of depth-12 candidates in
+the 726-opening plan by 307,878,600,727, down from 566,449,251,840.
+It handles lengths through 22 separately and permits either order
+of commuting faces on both sides of the central turn.
+This is a bound on candidate generation, not elapsed time.
+The small reference search instead uses breadth-first layers, keeping
+one representative per full-state orbit. At radius five it found
+10,131 representatives and made 92,113 oriented queries, compared
+with 172,227 before choosing directions.
+
+\subsection{What a negative certificate must show}
+At $d=11$ the proposition permits a single stored ball. Start with
+representatives of all goal frames, retain older layers, and account for
+every move from each layer into the next up to symmetry. The Lean theorem
+\Lean{Layers.cover} proves that these checks imply coverage. A lookup
+filter may admit unrelated states. Save every positive query key in an
+exception set, then check that every stored key passes the filter and
+none belongs to that set. Any true intersection would violate these two
+checks. For an interior row the one-turn test follows from the zero-turn
+test on its child, so only the outer layer needs separate turn probes.
+
+\Lean{Twist.filter\_exclusion} proves the implication for an invariant
+key. For the twist the separation hypothesis fails, as the 20-turn
+word demonstrates. We include the criterion to explain what a negative
+test would need. It also clarifies why a positive word is so much
+cheaper to verify than a claim that all shorter words fail.
+
+\subsection{Cross-checking the reference search}
+The native reference program compares full 60-site rows. At each radius
+in Table~\ref{tab:ball} it found no intersection with or without the
+direction test. Python reproduced the exact representatives and exception
+sets through radius five. An exception here is a distinct query key
+admitted by the small filter. A full comparison rejected every such key.
+
+\begin{table}[ht]
+\centering\small
+\caption{Single-ball experiment for $T$. Ball sizes are cumulative.
+The last column counts possible solutions left after exact comparison.}
+\label{tab:ball}
+\begin{tabular}{rrrrrr}
+\toprule
+Radius & Turn limit & Classes & All probes & Oriented probes & Hits \\
+\midrule
+3 & 7 & 64 & 1,088 & 611 & 0 \\
+4 & 9 & 790 & 13,430 & 7,277 & 0 \\
+5 & 11 & 10,131 & 172,227 & 92,113 & 0 \\
+6 & 13 & 130,406 & 2,216,902 & 1,180,084 & 0 \\
+7 & 15 & 1,676,268 & 28,496,556 & 15,128,835 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The four crossings at depth twenty}
+The larger search stores one bucket for each of 416,888 canonical edge
+arrangements. A row uses sixteen bits for the corner index and two
+bits for each of 24 centre labels. That is eight bytes in addition to
+the shared edge key. For each turn we first normalise the edge row,
+then minimise the remaining data over symmetries fixing that edge row.
+The hash table compares full keys. Bucket ownership lets each thread
+discard its final layer as soon as the comparisons are complete.
+
+Let $S_d$ denote states at distance exactly $d$ from the nearest goal.
+An edge from $S_d$ can lead only to $S_{d-1}$, $S_d$ or $S_{d+1}$,
+by reversibility. If the first solution has length $2d$, its two halves
+must both have distance $d$. Otherwise a shorter route to a frame would
+shorten the whole solution. At length $2d+1$ the same argument applies
+after reserving the middle move. Lean proves both implications in
+\Lean{TwistShell.lean}. For the odd test, the packed search goes
+from the smaller edge index to the larger and keeps ties both ways.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Radius & New classes & Cumulative classes & Crossings \\
+\midrule
+8 & 19,851,275 & 21,527,543 & 0 \\
+9 & 254,942,326 & 276,469,869 & 0 \\
+10 & 3,274,196,308 & 3,550,666,177 & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+At radius ten only the even test was needed. Four directed hits
+represented two unordered pairs. We traced each half through its
+predecessors and replayed all four words in the native and 72-sticker
+models. A second run used scalar tables and extended radius eight
+by one or two moves per side. It recovered the same two pairs by count.
+The two runs share their edge enumeration and move model.
+
+The computational search found no shorter solution, giving a
+computational distance of 20. The kernel-checked interval is
+$11\le\dist(T)\le20$. For its lower endpoint Lean checks a decision
+tree separating two sets. One starts with each representative opening
+pair from $T$ and takes up to four more moves. The other starts with
+all twelve goal frames and takes up to four moves. A solution through
+ten would place a state on both sides. The generated tree groups
+many paths into bit vectors, including a skip option at every turn.
+Its construction is outside the trusted proof.
+
+\subsection{A reduction for other targets}
+For an arbitrary candidate, one can instead grow two sets of layers,
+one from the candidate and one from the twelve solved frames.
+\Lean{TwoFronts.exclude23} shows what must be certified for radius
+eleven on both sides. Each child of an interior row must appear up
+to symmetry in the previous, current or next layer. The two unions
+must be disjoint up to symmetry. Only the two outer layers need the
+additional middle-turn test. If a shorter prefix or suffix could
+participate, its next move would already give an intersection of
+the unions. Extra rows are safe provided these checks still succeed.
+
+For queue entry 1136 we found a cheaper alternative. A relabelling
+$C$ of the colours gives $F(x)=C(\tau x)$ with $F(S)$ equal to that
+target. It commutes with all turns and maps every solved frame to
+a rotated target. When the solved ball is stored up to symmetry, the
+image under $F$ can depend on the choice of representative. The
+theorem \Lean{OrderSixBall.meet} reduces the 576 possible choices to
+eight probes per representative. The computed intersections were
+empty through 20 turns. A separate CPU search then supplied the word
+$\mathtt{e7d35ea09ea0ad868fefb7b}$, which Lean verifies in 23 turns.
+A failed short search would have been a poor reason to claim a new bound.
+
+\subsection{Sharing a search between two targets}
+Queue entries 31 and 32 have identical edges and centres. They differ
+by $\tau$. For either target the 96 translations taking solved to its
+symmetry images form a coset $L$ of the same group $H$ of 96
+relabelings. The program checks $H^{-1}L=L$. Thus a path from any
+element of $H$ to $L$ can be brought back to a path of the same length
+from solved to $L$. Combining $H$ with the 48 symmetries fixing solved
+gives 4,608 actions, reducing the edge graph from 416,888 to 52,600
+vertices. Each target now needs one comparison per translated row.
+The two comparisons share their edge and centre calculations.
+
+The effect on the number of positions is much smaller. The ninth
+layer has 254,942,325 rows, one fewer than before. We can still save
+memory by generating the last two layers as needed. Write $S_d$ for
+the rows at exact distance $d$ from the root in the quotient, and
+$N(A)$ for the neighbours of a set $A$. After checking lengths through
+$2d+1$, form
+\[
+ U=N(S_d)\cup N(N(S_d)).
+\]
+A shortest quotient path of length $2d+2$, $2d+3$ or $2d+4$ splits
+into halves of length $d+1$ or $d+2$. Each half starts with a shortest
+$d$-step prefix from its end. Translating one half brings both ends
+to the root, so the midpoint belongs to $U$ and its translated copy.
+Including both lengths in $U$ is essential for the odd case.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Method through 20 turns & Retained history rows & Seconds\\
+\midrule
+Store through 9, then stream one layer & 276,469,868 & 62.4\\
+Combine the last move and translation & 276,469,868 & 47.4\\
+Store through 8, then stream two layers & 21,527,543 & 47.7\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are single four-thread timings for the search executable on the
+same Mac. The counts omit temporary hash tables. The runs share code
+and the same graph. All three returned no word through 20 for either
+case. The general arguments are proved in \Lean{CosetMeet.lean} and
+\Lean{SharedShell.lean}. The projection of moves onto these particular
+graph keys, the involutions and the comparison results still require
+formal verification.
+
+We then kept the ninth layer and streamed two more. The first
+matches appeared after 86 seconds for entry 31 and 136 seconds for
+entry 32. We stopped the search after reconstructing solutions for
+both. Each digit below denotes one directed face turn.
+\begin{center}
+\begin{tabular}{rlr}
+\toprule
+Entry & Solution & Final frame\\
+\midrule
+31 & \texttt{a049b0ec3e28173d37da43} & 0\\
+32 & \texttt{49a1a9dec528b5e7582748} & 4\\
+\bottomrule
+\end{tabular}
+\end{center}
+The kernel checks legality and both 22-turn words in
+\Lean{SharedCases.lean}. The search stopped early, leaving the
+possibility of a 21-turn solution open.
+
+\subsection{Finding words for other targets}
+The larger quotient depends on a special symmetry. For the next
+cases we returned to the ordinary 576 actions. We kept the ninth
+layer and generated two extra moves on one side and three on the
+other. This gives candidate words of length $11+12=23$.
+
+Here is why a match can be turned into a solution. Let $S$ be solved
+and $F$ a relabelling that sends $S$ to the target $t$ and commutes
+with turns. Suppose that from an intermediate position $x$ we have
+a word $a$ reaching a solved frame $S_r$, and that $F(x)$ has a
+solution $b$. Starting at $F(S_r)$, the reverse of $a$ reaches $F(x)$,
+and $b$ finishes. Rotating the starting frame back gives a word of
+the same length for $t$. The theorem \Lean{SampleJoin.within\_join}
+checks this implication for the piece translation. To supply the two
+paths we trace predecessors, restore the original orientation and
+replay the resulting word in both puzzle models. Lean checks the
+final word independently.
+
+We sampled edge buckets, omitting those with a nontrivial stabiliser.
+Within each bucket a pair of bit tables filters centre assignments.
+A passing row must still match the complete centre and corner data.
+Several corner configurations can share the centre comparisons.
+We can also reuse the same 11-turn table under eight different
+symmetry images of one target.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Sample & Targets & Buckets & New words\\
+\midrule
+Entries 33--35 & 3 & 8,192 & 1\\
+Entries 1080--1091 & 12 & 1,024 & 4\\
+Three centre assignments & 14 & 1,024 & 6\\
+Eight images of entries 33 and 34 & 2 & 1,024 & 1\\
+Continuation for entry 33 & 1 & 471 & 1\\
+Eight images of entries 10486--10491 & 6 & 1,024 & 5\\
+\bottomrule
+\end{tabular}
+\end{center}
+The rows overlap in targets. We count each successful start once.
+Entry 34 illustrates the danger of treating a miss as an exclusion.
+The first sample missed it, but changing the orientation produced
+\texttt{8e5ae5edf674ad9db6c7e38}. A further sample starting at
+offset 1,024 returned \texttt{7e2bc2e83ed43f0e9c150b8} for entry 33.
+
+\subsection{Recovering a whole family from one search}\label{sec:collect}
+The preceding search discards an intersection if its corner rows fail
+the target test. We can instead ask which starting corners would make
+the test succeed. Consider a body whose centre triples are each
+monochromatic. Fix its edge and centre relabelling. Suppose the two
+paths agree on edges and centres after this relabelling and a change
+of frame. Undo the frame change on the right and call the two corner
+rows $a$ and $b$. Each corner of $a$ identifies a unique solved piece
+and orientation. Put the corresponding block of $b$ in that piece's
+home slot, undoing the orientation observed in $a$. The resulting row
+$c$ is the unique corner assignment for which the translation sends
+$a$ to $b$. We check membership in the corner table and replay the
+joined word from the resulting full start.
+
+For entry 33 the six body symmetries partition 11,520 corner rows into
+1,960 orbits. There are 1,886 of size six, 62 of size three, six of
+size two and six singletons. In 512 buckets, the search found 13,609
+exact centre matches. We retained one pair of paths per distinct orbit.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Evidence & Orbits covered & Still open\\
+\midrule
+Reconstructed paths & 1,918 & 42\\
+Reversed words with checked centre colours & 1,944 & 16\\
+Earlier solutions for entries 30--35 & 1,946 & 14\\
+Short CPU searches and reversals & 1,957 & 3\\
+Longer CPU searches & 1,960 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+We transported the words to all 11,520 rows, replayed each in both
+models and submitted every row to Lean. Thus the family theorem does
+not depend on trusting the intersection search, the inversion rule or
+the orbit count. Its 96 distinct body images account for
+$96\cdot11{,}520/12=92{,}160$ positions modulo rotations. The six
+singletons already account for 48 of them in the order-six list.
+
+A second proof replays only the 1,960 representative words. For each
+representative Lean computes the six symmetry images. Some coincide.
+To prove coverage we supply a sequence of swaps that places one copy
+of every required corner row in the order of the checked corner table.
+Lean verifies that all 24 corner columns undergo the same swaps and
+that every selected row comes from a genuine image. It also checks
+that the six actions preserve the body. This reduces the number of
+word replays by 83\%. The theorems \Lean{Body33.full} and
+\Lean{Body33.compact} have the same conclusion for every legal
+state with the noncorner sites of entry 33.
+
+The inversion rule can also be applied before reconstructing any
+paths. Among the 1,960 orbits, 792 unordered pairs exchange under
+inversion. Retaining only the first path seen for each pair or
+self-inverse orbit reduced the number of paths reconstructed in a
+repeat run from 1,918 to 1,153. Inverting and replaying the resulting
+words again covered 1,944 orbits. This saves reconstruction work
+while leaving the number of midpoint probes unchanged.
+
+\subsection{A smaller graph for two related targets}
+For some targets the ordinary symmetries fixing solved preserve the
+required translation set only after restricting to a subgroup of order
+24. Combining this subgroup with 48 relabellings gives a graph with
+208,740 edge classes for entries 10493 and 10494, compared with
+416,888 in the ordinary graph. A half-turn of every corner relates
+the two targets. The two checks can therefore use the same edge and
+centre comparison. The graph for entries 1074 and 1079 has 208,696
+edge classes.
+
+The first pair yielded two 23-turn words after 112 sampled buckets.
+We repeated the same 112 jobs, discarding paths with a repeated
+face or an out-of-order pair of commuting opposite turns. The comparison
+uses the frame before the pair, since each step changes the frame.
+The number of right-side probes fell from 1,785,242,686 to 864,102,780.
+Both words were recovered. For entries 1074 and 1079 the first
+608 sampled buckets yielded neither word. Continuing with the filter
+for another 640 jobs found entry 1074. A further run yielded both
+entries, including a second word for 1074. Each class counts once.
+
+
+\Lean{HalfCases.lean} proves the projection of paths and the sufficiency
+of expanding all 16 moves from one representative per quotient row.
+It leaves the concrete transitions and the complete absence of matches
+as separate obligations. \Lean{HalfPrune.lean} proves that a shortest
+path survives the internal ordering rule provided the changes of frame
+transport suffixes correctly and preserve opposite faces. Sampling cannot discharge these obligations.
+
+\subsection{Sharing work between centre assignments}
+Most of the order-six targets have mixed centre triples. Their centre
+colours alone cannot tell us how the individual sites moved. We keep
+a site permutation for each retained path on the left and use it to
+compute the exact centre row for that path. When three bodies differ
+only by powers of a colour permutation $\beta$ of order three, we
+index a centre row $x$ by the least of $x,\beta x,\beta^2x$.
+If $\beta^i x=\beta^j y$, the corresponding assignment is
+$y=\beta^{i-j}x$. We check the corners for that assignment.
+
+In a 128-bucket test with ten turns per side, 18 targets shared three
+centre assignments. The comparison took 0.35 seconds on one CPU thread,
+versus 0.93 seconds for three separate searches. These figures average
+two runs in opposite orders and exclude common setup and independent
+replay. The methods agreed on both centre matches. Neither matched
+the corners. A separate positive control recovered a 16-turn word
+for entry 6287.
+
+We then used 11 turns on the left and 12 on the right. The 18 starts
+were entries 10610--10615, 10658--10663 and 11344--11349. In the first
+128 ranked buckets, 17,830 pairs agreed on the centres, 12 also agreed
+on the corners, and five distinct starts had a solution. These were
+entries 10614, 10661, 10663, 11344 and 11345. We checked every saved
+pair at all 60 sites and replayed the five words. We retain one site
+permutation per coloured row, so a different lift might reveal other
+solutions. The sample missed the other 13 starts.
+
+We repeated the same 128 buckets with the internal turn ordering.
+Both runs returned the same five words. The number of probes dropped
+from 756,326,306 to 358,658,833. On one CPU thread, comparison time
+fell from 10.02 to 6.26 seconds. Including graph and shell construction,
+the worker took 18.29 and 14.21 seconds respectively. These are
+individual measurements. They exclude compilation, Python setup and
+independent replay.
+
+\subsection{Sharing a stream across groups}
+We can also reuse the computation on the right across several groups of
+18 targets. Each group keeps a different partition of centre sites by colour.
+A bit in a filter records which groups may contain a match. The worker
+first collects the right rows passing the filter. It then builds an exact
+table for just those left rows whose hashes occur among the candidates.
+If two rows match, they have the same hash and neither can be discarded
+by this test. A collision costs an extra comparison.
+
+Three trials on disjoint sets of 144, 288 and 864 targets supplied
+27, 50 and 91 new words respectively. In a control on 32 openings and
+four groups, the last version took 7.74 seconds, compared with 17.58
+seconds for separate runs of the four groups. We required equality
+of the exact matches and the recovered paths. This measures the
+comparison stage on one CPU thread. It excludes shell construction.
+
+\subsection{Preserving the action on a mixed target}
+\label{sec:lifted}
+A path acts on centre \emph{sites}. Two paths that agree on the colours
+of the solved puzzle may disagree on a target with mixed centre triples.
+We tested a collision at depth six on entry 10614. Each spelling gave
+eight possible images and only two were shared. A proof of absence
+must account for the differing images.
+
+Write $V$ for the site permutation of the left path and $t$ for a starting
+row. The actual intermediate state is $t\circ V$. In a change of frame,
+the new map is $A\circ V\circ p$, where $p$ acts on the positions.
+Choose the transformed starting row $u$ so that $u\circ A=c\circ t$
+for the corresponding colour change $c$. Then
+\[
+ u\circ(A\circ V\circ p)=c\circ(t\circ V)\circ p .
+\]
+The right side is an ordinary symmetry image. A pure recolouring can
+restore the first edge to label 24. Lean verifies that this is possible
+for all twelve edge labels and that the transfer composes under
+successive changes of frame. Thus a single graph of site maps can serve
+multiple starts, provided every required transition is represented.
+
+The radius-eight experiment retained the 24 centre-site indices as
+well as the coloured state. This raised the size of the eighth layer
+from 19,851,275 to 19,855,181, an increase of just 3,906 rows. Of these,
+3,034 repeat a projection in that layer and 872 project to earlier layers.
+This small difference matters for a negative result. The positive
+sampler can use a single path because we replay each word it finds.
+
+The 11,876 starts have 95,008 images after normalising the first edge.
+We grouped the images by their edge row and the partition of the centre
+sites into equal colours. There were 6,644 such keys for 16,912 distinct
+oriented bodies. Grouping the keys by the set of original start indices
+gave a disjoint partition of the queue,
+\[
+ 202\cdot 2+32\cdot 12+616\cdot 18=11{,}876.
+\]
+We checked entry zero separately in Lean.
+\Lean{LiftedZero.legal\_start} proves legality and
+\Lean{LiftedZero.covers} verifies all the required images against a list
+of eight explicit rows. The conditional theorem \Lean{LiftedZero.reduce}
+leaves the two radius-eleven graph checks and the separation tests,
+including all central moves. None of these obligations is inferred from
+a sampled miss.
+
+\subsection{Opposite-axis joins}
+For targets with a reversible quotient we can use one of the four
+pairs of opposite faces as the axis at the middle of the word.
+A shortest consecutive run on this axis has one or two turns.
+The two faces commute, so the possible offsets form a $3\times3$ table.
+We compare the two paths by their offsets as well as by their common
+edge and centre coordinates. Where the corner action differs between
+targets, we keep each original corner comparison.
+
+For entries 1081, 1085, 1083 and 1084 the two sets of 39,702,508
+rows gave just 39,750,158 distinct edge and centre rows together.
+We tested a sparse table that first filters the large side and builds
+only the part needed for exact comparisons. On 128 identical sampled
+tasks, the two-thread comparison fell from 12.61 to 6.28 seconds.
+Both versions found 5,415 centre matches, 3,229 compatible offsets
+and one full match. For the shorter search through 19 turns on a
+different group, a dense table won, 8.98 seconds versus 12.52.
+The two methods agreed on each of its 46,504 tasks.
+The longer samples supplied new solutions for entries 1075, 1078,
+1080 and 10490. The first of these has a 22-turn word.
+
+\subsection{Bounding longer searches}
+Choose the first word for each orbit, ordering by length and then
+lexicographically by face and direction. Every prefix must also be
+first for its own orbit. Replacing it by an earlier prefix and transporting
+the suffix by the corresponding symmetry would otherwise improve the
+whole word. Likewise any substring with a shorter or earlier equivalent
+site permutation can be ruled out. Lean checks these two implications
+in \Lean{TwistPrefix.lean}.
+
+Starting from the complete radius-six representatives, we counted
+continuations that avoid 944 five-turn, 23,396 six-turn and 33,218
+seven-turn rewrites. Each rewrite was replayed on all sites. This gives
+a computational upper bound of 46,162,240,879 representatives through
+radius eleven. Different surviving words may still merge. The count
+does not verify the actual radius-eleven filter or predict its runtime.
+
+\subsection{Search ordering and pruning experiments}
+The opening-order experiment scores a prefix by counting walks on
+edge--centre projections. It retains every opening. On archived
+depth-22 searches, the weighted work to reach 99\% of the supplied
+corner orbits was 65.5\% of the mean for 32 shuffled orders. Reaching
+all supplied orbits used 97.4\%. The weighted count is a proxy for work,
+and the archived union can be incomplete. These figures do not
+measure wall-clock speed or establish an exclusion.
+
+An independent cost-partition experiment assigns each turn to one
+of the two alternating face classes. Adding the two projected distances
+is admissible because each turn is charged once. In the tested
+two-edge/centre projection, the sum pruned no samples at depth 16
+against a 23-turn budget, while the ordinary pattern pruned 59 of 128.
+We therefore left this experiment out of the search worker.
+The scripts and limitations are recorded in
+\path{lower/h200/REDUCTIONS.md}.
+
+\subsection{Independent replay}
+The audit first binds each ledger to the body obtained from its
+catalogue word. It checks that the corner rows are in the canonical
+order and that the ledger contains exactly 11,520 words. For each
+row it applies the word in the native model, checks the solved
+frame, reconstructs the physical sticker position, and replays the
+word in the sticker model. It rejects a word longer than 23.
+The handoff archive is checked against its pilot index. The other
+ledgers are checked against their catalogue entries.
+
+The frozen manifest covers the data and relevant model and audit
+sources. The audit runs without the GPU search engine. It checks
+positive words, including words supplied by the CPU bank, and does
+not infer that an unreported word is absent. A corrupted word or
+an incorrect body is a reason to reject the ledger.
+
+\section{Formal certificates}
+\label{sec:cert}
+\begin{proposition}[Fixed-body certificate]
+Let $b$ be a body represented by site values below 60. Suppose each
+of the 11,520 corner rows joined to $b$ has a checked solution of
+length at most 23. Then every legal state $s$ with $B(s)=b$ has
+$\dist(s)\leq 23$.
+\end{proposition}
+\begin{proof}[Proof in Lean]
+The corner table contains the corner restrictions of the solved frames and is closed under every
+face turn on the corner sites. The body remains fixed for the purpose
+of the reduction. The theorem \Lean{Fto.FamilyCertificate.family}
+combines this closure with the checked words. The concrete instance
+\Lean{Fto.Examples.Body1161.covered} uses 45 batches of 256 lanes.
+The kernel checks the packed replay and the length bound for each batch.
+The accompanying theorem \Lean{legal\_base} supplies a legal path to
+the base. The certificate proves the fixed-body proposition, not a
+bound for all legal states.
+\end{proof}
+
+The axiom audit of \Lean{covered} reports
+\Lean{propext}, \Lean{Classical.choice} and \Lean{Quot.sound}.
+The general finite-cover checker in \Lean{Fto.DiameterCertificate}
+also proves how a complete cover yields a universal upper bound.
+Its exact-diameter theorem requires a matching lower-bound proof.
+The conditional exclusion machinery in \Lean{Fto.Lower} still
+requires concrete search-coverage and filter proofs for any proposed
+hard witness.
+
+\subsection{Kernel replay for all 1,448 complete families}
+For each body $b$ let $H_b$ be its stabiliser. Choose the least corner
+row in each $H_b$-orbit. We check its word once and recover bounds
+on the images by symmetry. The same ordered list of stabiliser
+actions induces the same routing on the corner table for every body
+it fixes. We therefore verify this routing only once per action list.
+The kernel still checks for each body that the actions fix it, that its
+labels are in range, and that every representative word solves its own
+start in the specified frame within the budget.
+
+\begin{table}[ht]
+\centering\small
+\caption{Lean replay by body stabiliser. Plans with the same order
+can act differently. The count in the last column is summed over bodies.}
+\label{tab:kernel}
+\begin{tabular}{rrrr}
+\toprule
+$|H_b|$ & Bodies & Routing plans & Representative words\\
+\midrule
+1 & 8 & 1 & 92,160\\
+4 & 1 & 1 & 2,928\\
+6 & 1 & 1 & 1,960\\
+8 & 1,334 & 7 & 2,000,632\\
+12 & 62 & 3 & 62,216\\
+16 & 28 & 1 & 22,008\\
+24 & 10 & 7 & 5,168\\
+48 & 4 & 2 & 1,144\\
+\midrule
+Total & 1,448 & 23 & 2,188,216\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 193 groups of generated proofs used about 87\% fewer word replays
+than checking all 16,680,960 rows separately. We asked Lean to
+apply every conclusion to an independently supplied body literal.
+All 1,448 passed, reporting only the three standard axioms above.
+The parallel check, including the plans, took 713 seconds on three
+local workers after source generation. We independently counted
+corner orbits by averaging the fixed-row counts over each stabiliser.
+The totals agree with Table~\ref{tab:kernel}. The numerical orbit census
+and identification of the catalogue entries remain outside Lean.
+
+\subsection{From an unsuccessful search to a proof}
+The distinction between a search report and an exclusion is essential.
+The candidate exporter requires all receipts for the target plan, checks
+their checksums and replays positive words. It also incorporates the
+available pilot and CPU words. If a corner remains uncovered, the
+exporter supplies a native scramble and verifies its legality in the
+physical sticker model. Its output is explicitly marked as an
+uncertified search lead. Receipt counts and checksums cannot show that
+the GPU visited every branch.
+
+For a candidate $s$, a full exclusion requires a proof that the
+reported set $O$ contains every key obtainable through the budget
+and that $C(s)\notin O$. The unfiltered reference checker
+\Lean{Fto.Lower.audit} computes a Boolean tree test. The theorem
+\Lean{audit\_sound} turns a successful test into a tree proof.
+The generator \path{lower/h200/emit_lean_exclusion.py} can emit a
+reference proof from a candidate packet. Lean must evaluate the
+complete test before the result is certified.
+
+At depth 23 the unfiltered reference is generally impractical.
+Its checked depth-two example demonstrates the interface, not a
+24-turn lower bound. A practical deep certificate still needs
+certified pruning tables or certified symmetry subtrees and a
+connection from the actual search data to those proofs. No such
+connection is assumed for the present GPU receipts.
+
+\subsection{Trust boundary}
+The Lean kernel checks the finite move identities, the abstract
+reductions and the supplied concrete certificates. The Python audit
+is a separate implementation check using the physical sticker
+model. The correspondence of that Python geometry to the native
+site tables is tested by replay.
+
+The Lean sticker model has 72 sites and 24 possible solved poses.
+The sticker bridge theorem \Lean{framed\_solution} proves equivalence
+of the native and sticker move bounds on reachable framed states.
+
+The file \texttt{PhysicalCertificate.lean} transfers a legal native
+exclusion to a reachable sticker position. Both results concern the
+finite move tables in Lean. Their geometric construction remains a
+modeling assumption.
+
+The CUDA engine, Python scheduler and file transfers are outside
+the Lean kernel. Positive words can be checked without trusting
+their search provenance. Negative conclusions require a proof of
+coverage. The axiom reports for the concrete family certificate and
+the small exclusion example list only the standard Lean axioms
+shown above.
+
+\subsection{A small end-to-end check}
+The reference test uses the native move sequence $(0,2,1)$ from
+the solved state. Its inverse $(9,10,8)$ gives a three-turn
+solution. The unfiltered checker excludes all solutions of length
+at most two, so the example has distance exactly three.
+\Lean{Fto.Examples.ExcludeSmoke} checks the exclusion and legality.
+The related theorem \Lean{Fto.Lower.tiny\_exact} also checks the
+three-turn solution. This example exercises all 12 goal frames
+through the same model used for the deeper search. The generated
+reference proof in \texttt{GeneratedExclusionSmoke.lean} also checks
+the output of the exclusion generator for this example.
+\texttt{PhysicalExclusionSmoke.lean} transfers the exclusion to the
+sticker model.
+
+The negative tests in \path{lower/h200/evidence_test.py} reject a
+truncated ledger, an invalid move, a ledger assigned to the wrong
+family and an illegal path. The candidate-export tests check that
+incomplete receipts cannot produce a certified exclusion. These
+tests complement the kernel proofs. They do not establish the
+correctness of the full CUDA search.
+
+\subsection{A concrete positive certificate}
+Family 1161, corner row 2790 in zero-based lexicographic order,
+has the following supplied word of length 22 in native move
+indices.
+\begin{verbatim}
+1 0 5 15 11 7 11 13 10 4 14 4 6 10 8 7 3 4 8 2 1 7
+\end{verbatim}
+The endpoint is solved frame 9. The source ledger has SHA-256
+\begin{verbatim}
+73c0780e90764e30b3fa12d738bb0fcb4bf8ded16c96767bf8d4ad7aa9311f7d
+\end{verbatim}
+The theorem \Lean{solved\_supplied} in \texttt{Family1161.lean}
+checks this word, and \Lean{legal\_candidate} checks the supplied
+path from the solved state. The word establishes
+an upper bound for this state. No optimality claim is made.
+
+\subsection{Extending the distance-23 boundary}
+\begin{proposition}
+Every legal state is solvable within 23 moves if and only if every
+one-turn neighbour of every legal state of exact distance 23 is
+solvable within 23 moves.
+\end{proposition}
+\begin{proof}
+The forward implication follows from legality of neighbours. For the
+converse, suppose a scramble reaches a state outside the ball. Take
+the first step leaving the ball. Its predecessor cannot have distance
+at most 22, since the new turn could then be undone and followed by
+that solution. The predecessor therefore has distance 23 and the new
+state has distance 24, contradicting the hypothesis.
+\end{proof}
+Lean checks this equivalence in \Lean{Extend23.closure}. A known word
+of length 23 suffices to generate candidates. It does not show that
+the input lies on the boundary. We also add turns at the beginning of
+the scramble. This need not give a neighbour of the original position.
+A replacement path to a coloured endpoint may act differently on
+identical centres. We therefore replay each recovered shortcut on the
+actual extension.
+
+For two example words, 64 extensions gave 21 symmetry classes.
+Elementary reductions and symmetry settled 40 paths, and 15 further
+words resolved the remaining classes. \Lean{Extend23.all64} checks all
+64 paths in Lean. For a larger test we used 340 supplied paths of
+length 23. Their 10,880 extensions reduced to 4,208 open classes
+after the first pass. A time-limited CPU search supplied 752 words.
+Five pending classes had aligned corners. A longer search solved all
+five with words of lengths 23, 22, 23, 21 and 23. These are upper
+bounds. Applying the same-face rule to the new solutions resolved
+21 further classes, leaving 3,430 open. We checked the 5,560 distinct
+positive endpoints in Lean in three blocks. This experiment is separate
+from the direct census.
+
+\paragraph{The corner hypothesis.}
+The first example has native word
+$\mathtt{57a4ad96d67ca73d628b6da}$. Its 24 corner stickers agree with
+solved frame 2. This property occurs for 12 of the 11,520 corner rows,
+so it selects one position in 960. The physical scramble $U' D$ also
+has aligned corners and has exact distance two, as verified in
+\Lean{CornerCriterion.opposite\_pair}. Alignment alone cannot force
+maximal distance. It remains possible that some hardest state has
+aligned corners. \Lean{CornerBoundary.both} proves that changing
+either end of an aligned scramble by one face turn breaks alignment.
+Thus a search for an aligned state of exact distance 24 should start
+with a 23-turn path whose corners are one turn from alignment.
+\Lean{CornerBoundary.alignedParent} proves the existence of this
+predecessor. We retain the other candidates to avoid assuming the
+hypothesis.
+
+\paragraph{What remains for a negative result.}
+\Lean{UniversalJoin.exclude23} reduces a proposed exclusion to a
+verified lookup. Its solved side lists 613,937,481,551 words.
+The other side tests the original key and 43,815,002,112 eleven-turn
+words per required normalised image. The theorem requires a key
+invariant under the checked symmetries, insertion of all required
+solved-side keys and absence of every required query. These conditions
+remain open for a concrete candidate.
+
+\subsection{What would establish an exact diameter}
+Write $U_n$ for the proposition that every legal state is solvable
+within $n$ turns. Monotonicity gives $U_n\Rightarrow U_{n+1}$.
+Consequently $U_{23}$ together with $\neg U_{22}$ establishes
+$D=23$. A legal state excluded through 23 establishes
+$\neg U_{23}$ and hence $D\geq24$. If that state also has a
+24-turn solution, its distance is exactly 24. To conclude $D=24$
+one still needs $U_{24}$. The finite-cover checker in
+\Lean{Fto.DiameterCertificate} formalises the upper-bound
+implication when a complete cover is supplied.
+
+The selected family queue has no global coverage theorem.
+Closing all 1,438 entries leaves the universal upper-bound
+obligation open. A proof of an increased lower
+bound needs only one legal, fully excluded state.
+
+\section{Reproduction}
+The repository pins Lean 4.37.1. From the repository root, with Python 3,
+Lean and Lake available, run
+\begin{verbatim}
+bash lower/h200/verify_lower.sh
+\end{verbatim}
+The script checks the frozen file hashes, replays the 1,438 families and
+builds the Lean examples and reference exclusion checker, including the
+sticker transfer. A clean build of the existing sticker bridge imports
+several hundred modules and can take substantially longer than the audit.
+It also checks
+the source of the concrete family theorem. To regenerate the family
+certificate, use
+\begin{verbatim}
+python3 -B lower/h200/emit_lean_family.py 1161 \
+  lower/h200/results/runpod-a40/target-ledgers/1161.txt.gz \
+  lean/Fto/Examples
+\end{verbatim}
+The generator is outside the trusted kernel. The generated Lean proof
+is checked independently by Lean. The replay can take several minutes.
+The numerical tables can be regenerated with
+\path{python3 -B lower/h200/paper_snapshot.py 20261231-1427}.
+The \texttt{--check} option compares them with the saved statistics.
+
+To reconstruct the ledgers for all 1,448 families, generate fresh proof
+sources, check them in Lean and compare the ordered conclusions against
+the reference report, run
+\begin{verbatim}
+JOBS=3 bash lower/h200/verify_orbit_feed.sh
+\end{verbatim}
+The directory \path{lower/h200/results/orbit-1448/} holds the archived
+index and receipt hashes. Replaying the proofs is necessary for verification.
+For the later census and twist checks, use a C++17 compiler and run
+\begin{verbatim}
+bash lower/h200/verify_census.sh
+bash lower/h200/verify_extensions.sh
+\end{verbatim}
+This recomputes the stabiliser tables, replays the additional words,
+compares generated Lean inputs, and builds the conditional filter theorem.
+To repeat both larger midpoint computations, set
+\texttt{FTO\_DEEP=1} before running the script. The default run verifies
+the four solutions without repeating their discovery.
+The files \path{lower/h200/results/symmetry-census.json} and
+\path{lower/h200/results/direct-account.json} separate complete families
+from individual additional classes. To reproduce the separate ball
+and body counts, run
+\begin{verbatim}
+python3 -B lower/h200/six_axis_volume_test.py --full
+\end{verbatim}
+
+\subsection{Reproducing a future candidate check}
+Once a target has all of its receipts, the following commands
+illustrate the conservative export and reference proof path.
+Replace the family number and paths with the actual completed
+search directories. The first command refuses incomplete
+receipt sets.
+\begin{verbatim}
+python3 -B lower/h200/export_candidate.py "$FAMILY" \
+  --search SEARCH_DIR --pilot PILOT_DIR --output candidate.json
+python3 -B lower/h200/emit_lean_exclusion.py candidate.json \
+  --namespace Candidate1161 --output lean/Fto/Examples/Candidate1161.lean
+cd lean
+lake build Fto.Examples.Candidate1161
+\end{verbatim}
+These commands do not guarantee that a candidate exists or that
+the unfiltered proof is computationally feasible. If the exporter
+reports positive coverage, it does not emit a candidate state.
+The generated theorem is accepted only after a successful Lean
+build. A failed or interrupted build proves nothing.
+
+\subsection{Interpreting the artifacts}
+The snapshot provenance records the source revision at the start
+of the audit. The SHA-256 manifest binds the frozen ledger,
+handoff archive, model and audit sources, and replay log. The log
+ends with the total number of checked family rows. To rerun the
+audit alone, use the frozen \Lean{completed.tsv} with
+\path{lower/h200/audit_positive_catalogue.py}. The full command is
+in the companion Markdown report.
+
+The source revision and hashes make the evidence identifiable.
+They do not authenticate an untrusted computation or prove
+exhaustiveness. For a final lower-bound paper, the actual witness,
+its legal path, the complete exclusion certificate, the exact
+toolchain and the axiom audit must accompany the statement.
+
+\section{Relation to earlier computational proofs}
+Rokicki, Kociemba, Davidson and Dethridge partitioned the
+Rubik's Cube state space into cosets and used symmetry to reduce
+the number of cases in their diameter proof~\cite{cube20}.
+The useful lesson for the present report is the need to connect
+a reduced computation to a statement about the entire space.
+The present selected-family search has no such global coverage
+argument. Its goal is to find a single excluded state.
+
+Lee's formal lower-bound proof for the $4\times4\times4$ cube
+provides a model for a precise metric, explicit assumptions and
+reproducible kernel checks~\cite{lee}. Its counting argument
+uses properties of that cube's move metric. No numerical bound
+from that argument is transferred to the FTO here.
+
+\section{Remaining obligations}
+To raise the lower bound, we must certify the legality of a candidate
+and exclude all words of length at most 23 for that candidate. In
+particular, GPU search receipts alone cannot certify that a branch
+was never omitted. Any pruning table must be shown safe and the
+certificate must be bound to the exact state.
+
+The selected queue closed with positive solutions. A universal
+23-turn bound still requires a global coverage theorem. An exact diameter of 23 also needs a certified
+exclusion through 22 turns. Neither obligation is established here.
+The ongoing search may therefore end without a new bound. The emphasis
+on a precise statement, reproducibility and kernel verification follows
+Lee's treatment of a different puzzle and metric~\cite{lee}.
+
+\begin{thebibliography}{9}
+\bibitem{cube20}
+Tomas Rokicki, Herbert Kociemba, Morley Davidson and John Dethridge.
+\emph{The Diameter of the Rubik's Cube Group Is Twenty}.
+SIAM Journal on Discrete Mathematics, 2013.
+\href{https://doi.org/10.1137/120867366}{doi:10.1137/120867366}.
+
+\bibitem{lee}
+Chi-Hsuan Lee.
+\emph{A Formally Verified Lower Bound of 38 Single-Slice Quarter Turns
+for the $4\times4\times4$ Rubik's Cube}. December 2026.
+\href{https://zenodo.org/records/25620544}{Zenodo}.
+The paper motivates the explicit statement and reproducibility format
+used here. Its counting argument concerns a different puzzle.
+
+\bibitem{fto32}
+FTO God's Number Project.
+\emph{God's number for the Face-Turning Octahedron is at most 32}.
+\href{https://github.com/coder13/fto-gods-number/blob/main/upper/FTO-32.md}
+{Repository report}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,9 @@
+{
+  "verified_routes": 30800,
+  "lengths": {
+    "0": 576,
+    "1": 7776,
+    "2": 22448
+  },
+  "scope": "Side-partition access only. No full-state solution length is established."
+}

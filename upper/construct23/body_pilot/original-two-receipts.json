@@ -1,0 +1,10 @@
+{
+  "initial": 92,
+  "added": 15,
+  "remaining": 77,
+  "matching_gap_rows": [
+    658
+  ],
+  "seconds": 0.116,
+  "scope": "Existing individual and indexed receipts only; no complete-body claim."
+}

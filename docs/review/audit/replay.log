@@ -1,0 +1,182 @@
+SHA-256 verified for 1639 listed files
+Both printed scramble and solution pairs agree with the physical replay inputs.
+72 stickers, 60 slots, 16 turns and 12 frames agree
+000402060103050704010702030006050506020700030104 scramble BL' B U R U BL BR L BL L B R' U B D BL L U' F D' L BL U 
+  stickers 333065065222174174111247247000356356777421421666530530555603603444712712
+000402060103050703000605040107020003010405060207 scramble BR' BL B L D' L' BL BR' D B L U B' L BL' D' B' BL' BR U BL U BL 
+  stickers 530603603421712712712421421603530530174247247065356356356065065247174174
+576 conjugacies and solved-frame actions checked. Target orbits 1 and 3.
+least prefixes [1, 1, 6, 56, 726] distinct site actions 37665
+least prefixes [1, 1, 6, 56, 726] distinct site actions 37665
+input 107596 df84775b205d12827da1cc2809e6b825a5ab3d73637abf64e5c61aacb3032a29
+distinct direct corner rows 8991
+72 stickers, 60 slots, 16 turns and 12 frames agree
+Archive plan af4c08bb39f0833a69f5340b2483b86a43e919b97d903f0d586ede3bc81029af
+Partitions 1536, prefixes 16128 unfiltered length-12 paths 973552214016
+Body hits 22593 word records 20558 distinct direct corners 8991 physical rows 11516
+Archived seconds 3129.0463267164305 fresh receipts matched 1536
+Absent rows ['000402060103050703000605040107020003010405060207', '000402060103050704010702030006050506020700030104', '010305070004020604010702030006050104000302070506', '050701030206000406050300070204010506020700030104']
+000402060103050704010702030006050506020700030104 scramble BL' B U R U BL BR L BL L B R' U B D BL L U' F D' L BL U 
+  stickers 333065065222174174111247247000356356777421421666530530555603603444712712
+000402060103050703000605040107020003010405060207 scramble BR' BL B L D' L' BL BR' D B L U B' L BL' D' B' BL' BR U BL U BL 
+  stickers 530603603421712712712421421603530530174247247065356356356065065247174174
+Archived computation and receipt audit passed.
+{
+  "model_sha256": "8a6d79d743c1b312f6200ffef85448f5d58b5f7bd0f83b2c0c4a80243d37f6a1",
+  "root_sha256": "810a08b6fa6c13b5d089d1827afb69d14999b2c5e92b501f18bd782719954c3e",
+  "symmetries": 576,
+  "body_stabilizer": 48,
+  "raw_reverse_prefixes": 4369,
+  "retained_reverse_prefixes": 64,
+  "plan_sha256": "af4c08bb39f0833a69f5340b2483b86a43e919b97d903f0d586ede3bc81029af",
+  "source": "historical compact22 archive only",
+  "archived_worker_seconds": 3129.0463267164305,
+  "shards": 1536,
+  "prefixes": 16128,
+  "first_filter_probes": 973552214016,
+  "expanded": [
+    16128,
+    208512,
+    2695680,
+    34850304,
+    450551808,
+    5824825344,
+    75304525824,
+    7943920841,
+    25323538,
+    29476,
+    26892,
+    26725,
+    26694,
+    26948,
+    26992,
+    26540,
+    26101
+  ],
+  "raw_hits": 22593,
+  "retained_per_shard_total": 20558,
+  "unique_direct_rows": 8991,
+  "covered_rows": 11516,
+  "unresolved_rows": 4,
+  "compared_to_archive": false,
+  "remaining_orbits_by_corner": {
+    "000402060103050703000605040107020003010405060207": 3,
+    "000402060103050704010702030006050506020700030104": 1,
+    "010305070004020604010702030006050104000302070506": 3,
+    "050701030206000406050300070204010506020700030104": 3
+  }
+}
+{
+  "legal_turns": 16,
+  "solved_frames": 12,
+  "sites_checked_per_permutation": 60,
+  "verified": 11516,
+  "solution_lengths": {
+    "19": 288,
+    "20": 1836,
+    "21": 8355,
+    "22": 1037
+  },
+  "source": "historical compact22 archive only",
+  "upper_witnesses": {
+    "000402060103050703000605040107020003010405060207": "BR' BL B L D' L' BL BR' D B L U B' L BL' D' B' BL' BR U BL U BL",
+    "000402060103050704010702030006050506020700030104": "BL' B U R U BL BR L BL L B R' U B D BL L U' F D' L BL U",
+    "010305070004020604010702030006050104000302070506": "F BL' L' B' D B BL' F D' L' B' U' L B' BL D L BL F' U' BL' U' BL'",
+    "050701030206000406050300070204010506020700030104": "F' BR R B D' B' BR F' D R B U R' B BR' D' R' BR' F U BR U BR"
+  }
+}
+Bespin GPU manifest.sha256 verified for 22 files
+Bespin GPU remote-checksums.sha256 verified for 1556 files
+{
+  "model_sha256": "8a6d79d743c1b312f6200ffef85448f5d58b5f7bd0f83b2c0c4a80243d37f6a1",
+  "root_sha256": "810a08b6fa6c13b5d089d1827afb69d14999b2c5e92b501f18bd782719954c3e",
+  "symmetries": 576,
+  "body_stabilizer": 48,
+  "raw_reverse_prefixes": 4369,
+  "retained_reverse_prefixes": 64,
+  "plan_sha256": "c88c63e006fb69c42460ae8e3f1c333b2f2e111d8beb3bff673eac9959fa4488",
+  "source": "fresh Bespin run",
+  "shards": 1536,
+  "prefixes": 16128,
+  "first_filter_probes": 973552214016,
+  "expanded": [
+    16128,
+    208512,
+    2695680,
+    34850304,
+    450551808,
+    5824825344,
+    75304525824,
+    7943920841,
+    25323538,
+    29476,
+    26892,
+    26725,
+    26694,
+    26948,
+    26992,
+    26540,
+    26101
+  ],
+  "raw_hits": 22593,
+  "retained_per_shard_total": 20558,
+  "unique_direct_rows": 8991,
+  "covered_rows": 11516,
+  "unresolved_rows": 4,
+  "compared_to_archive": true,
+  "run_log": {
+    "first_shards": 363,
+    "resumed_shards": 1173,
+    "elapsed_seconds_by_segment": [
+      798.5553249300001,
+      2349.840719672
+    ],
+    "worker_seconds_excluding_interruption": 3148.396044602
+  },
+  "remaining_orbits_by_corner": {
+    "000402060103050703000605040107020003010405060207": 3,
+    "000402060103050704010702030006050506020700030104": 1,
+    "010305070004020604010702030006050104000302070506": 3,
+    "050701030206000406050300070204010506020700030104": 3
+  }
+}
+{
+  "legal_turns": 16,
+  "solved_frames": 12,
+  "sites_checked_per_permutation": 60,
+  "verified": 11516,
+  "solution_lengths": {
+    "19": 288,
+    "20": 1836,
+    "21": 8355,
+    "22": 1037
+  },
+  "source": "fresh Bespin run",
+  "upper_witnesses": {
+    "000402060103050703000605040107020003010405060207": "BR' BL B L D' L' BL BR' D B L U B' L BL' D' B' BL' BR U BL U BL",
+    "000402060103050704010702030006050506020700030104": "BL' B U R U BL BR L BL L B R' U B D BL L U' F D' L BL U",
+    "010305070004020604010702030006050104000302070506": "F BL' L' B' D B BL' F D' L' B' U' L B' BL D L BL F' U' BL' U' BL'",
+    "050701030206000406050300070204010506020700030104": "F' BR R B D' B' BR F' D R B U R' B BR' D' R' BR' F U BR U BR"
+  }
+}
+distinct direct corner rows 8991
+72 stickers, 60 slots, 16 turns and 12 frames agree
+000402060103050704010702030006050506020700030104 scramble BL' B U R U BL BR L BL L B R' U B D BL L U' F D' L BL U 
+  stickers 333065065222174174111247247000356356777421421666530530555603603444712712
+000402060103050703000605040107020003010405060207 scramble BR' BL B L D' L' BL BR' D B L U B' L BL' D' B' BL' BR U BL U BL 
+  stickers 530603603421712712712421421603530530174247247065356356356065065247174174
+least prefixes [1, 1, 6, 56, 726] distinct site actions 37665
+Reference retained 20558 words, 8991 direct keys, 11636 distinct canonical paths to require
+least prefixes [1, 1, 6, 56, 726] distinct site actions 37665
+least prefixes [1, 1, 6, 56, 726] distinct site actions 37665
+Forward six-turn roots 121320 full length-12 paths 566449251840 length 6-12 total 613937471112
+Reverse four-turn roots 726 reverse through 10 including short 3673227334
+Second search, raw hits by depth [(19, 6), (20, 52), (21, 740), (22, 11716)] direct keys 7204
+Distinct covered 11516 shortest lengths by row [(19, 288), (20, 1836), (21, 8355), (22, 1037)]
+Remaining rows 4
+000402060103050703000605040107020003010405060207
+000402060103050704010702030006050506020700030104
+010305070004020604010702030006050104000302070506
+050701030206000406050300070204010506020700030104
+PASS: two searches agree. All retained first-search paths have a normalized counterpart.
+PASS. Checked the recorded evidence. Full native searches and Lean builds are separate steps.

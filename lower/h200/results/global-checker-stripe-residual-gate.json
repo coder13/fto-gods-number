@@ -1,0 +1,139 @@
+{
+  "input_sha256": {
+    "B-selected-positive.tsv": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+    "B03.tsv": "19b0ff3e6abca8922a83bb6dbfce8ffcabb0fe31473ff5e2f340ceea84563ee7",
+    "global-checker-two-run-tail-fixture.tsv": "ae8c2f1ea90a4bd27d62f9e78e515be0080a4403f02a6fdf48b59565c4e1f295",
+    "global-checker-fixed-schedule-supply.tsv.gz": "5c23d56873839da5272d405e6877c2bf46b2916c96e76665f0db5db379f9e6d1",
+    "global-checker-fixed-schedule-supply-capped.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply-triple.tsv.gz": "42e35099cd56127c2dc24e3a881d174b2917365fbcdf423b0ef3616611a9dd5a",
+    "global-checker-fixed-schedule-supply-edge-pair.tsv.gz": "8528e9c660527abf62c11ebdfbf1ad5f699c4c433fdf7634eed66ef883a498b7",
+    "global-checker-two-run-stripe.tsv.gz": "dad14de6a7dfd02bde5a4a8b8519a944b2158c7332ef0eeca9930df89f2c94e0",
+    "global-checker-three-run-stripe.tsv.gz": "bb3857ba03f8dafb420a45a9ea46688c91c3d8754903d788cf5564aa4dd92666"
+  },
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "fixture_sha256": "ae8c2f1ea90a4bd27d62f9e78e515be0080a4403f02a6fdf48b59565c4e1f295",
+  "corner_index": "End(A).visible in global_checker_route.py",
+  "mask_sha256": "4ff664ae3d3576ae0be1cb4c6c05bdafe9577f2df6d6d7471f1baa9debe98aa4",
+  "stripe_population": 4257792000,
+  "rows": [
+    {
+      "label": "B04",
+      "side": 1,
+      "edge": "201e1f2219181b1a231d211c",
+      "selected_palette": "242626292425292529252426",
+      "opposite_colors": [
+        39,
+        40,
+        42,
+        43
+      ],
+      "excluded": 1,
+      "base": 100,
+      "two_new": 0,
+      "three_new": 1,
+      "covered": 101,
+      "missing": 4257791898,
+      "nonempty_palette_masks": 100
+    },
+    {
+      "label": "B06",
+      "side": 1,
+      "edge": "1d1f212019181b1a23221e1c",
+      "selected_palette": "292429292624262524252526",
+      "opposite_colors": [
+        39,
+        40,
+        42,
+        43
+      ],
+      "excluded": 1,
+      "base": 100,
+      "two_new": 0,
+      "three_new": 1,
+      "covered": 101,
+      "missing": 4257791898,
+      "nonempty_palette_masks": 100
+    },
+    {
+      "label": "B09",
+      "side": 0,
+      "edge": "1d1e1f2022181b19231a211c",
+      "selected_palette": "28282728272b272a2b2b2a2a",
+      "opposite_colors": [
+        36,
+        37,
+        38,
+        41
+      ],
+      "excluded": 0,
+      "base": 1296,
+      "two_new": 0,
+      "three_new": 0,
+      "covered": 1296,
+      "missing": 4257790704,
+      "nonempty_palette_masks": 1288
+    },
+    {
+      "label": "B0a",
+      "side": 0,
+      "edge": "231e1d2019181b1a1f22211c",
+      "selected_palette": "2b2827282a2a2b2a28272b27",
+      "opposite_colors": [
+        36,
+        37,
+        38,
+        41
+      ],
+      "excluded": 0,
+      "base": 1296,
+      "two_new": 0,
+      "three_new": 0,
+      "covered": 1296,
+      "missing": 4257790704,
+      "nonempty_palette_masks": 1288
+    },
+    {
+      "label": "B0d",
+      "side": 0,
+      "edge": "1d1e1f201921181a23221b1c",
+      "selected_palette": "2a2b27282b2a272a2728282b",
+      "opposite_colors": [
+        36,
+        37,
+        38,
+        41
+      ],
+      "excluded": 0,
+      "base": 1296,
+      "two_new": 0,
+      "three_new": 0,
+      "covered": 1296,
+      "missing": 4257790704,
+      "nonempty_palette_masks": 1288
+    }
+  ],
+  "additions": [
+    {
+      "label": "B04",
+      "stage": "three",
+      "palette_rank": 176948,
+      "corner_rank": 10222,
+      "state": "050701030003010407020401060207050004020605030006201e1f2219181b1a231d211c242626292425292529282b2a2a272b252426282a2728272b",
+      "solution": "248de2b704e8b4b90c3cf",
+      "symmetry": 24,
+      "source_state_sha256": "71705bab567ee7a8451c17fe7837ca397d73b05ee3a146c846ed6f589eef1758"
+    },
+    {
+      "label": "B06",
+      "stage": "three",
+      "palette_rank": 135395,
+      "corner_rank": 9633,
+      "state": "0104000300060503040206000401070202070506050701031d1f212019181b1a23221e1c292429292624262524282a27272a2b2525262b27282b2a28",
+      "solution": "5689b5c706b8c6ca0e4ef",
+      "symmetry": 0,
+      "source_state_sha256": "71705bab567ee7a8451c17fe7837ca397d73b05ee3a146c846ed6f589eef1758"
+    }
+  ],
+  "seconds": 1.57358275000297,
+  "scope": "Exact union of pinned positives, four fixed schedules, two- and three-run stripe receipts and their paired images. B03 is tracked separately as excluded from the target. Other historical inventories are excluded. The native legal-product and symmetry models are premises."
+}

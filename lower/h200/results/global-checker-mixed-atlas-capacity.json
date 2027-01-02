@@ -1,0 +1,342 @@
+{
+  "reports": [
+    {
+      "slice": 0,
+      "base": 100497180768289,
+      "normalizer_extra_upper": 3869156904,
+      "extra_by_cost": {
+        "6": 3362928000,
+        "7": 198535968,
+        "8": 307692936
+      },
+      "upper": 100501049925193,
+      "uniform_upper": 101444645888610,
+      "population": 1019744590233600000,
+      "fraction": 9.855511947572138e-05
+    },
+    {
+      "slice": 1,
+      "base": 100418705777836,
+      "normalizer_extra_upper": 3869156904,
+      "extra_by_cost": {
+        "6": 3362928000,
+        "7": 198535968,
+        "8": 307692936
+      },
+      "upper": 100422574934740,
+      "uniform_upper": 101444645888610,
+      "population": 1019744590233600000,
+      "fraction": 9.847816394077217e-05
+    },
+    {
+      "slice": 2,
+      "base": 101319624337613,
+      "normalizer_extra_upper": 4475552616,
+      "extra_by_cost": {
+        "6": 3863412240,
+        "7": 231131376,
+        "8": 381009000
+      },
+      "upper": 101324099890229,
+      "uniform_upper": 103927519506952,
+      "population": 1019744590233600000,
+      "fraction": 9.936223330885039e-05
+    },
+    {
+      "slice": 3,
+      "base": 101234632136293,
+      "normalizer_extra_upper": 4475552616,
+      "extra_by_cost": {
+        "6": 3863412240,
+        "7": 231131376,
+        "8": 381009000
+      },
+      "upper": 101239107688909,
+      "uniform_upper": 103927519506952,
+      "population": 1019744590233600000,
+      "fraction": 9.927888675115938e-05
+    },
+    {
+      "slice": 4,
+      "base": 100879810867287,
+      "normalizer_extra_upper": 3759796824,
+      "extra_by_cost": {
+        "6": 3313314000,
+        "7": 179258544,
+        "8": 267224280
+      },
+      "upper": 100883570664111,
+      "uniform_upper": 102806356965338,
+      "population": 1019744590233600000,
+      "fraction": 9.893023373725464e-05
+    },
+    {
+      "slice": 5,
+      "base": 100899403843959,
+      "normalizer_extra_upper": 3759796824,
+      "extra_by_cost": {
+        "6": 3313314000,
+        "7": 179258544,
+        "8": 267224280
+      },
+      "upper": 100903163640783,
+      "uniform_upper": 102806356965338,
+      "population": 1019744590233600000,
+      "fraction": 9.894944734903513e-05
+    },
+    {
+      "slice": 6,
+      "base": 110981657201782,
+      "normalizer_extra_upper": 15873003528,
+      "extra_by_cost": {
+        "6": 13062348960,
+        "7": 966592368,
+        "8": 1844062200
+      },
+      "upper": 110997530205310,
+      "uniform_upper": 121858060502616,
+      "population": 1019744590233600000,
+      "fraction": 0.00010884836386323267
+    },
+    {
+      "slice": 7,
+      "base": 111189953590242,
+      "normalizer_extra_upper": 15873003528,
+      "extra_by_cost": {
+        "6": 13062348960,
+        "7": 966592368,
+        "8": 1844062200
+      },
+      "upper": 111205826593770,
+      "uniform_upper": 121858060502616,
+      "population": 1019744590233600000,
+      "fraction": 0.00010905262715666411
+    },
+    {
+      "slice": 8,
+      "base": 100528559364777,
+      "normalizer_extra_upper": 3548686320,
+      "extra_by_cost": {
+        "6": 3132707280,
+        "7": 167788656,
+        "8": 248190384
+      },
+      "upper": 100532108051097,
+      "uniform_upper": 101903704741092,
+      "population": 1019744590233600000,
+      "fraction": 9.858557624519234e-05
+    },
+    {
+      "slice": 9,
+      "base": 100584181279703,
+      "normalizer_extra_upper": 3548686320,
+      "extra_by_cost": {
+        "6": 3132707280,
+        "7": 167788656,
+        "8": 248190384
+      },
+      "upper": 100587729966023,
+      "uniform_upper": 101903704741092,
+      "population": 1019744590233600000,
+      "fraction": 9.864012119248475e-05
+    },
+    {
+      "slice": 10,
+      "base": 105178858167569,
+      "normalizer_extra_upper": 6022380984,
+      "extra_by_cost": {
+        "6": 5211763680,
+        "7": 307805040,
+        "8": 502812264
+      },
+      "upper": 105184880548553,
+      "uniform_upper": 109135227387876,
+      "population": 1019744590233600000,
+      "fraction": 0.00010314826041338211
+    },
+    {
+      "slice": 11,
+      "base": 104538809567379,
+      "normalizer_extra_upper": 6022380984,
+      "extra_by_cost": {
+        "6": 5211763680,
+        "7": 307805040,
+        "8": 502812264
+      },
+      "upper": 104544831948363,
+      "uniform_upper": 109135227387876,
+      "population": 1019744590233600000,
+      "fraction": 0.00010252060461964714
+    },
+    {
+      "slice": 12,
+      "base": 103229339568576,
+      "normalizer_extra_upper": 5918516736,
+      "extra_by_cost": {
+        "6": 4954226640,
+        "7": 367026048,
+        "8": 597264048
+      },
+      "upper": 103235258085312,
+      "uniform_upper": 104979788082690,
+      "population": 1019744590233600000,
+      "fraction": 0.00010123638710518992
+    },
+    {
+      "slice": 13,
+      "base": 102411504213959,
+      "normalizer_extra_upper": 5918516736,
+      "extra_by_cost": {
+        "6": 4954226640,
+        "7": 367026048,
+        "8": 597264048
+      },
+      "upper": 102417422730695,
+      "uniform_upper": 104979788082690,
+      "population": 1019744590233600000,
+      "fraction": 0.00010043438691568202
+    },
+    {
+      "slice": 14,
+      "base": 101390483685710,
+      "normalizer_extra_upper": 3889086912,
+      "extra_by_cost": {
+        "6": 3430070640,
+        "7": 184651344,
+        "8": 274364928
+      },
+      "upper": 101394372772622,
+      "uniform_upper": 102967112573244,
+      "population": 1019744590233600000,
+      "fraction": 9.943114554733248e-05
+    },
+    {
+      "slice": 15,
+      "base": 101647643504712,
+      "normalizer_extra_upper": 3889086912,
+      "extra_by_cost": {
+        "6": 3430070640,
+        "7": 184651344,
+        "8": 274364928
+      },
+      "upper": 101651532591624,
+      "uniform_upper": 102967112573244,
+      "population": 1019744590233600000,
+      "fraction": 9.968332616340526e-05
+    },
+    {
+      "slice": 16,
+      "base": 100904966369713,
+      "normalizer_extra_upper": 3402864000,
+      "extra_by_cost": {
+        "6": 3025184880,
+        "7": 155125008,
+        "8": 222554112
+      },
+      "upper": 100908369233713,
+      "uniform_upper": 102104869125344,
+      "population": 1019744590233600000,
+      "fraction": 9.895455214976646e-05
+    },
+    {
+      "slice": 17,
+      "base": 100991326413504,
+      "normalizer_extra_upper": 3402864000,
+      "extra_by_cost": {
+        "6": 3025184880,
+        "7": 155125008,
+        "8": 222554112
+      },
+      "upper": 100994729277504,
+      "uniform_upper": 102104869125344,
+      "population": 1019744590233600000,
+      "fraction": 9.90392400653662e-05
+    },
+    {
+      "slice": 18,
+      "base": 103206207469603,
+      "normalizer_extra_upper": 4692955992,
+      "extra_by_cost": {
+        "6": 4081671600,
+        "7": 229104864,
+        "8": 382179528
+      },
+      "upper": 103210900425595,
+      "uniform_upper": 106406635271160,
+      "population": 1019744590233600000,
+      "fraction": 0.00010121250106553815
+    },
+    {
+      "slice": 19,
+      "base": 103813577081897,
+      "normalizer_extra_upper": 4692955992,
+      "extra_by_cost": {
+        "6": 4081671600,
+        "7": 229104864,
+        "8": 382179528
+      },
+      "upper": 103818270037889,
+      "uniform_upper": 106406635271160,
+      "population": 1019744590233600000,
+      "fraction": 0.00010180811061140969
+    },
+    {
+      "slice": 20,
+      "base": 100406595148698,
+      "normalizer_extra_upper": 3982160352,
+      "extra_by_cost": {
+        "6": 3432380400,
+        "7": 204200784,
+        "8": 345579168
+      },
+      "upper": 100410577309050,
+      "uniform_upper": 100971560920080,
+      "population": 1019744590233600000,
+      "fraction": 9.846639861658717e-05
+    },
+    {
+      "slice": 21,
+      "base": 100311538512803,
+      "normalizer_extra_upper": 3982160352,
+      "extra_by_cost": {
+        "6": 3432380400,
+        "7": 204200784,
+        "8": 345579168
+      },
+      "upper": 100315520673155,
+      "uniform_upper": 100971560920080,
+      "population": 1019744590233600000,
+      "fraction": 9.837318249481963e-05
+    },
+    {
+      "slice": 22,
+      "base": 100070019039570,
+      "normalizer_extra_upper": 3393987072,
+      "extra_by_cost": {
+        "6": 2981491440,
+        "7": 164095920,
+        "8": 248399712
+      },
+      "upper": 100073413026642,
+      "uniform_upper": 100831728486718,
+      "population": 1019744590233600000,
+      "fraction": 9.813576260671066e-05
+    },
+    {
+      "slice": 23,
+      "base": 100097313471473,
+      "normalizer_extra_upper": 3393987072,
+      "extra_by_cost": {
+        "6": 2981491440,
+        "7": 164095920,
+        "8": 248399712
+      },
+      "upper": 100100707458545,
+      "uniform_upper": 100831728486718,
+      "population": 1019744590233600000,
+      "fraction": 9.816252855591441e-05
+    }
+  ],
+  "seconds": 0.001,
+  "scope": "One frozen frame-zero diagonal source, zero or one center-normalizing left action of cost <=8, arbitrary additive right suffix, then any paired symmetry. All nonidentity actions use worst input palettes and overcount overlap. No seam discount, no other source atlases or longer normalizers."
+}

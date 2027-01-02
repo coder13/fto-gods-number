@@ -1,0 +1,251 @@
+{
+  "scope": "Physical edge-identity words \u22646. Filtering by fixed palette is independent of the edge arrangement.",
+  "full_edge_kernel_actions": 2401,
+  "named_palettes": 24,
+  "per_slice": [
+    {
+      "slice": 0,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 1,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 2,
+      "actions": 1203,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1106
+      }
+    },
+    {
+      "slice": 3,
+      "actions": 1203,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1106
+      }
+    },
+    {
+      "slice": 4,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 5,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 6,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 7,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 8,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 9,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 10,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 11,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 12,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 13,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 14,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 15,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 16,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 17,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 18,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 19,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 20,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 21,
+      "actions": 1201,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1104
+      }
+    },
+    {
+      "slice": 22,
+      "actions": 1205,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1108
+      }
+    },
+    {
+      "slice": 23,
+      "actions": 1205,
+      "min_cost_hist": {
+        "0": 1,
+        "4": 48,
+        "5": 48,
+        "6": 1108
+      }
+    }
+  ],
+  "distinct_corner_free_actions_across_slices": 1207,
+  "common_to_all": 1201,
+  "fixed_slice0_matches_independent_return_search": true,
+  "seconds": 0.061550332997285295
+}

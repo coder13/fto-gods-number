@@ -1,0 +1,41 @@
+{
+  "scope": "Fixed-body archived sources, one canonical transporter per meeting. Positive-only; no full-census coverage credit.",
+  "input_sha256": "e5709949b22bd2940bd8f047f18a956ad1cf1f1de4073e3497b1270d3a4abab0",
+  "rows": 8691,
+  "train": 2172,
+  "holdout": 6519,
+  "joined": 2172,
+  "train_recovered": 2172,
+  "holdout_recovered": 0,
+  "novel_vs_entire_ledger": 0,
+  "candidate_pairs": 6548,
+  "cuts": [
+    {
+      "cut": 8,
+      "groups": 2102,
+      "multi_groups": 14,
+      "pairs": 2202,
+      "additional_states": 2172
+    },
+    {
+      "cut": 11,
+      "groups": 2151,
+      "multi_groups": 1,
+      "pairs": 2174,
+      "additional_states": 0
+    },
+    {
+      "cut": 14,
+      "groups": 2152,
+      "multi_groups": 0,
+      "pairs": 2172,
+      "additional_states": 0
+    }
+  ],
+  "seconds": {
+    "join": 5.894081083000856,
+    "dual_verify": 1.8106929999994463,
+    "total": 7.709483000000546
+  },
+  "evidence_sha256": "abcdf875d67d1f06379e68612731a2205005567b47a4c036761c1ff25b0b78ec"
+}

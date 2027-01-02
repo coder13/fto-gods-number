@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 28.750488042000143,
+  "user_seconds": 29.089875,
+  "system_seconds": 0.277103,
+  "peak_rss_bytes": 1848033280,
+  "input_blocks": 0,
+  "output_blocks": 0,
+  "platform": "darwin",
+  "notes": "OS block counts may be zero for cached I/O. No full key files are written."
+}

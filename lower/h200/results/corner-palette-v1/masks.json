@@ -1,0 +1,56 @@
+{
+  "bodies": 8192,
+  "region_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "distance_sha256": "286ddbc0079195eefc408a53684b452e27c56cbef0eb903e564944a137b9689b",
+  "histogram": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    111,
+    13430,
+    1043830,
+    27021300,
+    62917197,
+    3375940,
+    30
+  ],
+  "thresholds": {
+    "7": {
+      "surviving": 1057373,
+      "min_per_body": 2,
+      "max_per_body": 4221,
+      "empty_bodies": 0
+    },
+    "8": {
+      "surviving": 28078673,
+      "min_per_body": 457,
+      "max_per_body": 11213,
+      "empty_bodies": 0
+    },
+    "9": {
+      "surviving": 90995870,
+      "min_per_body": 7781,
+      "max_per_body": 11520,
+      "empty_bodies": 0
+    },
+    "10": {
+      "surviving": 94371810,
+      "min_per_body": 11517,
+      "max_per_body": 11520,
+      "empty_bodies": 0
+    },
+    "11": {
+      "surviving": 94371840,
+      "min_per_body": 11520,
+      "max_per_body": 11520,
+      "empty_bodies": 0
+    }
+  },
+  "per_body_histogram_sha256": "6ebf12a9a5b453ec61dfa7cdfdd4a1391708e97c7734583b2c79d89f04c92855",
+  "python_full_body_controls": 2,
+  "mask_budget": 8,
+  "mask_sha256": "ed9b640f6e465efc57200e23d725f4a23d7f9af2a79ef1e88aa174c96b563b16",
+  "scope": "Necessary joint corner/palette lower bounds for the frozen region. Edges and the other palette coupling are ignored. Survivors are not solved. No new global coverage or distance-24 certificate."
+}

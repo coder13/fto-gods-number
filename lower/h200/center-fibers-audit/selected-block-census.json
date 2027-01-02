@@ -1,0 +1,299 @@
+{
+  "full_slice": 1019744590233600000,
+  "group_size": 933120,
+  "sides": {
+    "A": [
+      {
+        "slice": 0,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 1,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 2,
+        "palette_orbit": 2880,
+        "states_per_touching_block": 324,
+        "touching_blocks": 3147359846400000
+      },
+      {
+        "slice": 3,
+        "palette_orbit": 2880,
+        "states_per_touching_block": 324,
+        "touching_blocks": 3147359846400000
+      },
+      {
+        "slice": 4,
+        "palette_orbit": 2880,
+        "states_per_touching_block": 324,
+        "touching_blocks": 3147359846400000
+      },
+      {
+        "slice": 5,
+        "palette_orbit": 2880,
+        "states_per_touching_block": 324,
+        "touching_blocks": 3147359846400000
+      },
+      {
+        "slice": 6,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 7,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 8,
+        "palette_orbit": 5760,
+        "states_per_touching_block": 162,
+        "touching_blocks": 6294719692800000
+      },
+      {
+        "slice": 9,
+        "palette_orbit": 5760,
+        "states_per_touching_block": 162,
+        "touching_blocks": 6294719692800000
+      },
+      {
+        "slice": 10,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 11,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 12,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 13,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 14,
+        "palette_orbit": 5760,
+        "states_per_touching_block": 162,
+        "touching_blocks": 6294719692800000
+      },
+      {
+        "slice": 15,
+        "palette_orbit": 5760,
+        "states_per_touching_block": 162,
+        "touching_blocks": 6294719692800000
+      },
+      {
+        "slice": 16,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 17,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 18,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 19,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 20,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 21,
+        "palette_orbit": 11520,
+        "states_per_touching_block": 81,
+        "touching_blocks": 12589439385600000
+      },
+      {
+        "slice": 22,
+        "palette_orbit": 1920,
+        "states_per_touching_block": 486,
+        "touching_blocks": 2098239897600000
+      },
+      {
+        "slice": 23,
+        "palette_orbit": 1920,
+        "states_per_touching_block": 486,
+        "touching_blocks": 2098239897600000
+      }
+    ],
+    "B": [
+      {
+        "slice": 0,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 1,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 2,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 3,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 4,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 5,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 6,
+        "palette_orbit": 27,
+        "states_per_touching_block": 34560,
+        "touching_blocks": 29506498560000
+      },
+      {
+        "slice": 7,
+        "palette_orbit": 27,
+        "states_per_touching_block": 34560,
+        "touching_blocks": 29506498560000
+      },
+      {
+        "slice": 8,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 9,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 10,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 11,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 12,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 13,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 14,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 15,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 16,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 17,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 18,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 19,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 20,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 21,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 22,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      },
+      {
+        "slice": 23,
+        "palette_orbit": 81,
+        "states_per_touching_block": 11520,
+        "touching_blocks": 88519495680000
+      }
+    ]
+  },
+  "scope": "Fixed-frame blocks for one checkerboard at a time. Each block meeting a slice contains the stated number of its states. Counts depend on the native legal-product census and do not deduplicate blocks across slices or checkerboards."
+}

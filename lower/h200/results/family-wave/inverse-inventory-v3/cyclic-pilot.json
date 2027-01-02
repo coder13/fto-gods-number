@@ -1,0 +1,10 @@
+{
+  "sources": 1152,
+  "attempts": 46928,
+  "distinct_classes": 46774,
+  "target_classes": 5206,
+  "hit_targets": 0,
+  "seconds": 2.467788542038761,
+  "sample_sha256": "ed57de99ddc86c002ea1e0d2467f1e8ba165819ad287d94fd1d458cc659ab42a",
+  "scope": "Deterministic stratified sample; cyclic shifts of both directions, excluding shift zero. No global novelty claim."
+}

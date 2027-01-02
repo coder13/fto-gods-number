@@ -1,0 +1,1948 @@
+{
+  "aligned": 1485,
+  "root_groups": 926,
+  "multi_only_groups": 171,
+  "new_symmetry_classes": 93,
+  "records": [
+    {
+      "root": 13822,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "01cfe72f462d10",
+          "alignment": "952d10",
+          "missing_mask": 256
+        },
+        {
+          "frame": 0,
+          "scramble": "01cfe72f4682d0",
+          "alignment": "9582d0",
+          "missing_mask": 4194304
+        }
+      ]
+    },
+    {
+      "root": 3707,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "05e40ba0e3520a",
+          "alignment": "20a",
+          "missing_mask": 16
+        },
+        {
+          "frame": 0,
+          "scramble": "05e40ba0e3528a",
+          "alignment": "28a",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 11753,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "1016a064872b5a",
+          "alignment": "25a",
+          "missing_mask": 1
+        },
+        {
+          "frame": 0,
+          "scramble": "1016a064872bda",
+          "alignment": "2da",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 28644,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "75f67b9a471095",
+          "alignment": "921d05",
+          "missing_mask": 256
+        },
+        {
+          "frame": 0,
+          "scramble": "75f67b9a4715a0",
+          "alignment": "21a50d",
+          "missing_mask": 64
+        }
+      ]
+    },
+    {
+      "root": 24542,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "817de239ae5a1d",
+          "alignment": "285a1d",
+          "missing_mask": 268439554
+        },
+        {
+          "frame": 0,
+          "scramble": "817de239aea1d9",
+          "alignment": "81ad29",
+          "missing_mask": 131072
+        }
+      ]
+    },
+    {
+      "root": 14682,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "97a51c20355921",
+          "alignment": "0952d1",
+          "missing_mask": 256
+        },
+        {
+          "frame": 0,
+          "scramble": "97a51c20359281",
+          "alignment": "d09281",
+          "missing_mask": 134217728
+        },
+        {
+          "frame": 0,
+          "scramble": "97a51c20359582",
+          "alignment": "d09582",
+          "missing_mask": 4194304
+        },
+        {
+          "frame": 0,
+          "scramble": "97a51c2035a592",
+          "alignment": "d0a592",
+          "missing_mask": 268435592
+        },
+        {
+          "frame": 0,
+          "scramble": "97a51c2035a928",
+          "alignment": "2da098",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 24714,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "97debda4382d10",
+          "alignment": "952d10",
+          "missing_mask": 256
+        },
+        {
+          "frame": 0,
+          "scramble": "97debda43882d0",
+          "alignment": "9582d0",
+          "missing_mask": 4194304
+        }
+      ]
+    },
+    {
+      "root": 12193,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "ac528ef0975182",
+          "alignment": "095182",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 0,
+          "scramble": "ac528ef097d18a",
+          "alignment": "09d18a",
+          "missing_mask": 536870912
+        }
+      ]
+    },
+    {
+      "root": 22075,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "bceb1217e91592",
+          "alignment": "01a529",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 0,
+          "scramble": "bceb1217e91859",
+          "alignment": "0a1859",
+          "missing_mask": 268439554
+        },
+        {
+          "frame": 0,
+          "scramble": "bceb1217e95829",
+          "alignment": "0a5829",
+          "missing_mask": 16777216
+        }
+      ]
+    },
+    {
+      "root": 17365,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "bdec13dc2c7159",
+          "alignment": "159",
+          "missing_mask": 2
+        },
+        {
+          "frame": 0,
+          "scramble": "bdec13dc2c71d9",
+          "alignment": "1d9",
+          "missing_mask": 16
+        }
+      ]
+    },
+    {
+      "root": 13484,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "d15f1d149c281d",
+          "alignment": "09281d",
+          "missing_mask": 134217728
+        },
+        {
+          "frame": 0,
+          "scramble": "d15f1d149c2d1a",
+          "alignment": "092d1a",
+          "missing_mask": 2048
+        },
+        {
+          "frame": 0,
+          "scramble": "d15f1d149c82da",
+          "alignment": "0982da",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 13083,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "d4b286ac1bf50d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 0,
+          "scramble": "d4b286ac1bf58d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 18059,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "fab1fdfccd5182",
+          "alignment": "095182",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 0,
+          "scramble": "fab1fdfccd582d",
+          "alignment": "09582d",
+          "missing_mask": 4259841
+        }
+      ]
+    },
+    {
+      "root": 9646,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "1da07264534129",
+          "alignment": "129",
+          "missing_mask": 4
+        },
+        {
+          "frame": 1,
+          "scramble": "1da072645341a9",
+          "alignment": "1a9",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 4312,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "2f60a975ec0d81",
+          "alignment": "1a90d8",
+          "missing_mask": 536870912
+        },
+        {
+          "frame": 1,
+          "scramble": "2f60a975ec28d0",
+          "alignment": "0a928d",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 8516,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "2fce5bede90d15",
+          "alignment": "d15",
+          "missing_mask": 2
+        },
+        {
+          "frame": 1,
+          "scramble": "2fce5bede90d95",
+          "alignment": "d95",
+          "missing_mask": 16
+        },
+        {
+          "frame": 1,
+          "scramble": "2fce5bede952d0",
+          "alignment": "852d0",
+          "missing_mask": 1
+        },
+        {
+          "frame": 1,
+          "scramble": "2fce5bede95ad0",
+          "alignment": "85ad0",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 14067,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "3e5ce0d0e001a5",
+          "alignment": "920a15",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 1,
+          "scramble": "3e5ce0d0e00581",
+          "alignment": "820951",
+          "missing_mask": 67108864
+        }
+      ]
+    },
+    {
+      "root": 23415,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "4367a0730e1d09",
+          "alignment": "281d09",
+          "missing_mask": 134217728
+        },
+        {
+          "frame": 1,
+          "scramble": "4367a0730ed0a9",
+          "alignment": "82da09",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 2575,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "495649019c0952",
+          "alignment": "10952d",
+          "missing_mask": 256
+        },
+        {
+          "frame": 1,
+          "scramble": "495649019c5a02",
+          "alignment": "1a50d2",
+          "missing_mask": 64
+        },
+        {
+          "frame": 1,
+          "scramble": "495649019c85a0",
+          "alignment": "d185a0",
+          "missing_mask": 589826
+        },
+        {
+          "frame": 1,
+          "scramble": "495649019c895a",
+          "alignment": "1d859a",
+          "missing_mask": 32768
+        }
+      ]
+    },
+    {
+      "root": 8007,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "90c9af4596920a",
+          "alignment": "1a5290",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 1,
+          "scramble": "90c9af4596a02d",
+          "alignment": "1a50d2",
+          "missing_mask": 64
+        }
+      ]
+    },
+    {
+      "root": 5852,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "a7c838c34a0d1a",
+          "alignment": "590d1a",
+          "missing_mask": 512
+        },
+        {
+          "frame": 1,
+          "scramble": "a7c838c34a20a1",
+          "alignment": "a52901",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 1,
+          "scramble": "a7c838c34a2d0a",
+          "alignment": "592d0a",
+          "missing_mask": 134217872
+        }
+      ]
+    },
+    {
+      "root": 7936,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "b10b8727c7e21a",
+          "alignment": "21a",
+          "missing_mask": 4
+        },
+        {
+          "frame": 1,
+          "scramble": "b10b8727c7e29a",
+          "alignment": "29a",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 14634,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "b8ced71c62250d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 1,
+          "scramble": "b8ced71c62258d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 8577,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "c16c04fdef859d",
+          "alignment": "0a859d",
+          "missing_mask": 8388608
+        },
+        {
+          "frame": 1,
+          "scramble": "c16c04fdef928d",
+          "alignment": "0a928d",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 21901,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "f1d06d98b60a12",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 1,
+          "scramble": "f1d06d98b690a1",
+          "alignment": "8590a1",
+          "missing_mask": 268435592
+        }
+      ]
+    },
+    {
+      "root": 1850,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "20e929d2c00982",
+          "alignment": "2da098",
+          "missing_mask": 33554432
+        },
+        {
+          "frame": 2,
+          "scramble": "20e929d2c05890",
+          "alignment": "0da589",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 2431,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "20e929d2c0ab12",
+          "alignment": "a12",
+          "missing_mask": 4
+        },
+        {
+          "frame": 2,
+          "scramble": "20e929d2c0ab92",
+          "alignment": "a92",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 2924,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "27159582a6c505",
+          "alignment": "d05",
+          "missing_mask": 8
+        },
+        {
+          "frame": 2,
+          "scramble": "27159582a6c585",
+          "alignment": "d85",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 5244,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "28d6fb4a72925a",
+          "alignment": "25a",
+          "missing_mask": 1
+        },
+        {
+          "frame": 2,
+          "scramble": "28d6fb4a7292da",
+          "alignment": "2da",
+          "missing_mask": 32
+        },
+        {
+          "frame": 2,
+          "scramble": "28d6fb4a72a029",
+          "alignment": "1a029",
+          "missing_mask": 16
+        },
+        {
+          "frame": 2,
+          "scramble": "28d6fb4a72a829",
+          "alignment": "1a829",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 29111,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "31d8cfdfc22850",
+          "alignment": "1825a0",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 2,
+          "scramble": "31d8cfdfc25920",
+          "alignment": "1a5290",
+          "missing_mask": 1024
+        }
+      ]
+    },
+    {
+      "root": 28310,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "48a30a96263129",
+          "alignment": "129",
+          "missing_mask": 4
+        },
+        {
+          "frame": 2,
+          "scramble": "48a30a962631a9",
+          "alignment": "1a9",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 8438,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "527e9f27f91ad2",
+          "alignment": "981ad2",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 2,
+          "scramble": "527e9f27f92da0",
+          "alignment": "0982da",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 22471,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "8274a9d21fa159",
+          "alignment": "159",
+          "missing_mask": 2
+        },
+        {
+          "frame": 2,
+          "scramble": "8274a9d21fa1d9",
+          "alignment": "1d9",
+          "missing_mask": 16
+        }
+      ]
+    },
+    {
+      "root": 23024,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "827d4eb0d21825",
+          "alignment": "01825a",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 2,
+          "scramble": "827d4eb0d2982d",
+          "alignment": "0a928d",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 5105,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "8a8a75f0740285",
+          "alignment": "810d25",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 2,
+          "scramble": "8a8a75f0740592",
+          "alignment": "10952d",
+          "missing_mask": 256
+        }
+      ]
+    },
+    {
+      "root": 17716,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "8c5ef30cfb0a12",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 2,
+          "scramble": "8c5ef30cfba0d1",
+          "alignment": "85a0d1",
+          "missing_mask": 524288
+        },
+        {
+          "frame": 2,
+          "scramble": "8c5ef30cfba1d2",
+          "alignment": "85a1d2",
+          "missing_mask": 4096
+        }
+      ]
+    },
+    {
+      "root": 18298,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "a424e4527115a0",
+          "alignment": "21a50d",
+          "missing_mask": 64
+        },
+        {
+          "frame": 2,
+          "scramble": "a424e452711a09",
+          "alignment": "2d1a09",
+          "missing_mask": 526368
+        }
+      ]
+    },
+    {
+      "root": 29084,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "a93e0396e52905",
+          "alignment": "812905",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 2,
+          "scramble": "a93e0396e5a90d",
+          "alignment": "81a90d",
+          "missing_mask": 536870912
+        }
+      ]
+    },
+    {
+      "root": 11510,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "aec142b8c90285",
+          "alignment": "810d25",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 2,
+          "scramble": "aec142b8c90928",
+          "alignment": "1d0928",
+          "missing_mask": 134217872
+        },
+        {
+          "frame": 2,
+          "scramble": "aec142b8c9285a",
+          "alignment": "1d285a",
+          "missing_mask": 4096
+        },
+        {
+          "frame": 2,
+          "scramble": "aec142b8c92958",
+          "alignment": "1d2958",
+          "missing_mask": 16384
+        },
+        {
+          "frame": 2,
+          "scramble": "aec142b8c9928a",
+          "alignment": "1d928a",
+          "missing_mask": 131072
+        }
+      ]
+    },
+    {
+      "root": 10315,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "ef2f52e0ae0a12",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 2,
+          "scramble": "ef2f52e0ae1d02",
+          "alignment": "851d02",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 2,
+          "scramble": "ef2f52e0ae90a1",
+          "alignment": "8590a1",
+          "missing_mask": 268435592
+        },
+        {
+          "frame": 2,
+          "scramble": "ef2f52e0ae9d0a",
+          "alignment": "890da5",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 3532,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "fc84284acf0d21",
+          "alignment": "a50d21",
+          "missing_mask": 64
+        },
+        {
+          "frame": 2,
+          "scramble": "fc84284acf2901",
+          "alignment": "a52901",
+          "missing_mask": 1024
+        }
+      ]
+    },
+    {
+      "root": 27940,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 3,
+          "scramble": "0690def0c21a52",
+          "alignment": "01a529",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 3,
+          "scramble": "0690def0c2a185",
+          "alignment": "90a185",
+          "missing_mask": 268435456
+        },
+        {
+          "frame": 3,
+          "scramble": "0690def0c2a582",
+          "alignment": "90a582",
+          "missing_mask": 16777216
+        },
+        {
+          "frame": 3,
+          "scramble": "0690def0c2d1a5",
+          "alignment": "90d1a5",
+          "missing_mask": 2097696
+        },
+        {
+          "frame": 3,
+          "scramble": "0690def0c2da58",
+          "alignment": "90da58",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 29276,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 3,
+          "scramble": "c605ea1c6a952d",
+          "alignment": "52d",
+          "missing_mask": 1
+        },
+        {
+          "frame": 3,
+          "scramble": "c605ea1c6a95ad",
+          "alignment": "5ad",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 17612,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "162d46b6d00d18",
+          "alignment": "5a0d18",
+          "missing_mask": 526368
+        },
+        {
+          "frame": 4,
+          "scramble": "162d46b6d0d189",
+          "alignment": "a1d859",
+          "missing_mask": 32768
+        }
+      ]
+    },
+    {
+      "root": 9209,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "1656cb623f0592",
+          "alignment": "10952d",
+          "missing_mask": 256
+        },
+        {
+          "frame": 4,
+          "scramble": "1656cb623f0928",
+          "alignment": "1d0928",
+          "missing_mask": 134217872
+        },
+        {
+          "frame": 4,
+          "scramble": "1656cb623f859a",
+          "alignment": "1d859a",
+          "missing_mask": 32768
+        },
+        {
+          "frame": 4,
+          "scramble": "1656cb623f928a",
+          "alignment": "1d928a",
+          "missing_mask": 131072
+        }
+      ]
+    },
+    {
+      "root": 9212,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "1c265ef0d8920a",
+          "alignment": "1a5290",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 4,
+          "scramble": "1c265ef0d8a02d",
+          "alignment": "1a50d2",
+          "missing_mask": 64
+        }
+      ]
+    },
+    {
+      "root": 21028,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "218ac29f0b0d81",
+          "alignment": "1a90d8",
+          "missing_mask": 536870912
+        },
+        {
+          "frame": 4,
+          "scramble": "218ac29f0b28d0",
+          "alignment": "0a928d",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 29037,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "21b6f56f3e5a01",
+          "alignment": "825a01",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 4,
+          "scramble": "21b6f56f3eda09",
+          "alignment": "82da09",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 27878,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "2db1f6faf60182",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 4,
+          "scramble": "2db1f6faf61829",
+          "alignment": "5a1829",
+          "missing_mask": 65536
+        }
+      ]
+    },
+    {
+      "root": 18093,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "3ef9a17631b51d",
+          "alignment": "51d",
+          "missing_mask": 2
+        },
+        {
+          "frame": 4,
+          "scramble": "3ef9a17631b59d",
+          "alignment": "59d",
+          "missing_mask": 16
+        }
+      ]
+    },
+    {
+      "root": 10945,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "5326f26237590d",
+          "alignment": "1a590d",
+          "missing_mask": 16777736
+        },
+        {
+          "frame": 4,
+          "scramble": "5326f2623790d8",
+          "alignment": "1a90d8",
+          "missing_mask": 536870912
+        }
+      ]
+    },
+    {
+      "root": 29882,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "6353983c972d10",
+          "alignment": "952d10",
+          "missing_mask": 256
+        },
+        {
+          "frame": 4,
+          "scramble": "6353983c9782d0",
+          "alignment": "9582d0",
+          "missing_mask": 4194304
+        }
+      ]
+    },
+    {
+      "root": 27483,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "6795fa514e1295",
+          "alignment": "d1295",
+          "missing_mask": 4
+        },
+        {
+          "frame": 4,
+          "scramble": "6795fa514e1a95",
+          "alignment": "d1a95",
+          "missing_mask": 8
+        },
+        {
+          "frame": 4,
+          "scramble": "6795fa514e5901",
+          "alignment": "901",
+          "missing_mask": 32
+        },
+        {
+          "frame": 4,
+          "scramble": "6795fa514e5981",
+          "alignment": "981",
+          "missing_mask": 1
+        }
+      ]
+    },
+    {
+      "root": 29530,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "713de5fbc20285",
+          "alignment": "810d25",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 4,
+          "scramble": "713de5fbc20592",
+          "alignment": "10952d",
+          "missing_mask": 256
+        }
+      ]
+    },
+    {
+      "root": 16160,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "9b1265bc740a12",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 4,
+          "scramble": "9b1265bc741d02",
+          "alignment": "851d02",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 4,
+          "scramble": "9b1265bc7490a1",
+          "alignment": "8590a1",
+          "missing_mask": 268435592
+        },
+        {
+          "frame": 4,
+          "scramble": "9b1265bc749d0a",
+          "alignment": "890da5",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 11630,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "a5b6ac34db582d",
+          "alignment": "09582d",
+          "missing_mask": 4259841
+        },
+        {
+          "frame": 4,
+          "scramble": "a5b6ac34db82da",
+          "alignment": "0982da",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 2620,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "b43d84268d10d2",
+          "alignment": "851d02",
+          "missing_mask": 262144
+        },
+        {
+          "frame": 4,
+          "scramble": "b43d84268d90da",
+          "alignment": "890da5",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 28187,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "ca4bedc3a695a8",
+          "alignment": "2d95a8",
+          "missing_mask": 8192
+        },
+        {
+          "frame": 4,
+          "scramble": "ca4bedc3a6a098",
+          "alignment": "2da098",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 7767,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "d4842674fc9a1d",
+          "alignment": "895ad1",
+          "missing_mask": 32768
+        },
+        {
+          "frame": 4,
+          "scramble": "d4842674fc9d0a",
+          "alignment": "890da5",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 7754,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "de46842c649a1d",
+          "alignment": "895ad1",
+          "missing_mask": 32768
+        },
+        {
+          "frame": 4,
+          "scramble": "de46842c649d0a",
+          "alignment": "890da5",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 10567,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "e2614bf5fc02d1",
+          "alignment": "a50d21",
+          "missing_mask": 64
+        },
+        {
+          "frame": 4,
+          "scramble": "e2614bf5fc0d18",
+          "alignment": "5a0d18",
+          "missing_mask": 526368
+        }
+      ]
+    },
+    {
+      "root": 14306,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "ef2d25b7620a18",
+          "alignment": "590a18",
+          "missing_mask": 268435456
+        },
+        {
+          "frame": 4,
+          "scramble": "ef2d25b762a1d8",
+          "alignment": "9a1d85",
+          "missing_mask": 32768
+        }
+      ]
+    },
+    {
+      "root": 25356,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 5,
+          "scramble": "301b4f495b8209",
+          "alignment": "951820",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 5,
+          "scramble": "301b4f495bd028",
+          "alignment": "851d02",
+          "missing_mask": 262144
+        }
+      ]
+    },
+    {
+      "root": 1810,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 5,
+          "scramble": "949a34925a9609",
+          "alignment": "109",
+          "missing_mask": 32
+        },
+        {
+          "frame": 5,
+          "scramble": "949a34925a9689",
+          "alignment": "189",
+          "missing_mask": 1
+        }
+      ]
+    },
+    {
+      "root": 3813,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 5,
+          "scramble": "c96a60bc5f0a12",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 5,
+          "scramble": "c96a60bc5f90a1",
+          "alignment": "8590a1",
+          "missing_mask": 268435592
+        }
+      ]
+    },
+    {
+      "root": 17023,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "579b7943c6b058",
+          "alignment": "058",
+          "missing_mask": 8
+        },
+        {
+          "frame": 6,
+          "scramble": "579b7943c6b0d8",
+          "alignment": "0d8",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 18628,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "640bf06bd7581d",
+          "alignment": "29581d",
+          "missing_mask": 16384
+        },
+        {
+          "frame": 6,
+          "scramble": "640bf06bd75a18",
+          "alignment": "295a18",
+          "missing_mask": 65536
+        },
+        {
+          "frame": 6,
+          "scramble": "640bf06bd7a58d",
+          "alignment": "9a58d2",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 21410,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "74240964031820",
+          "alignment": "951820",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 6,
+          "scramble": "742409640381d2",
+          "alignment": "9581d2",
+          "missing_mask": 16384
+        },
+        {
+          "frame": 6,
+          "scramble": "742409640382d0",
+          "alignment": "9582d0",
+          "missing_mask": 4194304
+        },
+        {
+          "frame": 6,
+          "scramble": "7424096403a182",
+          "alignment": "95a182",
+          "missing_mask": 589826
+        },
+        {
+          "frame": 6,
+          "scramble": "7424096403a82d",
+          "alignment": "9a58d2",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 11213,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "83426079ec4921",
+          "alignment": "921",
+          "missing_mask": 4
+        },
+        {
+          "frame": 6,
+          "scramble": "83426079ec49a1",
+          "alignment": "9a1",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 6212,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "f5b94e8a1b0182",
+          "alignment": "850a12",
+          "missing_mask": 1048576
+        },
+        {
+          "frame": 6,
+          "scramble": "f5b94e8a1b0d18",
+          "alignment": "5a0d18",
+          "missing_mask": 526368
+        },
+        {
+          "frame": 6,
+          "scramble": "f5b94e8a1b1829",
+          "alignment": "5a1829",
+          "missing_mask": 65536
+        },
+        {
+          "frame": 6,
+          "scramble": "f5b94e8a1b1d28",
+          "alignment": "5a1d28",
+          "missing_mask": 4096
+        },
+        {
+          "frame": 6,
+          "scramble": "f5b94e8a1bd189",
+          "alignment": "a1d859",
+          "missing_mask": 32768
+        }
+      ]
+    },
+    {
+      "root": 24549,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 7,
+          "scramble": "1d84e46f040581",
+          "alignment": "820951",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 7,
+          "scramble": "1d84e46f040a58",
+          "alignment": "290a58",
+          "missing_mask": 16777736
+        },
+        {
+          "frame": 7,
+          "scramble": "1d84e46f045a18",
+          "alignment": "295a18",
+          "missing_mask": 65536
+        }
+      ]
+    },
+    {
+      "root": 18804,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 7,
+          "scramble": "87a1efa1f51a50",
+          "alignment": "21a50d",
+          "missing_mask": 64
+        },
+        {
+          "frame": 7,
+          "scramble": "87a1efa1f581a0",
+          "alignment": "d281a0",
+          "missing_mask": 2097152
+        },
+        {
+          "frame": 7,
+          "scramble": "87a1efa1f5981a",
+          "alignment": "1d928a",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 7,
+          "scramble": "87a1efa1f59a58",
+          "alignment": "2d95a8",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 24370,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 8,
+          "scramble": "2d04a0da73981a",
+          "alignment": "1d928a",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 8,
+          "scramble": "2d04a0da739a58",
+          "alignment": "2d95a8",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 22477,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 8,
+          "scramble": "5a1ac26f311a09",
+          "alignment": "2d1a09",
+          "missing_mask": 526368
+        },
+        {
+          "frame": 8,
+          "scramble": "5a1ac26f31a098",
+          "alignment": "2da098",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 16044,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 8,
+          "scramble": "81c8e5adf1b50d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 8,
+          "scramble": "81c8e5adf1b58d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 7449,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 8,
+          "scramble": "d3c02dca5a1a59",
+          "alignment": "0d1a59",
+          "missing_mask": 512
+        },
+        {
+          "frame": 8,
+          "scramble": "d3c02dca5a21a5",
+          "alignment": "02d15a",
+          "missing_mask": 64
+        }
+      ]
+    },
+    {
+      "root": 19174,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 8,
+          "scramble": "d9cba1cecd0a15",
+          "alignment": "920a15",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 8,
+          "scramble": "d9cba1cecdd0a5",
+          "alignment": "92d0a5",
+          "missing_mask": 128
+        }
+      ]
+    },
+    {
+      "root": 9106,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "090eba9a0b1ad2",
+          "alignment": "981ad2",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 9,
+          "scramble": "090eba9a0b2da0",
+          "alignment": "0982da",
+          "missing_mask": 33554432
+        }
+      ]
+    },
+    {
+      "root": 7859,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "2f506a45fe8501",
+          "alignment": "98501",
+          "missing_mask": 8454155
+        },
+        {
+          "frame": 9,
+          "scramble": "2f506a45fe8d01",
+          "alignment": "98d01",
+          "missing_mask": 264244
+        }
+      ]
+    },
+    {
+      "root": 11924,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "4340f1d7ec250d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 9,
+          "scramble": "4340f1d7ec258d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 8266,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "4fb9d793b41290",
+          "alignment": "951820",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 9,
+          "scramble": "4fb9d793b4290a",
+          "alignment": "58290a",
+          "missing_mask": 16777216
+        }
+      ]
+    },
+    {
+      "root": 18055,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "cbf9d79a49f52d",
+          "alignment": "52d",
+          "missing_mask": 1
+        },
+        {
+          "frame": 9,
+          "scramble": "cbf9d79a49f5ad",
+          "alignment": "5ad",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 29874,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "d34934785392d1",
+          "alignment": "a092d1",
+          "missing_mask": 4196368
+        },
+        {
+          "frame": 9,
+          "scramble": "d3493478539d18",
+          "alignment": "1a90d8",
+          "missing_mask": 536870912
+        },
+        {
+          "frame": 9,
+          "scramble": "d349347853d281",
+          "alignment": "a0d281",
+          "missing_mask": 2097152
+        }
+      ]
+    },
+    {
+      "root": 7226,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "e02c9b18c58a09",
+          "alignment": "0d81a9",
+          "missing_mask": 536870912
+        },
+        {
+          "frame": 9,
+          "scramble": "e02c9b18c5a092",
+          "alignment": "d1a092",
+          "missing_mask": 2048
+        }
+      ]
+    },
+    {
+      "root": 7185,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "e1a40cac1c0a18",
+          "alignment": "590a18",
+          "missing_mask": 268435456
+        },
+        {
+          "frame": 9,
+          "scramble": "e1a40cac1c0d1a",
+          "alignment": "590d1a",
+          "missing_mask": 512
+        },
+        {
+          "frame": 9,
+          "scramble": "e1a40cac1ca1d8",
+          "alignment": "9a1d85",
+          "missing_mask": 32768
+        },
+        {
+          "frame": 9,
+          "scramble": "e1a40cac1cd0a8",
+          "alignment": "90da58",
+          "missing_mask": 8388608
+        }
+      ]
+    },
+    {
+      "root": 26674,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "e871781de7ad29",
+          "alignment": "81ad29",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 9,
+          "scramble": "e871781de7d295",
+          "alignment": "81d295",
+          "missing_mask": 16384
+        }
+      ]
+    },
+    {
+      "root": 2961,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "ea0bce21641a50",
+          "alignment": "21a50d",
+          "missing_mask": 64
+        },
+        {
+          "frame": 9,
+          "scramble": "ea0bce216481a0",
+          "alignment": "d281a0",
+          "missing_mask": 2097152
+        },
+        {
+          "frame": 9,
+          "scramble": "ea0bce2164981a",
+          "alignment": "1d928a",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 9,
+          "scramble": "ea0bce21649a58",
+          "alignment": "2d95a8",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 28758,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "0f40185f465812",
+          "alignment": "095182",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 10,
+          "scramble": "0f40185f46a582",
+          "alignment": "90a582",
+          "missing_mask": 16777216
+        }
+      ]
+    },
+    {
+      "root": 6104,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "12f30e975f4505",
+          "alignment": "d05",
+          "missing_mask": 8
+        },
+        {
+          "frame": 10,
+          "scramble": "12f30e975f4585",
+          "alignment": "d85",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 4327,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "3710e2866001a5",
+          "alignment": "920a15",
+          "missing_mask": 1024
+        },
+        {
+          "frame": 10,
+          "scramble": "3710e286600a58",
+          "alignment": "290a58",
+          "missing_mask": 16777736
+        },
+        {
+          "frame": 10,
+          "scramble": "3710e2866081ad",
+          "alignment": "981ad2",
+          "missing_mask": 131072
+        },
+        {
+          "frame": 10,
+          "scramble": "3710e28660a58d",
+          "alignment": "9a58d2",
+          "missing_mask": 8192
+        }
+      ]
+    },
+    {
+      "root": 25078,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "71216396045182",
+          "alignment": "095182",
+          "missing_mask": 67108864
+        },
+        {
+          "frame": 10,
+          "scramble": "7121639604582d",
+          "alignment": "09582d",
+          "missing_mask": 4259841
+        }
+      ]
+    },
+    {
+      "root": 2221,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "7af10e3d3ecd0d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 10,
+          "scramble": "7af10e3d3ecd8d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 4255,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 11,
+          "scramble": "9ed6ae8bd22d10",
+          "alignment": "952d10",
+          "missing_mask": 256
+        },
+        {
+          "frame": 11,
+          "scramble": "9ed6ae8bd282d0",
+          "alignment": "9582d0",
+          "missing_mask": 4194304
+        }
+      ]
+    }
+  ],
+  "joins_sha256": "fe1a5a15c444d7582016d807fec3b67be82e09739e5bce4ebb2ee96272da0c1f",
+  "scope": "Whole-block symmetry deduplication only; position overlap is not measured."
+}

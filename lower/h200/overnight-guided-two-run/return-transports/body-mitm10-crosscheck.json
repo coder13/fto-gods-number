@@ -1,0 +1,152 @@
+{
+  "scope": "Exact edge and one-center-palette projection; no corners or opposite centers.",
+  "rows": [
+    {
+      "slice": 0,
+      "depth7": 1119,
+      "depth10": 1335467,
+      "matched": 1119
+    },
+    {
+      "slice": 1,
+      "depth7": 932,
+      "depth10": 1375278,
+      "matched": 932
+    },
+    {
+      "slice": 2,
+      "depth7": 719,
+      "depth10": 1129844,
+      "matched": 719
+    },
+    {
+      "slice": 3,
+      "depth7": 412,
+      "depth10": 1020155,
+      "matched": 412
+    },
+    {
+      "slice": 4,
+      "depth7": 803,
+      "depth10": 1105381,
+      "matched": 803
+    },
+    {
+      "slice": 5,
+      "depth7": 577,
+      "depth10": 1126400,
+      "matched": 577
+    },
+    {
+      "slice": 6,
+      "depth7": 579,
+      "depth10": 1263855,
+      "matched": 579
+    },
+    {
+      "slice": 7,
+      "depth7": 2163,
+      "depth10": 1555983,
+      "matched": 2163
+    },
+    {
+      "slice": 8,
+      "depth7": 472,
+      "depth10": 1154985,
+      "matched": 472
+    },
+    {
+      "slice": 9,
+      "depth7": 697,
+      "depth10": 1268507,
+      "matched": 697
+    },
+    {
+      "slice": 10,
+      "depth7": 3237,
+      "depth10": 1900530,
+      "matched": 3237
+    },
+    {
+      "slice": 11,
+      "depth7": 616,
+      "depth10": 1290060,
+      "matched": 616
+    },
+    {
+      "slice": 12,
+      "depth7": 2991,
+      "depth10": 1788780,
+      "matched": 2991
+    },
+    {
+      "slice": 13,
+      "depth7": 972,
+      "depth10": 1320490,
+      "matched": 972
+    },
+    {
+      "slice": 14,
+      "depth7": 1088,
+      "depth10": 1420435,
+      "matched": 1088
+    },
+    {
+      "slice": 15,
+      "depth7": 1643,
+      "depth10": 1555737,
+      "matched": 1643
+    },
+    {
+      "slice": 16,
+      "depth7": 672,
+      "depth10": 1309478,
+      "matched": 672
+    },
+    {
+      "slice": 17,
+      "depth7": 1496,
+      "depth10": 1449209,
+      "matched": 1496
+    },
+    {
+      "slice": 18,
+      "depth7": 834,
+      "depth10": 1331399,
+      "matched": 834
+    },
+    {
+      "slice": 19,
+      "depth7": 2587,
+      "depth10": 1767139,
+      "matched": 2587
+    },
+    {
+      "slice": 20,
+      "depth7": 858,
+      "depth10": 1387881,
+      "matched": 858
+    },
+    {
+      "slice": 21,
+      "depth7": 739,
+      "depth10": 1283018,
+      "matched": 739
+    },
+    {
+      "slice": 22,
+      "depth7": 624,
+      "depth10": 1183877,
+      "matched": 624
+    },
+    {
+      "slice": 23,
+      "depth7": 619,
+      "depth10": 1161890,
+      "matched": 619
+    }
+  ],
+  "depth7_sha256": "8b070861d701bc52ec487bf9bc90d64519a314e5e53c39f9aa590af0f4002418",
+  "depth10_sha256": "1f0672f56fad98e1208f2f75e64d9d69b4b48217b6d5e59c5d6831d886a18a64",
+  "seconds": 2.3058804590000364
+}

@@ -1,0 +1,159 @@
+{
+  "scope": "Archived indexed positive solutions and deterministic perturbed prefixes. Bounded DFS depths 15\u201318, CPU only. No global yield or A40 speedup. Gate order 0 baseline, 1 baseline-first, 2 joint-first.",
+  "bank_sha256": "a7cf81b51023470ec01e51d34912a747edc1e6c28ec5da93af291bdfb0581945",
+  "bundle_manifest_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "source_states": 12535,
+  "starts": 37605,
+  "exact_prefixes": 12535,
+  "controls": 128,
+  "known_suffix_checks": 130,
+  "prepare_seconds": 1.5099661250005738,
+  "table_setup_seconds": 8.10054641699935,
+  "benchmark_seconds": 16.56350383300014,
+  "total_seconds": 26.174016375000065,
+  "runs": [
+    {
+      "joint": false,
+      "order": 0,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.39781,
+      "cpu_seconds": 2.39451
+    },
+    {
+      "joint": true,
+      "order": 1,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 1.65761,
+      "cpu_seconds": 1.65664
+    },
+    {
+      "joint": true,
+      "order": 2,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 6983670,
+      "joint_checks": 2258165,
+      "extra_cuts": 1497185,
+      "seconds": 0.988254,
+      "cpu_seconds": 0.988253
+    },
+    {
+      "joint": true,
+      "order": 2,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 6983670,
+      "joint_checks": 2258165,
+      "extra_cuts": 1497185,
+      "seconds": 0.975178,
+      "cpu_seconds": 0.975179
+    },
+    {
+      "joint": true,
+      "order": 1,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 1.6309,
+      "cpu_seconds": 1.63052
+    },
+    {
+      "joint": false,
+      "order": 0,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.37277,
+      "cpu_seconds": 2.37276
+    },
+    {
+      "joint": false,
+      "order": 0,
+      "nodes": [
+        37605,
+        487306,
+        4094604,
+        1541976
+      ],
+      "baseline_checks": 23247722,
+      "joint_checks": 0,
+      "extra_cuts": 0,
+      "seconds": 2.78,
+      "cpu_seconds": 2.77988
+    },
+    {
+      "joint": true,
+      "order": 1,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 15736635,
+      "joint_checks": 428947,
+      "extra_cuts": 148772,
+      "seconds": 2.17498,
+      "cpu_seconds": 2.16539
+    },
+    {
+      "joint": true,
+      "order": 2,
+      "nodes": [
+        37605,
+        382356,
+        1838204,
+        1389388
+      ],
+      "baseline_checks": 6983670,
+      "joint_checks": 2258165,
+      "extra_cuts": 1497185,
+      "seconds": 1.31724,
+      "cpu_seconds": 1.31716
+    }
+  ],
+  "median_baseline_seconds": 2.39781,
+  "median_joint_seconds": 0.988254,
+  "median_speed_ratio": 2.426309430571493,
+  "order_median_seconds": {
+    "0": 2.39781,
+    "1": 1.65761,
+    "2": 0.988254
+  }
+}

@@ -1,0 +1,6 @@
+info: Fto/DiameterCertificate.lean:188:0: 'Fto.DiameterCertificate.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:189:0: 'Fto.DiameterCertificate.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/DiameterCertificate.lean:190:0: 'Fto.DiameterCertificate.smoke_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/FamilyCertificate.lean:72:0: 'Fto.FamilyCertificate.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Examples/Body1161.lean:105:0: 'Fto.Examples.Body1161.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (40 jobs).

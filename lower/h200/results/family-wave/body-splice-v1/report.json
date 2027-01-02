@@ -1,0 +1,41 @@
+{
+  "source_snapshot_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "known": 2020,
+  "sources": 256,
+  "source_selection": "sha256(splice-source-v1: + target id) ascending",
+  "setup_seconds": 0.18846533296164125,
+  "measurements": [
+    {
+      "max_segment": 3,
+      "unique": 4,
+      "incremental": 4,
+      "native_wall_seconds": 0.45743037504144013,
+      "native_cpu_seconds": 0.016949,
+      "verify_seconds": 0.0005045830039307475,
+      "new_per_native_and_verify_second": 8.734864918532146,
+      "native_summary": "sources 256 windows 16500 candidates 38219 body_matches 16509 novel_occurrences 9 unique 4"
+    },
+    {
+      "max_segment": 4,
+      "unique": 8,
+      "incremental": 4,
+      "native_wall_seconds": 0.03163033293094486,
+      "native_cpu_seconds": 0.024241,
+      "verify_seconds": 0.001047208090312779,
+      "new_per_native_and_verify_second": 122.40823131085322,
+      "native_summary": "sources 256 windows 21488 candidates 119620 body_matches 21516 novel_occurrences 25 unique 8"
+    },
+    {
+      "max_segment": 5,
+      "unique": 17,
+      "incremental": 9,
+      "native_wall_seconds": 0.2098974579712376,
+      "native_cpu_seconds": 0.192271,
+      "verify_seconds": 0.0011801660293713212,
+      "new_per_native_and_verify_second": 42.63834237576048,
+      "native_summary": "sources 256 windows 26220 candidates 452749 body_matches 26320 novel_occurrences 59 unique 17"
+    }
+  ],
+  "total_wall_seconds": 0.8957107499008998,
+  "scope": "One frozen body, sampled source scrambles. Native process is single-threaded at nice +10. Verification replays every result in both models on each width. Novelty is relative to the snapshot only; other global inventories are excluded. No whole-body or global coverage claim."
+}

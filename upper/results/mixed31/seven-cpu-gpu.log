@@ -1,0 +1,7 @@
+cd40d6760cdd49013d37f22b48ef6fa5e2f01416c315acdf7e330672b636a7f1  s2.c6
+cd40d6760cdd49013d37f22b48ef6fa5e2f01416c315acdf7e330672b636a7f1  s2.bothc6
+including paths containing a return of length 6 to 9
+matched 132710400 relative corners
+ring 2 keys [0,369600) budget 22 input 78183
+depth 6 covered 62969 open 15214 possible 885344292 cpu_checked 9 hits_replayed 62969 seconds 13.9776
+initial 78183 verified 62969 remaining 15214 lengths [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 286, 4079, 58586]

@@ -1,0 +1,9 @@
+{
+  "status": "unknown",
+  "limit": 15,
+  "timeout_seconds": 45,
+  "partition_orbits": 698,
+  "selected_orbits": 0,
+  "representatives": [],
+  "scope": "Two-move access to selected side-partition orbits only. Every selected orbit still needs a full-state <=21 proof."
+}

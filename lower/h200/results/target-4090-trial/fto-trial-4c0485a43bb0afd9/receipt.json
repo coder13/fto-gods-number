@@ -1,0 +1,37 @@
+{
+  "name": "fto-trial-4c0485a43bb0afd9",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rate": "0.89",
+  "created": "2027-01-01T17:47:20.992038+00:00",
+  "stopAt": "2027-01-01T17:48:50.992038+00:00",
+  "watchdog": "2027-01-01T17:48:35.992038+00:00",
+  "payload_sha256": "b46cd04032847afce7fe7ad84650f8cd0ef3fe1a04f74aad3f55f212cd106b25",
+  "reserved_total_usd": "0.255",
+  "id": "z71s3ayx3vf7vz",
+  "device": "NVIDIA GeForce RTX 4090\nBuild cuda_12.8.r12.8/compiler.35583870_0",
+  "upload_s": 40.45136829100011,
+  "report": {
+    "compile_s": 2.674763413029723,
+    "runs": [
+      {
+        "wall_s": 0.6281831429805607,
+        "device": "kernel_ms 108.734",
+        "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+      },
+      {
+        "wall_s": 0.429672957980074,
+        "device": "kernel_ms 99.585",
+        "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+      },
+      {
+        "wall_s": 0.4013462959555909,
+        "device": "kernel_ms 99.757",
+        "sha256": "7d5b2c2f6adf075d917ba534d373f482ae23b274b07e38185a73bec751a1bf8e"
+      }
+    ],
+    "scope": "Fixed-prefix bounded search only; repeated scans add no coverage."
+  },
+  "benchmark_rc": 0,
+  "deleted_verified": true,
+  "elapsed_s": 50.54202029099906
+}

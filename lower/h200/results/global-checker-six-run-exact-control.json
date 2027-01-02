@@ -1,0 +1,29 @@
+{
+  "setup_seconds": 8.39,
+  "total_seconds": 12.029,
+  "controls": [
+    {
+      "budget": 4,
+      "frame": 3,
+      "corners": 1,
+      "stats": {
+        "processed": 6,
+        "priced_products": 6,
+        "complete": true
+      },
+      "bfs_states": 37665
+    },
+    {
+      "budget": 3,
+      "frame": 7,
+      "corners": 1,
+      "stats": {
+        "processed": 8,
+        "priced_products": 8,
+        "complete": true
+      },
+      "bfs_states": 2913
+    }
+  ],
+  "scope": "Complete only for the shallow planted bodies. The full selected bodies exceed the tuple cap; no six-run distance exclusions are claimed."
+}

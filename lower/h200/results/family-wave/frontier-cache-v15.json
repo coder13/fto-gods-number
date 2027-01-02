@@ -1,0 +1,52 @@
+{
+  "scope": "Local token generation only. Snapshot is temporary and trusted by digest. No GPU or coverage gain measured.",
+  "compile_s": 3.024730333010666,
+  "snapshot_bytes": 175587544,
+  "snapshot_sha256": "0bd71588abac115cad68c274426027f44b9ba6a2416289784bf46e1f2e2125b3",
+  "ids": [
+    223564,
+    341135
+  ],
+  "runs": [
+    {
+      "mode": "make",
+      "startup_s": 11.507278625038452,
+      "request_s": 2.6840890829917043,
+      "hash_s": 0,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "mode": "load",
+      "startup_s": 2.1362642920576036,
+      "request_s": 2.5077044588979334,
+      "hash_s": 0.08129579201340675,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "mode": "fresh",
+      "startup_s": 9.869081583921798,
+      "request_s": 2.6820620000362396,
+      "hash_s": 0,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "mode": "load",
+      "startup_s": 2.146710625034757,
+      "request_s": 3.2209855830296874,
+      "hash_s": 0.21770870895124972,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    }
+  ]
+}

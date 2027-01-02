@@ -1,0 +1,59 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -182,7 +182,37 @@
+     return L((__uint128_t(hash)*blocks)>>64);
+ #endif
+ }
++// The first edge selects one of the twelve frames. Pack the next
++// two expected labels and the frame number into three kernel arguments.
++// Every surviving prefix is still compared against the complete row.
++struct GoalIndex { L second, third, frame; };
++GoalIndex indexGoals(const Model& model) {
++    GoalIndex index{};
++    U seen=0;
++    for (U i=0; i<12; ++i) {
++        const Row& row=model.frame[i];
++        U first=row.a[0];
++        check(first<12 && row.a[1]<12 && row.a[2]<12,"goal edge label");
++        check(!(seen & (1u<<first)),"duplicate first edge");
++        seen|=1u<<first;
++        index.second|=L(row.a[1])<<(4*first);
++        index.third|=L(row.a[2])<<(4*first);
++        index.frame|=L(i)<<(4*first);
++    }
++    return index;
++}
++HD int directGoal(const Model& model, const GoalIndex& index, const Row& row) {
++    if (row.a[0]>=12) return -1;
++    const U shift=4*row.a[0];
++    const U bad=(row.a[1]^U(index.second>>shift))|(row.a[2]^U(index.third>>shift));
++    if (bad&15) return -1;
++    const U f=U(index.frame>>shift)&15;
++    for (U i=0; i<36; ++i)
++        if (model.frame[f].a[i]!=row.a[i]) return -1;
++    return int(f);
++}
+ struct Tables {
++    GoalIndex goals;
+     const Model* t;
+     Map map;
+     Filter f[MAX_R+1];
+@@ -250,7 +280,7 @@
+         L h=key(*t.t,t.map,n.s);
+         for (U k=d+1; k<=radius; ++k) bloom(t.f[k],h,true);
+     } else {
+-        if (goal(*t.t,n.s)>=0) hits[reserve(&count->hits)]=n;
++        if (directGoal(*t.t,t.goals,n.s)>=0) hits[reserve(&count->hits)]=n;
+         if (r && r<=radius && !bloom(t.f[r],key(*t.t,t.map,n.s),false)) return;
+     }
+     if (r) next[reserve(&count->kept)]=n;
+@@ -284,6 +314,9 @@
+     L seen[MAX_D+1]{}, found=0;
+     Index index;
+     void setup(bool fast) {
++        tables.goals=indexGoals(model);
++        for (U i=0; i<12; ++i)
++            check(directGoal(model,tables.goals,model.frame[i])==int(i),"direct goal lookup");
+         for (U i=0; i<12; ++i) check(goal(model,model.frame[i])==int(i),"frame lookup");
+         if (fast) {
+             index.build(model);

@@ -1,0 +1,87 @@
+{
+  "scope": "Local CPU source generation only; shared verified frontier, two pinned sources. Request includes file writes. No GPU or coverage measurement.",
+  "builds": {
+    "scalar": 2.6902864999999565,
+    "buffered": 2.673376167000015,
+    "mapped": 2.6655412500001603
+  },
+  "seed": {
+    "mode": "scalar",
+    "startup_s": 10.541964750000034,
+    "request_s": 1.8791596250000566,
+    "hash_s": 0.14267116699988946,
+    "hashes": [
+      "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+      "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+    ]
+  },
+  "snapshot_sha256": "0bd71588abac115cad68c274426027f44b9ba6a2416289784bf46e1f2e2125b3",
+  "runs": [
+    {
+      "round": 0,
+      "mode": "scalar",
+      "startup_s": 1.7714214159998392,
+      "request_s": 1.87237058300002,
+      "hash_s": 0.14095754100003433,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "round": 0,
+      "mode": "buffered",
+      "startup_s": 1.9080052500000875,
+      "request_s": 1.5987681249998786,
+      "hash_s": 0.14533354099989992,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "round": 0,
+      "mode": "mapped",
+      "startup_s": 2.254426459000115,
+      "request_s": 0.8095701250001639,
+      "hash_s": 0.13990325000008852,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "round": 1,
+      "mode": "mapped",
+      "startup_s": 1.796486332999848,
+      "request_s": 0.7971843749999152,
+      "hash_s": 0.14070833400000993,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "round": 1,
+      "mode": "buffered",
+      "startup_s": 1.7816697499999918,
+      "request_s": 1.5888147500002106,
+      "hash_s": 0.14206204200013417,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    },
+    {
+      "round": 1,
+      "mode": "scalar",
+      "startup_s": 1.9100511659999029,
+      "request_s": 1.772701791000145,
+      "hash_s": 0.1423399170000721,
+      "hashes": [
+        "5909f27c293cbf59035c533c01a4e75b36525606a8d3d5761e4b1aac9319befa",
+        "98ca2dd4499162f36c4bf9037cc55210d0993fe82b6732fbde43f13921e1d743"
+      ]
+    }
+  ]
+}

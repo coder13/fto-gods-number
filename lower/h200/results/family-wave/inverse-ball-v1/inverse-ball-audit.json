@@ -1,0 +1,7 @@
+{
+  "words": 4,
+  "checks": 400,
+  "ball_size": 933088,
+  "scope": "Sampled dual-model witness replays; the native product identity applies to all enumerated A actions.",
+  "provenance_sha256": "8d742fb716b9290d094655b894d9a27aadb3e46d81df0d98a632442cb6103818"
+}

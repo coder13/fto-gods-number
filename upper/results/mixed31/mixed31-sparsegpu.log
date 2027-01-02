@@ -1,0 +1,5 @@
+device NVIDIA GeForce RTX 3050 sm 86
+stride 0 cache queries 0 trials 9 seconds 3.68727 cornersPerSecond 6.49863e+07
+first stride 0 cache queries 0 trials 9 seconds 0.870478 cornersPerSecond 2.75276e+08
+sparse stride 0 cache queries 0 trials 9 seconds 0.839271 cornersPerSecond 2.85512e+08
+allocated 833061864 corners 26624640 mismatches 0

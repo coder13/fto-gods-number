@@ -1,0 +1,10 @@
+{
+  "rules": 272,
+  "distinct_actions": 57,
+  "bridge_lengths": [
+    0,
+    1,
+    2
+  ],
+  "scope": "All guarded four-turn words of the pinned grammar; equality is on labelled sites."
+}

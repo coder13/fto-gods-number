@@ -1,0 +1,11 @@
+{
+  "scope": "Physical transport and inverse replay of selected center-fiber routes, with unrestricted edges and corners. No full source fiber has been solved.",
+  "targets_replayed": 864,
+  "symmetries_checked": 576,
+  "source_fibers": 616,
+  "tail_cost_histogram": {
+    "0": 368,
+    "2": 496
+  },
+  "seconds": 0.14492095899913693
+}

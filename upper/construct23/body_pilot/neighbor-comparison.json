@@ -1,0 +1,90 @@
+{
+  "neighbor6576": {
+    "result": {
+      "source_rows": 11520,
+      "target_corners": 11520,
+      "covered": 4770,
+      "missing": 6750,
+      "valid_offers": 4770,
+      "lengths": {
+        "18": 2,
+        "19": 9,
+        "20": 35,
+        "21": 182,
+        "22": 1082,
+        "23": 3460
+      },
+      "seconds": 0.884,
+      "scope": "Incremental transfer only, excludes source-body construction; no complete-family credit unless all corners covered."
+    },
+    "words_sha256": "8b41808d7b22f91d75c6ffafe3b69ccfc32d40ed2f0c71362625eb4071f5179b",
+    "provenance_sha256": "025ec250a79e5a7036d647c8f4dfa103b91994c16a9fd0f3637c47068b765e83"
+  },
+  "neighbor6576-wide": {
+    "result": {
+      "source_rows": 11520,
+      "target_corners": 11520,
+      "covered": 4770,
+      "missing": 6750,
+      "valid_offers": 4770,
+      "lengths": {
+        "18": 2,
+        "19": 9,
+        "20": 35,
+        "21": 182,
+        "22": 1082,
+        "23": 3460
+      },
+      "seconds": 0.878,
+      "scope": "Incremental transfer only, excludes source-body construction; no complete-family credit unless all corners covered."
+    },
+    "words_sha256": "8b41808d7b22f91d75c6ffafe3b69ccfc32d40ed2f0c71362625eb4071f5179b",
+    "provenance_sha256": "025ec250a79e5a7036d647c8f4dfa103b91994c16a9fd0f3637c47068b765e83"
+  },
+  "neighbor6576-prefix4": {
+    "result": {
+      "prefix_ball_depth": 4,
+      "prefix_ball_states": 37665,
+      "source_rows": 11520,
+      "target_corners": 11520,
+      "covered": 4770,
+      "missing": 6750,
+      "valid_offers": 4770,
+      "lengths": {
+        "18": 2,
+        "19": 9,
+        "20": 35,
+        "21": 182,
+        "22": 1082,
+        "23": 3460
+      },
+      "seconds": 1.227,
+      "scope": "Incremental transfer only, excludes source-body construction; no complete-family credit unless all corners covered."
+    },
+    "words_sha256": "8b41808d7b22f91d75c6ffafe3b69ccfc32d40ed2f0c71362625eb4071f5179b",
+    "provenance_sha256": "025ec250a79e5a7036d647c8f4dfa103b91994c16a9fd0f3637c47068b765e83"
+  },
+  "neighbor6576-prefix5": {
+    "result": {
+      "prefix_ball_depth": 5,
+      "prefix_ball_states": 486001,
+      "source_rows": 11520,
+      "target_corners": 11520,
+      "covered": 4771,
+      "missing": 6749,
+      "valid_offers": 4771,
+      "lengths": {
+        "18": 2,
+        "19": 9,
+        "20": 35,
+        "21": 182,
+        "22": 1082,
+        "23": 3461
+      },
+      "seconds": 2.297,
+      "scope": "Incremental transfer only, excludes source-body construction; no complete-family credit unless all corners covered."
+    },
+    "words_sha256": "5bf9592b649af17ac962abb96a038dbf7e6675efd9de7c12843416faabdf48c4",
+    "provenance_sha256": "a7c4a54404cf2e373dcab61da858d5d56fe7523837dd94960f221d7f30e58075"
+  }
+}

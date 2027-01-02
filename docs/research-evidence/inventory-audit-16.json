@@ -1,0 +1,318 @@
+{
+  "rounds": 16,
+  "free_edge_classes": 414834,
+  "initial_reserved_free": 8978,
+  "base_fresh_credit": 113128,
+  "base_or_control_free": 115557,
+  "credited_free_edges": 405856,
+  "free_outside_credit": 8978,
+  "free_outside_initial_base_and_credit": 0,
+  "per_round": [
+    {
+      "round": 1,
+      "base_new": 7606,
+      "depths": [
+        {
+          "candidate_free_edges": 57171,
+          "reserved_initial_or_base": 17133,
+          "previously_credited": 0,
+          "new": 40038
+        },
+        {
+          "candidate_free_edges": 317827,
+          "reserved_initial_or_base": 94144,
+          "previously_credited": 40038,
+          "new": 183645
+        }
+      ],
+      "cumulative_credit": 231289
+    },
+    {
+      "round": 2,
+      "base_new": 7548,
+      "depths": [
+        {
+          "candidate_free_edges": 56907,
+          "reserved_initial_or_base": 17450,
+          "previously_credited": 29831,
+          "new": 9626
+        },
+        {
+          "candidate_free_edges": 315202,
+          "reserved_initial_or_base": 93803,
+          "previously_credited": 178372,
+          "new": 43027
+        }
+      ],
+      "cumulative_credit": 291490
+    },
+    {
+      "round": 3,
+      "base_new": 7478,
+      "depths": [
+        {
+          "candidate_free_edges": 57202,
+          "reserved_initial_or_base": 16708,
+          "previously_credited": 38332,
+          "new": 2162
+        },
+        {
+          "candidate_free_edges": 317919,
+          "reserved_initial_or_base": 93504,
+          "previously_credited": 214129,
+          "new": 10286
+        }
+      ],
+      "cumulative_credit": 311416
+    },
+    {
+      "round": 4,
+      "base_new": 7431,
+      "depths": [
+        {
+          "candidate_free_edges": 57215,
+          "reserved_initial_or_base": 16830,
+          "previously_credited": 39796,
+          "new": 589
+        },
+        {
+          "candidate_free_edges": 317728,
+          "reserved_initial_or_base": 93481,
+          "previously_credited": 221703,
+          "new": 2544
+        }
+      ],
+      "cumulative_credit": 321980
+    },
+    {
+      "round": 5,
+      "base_new": 7366,
+      "depths": [
+        {
+          "candidate_free_edges": 57164,
+          "reserved_initial_or_base": 16943,
+          "previously_credited": 40108,
+          "new": 113
+        },
+        {
+          "candidate_free_edges": 317693,
+          "reserved_initial_or_base": 93696,
+          "previously_credited": 223469,
+          "new": 528
+        }
+      ],
+      "cumulative_credit": 329987
+    },
+    {
+      "round": 6,
+      "base_new": 7263,
+      "depths": [
+        {
+          "candidate_free_edges": 57158,
+          "reserved_initial_or_base": 17112,
+          "previously_credited": 40022,
+          "new": 24
+        },
+        {
+          "candidate_free_edges": 317090,
+          "reserved_initial_or_base": 93920,
+          "previously_credited": 223062,
+          "new": 108
+        }
+      ],
+      "cumulative_credit": 337382
+    },
+    {
+      "round": 7,
+      "base_new": 7195,
+      "depths": [
+        {
+          "candidate_free_edges": 57364,
+          "reserved_initial_or_base": 17179,
+          "previously_credited": 40181,
+          "new": 4
+        },
+        {
+          "candidate_free_edges": 318610,
+          "reserved_initial_or_base": 94406,
+          "previously_credited": 224179,
+          "new": 25
+        }
+      ],
+      "cumulative_credit": 344606
+    },
+    {
+      "round": 8,
+      "base_new": 7073,
+      "depths": [
+        {
+          "candidate_free_edges": 57322,
+          "reserved_initial_or_base": 17650,
+          "previously_credited": 39672,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 318922,
+          "reserved_initial_or_base": 94799,
+          "previously_credited": 224116,
+          "new": 7
+        }
+      ],
+      "cumulative_credit": 351686
+    },
+    {
+      "round": 9,
+      "base_new": 7120,
+      "depths": [
+        {
+          "candidate_free_edges": 57316,
+          "reserved_initial_or_base": 16892,
+          "previously_credited": 40424,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 319123,
+          "reserved_initial_or_base": 94014,
+          "previously_credited": 225107,
+          "new": 2
+        }
+      ],
+      "cumulative_credit": 358808
+    },
+    {
+      "round": 10,
+      "base_new": 6977,
+      "depths": [
+        {
+          "candidate_free_edges": 57473,
+          "reserved_initial_or_base": 17435,
+          "previously_credited": 40038,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 319082,
+          "reserved_initial_or_base": 94536,
+          "previously_credited": 224546,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 365785
+    },
+    {
+      "round": 11,
+      "base_new": 6812,
+      "depths": [
+        {
+          "candidate_free_edges": 56455,
+          "reserved_initial_or_base": 16702,
+          "previously_credited": 39753,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 316366,
+          "reserved_initial_or_base": 93374,
+          "previously_credited": 222992,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 372597
+    },
+    {
+      "round": 12,
+      "base_new": 6803,
+      "depths": [
+        {
+          "candidate_free_edges": 56840,
+          "reserved_initial_or_base": 17138,
+          "previously_credited": 39702,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 316323,
+          "reserved_initial_or_base": 93814,
+          "previously_credited": 222509,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 379400
+    },
+    {
+      "round": 13,
+      "base_new": 6706,
+      "depths": [
+        {
+          "candidate_free_edges": 56500,
+          "reserved_initial_or_base": 16448,
+          "previously_credited": 40052,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 317233,
+          "reserved_initial_or_base": 93247,
+          "previously_credited": 223986,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 386106
+    },
+    {
+      "round": 14,
+      "base_new": 6614,
+      "depths": [
+        {
+          "candidate_free_edges": 56796,
+          "reserved_initial_or_base": 16904,
+          "previously_credited": 39892,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 317642,
+          "reserved_initial_or_base": 93744,
+          "previously_credited": 223898,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 392720
+    },
+    {
+      "round": 15,
+      "base_new": 6624,
+      "depths": [
+        {
+          "candidate_free_edges": 56941,
+          "reserved_initial_or_base": 16997,
+          "previously_credited": 39944,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 316410,
+          "reserved_initial_or_base": 93426,
+          "previously_credited": 222984,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 399344
+    },
+    {
+      "round": 16,
+      "base_new": 6512,
+      "depths": [
+        {
+          "candidate_free_edges": 56988,
+          "reserved_initial_or_base": 17060,
+          "previously_credited": 39928,
+          "new": 0
+        },
+        {
+          "candidate_free_edges": 317922,
+          "reserved_initial_or_base": 93793,
+          "previously_credited": 224129,
+          "new": 0
+        }
+      ],
+      "cumulative_credit": 405856
+    }
+  ],
+  "elapsed_seconds": 162.5603437079999,
+  "scope": "Exact edge-class inventory for this source ledger. Extension candidates exclude all base/control and initially reserved edges. Counts do not certify full-state coverage."
+}

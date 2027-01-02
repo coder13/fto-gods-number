@@ -1,0 +1,8 @@
+{
+  "checked": {
+    "transfer193": 66,
+    "trace193": 649,
+    "trace-next193": 85
+  },
+  "scope": "Python mirror and dual replay of reduced trace solutions; Lean reducer soundness is proved separately."
+}

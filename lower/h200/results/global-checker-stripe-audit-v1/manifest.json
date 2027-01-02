@@ -1,0 +1,27 @@
+{
+  "scope": "Frozen review inventory only. Packed and full-family entries rely on the review certificates; direct witnesses independently replayed.",
+  "direct_count": 11446,
+  "source_sha256": {
+    "firstpass.tsv": "4892500317d6042fb2f52584f8e1c18e44dd5a57651a43abedbeeb703e70cb66",
+    "retry-snapshot.tsv": "433a655cf9e0872f7e23750e4b063b5bb21b4c10b6c62862ec9e7c8cb5c45d20",
+    "timeout-solutions.tsv": "6bf488313f989680e08597afd8232562176ce1a97dd9b189d8b9dbd805f527fc"
+  },
+  "packed_members": {
+    "syms": "2348f4322aa992fecb220dfa65607042fb74c5eda02a883b8b425fff8b1ca3e2",
+    "roots": "fb5e6f75fc2ff2e5abcd04f76ed7ae20fa431da6722f9f2dbde2333a5c694b67",
+    "A428": "47ec82edfd5f30640ed99e7aa7e650d2fcc72c89e4998a36401d5bb2839cea9c",
+    "trit1": "8efd59be293bd2d5ce61690c03d266059e922b16404e48f5815a21713b68185a",
+    "core0": "1050eec7dd532a6a02306e0c1d46f5bbabad2f12fe389fe606c9fee6508cb672",
+    "core1": "428743fec638310526b97772cbbc1a7a7f2036b3fd47b0b58f1fb2ec5ca7dea4",
+    "home": "2b8816fe887738ca2aabe236121aa97b58417f88473b04fe1207fca92445b7fd",
+    "full82": "ad871a1354a9d65bd48691bb08fca9eea5319b0fe7196f1dd71349e123ec79a1"
+  },
+  "sha256": {
+    "packed-input.tar.gz": "57565f45f94cb9e9bd9db7e9cb6b8d47c22c238b234ba16c57571f4575b4008f",
+    "direct.tsv.gz": "183a430e84d110c0a9d5cf26229612883be30214ed27b9242b8b7d4b247ab775",
+    "repeat-plan.json": "d3d4b5b83185f47245c4ce079bdb438af8f809a10fa36b3e0ce2855263cbd649",
+    "repeat-bodies.bin": "c09f3b9c8a8964e999bd4bc0bdb3739f12470fa865096be949eb0a5968ca7c59",
+    "repeat.tsv.gz": "7349c63cf97ca2eb586103f7d1a1a3e898a59f375db1e2905d042a544c5750fe",
+    "repeat-report.json": "988ae93d48a9554804a64168196d2aae8922f70c5df767ccd5c8ddbd85fc362e"
+  }
+}

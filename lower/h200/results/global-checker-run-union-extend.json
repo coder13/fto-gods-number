@@ -1,0 +1,38 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "inputs": {
+    "global-checker-run-excess.json": "9128ef7dd674522ccaaad7fae909ea3c95483c6bd9e51b81fe0c8acdac572cea",
+    "global-checker-run-union.json": "b9b789fd9c933155c2c1be52a828a66c0a8ca3c878d00f05f63276d832d58c7b"
+  },
+  "rows": [
+    {
+      "budget": 21,
+      "base": 27357405057626946720948,
+      "score10_pieces": [
+        71996447366009812156416,
+        59351705363484455731200,
+        29521610060532578254848,
+        9354461391933865869312,
+        1590433718981279477760
+      ],
+      "upper": 199172062958568938210484,
+      "percent": 52.845139546588186,
+      "complement_lower": 177725537591769621789516
+    },
+    {
+      "budget": 23,
+      "base": 306797318221770752580132,
+      "score10_pieces": [
+        1760703521268330016014336,
+        1288787654793341813391360,
+        480443445093758454202368,
+        86863840756844054593536,
+        3621896558899168407552
+      ],
+      "upper": 3927217676692944259189284,
+      "percent": 1041.9853219968759,
+      "complement_lower": 0
+    }
+  ],
+  "scope": "Union of unrestricted <=5 runs and score k+sum(max(0,d_i-3)) <=10. Counts normalized tuples per excess bucket; residual cross-bucket overlap can only loosen the upper bound."
+}

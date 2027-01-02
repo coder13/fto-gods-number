@@ -1,0 +1,52 @@
+{
+  "scope": "Solved named centres, one shared trace-normal conjugator of length <=2, one edge-only and one corner-only bank loop, both fixing centre colours at the intermediate state. Distinct visible corner/edge pairs, fixed frame; no alignment or symmetry expansion.",
+  "input_sha256": {
+    "edge_kernel_short.json": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+    "results/family-wave/corner-kernel-v5/generators.tsv": "e2603da38133ac4a1c86bc843302c274665f374864618bbf098b74373f797cb1"
+  },
+  "conjugators": 225,
+  "baseline_unconjugated": 239653,
+  "distinct_pairs": 691721,
+  "additional": 452068,
+  "products_with_multiplicity": 1377555,
+  "duplicate_products": 685834,
+  "cost_histogram": {
+    "0": 1,
+    "8": 40,
+    "9": 88,
+    "10": 36,
+    "11": 108,
+    "12": 1812,
+    "13": 102,
+    "14": 17298,
+    "15": 18,
+    "16": 136354,
+    "17": 640,
+    "18": 1152,
+    "19": 4416,
+    "20": 21024,
+    "21": 55248,
+    "22": 56064,
+    "23": 397320
+  },
+  "fixed_center_fibre": 2759049216000,
+  "holes": 2759048524279,
+  "fraction": 2.5070991702092205e-07,
+  "conjugators_by_length": {
+    "0": {
+      "count": 1,
+      "products": 239653
+    },
+    "1": {
+      "count": 16,
+      "products": 612696
+    },
+    "2": {
+      "count": 208,
+      "products": 525206
+    }
+  },
+  "dual_replayed_samples": 35,
+  "seconds": 5.554,
+  "sample_sha256": "127bb9c2d68da51aaecb3af214af83e428db9d94a4de4307d5b6acf9d58633cc"
+}

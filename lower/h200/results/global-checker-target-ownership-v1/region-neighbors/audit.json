@@ -1,0 +1,20 @@
+{
+  "verified_classes": 608,
+  "inside": 64,
+  "outside": 544,
+  "seed_classes": 64,
+  "seed_overlap": 64,
+  "explicit_prior_classes": 4906,
+  "explicit_prior_overlap": 0,
+  "fresh_vs_explicit_prior": 608,
+  "full_stabilizers": {
+    "1": 608
+  },
+  "raw_coloured_states": 350208,
+  "witness_lengths": {
+    "21": 1,
+    "22": 36,
+    "23": 571
+  },
+  "scope": "Exact union of supplied seeds and paths. Other historical inventories and global coverage are not included."
+}

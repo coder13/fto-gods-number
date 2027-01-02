@@ -1,0 +1,148 @@
+{
+  "checkerboard_layers": [
+    1,
+    8,
+    48,
+    288,
+    1728,
+    9896,
+    51808,
+    220111,
+    480467,
+    166276,
+    2457,
+    32
+  ],
+  "miss_histogram": {
+    "15": 24,
+    "17": 12,
+    "22": 12,
+    "27": 8,
+    "45": 6,
+    "48": 8,
+    "66": 8,
+    "83": 2,
+    "97": 1
+  },
+  "panel": {
+    "edge_ids_checked": 9072,
+    "distinct_ids": 8988,
+    "counts": {
+      "retained_capacity": 1289943424673280,
+      "all_slots": 1304970050004480,
+      "complete_credit": 126629346228480,
+      "misses": 2403345389718,
+      "retained_slices": 7683,
+      "singleton_slices": 7608,
+      "fully_singleton_lanes": 19,
+      "fully_singleton_misses": 542969598467,
+      "fully_singleton_incomplete_blocks": 284118117,
+      "lower_misses_unordered": 2228204820220,
+      "lower_misses_aligned": 2344920400682,
+      "lower_incomplete_blocks": 961191367,
+      "upper_singleton_misses": 2403345389718
+    },
+    "per_source": [
+      {
+        "source": 304980,
+        "device_s": 0.136031,
+        "partial_credit": 45624513830553,
+        "min_fresh_fraction_for_720h_device_only": 0.7526716061959976,
+        "half_census_usd_A40_if_all_slots_device_only": 156.35276630181775
+      },
+      {
+        "source": 321705,
+        "device_s": 0.204832,
+        "partial_credit": 76512581530098,
+        "min_fresh_fraction_for_720h_device_only": 0.6758196922800308,
+        "half_census_usd_A40_if_all_slots_device_only": 142.60907940851618
+      },
+      {
+        "source": 150535,
+        "device_s": 0.253372,
+        "partial_credit": 87499861567392,
+        "min_fresh_fraction_for_720h_device_only": 0.7309996106573419,
+        "half_census_usd_A40_if_all_slots_device_only": 154.2541517104514
+      },
+      {
+        "source": 52452,
+        "device_s": 0.277405,
+        "partial_credit": 99034886378861,
+        "min_fresh_fraction_for_720h_device_only": 0.7071181244496648,
+        "half_census_usd_A40_if_all_slots_device_only": 148.9815799088312
+      },
+      {
+        "source": 99670,
+        "device_s": 0.218691,
+        "partial_credit": 68556768388965,
+        "min_fresh_fraction_for_720h_device_only": 0.8052791687477862,
+        "half_census_usd_A40_if_all_slots_device_only": 167.3206801949267
+      },
+      {
+        "source": 328935,
+        "device_s": 0.352984,
+        "partial_credit": 118729890827670,
+        "min_fresh_fraction_for_720h_device_only": 0.7505175354432237,
+        "half_census_usd_A40_if_all_slots_device_only": 157.88110655563383
+      },
+      {
+        "source": 223564,
+        "device_s": 0.348051,
+        "partial_credit": 116307164532520,
+        "min_fresh_fraction_for_720h_device_only": 0.7554440583496383,
+        "half_census_usd_A40_if_all_slots_device_only": 158.4191958339745
+      },
+      {
+        "source": 341135,
+        "device_s": 0.37165,
+        "partial_credit": 123458439195080,
+        "min_fresh_fraction_for_720h_device_only": 0.7599398993425207,
+        "half_census_usd_A40_if_all_slots_device_only": 159.86861327828586
+      },
+      {
+        "source": 106284,
+        "device_s": 0.372819,
+        "partial_credit": 104023181471307,
+        "min_fresh_fraction_for_720h_device_only": 0.9047608439757168,
+        "half_census_usd_A40_if_all_slots_device_only": 186.18412100115037
+      },
+      {
+        "source": 262063,
+        "device_s": 0.528256,
+        "partial_credit": 144240004696513,
+        "min_fresh_fraction_for_720h_device_only": 0.9245376522049213,
+        "half_census_usd_A40_if_all_slots_device_only": 195.10939191549625
+      },
+      {
+        "source": 394881,
+        "device_s": 0.498837,
+        "partial_credit": 150163159350348,
+        "min_fresh_fraction_for_720h_device_only": 0.8386121566515157,
+        "half_census_usd_A40_if_all_slots_device_only": 176.42183102872235
+      },
+      {
+        "source": 44438,
+        "device_s": 0.485579,
+        "partial_credit": 153389627514255,
+        "min_fresh_fraction_for_720h_device_only": 0.7991527450774963,
+        "half_census_usd_A40_if_all_slots_device_only": 166.01756886537612
+      }
+    ],
+    "singleton_miss_share_of_reported_at_least": 0.9271263422031278,
+    "partial_credit": 1287540079283562,
+    "partial_credit_volume_days": 127.50530549008175,
+    "device_s": 4.048507,
+    "partial_credit_budget_s": 5.100289933038009,
+    "all_slots_budget_s": 5.1693346995904506,
+    "repair_s_if_serial_and_all_slots": 1.1208276995904507,
+    "min_repairs_per_s_if_serial_and_all_slots": 1987999423135.406,
+    "half_census_usd_A40_if_all_slots_device_only": 166.34691633879447,
+    "min_half_census_usd_A40_among_individual_lists": 142.60907940851618
+  },
+  "comparison": {
+    "common_overhead_break_even_ms": 1.9391874999999972,
+    "device_cost_ratio_4090_to_pro": 0.8775540809057851,
+    "warm_wall_cost_ratio_4090_to_pro": 1.599869557864704,
+    "min_rate_ratio_4090_to_pro": 1.56140350877193
+  }
+}

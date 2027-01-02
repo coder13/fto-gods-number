@@ -1,0 +1,193 @@
+{
+  "scope": "CPU replay, queue and exact full-site dedup on frozen positive rows. Archive parsing excluded; cold totals include compilation. Warm cycles reuse the Python verifier but launch the native verifier anew. No GPU or new coverage.",
+  "archive_sha256": "7349c63cf97ca2eb586103f7d1a1a3e898a59f375db1e2905d042a544c5750fe",
+  "rows": 10261,
+  "unique_states": 10261,
+  "union_sha256": "9d0a95cf33b3759ae2c72239641d93193d7adb73306bd06ca8a1cf416e313ab2",
+  "runs": [
+    {
+      "variant": "scalar",
+      "pass_index": 0,
+      "setup_seconds": 0.566857166999398,
+      "enqueue_seconds": 0.011120667000795947,
+      "verify_seconds": 0.21235029099989333,
+      "dedup_seconds": 0.002840334000211442,
+      "cycle_seconds": 0.22631129200090072,
+      "cold_total_seconds": 0.7931720419983321
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.00980379100292339,
+      "verify_seconds": 0.009619499996915692,
+      "dedup_seconds": 0.0027997090001008473,
+      "cycle_seconds": 0.02222299999993993,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.00984233299823245,
+      "verify_seconds": 0.01007312499859836,
+      "dedup_seconds": 0.002883875000406988,
+      "cycle_seconds": 0.022799332997237798,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 0,
+      "setup_seconds": 0.4818499159991916,
+      "enqueue_seconds": 0.010208499999862397,
+      "verify_seconds": 0.14069870800085482,
+      "dedup_seconds": 0.0027543750002223533,
+      "cycle_seconds": 0.15366158300093957,
+      "cold_total_seconds": 0.6355154580014641
+    },
+    {
+      "variant": "simd",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.009966042001906317,
+      "verify_seconds": 0.004999332999432227,
+      "dedup_seconds": 0.0027126249988214113,
+      "cycle_seconds": 0.017678000000159955,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.00991779099786072,
+      "verify_seconds": 0.005008416999771725,
+      "dedup_seconds": 0.0026560000005702022,
+      "cycle_seconds": 0.017582207998202648,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 0,
+      "setup_seconds": 0.4848372080014087,
+      "enqueue_seconds": 0.010162542002944974,
+      "verify_seconds": 0.145061249997525,
+      "dedup_seconds": 0.002702833000512328,
+      "cycle_seconds": 0.1579266250009823,
+      "cold_total_seconds": 0.6427677079991554
+    },
+    {
+      "variant": "simd",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.009791582997422665,
+      "verify_seconds": 0.005162750003364636,
+      "dedup_seconds": 0.002666124997631414,
+      "cycle_seconds": 0.017620457998418715,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.009887666998110944,
+      "verify_seconds": 0.004938083002343774,
+      "dedup_seconds": 0.002724458998272894,
+      "cycle_seconds": 0.017550208998727612,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 0,
+      "setup_seconds": 0.5727226250019157,
+      "enqueue_seconds": 0.010050082997622667,
+      "verify_seconds": 0.1495242920027522,
+      "dedup_seconds": 0.0034137080001528375,
+      "cycle_seconds": 0.1629880830005277,
+      "cold_total_seconds": 0.7357144160014286
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.009948457998689264,
+      "verify_seconds": 0.010591958001896273,
+      "dedup_seconds": 0.004646042001695605,
+      "cycle_seconds": 0.025186458002281142,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.013941917000920512,
+      "verify_seconds": 0.01023216700195917,
+      "dedup_seconds": 0.002774290998786455,
+      "cycle_seconds": 0.026948375001666136,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 0,
+      "setup_seconds": 0.5734437919963966,
+      "enqueue_seconds": 0.010489833999599796,
+      "verify_seconds": 0.14533962499990594,
+      "dedup_seconds": 0.0027202079982089344,
+      "cycle_seconds": 0.15854966699771467,
+      "cold_total_seconds": 0.7319976249964384
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.009799874998861924,
+      "verify_seconds": 0.009329874999821186,
+      "dedup_seconds": 0.0027147080036229454,
+      "cycle_seconds": 0.021844458002306055,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "scalar",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.00992933299858123,
+      "verify_seconds": 0.00994087500293972,
+      "dedup_seconds": 0.002836332998413127,
+      "cycle_seconds": 0.022706540999934077,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 0,
+      "setup_seconds": 0.476468125001702,
+      "enqueue_seconds": 0.0099757909993059,
+      "verify_seconds": 0.14040020900210948,
+      "dedup_seconds": 0.0028670409992628265,
+      "cycle_seconds": 0.1532430410006782,
+      "cold_total_seconds": 0.6297151660000964
+    },
+    {
+      "variant": "simd",
+      "pass_index": 1,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.010416999997687526,
+      "verify_seconds": 0.004958500001521315,
+      "dedup_seconds": 0.0028221249995112885,
+      "cycle_seconds": 0.01819762499872013,
+      "cold_total_seconds": null
+    },
+    {
+      "variant": "simd",
+      "pass_index": 2,
+      "setup_seconds": 0,
+      "enqueue_seconds": 0.00989487500191899,
+      "verify_seconds": 0.005295291000948055,
+      "dedup_seconds": 0.0026775419974001125,
+      "cycle_seconds": 0.017867708000267157,
+      "cold_total_seconds": null
+    }
+  ],
+  "median_cycle_seconds": {
+    "scalar": 0.022752936998585938,
+    "simd": 0.017649228999289335
+  }
+}

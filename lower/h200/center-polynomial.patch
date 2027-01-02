@@ -1,0 +1,53 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -121,6 +121,26 @@
+     x ^= x>>27; x *= 0x94d049bb133111ebULL;
+     return x^(x>>31);
+ }
++// Every term in the centre polynomial is a label in [0,35].
++// Six base-31 digits fit in 32 bits. Merge two pairs independently
++// using unsigned 64-bit arithmetic, including the final wraparound.
++template<class R>
++HD L centerPolynomial(const Sym& a,const R& x) {
++    constexpr L q=887503681ULL; // 31^6
++    static_assert(35*((q-1)/30)<=0xffffffffULL,"six-digit overflow");
++    U h0=0,h1=0,h2=0,h3=0;
++#ifdef __CUDACC__
++#pragma unroll
++#endif
++    for (U j=0; j<6; ++j) {
++        h0=31*h0+image(a,x.a,12+j);
++        h1=31*h1+image(a,x.a,18+j);
++        h2=31*h2+image(a,x.a,24+j);
++        h3=31*h3+image(a,x.a,30+j);
++    }
++    const L first=h0*q+h1, last=h2*q+h3;
++    return first*(q*q)+last;
++}
+ // The minimum hash on the tied centre rows is invariant. Any collision
+ // merely admits additional paths, including collisions in the Bloom filter.
+ HD L key(const Model& t, const Map& map, const Row& x) {
+@@ -131,22 +151,8 @@
+         const Sym& a=t.g[i&1023];
+         Orbit o=map.orbit[i>>10];
+         rep=o.rep;
+-        // A singleton stabilizer contains only the identity. Evaluate
+-        // the same base-31 polynomial in four independent six-digit
+-        // chunks. Unsigned wraparound preserves the hash modulo 2^64.
+         if (o.count==1) {
+-            L h0=0, h1=0, h2=0, h3=0;
+-#ifdef __CUDACC__
+-#pragma unroll
+-#endif
+-            for (U j=0; j<6; ++j) {
+-                h0=31*h0+image(a,x.a,12+j);
+-                h1=31*h1+image(a,x.a,18+j);
+-                h2=31*h2+image(a,x.a,24+j);
+-                h3=31*h3+image(a,x.a,30+j);
+-            }
+-            constexpr L q=887503681ULL; // 31^6
+-            best=mix(((h0*q+h1)*q+h2)*q+h3);
++            best=mix(centerPolynomial(a,x));
+         } else for (U j=0; j<o.count; ++j) {
+             const Sym& b=t.g[map.stab[o.first+j]];
+             L h=0;

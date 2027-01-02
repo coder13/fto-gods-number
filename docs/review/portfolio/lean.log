@@ -1,0 +1,3 @@
+'Fto.Review.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Review.twoChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fto.Review.forced' depends on axioms: [propext]

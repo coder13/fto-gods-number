@@ -1,0 +1,10 @@
+{
+  "scope": "No positive-length fixed tail can reduce these selected 21-turn source fibers to a uniformly solved center-pair fiber. State-dependent routes and finer partitions remain possible.",
+  "source_fibers": 280,
+  "one_move_routes": 4480,
+  "distinct_neighbor_fibers": 4219,
+  "max_neighbor_words20": 2045667967590,
+  "fiber_population": 2759049216000,
+  "global_upper_words19": 374906636186,
+  "seconds": 0.3478767089982284
+}

@@ -1,0 +1,352 @@
+{
+  "stripe_population": 4257792000,
+  "run_cap": 3,
+  "pareto_price_vectors": [
+    [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        6
+      ]
+    ]
+  ],
+  "rows": [
+    {
+      "budget": 21,
+      "runs": 2,
+      "upper": 49,
+      "dominant_type0_runs": 0,
+      "percent": 1.1508312289562289e-06
+    },
+    {
+      "budget": 21,
+      "runs": 3,
+      "upper": 343,
+      "dominant_type0_runs": 0,
+      "percent": 8.055818602693603e-06
+    },
+    {
+      "budget": 21,
+      "runs": 4,
+      "upper": 2401,
+      "dominant_type0_runs": 0,
+      "percent": 5.639073021885522e-05
+    },
+    {
+      "budget": 21,
+      "runs": 5,
+      "upper": 16807,
+      "dominant_type0_runs": 0,
+      "percent": 0.0003947351115319865
+    },
+    {
+      "budget": 21,
+      "runs": 6,
+      "upper": 117649,
+      "dominant_type0_runs": 0,
+      "percent": 0.002763145780723906
+    },
+    {
+      "budget": 21,
+      "runs": 7,
+      "upper": 823543,
+      "dominant_type0_runs": 0,
+      "percent": 0.01934202046506734
+    },
+    {
+      "budget": 21,
+      "runs": 8,
+      "upper": 1845697,
+      "dominant_type0_runs": 0,
+      "percent": 0.04334868871001683
+    },
+    {
+      "budget": 21,
+      "runs": 9,
+      "upper": 5081671,
+      "dominant_type0_runs": 0,
+      "percent": 0.11934991187920875
+    },
+    {
+      "budget": 21,
+      "runs": 10,
+      "upper": 2690716,
+      "dominant_type0_runs": 1,
+      "percent": 0.06319510206228957
+    },
+    {
+      "budget": 21,
+      "runs": 11,
+      "upper": 4057879,
+      "dominant_type0_runs": 0,
+      "percent": 0.09530477299031986
+    },
+    {
+      "budget": 21,
+      "runs": 12,
+      "upper": 1006108,
+      "dominant_type0_runs": 1,
+      "percent": 0.023629806246993748
+    },
+    {
+      "budget": 21,
+      "runs": 13,
+      "upper": 991303,
+      "dominant_type0_runs": 0,
+      "percent": 0.023282090811387688
+    },
+    {
+      "budget": 21,
+      "runs": 14,
+      "upper": 135100,
+      "dominant_type0_runs": 1,
+      "percent": 0.0031730061026936027
+    },
+    {
+      "budget": 21,
+      "runs": 15,
+      "upper": 102151,
+      "dominant_type0_runs": 0,
+      "percent": 0.0023991543034511784
+    },
+    {
+      "budget": 21,
+      "runs": 16,
+      "upper": 7924,
+      "dominant_type0_runs": 1,
+      "percent": 0.00018610585016835016
+    },
+    {
+      "budget": 21,
+      "runs": 17,
+      "upper": 4999,
+      "dominant_type0_runs": 0,
+      "percent": 0.0001174082717051467
+    },
+    {
+      "budget": 21,
+      "runs": 18,
+      "upper": 208,
+      "dominant_type0_runs": 1,
+      "percent": 4.885161135161135e-06
+    },
+    {
+      "budget": 21,
+      "runs": 19,
+      "upper": 115,
+      "dominant_type0_runs": 0,
+      "percent": 2.7009304353054352e-06
+    },
+    {
+      "budget": 21,
+      "runs": 20,
+      "upper": 2,
+      "dominant_type0_runs": 1,
+      "percent": 4.697270322270322e-08
+    },
+    {
+      "budget": 21,
+      "runs": 21,
+      "upper": 1,
+      "dominant_type0_runs": 0,
+      "percent": 2.348635161135161e-08
+    },
+    {
+      "budget": 23,
+      "runs": 2,
+      "upper": 49,
+      "dominant_type0_runs": 0,
+      "percent": 1.1508312289562289e-06
+    },
+    {
+      "budget": 23,
+      "runs": 3,
+      "upper": 343,
+      "dominant_type0_runs": 0,
+      "percent": 8.055818602693603e-06
+    },
+    {
+      "budget": 23,
+      "runs": 4,
+      "upper": 2401,
+      "dominant_type0_runs": 0,
+      "percent": 5.639073021885522e-05
+    },
+    {
+      "budget": 23,
+      "runs": 5,
+      "upper": 16807,
+      "dominant_type0_runs": 0,
+      "percent": 0.0003947351115319865
+    },
+    {
+      "budget": 23,
+      "runs": 6,
+      "upper": 117649,
+      "dominant_type0_runs": 0,
+      "percent": 0.002763145780723906
+    },
+    {
+      "budget": 23,
+      "runs": 7,
+      "upper": 823543,
+      "dominant_type0_runs": 0,
+      "percent": 0.01934202046506734
+    },
+    {
+      "budget": 23,
+      "runs": 8,
+      "upper": 4085185,
+      "dominant_type0_runs": 0,
+      "percent": 0.09594609130741943
+    },
+    {
+      "budget": 23,
+      "runs": 9,
+      "upper": 15159367,
+      "dominant_type0_runs": 0,
+      "percent": 0.35603822356752046
+    },
+    {
+      "budget": 23,
+      "runs": 10,
+      "upper": 12488476,
+      "dominant_type0_runs": 1,
+      "percent": 0.2933087384259259
+    },
+    {
+      "budget": 23,
+      "runs": 11,
+      "upper": 25612951,
+      "dominant_type0_runs": 0,
+      "percent": 0.6015547729903199
+    },
+    {
+      "budget": 23,
+      "runs": 12,
+      "upper": 9046492,
+      "dominant_type0_runs": 1,
+      "percent": 0.21246909196127947
+    },
+    {
+      "budget": 23,
+      "runs": 13,
+      "upper": 10999015,
+      "dominant_type0_runs": 0,
+      "percent": 0.25832673366853054
+    },
+    {
+      "budget": 23,
+      "runs": 14,
+      "upper": 2111932,
+      "dominant_type0_runs": 1,
+      "percent": 0.04960157753126503
+    },
+    {
+      "budget": 23,
+      "runs": 15,
+      "upper": 1871191,
+      "dominant_type0_runs": 0,
+      "percent": 0.04394744975799663
+    },
+    {
+      "budget": 23,
+      "runs": 16,
+      "upper": 212044,
+      "dominant_type0_runs": 1,
+      "percent": 0.004980139941077441
+    },
+    {
+      "budget": 23,
+      "runs": 17,
+      "upper": 151879,
+      "dominant_type0_runs": 0,
+      "percent": 0.0035670835963804715
+    },
+    {
+      "budget": 23,
+      "runs": 18,
+      "upper": 10204,
+      "dominant_type0_runs": 1,
+      "percent": 0.00023965473184223184
+    },
+    {
+      "budget": 23,
+      "runs": 19,
+      "upper": 6271,
+      "dominant_type0_runs": 0,
+      "percent": 0.00014728291095478596
+    },
+    {
+      "budget": 23,
+      "runs": 20,
+      "upper": 232,
+      "dominant_type0_runs": 1,
+      "percent": 5.4488335738335735e-06
+    },
+    {
+      "budget": 23,
+      "runs": 21,
+      "upper": 127,
+      "dominant_type0_runs": 0,
+      "percent": 2.9827666546416546e-06
+    },
+    {
+      "budget": 23,
+      "runs": 22,
+      "upper": 2,
+      "dominant_type0_runs": 1,
+      "percent": 4.697270322270322e-08
+    },
+    {
+      "budget": 23,
+      "runs": 23,
+      "upper": 1,
+      "dominant_type0_runs": 0,
+      "percent": 2.348635161135161e-08
+    }
+  ],
+  "best_over_run_counts": {
+    "21": {
+      "budget": 21,
+      "runs": 9,
+      "upper": 5081671,
+      "dominant_type0_runs": 0,
+      "percent": 0.11934991187920875
+    },
+    "23": {
+      "budget": 23,
+      "runs": 11,
+      "upper": 25612951,
+      "dominant_type0_runs": 0,
+      "percent": 0.6015547729903199
+    }
+  },
+  "shallow_bfs_states": [
+    345,
+    345
+  ],
+  "min_schedules": {
+    "21": 838,
+    "23": 167
+  },
+  "seconds": 3.761,
+  "scope": "One schedule fixes the goal frame, starting board and all edge trits. The stripe fixes physical edge and side-0 palette, with side-1 palette and corners free. Each nonempty run costs 1\u20133. The bound ignores edge, center and corner collisions and counts priced core tuples. Legal-product census and native prices are computational premises."
+}

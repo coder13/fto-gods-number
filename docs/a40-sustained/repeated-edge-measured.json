@@ -1,0 +1,27 @@
+{
+  "source_a": 152382,
+  "move_a": 13,
+  "sym_a": 0,
+  "source_b": 368595,
+  "moves_b": [
+    9,
+    4
+  ],
+  "sym_b": 186,
+  "destination": 151874,
+  "destination_stabilizer": 1,
+  "tokens_a": 26523642,
+  "tokens_b": 16167939,
+  "distinct_a": 20565758,
+  "distinct_b": 13338501,
+  "intersection": 259796,
+  "incremental_b": 13078705,
+  "union": 33644463,
+  "scalar_replays_a": 26523642,
+  "scalar_replays_b": 16167939,
+  "full_replay": true,
+  "setup_seconds": 8.45493,
+  "left_seconds": 12.0062,
+  "right_seconds": 8.09062,
+  "total_seconds": 28.6291
+}

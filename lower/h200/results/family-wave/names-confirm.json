@@ -1,0 +1,67 @@
+{
+  "radix": {
+    "seconds": 13.83381,
+    "log": [
+      "setup_s 2.12511",
+      "depth 0 entries 1 paths 1 expected 1 s 2.12718",
+      "depth 1 entries 1 paths 16 expected 16 s 2.14267",
+      "depth 2 entries 6 paths 208 expected 208 s 2.15793",
+      "depth 3 entries 56 paths 2688 expected 2688 s 2.17318",
+      "depth 4 entries 726 paths 34752 expected 34752 s 2.18867",
+      "depth 5 entries 9364 paths 449280 expected 449280 s 2.20635",
+      "depth 6 entries 121112 paths 5808384 expected 5808384 s 2.22883",
+      "depth 7 entries 1564944 paths 75091968 expected 75091968 s 2.31286",
+      "depth 8 entries 20228390 paths 970804224 expected 970804224 s 3.0932",
+      "depth 9 entries 261493062 paths 12550754304 expected 12550754304 s 12.2991",
+      "resident_bytes 2270676408 s 12.4933",
+      "directory_bytes 53361668 s 13.094",
+      "rows 7680 solutions 8232 prep_ms 37.2774 lookup_ms 61.7084 replay_ms 14.4515 reference_ms 26.4937",
+      "rows 7680 solutions 8127 prep_ms 4.54275 lookup_ms 17.883 replay_ms 14.3457 reference_ms 26.164",
+      "rows 7680 solutions 8112 prep_ms 5.00854 lookup_ms 10.6333 replay_ms 14.159 reference_ms 26.01",
+      "rows 7680 solutions 8110 prep_ms 4.91937 lookup_ms 8.67933 replay_ms 14.1177 reference_ms 26.1025",
+      "rows 7680 solutions 8142 prep_ms 4.67812 lookup_ms 8.05929 replay_ms 14.0826 reference_ms 26.1118",
+      "rows 7681 solutions 8222 prep_ms 4.77013 lookup_ms 11.7987 replay_ms 14.6405 reference_ms 26.3278",
+      "rows 7681 solutions 8171 prep_ms 4.82317 lookup_ms 7.43308 replay_ms 14.214 reference_ms 26.182",
+      "rows 7681 solutions 8227 prep_ms 4.76533 lookup_ms 7.17263 replay_ms 14.2411 reference_ms 26.4703"
+    ]
+  },
+  "direct": {
+    "seconds": 14.52696,
+    "log": [
+      "setup_s 2.37061",
+      "depth 0 entries 1 paths 1 expected 1 s 2.37185",
+      "depth 1 entries 1 paths 16 expected 16 s 2.38802",
+      "depth 2 entries 6 paths 208 expected 208 s 2.40467",
+      "depth 3 entries 56 paths 2688 expected 2688 s 2.42524",
+      "depth 4 entries 726 paths 34752 expected 34752 s 2.44169",
+      "depth 5 entries 9364 paths 449280 expected 449280 s 2.45907",
+      "depth 6 entries 121112 paths 5808384 expected 5808384 s 2.481",
+      "depth 7 entries 1564944 paths 75091968 expected 75091968 s 2.56364",
+      "depth 8 entries 20228390 paths 970804224 expected 970804224 s 3.64829",
+      "depth 9 entries 261493062 paths 12550754304 expected 12550754304 s 13.205",
+      "resident_bytes 2270676408 s 13.4537",
+      "rows 7680 solutions 8232 prep_ms 14.5565 lookup_ms 99.8582 replay_ms 17.4739 reference_ms 31.8632",
+      "rows 7680 solutions 8127 prep_ms 4.64225 lookup_ms 52.2172 replay_ms 14.0323 reference_ms 26.0694",
+      "rows 7680 solutions 8112 prep_ms 5.03283 lookup_ms 68.6905 replay_ms 14.1778 reference_ms 25.7575",
+      "rows 7680 solutions 8110 prep_ms 4.57158 lookup_ms 39.245 replay_ms 14.1322 reference_ms 25.7981",
+      "rows 7680 solutions 8142 prep_ms 4.67075 lookup_ms 35.4522 replay_ms 14.1318 reference_ms 25.9036",
+      "rows 7681 solutions 8222 prep_ms 4.42742 lookup_ms 29.5078 replay_ms 14.0635 reference_ms 26.1674",
+      "rows 7681 solutions 8171 prep_ms 5.13733 lookup_ms 42.3175 replay_ms 14.5132 reference_ms 26.6412",
+      "rows 7681 solutions 8227 prep_ms 5.43125 lookup_ms 36.4048 replay_ms 14.1249 reference_ms 27.6348"
+    ]
+  },
+  "masked": {
+    "seconds": 4.32502,
+    "log": [
+      "setup_s 3.70539",
+      "rows 7680 probes 268924 visits 96763 answers 8232 elapsed_ms 58.3238",
+      "rows 7680 probes 262992 visits 94100 answers 8127 elapsed_ms 61.8088",
+      "rows 7680 probes 264773 visits 94246 answers 8112 elapsed_ms 56.213",
+      "rows 7680 probes 258893 visits 92568 answers 8110 elapsed_ms 58.629",
+      "rows 7680 probes 263892 visits 93953 answers 8142 elapsed_ms 59.154",
+      "rows 7681 probes 262501 visits 94959 answers 8222 elapsed_ms 56.814",
+      "rows 7681 probes 270637 visits 95795 answers 8171 elapsed_ms 58.606",
+      "rows 7681 probes 266994 visits 95865 answers 8227 elapsed_ms 58.6962"
+    ]
+  }
+}

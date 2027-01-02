@@ -1,0 +1,282 @@
+{
+  "population": 376897600550338560000000,
+  "prefix_language": "same-face reduction and ordered commuting faces",
+  "tail_grammar": "opposite-face block normal form",
+  "trace_normal_return_walks_max": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    168,
+    240,
+    6648,
+    22728,
+    223488,
+    1208616,
+    9616320,
+    63522408,
+    507054024,
+    3867496272,
+    32461702968,
+    277290935568,
+    2522219906616,
+    23827431590832,
+    236257221794448,
+    2434405013523552,
+    26039103282239640,
+    287300057319163968
+  ],
+  "rows": [
+    {
+      "prefix_limit": 0,
+      "tail_limit": 23,
+      "prefix_spellings": 1,
+      "goal_return_walks": 316036486690008505,
+      "capacity_upper_bound": 3792437840280102060,
+      "percent_upper_bound": 0.0010062249891595113
+    },
+    {
+      "prefix_limit": 1,
+      "tail_limit": 22,
+      "prefix_spellings": 17,
+      "goal_return_walks": 28736429370844537,
+      "capacity_upper_bound": 5862231591652285548,
+      "percent_upper_bound": 0.0015553910619468972
+    },
+    {
+      "prefix_limit": 2,
+      "tail_limit": 21,
+      "prefix_spellings": 225,
+      "goal_return_walks": 2697326088604897,
+      "capacity_upper_bound": 7282780439233221900,
+      "percent_upper_bound": 0.00193229684365171
+    },
+    {
+      "prefix_limit": 3,
+      "tail_limit": 20,
+      "prefix_spellings": 2913,
+      "goal_return_walks": 262921075081345,
+      "capacity_upper_bound": 9190669100543495820,
+      "percent_upper_bound": 0.002438505601288907
+    },
+    {
+      "prefix_limit": 4,
+      "tail_limit": 19,
+      "prefix_spellings": 37665,
+      "goal_return_walks": 26663853286897,
+      "capacity_upper_bound": 12051528408611706060,
+      "percent_upper_bound": 0.003197560395984028
+    },
+    {
+      "prefix_limit": 5,
+      "tail_limit": 18,
+      "prefix_spellings": 486945,
+      "goal_return_walks": 2836421696065,
+      "capacity_upper_bound": 16574176353484457100,
+      "percent_upper_bound": 0.0043975276916815515
+    },
+    {
+      "prefix_limit": 6,
+      "tail_limit": 17,
+      "prefix_spellings": 6295329,
+      "goal_return_walks": 314201789449,
+      "capacity_upper_bound": 23736043643642204652,
+      "percent_upper_bound": 0.0062977433682207835
+    },
+    {
+      "prefix_limit": 7,
+      "tail_limit": 16,
+      "prefix_spellings": 81387297,
+      "goal_return_walks": 36910853881,
+      "capacity_upper_bound": 36048895528038595884,
+      "percent_upper_bound": 0.00956463916867624
+    },
+    {
+      "prefix_limit": 8,
+      "tail_limit": 15,
+      "prefix_spellings": 1052191521,
+      "goal_return_walks": 4449150913,
+      "capacity_upper_bound": 56176306395696104076,
+      "percent_upper_bound": 0.014904925452873287
+    },
+    {
+      "prefix_limit": 9,
+      "tail_limit": 14,
+      "prefix_spellings": 13602945825,
+      "goal_return_walks": 581654641,
+      "capacity_upper_bound": 94946598844593885900,
+      "percent_upper_bound": 0.025191616690038544
+    },
+    {
+      "prefix_limit": 10,
+      "tail_limit": 13,
+      "prefix_spellings": 175861648161,
+      "goal_return_walks": 74600617,
+      "capacity_upper_bound": 157432649513370184044,
+      "percent_upper_bound": 0.04177066908451794
+    },
+    {
+      "prefix_limit": 11,
+      "tail_limit": 12,
+      "prefix_spellings": 2273575127841,
+      "goal_return_walks": 11078209,
+      "capacity_upper_bound": 302245685321091801228,
+      "percent_upper_bound": 0.08019305107800064
+    },
+    {
+      "prefix_limit": 12,
+      "tail_limit": 11,
+      "prefix_spellings": 29393241312033,
+      "goal_return_walks": 1461889,
+      "capacity_upper_bound": 515635873780879324044,
+      "percent_upper_bound": 0.13681060134847178
+    },
+    {
+      "prefix_limit": 13,
+      "tail_limit": 10,
+      "prefix_spellings": 380001797278497,
+      "goal_return_walks": 253273,
+      "capacity_upper_bound": 1154930342425401248172,
+      "percent_upper_bound": 0.3064308026209226
+    },
+    {
+      "prefix_limit": 14,
+      "tail_limit": 9,
+      "prefix_spellings": 4912740463086369,
+      "goal_return_walks": 29785,
+      "capacity_upper_bound": 1755911696316330007980,
+      "percent_upper_bound": 0.4658856128965485
+    },
+    {
+      "prefix_limit": 15,
+      "tail_limit": 8,
+      "prefix_spellings": 63512907124378401,
+      "goal_return_walks": 7057,
+      "capacity_upper_bound": 5378527026920860510284,
+      "percent_upper_bound": 1.4270526050224888
+    },
+    {
+      "prefix_limit": 16,
+      "tail_limit": 7,
+      "prefix_spellings": 821107771049577249,
+      "goal_return_walks": 409,
+      "capacity_upper_bound": 4029996940311325138092,
+      "percent_upper_bound": 1.0692551330724318
+    },
+    {
+      "prefix_limit": 17,
+      "tail_limit": 6,
+      "prefix_spellings": 10615448138087467809,
+      "goal_return_walks": 169,
+      "capacity_upper_bound": 21528128824041384716652,
+      "percent_upper_bound": 5.711930453419292
+    },
+    {
+      "prefix_limit": 18,
+      "tail_limit": 5,
+      "prefix_spellings": 137238670909644540705,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 1646864050915734488460,
+      "percent_upper_bound": 0.436952649343221
+    },
+    {
+      "prefix_limit": 19,
+      "tail_limit": 4,
+      "prefix_spellings": 1774249428572784102177,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 21290993142873409226124,
+      "percent_upper_bound": 5.649012652716471
+    },
+    {
+      "prefix_limit": 20,
+      "tail_limit": 3,
+      "prefix_spellings": 22937857193789143714593,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 275254286325469724575116,
+      "percent_upper_bound": 73.0315836247163
+    },
+    {
+      "prefix_limit": 21,
+      "tail_limit": 2,
+      "prefix_spellings": 296545279468343133801249,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 3558543353620117605614988,
+      "percent_upper_bound": 944.1671553291933
+    },
+    {
+      "prefix_limit": 22,
+      "tail_limit": 1,
+      "prefix_spellings": 3833797639945587330190113,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 46005571679347047962281356,
+      "percent_upper_bound": 12206.384867446915
+    },
+    {
+      "prefix_limit": 23,
+      "tail_limit": 0,
+      "prefix_spellings": 49564115032967165567896353,
+      "goal_return_walks": 1,
+      "capacity_upper_bound": 594769380395605986814756236,
+      "percent_upper_bound": 157806.6242733133
+    }
+  ],
+  "windows": [
+    {
+      "prefix_min": 3,
+      "prefix_max": 20,
+      "either_side_capacity_upper_bound": 666527353552328243339376,
+      "percent_upper_bound": 176.84574074737486
+    },
+    {
+      "prefix_min": 4,
+      "prefix_max": 19,
+      "either_side_capacity_upper_bound": 116000399563187707197504,
+      "percent_upper_bound": 30.777696486739682
+    },
+    {
+      "prefix_min": 5,
+      "prefix_max": 18,
+      "either_side_capacity_upper_bound": 73394310220623665333136,
+      "percent_upper_bound": 19.47327606051477
+    },
+    {
+      "prefix_min": 6,
+      "prefix_max": 17,
+      "either_side_capacity_upper_bound": 70067433766085227442016,
+      "percent_upper_bound": 18.590575706444966
+    },
+    {
+      "prefix_min": 7,
+      "prefix_max": 16,
+      "either_side_capacity_upper_bound": 26963704030715173599408,
+      "percent_upper_bound": 7.15411931286994
+    },
+    {
+      "prefix_min": 8,
+      "prefix_max": 15,
+      "either_side_capacity_upper_bound": 18831612359036446131456,
+      "percent_upper_bound": 4.996479768387724
+    },
+    {
+      "prefix_min": 9,
+      "prefix_max": 14,
+      "either_side_capacity_upper_bound": 7962205692403332902736,
+      "percent_upper_bound": 2.112564707437
+    },
+    {
+      "prefix_min": 10,
+      "prefix_max": 13,
+      "either_side_capacity_upper_bound": 4260489102081485114976,
+      "percent_upper_bound": 1.1304102482638259
+    },
+    {
+      "prefix_min": 11,
+      "prefix_max": 12,
+      "either_side_capacity_upper_bound": 1635763118203942250544,
+      "percent_upper_bound": 0.43400730485294486
+    }
+  ],
+  "scope": "Fixed corner plus one named centre-palette checkpoint; prefix <= k and tail <= 23-k. Counts are upper bounds with multiplicity. Full legal-state census and projected action are native computations; no Lean proof of this numerical bound."
+}

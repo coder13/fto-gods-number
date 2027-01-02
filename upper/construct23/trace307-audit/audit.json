@@ -1,0 +1,21 @@
+{
+  "rows": 11520,
+  "body": "18191b1a1c1e1f212223201d2629252429292425262a272b2a2b2826252428272a2b2728",
+  "histogram": {
+    "23": 9760,
+    "22": 1652,
+    "21": 96,
+    "20": 10,
+    "19": 2
+  },
+  "packed_columns_checked": 24,
+  "native_replays": 11520,
+  "geometric_replays": 65,
+  "sha256": {
+    "Family.lean": "08e4516c64b013483d7beb74f5acaee9406d4bccbf3fb33e6debaeff9e21209a",
+    "all.tsv": "af3ae36396c099b9ceb1e921e4ee3be2164f8b86dda12083436727cc7592703a",
+    "full.txt": "8cdc1c67df019500185546185fb1c3d9c1d763fe056b3d087bbd76aa39d2ba50",
+    "valid.json": "0bc8a403645ee153804938ce75c22887b5a089d2b875567c5ed0848144cf0a48"
+  },
+  "scope": "All fixed-frame corners. Packed source agrees with every witness and corner lane. The large Lean theorem was not independently re-elaborated in this audit."
+}

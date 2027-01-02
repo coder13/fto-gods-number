@@ -1,0 +1,33 @@
+K0 graph 208696 fixed 960 setup_s 2.96196
+shell 1 rows 2 elapsed_s 2.96942
+shell 2 rows 11 elapsed_s 2.97543
+shell 3 rows 112 elapsed_s 2.98182
+shell 4 rows 1450 elapsed_s 2.98838
+shell 5 rows 18682 elapsed_s 2.99553
+shell 6 rows 240543 elapsed_s 3.00638
+shell 7 rows 3091712 elapsed_s 3.04339
+shell 8 rows 39702508 elapsed_s 3.33323
+shell 1 rows 2 elapsed_s 3.34044
+shell 2 rows 11 elapsed_s 3.34701
+shell 3 rows 112 elapsed_s 3.35311
+shell 4 rows 1450 elapsed_s 3.35974
+shell 5 rows 18682 elapsed_s 3.36653
+shell 6 rows 240543 elapsed_s 3.3774
+shell 7 rows 3091712 elapsed_s 3.4159
+shell 8 rows 39702508 elapsed_s 3.7057
+shared center rows 39744033 elapsed_s 3.86506
+through 15 group 0 checks 30056352 elapsed_s 4.25044
+through 15 group 1 checks 30056352 elapsed_s 4.63369
+inward single 36826010 double 2874263 unknown 43760 elapsed_s 8.46575
+axis components 92688 fixed 320 paired 46504
+covered edge-axis cells 834784
+extensions 2..3 tasks 46504 visits 347757553336 shorter 24985250748 longer 322772302588 smaller_side 146977127046 plans 1818675067
+visit quantiles 0%=4636610 10%=6159053 25%=6596681 50%=7180370 75%=7939663 90%=8950984 99%=12853500 100%=116428488
+planted comparisons 2916
+mode sparse inward 1 ranked 1 offset 1024 count 2048 seed 0 threads 2
+candidate 3 task 13347 elapsed_s 9.15554
+done 32 elapsed_s 10.0296
+done 64 elapsed_s 11.3116
+candidate 2 task 679606 elapsed_s 11.8427
+jobs 79 chunks 79 builds 468756916 skipped_build 161565192 skipped_probe 48881807 preview 213413540 table_inputs 9364033 probes 213413540 filter 906654 exact_center 4881 phase 2814 base 0 flip 0 other 1 other_flip 1 kernel_s 3.12622 elapsed_s 11.8881
+maxrss 1824849920

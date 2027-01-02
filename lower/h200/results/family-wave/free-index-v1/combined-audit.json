@@ -1,0 +1,28 @@
+{
+  "body_range": [
+    0,
+    56668050109440000
+  ],
+  "target_range": [
+    0,
+    652815937260748800000
+  ],
+  "proven": 164,
+  "unknown": 652815937260748799836,
+  "missing_intervals": 164,
+  "first_missing_intervals": [
+    [
+      0,
+      420047696600598746891
+    ],
+    [
+      420047696600598746892,
+      420047696600598747053
+    ]
+  ],
+  "free_range_complete": false,
+  "nonfree_replayed": 132,
+  "nonfree_replay_sha256": "623614f486ba896b893fd380163cf77d78f28e70feb443d918621938fbd11117",
+  "replay_sha256": "ef5bf5cd162e1a0721cde96d493caa09169041927057440d12b850133dff51d1",
+  "scope": "Replayed free-edge range only; nonfree targets are separate."
+}

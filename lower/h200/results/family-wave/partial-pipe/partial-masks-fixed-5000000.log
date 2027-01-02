@@ -1,0 +1,7 @@
+setup_s 0.067461 offset 5000000
+serial wall_s 1.00674 generation_s 0.966572 merge_s 0.0393967 lane 0 keys 5036 holes 11614702 covered 4687577618 complete 35 best_single_complete 35 union_gain 0 lane 1 keys 5034 holes 11604644 covered 4685721436 complete 35 best_single_complete 35 union_gain 0 lane 2 keys 5012 holes 10939703 covered 4665857737 complete 57 best_single_complete 56 union_gain 4 lane 3 keys 5009 holes 140064 covered 4673858016 complete 632 best_single_complete 632 union_gain 0
+pipeline wall_s 0.912031 generation_s 0.90076 merge_s 0.0396065 lane 0 keys 5036 holes 11614702 covered 4687577618 complete 35 best_single_complete 35 union_gain 0 lane 1 keys 5034 holes 11604644 covered 4685721436 complete 35 best_single_complete 35 union_gain 0 lane 2 keys 5012 holes 10939703 covered 4665857737 complete 57 best_single_complete 56 union_gain 4 lane 3 keys 5009 holes 140064 covered 4673858016 complete 632 best_single_complete 632 union_gain 0
+equal 1 direct_union_equal 1 speedup 1.10384
+real 2.77
+user 2.54
+sys 0.20

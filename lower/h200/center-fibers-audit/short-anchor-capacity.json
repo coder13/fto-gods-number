@@ -1,0 +1,41 @@
+{
+  "budget": 21,
+  "full_named_slice": "1019744590233600000",
+  "symmetry": {
+    "preserve": 288,
+    "swap": 288
+  },
+  "bounds": [
+    {
+      "max_prefix": 0,
+      "tuple_upper": "1358286316337664",
+      "ratio_to_one_slice": 0.0013319867831086134
+    },
+    {
+      "max_prefix": 1,
+      "tuple_upper": "23070031043541504",
+      "ratio_to_one_slice": 0.02262334241778786
+    },
+    {
+      "max_prefix": 2,
+      "tuple_upper": "358652394902659584",
+      "ratio_to_one_slice": 0.35170806331073606
+    },
+    {
+      "max_prefix": 3,
+      "tuple_upper": "4715810525262291456",
+      "ratio_to_one_slice": 4.624501635435995
+    },
+    {
+      "max_prefix": 4,
+      "tuple_upper": "43751065520267764224",
+      "ratio_to_one_slice": 42.903944712514146
+    },
+    {
+      "max_prefix": 5,
+      "tuple_upper": "295775175412902437376",
+      "ratio_to_one_slice": 290.04829076381486
+    }
+  ],
+  "scope": "Upper bound on distinct full states anywhere, including both checkerboard orders, all solved frames, all prefixes through k, and any middle of at most two turns. Paired actions preserve this family. A ratio below one rules out coverage of even one whole named slice. Conditional on the native legal product and group distance census."
+}

@@ -1,0 +1,48 @@
+{
+  "actual_fixed_side": 0,
+  "rows": [
+    {
+      "side": 0,
+      "sites": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "palette": "27282a272b282a272b2a2b28",
+      "stabilizer": 1,
+      "edge_images": 1,
+      "edge_orbits": 239500800
+    },
+    {
+      "side": 1,
+      "sites": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        51,
+        52,
+        53
+      ],
+      "palette": "242424252525262626292929",
+      "stabilizer": 24,
+      "edge_images": 24,
+      "edge_orbits": 9983412
+    }
+  ],
+  "scope": "Edge-bucket orbits within each specified fixed palette. The two palettes differ."
+}

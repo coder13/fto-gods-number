@@ -1,0 +1,20 @@
+{
+  "targets": 272,
+  "depth": 2,
+  "sample": 0,
+  "overlay_sha256": "5035e74bd5e6f386fa29cd5817b3e2ce8c923556a019ef29e8fb474d556124ec",
+  "source_bodies": 282,
+  "prefixes": 225,
+  "native": "target_prefixes 35251200 source_probes 74045897 hash_hits 0",
+  "exact_matches": 0,
+  "interior_matches": 0,
+  "hash_false_positives": 0,
+  "solved": 0,
+  "residual": 272,
+  "seconds": {
+    "preparation": 5.019,
+    "native": 30.75,
+    "audit": 0.006
+  },
+  "scope": "Target prefixes joined to any intermediate state of the stage-282 recorded solutions. Exact full-state checks and dual replay. Sample selection uses a fixed state hash. No global novelty claim."
+}

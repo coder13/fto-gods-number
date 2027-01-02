@@ -1,0 +1,23 @@
+{
+  "cpu_only": true,
+  "jobs": 4,
+  "source_files": 2,
+  "repeats": 3,
+  "seconds": {
+    "serial": [
+      3.958153042010963,
+      3.5881590829230845,
+      3.6028002499369904
+    ],
+    "batch": [
+      3.7440823750803247,
+      3.292773750028573,
+      3.302188374917023
+    ]
+  },
+  "median_serial_over_batch": 1.0910341388466434,
+  "exact_output_comparisons": 4,
+  "immutable_mismatch_rejected": true,
+  "fixture_sha256": "11ec47e0f3b0512109997a891891cb175a12e0e98c506b63596ff6fad0bdc3cd",
+  "scope": "CPU scanner only. CUDA path has not been compiled or timed in this test."
+}

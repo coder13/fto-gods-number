@@ -1,0 +1,32 @@
+{
+  "source_sha256": "cb96e4b534d46891d6f0197edcc61fe140e0008a47e78036823397a1321e41b3",
+  "source": {
+    "slice": 1,
+    "anchor_frame": 11,
+    "anchor": "a6",
+    "b": [
+      14,
+      15
+    ],
+    "middle": [
+      1,
+      11
+    ],
+    "a": [
+      8,
+      2,
+      1
+    ],
+    "cost": 9,
+    "state": "0506020701030507040206000605030001070204000301041f1d201b1a191e211c22182325292429262526252627282b272a282424292b272a2b2a28",
+    "solution": "9a03976e2",
+    "goal_frame": 11,
+    "tested_projected_words": 225,
+    "scope": "One best witness among retained depth <=2 words and endpoint choices; no novelty claim"
+  },
+  "physical_replay": true,
+  "unseamed_forward_cost": null,
+  "fixed_seam_forward_cost": null,
+  "seconds": 0.522,
+  "scope": "One depth-two reverse control. Forward membership is exact for the stated anchor and budget only."
+}

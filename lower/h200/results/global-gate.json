@@ -1,0 +1,169 @@
+{
+  "positions": 31408133379194880000000,
+  "radius12_word_bound": 29393241312033,
+  "universal_full_positions_min": 1068549503,
+  "layers": [
+    {
+      "level": 1,
+      "shapes": 1,
+      "rows": 96,
+      "first_entry_shapes": 1,
+      "first_entry_rows": 96,
+      "starts_above": 31389780658366513152000,
+      "layer_positions": 16313264756490240000,
+      "first_entry_positions": 16313264756490240000
+    },
+    {
+      "level": 2,
+      "shapes": 4,
+      "rows": 1152,
+      "first_entry_shapes": 4,
+      "first_entry_rows": 1152,
+      "starts_above": 31194352037457100800000,
+      "layer_positions": 195428620909412352000,
+      "first_entry_positions": 195428620909412352000
+    },
+    {
+      "level": 3,
+      "shapes": 39,
+      "rows": 10368,
+      "first_entry_shapes": 39,
+      "first_entry_rows": 10368,
+      "starts_above": 29462956038653018112000,
+      "layer_positions": 1731395998804082688000,
+      "first_entry_positions": 1731362625344765952000
+    },
+    {
+      "level": 4,
+      "shapes": 274,
+      "rows": 75672,
+      "first_entry_shapes": 272,
+      "first_entry_rows": 75528,
+      "starts_above": 18323142441246720000000,
+      "layer_positions": 11139813597406298112000,
+      "first_entry_positions": 11105166781695393792000
+    },
+    {
+      "level": 5,
+      "shapes": 850,
+      "rows": 230316,
+      "first_entry_shapes": 712,
+      "first_entry_rows": 197076,
+      "starts_above": 621323227373764608000,
+      "layer_positions": 17701819213872955392000,
+      "first_entry_positions": 6225849758960713728000
+    },
+    {
+      "level": 6,
+      "shapes": 224,
+      "rows": 51852,
+      "first_entry_shapes": 10,
+      "first_entry_rows": 1680,
+      "starts_above": 4006139461632000,
+      "layer_positions": 621319221234302976000,
+      "first_entry_positions": 61714412863488000
+    },
+    {
+      "level": 7,
+      "shapes": 3,
+      "rows": 132,
+      "first_entry_shapes": 0,
+      "first_entry_rows": 0,
+      "starts_above": 0,
+      "layer_positions": 4006139461632000,
+      "first_entry_positions": 0
+    }
+  ],
+  "six": {
+    "paths": 340,
+    "first_entry": {
+      "0": {
+        "start_above": 330,
+        "lower_median": 22,
+        "middle": 3,
+        "late_20_or_21": 57
+      },
+      "1": {
+        "start_above": 325,
+        "lower_median": 20,
+        "middle": 19,
+        "late_20_or_21": 177
+      },
+      "2": {
+        "start_above": 325,
+        "lower_median": 17,
+        "middle": 68,
+        "late_20_or_21": 84
+      },
+      "3": {
+        "start_above": 325,
+        "lower_median": 12,
+        "middle": 90,
+        "late_20_or_21": 0
+      },
+      "4": {
+        "start_above": 295,
+        "lower_median": 4,
+        "middle": 34,
+        "late_20_or_21": 0
+      },
+      "5": {
+        "start_above": 224,
+        "lower_median": 1,
+        "middle": 0,
+        "late_20_or_21": 0
+      },
+      "6": {
+        "start_above": 61,
+        "lower_median": 1,
+        "middle": 0,
+        "late_20_or_21": 0
+      }
+    },
+    "turn11_shapes": 440,
+    "middle_shapes": 1013,
+    "most_common_hits": 35,
+    "middle_at_most_one": 34,
+    "disjoint_windows": 54
+  },
+  "generic": {
+    "paths": 49437,
+    "first_entry": {
+      "0": {
+        "start_above": 49437,
+        "lower_median": 22,
+        "middle": 5,
+        "late_20_or_21": 14138
+      },
+      "1": {
+        "start_above": 49437,
+        "lower_median": 21,
+        "middle": 155,
+        "late_20_or_21": 42072
+      },
+      "2": {
+        "start_above": 49437,
+        "lower_median": 19,
+        "middle": 1641,
+        "late_20_or_21": 22003
+      },
+      "3": {
+        "start_above": 49437,
+        "lower_median": 15,
+        "middle": 7240,
+        "late_20_or_21": 0
+      },
+      "4": {
+        "start_above": 18265,
+        "lower_median": 3,
+        "middle": 839,
+        "late_20_or_21": 0
+      }
+    },
+    "turn11_shapes": 1395,
+    "middle_shapes": 1396,
+    "most_common_hits": 1270,
+    "middle_at_most_one": 172,
+    "disjoint_windows": 162
+  }
+}

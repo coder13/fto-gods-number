@@ -1,0 +1,24 @@
+candidate [10610, 10611, 10612, 10613, 10614, 10615, 10658, 10659, 10660, 10661, 10662, 10663, 11344, 11345, 11346, 11347, 11348, 11349] scores [72.18654, 72.19217, 72.26038]
+verified shell 1 rows 1 tie changes 0
+verified shell 2 rows 6 tie changes 0
+verified shell 3 rows 56 tie changes 4
+verified shell 4 rows 726 tie changes 62
+verified shell 5 rows 9341 tie changes 286
+available 1 offset 0 first 330185 started_s 2.00574
+mode 2 builds 16691 probes 146323 qualified 12 exact 12 matches 6 build_s 0.000811125 total_s 0.00383304
+peak worker bytes 208306176
+sample buckets 1 finished_s 2.00968
+verified shell 1 rows 1 tie changes 0
+verified shell 2 rows 6 tie changes 0
+verified shell 3 rows 56 tie changes 4
+verified shell 4 rows 726 tie changes 62
+verified shell 5 rows 9341 tie changes 286
+verified shell 6 rows 120275 tie changes 2246
+verified shell 7 rows 1545862 tie changes 12262
+verified shell 8 rows 19851275 tie changes 95872
+available 413445 offset 0 first 179316 started_s 7.95244
+mode 2 builds 136401818 probes 358658833 qualified 432010 exact 8411 matches 9 build_s 3.22082 total_s 6.26097
+pruned builds 124470875 probes 397667473
+peak worker bytes 1378353152
+sample buckets 128 finished_s 14.2135
+verified [(6287, '327d85a28837378a0'), (10614, '01032d8318146843137302e'), (10661, '189d8c89928e37676393e5f'), (10663, 'bf34829d2924827ad6d74b6'), (11344, '63e0c2f67e0feb039b8673f'), (11345, 'ed9bce3e21bd20abc6c247a')]

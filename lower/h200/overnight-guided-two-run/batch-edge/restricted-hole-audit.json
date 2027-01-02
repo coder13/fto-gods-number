@@ -1,0 +1,135 @@
+{
+  "scope": "Independent corner-driven join for one fixed target under the same \u22648 base, deterministic \u22643 bridge, two-run route.",
+  "target": {
+    "palette_index": 312929,
+    "corner_index": 0,
+    "state": "00030104000402060300060503050701020705060107020423201e191c1a1b21221d181f24292629242426252627282a272b282525292a272b2a2b28",
+    "scope": "Uncovered by the exhaustive \u22648 base + deterministic \u22643 edge bridge + two checkerboard runs at cost \u226423. Not an unrestricted distance lower bound."
+  },
+  "frames": [
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 21397107,
+      "edge_hits": 21397107,
+      "left_candidates": 730498,
+      "corner_candidates": 730498,
+      "elapsed_s": 36.618
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 37184958,
+      "edge_hits": 37186488,
+      "left_candidates": 1162390,
+      "corner_candidates": 1162390,
+      "elapsed_s": 44.6903
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 33237892,
+      "edge_hits": 33238027,
+      "left_candidates": 1163436,
+      "corner_candidates": 1163436,
+      "elapsed_s": 42.4294
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 42334360,
+      "edge_hits": 42335616,
+      "left_candidates": 1353019,
+      "corner_candidates": 1353019,
+      "elapsed_s": 47.5509
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 34130318,
+      "edge_hits": 34130738,
+      "left_candidates": 1011810,
+      "corner_candidates": 1011810,
+      "elapsed_s": 43.7808
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 32869091,
+      "edge_hits": 32869193,
+      "left_candidates": 904167,
+      "corner_candidates": 904167,
+      "elapsed_s": 41.8632
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 25604279,
+      "edge_hits": 25604299,
+      "left_candidates": 867657,
+      "corner_candidates": 867657,
+      "elapsed_s": 38.2088
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 33726975,
+      "edge_hits": 33727173,
+      "left_candidates": 1038370,
+      "corner_candidates": 1038370,
+      "elapsed_s": 42.0264
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 35663316,
+      "edge_hits": 35663511,
+      "left_candidates": 1096121,
+      "corner_candidates": 1096121,
+      "elapsed_s": 43.7706
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 25443308,
+      "edge_hits": 25443378,
+      "left_candidates": 717691,
+      "corner_candidates": 717691,
+      "elapsed_s": 38.2349
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 42271752,
+      "edge_hits": 42272105,
+      "left_candidates": 1118322,
+      "corner_candidates": 1118322,
+      "elapsed_s": 46.7336
+    },
+    {
+      "event": "stop",
+      "found": false,
+      "nodes": 1052191521,
+      "eligible": 28072612,
+      "edge_hits": 28072709,
+      "left_candidates": 847877,
+      "corner_candidates": 847877,
+      "elapsed_s": 40.2296
+    }
+  ],
+  "total_nodes": 12626298252,
+  "total_native_seconds": 506.1365,
+  "planted_control": "target-control.log found a 6-turn planted two-run witness",
+  "limitation": "No route in the restricted class. Unrestricted distance remains unknown."
+}

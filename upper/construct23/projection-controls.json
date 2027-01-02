@@ -1,0 +1,28 @@
+{
+  "positive_projected_controls": [
+    {
+      "draw": 37,
+      "frame": 5,
+      "word": "5601d76ac134e",
+      "projected": "1819211c1a1b1e1d1f2022232b2828272b2b2a28272a2a27"
+    },
+    {
+      "draw": 42,
+      "frame": 9,
+      "word": "923983cfe2cae",
+      "projected": "1c191d1e1b18202122231f1a27282a2b2a2a2828272b2b27"
+    }
+  ],
+  "negative_control": {
+    "edge": "63142750a89b",
+    "centres": "solved",
+    "swap_fixed": true,
+    "scope": "legacy exhaustive negative in reverse.md; not rerun"
+  },
+  "sources": {
+    "ordinary.tsv": "e321ba64ef263f62a5743c8af7c201c60ee3d65b167b59b1a37d39e48442a7da",
+    "reverse.tsv": "825ca75568e321f60d4869699f60c6b1635e993732df9421cc36006627a7bafe",
+    "reverse.md": "26dd3d2026372ec44429b59de9a377151d06520fbc4319ac6f314412bb8d5a3e"
+  },
+  "producer_sha256": "56556e3b7bd967cd0f173d6911e437e35bd8e140b5316a652c87a819660fafa3"
+}

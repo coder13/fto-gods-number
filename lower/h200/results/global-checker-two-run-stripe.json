@@ -1,0 +1,214 @@
+{
+  "fixture_sha256": "ae8c2f1ea90a4bd27d62f9e78e515be0080a4403f02a6fdf48b59565c4e1f295",
+  "setup_seconds": 1.744790374999866,
+  "total_seconds": 5.385854833999474,
+  "receipt_count": 12,
+  "rows": [
+    {
+      "label": "B04",
+      "selected_side": 1,
+      "head_turns": 16,
+      "tail_budget": 5,
+      "heads": [
+        {
+          "head": 0,
+          "distinct": 1,
+          "new": 1,
+          "cumulative": 1
+        },
+        {
+          "head": 1,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 2,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 3,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 4,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        }
+      ],
+      "distinct": 1,
+      "join_seconds": 0.0075051249950774945,
+      "brute_seconds": 1.6936382100029732
+    },
+    {
+      "label": "B06",
+      "selected_side": 1,
+      "head_turns": 18,
+      "tail_budget": 3,
+      "heads": [
+        {
+          "head": 0,
+          "distinct": 2,
+          "new": 2,
+          "cumulative": 2
+        },
+        {
+          "head": 1,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 2,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 3,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 4,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        }
+      ],
+      "distinct": 2,
+      "join_seconds": 0.006532582992804237,
+      "brute_seconds": 0.048061791974760126
+    },
+    {
+      "label": "B09",
+      "selected_side": 0,
+      "head_turns": 19,
+      "tail_budget": 2,
+      "heads": [
+        {
+          "head": 0,
+          "distinct": 1,
+          "new": 1,
+          "cumulative": 1
+        },
+        {
+          "head": 1,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 2,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 3,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        },
+        {
+          "head": 4,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 1
+        }
+      ],
+      "distinct": 1,
+      "join_seconds": 0.008797415997833014,
+      "brute_seconds": 0.03341008201095974
+    },
+    {
+      "label": "B0a",
+      "selected_side": 0,
+      "head_turns": 16,
+      "tail_budget": 5,
+      "heads": [
+        {
+          "head": 0,
+          "distinct": 6,
+          "new": 6,
+          "cumulative": 6
+        },
+        {
+          "head": 1,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 6
+        },
+        {
+          "head": 2,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 6
+        },
+        {
+          "head": 3,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 6
+        },
+        {
+          "head": 4,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 6
+        }
+      ],
+      "distinct": 6,
+      "join_seconds": 0.006995540010393597,
+      "brute_seconds": 1.6303747089987155
+    },
+    {
+      "label": "B0d",
+      "selected_side": 0,
+      "head_turns": 17,
+      "tail_budget": 4,
+      "heads": [
+        {
+          "head": 0,
+          "distinct": 2,
+          "new": 2,
+          "cumulative": 2
+        },
+        {
+          "head": 1,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 2,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 3,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        },
+        {
+          "head": 4,
+          "distinct": 0,
+          "new": 0,
+          "cumulative": 2
+        }
+      ],
+      "distinct": 2,
+      "join_seconds": 0.007545873995695729,
+      "brute_seconds": 0.19437300100253196
+    }
+  ],
+  "scope": "Five frozen target stripes, five charged heads each, both two-run orders. Exact full-state union within each stripe. No claim of coverage beyond these stripes or against other catalogues. Every endpoint replayed in the native model."
+}

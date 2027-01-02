@@ -1,0 +1,103 @@
+{
+  "bodies": [
+    {
+      "slice": 6,
+      "orders": [
+        {
+          "side": 0,
+          "frame": 3,
+          "trits": [
+            6,
+            6,
+            31,
+            6,
+            27,
+            3
+          ],
+          "edge_lower": 8,
+          "covered23": 0,
+          "left_triples": 146423,
+          "right_triples": 12920,
+          "priced_products": 0,
+          "stopped": false
+        },
+        {
+          "side": 1,
+          "frame": 3,
+          "trits": [
+            0,
+            6,
+            6,
+            63,
+            22,
+            7
+          ],
+          "edge_lower": 8,
+          "covered23": 2,
+          "left_triples": 11267,
+          "right_triples": 141106,
+          "priced_products": 2,
+          "stopped": false
+        }
+      ],
+      "covered23": 2,
+      "covered21": 0,
+      "new_vs_five23": 0,
+      "overlap_five23": 2,
+      "new_vs_five21": 0,
+      "ledger_sha256": "4ee84e268b3f989fca7738d7c8bea1a07ab247fc51715b45bcccb8772dac032b",
+      "dual_replayed": 2
+    },
+    {
+      "slice": 23,
+      "orders": [
+        {
+          "side": 0,
+          "frame": 2,
+          "trits": [
+            5,
+            5,
+            10,
+            17,
+            1,
+            8
+          ],
+          "edge_lower": 8,
+          "covered23": 0,
+          "left_triples": 34156,
+          "right_triples": 47472,
+          "priced_products": 0,
+          "stopped": false
+        },
+        {
+          "side": 1,
+          "frame": 2,
+          "trits": [
+            0,
+            5,
+            5,
+            10,
+            54,
+            1
+          ],
+          "edge_lower": 8,
+          "covered23": 1,
+          "left_triples": 46674,
+          "right_triples": 43554,
+          "priced_products": 1,
+          "stopped": false
+        }
+      ],
+      "covered23": 1,
+      "covered21": 0,
+      "new_vs_five23": 1,
+      "overlap_five23": 0,
+      "new_vs_five21": 0,
+      "ledger_sha256": "865b2094618b9a5ba3a754d190dab303f6409a1e17821d3b8e8e465e5b83fdee",
+      "dual_replayed": 1
+    }
+  ],
+  "setup_seconds": 4.67,
+  "total_seconds": 39.532,
+  "scope": "One cheapest-edge-bound tuple per starting order and body. Exact full-state joins within those four tuples only. No claim of complete six-run coverage."
+}

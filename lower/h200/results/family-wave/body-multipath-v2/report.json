@@ -1,0 +1,37 @@
+{
+  "initial": 2261,
+  "alternate_scrambles": 541,
+  "control_new": 0,
+  "additional": 9,
+  "covered": 2270,
+  "compile_seconds": 4.333462957991287,
+  "frozen_overlap": {
+    "indexed": 0,
+    "complete_body": 0,
+    "global_universe": 0,
+    "any": 0
+  },
+  "fresh_against_frozen": 9,
+  "overlap_seconds": 0.15063583303708583,
+  "timings": {
+    "control": {
+      "wall_seconds": 1.6453918339684606,
+      "cpu_seconds": 1.459067,
+      "summary": "sources 2261 windows 271419 candidates 16344322 body_matches 276884 novel_occurrences 0 unique 0"
+    },
+    "alternates": {
+      "wall_seconds": 1.8061732499627396,
+      "cpu_seconds": 1.6165660000000006,
+      "summary": "sources 2261 windows 271419 candidates 16344322 body_matches 276884 novel_occurrences 276884 unique 2261"
+    },
+    "multi": {
+      "wall_seconds": 1.7414926249766722,
+      "cpu_seconds": 1.5653650000000008,
+      "summary": "sources 2802 windows 336426 candidates 20126552 body_matches 343626 novel_occurrences 21 unique 9"
+    }
+  },
+  "total_wall_seconds": 10.226313000079244,
+  "alternates_sha256": "dbe67751b69f0729732d83a848f71e4bbac0f4001bb08d40200886d7dbc61911",
+  "added_sha256": "1b927f936cfa191daf308215929cdd6b122e3443a3b33d5667dd69a28e309958",
+  "scope": "One frozen body; positive-only dual-model replay. No live/global overlap credit."
+}

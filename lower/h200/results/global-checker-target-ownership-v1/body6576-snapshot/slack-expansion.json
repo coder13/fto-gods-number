@@ -1,0 +1,28 @@
+{
+  "source_witness_sha256": "ca221c2b8cce5545792bf08d0033cf939507e9fea31c8487b3cbd9d6dc832b2a",
+  "depth": 5,
+  "paths_by_depth": {
+    "0": 1,
+    "1": 16,
+    "2": 256,
+    "3": 4096,
+    "4": 65536,
+    "5": 1048576
+  },
+  "owned_transitions": 1921,
+  "candidates": 10451,
+  "unique": 1763,
+  "seed_overlap": 1763,
+  "new_vs_seed": 0,
+  "complete_bodies": 0,
+  "bodies": {
+    "6576": 1763
+  },
+  "witness_sha256": "ca221c2b8cce5545792bf08d0033cf939507e9fea31c8487b3cbd9d6dc832b2a",
+  "provenance_sha256": "e1dd42bf16860821543e36218986aa4015747577e227bbf941b7b58a5d3d8983",
+  "scope": "Positive witnesses in frozen region only; other historical overlap unknown.",
+  "audit": {
+    "verified": 1763,
+    "new_vs_seed": 0
+  }
+}

@@ -7,6 +7,8 @@
 #include <fstream>
 #include <iostream>
 #include <numeric>
+#include <map>
+#include <tuple>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -167,6 +169,10 @@ HD bool bloom(Filter f, L hash, bool write) {
     U miss=0;
     for (U i=0; i<8; ++i) {
         U mask=(1u<<((a>>(5*i))&31))|(1u<<((b>>(5*i))&31));
+#ifdef FTO_COMPACT
+        // Eight probes at radius ten to avoid saturating the smaller filter.
+        if (f.blocks==4608ull*32768) mask=1u<<((a>>(5*i))&31);
+#endif
         if (write) {
 #ifdef __CUDA_ARCH__
             atomicOr(p+i,mask);
@@ -187,7 +193,15 @@ HD U reserve(U* p) {
 }
 HD void expand(const Tables& t, const Node& parent, U m, U d, U limit, U radius,
                bool reverse, Counters* count, Node* next, Node* hits) {
-    if (d && !(reverse && d==1) && !t.t->allow[16*last(parent,d)+m]) return;
+    // The first two moves use the six pair representatives. For the
+    // third move use the solved-body least-word audit in reverse23.py.
+    if (reverse && d==1) {
+        if (m!=1 && m!=3 && m!=7 && m!=9 && m!=11 && m!=15) return;
+    } else if (reverse && d==2) {
+        U face=last(parent,d)&7;
+        U mask=face==1 ? 0xfdfdu : face==3 ? 0xf3f3u : 0x0202u;
+        if (!(mask & (1u<<m))) return;
+    } else if (d && !t.t->allow[16*last(parent,d)+m]) return;
     Node n=child(*t.t,parent,d,m);
     U r=limit-d-1;
     if (reverse) {
@@ -221,7 +235,7 @@ template<class T> T* allocate(L n, const T* src=nullptr) {
 struct Search {
     Model model;
     Tables tables{};
-    U depth, radius, split, shards, batch, firstMask;
+    U depth, radius, split, shards, batch, firstMask, secondMask;
     Node *buf[MAX_D+1]{}, *hits=nullptr;
     Counters* deviceCount=nullptr;
     std::vector<Node> prefixes, shortHits[MAX_D+1], hostHits;
@@ -244,8 +258,30 @@ struct Search {
                         allocate<uint16_t>(index.stab.size(),host.stab)};
         }
         tables.t=allocate<Model>(1,&model);
-        // MiB for each radius, total ~123 GiB at r=11.
+        // Fixed sizes keep the filter layout reproducible across restarts.
+#ifdef FTO_COMPACT
+        check(radius<=10,"compact build supports radius through ten");
+        constexpr L mib[]={0,1,1,1,1,1,1,4,96,768,4608};
+#else
+#ifdef FTO_H200
+        constexpr L mib[]={0,1,1,1,1,1,1,4,96,1536,12288,122880};
+#else
         constexpr L mib[]={0,1,1,1,1,1,1,4,96,1536,12288,112640};
+#endif
+#endif
+#ifdef __CUDACC__
+        if (radius==11) {
+            size_t available=0,total=0;
+            GPU(cudaMemGetInfo(&available,&total));
+            constexpr L unit=1ULL<<20;
+            L filters=std::accumulate(mib,mib+radius+1,L(0));
+            L scratch=(L(std::max(depth,radius)+1)*17+16)*batch*sizeof(Node)+sizeof(Counters);
+            L needed=filters*unit+scratch;
+            std::cerr<<"MiB after edge index: free "<<available/unit<<" total "<<total/unit
+                     <<" filters "<<filters<<" buffers "<<(scratch+unit-1)/unit<<'\n';
+            check(available>=needed+1024*unit,"insufficient VRAM plus 1 GiB reserve");
+        }
+#endif
         for (U i=1; i<=radius; ++i) {
             L blocks=mib[i]*32768;
             U* p=allocate<U>(blocks*8);
@@ -259,19 +295,67 @@ struct Search {
         // Each input contributes at most sixteen records to either output.
         // Reuse buffers only after all descendants in that slice return.
         for (U i=0; i<=std::max(depth,radius); ++i)
-            buf[i]=allocate<Node>(L(batch)*16);
+            buf[i]=allocate<Node>(L(batch)*17);
         hits=allocate<Node>(L(batch)*16);
         deviceCount=allocate<Counters>(1);
+#ifdef __CUDACC__
+        if (radius==11) {
+            size_t available=0,total=0;
+            GPU(cudaMemGetInfo(&available,&total));
+            std::cerr<<"MiB after all allocations: used "<<(total-available)/1048576
+                     <<" free "<<available/1048576<<'\n';
+        }
+#endif
     }
+    using Corner = std::array<B,24>;
+    struct Entry {
+        std::tuple<U,std::string,int> best;
+        L count=0;
+    };
+    bool merge=false;
+    Corner moves[16], goals[12];
+    std::map<Corner,Entry> rows;
+    static constexpr const char* hex="0123456789abcdef";
     void emit(const Node& n, U d) {
         int f=goal(model,n.s);
         check(f>=0,"device goal mismatch");
-        std::cout<<"hit "<<f<<' ';
-        if (!d) std::cout<<'-';
-        for (U i=1; i<=d; ++i) std::cout<<"0123456789abcdef"[last(n,i)];
-        std::cout<<'\n';
+        std::string word;
+        if (!d) word="-";
+        for (U i=1; i<=d; ++i) word+=hex[last(n,i)];
+        if (!merge) std::cout<<"hit "<<f<<' '<<word<<'\n';
+        else {
+            Corner x=goals[f];
+            for (U k=d; k; --k) {
+                Corner y;
+                const Corner& p=moves[last(n,k)^8];
+                for (U j=0;j<24;++j) y[j]=x[p[j]];
+                x=y;
+            }
+            Entry& e=rows[x];
+            auto candidate=std::make_tuple(d,word,f);
+            if (!e.count || candidate<e.best) e.best=std::move(candidate);
+            ++e.count;
+        }
         ++found;
     }
+    void flushRows() {
+        if (!merge) return;
+        L counted=0;
+        for (const auto& kv:rows) {
+            const Entry& e=kv.second;
+            std::cout<<"merged "<<std::get<2>(e.best)<<' '<<std::get<1>(e.best)<<' '<<e.count<<' ';
+            for (B c:kv.first) std::cout<<hex[c>>4]<<hex[c&15];
+            std::cout<<'\n';
+            counted+=e.count;
+        }
+        check(counted==found,"lost hit");
+        rows.clear();
+    }
+    // First Bloom gate normally retains only a few hundred nodes out of
+    // a million. Accumulate them at this one layer to avoid launching
+    // tiny kernels down the remaining levels for each incoming batch.
+    // No partial batch survives the end of a shard.
+    U pending=0;
     void visit(Node* in, U size, U d, bool reverse) {
         const U limit=reverse?radius:depth;
         check(size>0 && size<=batch && d<limit,"batch bounds");
@@ -279,16 +363,18 @@ struct Search {
             check(seen[d]<=~L(0)-size,"count overflow");
             seen[d]+=size;
         }
+        const bool gate=!reverse && radius && d+1+radius==depth;
+        Node* dst=buf[d+1]+(gate ? pending : 0);
         Counters c{};
 #ifdef __CUDACC__
         GPU(cudaMemset(deviceCount,0,sizeof(c)));
-        kernel<<<(size*16+255)/256,256>>>(tables,in,size,d,limit,radius,reverse,deviceCount,buf[d+1],hits);
+        kernel<<<(size*16+255)/256,256>>>(tables,in,size,d,limit,radius,reverse,deviceCount,dst,hits);
         GPU(cudaGetLastError());
         GPU(cudaMemcpy(&c,deviceCount,sizeof(c),cudaMemcpyDeviceToHost));
 #else
         for (U i=0; i<size; ++i)
             for (U m=0; m<16; ++m)
-                expand(tables,in[i],m,d,limit,radius,reverse,&c,buf[d+1],hits);
+                expand(tables,in[i],m,d,limit,radius,reverse,&c,dst,hits);
 #endif
         check(c.kept<=16*size && c.hits<=16*size && (!reverse||!c.hits),"frontier overflow");
         if (c.hits) {
@@ -299,6 +385,12 @@ struct Search {
             h=hostHits.data();
 #endif
             for (U i=0; i<c.hits; ++i) emit(h[i],d+1);
+        }
+        if (gate) {
+            pending+=c.kept;
+            if (pending<batch) return;
+            c.kept=pending;
+            pending=0;
         }
         for (U pos=0; pos<c.kept; pos+=batch)
             visit(buf[d+1]+pos,std::min(batch,c.kept-pos),d+1,reverse);
@@ -312,7 +404,7 @@ struct Search {
     }
     void buildFilters() {
         // Include length 0 and 1 in every filter, then all continuations
-        // of first move 0. The second turn is deliberately unrestricted.
+        // of first move 0 through the six representative pairs.
         if (!radius) return;
         Node root{model.frame[0],{}};
         Node one=child(model,root,0,0);
@@ -340,7 +432,9 @@ struct Search {
         if (goal(model,n.s)>=0) shortHits[d].push_back(n);
         for (U m=0; m<16; ++m)
             if ((!d && (!firstMask || (firstMask & (1u<<m)))) ||
-                (d && ((firstMask && d==1) || model.allow[16*last(n,d)+m])))
+                (d==1 && firstMask && (!secondMask || (secondMask & (1u<<m)))) ||
+                (d==2 && secondMask) ||
+                (d && !(d==1 && firstMask) && model.allow[16*last(n,d)+m]))
                 partition(child(model,n,d,m),d+1);
     }
     void run(U shard) {
@@ -360,6 +454,14 @@ struct Search {
                 visit(buf[split],size,split,false);
             }
         }
+        if (pending) {
+            const U n=pending;
+            pending=0;
+            check(depth>radius && depth-radius>split && n<batch,"partial gate bounds");
+            visit(buf[depth-radius],n,depth-radius,false);
+        }
+        check(pending==0,"undrained gate");
+        flushRows();
         std::cout<<"done "<<shard<<' '<<found;
         for (U d=split; d<depth; ++d) std::cout<<' '<<seen[d];
         std::cout<<std::endl;
@@ -373,7 +475,7 @@ U arg(const char* s,U hi) {
     return U(n);
 }
 int main(int argc,char** argv) try {
-    check(argc==9 || argc==10,"expected model rootFile depth radius split shards batch fast [firstMask]");
+    check(argc>=9 && argc<=12,"expected model rootFile depth radius split shards batch fast [firstMask [secondMask]]");
     Search s{};
     auto load=[](const char* file,void* dst,size_t size) {
         std::ifstream f(file,std::ios::binary);
@@ -388,15 +490,53 @@ int main(int argc,char** argv) try {
     s.shards=arg(argv[6],10000000);
     s.batch=arg(argv[7],1<<20);
     bool fast=arg(argv[8],1);
-    s.firstMask=argc==10 ? arg(argv[9],65535) : 0;
+    s.firstMask=argc>=10 ? arg(argv[9],65535) : 0;
+    s.secondMask=argc>=11 ? arg(argv[10],65535) : 0;
+    check(!s.secondMask || (s.firstMask==1 && s.split>=3),"bad second mask");
     check(!s.firstMask || s.split>=2,"reduced first turn requires split>=2");
     check(s.shards && s.batch && (fast || s.radius<=6),"invalid size or large job without edge map");
+    if (argc==12) {
+        std::array<Search::Corner,28> data{};
+        load(argv[11],data.data(),sizeof(data));
+        for (U m=0;m<16;++m) {
+            s.moves[m]=data[m];
+            for (B v:data[m]) check(v<24,"bad corner site");
+        }
+        for (U f=0;f<12;++f) s.goals[f]=data[16+f];
+        s.merge=true;
+    }
     s.partition(root,0);
     check(s.shards<=s.prefixes.size(),"too many shards");
     s.setup(fast);
     s.buildFilters();
-    U i;
-    while (std::cin>>i) s.run(i);
+    // Reverse filters depend on the solved frames and radius alone.
+    // Permit changing the forward body only between completed shards.
+    const U maxDepth=s.depth;
+    std::string token;
+    while (std::cin>>token) {
+        if (token!="body" && token!="orbit") { s.run(arg(token.c_str(),s.shards-1)); continue; }
+        U depth,shards,mask;
+        check(bool(std::cin>>depth>>shards>>mask),"body header");
+        check(s.firstMask && s.split==4 && depth>=std::max(4u,s.radius)
+              && depth<=maxDepth && mask && mask<=65535 && shards,"body settings");
+        Node next{};
+        for (U j=0;j<36;++j) {
+            U v;
+            check(bool(std::cin>>v) && (j<12 ? v<12 : v>=12 && v<36),"body byte");
+            next.s.a[j]=B(v);
+        }
+        s.depth=depth;
+        s.shards=shards;
+        s.firstMask=token=="orbit" ? mask : 1;
+        s.secondMask=token=="orbit" ? 0 : mask;
+        s.prefixes.clear();
+        for (auto& layer:s.shortHits) layer.clear();
+        s.partition(next,0);
+        check(shards==s.prefixes.size(),"expected one opening per shard");
+        std::cout<<"ready "<<depth<<' '<<shards<<' '<<mask;
+        for (B x:next.s.a) std::cout<<' '<<U(x);
+        std::cout<<std::endl;
+    }
     check(std::cin.eof(),"shard input");
     return 0;
 } catch (const std::exception& e) {

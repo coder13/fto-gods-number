@@ -1,0 +1,3 @@
+ℹ [15/16] Built Fto.LabelEightTail (13s)
+info: Fto/LabelEightTail.lean:107:0: 'Fto.Sliced.LabelEight.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (16 jobs).

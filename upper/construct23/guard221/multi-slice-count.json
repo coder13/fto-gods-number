@@ -1,0 +1,17 @@
+{
+  "charged_word_lengths": {
+    "4": 2,
+    "5": 24,
+    "20": 320,
+    "21": 3840
+  },
+  "distinct_images_with_certificate_at_most_20": 199296,
+  "entrances": 26,
+  "corner_words": 161,
+  "distinct_literal_states": 4186,
+  "distinct_bodies": 26,
+  "distinct_body_images": 14976,
+  "paired_actions": 576,
+  "distinct_full_state_images": 2411136,
+  "sha256_sorted_literal_states": "ea97b68ae3133d14054083530181fe4340c770912d71ddee24e50809e543bcec"
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "CPU source generation and SHA only. Persistent generator in both modes. Per-pair regeneration vs local cross-batch cache. No scan or new coverage.",
+  "pairs": [
+    2,
+    14,
+    18,
+    19,
+    27,
+    32,
+    33,
+    36,
+    39,
+    44,
+    47
+  ],
+  "source_jobs": 22,
+  "unique_sources": 4,
+  "build_s": 10.728272375068627,
+  "generator_startup_s": 45.84860541706439,
+  "per_pair_s": 313.6370485840598,
+  "cached_s": 8.606796500040218,
+  "grouped_unique_s": 7.550765749998391,
+  "cache_reopen_s": 2.9113146249437705,
+  "cache_stats": {
+    "hits": 18,
+    "misses": 4,
+    "hashes": 4
+  },
+  "corruption_rejected": true,
+  "pinned_control": 223564,
+  "source_sha256": {
+    "394881": "b2f353ab9cd73a79ab9f8538402985fa25c3be2f641303a5d482882867473a86",
+    "44438": "06945cbb823ea9be44278048f630e8e290af8a30cfbb28dc07aa68accab8df0d",
+    "321705": "5f0e46bcdcde9ca00f5b98091873193ca6db18f9b37c22f60f917cc5ff1f4270",
+    "52452": "2eb532e3a1da1bd92e8e756ed026b371779ed9a76e5b1e4e21a7d0c912e8a3df"
+  },
+  "full_schedule": {
+    "pairs": 48,
+    "jobs": 96,
+    "unique_sources": 12
+  },
+  "fingerprint": "68f4932c809eeeb6e28871b08db08d512aaaec6e716bc99c331dfad3c938d2b0"
+}

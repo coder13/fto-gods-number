@@ -1,0 +1,127 @@
+{
+  "depth": 3,
+  "reports": [
+    {
+      "candidate": 2,
+      "initial": 6,
+      "added": 0,
+      "remaining": 6,
+      "routes": 8
+    },
+    {
+      "candidate": 4,
+      "initial": 1,
+      "added": 0,
+      "remaining": 1,
+      "routes": 14
+    },
+    {
+      "candidate": 8,
+      "initial": 4,
+      "added": 0,
+      "remaining": 4,
+      "routes": 9
+    },
+    {
+      "candidate": 9,
+      "initial": 2,
+      "added": 0,
+      "remaining": 2,
+      "routes": 29
+    },
+    {
+      "candidate": 11,
+      "initial": 5,
+      "added": 0,
+      "remaining": 5,
+      "routes": 9
+    },
+    {
+      "candidate": 12,
+      "initial": 4,
+      "added": 0,
+      "remaining": 4,
+      "routes": 9
+    },
+    {
+      "candidate": 13,
+      "initial": 5,
+      "added": 0,
+      "remaining": 5,
+      "routes": 9
+    },
+    {
+      "candidate": 14,
+      "initial": 4,
+      "added": 0,
+      "remaining": 4,
+      "routes": 9
+    },
+    {
+      "candidate": 15,
+      "initial": 4,
+      "added": 0,
+      "remaining": 4,
+      "routes": 9
+    },
+    {
+      "candidate": 19,
+      "initial": 5,
+      "added": 0,
+      "remaining": 5,
+      "routes": 9
+    },
+    {
+      "candidate": 20,
+      "initial": 5,
+      "added": 0,
+      "remaining": 5,
+      "routes": 9
+    },
+    {
+      "candidate": 21,
+      "initial": 4,
+      "added": 0,
+      "remaining": 4,
+      "routes": 12
+    },
+    {
+      "candidate": 23,
+      "initial": 1,
+      "added": 0,
+      "remaining": 1,
+      "routes": 72
+    },
+    {
+      "candidate": 25,
+      "initial": 2,
+      "added": 0,
+      "remaining": 2,
+      "routes": 39
+    },
+    {
+      "candidate": 26,
+      "initial": 1,
+      "added": 0,
+      "remaining": 1,
+      "routes": 39
+    },
+    {
+      "candidate": 27,
+      "initial": 1,
+      "added": 0,
+      "remaining": 1,
+      "routes": 42
+    },
+    {
+      "candidate": 28,
+      "initial": 1,
+      "added": 0,
+      "remaining": 1,
+      "routes": 42
+    }
+  ],
+  "completed": 0,
+  "seconds": 0.703,
+  "scope": "Existing parent words and exact commuting reductions only; no new direct search."
+}

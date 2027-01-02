@@ -1,0 +1,36 @@
+{
+  "scope": "Physical center-only inverse checks of all reported holes; one full independent forward union; coordinate predicate checked on all balanced palettes.",
+  "initial_palettes": 95040,
+  "same_side_pairs": [
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      18,
+      11
+    ],
+    [
+      19,
+      10
+    ]
+  ],
+  "checked_holes": 864,
+  "pattern_count": 48,
+  "full_forward_targets": [
+    0
+  ],
+  "seconds": 28.808759666000697
+}

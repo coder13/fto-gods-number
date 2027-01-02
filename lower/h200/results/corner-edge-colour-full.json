@@ -1,0 +1,57 @@
+{
+  "samples_per_depth": 256,
+  "seed": 230032,
+  "symmetries": 576,
+  "independent_shallow_depth": 3,
+  "table_sha256": "b60e2a681a0f4fdb0a52b74875603fc7493841caa9a8b176c6930ba0575aa1fd",
+  "entries": 30412800,
+  "columns": [
+    "corner-edge-colour",
+    "edge-centre",
+    "maximum"
+  ],
+  "depths": {
+    "15": {
+      "pruned": [
+        0,
+        0,
+        0
+      ],
+      "strict_over_edge_center": 48,
+      "maxima": [
+        8,
+        8,
+        8
+      ]
+    },
+    "16": {
+      "pruned": [
+        154,
+        176,
+        229
+      ],
+      "strict_over_edge_center": 53,
+      "maxima": [
+        8,
+        8,
+        8
+      ]
+    },
+    "17": {
+      "pruned": [
+        256,
+        256,
+        256
+      ],
+      "strict_over_edge_center": 51,
+      "maxima": [
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "search_probe": null,
+  "native_probe": null,
+  "scope": "Sampled walk pruning only. Both projections use all solved frames."
+}

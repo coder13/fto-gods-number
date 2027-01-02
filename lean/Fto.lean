@@ -6,6 +6,7 @@ import Fto.Fast31
 import Fto.DeepTable
 import Fto.Trapezoid
 import Fto.Run32
+import Fto.RepairFrontier
 import Fto.MixedJoin
 import Fto.ShortPaired
 import Fto.DeepRows
@@ -410,6 +411,10 @@ theorem Fto.bridge (s : Fto.State) {n : Nat} (hs : Fto.within s n)
 #print axioms Fto.Physical.Trapezoid.base
 #print axioms Fto.Physical.Trapezoid.census32
 #print axioms Fto.Physical.Run32.upper32
+#print axioms Fto.Physical.RareJoin.both29
+#print axioms Fto.Physical.RareJoin.nearby
+#print axioms Fto.Physical.RepairFrontier.refine
+#print axioms Fto.Physical.RepairFrontier.reduce
 #print axioms Fto.Sliced.CensusPoints.certificates
 #print axioms Fto.Sliced.CensusPoints.laneCount
 #print axioms Fto.Physical.Trapezoid.finish

@@ -1,0 +1,1 @@
+families 1357 sampled22 1255 sampled23 311 union 7875890 fixed left 7898 with 24-turn words 3268

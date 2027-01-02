@@ -1,0 +1,7 @@
+only paths containing a return of length 6 to 10
+matched 132710400 relative corners
+ring 21 keys [0,369600) budget 22 input 2
+depth 6 covered 0 open 2 possible 824 cpu_checked 0 hits_replayed 0 seconds 0.0134833
+depth 7 covered 0 open 2 possible 15200 cpu_checked 0 hits_replayed 0 seconds 0.0556559
+depth 8 covered 0 open 2 possible 161920 cpu_checked 0 hits_replayed 0 seconds 0.00508262
+depth 9 covered 1 open 1 possible 1458384 cpu_checked 0 hits_replayed 1 seconds 0.0270082

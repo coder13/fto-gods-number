@@ -1,0 +1,23 @@
+{
+  "complete_families": 1448,
+  "complete_family_positions": 100961280,
+  "order_six_words": 728,
+  "order_six_in_new_family": 6,
+  "generic_partial_classes": 49437,
+  "generic_partial_positions": 2372976,
+  "additional_positions": 2378776,
+  "within_23_mod_rotations": 103340056,
+  "unclassified_mod_rotations": 31408133379194776659944,
+  "remaining_full_state_classes_by_stabilizer": {
+    "1": 654336112006439669721,
+    "2": 120212111845,
+    "3": 34005326,
+    "4": 3137888,
+    "6": 11148,
+    "8": 0,
+    "12": 0,
+    "16": 0,
+    "24": 0,
+    "48": 0
+  }
+}

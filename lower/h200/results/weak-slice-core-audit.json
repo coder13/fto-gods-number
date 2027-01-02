@@ -1,0 +1,21 @@
+{
+  "slice": 6,
+  "head": [
+    694,
+    43
+  ],
+  "middle_control": [
+    0,
+    4
+  ],
+  "tail": [
+    4,
+    4
+  ],
+  "states": 11520,
+  "exported": 11520,
+  "exact_native_set_equality": true,
+  "selected_palette": "27272728282a282b2b2b2a2a",
+  "replayed_solutions": 11520,
+  "uncompressed_sha256": "7bef89ff2a3df5a47bd5406856680ee8af75fedad526640417dd8b33e0869a05"
+}

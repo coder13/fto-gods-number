@@ -1,0 +1,14 @@
+{
+  "total_tuples_checked": 1133568,
+  "max_total_price": 5,
+  "runs": [
+    3,
+    4
+  ],
+  "tail_caps": [
+    1,
+    2,
+    3
+  ],
+  "scope": "Full labelled shallow control of existence of a minimum-cost, lexicographically minimal slide-safe representative."
+}

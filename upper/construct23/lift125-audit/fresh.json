@@ -1,0 +1,93 @@
+[
+  {
+    "index": 99,
+    "row": 206,
+    "corner": 7870,
+    "canonical_sha256": "4b8904e404118e19a39743fe10e5dec10ad9e0484a48e00384cedea24a52b680",
+    "state": "02070506000402060702040107010305000301040006050318191a1b1e1f20231c21221d292425262426252529282a2b2b2a2729262427282b2a2827",
+    "word": "b7397349757a635ce7b60e3",
+    "length": 23,
+    "goal": 3,
+    "job": 939,
+    "previous_word": "734eb4e4818d85e9b79ad152",
+    "minority": 6
+  },
+  {
+    "index": 107,
+    "row": 243,
+    "corner": 419,
+    "canonical_sha256": "0010b2a0e43d1a30e67885d10f92eff4b98545654273b76e126122c077cd9c10",
+    "state": "00030104020401070402060007050602050300060507010318191a1b1e23201d1c21221f2529242529262924262a2b28272b2a2426252b2728272a28",
+    "word": "6862c63738376a7314eb53f",
+    "length": 23,
+    "goal": 1,
+    "job": 1043,
+    "previous_word": "76837c745a83db82cb714eb7",
+    "minority": 6
+  },
+  {
+    "index": 108,
+    "row": 243,
+    "corner": 2127,
+    "canonical_sha256": "f3a93e8bc22ff912959ffb7edd056c26c530f108ba15b849d394e01b6620aa13",
+    "state": "00060503010305070400030104020600050602070204010718191a1b1e23201d1c21221f2529242529262924262a2b28272b2a2426252b2728272a28",
+    "word": "686b247b784e27bce7279c3",
+    "length": 23,
+    "goal": 3,
+    "job": 1035,
+    "previous_word": "73f3467cf27b512d90a8fafe",
+    "minority": 6
+  },
+  {
+    "index": 109,
+    "row": 243,
+    "corner": 3568,
+    "canonical_sha256": "0956fd7c3b06a7ec56f8582bd16e93290a3605e0c36ba8163fd15fe0d4d727b7",
+    "state": "01030507020705060301040004020600000605030204010718191a1b1e23201d1c21221f2529242529262924262a2b28272b2a2426252b2728272a28",
+    "word": "d3c9e3ef27e043eae06f63",
+    "length": 22,
+    "goal": 1,
+    "job": 1043,
+    "previous_word": "76cece4f59f2c6946a8e2f46",
+    "minority": 6
+  },
+  {
+    "index": 269,
+    "row": 411,
+    "corner": 1833,
+    "canonical_sha256": "f8154c38a574cf0534501ce428a2a65e9962bff2b686dcfaf59addb6ba4031ea",
+    "state": "00040206050701030300060507020401010400030207050618191b1a1e231d20211c1f222429262925262625242b27282a272b2425292828272a2a2b",
+    "word": "a517ea9a56560d059f52b52",
+    "length": 23,
+    "goal": 7,
+    "job": 2229,
+    "previous_word": "12509025253efaeb54823642",
+    "minority": 6
+  },
+  {
+    "index": 272,
+    "row": 411,
+    "corner": 3627,
+    "canonical_sha256": "6beb9beef0d65ff8c4adbd349cae90fb50ab1a7a138b2be9e2e03eda60a1503e",
+    "state": "01030507020705060605030004000301020600040204010718191b1a1e231d20211c1f222429262925262625242b27282a272b2425292828272a2a2b",
+    "word": "3d9a6a05aeac9d2dab97289",
+    "length": 23,
+    "goal": 3,
+    "job": 2223,
+    "previous_word": "1a59a5061bcfe892d1274361",
+    "minority": 6
+  },
+  {
+    "index": 413,
+    "row": 587,
+    "corner": 3735,
+    "canonical_sha256": "1336f93a9fc7139d8677a237da58ec55f7ffa5e4a32f3ce9dc0e7ff70e64d543",
+    "state": "010305070503000607050602040003010204010700040206181a1b22211d1c1e1f202319242926242625252924282b2b28272829252627272b2a2a2a",
+    "word": "9512c5fd2390ef50ca1ad10",
+    "length": 23,
+    "goal": 9,
+    "job": 3469,
+    "previous_word": "f8eb436ca4a9b95f1cbf9373",
+    "minority": 6
+  }
+]

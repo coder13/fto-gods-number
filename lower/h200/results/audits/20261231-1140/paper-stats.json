@@ -1,0 +1,36 @@
+{
+  "pilot": 81,
+  "additional": 908,
+  "families": 989,
+  "family_rows": 11393280,
+  "groups": {
+    "A": {
+      "queued": 29,
+      "audited": 29
+    },
+    "symmetry12": {
+      "queued": 26,
+      "audited": 26
+    },
+    "B": {
+      "queued": 195,
+      "audited": 129
+    },
+    "C": {
+      "queued": 339,
+      "audited": 292
+    },
+    "D": {
+      "queued": 741,
+      "audited": 432
+    },
+    "E": {
+      "queued": 27,
+      "audited": 0
+    }
+  },
+  "recorded_solution_bound": {
+    "22": 79,
+    "23": 910
+  }
+}

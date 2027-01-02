@@ -1,0 +1,15 @@
+Wed Dec 30 11:48:13 MST 2026
+uncovered AE states 9384
+uncovered bases 59964 2.640908659s
+1206466 orbits 5.342539505s
+"$bin"/exceptions --short-eleven "$p"/short.bin --compact --enumerate >   5.52s user 0.61s system 112% cpu 5.425 total
+uncovered AE states 9384
+uncovered bases 59964 2.655294032s
+"$bin"/exceptions --short-eleven "$p"/short.bin --bases > "$p"/far-bases.txt  2.97s user 0.58s system 126% cpu 2.812 total
+   59964 /tmp/fto32-audit-OMJSXf/far-bases.txt
+ 1206466 /tmp/fto32-audit-OMJSXf/far.txt
+ 1266430 total
+Wed Dec 30 11:48:21 MST 2026
+"$bin"/anchors --probe31 jump/words.bin --all-file "$p"/far.txt 29 11 256 fle  41.68s user 0.94s system 101% cpu 41.993 total
+1206466 /tmp/fto32-audit-OMJSXf/far.tsv
+Wed Dec 30 11:49:03 MST 2026

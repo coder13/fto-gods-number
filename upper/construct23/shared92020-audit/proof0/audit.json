@@ -1,0 +1,8 @@
+{
+  "body": "18191b1a1c1e1f212223201d2624262529292425252a272b2a2b2829262428272a2b2728",
+  "lanes": 11520,
+  "packed_columns": 24,
+  "lean_sha256": "e697c4328cfe1560d3c5a8245e41010a1204a3da4a59155da8df3f61ed05aced",
+  "canonical_sha256": "f668766e727400b44a29a9f7b97b70fee53d8f43d481bdbb366a86317952f4cb",
+  "scope": "Packed source linked to all native-replayed words. Large Lean kernel computation was checked by coordinator, not rerun here."
+}

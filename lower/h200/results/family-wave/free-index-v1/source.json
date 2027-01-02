@@ -1,0 +1,12 @@
+{
+  "source": "Coordination thread extreme-direct and retry positive witnesses",
+  "inputs": {
+    "extreme-direct-targets.tsv": "f6a084a9ec40440cfbac29acddc39d9a6d22988fe42ae3e6ee3992d711578391",
+    "extreme-direct-solutions.tsv": "c261375728e65e297d8659902df3db2b0ea36918a58e36f03f4d52304195f3e2",
+    "extreme-retry-targets.tsv": "f0e8553913b5d2ad1a2cdaae48b765e6079b0b22343dec129f9a6eb48bff79e1",
+    "extreme-retry-solutions.tsv": "8a8ea6b412f481449a83e63677d00e0c558a20582e6f3f1830a6223e560f5973"
+  },
+  "joined_sha256": "75144daae7e9d72df4120bbd54e436f908d9fde2831bf989b48fc8c904339db0",
+  "rows": 132,
+  "scope": "132 positive witnesses; no claim of novelty against other inventories."
+}

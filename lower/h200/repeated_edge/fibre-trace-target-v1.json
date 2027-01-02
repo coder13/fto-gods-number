@@ -1,0 +1,28 @@
+{
+  "scope": "Selected fixed-frame k v u product across 576 frames. u is the least-index shortest edge descent; v is minimum recorded centre cost, B fibre wins ties, A fixes corners. A negative result excludes only this selected product.",
+  "inputs": {
+    "data/experiments/refresh-audit/symbolic-region/factors.bin": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "lower/h200/results/global-checker-index-overlay-next193/remaining.tsv.gz": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "data/group/revisit/remaining.tsv": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "/private/tmp/fto-edge-dist.bin": "d55553747f2aed08313d56a0e23fe9fe5365c0763fc7a981a719ffc65eece313",
+    "/private/tmp/fto-fibre-union56-sorted.bin": "53f57e2de2f1dfc534271af6bb9979dddebcbe7b0ba49f3d9ed72426d0c9b0a7",
+    "/private/tmp/fto-edge-fibre56-full.bin": "a23a1b9036e41a5f88e61b0a1c5cc73664c02772edd11a21e4328c31a342b648",
+    "lower/h200/results/nested-factors-v1/banks-ab.json.gz": "734a0a45b5363c3b66005df8f2727fcbdcc7029730717ce330771ffa4bd4174a",
+    "lower/h200/results/global-return-gaps.tsv": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "trace_reduction": true,
+  "raw_budget_matches": 1249,
+  "accepted_transporter_matches": 1249,
+  "targets": 22046,
+  "controls": 32,
+  "native": "targets 22078 edge_cache 56844 center_hits 81951 full_hits 1730",
+  "matches": 1730,
+  "dual_verified_new": 0,
+  "witnesses": {},
+  "seconds": {
+    "prepare": 1.0949170000021695,
+    "compile_scan": 7.737733709000167,
+    "provenance_replay": 6.477270708001015,
+    "total": 15.309921750002104
+  }
+}

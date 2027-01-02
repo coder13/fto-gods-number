@@ -1,0 +1,35 @@
+{
+  "scope": "Frozen indexed residual classes and body6576 residual only. Matches are new relative to those scoped ledgers; other partial inventories may overlap. No inference for the rest of the puzzle.",
+  "inputs": {
+    "factors": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "indexed": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "body": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "gap_index": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "corner_bank_size": 525,
+  "extra_loops_sha256": "1fcd2c49f3ea7ed10fd9a7cbeade6f94989932405d3d73d316db8ceacadcc76b",
+  "indexed": {
+    "targets": 21972,
+    "body_projection_matches": 166,
+    "matches": 0,
+    "remaining": 21972
+  },
+  "body6576": {
+    "targets": 74,
+    "body_projection_matches": 0,
+    "matches": 0,
+    "remaining": 74
+  },
+  "overlap_between_strata": 0,
+  "distinct_targets": 22046,
+  "distinct_new": 0,
+  "positive_controls": 64,
+  "dual_replayed": 0,
+  "seconds": {
+    "prepare": 0.12456037499941885,
+    "compile": 0.42105633299797773,
+    "probe": 1.5005307079991326,
+    "total": 2.0707399579987396
+  },
+  "witnesses": []
+}

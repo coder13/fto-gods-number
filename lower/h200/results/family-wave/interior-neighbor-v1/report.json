@@ -1,0 +1,14 @@
+{
+  "source_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "selected": 766,
+  "eligible": 766,
+  "attempts": 253424,
+  "prior_positions": 94259,
+  "added": 189867,
+  "bodies": 153259,
+  "setup_seconds": 4.256913042045198,
+  "search_seconds": 9.458992167026736,
+  "total_seconds": 17.048059500055388,
+  "witness_sha256": "8f78846ba4520ba3dec20eb157f4d0461b82a3b2e2d760b1281dd8ccbcb5daa6",
+  "scope": "Positive-only interior insertion vs local extension pilot; no global credit."
+}

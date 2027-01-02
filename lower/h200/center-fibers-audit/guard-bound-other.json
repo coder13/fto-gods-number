@@ -1,0 +1,26 @@
+{
+  "seed": 22312,
+  "other_orbit": true,
+  "candidates": 47,
+  "tested": 1,
+  "found": 0,
+  "ms": 120000,
+  "threads": 4,
+  "one_turn_controls": 16,
+  "setup_seconds": 0.678,
+  "total_seconds": 120.708,
+  "rows": [
+    {
+      "prefix": [
+        0,
+        4
+      ],
+      "state": "010702040507010307050602040206000104000305030006231f1e2118191a1b201c221d262424252629252925272a2b282a272926242b28272b2a28",
+      "solution": null,
+      "proven_lower_bound": 19,
+      "nodes": 20849345822,
+      "seconds": 120.001
+    }
+  ],
+  "scope": "Selected two-turn neighbors of control A only. Missing solutions are unknown. No full-slice claim."
+}

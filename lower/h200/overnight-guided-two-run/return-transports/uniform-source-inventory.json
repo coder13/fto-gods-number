@@ -1,0 +1,49 @@
+{
+  "scope": "Existing inventories intersected with the 616 weighted source fibers. No new search. Explicit panel matches dual-replayed. Packed-ledger credits depend on its previously audited construction.",
+  "source_fibers": 616,
+  "total_project_orbit_obligations": 1655429543165952,
+  "panel_rows": 455252,
+  "panel_replayed": 0,
+  "explicit_files": {
+    "guard_slice": {
+      "scanned": 24463,
+      "dual_replayed": 0
+    },
+    "frontier_returns": {
+      "scanned": 3382,
+      "dual_replayed": 0
+    },
+    "reverse3": {
+      "scanned": 14467,
+      "dual_replayed": 0
+    },
+    "region_inside": {
+      "scanned": 64,
+      "dual_replayed": 0
+    },
+    "region_outside": {
+      "scanned": 544,
+      "dual_replayed": 0
+    },
+    "splice_union": {
+      "scanned": 2261,
+      "dual_replayed": 0
+    }
+  },
+  "packed_center_rows": 48,
+  "packed_eligible_cells": 187971,
+  "project_orbits_by_source": {
+    "packed_union8": 187971
+  },
+  "distinct_credited_orbits": 187971,
+  "credited_cost_histogram": {
+    "23": 137243,
+    "22": 39346,
+    "21": 11382
+  },
+  "credited_by_required_budget": {
+    "23": 187971
+  },
+  "remaining_obligations": 1655429542977981,
+  "seconds": 5.809164500002225
+}

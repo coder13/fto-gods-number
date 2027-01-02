@@ -1,0 +1,54 @@
+{
+  "full_ledgers": [
+    {
+      "former_sparse_obligations_replayed": 29,
+      "ledger": "lower/h200/results/global-reverse3/dense15/repair1/body1.txt.gz",
+      "panel": 1,
+      "rows": 11520,
+      "sha256": "a5a0c039cdea75f7085bca8da4eb871839308b49281da6fc283f7d5a210d61ed"
+    },
+    {
+      "former_sparse_obligations_replayed": 22,
+      "ledger": "lower/h200/results/global-reverse3/dense15/body3/family.txt.gz",
+      "panel": 3,
+      "rows": 11520,
+      "sha256": "f0622bdb741139c910e8e14b683662381f61002b723332438d988ff4eb68ca6d"
+    },
+    {
+      "former_sparse_obligations_replayed": 32,
+      "ledger": "lower/h200/results/global-reverse3/dense15/repair4/body4.txt.gz",
+      "panel": 4,
+      "rows": 11520,
+      "sha256": "55675c601d6bb3fe4d93721a95e0219ff7a9b2b1fcfc8f7e73b92c17ec1afd16"
+    },
+    {
+      "former_sparse_obligations_replayed": 28,
+      "ledger": "lower/h200/results/global-reverse3/dense15/repair5/body5.txt.gz",
+      "panel": 5,
+      "rows": 11520,
+      "sha256": "92b4de94ec084ff9efa1220d5837d9edb31820b4b67fffe2c69c843e8a7d10be"
+    },
+    {
+      "former_sparse_obligations_replayed": 22,
+      "ledger": "lower/h200/results/global-reverse3/dense15/repair7/body7.txt.gz",
+      "panel": 7,
+      "rows": 11520,
+      "sha256": "1350941241f6a45db6e077b96d2e02a6ccce27bf0c4885b0c0b5f9a70ae98bad"
+    },
+    {
+      "former_sparse_obligations_replayed": 33,
+      "ledger": "lower/h200/results/global-reverse3/dense15/repair8/body8.txt.gz",
+      "panel": 8,
+      "rows": 11520,
+      "sha256": "f3e8778d0019715070cd4a5e069d79e2c4c81992849a3d5b5d4e91a1ece32f22"
+    }
+  ],
+  "prior_extra": {
+    "panel": 6,
+    "rank": 10333,
+    "state": "0506020702060004060503000301040005070103010702041e1b191c1a1f1d18222021232924242525252426262727272828282629292a2a2a2b2b2b",
+    "word": "63ec7adc9b4bf6a87c74ab4"
+  },
+  "remaining_two_families": 54,
+  "scope": "Selected residual words dual-replayed; full-ledger kernel proof is separate."
+}

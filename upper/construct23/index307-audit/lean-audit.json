@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Part0.lean",
+    "sha256": "bf77cbfaa1dc8be02457c35f56463478112d5203a8f5e7754a3b128c950dc468",
+    "seconds": 0.545,
+    "output": "'Fto.Construct23.Index307.Part0.receipt127' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part1.lean",
+    "sha256": "eb2984d2dc04c5f92e367a3ead549a05aee87321ebb41663bb86da474bf48439",
+    "seconds": 0.484,
+    "output": "'Fto.Construct23.Index307.Part1.receipt740' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part2.lean",
+    "sha256": "0c0a2d0755c8ea6dc1ee222a10b6dec636b9891aae076d0f7f78e193bd935d6c",
+    "seconds": 0.504,
+    "output": "'Fto.Construct23.Index307.Part2.receipt1293' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part3.lean",
+    "sha256": "6e7107312b00f76dcfa6dcbbe7e04f1d8c01d0988815c4e6db6f289140205074",
+    "seconds": 0.511,
+    "output": "'Fto.Construct23.Index307.Part3.receipt1525' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part4.lean",
+    "sha256": "ffe24fe7769e113c79f59de28a5963257f2ab4aa73687d0a0979b618ab739020",
+    "seconds": 0.484,
+    "output": "'Fto.Construct23.Index307.Part4.receipt1677' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part5.lean",
+    "sha256": "d6a60bbf610abc592d7d54aecc0caf9756f5f2c29e4e100e9d66528f29a69f1b",
+    "seconds": 0.514,
+    "output": "'Fto.Construct23.Index307.Part5.receipt2822' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part6.lean",
+    "sha256": "a7c9382e764271233162ad511c7365d4b6be6f08b83329122eaf357e1c6a682c",
+    "seconds": 0.473,
+    "output": "'Fto.Construct23.Index307.Part6.receipt3379' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part7.lean",
+    "sha256": "5ea0b02381e2818b9e70d8f8980f0192ca42e9294bfb04abc49bf7042a38e8b6",
+    "seconds": 0.481,
+    "output": "'Fto.Construct23.Index307.Part7.receipt3603' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part8.lean",
+    "sha256": "7cb1ad6fa5d756cd4861c24fefed0711d8a868c974dd84a52c58c31dc3a03f78",
+    "seconds": 0.716,
+    "output": "'Fto.Construct23.Index307.Part8.receipt3730' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part9.lean",
+    "sha256": "535ca3c7ef5b988290e3879a68c60cc0d3a3fc63b875835db2583e4ccc235c3b",
+    "seconds": 0.543,
+    "output": "'Fto.Construct23.Index307.Part9.receipt3826' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part10.lean",
+    "sha256": "e1039522b53ab5a4ced19719e2793ab1d41c1388d62c1b0edf56d7f20a508041",
+    "seconds": 0.478,
+    "output": "'Fto.Construct23.Index307.Part10.receipt4187' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part11.lean",
+    "sha256": "dff7e745b74b6df9ccb05640b19b955b0141d401f227aa010d85d33c93e0a8ad",
+    "seconds": 0.479,
+    "output": "'Fto.Construct23.Index307.Part11.receipt4905' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part12.lean",
+    "sha256": "fca2eceed66315ef40fcc5c3188667b02993f9aaddefb2d65813700b8d50315a",
+    "seconds": 0.472,
+    "output": "'Fto.Construct23.Index307.Part12.receipt6110' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part13.lean",
+    "sha256": "956f0d5e1d22f56a681ed119107077183203e4369b60ec01aea6ce9114bacad0",
+    "seconds": 0.484,
+    "output": "'Fto.Construct23.Index307.Part13.receipt6711' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part14.lean",
+    "sha256": "905caf354f70c5da9693467f365950d080e1229619ba0eda95f201ec6cd64c23",
+    "seconds": 0.474,
+    "output": "'Fto.Construct23.Index307.Part14.receipt8108' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part15.lean",
+    "sha256": "2de9a535d5444bb062f03ea38b365baeb4fd543959ba30f25559e243b4b4a81c",
+    "seconds": 0.479,
+    "output": "'Fto.Construct23.Index307.Part15.receipt8831' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part16.lean",
+    "sha256": "74ec8a1667503b6b3babb0955448354e9448abe49b27f6a81ded53520203a198",
+    "seconds": 0.475,
+    "output": "'Fto.Construct23.Index307.Part16.receipt9259' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part17.lean",
+    "sha256": "6a47b52c8aa0510aa8b3cdc4f449f45bf6bd4c8af400d58d9463bbf422ed826c",
+    "seconds": 0.476,
+    "output": "'Fto.Construct23.Index307.Part17.receipt9719' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part18.lean",
+    "sha256": "80c3dad6e8089939d8fbe14ba363a0d89d38434809defef0424e8e6e2a0ae05c",
+    "seconds": 0.494,
+    "output": "'Fto.Construct23.Index307.Part18.receipt10386' depends on axioms: [propext, Quot.sound]"
+  },
+  {
+    "file": "Part19.lean",
+    "sha256": "3764e73adf3aa17e18c4adc6203cba334d77ef4fd04ae63ee2d3e2c2e044c914",
+    "seconds": 0.275,
+    "output": "'Fto.Construct23.Index307.Part19.receipt11323' depends on axioms: [propext, Quot.sound]"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "blind": 10554,
+  "post_hoc_additional": 4,
+  "union": 10558,
+  "unknown": 962,
+  "prior_neighbor_body_orbit_overlap": 0,
+  "prior_complete_body_orbit_overlap": 0,
+  "prior_neighbors": [
+    "neighbor6576-prefix5",
+    "neighbor-rank1",
+    "neighbor-rank2",
+    "neighbor-rank3"
+  ],
+  "frozen_residual_inventory_overlap": 0,
+  "scope": "Full-state symmetry orbits. Distinct body orbits imply disjoint full states. Other live inventories excluded."
+}

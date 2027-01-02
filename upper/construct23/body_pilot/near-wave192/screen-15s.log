@@ -1,0 +1,20 @@
+1e0a6d5543de2a5f4eb707ce559c7e5777e55de645d7e505b77339b96244ff42 True 8.667
+f7fb13445f8221e5a878e02c0b2aa00c9a130eeca1507dbe6358062fac8bdd86 True 7.97
+9451874e0246dc79516d9cea936fdb943c6895cc3fbabb3aac028d12013e4896 True 10.76
+5196672dc2709ff39edf7b6ab98b726d03ff9a9aad342117d4898a65a51fca77 True 9.95
+Traceback (most recent call last):
+  File "upper/construct23/residual23/direct.py", line 32, in main
+    echo,word=proc.stdout.readline().rstrip('\n').split('\t')
+              ~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "upper/construct23/residual23/direct.py", line 51, in <module>
+    main(a.output,a.tables,a.ms,a.ids,a.targets)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "upper/construct23/residual23/direct.py", line 42, in main
+    assert proc.wait()==0
+           ^^^^^^^^^^^^^^
+AssertionError

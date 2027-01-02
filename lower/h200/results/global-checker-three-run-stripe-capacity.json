@@ -1,0 +1,160 @@
+{
+  "stripe_population": 4257792000,
+  "center_transporter_max": 18,
+  "edge_pair_multiplicity_max": 1,
+  "rows": [
+    {
+      "tail_budget": 3,
+      "selected_first_board_upper": 8,
+      "selected_middle_board_upper": 8,
+      "states_per_head_order_upper": 8,
+      "necessary_head_orders": 532224000,
+      "necessary_heads_if_both_orders": 266112000
+    },
+    {
+      "tail_budget": 4,
+      "selected_first_board_upper": 88,
+      "selected_middle_board_upper": 88,
+      "states_per_head_order_upper": 88,
+      "necessary_head_orders": 48384000,
+      "necessary_heads_if_both_orders": 24192000
+    },
+    {
+      "tail_budget": 5,
+      "selected_first_board_upper": 696,
+      "selected_middle_board_upper": 696,
+      "states_per_head_order_upper": 696,
+      "necessary_head_orders": 6117518,
+      "necessary_heads_if_both_orders": 3058759
+    },
+    {
+      "tail_budget": 6,
+      "selected_first_board_upper": 5064,
+      "selected_middle_board_upper": 4746,
+      "states_per_head_order_upper": 5064,
+      "necessary_head_orders": 840797,
+      "necessary_heads_if_both_orders": 420399
+    },
+    {
+      "tail_budget": 7,
+      "selected_first_board_upper": 33464,
+      "selected_middle_board_upper": 23436,
+      "states_per_head_order_upper": 33464,
+      "necessary_head_orders": 127235,
+      "necessary_heads_if_both_orders": 63618
+    },
+    {
+      "tail_budget": 8,
+      "selected_first_board_upper": 206120,
+      "selected_middle_board_upper": 106902,
+      "states_per_head_order_upper": 206120,
+      "necessary_head_orders": 20657,
+      "necessary_heads_if_both_orders": 10329
+    },
+    {
+      "tail_budget": 9,
+      "selected_first_board_upper": 1162503,
+      "selected_middle_board_upper": 485328,
+      "states_per_head_order_upper": 1162503,
+      "necessary_head_orders": 3663,
+      "necessary_heads_if_both_orders": 1832
+    },
+    {
+      "tail_budget": 10,
+      "selected_first_board_upper": 5691326,
+      "selected_middle_board_upper": 2050528,
+      "states_per_head_order_upper": 5691326,
+      "necessary_head_orders": 749,
+      "necessary_heads_if_both_orders": 375
+    },
+    {
+      "tail_budget": 11,
+      "selected_first_board_upper": 24881654,
+      "selected_middle_board_upper": 8189268,
+      "states_per_head_order_upper": 24881654,
+      "necessary_head_orders": 172,
+      "necessary_heads_if_both_orders": 86
+    },
+    {
+      "tail_budget": 12,
+      "selected_first_board_upper": 104210029,
+      "selected_middle_board_upper": 29810174,
+      "states_per_head_order_upper": 104210029,
+      "necessary_head_orders": 41,
+      "necessary_heads_if_both_orders": 21
+    },
+    {
+      "tail_budget": 13,
+      "selected_first_board_upper": 414454050,
+      "selected_middle_board_upper": 96334968,
+      "states_per_head_order_upper": 414454050,
+      "necessary_head_orders": 11,
+      "necessary_heads_if_both_orders": 6
+    },
+    {
+      "tail_budget": 14,
+      "selected_first_board_upper": 1548973793,
+      "selected_middle_board_upper": 275101270,
+      "states_per_head_order_upper": 1548973793,
+      "necessary_head_orders": 3,
+      "necessary_heads_if_both_orders": 2
+    },
+    {
+      "tail_budget": 15,
+      "selected_first_board_upper": 5406124265,
+      "selected_middle_board_upper": 724961640,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 16,
+      "selected_first_board_upper": 16895346169,
+      "selected_middle_board_upper": 1814770464,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 17,
+      "selected_first_board_upper": 45938333490,
+      "selected_middle_board_upper": 4286903814,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 18,
+      "selected_first_board_upper": 108863068661,
+      "selected_middle_board_upper": 9662890836,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 19,
+      "selected_first_board_upper": 225652438909,
+      "selected_middle_board_upper": 20922074322,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 20,
+      "selected_first_board_upper": 399726817867,
+      "selected_middle_board_upper": 44915631956,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    },
+    {
+      "tail_budget": 21,
+      "selected_first_board_upper": 603075658410,
+      "selected_middle_board_upper": 91677466258,
+      "states_per_head_order_upper": 4257792000,
+      "necessary_head_orders": 1,
+      "necessary_heads_if_both_orders": 1
+    }
+  ],
+  "scope": "Exactly three alternating nonempty runs after a charged head, fixed edge and selected center palette. For a fixed first trit, the edge determines at most one last trit pair. Price-wise maxima relax the actual pair. Counts are upper bounds before endpoint deduplication."
+}

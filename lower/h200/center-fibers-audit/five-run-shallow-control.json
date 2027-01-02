@@ -1,0 +1,53 @@
+{
+  "depth": 5,
+  "seed": 20270104,
+  "bfs_states": 486001,
+  "controls": [
+    {
+      "state": "010305070207050604020600040107020503000601040003181b2322211d1c201e1f1a192524292625262429242b272a2a2827252926282b27282a2b",
+      "planted_word": [
+        8,
+        15,
+        9,
+        14,
+        8
+      ],
+      "matched_corners": 1
+    },
+    {
+      "state": "02060004050300060602070504000301010305070204010719231a2122201c1f1e181d1b2524262926292424292b28282a27282526252b27272a2a2b",
+      "planted_word": [
+        7,
+        5,
+        7,
+        8,
+        4
+      ],
+      "matched_corners": 1
+    },
+    {
+      "state": "0003010405030006060004020701030502040107050602071f1d211e1823191a1c201b22292929262626252525272b2a272a2b2424242827282a282b",
+      "planted_word": [
+        9,
+        15,
+        8,
+        7,
+        9
+      ],
+      "matched_corners": 1
+    },
+    {
+      "state": "0004020605070103030104000401070202070506050300062119231c181b1f1a1d1e202224252926292424292528282a28272b2526262a2b2b272a27",
+      "planted_word": [
+        11,
+        0,
+        15,
+        9,
+        11
+      ],
+      "matched_corners": 1
+    }
+  ],
+  "seconds": 16.2,
+  "scope": "Exact equality through depth five on four planted bodies, all corners and goal frames. This checks the restricted join at shallow depth only."
+}

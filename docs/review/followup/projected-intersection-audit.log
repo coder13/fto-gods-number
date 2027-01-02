@@ -1,0 +1,3 @@
+PASS independent direct reconstruction 1049 heads 12084480 strings
+overlap by entrance [933120, 795744, 731997, 731997, 426546, 731997, 795744, 426546, 731997, 426546, 426546, 426708, 426708, 426708, 426708]
+intersection 8865612 increment 5131188 literal union 215856054360

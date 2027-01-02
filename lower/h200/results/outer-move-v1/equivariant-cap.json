@@ -1,0 +1,339 @@
+{
+  "goal_stabilizer": 48,
+  "nonfree_edges": 151968,
+  "nonfree_edge_orbits": 6550,
+  "nonfree_hist": [
+    {
+      "distance": 0,
+      "orbit_size": 1,
+      "count": 1
+    },
+    {
+      "distance": 1,
+      "orbit_size": 16,
+      "count": 1
+    },
+    {
+      "distance": 2,
+      "orbit_size": 8,
+      "count": 2
+    },
+    {
+      "distance": 2,
+      "orbit_size": 24,
+      "count": 2
+    },
+    {
+      "distance": 3,
+      "orbit_size": 16,
+      "count": 1
+    },
+    {
+      "distance": 4,
+      "orbit_size": 4,
+      "count": 1
+    },
+    {
+      "distance": 4,
+      "orbit_size": 12,
+      "count": 1
+    },
+    {
+      "distance": 4,
+      "orbit_size": 16,
+      "count": 5
+    },
+    {
+      "distance": 4,
+      "orbit_size": 24,
+      "count": 10
+    },
+    {
+      "distance": 5,
+      "orbit_size": 12,
+      "count": 2
+    },
+    {
+      "distance": 5,
+      "orbit_size": 16,
+      "count": 12
+    },
+    {
+      "distance": 5,
+      "orbit_size": 24,
+      "count": 5
+    },
+    {
+      "distance": 6,
+      "orbit_size": 12,
+      "count": 3
+    },
+    {
+      "distance": 6,
+      "orbit_size": 16,
+      "count": 11
+    },
+    {
+      "distance": 6,
+      "orbit_size": 24,
+      "count": 60
+    },
+    {
+      "distance": 7,
+      "orbit_size": 6,
+      "count": 1
+    },
+    {
+      "distance": 7,
+      "orbit_size": 12,
+      "count": 3
+    },
+    {
+      "distance": 7,
+      "orbit_size": 16,
+      "count": 24
+    },
+    {
+      "distance": 7,
+      "orbit_size": 24,
+      "count": 72
+    },
+    {
+      "distance": 8,
+      "orbit_size": 2,
+      "count": 1
+    },
+    {
+      "distance": 8,
+      "orbit_size": 3,
+      "count": 1
+    },
+    {
+      "distance": 8,
+      "orbit_size": 4,
+      "count": 1
+    },
+    {
+      "distance": 8,
+      "orbit_size": 6,
+      "count": 2
+    },
+    {
+      "distance": 8,
+      "orbit_size": 8,
+      "count": 4
+    },
+    {
+      "distance": 8,
+      "orbit_size": 12,
+      "count": 13
+    },
+    {
+      "distance": 8,
+      "orbit_size": 16,
+      "count": 53
+    },
+    {
+      "distance": 8,
+      "orbit_size": 24,
+      "count": 484
+    },
+    {
+      "distance": 9,
+      "orbit_size": 6,
+      "count": 1
+    },
+    {
+      "distance": 9,
+      "orbit_size": 8,
+      "count": 4
+    },
+    {
+      "distance": 9,
+      "orbit_size": 12,
+      "count": 19
+    },
+    {
+      "distance": 9,
+      "orbit_size": 16,
+      "count": 45
+    },
+    {
+      "distance": 9,
+      "orbit_size": 24,
+      "count": 896
+    },
+    {
+      "distance": 10,
+      "orbit_size": 3,
+      "count": 1
+    },
+    {
+      "distance": 10,
+      "orbit_size": 6,
+      "count": 2
+    },
+    {
+      "distance": 10,
+      "orbit_size": 8,
+      "count": 7
+    },
+    {
+      "distance": 10,
+      "orbit_size": 12,
+      "count": 55
+    },
+    {
+      "distance": 10,
+      "orbit_size": 16,
+      "count": 47
+    },
+    {
+      "distance": 10,
+      "orbit_size": 24,
+      "count": 2499
+    },
+    {
+      "distance": 11,
+      "orbit_size": 3,
+      "count": 2
+    },
+    {
+      "distance": 11,
+      "orbit_size": 6,
+      "count": 8
+    },
+    {
+      "distance": 11,
+      "orbit_size": 8,
+      "count": 1
+    },
+    {
+      "distance": 11,
+      "orbit_size": 12,
+      "count": 56
+    },
+    {
+      "distance": 11,
+      "orbit_size": 16,
+      "count": 30
+    },
+    {
+      "distance": 11,
+      "orbit_size": 24,
+      "count": 1680
+    },
+    {
+      "distance": 12,
+      "orbit_size": 1,
+      "count": 1
+    },
+    {
+      "distance": 12,
+      "orbit_size": 3,
+      "count": 2
+    },
+    {
+      "distance": 12,
+      "orbit_size": 6,
+      "count": 14
+    },
+    {
+      "distance": 12,
+      "orbit_size": 8,
+      "count": 2
+    },
+    {
+      "distance": 12,
+      "orbit_size": 12,
+      "count": 37
+    },
+    {
+      "distance": 12,
+      "orbit_size": 16,
+      "count": 1
+    },
+    {
+      "distance": 12,
+      "orbit_size": 24,
+      "count": 352
+    },
+    {
+      "distance": 13,
+      "orbit_size": 6,
+      "count": 3
+    },
+    {
+      "distance": 13,
+      "orbit_size": 12,
+      "count": 1
+    },
+    {
+      "distance": 13,
+      "orbit_size": 24,
+      "count": 8
+    }
+  ],
+  "source_weight_by_distance": [
+    48,
+    3,
+    18,
+    32,
+    288,
+    1941,
+    13563,
+    85000,
+    447528,
+    1593444,
+    2293690,
+    557317,
+    7709,
+    47
+  ],
+  "rows": [
+    {
+      "max_trailing_moves": 0,
+      "orbit_upper": 396947848157489844,
+      "main": 388341960163895316,
+      "extra": 8605887993594528
+    },
+    {
+      "max_trailing_moves": 1,
+      "orbit_upper": 1974188623853784820,
+      "main": 1920376138665167956,
+      "extra": 53812485188616864
+    },
+    {
+      "max_trailing_moves": 2,
+      "orbit_upper": 7608051491754316532,
+      "main": 7328592854750867540,
+      "extra": 279458637003448992
+    },
+    {
+      "max_trailing_moves": 3,
+      "orbit_upper": 26481802552587440884,
+      "main": 25215100262926938196,
+      "extra": 1266702289660502688
+    },
+    {
+      "max_trailing_moves": 4,
+      "orbit_upper": 89396485588070552308,
+      "main": 84279121009350701140,
+      "extra": 5117364578719851168
+    },
+    {
+      "max_trailing_moves": 5,
+      "orbit_upper": 343214837636039824116,
+      "main": 325983571055506255956,
+      "extra": 17231266580533568160
+    },
+    {
+      "max_trailing_moves": 6,
+      "orbit_upper": 1948051030978777699060,
+      "main": 1899015509209080033364,
+      "extra": 49035521769697665696
+    }
+  ],
+  "full_symmetry_classes": 654336112126691174304,
+  "scope": "Choose one shortest outer edge path per free H-orbit, transport under the solved-fixing subgroup H of order 48, and saturate nonfree choices under their stabilizers. Count all <=16 edge fixing middles, 225 corner paths, and arbitrary trailing moves. The separate center-bank term is multiplied by 48 to allow all H-transports of one outer path per raw edge, without quotienting. Conditional on native census inputs; no unrestricted bound."
+}

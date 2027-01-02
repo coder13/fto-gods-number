@@ -1,5 +1,9 @@
 # Lower bounds
 
+[Distance-23 evidence](proof23/README.md) · [Exclusion argument](proof23/argument.md) · [Search audit](FTO-LOWER-VERIFICATION.md) · [Shared search](h200/README.md) · [Experiments by subject](../docs/research/catalogue.md)
+
+The historical `h200/` directory also contains constructive coverage studies. For interpretation and later corrections see the [research register](../docs/research/experiments.md).
+
 A lower bound needs a legal position and an exhaustive exclusion of all shorter
 solutions in the chosen metric. These command sources retain their existing
 CMake target names.
@@ -13,9 +17,9 @@ CMake target names.
 | [fto_verify_cases.cpp](fto_verify_cases.cpp) | Verify a search threshold for each case |
 
 The shared simulator, ranking, pruning and search kernels remain under
-[`src/`](../src) and [`include/fto/`](../include/fto). The worker and
-facilitator are under [`tools/`](../tools). The current case files live
-in [`tests/cases/`](../tests/cases). See the [root guide](../README.md) for
+[`native/src/`](../native/src) and [`native/include/fto/`](../native/include/fto). The worker and
+facilitator are under [`native/tools/`](../native/tools). The current case files live
+in [`tests/cases/`](../tests/cases). See the [worker guide](../docs/worker.md) for
 commands and worker setup.
 
 When comparing results with the ordinary FTO metric, check how solved frames

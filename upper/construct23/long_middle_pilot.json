@@ -1,0 +1,30 @@
+{
+  "seed": 22100809,
+  "middle_lengths": [
+    7,
+    8,
+    9
+  ],
+  "words": 48,
+  "counts": {
+    "priced_joins": 991,
+    "no_priced_join": 161
+  },
+  "distinct": 991,
+  "costs": {
+    "11": 5,
+    "12": 28,
+    "13": 111,
+    "14": 232,
+    "15": 263,
+    "16": 204,
+    "17": 113,
+    "18": 29,
+    "19": 6
+  },
+  "outside_three_at21": 930,
+  "outside_three_at23": 930,
+  "outside_three23_and_frozen": 930,
+  "seconds": 2.656,
+  "scope": "One cheapest join per sampled middle and named slice, solved anchor, A-middle-B. Compared to three frozen anchors with the 49 selected two-turn middles at both budgets. No full-family or global novelty claim."
+}

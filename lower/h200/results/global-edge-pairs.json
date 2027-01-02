@@ -1,0 +1,14 @@
+{
+  "all_bodies": 56800010473823856,
+  "all_palette_batches": 98611144325792,
+  "paired_bodies_skipped": 28020792002209428,
+  "paired_edges_skipped": 205509,
+  "paired_palette_batches_skipped": 48647213887626,
+  "scan_bodies": 28779218471614428,
+  "scan_edges": 211379,
+  "scan_free_bodies": 28696709099520000,
+  "scan_palette_batches": 49963930438166,
+  "self_bodies": 758426469405000,
+  "self_edges": 5870,
+  "self_palette_batches": 1316716550540
+}

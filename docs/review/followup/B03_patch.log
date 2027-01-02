@@ -1,0 +1,6 @@
+B03 upper witness b4734f2f1c2d09ca46a5a30 3
+original arrivals by (# in B03 orbit, alternative exists) Counter({(1, True): 216, (1, False): 6, (2, True): 2, (8, True): 1})
+losses per Y 6 other-side alternatives outside orbit [2, 3, 3, 4, 7, 11]
+fixed side 0 dual-replayed starts 1728 lengths Counter({23: 1440, 22: 288})
+fixed side 1 dual-replayed starts 1728 lengths Counter({23: 1440, 22: 288})
+both sides union 3456

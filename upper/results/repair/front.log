@@ -1,0 +1,7 @@
+Wed Dec 30 11:13:07 MST 2026
+ring 1 keys [0,369600) budget 22 partial or empty 13788 expected shifts 118901155
+verified complete keys 355812
+matched 118901155 open shifts of 344881152000
+./jump/checkfront jump/words.bin open-orbit9-repeat-away-counts16-96.bin 22 1  47.29s user 1.29s system 223% cpu 21.691 total
+all-matched
+Wed Dec 30 11:13:29 MST 2026

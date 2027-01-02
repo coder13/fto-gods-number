@@ -1,0 +1,10 @@
+{
+  "poolW2090": {
+    "at_23": 6895,
+    "body": "18191a1f1c1e201b22211d232429242526252426262b2727282b2829252928272a2a2b2a",
+    "lean_sha256": "cc0258c41240750194b99cadd771b76733c5a9a641c2f162ca812c9d23cd453f",
+    "ledger_sha256": "74a7b6efea9ce713ee5082bbe484f66a476fc508494ae44558e1d86d9a7fea20",
+    "max_length": 23,
+    "rows": 11520
+  }
+}

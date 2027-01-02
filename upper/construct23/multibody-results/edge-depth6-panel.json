@@ -1,0 +1,10 @@
+{
+  "targets": 272,
+  "actions": 576,
+  "edge_matches": 0,
+  "body_matches": 0,
+  "hits": {},
+  "native": "edge_states 748965 queries 156672",
+  "seconds": 1.262,
+  "scope": "One BFS-shortest edge word per projection through six turns; middle and corner banks charged exactly. A miss is not an exclusion."
+}

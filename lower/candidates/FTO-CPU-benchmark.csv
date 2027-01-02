@@ -1,0 +1,14 @@
+sample,family,positions_verified,openings_control,openings_with_cpu,openings_avoided
+initial,666,11520,165,146,19
+initial,1410,11520,281,52,229
+initial,1413,11520,55,55,0
+initial,1416,11520,75,75,0
+initial,1417,11520,134,134,0
+initial,1223,11520,105,105,0
+initial,1189,11520,250,248,2
+initial,1135,11520,215,122,93
+follow-up,1156,11520,97,97,0
+follow-up,1195,11520,131,131,0
+follow-up,1234,11520,362,226,136
+follow-up,1123,11520,120,120,0
+follow-up,1220,11520,122,100,22

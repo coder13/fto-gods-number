@@ -1,5 +1,7 @@
 # A computer-assisted upper bound of 32
 
+[32-turn report](FTO-32.md) · [31-turn work](LONG31.md) · [23-turn constructions](construct23/README.md) · [B03 classification](construct23/B03Classification.md) · [All experiments](../docs/research/catalogue.md)
+
 The [proof by cases](STATUS.md) combines the published
 [23-turn trapezoid result](https://gist.github.com/ArhanChaudhary/726b0670d9fcb5a1eafb2578d8dd42b0)
 with [all 766 rank-ten blocks](results/run32/summary.txt) and the
@@ -171,7 +173,7 @@ example. Therefore choosing the easiest colour does not reduce the worst
 case below seven. This statement is about the first step only.
 
 Run `python3 upper/blocks.py` for these checks. Compile the small subgroup
-BFS with `c++ -O3 -std=c++17 -Iinclude upper/ha.cpp src/move.cpp -o data/ha`,
+BFS with `c++ -O3 -std=c++17 -Inative/include upper/ha.cpp native/src/move.cpp -o data/ha`,
 then run `data/ha`.
 
 ## Longer prefixes and orbit coverage

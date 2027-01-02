@@ -1,0 +1,9 @@
+{
+  "join_certificates": 192,
+  "distinct_A_blocks": 8,
+  "previously_closed_A_blocks": 192,
+  "new_A_blocks": 0,
+  "seconds": 4.080832374980673,
+  "hits_sha256": "6d5b8caf9f3b95efb4e118075edbe1ae4eaa50f2f1fef3d866992687408fef47",
+  "scope": "B-preserving symmetry images and free rotations of packed roots, against original short entries. All joins replayed in both models."
+}

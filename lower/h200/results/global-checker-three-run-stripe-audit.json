@@ -1,0 +1,41 @@
+{
+  "source_sha256": "bd3076e6534f9a76703e8beb442b7b3a19e3dd831e4dd4e9557f8afb6e0f229c",
+  "baseline_raw_states": 1520,
+  "rows": {
+    "B04": {
+      "physical": 1,
+      "baseline_overlap": 1,
+      "new_orbits": 0
+    },
+    "B06": {
+      "physical": 3,
+      "baseline_overlap": 2,
+      "new_orbits": 1
+    },
+    "B09": {
+      "physical": 1,
+      "baseline_overlap": 1,
+      "new_orbits": 0
+    },
+    "B0a": {
+      "physical": 6,
+      "baseline_overlap": 6,
+      "new_orbits": 0
+    },
+    "B0d": {
+      "physical": 2,
+      "baseline_overlap": 2,
+      "new_orbits": 0
+    }
+  },
+  "distinct_paired_orbits": 13,
+  "novel_paired_orbits": 1,
+  "additions": [
+    {
+      "label": "B06",
+      "state": "0104000300060503040206000401070202070506050701031d1f212019181b1a23221e1c292429292624262524282a27272a2b2525262b27282b2a28",
+      "solution": "5689b5c706b8c6ca0e4ef"
+    }
+  ],
+  "scope": "Native and geometric replay; overlap against pinned positives, B03, four fixed schedules and the two-run stripe receipts. Other historical inventories not reconciled."
+}

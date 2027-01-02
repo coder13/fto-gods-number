@@ -1,0 +1,30 @@
+{
+  "subsequences": 2097152,
+  "matching_extensions": 1450990,
+  "distinct_named_states": 472838,
+  "baseline_states": 58549,
+  "new": 437395,
+  "shorter": 901,
+  "improved_cost_histogram": {
+    "4": 16,
+    "5": 350,
+    "6": 2092,
+    "7": 8011,
+    "8": 19179,
+    "9": 35554,
+    "10": 54901,
+    "11": 70008,
+    "12": 76153,
+    "13": 67798,
+    "14": 50441,
+    "15": 30309,
+    "16": 15164,
+    "17": 5859,
+    "18": 1884,
+    "19": 474,
+    "20": 95,
+    "21": 8
+  },
+  "sha256": "360b16897a1eb54f4ab7c6fde8e433edb930d67d7324b4862e68204d547795bd",
+  "scope": "All subsequences of the boundary1 21-turn scramble followed by one move, transported to named slice representatives. Dual replay of improvements. Baseline is the guard-slice bank plus the unextended subsequence bank only."
+}

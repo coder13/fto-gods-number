@@ -1,0 +1,18 @@
+[package]
+name = "fto-enrichment24"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+omelettehedron = { git = "https://github.com/ArhanChaudhary/omelettehedron", rev = "199a29026d4630cc1fa867d7e6246ef08ff68825" }
+rayon = "=1.12.0"
+
+[[bin]]
+name = "enrich24-probe"
+path = "probe.rs"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"

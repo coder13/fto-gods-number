@@ -1,0 +1,25 @@
+{
+  "source_count": 15,
+  "prefix_turns": 16,
+  "literal_triples_per_prefix": 1024,
+  "distinct_triple_actions": 992,
+  "selected_projection_passes": 2760,
+  "distinct_entries": 855,
+  "price_dominated_entries": 855,
+  "baseline_orbit_but_potential_price_improvement": 0,
+  "outside_baseline_orbits": 0,
+  "bridge_receipts": 855,
+  "bridge_sha256": "cb9092806c14f6318f554d40e431484dedff6dfd0deee420f7d08a37b0bf1d6d",
+  "baseline_distinct": 13996800,
+  "union_distinct_at_21_23": 13996800,
+  "remaining_at_21_23": 1019744590219603200,
+  "baseline_bridge_margin_histogram": {
+    "2": 720,
+    "3": 120,
+    "4": 15
+  },
+  "outside_examples": [],
+  "potential_price_examples": [],
+  "seconds": 2.873,
+  "scope": "Fixed decoded slice 12, 15 pinned sources, one arbitrary turn, three unit-cost ABA/BAB runs, then B suffix. A dominated entry has a replayed baseline B bridge at no greater charged cost. Unmatched or more expensive bridges need further union accounting."
+}

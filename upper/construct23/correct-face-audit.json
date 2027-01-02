@@ -1,0 +1,29 @@
+{
+  "move_cuts": 16,
+  "trit_cuts": 81,
+  "opposite_faces": [
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "signed_commutations": 16,
+  "local_shift_identities": 157464,
+  "terminal_identities": 6561,
+  "synthetic_gate_cases": 5832,
+  "synthetic_accepted": 0,
+  "deep4_full_replays": 12,
+  "scope": "static conventions and fixed controls"
+}

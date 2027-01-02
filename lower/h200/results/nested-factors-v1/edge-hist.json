@@ -1,0 +1,23 @@
+{
+  "states": 239500800,
+  "diameter": 13,
+  "checked_arcs": 3832012800,
+  "histogram": [
+    1,
+    16,
+    160,
+    1408,
+    11712,
+    90912,
+    644756,
+    4070826,
+    21433009,
+    76410122,
+    109897795,
+    26611502,
+    328215,
+    366
+  ],
+  "seconds": 123.653,
+  "scope": "Exact distance in the fixed-frame edge projection only; native BFS and Bellman checks. No other pieces constrained."
+}

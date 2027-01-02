@@ -1,0 +1,64 @@
+{
+  "direct": [
+    "setup 0.146483",
+    "left 620772 at 0.99675",
+    "replayed 15433778 at 4.96061",
+    "distinct 12855170 at 5.53519",
+    "left 508554 at 6.03286",
+    "replayed 21878151 at 13.1295",
+    "distinct 17135684 at 14.2728",
+    "names 24 families 8870400 pairs 512735209 560725981 hits 394922859 448380165 841406758 touched 8870400 closed 0 scan 17.8259 elapsed 32.0987"
+  ],
+  "test": [
+    "replayed 15433778 at 4.51818",
+    "index g248862 unique 12855170 setup_end 5.25015",
+    "replayed 21878151 at 11.5637",
+    "index g99549 unique 17135684 setup_end 12.6557",
+    "probe_s 3.13777",
+    "probes 64 remaining 0 elapsed 15.8796"
+  ],
+  "wide1": [
+    "replayed 15433778 at 4.13348",
+    "index g248862 unique 12855170 setup_end 4.81515",
+    "replayed 21878151 at 12.1324",
+    "index g99549 unique 17135684 setup_end 13.6298",
+    "prepared 13.6642",
+    "prepare_s 0.197991",
+    "panels 128 families 1135411200 probes 6 hits 56454409 remaining 0 filter_s 23.171 elapsed 37.0333",
+    "products 16694550232176 volume_s 3.30143"
+  ],
+  "held": [
+    "setup 0.312705",
+    "left 620772 at 1.05145",
+    "replayed 15433778 at 7.1079",
+    "distinct 12855170 at 8.11316",
+    "left 508554 at 8.75458",
+    "replayed 21878151 at 19.5508",
+    "distinct 17135684 at 20.9258",
+    "names 24 families 8870400 pairs 505693881 534124906 hits 388642830 432191340 819095133 touched 8870400 closed 0 scan 21.6617 elapsed 42.5875"
+  ],
+  "heldwide": [
+    "replayed 15433778 at 5.04392",
+    "index g248862 unique 12855170 setup_end 6.06058",
+    "replayed 21878151 at 12.8162",
+    "index g99549 unique 17135684 setup_end 14.0021",
+    "prepared 14.042",
+    "prepare_s 0.155555",
+    "panels 1 families 8870400 probes 6 hits 427885 remaining 0 filter_s 0.336277 elapsed 14.5339",
+    "products 16694550232176 volume_s 1.99302"
+  ],
+  "volume": [
+    "replayed 15433778 at 12.1017",
+    "volume 7980129591240 sum_s 1.9098 elapsed 14.4157",
+    "replayed 21878151 at 21.3497",
+    "volume 8714420640936 sum_s 1.33115 elapsed 23.3574"
+  ],
+  "fresh": [
+    "replayed 15433778 at 5.24522",
+    "index g248862 unique 12855170 setup_end 6.46341",
+    "replayed 21878151 at 13.8322",
+    "index g99549 unique 17135684 setup_end 15.0308",
+    "probe_s 2.37742",
+    "probes 64 remaining 0 elapsed 17.5044"
+  ]
+}

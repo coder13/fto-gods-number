@@ -1,0 +1,24 @@
+{
+  "input_sha256": {
+    "forks": "2bdb077cb129691d8d9aa78d5ab8e616613f21274cfae8c4b5fb39d636d11efd",
+    "merged": "c01242cfe6a062af0eacb62f1879cf793785536641721b0e94b20623842922d4",
+    "multi": "58456664f70a2c96d5e81d004ff3b7150edd1e7227e5b5b82c59fb14139e2da8"
+  },
+  "bin_width": 27,
+  "occupied_per_pattern": {
+    "1037": 593210796,
+    "1026": 593577824,
+    "329": 593205532,
+    "753": 593733806
+  },
+  "merged_classes": 1841799600,
+  "total_classes": 11383680000,
+  "ordinary_guarantee": 72801369965223291,
+  "merged_guarantee": 24188589457149574,
+  "combined_centre_floor": 96989959422372865,
+  "increase_over_single_route": 8767078446209880,
+  "frontier_positions": 11299119218650672,
+  "intersection_cap": 7715101916286920,
+  "union_at_least": 100573976724736617,
+  "unclassified_at_most": 31408032805218155263383
+}

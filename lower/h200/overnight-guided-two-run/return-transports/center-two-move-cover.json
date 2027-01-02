@@ -1,0 +1,1 @@
+{"scope":"Center-only whole-side source slices; <=2 moves, no kernels. Full source slices at <=21 remain unproved.","holes":864,"swap_actions":57888,"same_pairs":782400,"nonzero_candidates":352464,"max_single_gain":504,"cardinality_lower_bound":2,"greedy":[{"source_rank":2303,"gain":504},{"source_rank":29,"gain":360}],"greedy_sources":2,"remaining":0,"seconds":1.74818}

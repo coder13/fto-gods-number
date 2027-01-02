@@ -1,0 +1,388 @@
+{
+  "aligned": 306,
+  "root_groups": 229,
+  "multi_only_groups": 33,
+  "new_symmetry_classes": 21,
+  "records": [
+    {
+      "root": 1590,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "a7af214f4adb02",
+          "alignment": "a02",
+          "missing_mask": 16
+        },
+        {
+          "frame": 0,
+          "scramble": "a7af214f4adb82",
+          "alignment": "a82",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 13762,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "c124f2c51a5750",
+          "alignment": "850",
+          "missing_mask": 8
+        },
+        {
+          "frame": 0,
+          "scramble": "c124f2c51a57d0",
+          "alignment": "8d0",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 18277,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 0,
+          "scramble": "dae4b84650d818",
+          "alignment": "018",
+          "missing_mask": 32
+        },
+        {
+          "frame": 0,
+          "scramble": "dae4b84650d898",
+          "alignment": "098",
+          "missing_mask": 1
+        }
+      ]
+    },
+    {
+      "root": 8417,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 1,
+          "scramble": "14b6f0dbc84621",
+          "alignment": "921",
+          "missing_mask": 4
+        },
+        {
+          "frame": 1,
+          "scramble": "14b6f0dbc846a1",
+          "alignment": "9a1",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 3300,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "25e8c285d93d0d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 2,
+          "scramble": "25e8c285d93d8d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 20022,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "278df43673fa0a",
+          "alignment": "20a",
+          "missing_mask": 16
+        },
+        {
+          "frame": 2,
+          "scramble": "278df43673fa8a",
+          "alignment": "28a",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 20087,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 2,
+          "scramble": "a8a17df9647a0a",
+          "alignment": "20a",
+          "missing_mask": 16
+        },
+        {
+          "frame": 2,
+          "scramble": "a8a17df9647a8a",
+          "alignment": "28a",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 17920,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 3,
+          "scramble": "520ea9bfed2e51",
+          "alignment": "951",
+          "missing_mask": 2
+        },
+        {
+          "frame": 3,
+          "scramble": "520ea9bfed2ed1",
+          "alignment": "9d1",
+          "missing_mask": 16
+        }
+      ]
+    },
+    {
+      "root": 26915,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "063d852eef2f20",
+          "alignment": "820",
+          "missing_mask": 16
+        },
+        {
+          "frame": 4,
+          "scramble": "063d852eef2fa0",
+          "alignment": "8a0",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 27950,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "6bd3daec04b601",
+          "alignment": "901",
+          "missing_mask": 32
+        },
+        {
+          "frame": 4,
+          "scramble": "6bd3daec04b681",
+          "alignment": "981",
+          "missing_mask": 1
+        }
+      ]
+    },
+    {
+      "root": 24569,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "750358d37b1720",
+          "alignment": "820",
+          "missing_mask": 16
+        },
+        {
+          "frame": 4,
+          "scramble": "750358d37b17a0",
+          "alignment": "8a0",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 21691,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "8371c1fdba9710",
+          "alignment": "810",
+          "missing_mask": 32
+        },
+        {
+          "frame": 4,
+          "scramble": "8371c1fdba9790",
+          "alignment": "890",
+          "missing_mask": 1
+        }
+      ]
+    },
+    {
+      "root": 23187,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "8ec31d348e3505",
+          "alignment": "d05",
+          "missing_mask": 8
+        },
+        {
+          "frame": 4,
+          "scramble": "8ec31d348e3585",
+          "alignment": "d85",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 25968,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 4,
+          "scramble": "bd12f5cf645b52",
+          "alignment": "a52",
+          "missing_mask": 1
+        },
+        {
+          "frame": 4,
+          "scramble": "bd12f5cf645bd2",
+          "alignment": "ad2",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 25347,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 5,
+          "scramble": "501725ab54bd0d",
+          "alignment": "50d",
+          "missing_mask": 8
+        },
+        {
+          "frame": 5,
+          "scramble": "501725ab54bd8d",
+          "alignment": "58d",
+          "missing_mask": 4
+        }
+      ]
+    },
+    {
+      "root": 12754,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 5,
+          "scramble": "a09f4fc23c8121",
+          "alignment": "921",
+          "missing_mask": 4
+        },
+        {
+          "frame": 5,
+          "scramble": "a09f4fc23c81a1",
+          "alignment": "9a1",
+          "missing_mask": 8
+        }
+      ]
+    },
+    {
+      "root": 24164,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 6,
+          "scramble": "1c7492797d4202",
+          "alignment": "a02",
+          "missing_mask": 16
+        },
+        {
+          "frame": 6,
+          "scramble": "1c7492797d4282",
+          "alignment": "a82",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 24014,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 7,
+          "scramble": "2f8c297320e202",
+          "alignment": "a02",
+          "missing_mask": 16
+        },
+        {
+          "frame": 7,
+          "scramble": "2f8c297320e282",
+          "alignment": "a82",
+          "missing_mask": 2
+        }
+      ]
+    },
+    {
+      "root": 14129,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 7,
+          "scramble": "31fd0eda818525",
+          "alignment": "d25",
+          "missing_mask": 1
+        },
+        {
+          "frame": 7,
+          "scramble": "31fd0eda8185a5",
+          "alignment": "da5",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 15068,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 9,
+          "scramble": "7e735242b48425",
+          "alignment": "d25",
+          "missing_mask": 1
+        },
+        {
+          "frame": 9,
+          "scramble": "7e735242b484a5",
+          "alignment": "da5",
+          "missing_mask": 32
+        }
+      ]
+    },
+    {
+      "root": 3648,
+      "rotation": 0,
+      "entries": [
+        {
+          "frame": 10,
+          "scramble": "d9a841f3da8352",
+          "alignment": "a52",
+          "missing_mask": 1
+        },
+        {
+          "frame": 10,
+          "scramble": "d9a841f3da83d2",
+          "alignment": "ad2",
+          "missing_mask": 32
+        }
+      ]
+    }
+  ],
+  "joins_sha256": "fe98006ff2c008b7fba95d66a1903ebd2d0279286d21b24fa332e06aa792227a",
+  "scope": "Whole-block symmetry deduplication only; position overlap is not measured."
+}

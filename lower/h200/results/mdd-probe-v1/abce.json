@@ -1,0 +1,120 @@
+{
+  "order": "abce",
+  "explicit_control": true,
+  "layers": [
+    {
+      "depth": 1,
+      "states": 17,
+      "live_nodes_by_level": [
+        1,
+        9,
+        17,
+        17
+      ],
+      "live_arcs_by_level": [
+        9,
+        17,
+        17,
+        17
+      ],
+      "live_symbols_by_level": [
+        9,
+        9,
+        17,
+        17
+      ],
+      "illustrative_packed_bytes": 1660,
+      "ranked_mdd_32bit_bytes": 832,
+      "explicit_rank_80bit_bytes": 170,
+      "explicit_site_bytes": 1020,
+      "allocated_nodes": 94,
+      "seconds": 0.0
+    },
+    {
+      "depth": 2,
+      "states": 225,
+      "live_nodes_by_level": [
+        1,
+        105,
+        225,
+        177
+      ],
+      "live_arcs_by_level": [
+        105,
+        225,
+        225,
+        177
+      ],
+      "live_symbols_by_level": [
+        105,
+        105,
+        225,
+        177
+      ],
+      "illustrative_packed_bytes": 19964,
+      "ranked_mdd_32bit_bytes": 9920,
+      "explicit_rank_80bit_bytes": 2250,
+      "explicit_site_bytes": 13500,
+      "allocated_nodes": 640,
+      "seconds": 0.003
+    },
+    {
+      "depth": 3,
+      "states": 2913,
+      "live_nodes_by_level": [
+        1,
+        1125,
+        2913,
+        1585
+      ],
+      "live_arcs_by_level": [
+        1125,
+        2913,
+        2913,
+        1585
+      ],
+      "live_symbols_by_level": [
+        1125,
+        1125,
+        1989,
+        1585
+      ],
+      "illustrative_packed_bytes": 207036,
+      "ranked_mdd_32bit_bytes": 113280,
+      "explicit_rank_80bit_bytes": 29130,
+      "explicit_site_bytes": 174780,
+      "allocated_nodes": 6426,
+      "seconds": 0.048
+    },
+    {
+      "depth": 4,
+      "states": 37665,
+      "live_nodes_by_level": [
+        1,
+        11479,
+        37377,
+        13449
+      ],
+      "live_arcs_by_level": [
+        11479,
+        37377,
+        37377,
+        13601
+      ],
+      "live_symbols_by_level": [
+        11479,
+        11479,
+        8428,
+        13297
+      ],
+      "illustrative_packed_bytes": 1934452,
+      "ranked_mdd_32bit_bytes": 1297120,
+      "explicit_rank_80bit_bytes": 376650,
+      "explicit_site_bytes": 2259900,
+      "allocated_nodes": 72372,
+      "seconds": 0.679
+    }
+  ],
+  "peak_rss_bytes": 118046720,
+  "scope": "Fixed solved orientation, full colored states, radius at most five. Live arcs and nodes exclude transient construction storage. No extrapolation to depth 23 is certified."
+}

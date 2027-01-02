@@ -1,0 +1,90 @@
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -57,7 +57,17 @@
+     for (U i=1; i<36; ++i) if (t.frame[f].a[i]!=x.a[i]) return -1;
+     return int(f);
+ }
+-HD U rankEdge(const B* a) {
++// On filtered edges, read the moved sites directly from the parent.
++// No path bytes or full 36-byte row are needed to reject a child.
++struct MovedRow {
++    struct Sites {
++        const B* source;
++        const B* permutation;
++        HD B operator[](U i) const { return source[permutation[i]]; }
++    } a;
++};
++template<class Sites>
++HD U rankEdge(Sites a) {
+     U index = 0, seen = 0;
+     for (U i=0; i<10; ++i) {
+         U bit = 1u << a[i];
+@@ -71,7 +81,8 @@
+     }
+     return index; // last two entries forced by parity
+ }
+-HD U image(const Sym& g, const B* x, U i) { return g.col.a[x[g.pos.a[i]]]; }
++template<class Sites>
++HD U image(const Sym& g, Sites x, U i) { return g.col.a[x[g.pos.a[i]]]; }
+ struct Orbit { U first, count, rep; };
+ struct Map {
+     const U* edge;
+@@ -123,7 +134,8 @@
+ }
+ // The minimum hash on the tied centre rows is invariant. Any collision
+ // merely admits additional paths, including collisions in the Bloom filter.
+-HD L key(const Model& t, const Map& map, const Row& x) {
++template<class R>
++HD L key(const Model& t, const Map& map, const R& x) {
+     U rep=~0u;
+     L best=~L(0);
+     if (map.edge) {
+@@ -201,7 +213,8 @@
+     }
+     return index;
+ }
+-HD int directGoal(const Model& model, const GoalIndex& index, const Row& row) {
++template<class R>
++HD int directGoal(const Model& model, const GoalIndex& index, const R& row) {
+     if (row.a[0]>=12) return -1;
+     const U shift=4*row.a[0];
+     const U bad=(row.a[1]^U(index.second>>shift))|(row.a[2]^U(index.third>>shift));
+@@ -274,16 +287,32 @@
+         U mask=face==1 ? 0xfdfdu : face==3 ? 0xf3f3u : 0x0202u;
+         if (!(mask & (1u<<m))) return;
+     } else if (d && !t.t->allow[16*last(parent,d)+m]) return;
++    const U r=limit-d-1;
++    if (!r || (!reverse && r<=radius)) {
++        const MovedRow candidate{{parent.s.a,t.t->move[m].a}};
++        if (reverse) {
++            // Terminal reverse nodes have no descendants and contribute
++            // only to the outermost filter, including radius one.
++            bloom(t.f[radius],key(*t.t,t.map,candidate),true);
++            return;
++        }
++        // Preserve a hit even if the continuation filter rejects it.
++        const bool solved=directGoal(*t.t,t.goals,candidate)>=0;
++        const bool keep=r && bloom(t.f[r],key(*t.t,t.map,candidate),false);
++        if (!solved && !keep) return;
++        Node n=child(*t.t,parent,d,m);
++        if (solved) hits[reserve(&count->hits)]=n;
++        if (keep) next[reserve(&count->kept)]=n;
++        return;
++    }
+     Node n=child(*t.t,parent,d,m);
+-    U r=limit-d-1;
+     if (reverse) {
+         L h=key(*t.t,t.map,n.s);
+         for (U k=d+1; k<=radius; ++k) bloom(t.f[k],h,true);
+-    } else {
+-        if (directGoal(*t.t,t.goals,n.s)>=0) hits[reserve(&count->hits)]=n;
+-        if (r && r<=radius && !bloom(t.f[r],key(*t.t,t.map,n.s),false)) return;
+-    }
+-    if (r) next[reserve(&count->kept)]=n;
++    } else if (directGoal(*t.t,t.goals,n.s)>=0) {
++        hits[reserve(&count->hits)]=n;
++    }
++    next[reserve(&count->kept)]=n;
+ }
+ #ifdef __CUDACC__
+ __global__ void kernel(Tables t, const Node* in, U size, U d, U limit, U radius,

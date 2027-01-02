@@ -1,0 +1,18 @@
+{
+  "seconds": {
+    "export": 3.7195157499518245,
+    "compile": 0.7161029160488397,
+    "scan": 0.6794506660662591,
+    "controls": 0.6259527499787509,
+    "repeat": 0.4194504999322817,
+    "panel-a": 0.3369736250024289,
+    "panel-b": 0.3516811670269817,
+    "verify": 2.9733503330498934,
+    "exhaustive-control": 4.0069111249176785
+  },
+  "total_seconds": 13.837523958063684,
+  "repeat_new_keys": 0,
+  "receipt_sha256": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+  "region_manifest_sha256": "f871c6949d957a83776e8cec79bac4142d4f36d87c9144ce19379be5a092caa1",
+  "scope": "CPU only; compile and independent exhaustive controls included in total."
+}

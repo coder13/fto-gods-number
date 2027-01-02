@@ -1,0 +1,6 @@
+{
+  "depth": 4,
+  "labelled_endpoints": 37665,
+  "eligible_descent_checks": 3456,
+  "scope": "Shallow check of shortest/fewest-runs/lex run-length normalization."
+}

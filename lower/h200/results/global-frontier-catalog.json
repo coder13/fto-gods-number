@@ -1,0 +1,240 @@
+{
+  "sha256": {
+    "gates.json": "662cee28f83a95d3e7004597feea5cb3fb837615e04e359ad717f803d1f45898",
+    "radius-audit.tsv": "0b41784b9b523bb750944d7fb0a03e3edf400719420dd3632477e6e93e7b8495",
+    "distinct.tsv": "c1daaf978b88c1bd052a0df271c5d52302814ad9915e09e34c236d3a523b141a",
+    "rank.tsv": "bc81d2c8e9e518f1e259e8f59bb02e603141d2b4583b9003f671a1d59d2d5325",
+    "threshold.tsv": "9cd04e76648eb7cf2995f1e91e029077a6f6f7df2ecebd3fddb4bef9f08cc1fc",
+    "plans.tsv": "35239853c939d29e4abf3d5118510fea91831bf29a4b2e4b9efe325c6ff18696",
+    "axis.tsv": "4daba7cc806dbbcd340a50dca60427ce34fa299e4faf6e0514e3b5e19c469183",
+    "axis-all.tsv": "2d6c5d20616667483c387520f3e64897d8bce92ad9bf25dc99243e53b4833c96",
+    "cross.tsv": "de5af2b5aa4f3c2217079ae159e39942125bbce12f04457873a59937ce35384c",
+    "snapshot.json": "ff12b136e162d2270812895e5463169f660d571c4f32cfb7a4d4fd2ec7bf31e4",
+    "ending.tsv": "052962ec7a79d84406d38a5ae7595063c4094903e4d1de1eb9dacc0f2751c42e"
+  },
+  "positions_per_pattern": 132434362368000,
+  "all_positions": 31408133379194880000000,
+  "patterns": 237160000,
+  "orbits": 4946728,
+  "normal_suffixes": 29393241312033,
+  "independent_radius_counts": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      17
+    ],
+    [
+      2,
+      6,
+      225
+    ],
+    [
+      3,
+      56,
+      2913
+    ],
+    [
+      4,
+      726,
+      37665
+    ],
+    [
+      5,
+      9341,
+      486001
+    ],
+    [
+      6,
+      120275,
+      6258361
+    ],
+    [
+      7,
+      1545862,
+      80458647
+    ],
+    [
+      8,
+      19851275,
+      1033314037
+    ],
+    [
+      9,
+      254942326,
+      13270539797
+    ]
+  ],
+  "controls": 256,
+  "examined": 4097,
+  "first_omitted_cap": 64551929885019302112,
+  "above_cap": 35,
+  "positive_excess": 229116821749983124560,
+  "required_score": 62816266758389760000000,
+  "necessary_orbits": 970,
+  "plans": {
+    "256": {
+      "distinct_prefixes": 278176224,
+      "paths": 8176500879302145703392,
+      "four_paths": 121446118992720,
+      "minimum": 28062017198032,
+      "weakest": 221079353,
+      "deficient_pairs": 237157793,
+      "missing_at_least": 23231664826645667212128,
+      "max_coverage_percent": 26.032965581983305
+    },
+    "1458": {
+      "distinct_prefixes": 1240690944,
+      "paths": 36467928310646021329152,
+      "four_paths": 564364950074976,
+      "minimum": 132465603798792,
+      "weakest": 221079353,
+      "deficient_pairs": 0,
+      "missing_at_least": 0,
+      "max_coverage_percent": 100.0
+    },
+    "1536": {
+      "distinct_prefixes": 1297437264,
+      "paths": 38135886587975865797712,
+      "four_paths": 590789495079264,
+      "minimum": 138771614388440,
+      "weakest": 221079353,
+      "deficient_pairs": 0,
+      "missing_at_least": 0,
+      "max_coverage_percent": 100.0
+    },
+    "4096": {
+      "distinct_prefixes": 2951751188,
+      "paths": 86761534961964086445204,
+      "four_paths": 1375456742686416,
+      "minimum": 329934072226224,
+      "weakest": 221079353,
+      "deficient_pairs": 0,
+      "missing_at_least": 0,
+      "max_coverage_percent": 100.0
+    }
+  },
+  "first_passing_path_count": 1458,
+  "weak_pattern": 221079353,
+  "weak_mass": 6,
+  "first_block": {
+    "256": {
+      "before": 8176500879302145703392,
+      "after": 7042724336298931364592,
+      "saved_percent": 13.866280451008535,
+      "weak_before": 28062017198032,
+      "weak_after": 24435996489584,
+      "weak_shortfall": 107998365878416
+    },
+    "1458": {
+      "before": 36467928310646021329152,
+      "after": 32688687930446845788984,
+      "saved_percent": 10.363189123347894,
+      "weak_before": 132465603798792,
+      "weak_after": 119513904293368,
+      "weak_shortfall": 12920458074632
+    },
+    "1536": {
+      "before": 38135886587975865797712,
+      "after": 34210825898541387941592,
+      "saved_percent": 10.292302187284243,
+      "weak_before": 138771614388440,
+      "weak_after": 125290838866456,
+      "weak_shortfall": 7143523501544
+    },
+    "2048": {
+      "before": 48766564628475612519168,
+      "after": 43948431929753494966728,
+      "saved_percent": 9.879992030254124,
+      "weak_before": 179280118676872,
+      "weak_after": 162526447728408,
+      "weak_shortfall": 0
+    }
+  },
+  "first_weak_pass_after_block": 1633,
+  "excluded_by_first_block_through": 1632,
+  "static_all": {
+    "rank": 1633,
+    "distinct_prefixes": 1367378256,
+    "grids": 4832911848,
+    "one_turn": 19756717560,
+    "two_turns": 18269976048,
+    "paths": 36098527313904976178424,
+    "weak_paths": 132440090669472,
+    "minimum": 132440090669472,
+    "weakest": 221079353,
+    "deficient_pairs": 0,
+    "missing_at_least": 0
+  },
+  "cross_axis": {
+    "256": {
+      "collisions": 53497200,
+      "extra_origins": 74143800,
+      "paths": 6946703187458470188792,
+      "weak_paths": 24134030066744,
+      "weak_shortfall": 108300332301256
+    },
+    "1633": {
+      "collisions": 150129132,
+      "extra_origins": 175755684,
+      "paths": 35884164465235472499540,
+      "weak_paths": 131713567420944,
+      "weak_shortfall": 720794947056
+    },
+    "1643": {
+      "collisions": 150849948,
+      "extra_origins": 176490468,
+      "paths": 36077048668168874371572,
+      "weak_paths": 132445869876832,
+      "weak_shortfall": 0
+    },
+    "2048": {
+      "collisions": 178146700,
+      "extra_origins": 204862868,
+      "paths": 43700361065332906852020,
+      "weak_paths": 161671769375640,
+      "weak_shortfall": 0
+    }
+  },
+  "first_weak_pass_after_cross": 1643,
+  "excluded_by_cross_through": 1642,
+  "outside_plan_and_snapshot": {
+    "rank": 1642,
+    "minimum_position_gap": 378775171584,
+    "existing_positions": 2211840,
+    "remaining_position_gap": 378772959744,
+    "minimum_families": 684992
+  },
+  "ending": {
+    "1643": {
+      "ending_duplicates": 1471145596512,
+      "deficit": 1402100543520,
+      "minimum_families": 2535624
+    },
+    "1644": {
+      "ending_duplicates": 1472471852352,
+      "deficit": 947963084688,
+      "minimum_families": 1714339
+    },
+    "1645": {
+      "ending_duplicates": 1473346624512,
+      "deficit": 521026605216,
+      "minimum_families": 942247
+    },
+    "1646": {
+      "ending_duplicates": 1474328151552,
+      "deficit": 86960848320,
+      "minimum_families": 157261
+    },
+    "1647": {
+      "ending_duplicates": 1475191723008,
+      "deficit": 0,
+      "minimum_families": 0
+    }
+  },
+  "excluded_through_rank": 1646
+}

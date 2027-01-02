@@ -1,0 +1,6 @@
+{
+  "targets": 132,
+  "uncompressed_sha256": "88baadf117bccf73c52a3965fdeb2594433a7ac46808f0fd83704e6a6a3e90dc",
+  "order": "canonical full state byte order",
+  "scope": "Nonfree targets only; no novelty against other inventories claimed."
+}

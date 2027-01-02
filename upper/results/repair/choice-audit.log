@@ -1,0 +1,32 @@
+checked 12 frames x 960 corners and 8870400 symmetry ranks
+checked 52488 normalizers on 37260 representatives
+checked 447120 physical patterns, 209952 short, 5520 lift fibres
+exchange normalizes 288 distinct frames
+label 0 patterns 972
+label 1 patterns 23328
+label 2 patterns 23328
+label 3 patterns 23328
+label 4 patterns 23328
+label 5 patterns 7776
+label 6 patterns 23328
+label 7 patterns 23328
+label 8 patterns 7776
+label 9 patterns 23328
+label 10 patterns 23328
+label 11 patterns 11664
+label 12 patterns 23328
+label 13 patterns 23328
+label 14 patterns 23328
+label 15 patterns 23328
+label 16 patterns 23328
+label 17 patterns 23328
+label 18 patterns 11664
+label 19 patterns 7776
+label 20 patterns 2916
+label 21 patterns 11664
+label 22 patterns 11664
+label 23 patterns 11664
+label 24 patterns 23328
+label 25 patterns 5832
+label 26 patterns 5832
+matched 447120 labelled patterns across 288 frames

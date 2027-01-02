@@ -1,0 +1,1 @@
+{"scope":"Center-only greedy repair using arbitrary additional source palettes. Each palette denotes an entire unpriced slice; no edge or corner certificates.","holes":864,"nonzero_candidates":109632,"max_single_gain":480,"cardinality_lower_bound":2,"greedy":[{"source_rank":2303,"gain":480},{"source_rank":29,"gain":384}],"greedy_sources":2,"remaining":0,"seconds":21.8442}

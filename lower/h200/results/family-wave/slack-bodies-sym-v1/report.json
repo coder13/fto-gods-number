@@ -1,0 +1,71 @@
+{
+  "sources": 2261,
+  "region_bodies": 8192,
+  "native_seconds": 4.793889708002098,
+  "wall_seconds": 7.25290674995631,
+  "census": [
+    {
+      "depth": 1,
+      "attempts": 13520,
+      "bodies": 17,
+      "max_body": 2261,
+      "complete_bodies": 0,
+      "region_new": 0,
+      "region_total": 2261,
+      "region_bodies": 1,
+      "new_canonical": 13520,
+      "total_canonical": 15781
+    },
+    {
+      "depth": 2,
+      "attempts": 56832,
+      "bodies": 225,
+      "max_body": 2261,
+      "complete_bodies": 0,
+      "region_new": 0,
+      "region_total": 2261,
+      "region_bodies": 1,
+      "new_canonical": 46176,
+      "total_canonical": 61957
+    },
+    {
+      "depth": 3,
+      "attempts": 155648,
+      "bodies": 2913,
+      "max_body": 2261,
+      "complete_bodies": 0,
+      "region_new": 0,
+      "region_total": 2261,
+      "region_bodies": 1,
+      "new_canonical": 102144,
+      "total_canonical": 164101
+    },
+    {
+      "depth": 4,
+      "attempts": 458752,
+      "bodies": 37615,
+      "max_body": 2261,
+      "complete_bodies": 0,
+      "region_new": 0,
+      "region_total": 2261,
+      "region_bodies": 1,
+      "new_canonical": 243248,
+      "total_canonical": 407349
+    },
+    {
+      "depth": 5,
+      "attempts": 2097152,
+      "bodies": 484386,
+      "max_body": 2261,
+      "complete_bodies": 0,
+      "region_new": 0,
+      "region_total": 2261,
+      "region_bodies": 1,
+      "new_canonical": 896618,
+      "total_canonical": 1303967
+    }
+  ],
+  "sampled_dual_replays": 640,
+  "sample_sha256": "cc24bbeb6c25e035b2bcf8c252fae1700501d6e6b71c15316cdf55a02bb515ad",
+  "scope": "Exact symmetry-quotiented census of extensions up to five turns. No global overlap check. Only the exported sample is independently replayed."
+}

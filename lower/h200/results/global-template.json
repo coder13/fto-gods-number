@@ -1,0 +1,116 @@
+{
+  "layers": [
+    {
+      "depth": 0,
+      "new_templates": 1,
+      "templates": 1,
+      "families": 28,
+      "positions": 6635520
+    },
+    {
+      "depth": 1,
+      "new_templates": 1,
+      "templates": 2,
+      "families": 226,
+      "positions": 112803840
+    },
+    {
+      "depth": 2,
+      "new_templates": 6,
+      "templates": 8,
+      "families": 2745,
+      "positions": 1492992000
+    },
+    {
+      "depth": 3,
+      "new_templates": 56,
+      "templates": 64,
+      "families": 35001,
+      "positions": 19329269760
+    },
+    {
+      "depth": 4,
+      "new_templates": 726,
+      "templates": 790,
+      "families": 452073,
+      "positions": 249926860800
+    },
+    {
+      "depth": 5,
+      "new_templates": 9302,
+      "templates": 10092,
+      "families": 5809269,
+      "positions": 3212235325440
+    },
+    {
+      "depth": 6,
+      "new_templates": 118744,
+      "templates": 128836,
+      "families": 74187531,
+      "positions": 41022224547840
+    },
+    {
+      "depth": 7,
+      "new_templates": 1512165,
+      "templates": 1641001,
+      "families": 945160411,
+      "positions": 522634795499520
+    },
+    {
+      "depth": 8,
+      "new_templates": 19267090,
+      "templates": 20908091,
+      "families": 12042886018,
+      "positions": 6659230351933440
+    },
+    {
+      "depth": 9,
+      "new_templates": 244512231,
+      "templates": 265420322,
+      "families": 152881712704,
+      "positions": 84537460799815680
+    },
+    {
+      "depth": 10,
+      "new_templates": 3081812993,
+      "templates": 3347233315,
+      "families": 1928004679585,
+      "positions": 1066109400756633600
+    }
+  ],
+  "index_bytes": 1076689252,
+  "archived_checks": 12849,
+  "short_recolourings": 36864,
+  "samples": {
+    "7": {
+      "roots": 375,
+      "prefixes": 768000,
+      "edge_pass": 176872,
+      "triple_template_pass": 109,
+      "triple_label_assignments": 2999,
+      "triple_original_pass": 11,
+      "exact_template_pass": 2,
+      "total_normal_prefixes": 757594863925198848
+    },
+    "8": {
+      "roots": 375,
+      "prefixes": 768000,
+      "edge_pass": 606188,
+      "triple_template_pass": 2756,
+      "triple_label_assignments": 118426,
+      "triple_original_pass": 305,
+      "exact_template_pass": 17,
+      "total_normal_prefixes": 58600166661292032
+    },
+    "9": {
+      "roots": 375,
+      "prefixes": 768000,
+      "edge_pass": 767228,
+      "triple_template_pass": 118437,
+      "triple_label_assignments": 5144957,
+      "triple_original_pass": 10849,
+      "exact_template_pass": 136,
+      "total_normal_prefixes": 4532738665807872
+    }
+  }
+}

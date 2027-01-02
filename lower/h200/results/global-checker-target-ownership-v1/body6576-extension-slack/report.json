@@ -1,0 +1,12 @@
+{
+  "source_sha256": "fece0cf3c5a88f7f383c13ecf7322ef54a0d0b7890175efedb7d9f25509b5981",
+  "extension_sha256": "fbbfa433d9b25764bfdc01a31d04a06b8978b44dea2e14715e93abf052b43feb",
+  "source_lanes": 2261,
+  "target_rows": 59696,
+  "lean_sha256": "967e8a0091fec3ff449cee33776f028c4b138d420576de8bee4d47076e9e1a90",
+  "files": {
+    "lanes.tsv.gz": "6bda66f355b1c81a65b2859be92542b18d2476325f4179cb8fd6a86ac57c375d",
+    "targets.tsv.gz": "a26165ab112bd2995e16e23614fb8ad32d6634baf003bc7a572873351c88cd49"
+  },
+  "scope": "Lean proves each packed source bound and generic ballSym. Python checks raw extension provenance. Canonical key and target membership remain external."
+}

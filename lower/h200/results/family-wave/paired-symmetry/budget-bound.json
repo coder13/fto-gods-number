@@ -1,0 +1,11 @@
+{
+  "position_orbits": 654336112126691174304,
+  "positions_mod_rotations": 31408133379194880000000,
+  "block_size": 933120,
+  "measured_equivalent_blocks_per_second": "6259470.3823288232882",
+  "required_equivalent_blocks_per_second": "270538074.09893556618",
+  "required_speedup": "43.220601356736897478",
+  "ideal_hours_at_panel_rate": "31118.832976850566184",
+  "ideal_fraction_in_720_hours": "0.023137114445635255652",
+  "scope": "Linear extrapolation of selected held-out panel distinct full-symmetry orbits. Assumes every future equivalent block is new and ignores uncovered exceptions, formal integration and additional setup. This is not a global throughput measurement."
+}

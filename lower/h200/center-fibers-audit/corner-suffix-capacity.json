@@ -1,0 +1,39 @@
+{
+  "scope": "All solutions with a nonidentity corner-only final suffix, arbitrary prefix, and at most 23 turns. Upper bound on distinct starting states.",
+  "inventory_sha256": {
+    "corner-join-bank.json": "8a97b003bf9b2dd023967728cd66b0fdecf8d83140f12a123ab5d805cd398487",
+    "corner-join13-bank.json": "cdf961fafafa25910132f95f7f7ff55b5509eb39126b87a7aa8e612075b921a7",
+    "corner-join14-bank.json": "5d0d531855924f99bc8dc19a18bd2a251fe5b158360daeb96c1d4087c8064afb"
+  },
+  "exact_corner_distances_through_14": {
+    "0": 1,
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354,
+    "14": 1071
+  },
+  "remaining_corner_states": 9634,
+  "normal_word_counts": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384,
+    75091968,
+    970804224,
+    12550754304,
+    162258702336,
+    2097713479680,
+    27119666184192,
+    350608555966464,
+    4532738665807872
+  ],
+  "one_frame_upper": 82303763311366623,
+  "all_12_frames_upper": 987645159736399476,
+  "legal_population": 376897600550338560000000,
+  "fraction_upper": 2.6204601947432383e-06,
+  "caveat": "Does not bound solutions without such a suffix."
+}

@@ -1,0 +1,53 @@
+Wed Dec 30 11:54:56 MST 2026
+"$a" --probe31 jump/words.bin --all-file "$p"/ten29.tsv "$b" 10 256  >  2>   4.02s user 2.89s system 108% cpu 6.363 total
+"$a" --probe31 jump/words.bin --all-file "$p"/ten29.tsv "$b" 10 256  >  2>   4.07s user 2.64s system 108% cpu 6.161 total
+"$a" --probe31 jump/words.bin --all-file "$p"/ten29.tsv 29 11 256 flex >  2>   4.13s user 1.28s system 111% cpu 4.863 total
+filter: min ordinary >= 9 and min short = 10, short entrances only
+bound 29 depth 10 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 8388608 seed 32117 outside 27734 ranks {(10, 10): 27734}
+ranks (10, 10) entrance 10 alternate solved 17490
+ranks (10, 10) entrance 10 first solved 10241
+ranks (10, 10) entrance 10 other side solved 3
+tested 105734 endpoints, solved 27734/27734 lengths {20: 1, 22: 1, 23: 19, 24: 60, 25: 203, 26: 818, 27: 2559, 28: 6883, 29: 17190}
+distinct 27734 lengths [(20, 1), (22, 1), (23, 19), (24, 60), (25, 203), (26, 818), (27, 2559), (28, 6883), (29, 17190)] sha256 7cf64f2d73b1dd42b78108e97deb8aa8fe1d8663b7b7a9e157cb058926548d90
+filter: min ordinary >= 9 and min short = 10, short entrances only
+bound 30 depth 10 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 27734 all-file outside 27734 ranks {(10, 10): 27734}
+ranks (10, 10) entrance 10 alternate solved 7973
+ranks (10, 10) entrance 10 first solved 19761
+tested 44766 endpoints, solved 27734/27734 lengths {20: 1, 22: 1, 23: 9, 24: 31, 25: 102, 26: 419, 27: 1283, 28: 3223, 29: 7459, 30: 15206}
+source sha256 7cf64f2d73b1dd42b78108e97deb8aa8fe1d8663b7b7a9e157cb058926548d90
+distinct 27734 lengths [(20, 1), (22, 1), (23, 9), (24, 31), (25, 102), (26, 419), (27, 1283), (28, 3223), (29, 7459), (30, 15206)] sha256 64da650e38103341427e1f2dd4d0c2a248d014137c2b9423247e5e8863a00820
+filter: min ordinary >= 9 and min short = 10, short entrances only
+bound 31 depth 10 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 27734 all-file outside 27734 ranks {(10, 10): 27734}
+ranks (10, 10) entrance 10 alternate solved 922
+ranks (10, 10) entrance 10 first solved 26812
+tested 29134 endpoints, solved 27734/27734 lengths {20: 1, 22: 1, 23: 6, 24: 26, 25: 80, 26: 306, 27: 948, 28: 2313, 29: 4783, 30: 7814, 31: 11456}
+source sha256 7cf64f2d73b1dd42b78108e97deb8aa8fe1d8663b7b7a9e157cb058926548d90
+distinct 27734 lengths [(20, 1), (22, 1), (23, 6), (24, 26), (25, 80), (26, 306), (27, 948), (28, 2313), (29, 4783), (30, 7814), (31, 11456)] sha256 9c21543dffd7869e3e4adfc2f0a1956cf27b5d930c499aa7a766af571414754e
+bound 29 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 27734 all-file outside 27734 ranks {(9, 9): 22165, (9, 10): 5261, (10, 10): 308}
+ranks (9, 9) entrance 9 alternate solved 6459
+ranks (9, 9) entrance 9 first solved 13529
+ranks (9, 9) entrance 9 other side solved 1963
+ranks (9, 9) entrance 10 alternate solved 145
+ranks (9, 9) entrance 10 first solved 69
+ranks (9, 10) entrance 9 alternate solved 1536
+ranks (9, 10) entrance 9 first solved 3233
+ranks (9, 10) entrance 10 alternate solved 356
+ranks (9, 10) entrance 10 first solved 136
+ranks (10, 10) entrance 10 alternate solved 214
+ranks (10, 10) entrance 10 first solved 94
+tested 59520 endpoints, solved 27734/27734 lengths {22: 5, 23: 25, 24: 89, 25: 277, 26: 880, 27: 2485, 28: 6587, 29: 17386}
+source sha256 7cf64f2d73b1dd42b78108e97deb8aa8fe1d8663b7b7a9e157cb058926548d90
+distinct 27734 lengths [(22, 5), (23, 25), (24, 89), (25, 277), (26, 880), (27, 2485), (28, 6587), (29, 17386)] sha256 f491fd50158d2acc0d40acdcb36c23126da738acc9afa5fb3ffbd0e08b8f058b
+Wed Dec 30 11:55:23 MST 2026

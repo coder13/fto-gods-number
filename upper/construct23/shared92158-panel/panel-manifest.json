@@ -1,0 +1,65 @@
+{
+  "tasks": [
+    {
+      "task": 0,
+      "body": "18191b1a1c1e1f212223201d2624262529292425252a272b2a2b2829262428272a2b2728",
+      "rows": 11520,
+      "canonical_sha256": "f668766e727400b44a29a9f7b97b70fee53d8f43d481bdbb366a86317952f4cb",
+      "histogram": {
+        "22": 2029,
+        "23": 9306,
+        "21": 160,
+        "20": 23,
+        "19": 1,
+        "18": 1
+      },
+      "status": "Existing proof0; copied source was independently audited."
+    },
+    {
+      "task": 1,
+      "body": "18191b1a1c1e1f212223201d2526242524242629262a272b2a2b2825292928272a2b2728",
+      "rows": 11520,
+      "canonical_sha256": "bb6cc48e6326456ebc696e3d336a4eb30f11fb9b76e2702aa4d05d49e02139f6",
+      "histogram": {
+        "23": 9155,
+        "22": 2160,
+        "21": 155,
+        "20": 41,
+        "18": 1,
+        "19": 8
+      },
+      "status": "Native replay passed; packed kernel computation pending."
+    },
+    {
+      "task": 2,
+      "body": "18191b1a1c1e1f212223201d2424292924252626292a272b2a2b2826252528272a2b2728",
+      "rows": 11520,
+      "canonical_sha256": "f32cd1b07179237a9bf9b07ac36c61ba998548b871e3de35f73a14e0f9c94239",
+      "histogram": {
+        "22": 2168,
+        "23": 9164,
+        "21": 156,
+        "20": 29,
+        "18": 1,
+        "19": 2
+      },
+      "status": "Native replay passed; packed kernel computation pending."
+    },
+    {
+      "task": 3,
+      "body": "18191b1a1c1e1f212223201d2426242929262925242a272b2a2b2825252628272a2b2728",
+      "rows": 11520,
+      "canonical_sha256": "acf2aba22c35c113a9b4ecfdc6c05d474f5a1855a1941c3852784c48342588bd",
+      "histogram": {
+        "23": 9477,
+        "22": 1879,
+        "21": 139,
+        "20": 21,
+        "19": 4
+      },
+      "status": "Native replay passed; packed kernel computation pending."
+    }
+  ],
+  "lean_sha256": "a652fdf115975fdfd660f83c8256c66ee7cf175caf5251835aab0216690a23d8",
+  "scope": "Four fixed physical bases. Three packed kernel computations pending; proof0 imported separately."
+}

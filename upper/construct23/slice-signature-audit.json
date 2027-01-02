@@ -1,0 +1,9 @@
+{
+  "slice_signatures": 576,
+  "prior_endpoint_symmetry_keys": 16704,
+  "distinct_prior_signatures": 16704,
+  "shared_signatures": 0,
+  "new_signature_sha256": "9aba50a3ac1af8ad4a0aa02eb1e4b503140f684d73e80a460be2fba74db56e24",
+  "prior_signature_sha256": "59a3f06cae0a4b49ecd0ea6115f239f2aa6d5757e33bc3acb8cf62ac5e6dd3db",
+  "scope": "Fixed slice-6 fiber versus the 29 transported earlier corner-bank bases. Finite comparison is native. Lean disjoint_prior proves the implication from unequal physical edge codes. Other inventories are not checked."
+}

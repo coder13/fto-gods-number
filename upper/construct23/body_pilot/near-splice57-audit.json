@@ -1,0 +1,24 @@
+{
+  "new_indexed": 180,
+  "new_fixed_body_oriented": 277,
+  "touched_rows": 12,
+  "new_closed_rows": [
+    189,
+    199,
+    203,
+    251,
+    370,
+    380,
+    549,
+    551,
+    608,
+    632,
+    644,
+    659
+  ],
+  "frozen_local_overlap": 0,
+  "frozen_panel_overlap": 0,
+  "frozen_global_overlap": 0,
+  "complete_body_overlap": 0,
+  "scope": "Full-state dedup against pinned local, panel and Global inventories. Other live methods excluded. Closures refer to indexed gaps."
+}

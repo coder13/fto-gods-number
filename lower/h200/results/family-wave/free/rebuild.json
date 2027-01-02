@@ -1,0 +1,40 @@
+{
+  "paths": [
+    "setup 10.6853",
+    "group 248862 left 620772 right 15433778 elapsed 0.987626",
+    "group 99549 left 508554 right 21878151 elapsed 1.9101"
+  ],
+  "fast": [
+    "setup 0.108128",
+    "left 620772 at 0.593421",
+    "replayed 15433778 at 4.52918",
+    "distinct 12855170 at 5.18564",
+    "left 508554 at 5.72342",
+    "replayed 21878151 at 12.8383",
+    "distinct 17135684 at 14.0592",
+    "names 24 families 8870400 pairs 512735209 560725981 hits 394922859 448380165 841406758 touched 8870400 closed 0 scan 20.426 elapsed 34.4853"
+  ],
+  "scalar": [
+    "setup 0.126418",
+    "left 620772 at 0.901463",
+    "replayed 15433778 at 8.96866",
+    "distinct 12855170 at 9.81416",
+    "left 508554 at 10.8406",
+    "replayed 21878151 at 20.1386",
+    "distinct 17135684 at 21.9453",
+    "names 24 families 8870400 pairs 512735209 560725981 hits 394922859 448380165 841406758 touched 8870400 closed 0 scan 84.223 elapsed 106.168"
+  ],
+  "ref248862": [
+    "setup 25.5272",
+    "right 15433778 patterns 11742358 build 1.21794",
+    "templates 17 families 9792 left 10553124 compatible 519646 pairs 678041 hits 434215 home 704 elapsed 1.62619"
+  ],
+  "ref99549": [
+    "setup 11.5398",
+    "right 21878151 patterns 14384512 build 1.20599",
+    "templates 17 families 9792 left 8645418 compatible 529385 pairs 774036 hits 491928 home 1053 elapsed 1.45898"
+  ],
+  "replay": [
+    "17 0.519476 0.579152 1.1204"
+  ]
+}

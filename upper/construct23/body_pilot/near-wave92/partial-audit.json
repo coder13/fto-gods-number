@@ -1,0 +1,33 @@
+{
+  "verified": 61,
+  "unknown": 7,
+  "rows": [
+    {
+      "row": 90,
+      "missing": []
+    },
+    {
+      "row": 158,
+      "missing": [
+        4410
+      ]
+    },
+    {
+      "row": 186,
+      "missing": [
+        4073,
+        4627,
+        5139
+      ]
+    },
+    {
+      "row": 229,
+      "missing": [
+        2123,
+        2908,
+        6900
+      ]
+    }
+  ],
+  "scope": "Only replayed positive indexed receipts. Unknowns have no distance claim."
+}

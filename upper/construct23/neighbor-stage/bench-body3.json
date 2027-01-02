@@ -1,0 +1,35 @@
+{
+  "scope": "One identical complete body-3 ledger, no new search or coverage credit",
+  "ledger": "lower/h200/results/global-reverse3/dense15/body3/family.txt.gz",
+  "ledger_uncompressed_sha256": "f0622bdb741139c910e8e14b683662381f61002b723332438d988ff4eb68ca6d",
+  "body": "1e1b191c1a1f1d18222021232524242925252626262727272828282429292a2a2a2b2b2b",
+  "rows": 11520,
+  "whole_source_sha256": "29c9ffd1ed9fd24878050e5d834f4c331d23bc2a99543859ac65a04c75441da2",
+  "halves_source_sha256": "51d6e3801c1fa3bf8f5d58cc749f1eb986f6a096fd02490d9e79bbec0955637b",
+  "whole": {
+    "method": "GlobalFamily.family, one packed batch",
+    "generation_seconds": 0.156,
+    "serial_wall_seconds": [
+      7.8,
+      5.99,
+      5.81
+    ],
+    "median_seconds": 5.99
+  },
+  "halves": {
+    "method": "FamilyCertificate.family, two packed 5760-lane slices",
+    "generation_seconds": 0.477,
+    "serial_wall_seconds": [
+      4.11,
+      4.08,
+      4.91
+    ],
+    "median_seconds": 4.11
+  },
+  "notes": [
+    "Lean 4.37.1, lake env lean -j1, prebuilt imports, same machine.",
+    "Wall time includes process startup. Alternating order after first pair.",
+    "All six checks passed with propext, Classical.choice and Quot.sound.",
+    "Peak memory was not measured. One body does not establish general speedup."
+  ]
+}

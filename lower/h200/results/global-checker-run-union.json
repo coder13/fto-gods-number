@@ -1,0 +1,23 @@
+{
+  "population_fixed_frame": 376897600550338560000000,
+  "rows": [
+    {
+      "budget": 21,
+      "charged_upper": 24728193736604760835572,
+      "unrestricted_extra_tuple_upper": 2629211321022185885376,
+      "upper": 27357405057626946720948,
+      "percent": 7.258577666103524,
+      "complement_lower": 349540195492711613279052
+    },
+    {
+      "budget": 23,
+      "charged_upper": 230409110560493338265076,
+      "unrestricted_extra_tuple_upper": 76388207661277414315056,
+      "upper": 306797318221770752580132,
+      "percent": 81.4007087797299,
+      "complement_lower": 70100282328567807419868
+    }
+  ],
+  "seconds": 18.004,
+  "scope": "Union of k+sum(max(0,d_i-3)) <= 9 and unrestricted k <= 5. Only normalized unrestricted tuples with score > 9 are added. Counts are upper bounds, not exact distinct coverage."
+}

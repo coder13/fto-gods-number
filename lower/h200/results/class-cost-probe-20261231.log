@@ -1,0 +1,8 @@
+class 0 visited 48787200/48787200 max cost 2
+class 1 visited 48787200/48787200 max cost 5
+visited 48787200/48787200 diameter 9
+depth 8 pruned additive/ordinary/max [0, 0, 0] maxima [6, 8, 8]
+depth 12 pruned additive/ordinary/max [0, 0, 0] maxima [6, 8, 8]
+depth 16 pruned additive/ordinary/max [0, 59, 59] maxima [6, 8, 8]
+depth 20 pruned additive/ordinary/max [128, 128, 128] maxima [6, 8, 8]
+depth 23 pruned additive/ordinary/max [128, 128, 128] maxima [6, 8, 8]

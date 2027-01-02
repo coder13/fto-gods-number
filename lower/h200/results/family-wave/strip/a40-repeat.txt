@@ -1,0 +1,80 @@
+begin compile_device
+beginbegin compile_pack 
+compile_paths
+wall_s compile_paths 7.39039
+begin compile_probe
+wall_s compile_device 10.49662
+begin compile_build
+wall_s compile_pack 14.23629
+wall_s compile_probe 10.97231
+wall_s compile_build 12.80882
+compile_total_s 23.306871195090935
+begin factors
+wall_s factors 20.27116
+verified g248862.right 978a464418aece7708cab13d36768cf3a4a6505b199f948a9a04b5c0459207f4
+verified g99549.right 471970692327183756e60b49f2050a528251407cd793314c88881d9bd742b2cf
+begin probe_init
+wall_s probe_init 1.89268
+begin book_init
+wall_s book_init 7.19011
+verified book 5ca484f3d96ecc622e49d1f0a7fb916573c50921ba594a8fba94941e5bb7623e
+begin prepare
+wall_s prepare 13.78354
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+rules 993339 sufficient 903417 free 1683 prepared 1.71895
+mapped 2695680 tests 651237 prepared 3.52923
+tables_s 4.16573
+packed g248862.right count 15433778 seconds 3.96517
+packed g99549.right count 21878151 seconds 5.59885
+
+begin compute
+wall_s compute 7.11346
+device_setup_s 0.576887
+input g248862.right.packed n 15433778 prepare_s 0.025715 allocated_MiB 1382.2
+finished g248862.right.packed seconds 2.687602
+matched 8 lanes, gpu_ms 124.5516 124.266 123.9698 125.1458 20
+input g99549.right.packed n 21878151 prepare_s 0.032923 allocated_MiB 1702.2
+finished g99549.right.packed seconds 3.737704
+matched 8 lanes, gpu_ms 174.9135 174.4497 173.4483 175.7112 20
+all_compute_samples 48 mean_gpu_pct 82.67 max_gpu_pct 100 max_MiB 1703
+samples 0,0,0,0,0,11,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,96,0,0,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,61
+begin replay
+wall_s replay 3.92401
+products 109125 table 109125 disjoint 660 table 904 disjoint 10864 table 904 disjoint 10864 table 32 disjoint 11519
+rules 993339 sufficient 903417 free 1683 prepared 1.80605
+mapped 2695680 tests 651237 prepared 3.63192
+verified 39665
+verified 45889
+
+verified g248862.right.packed.hits.txt cce9c97aa440b72a187959ec4793dd7ba46d6682bf3826a63f1df1c7d02fc590
+verified g99549.right.packed.hits.txt 02ded55e250c7dbfdc42aaef72ba572a829bf3a92fc02eabaea6d630b45a9d75
+success_s 78.16
+STDERR
+:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [15, 32] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [25, 42] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [24, 41] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [23, 40] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [22, 39] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [21, 38] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [20, 37] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [19, 36] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [15, 32] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [25, 42] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [24, 41] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [23, 40] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [22, 39] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [21, 38] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [20, 37] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [19, 36] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [18, 35] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [17, 34] into destination object ‘digits’ of size 12
+family_wave_dual_probe.cpp:108:17: note: at offset [16, 33] into destination object ‘digits’ of size 12
+setup 17.8615
+group 248862 left 620772 right 15433778 elapsed 0.950827
+group 99549 left 508554 right 21878151 elapsed 1.28321

@@ -1,0 +1,35 @@
+{
+  "distinct_list_shared_free_edges": 48,
+  "opposite": 48,
+  "edge": 24967,
+  "lists": [
+    [
+      223564,
+      2,
+      40
+    ],
+    [
+      341135,
+      7,
+      47
+    ]
+  ],
+  "targets": 47185920,
+  "first": 4682,
+  "second": 5579,
+  "intersection": 0,
+  "union": 10261,
+  "bodies_touched": 2435,
+  "max_per_body": 324,
+  "order_010": [
+    4682,
+    5579,
+    0
+  ],
+  "order_101": [
+    5579,
+    4682,
+    0
+  ],
+  "mask_sha256": "99dd9ace9708e16d75c1ee60e4c271dab629e4a14be8b9d6b31f539eabe296ff"
+}

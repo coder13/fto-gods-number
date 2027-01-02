@@ -1,0 +1,53 @@
+{
+  "scope": "CPU generation through production adapter, two pinned sources. Each request rewrites the same files; SHA checks are outside request time. No GPU or novel coverage measured.",
+  "ids": [
+    223564,
+    341135
+  ],
+  "builds": {
+    "False": 2.805320416000086,
+    "True": 3.0618588749998707
+  },
+  "runs": [
+    {
+      "round": 0,
+      "mapped": false,
+      "startup_s": 10.053155084000082,
+      "request_s": [
+        2.108924708000359,
+        1.8256372920000103
+      ],
+      "fingerprint": "68f4932c809eeeb6e28871b08db08d512aaaec6e716bc99c331dfad3c938d2b0"
+    },
+    {
+      "round": 0,
+      "mapped": true,
+      "startup_s": 9.518118250000043,
+      "request_s": [
+        1.3974568329999784,
+        1.1098033329999453
+      ],
+      "fingerprint": "dad9ac120d2cfc38851c6dfafad0bf2f683b4e5477d666a16e67c452bbf15c33"
+    },
+    {
+      "round": 1,
+      "mapped": true,
+      "startup_s": 9.223245249999763,
+      "request_s": [
+        0.8021005000000514,
+        0.8478015830000913
+      ],
+      "fingerprint": "dad9ac120d2cfc38851c6dfafad0bf2f683b4e5477d666a16e67c452bbf15c33"
+    },
+    {
+      "round": 1,
+      "mapped": false,
+      "startup_s": 9.241214417000265,
+      "request_s": [
+        1.8076150830002007,
+        1.8334119169999212
+      ],
+      "fingerprint": "68f4932c809eeeb6e28871b08db08d512aaaec6e716bc99c331dfad3c938d2b0"
+    }
+  ]
+}

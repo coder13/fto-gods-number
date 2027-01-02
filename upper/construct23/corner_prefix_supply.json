@@ -1,0 +1,26 @@
+{
+  "scope": "one physical A-prefix lift per 11520 corner actions, then B/A/B, full A tail",
+  "prefix_actions": 11520,
+  "middle_words": 512,
+  "raw_heads": 5898240,
+  "excluded": "all <=4-turn physical scores and named 647 archived scores",
+  "distinct_selected_scores": 12651,
+  "head_length_histogram": {
+    "5": 5354,
+    "6": 5533,
+    "7": 1764
+  },
+  "double_B_extension": {
+    "raw_heads": 737280,
+    "distinct_scores_before_exclusions": 4101,
+    "additional_scores": 0,
+    "head_length_histogram": {},
+    "max_total_cost": null,
+    "distinct_fixed_frame_states": 0,
+    "excluded": "same exclusions plus all retained interleaved scores"
+  },
+  "tail_cost": 11,
+  "max_total_cost": 18,
+  "distinct_fixed_frame_states": 11804901120,
+  "scope_warning": "native count; not compared with all longer banks or symmetries; no whole-slice claim"
+}

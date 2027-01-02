@@ -1,0 +1,11 @@
+{
+  "edge_rows": 416888,
+  "edge_mass": 239500800,
+  "controls": {
+    "accepted": 107,
+    "edge_checks": 128,
+    "noncanonical": 21,
+    "corner_partitions": 2
+  },
+  "scope": "Bounded controls only."
+}

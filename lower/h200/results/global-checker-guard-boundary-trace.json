@@ -1,0 +1,10 @@
+{
+  "scope": "Capped positive-only search in the known control scramble trace. No hit does not exclude a solution.",
+  "cap": 5000,
+  "processed": 2,
+  "discovered": 2,
+  "queue_remaining": 0,
+  "suffix_pairs": 2,
+  "targets": 2,
+  "solutions": {}
+}

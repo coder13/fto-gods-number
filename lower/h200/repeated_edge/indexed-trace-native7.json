@@ -1,0 +1,26 @@
+{
+  "scope": "Positive-only bridge into indexed known gap witnesses; not an exhaustive depth-23 search or global certificate.",
+  "index_sha256": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc",
+  "bank_sha256": "a7cf81b51023470ec01e51d34912a747edc1e6c28ec5da93af291bdfb0581945",
+  "remaining_sha256": "f3e120d2c44a35d0c17a2bead495c87c28d1f3fb2564ecd558440e82adbb83c0",
+  "depth": 7,
+  "known": 12535,
+  "bodies": 663,
+  "pending": 72,
+  "path_nodes": 81387297,
+  "native_scan": {
+    "nodes": 81387297,
+    "matches": 0,
+    "setup_seconds": 0.7766670839992003,
+    "total_seconds": 5.873724708999362
+  },
+  "body_routes": 0,
+  "probes": 0,
+  "source_hits": 0,
+  "over_budget_reduced_hits": 0,
+  "solved": 0,
+  "remaining": 72,
+  "offers_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prepare_seconds": 9.417620457999874,
+  "total_seconds": 10.503500916998746
+}

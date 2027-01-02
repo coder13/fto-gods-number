@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "runs": 1,
+      "old_min_percent": 0.0,
+      "old_max_percent": 9.531798543568024e-14,
+      "trace_min_percent": 0.0,
+      "trace_max_percent": 0.0035853930537752127,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 2,
+      "old_min_percent": 0.0,
+      "old_max_percent": 9.333527602063265e-08,
+      "trace_min_percent": 0.0,
+      "trace_max_percent": 0.10739393024405491,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 3,
+      "old_min_percent": 0.0002365169139414112,
+      "old_max_percent": 0.0012014157442163526,
+      "trace_min_percent": 0.029997695413697012,
+      "trace_max_percent": 0.5834194022236256,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 4,
+      "old_min_percent": 0.038586785789930134,
+      "old_max_percent": 0.058567193083807194,
+      "trace_min_percent": 0.4940487962023122,
+      "trace_max_percent": 1.2876543187010665,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 5,
+      "old_min_percent": 0.6812554195209569,
+      "old_max_percent": 0.7468372784587063,
+      "trace_min_percent": 3.1085394464448712,
+      "trace_max_percent": 4.787806314424714,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 6,
+      "old_min_percent": 5.100831172434224,
+      "old_max_percent": 5.345634162116147,
+      "trace_min_percent": 13.197463006813502,
+      "trace_max_percent": 16.0194464784337,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 7,
+      "old_min_percent": 23.284979533590423,
+      "old_max_percent": 24.2590754546295,
+      "trace_min_percent": 42.71565617027601,
+      "trace_max_percent": 47.8254116257008,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 24,
+      "improved_slices": 0
+    },
+    {
+      "runs": 8,
+      "old_min_percent": 73.71751550146028,
+      "old_max_percent": 75.72138459330908,
+      "trace_min_percent": 108.74941414909064,
+      "trace_max_percent": 116.0026982199641,
+      "old_slices_below_capacity": 24,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 9,
+      "old_min_percent": 175.13924941327005,
+      "old_max_percent": 179.1094636754244,
+      "trace_min_percent": 224.5956826318343,
+      "trace_max_percent": 234.83318661367468,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 10,
+      "old_min_percent": 329.07822078120853,
+      "old_max_percent": 334.87826523519624,
+      "trace_min_percent": 385.5759382696469,
+      "trace_max_percent": 398.1640831941223,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 11,
+      "old_min_percent": 510.1738866593513,
+      "old_max_percent": 518.0518856290338,
+      "trace_min_percent": 564.124459199376,
+      "trace_max_percent": 579.0224348495085,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 12,
+      "old_min_percent": 677.4793608235451,
+      "old_max_percent": 686.736435133594,
+      "trace_min_percent": 722.3410210577176,
+      "trace_max_percent": 738.6492344096075,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 13,
+      "old_min_percent": 799.7274972830886,
+      "old_max_percent": 810.0147451093407,
+      "trace_min_percent": 834.2985960316245,
+      "trace_max_percent": 851.5921797917421,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    },
+    {
+      "runs": 14,
+      "old_min_percent": 870.2983116880614,
+      "old_max_percent": 881.0938439106235,
+      "trace_min_percent": 897.2003409981676,
+      "trace_max_percent": 914.9631126337102,
+      "old_slices_below_capacity": 0,
+      "trace_slices_below_capacity": 0,
+      "improved_slices": 0
+    }
+  ],
+  "scope": "Upper bounds on tuple capacity at 21 moves. Values above 100% are vacuous. No unrestricted distance exclusion."
+}

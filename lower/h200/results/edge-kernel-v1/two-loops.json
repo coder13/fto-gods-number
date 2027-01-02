@@ -1,0 +1,24 @@
+{
+  "input_sha256": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+  "short_loops": 1624,
+  "distinct_products": 449423,
+  "by_min_cost": {
+    "0": 1,
+    "8": 40,
+    "9": 72,
+    "10": 36,
+    "11": 12,
+    "12": 1464,
+    "16": 784,
+    "17": 2880,
+    "18": 4032,
+    "19": 3072,
+    "20": 109254,
+    "21": 198104,
+    "22": 97592,
+    "23": 32080
+  },
+  "ambient_even_edge_permutations": 239500800,
+  "fraction": 0.0018764989511517289,
+  "scope": "Up to two listed loops, each at most 12 turns, total at most 23. All loops restore solved corner and center colors. Counts are for edge permutations only, with all nonedge colors solved. Other paths are not excluded."
+}

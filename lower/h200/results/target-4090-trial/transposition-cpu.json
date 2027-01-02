@@ -1,0 +1,60 @@
+{
+  "tasks": 4096,
+  "seconds": 1.88541,
+  "keys": 4064400,
+  "by_remaining": [
+    {
+      "remaining": 0,
+      "visits": 178,
+      "unique": 178
+    },
+    {
+      "remaining": 1,
+      "visits": 2769,
+      "unique": 2769
+    },
+    {
+      "remaining": 2,
+      "visits": 49321,
+      "unique": 49321
+    },
+    {
+      "remaining": 3,
+      "visits": 679394,
+      "unique": 679394
+    },
+    {
+      "remaining": 4,
+      "visits": 2609056,
+      "unique": 2609056
+    },
+    {
+      "remaining": 5,
+      "visits": 666582,
+      "unique": 666582
+    },
+    {
+      "remaining": 6,
+      "visits": 53004,
+      "unique": 53004
+    },
+    {
+      "remaining": 7,
+      "visits": 4096,
+      "unique": 4096
+    },
+    {
+      "remaining": 8,
+      "visits": 0,
+      "unique": 0
+    }
+  ],
+  "scope": "Exact full-state, last-move, remaining-budget transpositions on stride-16 tasks. No cross-task duplicate found.",
+  "task_sha256": "12116316883b8eded9c7c0d03a717d533aa7afe87ef59af71107fa308511aef7",
+  "oracle_nodes": 4064400,
+  "oracle_statuses": {
+    "exhausted": 4096,
+    "capped": 0,
+    "found": 0
+  }
+}

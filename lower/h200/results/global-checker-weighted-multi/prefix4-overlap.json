@@ -1,0 +1,13 @@
+{
+  "multi_classes": 21,
+  "overlap_indices": [
+    2,
+    18
+  ],
+  "absent_from_prefix4": 19,
+  "inputs_sha256": {
+    "audit.json": "1278e8ddd1008e32f99ae134b49fc7e7aca4c568f4fb39117bf6665cf4c25503",
+    "weighted-prefix4-audit.json": "58e2f15080f042c9471c08eac9e51cb331ad29ccab0dccf7751d71bb0a0fa9af"
+  },
+  "scope": "Whole-block equivalence only. Position overlap is not measured."
+}

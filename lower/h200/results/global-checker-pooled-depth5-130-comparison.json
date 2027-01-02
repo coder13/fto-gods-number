@@ -1,0 +1,17 @@
+{
+  "depth4_targets": 161,
+  "depth5_targets": 161,
+  "added": 0,
+  "lost": 0,
+  "depth5_sha256": "dc3698396d24bc9d7bf1b3c0fada2823a1ed2b1b93dc5c006b2c6aead871e984",
+  "depth5_audit": {
+    "witnesses": 161,
+    "rounds": [
+      161
+    ],
+    "remaining": 277,
+    "evidence_sha256": "dc3698396d24bc9d7bf1b3c0fada2823a1ed2b1b93dc5c006b2c6aead871e984",
+    "scope": "Dual replay and acyclic provenance, conditional on the seed inventory."
+  },
+  "scope": "Conditional stage-130 target comparison; depth-five evidence independently dual-replayed."
+}

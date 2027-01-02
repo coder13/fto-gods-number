@@ -1,0 +1,32 @@
+{
+  "families": 1448,
+  "plans": 23,
+  "groups": 193,
+  "representative_words": 2188216,
+  "uncompressed_words": 16680960,
+  "families_per_plan": {
+    "OrbitFeed.Plan000": 28,
+    "OrbitFeed.Plan001": 2,
+    "OrbitFeed.Plan002": 2,
+    "OrbitFeed.Plan003": 238,
+    "OrbitFeed.Plan004": 1,
+    "OrbitFeed.Plan005": 1,
+    "OrbitFeed.Plan006": 238,
+    "OrbitFeed.Plan007": 1,
+    "OrbitFeed.Plan008": 1,
+    "OrbitFeed.Plan009": 240,
+    "OrbitFeed.Plan010": 112,
+    "OrbitFeed.Plan011": 240,
+    "OrbitFeed.Plan012": 154,
+    "OrbitFeed.Plan013": 1,
+    "OrbitFeed.Plan014": 4,
+    "OrbitFeed.Plan015": 1,
+    "OrbitFeed.Plan016": 112,
+    "OrbitFeed.Plan017": 1,
+    "OrbitFeed.Plan018": 42,
+    "OrbitFeed.Plan019": 12,
+    "OrbitFeed.Plan020": 8,
+    "OrbitFeed.Plan021": 8,
+    "OrbitFeed.Plan022": 1
+  }
+}

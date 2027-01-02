@@ -1,0 +1,20 @@
+shell 1 rows 1 elapsed_s 0.60985
+shell 2 rows 6 elapsed_s 0.61755
+shell 3 rows 56 elapsed_s 0.624714
+shell 4 rows 726 elapsed_s 0.632218
+shell 5 rows 9341 elapsed_s 0.639711
+shell 6 rows 120275 elapsed_s 0.648518
+shell 7 rows 1545862 elapsed_s 0.666426
+shell 8 rows 19851275 elapsed_s 0.757364
+shell 9 rows 254942326 elapsed_s 1.63867
+positive sample only, available 413964 start 128 take 896
+completed 128 elapsed_s 10.2133
+completed 256 elapsed_s 17.3537
+candidate 34 edge 408016 elapsed_s 22.9872
+completed 384 elapsed_s 23.9727
+completed 512 elapsed_s 30.9035
+completed 640 elapsed_s 37.6357
+completed 768 elapsed_s 44.8371
+completed 896 elapsed_s 50.8056
+sample jobs 896 builds 1506933505 probes 14909213068 qualified 26438921 exact center hits 20249 elapsed_s 50.8057
+verified [(34, 23)]

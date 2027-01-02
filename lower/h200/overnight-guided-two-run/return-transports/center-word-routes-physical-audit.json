@@ -1,0 +1,6 @@
+{
+  "source_orbits": 10,
+  "sampled_routes": 80,
+  "source_orbit_sizes_checked": true,
+  "physical_model_matches": true
+}

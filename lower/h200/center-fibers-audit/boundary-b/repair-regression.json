@@ -1,0 +1,66 @@
+{
+  "config": [
+    8,
+    2,
+    3,
+    8,
+    "normal",
+    0,
+    3000,
+    1,
+    6
+  ],
+  "verified": {
+    "status": "partial",
+    "depth": 21,
+    "remaining": 6,
+    "completed_buckets": 3000,
+    "checked": [
+      0,
+      3000,
+      3000
+    ],
+    "hits": {},
+    "declared_global": [
+      216004539696,
+      57898346017
+    ],
+    "actual_visits": [
+      2810328976,
+      2507527730
+    ]
+  },
+  "native_wall_seconds": 85.732,
+  "files": {
+    "run.log": "feadca603a2ec77efc3b760c5f3014bc8a6b804476a23771349a50e3bc5160a6",
+    "run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "buckets.tsv": "adaab17dbcfc2702757c6094b83731530f7e500cd790bbc8513f3b24e6f4ed79"
+  },
+  "multibatch_receipts": [
+    [
+      2637,
+      1,
+      255161,
+      510322
+    ],
+    [
+      2637,
+      2,
+      255161,
+      510322
+    ],
+    [
+      2846,
+      1,
+      255478,
+      510956
+    ],
+    [
+      2846,
+      2,
+      255478,
+      510956
+    ]
+  ],
+  "scope": "Bounded regression through 3,000 buckets. Multi-batch right visits are exact positive multiples of the single-pass count."
+}

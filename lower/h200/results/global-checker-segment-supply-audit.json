@@ -1,0 +1,16 @@
+{
+  "max_factor_price": 1,
+  "prefix_max": 1,
+  "seam_max": 3,
+  "results": [
+    {
+      "side": 0,
+      "comparisons": 12
+    },
+    {
+      "side": 1,
+      "comparisons": 12
+    }
+  ],
+  "scope": "Independent direct enumeration on unquotiented projected partitions; checks restricted prices and lengths only."
+}

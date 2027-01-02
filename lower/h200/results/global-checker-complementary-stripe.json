@@ -1,0 +1,84 @@
+{
+  "inputs": [
+    {
+      "source": 260949,
+      "offset": 256,
+      "count": 65536,
+      "sha256": "a2fe1b55bb53dc2f82d4988f3146f780335eb2f1f372f240477e7eaaed513c94"
+    },
+    {
+      "source": 384874,
+      "offset": 256,
+      "count": 65536,
+      "sha256": "45737c52c88219e6cf9cff469c8e39e6956dfaafd68e10c00720821c9fe91af2"
+    }
+  ],
+  "counts": {
+    "tokens": 131072,
+    "eligible": 785,
+    "distinct_entries": 662,
+    "duplicate_states": 123
+  },
+  "valid_pairs": 1,
+  "seconds_before_certificate": 0.854,
+  "complete_blocks": 1,
+  "block_states": 933120,
+  "holes": 0,
+  "entries": [
+    {
+      "source": 384874,
+      "token_index": 12036,
+      "frame": 0,
+      "word": [
+        6,
+        10,
+        1,
+        13,
+        10,
+        12,
+        9,
+        10,
+        13,
+        11,
+        1
+      ],
+      "initial_transport": 0,
+      "final_transport": 466,
+      "state": "000605030003010407010305060207050206000401070204181a1c201e1f231d19211b222426252425262925262a2b2a2b272829292428272b2a2827",
+      "cost": 13,
+      "solution": "5e7acbfdbc7b0"
+    },
+    {
+      "source": 384874,
+      "token_index": 47242,
+      "frame": 0,
+      "word": [
+        6,
+        10,
+        1,
+        13,
+        10,
+        12,
+        10,
+        9,
+        13,
+        11,
+        1
+      ],
+      "initial_transport": 0,
+      "final_transport": 466,
+      "state": "050602070003010407010305070204010206000400060503181a1c201e1f231d19211b222926242425292625262a2b2a2b272829252428272b2a2827",
+      "cost": 13,
+      "solution": "5e7acfbdbc7b0"
+    }
+  ],
+  "relative_action": "0f0c0d0e0405060708090a0b15161714101112130001020318191a1b1c1d1e1f2021222334292427282a252b2c2d2e2f303132332635363738393a3b",
+  "miss_replays": 32,
+  "direct_sample_replays": 32,
+  "alternate_cost_range": [
+    21,
+    22
+  ],
+  "seconds": 0.857,
+  "scope": "One full B-orbit block certified at <=23 by two <=13 entries and the 10/10 offset criterion. No global novelty or multi-block claim."
+}

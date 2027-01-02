@@ -1,0 +1,175 @@
+{
+  "scope": "Restricted routes starting at a seed in the same named slice, then concatenating \u22646-turn palette-preserving words. Ignores free centers/corners and assumes every seed has minimum possible center cost. No bound on unrestricted solutions or routes that change the palette between segments.",
+  "edge_population": 239500800,
+  "rows": [
+    {
+      "slice": 0,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 231709,
+      "minimum_seed_edges": 1034
+    },
+    {
+      "slice": 1,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 231709,
+      "minimum_seed_edges": 1034
+    },
+    {
+      "slice": 2,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 194456,
+      "minimum_seed_edges": 1232
+    },
+    {
+      "slice": 3,
+      "center_lower_bound": 6,
+      "remaining_budget": 17,
+      "reachable_edge_actions": 65651,
+      "minimum_seed_edges": 3649
+    },
+    {
+      "slice": 4,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 157639,
+      "minimum_seed_edges": 1520
+    },
+    {
+      "slice": 5,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 157639,
+      "minimum_seed_edges": 1520
+    },
+    {
+      "slice": 6,
+      "center_lower_bound": 6,
+      "remaining_budget": 17,
+      "reachable_edge_actions": 1373939,
+      "minimum_seed_edges": 175
+    },
+    {
+      "slice": 7,
+      "center_lower_bound": 2,
+      "remaining_budget": 21,
+      "reachable_edge_actions": 22115770,
+      "minimum_seed_edges": 11
+    },
+    {
+      "slice": 8,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 363798,
+      "minimum_seed_edges": 659
+    },
+    {
+      "slice": 9,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 363798,
+      "minimum_seed_edges": 659
+    },
+    {
+      "slice": 10,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 3820952,
+      "minimum_seed_edges": 63
+    },
+    {
+      "slice": 11,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 1802898,
+      "minimum_seed_edges": 133
+    },
+    {
+      "slice": 12,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 923529,
+      "minimum_seed_edges": 260
+    },
+    {
+      "slice": 13,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 923529,
+      "minimum_seed_edges": 260
+    },
+    {
+      "slice": 14,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 1381114,
+      "minimum_seed_edges": 174
+    },
+    {
+      "slice": 15,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 865228,
+      "minimum_seed_edges": 277
+    },
+    {
+      "slice": 16,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 820978,
+      "minimum_seed_edges": 292
+    },
+    {
+      "slice": 17,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 820978,
+      "minimum_seed_edges": 292
+    },
+    {
+      "slice": 18,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 844155,
+      "minimum_seed_edges": 284
+    },
+    {
+      "slice": 19,
+      "center_lower_bound": 4,
+      "remaining_budget": 19,
+      "reachable_edge_actions": 1634407,
+      "minimum_seed_edges": 147
+    },
+    {
+      "slice": 20,
+      "center_lower_bound": 6,
+      "remaining_budget": 17,
+      "reachable_edge_actions": 499579,
+      "minimum_seed_edges": 480
+    },
+    {
+      "slice": 21,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 1224765,
+      "minimum_seed_edges": 196
+    },
+    {
+      "slice": 22,
+      "center_lower_bound": 6,
+      "remaining_budget": 17,
+      "reachable_edge_actions": 641605,
+      "minimum_seed_edges": 374
+    },
+    {
+      "slice": 23,
+      "center_lower_bound": 5,
+      "remaining_budget": 18,
+      "reachable_edge_actions": 1408844,
+      "minimum_seed_edges": 170
+    }
+  ],
+  "seconds": 8.57126129199969
+}

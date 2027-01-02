@@ -1,0 +1,10 @@
+{
+  "depth": 4,
+  "labelled_endpoints": 37665,
+  "interior_triples": 21504,
+  "subgroup_balls": [
+    2073,
+    2073
+  ],
+  "scope": "Exhaustive labelled depth-four check of shortest/fewest-runs/lex normalization."
+}

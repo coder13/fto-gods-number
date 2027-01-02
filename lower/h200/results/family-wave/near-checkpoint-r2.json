@@ -1,0 +1,66 @@
+{
+  "radius": 2,
+  "centre_count": 225,
+  "representatives": [
+    {
+      "depth": 0,
+      "centre": "2424242525252626262727272828282929292a2a2a2b2b2b",
+      "orbit": 1,
+      "q11": 1377,
+      "q12": 9157
+    },
+    {
+      "depth": 1,
+      "centre": "2424242525252626262727272a2a282929292b2a2b2b2828",
+      "orbit": 16,
+      "q11": 1254,
+      "q12": 5603
+    },
+    {
+      "depth": 2,
+      "centre": "2424242525252626262728282a272a2929292b272b2b2a28",
+      "orbit": 48,
+      "q11": 811,
+      "q12": 4515
+    },
+    {
+      "depth": 2,
+      "centre": "2424242525252626262728282b2b2a29292928272a2b2a27",
+      "orbit": 48,
+      "q11": 794,
+      "q12": 4393
+    },
+    {
+      "depth": 2,
+      "centre": "242424252626262929282728282b2b2529252a2a2a27272b",
+      "orbit": 48,
+      "q11": 668,
+      "q12": 3231
+    },
+    {
+      "depth": 2,
+      "centre": "242424252929262525282728282b2b2629262a2a2a27272b",
+      "orbit": 48,
+      "q11": 691,
+      "q12": 3290
+    },
+    {
+      "depth": 2,
+      "centre": "2424242626252629292728282a282a25292527272a2b2b2b",
+      "orbit": 8,
+      "q11": 681,
+      "q12": 4143
+    },
+    {
+      "depth": 2,
+      "centre": "242424262625262929272a2a27282725292528282a2b2b2b",
+      "orbit": 8,
+      "q11": 867,
+      "q12": 3566
+    }
+  ],
+  "oriented_product_upper": 728240061,
+  "split_both_orders_upper": 1456480122,
+  "seconds": 88.07792820799978,
+  "scope": "Fixed solved orientation, centre-solved endpoints, 11+12 or 12+11 segments via a centre colouring in the radius ball. Products overcount overlap. No unrestricted distance or global coverage claim."
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Trace-reduced corner loops with alternate three-turn endings, followed by normalized body routes through depth 5. No global coverage inference.",
+  "input_sha256": {
+    "factors": "2de8a2f3fa7868de954f491b535299009cc72549956e6dc33d71550a1a2c004e",
+    "indexed": "fbd95cf5a78256ff2b667dd4cc96b6422c4c5e4278269062dd1f33ea1e9abf86",
+    "body": "4e34b1530321475c47274915ad26a84180e9ce75567bbca94a87d1a10fe16a96",
+    "loops": "46b86ee02c02bb653acf1d3c4e02b1bd0578278b970599bac75b750e22850fd3",
+    "gap_index": "ae1185aedc02a8d9f9b8dc54942393965cc03f39b076cad71106b274b00902dc"
+  },
+  "targets": 22046,
+  "positive_controls": 32,
+  "body_projection_targets": 166,
+  "body_transporters": 7968,
+  "distinct_matching_bodies": 112,
+  "matching_body_routes_including_controls": 409,
+  "corner_tests_including_controls": 14208,
+  "bank_size": 10601,
+  "dual_verified_new": 10,
+  "variant_count": 12096,
+  "variant_sha256": "ae2f84e23de70d2e7ffa25b3876a0ac46fc5bb40f1c0206c067f1320a7ead8f9",
+  "paired_loop_tests": 2733696,
+  "paired_loop_matches": 178608,
+  "trace_reduction_tests": 9668592,
+  "full_corner_orbit_optimistic_targets": 166,
+  "distinct_required_corner_states": 226,
+  "full_corner_orbit_optimistic_route_tests": 12672,
+  "targets_with_known_loop_cost": 12,
+  "best_known_total_cost_histogram": {
+    "26": 9,
+    "28": 3
+  },
+  "required_corner_known_cost_histogram": {
+    "21": 24,
+    "23": 8
+  },
+  "targets_without_known_loop_cost": 154,
+  "seconds": {
+    "prepare": 0.43844637499933015,
+    "projection": 1.8309382500010543,
+    "routes": 1.2632076669979142,
+    "variant_setup": 2.121365375001915,
+    "verify": 31.544050915999833,
+    "total": 37.19800866699734
+  },
+  "witnesses": {
+    "index:642:1464": "ef636ae3626d756d756d756",
+    "index:0:4130": "cf9d149598cb73dbf34750",
+    "index:0:5620": "cf9d149597502da725a8df",
+    "index:0:5518": "cf64b6361a426a426a4267",
+    "index:0:5984": "cf1f9c1f9c8604860486041",
+    "index:642:1417": "be3738b7303860486048604",
+    "index:0:4861": "cfc1794179410273fa7b78",
+    "index:642:2682": "fbe753eb6d21da59f1d259a",
+    "index:642:2331": "fbe753eb6d4145ec6d9bc3f",
+    "index:642:1896": "fb72e062e062e176f97e07"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "best": [
+    {
+      "body": "181a1f231b191e20221d211c262524242926262925272b2b28272a2425292a2827282a2b",
+      "missing": 27
+    }
+  ],
+  "source_families": 94,
+  "source_screen_sha256": "8fabd562144ee63fc31b6dc9373ccc7ba378e95a4fa971d6fe5b7fc63d5a0b3b",
+  "candidate": 3
+}

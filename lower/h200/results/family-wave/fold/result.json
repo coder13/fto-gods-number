@@ -1,0 +1,181 @@
+{
+  "stages": [
+    {
+      "blocks": 230034313,
+      "entries": 239926832,
+      "pairs": 4872925,
+      "mixed": 711312,
+      "mixed_done": 510496,
+      "direct": 1149613,
+      "combined": 1545315,
+      "complete": 2694928,
+      "gaps": 519878666149
+    },
+    {
+      "blocks": 230034313,
+      "entries": 239926832,
+      "pairs": 3436876,
+      "mixed": 627098,
+      "mixed_done": 451359,
+      "direct": 15596778,
+      "combined": 1356161,
+      "complete": 16952939,
+      "gaps": 455979319729
+    },
+    {
+      "blocks": 230034313,
+      "entries": 239926832,
+      "pairs": 3264409,
+      "mixed": 1008865,
+      "mixed_done": 754611,
+      "direct": 19192350,
+      "combined": 1728329,
+      "complete": 20920679,
+      "gaps": 400143980555
+    }
+  ],
+  "exceptional_edges": [
+    [
+      1,
+      5,
+      [
+        0,
+        2,
+        2,
+        1
+      ],
+      288
+    ]
+  ],
+  "sufficient_endings": 1605,
+  "sufficient_at_six": 1575,
+  "normalized_probe": [
+    {
+      "length": 0,
+      "endings": 0,
+      "pairs": 0,
+      "retained": 0,
+      "any": 0,
+      "two": 0,
+      "universal": 0
+    },
+    {
+      "length": 1,
+      "endings": 1,
+      "pairs": 0,
+      "retained": 0,
+      "any": 0,
+      "two": 0,
+      "universal": 0
+    },
+    {
+      "length": 2,
+      "endings": 12,
+      "pairs": 0,
+      "retained": 0,
+      "any": 0,
+      "two": 0,
+      "universal": 0
+    },
+    {
+      "length": 3,
+      "endings": 156,
+      "pairs": 30,
+      "retained": 30,
+      "any": 24,
+      "two": 6,
+      "universal": 0
+    },
+    {
+      "length": 4,
+      "endings": 2016,
+      "pairs": 1713,
+      "retained": 828,
+      "any": 510,
+      "two": 150,
+      "universal": 0
+    },
+    {
+      "length": 5,
+      "endings": 26064,
+      "pairs": 92937,
+      "retained": 26229,
+      "any": 9042,
+      "two": 3339,
+      "universal": 78
+    },
+    {
+      "length": 6,
+      "endings": 336960,
+      "pairs": 5435517,
+      "retained": 966252,
+      "any": 141879,
+      "two": 63966,
+      "universal": 3039
+    }
+  ],
+  "shifts": [
+    {
+      "blocks": 12345151,
+      "old": 1058897,
+      "gaps": 21103526297,
+      "checked": 9975882,
+      "passing": 20927,
+      "normal_checked": 5827328,
+      "via12": 464,
+      "via13": 5365,
+      "joint": 2,
+      "free": 1652,
+      "normal": 4120,
+      "new": 5831,
+      "repaired": 12388765,
+      "digest": 12305900113858940547
+    },
+    {
+      "blocks": 16608494,
+      "old": 1331778,
+      "gaps": 29963996078,
+      "checked": 14544661,
+      "passing": 39932,
+      "normal_checked": 8421429,
+      "via12": 455,
+      "via13": 6036,
+      "joint": 30,
+      "free": 2404,
+      "normal": 4695,
+      "new": 6521,
+      "repaired": 13370886,
+      "digest": 13848516496175323593
+    }
+  ],
+  "checks": [
+    {
+      "blocks": 5831,
+      "alternatives": 5833,
+      "multiple": 2,
+      "gaps": 14513359
+    },
+    {
+      "blocks": 6521,
+      "alternatives": 6551,
+      "multiple": 30,
+      "gaps": 16230769
+    }
+  ],
+  "keys": [
+    {
+      "blocks": 5831,
+      "normal": 4120,
+      "overlap": 0
+    },
+    {
+      "blocks": 6521,
+      "normal": 4695,
+      "overlap": 0
+    }
+  ],
+  "verified_entries": 24736,
+  "complete": 20933031,
+  "position_orbits_at_least": 19523770346880,
+  "position_orbits_at_most": 19533029886720
+}

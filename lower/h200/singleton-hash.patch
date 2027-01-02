@@ -1,0 +1,29 @@
+diff --git a/lower/h200/engine.cu b/lower/h200/engine.cu
+index 9f0056c..e31bbe4 100644
+--- a/lower/h200/engine.cu
++++ b/lower/h200/engine.cu
+@@ -129,7 +129,23 @@ HD L key(const Model& t, const Map& map, const Row& x) {
+         const Sym& a=t.g[i&1023];
+         Orbit o=map.orbit[i>>10];
+         rep=o.rep;
+-        for (U j=0; j<o.count; ++j) {
++        // A singleton stabilizer contains only the identity. Evaluate
++        // the same base-31 polynomial in four independent six-digit
++        // chunks. Unsigned wraparound preserves the hash modulo 2^64.
++        if (o.count==1) {
++            L h0=0, h1=0, h2=0, h3=0;
++#ifdef __CUDACC__
++#pragma unroll
++#endif
++            for (U j=0; j<6; ++j) {
++                h0=31*h0+image(a,x.a,12+j);
++                h1=31*h1+image(a,x.a,18+j);
++                h2=31*h2+image(a,x.a,24+j);
++                h3=31*h3+image(a,x.a,30+j);
++            }
++            constexpr L q=887503681ULL; // 31^6
++            best=mix(((h0*q+h1)*q+h2)*q+h3);
++        } else for (U j=0; j<o.count; ++j) {
+             const Sym& b=t.g[map.stab[o.first+j]];
+             L h=0;
+             for (U z=12; z<36; ++z)

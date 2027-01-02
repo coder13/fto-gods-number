@@ -1,0 +1,3 @@
+PASS all physical heads, edge cosets, inverse-corner signatures and sampled 21-turn replays
+PASS direct visible unions through length 7 {7: 1133232, 6: 138240, 5: 23040}
+literal intersection B09Product and ShortHeads 0 center corrections 62 B03 excluded

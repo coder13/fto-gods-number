@@ -1,0 +1,210 @@
+K0 graph 208696 fixed 960 setup_s 3.19877
+shell 1 rows 2 elapsed_s 3.20632
+shell 2 rows 11 elapsed_s 3.21452
+shell 3 rows 112 elapsed_s 3.22142
+shell 4 rows 1450 elapsed_s 3.22852
+shell 5 rows 18682 elapsed_s 3.23628
+shell 6 rows 240543 elapsed_s 3.24847
+shell 7 rows 3091712 elapsed_s 3.28983
+shell 8 rows 39702508 elapsed_s 3.64419
+shell 1 rows 2 elapsed_s 3.65417
+shell 2 rows 11 elapsed_s 3.66466
+shell 3 rows 112 elapsed_s 3.67245
+shell 4 rows 1450 elapsed_s 3.67986
+shell 5 rows 18682 elapsed_s 3.68739
+shell 6 rows 240543 elapsed_s 3.69954
+shell 7 rows 3091712 elapsed_s 3.74354
+shell 8 rows 39702508 elapsed_s 4.05595
+shared center rows 39744033 elapsed_s 4.37427
+through 15 group 0 checks 30056352 elapsed_s 4.77821
+through 15 group 1 checks 30056352 elapsed_s 5.1629
+axis components 92688 fixed 320 paired 46504
+covered edge-axis cells 834784
+extensions 1..2 tasks 46504 visits 26908392230 shorter 1923141482 longer 24985250748 smaller_side 10450570027 plans 140670066
+visit quantiles 0%=278236 10%=428772 25%=474772 50%=538267 75%=625503 90%=747678 99%=1271719 100%=14772726
+planted comparisons 2862
+mode dense inward 0 ranked 0 offset 0 count 46504 seed 0 threads 2
+done 256 elapsed_s 5.9505
+done 512 elapsed_s 6.50135
+done 768 elapsed_s 7.06179
+done 1024 elapsed_s 7.60227
+done 1280 elapsed_s 8.19382
+done 1536 elapsed_s 8.81848
+done 1792 elapsed_s 9.46013
+done 2048 elapsed_s 10.0553
+done 2304 elapsed_s 10.6648
+done 2560 elapsed_s 11.2991
+done 2816 elapsed_s 11.9515
+done 3072 elapsed_s 12.5704
+done 3328 elapsed_s 13.147
+done 3584 elapsed_s 13.8456
+done 3840 elapsed_s 14.4958
+done 4096 elapsed_s 15.1204
+done 4352 elapsed_s 15.7562
+done 4608 elapsed_s 16.4328
+done 4864 elapsed_s 17.0711
+done 5120 elapsed_s 17.8176
+done 5376 elapsed_s 18.4729
+done 5632 elapsed_s 19.1182
+done 5888 elapsed_s 19.8282
+done 6144 elapsed_s 20.6287
+done 6400 elapsed_s 21.3361
+done 6656 elapsed_s 22.1039
+done 6912 elapsed_s 22.8818
+done 7168 elapsed_s 23.9476
+done 7424 elapsed_s 25.8298
+done 7680 elapsed_s 27.1227
+done 7936 elapsed_s 28.4773
+done 8192 elapsed_s 29.3712
+done 8448 elapsed_s 30.3911
+done 8704 elapsed_s 31.2479
+done 8960 elapsed_s 32.0152
+done 9216 elapsed_s 32.8163
+done 9472 elapsed_s 33.5978
+done 9728 elapsed_s 34.5363
+done 9984 elapsed_s 35.428
+done 10240 elapsed_s 36.2756
+done 10496 elapsed_s 37.0306
+done 10752 elapsed_s 38.0149
+done 11008 elapsed_s 38.9468
+done 11264 elapsed_s 39.7047
+done 11520 elapsed_s 40.6322
+done 11776 elapsed_s 41.6275
+done 12032 elapsed_s 42.4902
+done 12288 elapsed_s 43.2921
+done 12544 elapsed_s 44.1208
+done 12800 elapsed_s 45.371
+done 13056 elapsed_s 46.281
+done 13312 elapsed_s 47.1295
+done 13568 elapsed_s 47.9603
+done 13824 elapsed_s 49.0456
+done 14080 elapsed_s 50.1802
+done 14336 elapsed_s 51.2622
+done 14592 elapsed_s 52.2502
+done 14848 elapsed_s 53.0214
+done 15104 elapsed_s 53.7602
+done 15360 elapsed_s 54.4764
+done 15616 elapsed_s 55.2562
+done 15872 elapsed_s 55.9782
+done 16128 elapsed_s 56.7033
+done 16384 elapsed_s 57.4306
+done 16640 elapsed_s 58.1628
+done 16896 elapsed_s 58.8796
+done 17152 elapsed_s 59.5891
+done 17408 elapsed_s 60.3313
+done 17664 elapsed_s 61.2333
+done 17920 elapsed_s 62.0471
+done 18176 elapsed_s 62.7839
+done 18432 elapsed_s 63.5218
+done 18688 elapsed_s 64.3072
+done 18944 elapsed_s 65.1187
+done 19200 elapsed_s 65.9303
+done 19456 elapsed_s 66.7081
+done 19712 elapsed_s 67.531
+done 19968 elapsed_s 68.3039
+done 20224 elapsed_s 69.0948
+done 20480 elapsed_s 69.8907
+done 20736 elapsed_s 70.7636
+done 20992 elapsed_s 71.606
+done 21248 elapsed_s 72.837
+done 21504 elapsed_s 73.7635
+done 21760 elapsed_s 74.7317
+done 22016 elapsed_s 75.7713
+done 22272 elapsed_s 77.1407
+done 22528 elapsed_s 78.0575
+done 22784 elapsed_s 78.9626
+done 23040 elapsed_s 80.0676
+done 23296 elapsed_s 80.8948
+done 23552 elapsed_s 81.8009
+done 23808 elapsed_s 82.7264
+done 24064 elapsed_s 83.5735
+done 24320 elapsed_s 84.4611
+done 24576 elapsed_s 85.474
+done 24832 elapsed_s 86.3785
+done 25088 elapsed_s 87.489
+done 25344 elapsed_s 88.7079
+done 25600 elapsed_s 89.7445
+done 25856 elapsed_s 90.862
+done 26112 elapsed_s 92.0898
+done 26368 elapsed_s 93.2428
+done 26624 elapsed_s 94.6419
+done 26880 elapsed_s 96.0108
+done 27136 elapsed_s 96.9938
+done 27392 elapsed_s 97.9086
+done 27648 elapsed_s 98.9226
+done 27904 elapsed_s 100.027
+done 28160 elapsed_s 101.45
+done 28416 elapsed_s 102.984
+done 28672 elapsed_s 104.813
+done 28928 elapsed_s 107.112
+done 29184 elapsed_s 108.385
+done 29440 elapsed_s 109.296
+done 29696 elapsed_s 110.304
+done 29952 elapsed_s 111.331
+done 30208 elapsed_s 112.743
+done 30464 elapsed_s 113.776
+candidate 3 task 24068 elapsed_s 114.039
+done 30720 elapsed_s 114.86
+done 30976 elapsed_s 116.103
+done 31232 elapsed_s 117.091
+done 31488 elapsed_s 118.159
+done 31744 elapsed_s 119.271
+done 32000 elapsed_s 120.345
+done 32256 elapsed_s 121.279
+done 32512 elapsed_s 122.302
+done 32768 elapsed_s 123.292
+done 33024 elapsed_s 124.25
+done 33280 elapsed_s 125.215
+done 33536 elapsed_s 126.542
+done 33792 elapsed_s 127.426
+done 34048 elapsed_s 128.254
+done 34304 elapsed_s 129.065
+done 34560 elapsed_s 130.081
+done 34816 elapsed_s 131.08
+done 35072 elapsed_s 132.045
+done 35328 elapsed_s 132.917
+done 35584 elapsed_s 133.779
+done 35840 elapsed_s 134.646
+done 36096 elapsed_s 135.521
+done 36352 elapsed_s 136.384
+done 36608 elapsed_s 137.21
+done 36864 elapsed_s 138.059
+done 37120 elapsed_s 138.958
+done 37376 elapsed_s 139.872
+done 37632 elapsed_s 140.807
+done 37888 elapsed_s 141.737
+done 38144 elapsed_s 142.625
+done 38400 elapsed_s 143.513
+done 38656 elapsed_s 144.384
+done 38912 elapsed_s 145.273
+done 39168 elapsed_s 146.274
+done 39424 elapsed_s 147.202
+done 39680 elapsed_s 148.1
+done 39936 elapsed_s 149.379
+done 40192 elapsed_s 150.284
+done 40448 elapsed_s 151.233
+done 40704 elapsed_s 152.125
+done 40960 elapsed_s 153.036
+done 41216 elapsed_s 153.97
+done 41472 elapsed_s 154.9
+done 41728 elapsed_s 155.877
+done 41984 elapsed_s 156.795
+done 42240 elapsed_s 157.771
+done 42496 elapsed_s 158.775
+done 42752 elapsed_s 159.731
+done 43008 elapsed_s 160.773
+done 43264 elapsed_s 161.93
+done 43520 elapsed_s 163.605
+done 43776 elapsed_s 164.839
+done 44032 elapsed_s 165.878
+done 44288 elapsed_s 167.049
+done 44544 elapsed_s 168.059
+done 44800 elapsed_s 169.262
+done 45056 elapsed_s 170.804
+done 45312 elapsed_s 171.974
+done 45568 elapsed_s 173.072
+done 45824 elapsed_s 174.168
+done 46080 elapsed_s 175.227
+done 46336 elapsed_s 176.449
+jobs 46504 chunks 46504 builds 10450570027 skipped_build 0 skipped_probe 0 preview 0 table_inputs 10450570027 probes 16457822203 filter 102670721 exact_center 12270 phase 6768 base 0 flip 0 other 0 other_flip 7 kernel_s 172.34 elapsed_s 177.699
+maxrss 1474019328

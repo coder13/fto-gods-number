@@ -1,0 +1,455 @@
+{
+  "rows": 29988,
+  "modules": 111,
+  "seconds": 65.809,
+  "aggregate_seconds": 0.237,
+  "block_adapter_seconds": 0.249,
+  "child_maxrss_bytes": 647659520,
+  "manifest_sha256": "13edbbfa14ad3aa1d3efecc5b83b6d37ad2cd736e9f3baca456b3293ec82af6b",
+  "results": [
+    {
+      "module": "GlobalCheckerPacked000",
+      "seconds": 0.624
+    },
+    {
+      "module": "GlobalCheckerPacked001",
+      "seconds": 0.522
+    },
+    {
+      "module": "GlobalCheckerPacked002",
+      "seconds": 0.825
+    },
+    {
+      "module": "GlobalCheckerPacked003",
+      "seconds": 0.567
+    },
+    {
+      "module": "GlobalCheckerPacked004",
+      "seconds": 0.557
+    },
+    {
+      "module": "GlobalCheckerPacked005",
+      "seconds": 0.608
+    },
+    {
+      "module": "GlobalCheckerPacked006",
+      "seconds": 0.574
+    },
+    {
+      "module": "GlobalCheckerPacked007",
+      "seconds": 0.544
+    },
+    {
+      "module": "GlobalCheckerPacked008",
+      "seconds": 0.523
+    },
+    {
+      "module": "GlobalCheckerPacked009",
+      "seconds": 0.695
+    },
+    {
+      "module": "GlobalCheckerPacked010",
+      "seconds": 0.509
+    },
+    {
+      "module": "GlobalCheckerPacked011",
+      "seconds": 0.509
+    },
+    {
+      "module": "GlobalCheckerPacked012",
+      "seconds": 0.52
+    },
+    {
+      "module": "GlobalCheckerPacked013",
+      "seconds": 0.569
+    },
+    {
+      "module": "GlobalCheckerPacked014",
+      "seconds": 0.556
+    },
+    {
+      "module": "GlobalCheckerPacked015",
+      "seconds": 0.533
+    },
+    {
+      "module": "GlobalCheckerPacked016",
+      "seconds": 0.586
+    },
+    {
+      "module": "GlobalCheckerPacked017",
+      "seconds": 0.612
+    },
+    {
+      "module": "GlobalCheckerPacked018",
+      "seconds": 0.811
+    },
+    {
+      "module": "GlobalCheckerPacked019",
+      "seconds": 0.775
+    },
+    {
+      "module": "GlobalCheckerPacked020",
+      "seconds": 0.648
+    },
+    {
+      "module": "GlobalCheckerPacked021",
+      "seconds": 0.561
+    },
+    {
+      "module": "GlobalCheckerPacked022",
+      "seconds": 0.781
+    },
+    {
+      "module": "GlobalCheckerPacked023",
+      "seconds": 0.728
+    },
+    {
+      "module": "GlobalCheckerPacked024",
+      "seconds": 0.595
+    },
+    {
+      "module": "GlobalCheckerPacked025",
+      "seconds": 0.573
+    },
+    {
+      "module": "GlobalCheckerPacked026",
+      "seconds": 0.764
+    },
+    {
+      "module": "GlobalCheckerPacked027",
+      "seconds": 0.76
+    },
+    {
+      "module": "GlobalCheckerPacked028",
+      "seconds": 0.755
+    },
+    {
+      "module": "GlobalCheckerPacked029",
+      "seconds": 0.537
+    },
+    {
+      "module": "GlobalCheckerPacked030",
+      "seconds": 0.711
+    },
+    {
+      "module": "GlobalCheckerPacked031",
+      "seconds": 0.793
+    },
+    {
+      "module": "GlobalCheckerPacked032",
+      "seconds": 0.596
+    },
+    {
+      "module": "GlobalCheckerPacked033",
+      "seconds": 0.798
+    },
+    {
+      "module": "GlobalCheckerPacked034",
+      "seconds": 0.579
+    },
+    {
+      "module": "GlobalCheckerPacked035",
+      "seconds": 0.599
+    },
+    {
+      "module": "GlobalCheckerPacked036",
+      "seconds": 0.743
+    },
+    {
+      "module": "GlobalCheckerPacked037",
+      "seconds": 0.526
+    },
+    {
+      "module": "GlobalCheckerPacked038",
+      "seconds": 0.527
+    },
+    {
+      "module": "GlobalCheckerPacked039",
+      "seconds": 0.52
+    },
+    {
+      "module": "GlobalCheckerPacked040",
+      "seconds": 0.538
+    },
+    {
+      "module": "GlobalCheckerPacked041",
+      "seconds": 0.577
+    },
+    {
+      "module": "GlobalCheckerPacked042",
+      "seconds": 0.595
+    },
+    {
+      "module": "GlobalCheckerPacked043",
+      "seconds": 0.546
+    },
+    {
+      "module": "GlobalCheckerPacked044",
+      "seconds": 0.557
+    },
+    {
+      "module": "GlobalCheckerPacked045",
+      "seconds": 0.608
+    },
+    {
+      "module": "GlobalCheckerPacked046",
+      "seconds": 0.608
+    },
+    {
+      "module": "GlobalCheckerPacked047",
+      "seconds": 0.611
+    },
+    {
+      "module": "GlobalCheckerPacked048",
+      "seconds": 0.6
+    },
+    {
+      "module": "GlobalCheckerPacked049",
+      "seconds": 0.619
+    },
+    {
+      "module": "GlobalCheckerPacked050",
+      "seconds": 0.662
+    },
+    {
+      "module": "GlobalCheckerPacked051",
+      "seconds": 0.647
+    },
+    {
+      "module": "GlobalCheckerPacked052",
+      "seconds": 0.762
+    },
+    {
+      "module": "GlobalCheckerPacked053",
+      "seconds": 0.62
+    },
+    {
+      "module": "GlobalCheckerPacked054",
+      "seconds": 0.578
+    },
+    {
+      "module": "GlobalCheckerPacked055",
+      "seconds": 0.598
+    },
+    {
+      "module": "GlobalCheckerPacked056",
+      "seconds": 0.603
+    },
+    {
+      "module": "GlobalCheckerPacked057",
+      "seconds": 0.645
+    },
+    {
+      "module": "GlobalCheckerPacked058",
+      "seconds": 0.573
+    },
+    {
+      "module": "GlobalCheckerPacked059",
+      "seconds": 0.545
+    },
+    {
+      "module": "GlobalCheckerPacked060",
+      "seconds": 0.574
+    },
+    {
+      "module": "GlobalCheckerPacked061",
+      "seconds": 0.557
+    },
+    {
+      "module": "GlobalCheckerPacked062",
+      "seconds": 0.65
+    },
+    {
+      "module": "GlobalCheckerPacked063",
+      "seconds": 0.627
+    },
+    {
+      "module": "GlobalCheckerPacked064",
+      "seconds": 0.648
+    },
+    {
+      "module": "GlobalCheckerPacked065",
+      "seconds": 0.635
+    },
+    {
+      "module": "GlobalCheckerPacked066",
+      "seconds": 0.515
+    },
+    {
+      "module": "GlobalCheckerPacked067",
+      "seconds": 0.49
+    },
+    {
+      "module": "GlobalCheckerPacked068",
+      "seconds": 0.493
+    },
+    {
+      "module": "GlobalCheckerPacked069",
+      "seconds": 0.489
+    },
+    {
+      "module": "GlobalCheckerPacked070",
+      "seconds": 0.522
+    },
+    {
+      "module": "GlobalCheckerPacked071",
+      "seconds": 0.492
+    },
+    {
+      "module": "GlobalCheckerPacked072",
+      "seconds": 0.497
+    },
+    {
+      "module": "GlobalCheckerPacked073",
+      "seconds": 0.498
+    },
+    {
+      "module": "GlobalCheckerPacked074",
+      "seconds": 0.55
+    },
+    {
+      "module": "GlobalCheckerPacked075",
+      "seconds": 0.553
+    },
+    {
+      "module": "GlobalCheckerPacked076",
+      "seconds": 0.553
+    },
+    {
+      "module": "GlobalCheckerPacked077",
+      "seconds": 0.561
+    },
+    {
+      "module": "GlobalCheckerPacked078",
+      "seconds": 0.579
+    },
+    {
+      "module": "GlobalCheckerPacked079",
+      "seconds": 0.536
+    },
+    {
+      "module": "GlobalCheckerPacked080",
+      "seconds": 0.568
+    },
+    {
+      "module": "GlobalCheckerPacked081",
+      "seconds": 0.535
+    },
+    {
+      "module": "GlobalCheckerPacked082",
+      "seconds": 0.526
+    },
+    {
+      "module": "GlobalCheckerPacked083",
+      "seconds": 0.504
+    },
+    {
+      "module": "GlobalCheckerPacked084",
+      "seconds": 0.504
+    },
+    {
+      "module": "GlobalCheckerPacked085",
+      "seconds": 0.56
+    },
+    {
+      "module": "GlobalCheckerPacked086",
+      "seconds": 0.603
+    },
+    {
+      "module": "GlobalCheckerPacked087",
+      "seconds": 0.557
+    },
+    {
+      "module": "GlobalCheckerPacked088",
+      "seconds": 0.541
+    },
+    {
+      "module": "GlobalCheckerPacked089",
+      "seconds": 0.506
+    },
+    {
+      "module": "GlobalCheckerPacked090",
+      "seconds": 0.499
+    },
+    {
+      "module": "GlobalCheckerPacked091",
+      "seconds": 0.561
+    },
+    {
+      "module": "GlobalCheckerPacked092",
+      "seconds": 0.52
+    },
+    {
+      "module": "GlobalCheckerPacked093",
+      "seconds": 0.548
+    },
+    {
+      "module": "GlobalCheckerPacked094",
+      "seconds": 0.53
+    },
+    {
+      "module": "GlobalCheckerPacked095",
+      "seconds": 0.523
+    },
+    {
+      "module": "GlobalCheckerPacked096",
+      "seconds": 0.584
+    },
+    {
+      "module": "GlobalCheckerPacked097",
+      "seconds": 0.599
+    },
+    {
+      "module": "GlobalCheckerPacked098",
+      "seconds": 0.57
+    },
+    {
+      "module": "GlobalCheckerPacked099",
+      "seconds": 0.716
+    },
+    {
+      "module": "GlobalCheckerPacked100",
+      "seconds": 0.597
+    },
+    {
+      "module": "GlobalCheckerPacked101",
+      "seconds": 0.586
+    },
+    {
+      "module": "GlobalCheckerPacked102",
+      "seconds": 0.585
+    },
+    {
+      "module": "GlobalCheckerPacked103",
+      "seconds": 0.546
+    },
+    {
+      "module": "GlobalCheckerPacked104",
+      "seconds": 0.542
+    },
+    {
+      "module": "GlobalCheckerPacked105",
+      "seconds": 0.554
+    },
+    {
+      "module": "GlobalCheckerPacked106",
+      "seconds": 0.497
+    },
+    {
+      "module": "GlobalCheckerPacked107",
+      "seconds": 0.565
+    },
+    {
+      "module": "GlobalCheckerPacked108",
+      "seconds": 0.52
+    },
+    {
+      "module": "GlobalCheckerPacked109",
+      "seconds": 0.512
+    },
+    {
+      "module": "GlobalCheckerPacked110",
+      "seconds": 0.499
+    }
+  ]
+}

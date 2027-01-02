@@ -1,0 +1,133 @@
+{
+  "baseline_soundness": "Not proved by these files; requires Global physical certificates.",
+  "delta": 607,
+  "explicit_delta_dual_replayed": 607,
+  "full_later_native_holes": 240,
+  "global_extra_words": 19,
+  "indexed_later_holes": 239,
+  "inputs": {
+    "added-15.tsv": "15a92c9898f32132bb29b620784fb79bcbec5892c258e56f55144bc82bf07f7c",
+    "delta.tsv": "ab7cdff57f0ecb470bf8b46fee2e7c93a424f8310eb05c747c53a83f00c3209f",
+    "global-extra-provenance.json": "dd7c6864e6196e14ef84d1603689acd273852c6bd5ff8a304378473edfac8bb3",
+    "global-extra.tsv": "5b417912f752ef02934ebfeacb2720f8782bef7a37ffcff9a372c70d76ce8dee",
+    "left-15.txt": "d005bc34dffe59983adaab8b37fdbd87be5fd5b408c531483a6320c8331070ee",
+    "native-after.bin": "8fc028172cbe70fc4ebbd1811e9cf0609c130098e3eb7c37673809ad85e40638",
+    "native-before.bin": "386e1e0a14245251c6889200402f178b8609cb026c7b9d8e43e2f50a1f7bdfed",
+    "panel.txt": "1ab5bffd46f385fc9beb387dcc74dcc600e11144587ae3d7811a97f7cf3353ca",
+    "prior.gz": "d07d47c3214220a8c219eaf46e1226d0c418b04b34793d61ffa5d32459ab1fa1",
+    "remaining.txt": "826c50bbe234c52ce976948ddcd13bea70720fbfcd4d9813b11cee8f078c0eaa",
+    "splice-supplement.tsv": "3f909fc943f7797dec83f83fa4f4b9cd15acb6fc56dd348f510e737cba1a0705"
+  },
+  "later_native_present_without_stage15_export": 4,
+  "lean_checked_delta": 631,
+  "lean_residual_relative_to_before_mask": 220,
+  "limitation": "Native present bits have no Lean proof from this manifest alone.",
+  "native_present_after": 91920,
+  "native_present_before": 91309,
+  "prior": 846,
+  "remaining": 239,
+  "rows": [
+    {
+      "body_sha256": "8061a3b13f07c205bdf7f3975baff8fedd42c493b5a6803cec8c4d50808bd977",
+      "native_present_after": 11491,
+      "native_present_before": 11405,
+      "panel": 1,
+      "prior": 115,
+      "remaining": 29,
+      "resolved": 86,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": []
+    },
+    {
+      "body_sha256": "2ed8b735ca7dcf6ddfe3b03bc558906fd45429f209647183e92666e04acda25f",
+      "native_present_after": 11481,
+      "native_present_before": 11400,
+      "panel": 2,
+      "prior": 119,
+      "remaining": 39,
+      "resolved": 80,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": [
+        3392
+      ]
+    },
+    {
+      "body_sha256": "5d505cfcd1477b712d5305b385abb9460d131ea5de006df1f55f53ed78a11497",
+      "native_present_after": 11498,
+      "native_present_before": 11438,
+      "panel": 3,
+      "prior": 82,
+      "remaining": 22,
+      "resolved": 60,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": []
+    },
+    {
+      "body_sha256": "107a957ae91f2a15e44dcd93183c53fc629be75c5c059ff67e7830a98c0f66b3",
+      "native_present_after": 11488,
+      "native_present_before": 11398,
+      "panel": 4,
+      "prior": 122,
+      "remaining": 32,
+      "resolved": 90,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": []
+    },
+    {
+      "body_sha256": "401cd3358cd4ffdb73a1a4389a01b578564be41ba8cb29f50c6c757b30a78f5c",
+      "native_present_after": 11492,
+      "native_present_before": 11418,
+      "panel": 5,
+      "prior": 101,
+      "remaining": 28,
+      "resolved": 73,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": [
+        3312
+      ]
+    },
+    {
+      "body_sha256": "5b7bb821420ab19421b663c08400009cdd36d3edca1748f752f0c75461702b0a",
+      "native_present_after": 11485,
+      "native_present_before": 11403,
+      "panel": 6,
+      "prior": 116,
+      "remaining": 34,
+      "resolved": 82,
+      "unindexed_after_holes": [
+        10333
+      ],
+      "unindexed_before_holes": [
+        10333
+      ]
+    },
+    {
+      "body_sha256": "79d1b1b416b01182c7e7831eac807d149a86aa1499438068d7b55c64a800fafc",
+      "native_present_after": 11498,
+      "native_present_before": 11430,
+      "panel": 7,
+      "prior": 89,
+      "remaining": 22,
+      "resolved": 67,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": [
+        7376
+      ]
+    },
+    {
+      "body_sha256": "5b59b2c90dc99033092514b4a99bee1bcb8f23a08da011d15ca60a9b4d73e10f",
+      "native_present_after": 11487,
+      "native_present_before": 11417,
+      "panel": 8,
+      "prior": 102,
+      "remaining": 33,
+      "resolved": 69,
+      "unindexed_after_holes": [],
+      "unindexed_before_holes": [
+        3698
+      ]
+    }
+  ],
+  "scope": "eight physical bodies; frozen native bitmap plus explicit delta",
+  "supplemental_splice_words": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "fto-trial-281d48c6f18541a9",
+  "gpu": "NVIDIA RTX A4000",
+  "rate": "0.25",
+  "created": "2027-01-01T11:09:56.034937+00:00",
+  "stopAt": "2027-01-01T11:24:56.034937+00:00",
+  "watchdog": "2027-01-01T11:21:56.034937+00:00",
+  "payload_sha256": "9dec0f97e97ca2c155dbd2a3f27c78cc548fb1ef7f277b008f4059971d5f929b",
+  "status": "pre-create stock check failed; no creation attempted",
+  "observed_secure_availability": "NONE"
+}

@@ -1,0 +1,14 @@
+{
+  "centre_source_sha256": "88b922118a54363d8ee44fd4d796b8c71a63cccfe7264ddad7292ff54b24d1b3",
+  "profiles_sha256": "7adb73883d0125386c8dd4ae2afe2e3e161f3175ca76f78f195746aabfaf6821",
+  "choices_sha256": "fb94479ea9f587efcccee27b3b8397282fdfa7137e348b959a68d3d493d586d6",
+  "source_classes": 11383680000,
+  "distinct_profiles": 24,
+  "frontier_positions": 11299119218650672,
+  "adaptive_positions": 88222880976162985,
+  "intersection_cap_any_single_route": 6357065588295503,
+  "intersection_cap_selected": 4496642140377080,
+  "guaranteed_gain_over_adaptive": 6802477078273592,
+  "union_at_least": 95025358054436577,
+  "unclassified_at_most": 31408038353836825563423
+}

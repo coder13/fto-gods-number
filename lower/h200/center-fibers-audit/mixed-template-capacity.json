@@ -1,0 +1,50 @@
+{
+  "scope": "Arbitrary prefix followed by two nonempty pinned edge/corner words, shared or independent conjugation, either order. Guards and collisions ignored in the upper bounds.",
+  "input_sha256": {
+    "edge_kernel_short.json": "1a3cb774706610916009197d8450da771e368b87676a3aa572cd1218a33d4377",
+    "center-fibers-audit/corner-complete.json.gz": "8510e1d90f360976b8a6c84762eccccc4958759f26fe4f27b259d1be0da01891"
+  },
+  "edge_costs": {
+    "8": 40,
+    "9": 72,
+    "10": 36,
+    "11": 12,
+    "12": 1464
+  },
+  "corner_costs": {
+    "9": 16,
+    "11": 96,
+    "12": 348,
+    "13": 354,
+    "14": 1071,
+    "15": 918,
+    "16": 756,
+    "17": 864,
+    "18": 1768,
+    "19": 1536,
+    "20": 1580,
+    "21": 1748,
+    "22": 219,
+    "23": 82,
+    "24": 162,
+    "30": 1
+  },
+  "normal_word_counts": [
+    1,
+    16,
+    208,
+    2688,
+    34752,
+    449280,
+    5808384
+  ],
+  "shared_all_frames_upper": 127987194816,
+  "independent_all_frames_upper": 141090902976,
+  "union_upper": 269078097792,
+  "fixed_frame_stabilizer": 48,
+  "union_with_all_paired_symmetries_upper": 12915748694016,
+  "legal_population": 376897600550338560000000,
+  "union_fraction_upper": 7.139289223361926e-13,
+  "symmetry_expanded_fraction_upper": 3.4268588272137246e-11,
+  "caveat": "Only the pinned nonempty words and stated templates are bounded. Empty loops, other words and unrestricted solutions remain outside this bound."
+}

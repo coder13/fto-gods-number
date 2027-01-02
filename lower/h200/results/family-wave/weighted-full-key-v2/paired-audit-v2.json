@@ -1,0 +1,30 @@
+{
+  "classes": 8,
+  "orbit_sizes": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+  ],
+  "new_A_blocks": 192,
+  "new_B_blocks": 192,
+  "new_A_positions": 179159040,
+  "new_A_overlap_old": 816,
+  "new_A_overlap_new_B": 0,
+  "triple_overlap_old_new_A_new_B": 0,
+  "net_new_positions": 358316448,
+  "representative_old_hits": 34,
+  "representative_cross_hits": 0,
+  "scope": "Full-key exact intersections with packed B + paired A + explicit extra inventories. Other full-family inventories excluded. Conditional on native block certificates.",
+  "seconds": 6.5483260420151055,
+  "inputs_sha256": {
+    "paired-empty.json": "a4fec35a297670ac56316712fea9968f5d88cad40f12a843290366db8e01703d",
+    "paired-records.json": "dca5191d574cd9930422942debb79b1078daee65d3a15481fd021289a68e1b3f",
+    "symmetry-inputs-v2.tsv": "bf40811efe9dd486a325c9e37bf4741bb1ae58af91c1e0256c5dafa6d4aa0d13",
+    "symmetry-new-inputs-v2.tsv": "1b67ecfdd8641f236b0ccd35f86fb18d030b8d3e919e56fb3b28214362ee371e"
+  }
+}

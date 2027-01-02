@@ -1,0 +1,116 @@
+{
+  "input_sha256": "fbff00f78cef8ce16eda7c9b4a21419969571998b645fdcffd501d2efad06ef7",
+  "bodies": [
+    {
+      "slice": 6,
+      "sample": 1,
+      "orders": [
+        {
+          "start_side": 0,
+          "edge_tuples": 13704,
+          "price_lower_pass21": 13644,
+          "price_lower_pass23": 13704,
+          "naive_center_scan_entries23": 315740160,
+          "distinct_triple_projection_keys23": [
+            10338,
+            10338
+          ],
+          "cached_initial_scan_entries23": 238187520,
+          "cheapest_edge_tuple": [
+            8,
+            3,
+            [
+              6,
+              6,
+              31,
+              6,
+              27,
+              3
+            ]
+          ]
+        },
+        {
+          "start_side": 1,
+          "edge_tuples": 13746,
+          "price_lower_pass21": 13669,
+          "price_lower_pass23": 13746,
+          "naive_center_scan_entries23": 316707840,
+          "distinct_triple_projection_keys23": [
+            11220,
+            11520
+          ],
+          "cached_initial_scan_entries23": 261964800,
+          "cheapest_edge_tuple": [
+            8,
+            3,
+            [
+              0,
+              6,
+              6,
+              63,
+              22,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slice": 23,
+      "sample": 1,
+      "orders": [
+        {
+          "start_side": 0,
+          "edge_tuples": 13746,
+          "price_lower_pass21": 13691,
+          "price_lower_pass23": 13746,
+          "naive_center_scan_entries23": 316707840,
+          "distinct_triple_projection_keys23": [
+            11520,
+            11220
+          ],
+          "cached_initial_scan_entries23": 261964800,
+          "cheapest_edge_tuple": [
+            8,
+            2,
+            [
+              5,
+              5,
+              10,
+              17,
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "start_side": 1,
+          "edge_tuples": 13266,
+          "price_lower_pass21": 13143,
+          "price_lower_pass23": 13259,
+          "naive_center_scan_entries23": 305487360,
+          "distinct_triple_projection_keys23": [
+            10871,
+            10769
+          ],
+          "cached_initial_scan_entries23": 249292800,
+          "cheapest_edge_tuple": [
+            8,
+            2,
+            [
+              0,
+              5,
+              5,
+              10,
+              54,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "setup_seconds": 3.564,
+  "total_seconds": 8.164,
+  "scope": "Exact edge tuple counts by minimum trit-conditioned run prices, including all frames. Center and corner constraints are not applied. Scan estimate is for independently recovering two triple-core center lists per tuple."
+}

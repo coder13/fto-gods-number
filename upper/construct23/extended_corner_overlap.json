@@ -1,0 +1,50 @@
+{
+  "states": 1015,
+  "masks": {
+    "0": 1015
+  },
+  "overlap_long_pilot": 5,
+  "overlap_frozen": 0,
+  "outside_three23_long_and_frozen": 1010,
+  "bases": 5,
+  "loops_per_base": 203,
+  "slices": [
+    {
+      "slice": 13,
+      "states": 203,
+      "masks": {
+        "0": 203
+      }
+    },
+    {
+      "slice": 18,
+      "states": 203,
+      "masks": {
+        "0": 203
+      }
+    },
+    {
+      "slice": 3,
+      "states": 203,
+      "masks": {
+        "0": 203
+      }
+    },
+    {
+      "slice": 10,
+      "states": 203,
+      "masks": {
+        "0": 203
+      }
+    },
+    {
+      "slice": 7,
+      "states": 203,
+      "masks": {
+        "0": 203
+      }
+    }
+  ],
+  "seconds": 2.163,
+  "scope": "Five cheapest long-middle endpoints plus labelled-body-fixed loops at total cost <=23. Comparison to the frozen three short-middle anchors at budget 23 and explicit banks only."
+}

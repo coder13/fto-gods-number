@@ -1,0 +1,6 @@
+{
+  "git_revision": "3b8839097f7aa340c28ea5ac5fda681a3d5ca332",
+  "scope": "positive solutions for selected families only",
+  "manifest": "SHA256SUMS",
+  "audit": "audit_positive_catalogue.py"
+}

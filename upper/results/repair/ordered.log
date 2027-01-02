@@ -1,0 +1,16 @@
+Wed Dec 30 11:13:11 MST 2026
+matched 132710400 relative corners
+ring 1 keys [0,369600) budget 22 input 118901155
+depth 0 covered 37158609 open 81742546 possible 118901155 cpu_checked 0 hits_replayed 0 seconds 1.41084
+depth 1 covered 23187741 open 58554805 possible 58649406 cpu_checked 0 hits_replayed 0 seconds 0.410969
+depth 2 covered 36680514 open 21874291 possible 254788764 cpu_checked 0 hits_replayed 0 seconds 3.48615
+depth 3 covered 15872978 open 6001313 possible 699191154 cpu_checked 0 hits_replayed 0 seconds 10.2898
+depth 4 covered 4480937 open 1520376 possible 1207285116 cpu_checked 0 hits_replayed 0 seconds 18.8714
+depth 5 covered 1268235 open 252141 possible 2194050906 cpu_checked 0 hits_replayed 0 seconds 28.8237
+depth 6 covered 206913 open 45228 possible 2516661342 cpu_checked 0 hits_replayed 0 seconds 40.4961
+depth 7 covered 28769 open 16459 possible 3060767298 cpu_checked 0 hits_replayed 28769 seconds 28.9679
+depth 8 covered 8733 open 7726 possible 7562775312 cpu_checked 0 hits_replayed 8733 seconds 42.537
+./jump/ordered jump/words.bin jump/ring1.brf 0 8 "$dst/end.brf" 0  176.15s user 1.99s system 99% cpu 2:58.57 total
+all-matched
+5e98b21ff8738540e47c69b0436a56d5777550173693588753282e3575f8ebd6  /tmp/fto32-audit-OMJSXf/paths.bin
+Wed Dec 30 11:16:10 MST 2026

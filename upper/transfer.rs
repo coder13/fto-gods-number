@@ -351,3 +351,6 @@ pub(super) mod point_replay;
 
 #[path = "probe31.rs"]
 pub(super) mod probe31;
+
+#[path = "repair_replay.rs"]
+pub(super) mod repair_replay;

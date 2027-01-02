@@ -1,0 +1,58 @@
+{
+  "canonical_by_cost": {
+    "3": 288,
+    "4": 7104,
+    "5": 74880,
+    "6": 642816,
+    "7": 2654208
+  },
+  "canonical_per_orientation": 3379296,
+  "caveat": "Local representation reduction only. No full-state residual test or runtime gain established.",
+  "middle_orbits": [
+    {
+      "canonical_by_cost": {
+        "3": 36,
+        "4": 504,
+        "5": 4752,
+        "6": 38880
+      },
+      "canonical_per_middle": 44172,
+      "cost": 1,
+      "orbit_size": 8,
+      "raw_per_middle": 63040
+    },
+    {
+      "canonical_by_cost": {
+        "4": 64,
+        "5": 768,
+        "6": 6912,
+        "7": 55296
+      },
+      "canonical_per_middle": 63040,
+      "cost": 2,
+      "orbit_size": 24,
+      "raw_per_middle": 63040
+    },
+    {
+      "canonical_by_cost": {
+        "4": 64,
+        "5": 768,
+        "6": 6912,
+        "7": 55296
+      },
+      "canonical_per_middle": 63040,
+      "cost": 2,
+      "orbit_size": 24,
+      "raw_per_middle": 63040
+    }
+  ],
+  "minimum_avoiding_short_triple": {
+    "8": 16,
+    "9": 17,
+    "10": 20,
+    "11": 21,
+    "12": 24
+  },
+  "raw_per_orientation": 3530240,
+  "scope": "Fixed-middle canonical triples, one orientation. Counts may collide across middle turns."
+}

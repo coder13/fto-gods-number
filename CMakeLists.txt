@@ -26,25 +26,25 @@ function(fto_set_cuda_architectures target_name)
 endfunction()
 
 set(FTO_CORE_SOURCES
-    src/alg.cpp
-    src/center_bridge.cpp
-    src/ida.cpp
-    src/move.cpp
-    src/pdb.cpp
-    src/rank.cpp
+    native/src/alg.cpp
+    native/src/center_bridge.cpp
+    native/src/ida.cpp
+    native/src/move.cpp
+    native/src/pdb.cpp
+    native/src/rank.cpp
 )
 if (FTO_ENABLE_CUDA)
     list(APPEND FTO_CORE_SOURCES
-        src/candidate_score_cuda.cu
-        src/center_bridge_cuda.cu
-        src/pdb_cuda.cu)
+        native/src/candidate_score_cuda.cu
+        native/src/center_bridge_cuda.cu
+        native/src/pdb_cuda.cu)
 else()
-    list(APPEND FTO_CORE_SOURCES src/cuda_stubs.cpp)
+    list(APPEND FTO_CORE_SOURCES native/src/cuda_stubs.cpp)
 endif()
 
 add_library(fto_core ${FTO_CORE_SOURCES})
 
-target_include_directories(fto_core PUBLIC include)
+target_include_directories(fto_core PUBLIC native/include)
 fto_set_cuda_architectures(fto_core)
 add_compile_definitions(NOMINMAX)
 
@@ -54,7 +54,7 @@ else()
     target_compile_options(fto_core PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall -Wextra -Wpedantic>)
 endif()
 
-add_executable(fto_tool tools/fto_tool.cpp)
+add_executable(fto_tool native/tools/fto_tool.cpp)
 target_link_libraries(fto_tool PRIVATE fto_core)
 fto_set_cuda_architectures(fto_tool)
 
@@ -70,11 +70,11 @@ add_executable(fto_benchmark_candidates lower/fto_benchmark_candidates.cpp)
 target_link_libraries(fto_benchmark_candidates PRIVATE fto_core)
 fto_set_cuda_architectures(fto_benchmark_candidates)
 
-add_executable(fto_center_bridge_pdb tools/fto_center_bridge_pdb.cpp)
+add_executable(fto_center_bridge_pdb native/tools/fto_center_bridge_pdb.cpp)
 target_link_libraries(fto_center_bridge_pdb PRIVATE fto_core)
 fto_set_cuda_architectures(fto_center_bridge_pdb)
 
-add_executable(fto_handoff_manifest tools/fto_handoff_manifest.cpp)
+add_executable(fto_handoff_manifest native/tools/fto_handoff_manifest.cpp)
 target_link_libraries(fto_handoff_manifest PRIVATE fto_core)
 fto_set_cuda_architectures(fto_handoff_manifest)
 
@@ -85,11 +85,11 @@ fto_set_cuda_architectures(fto_mine_stabilizers)
 add_executable(fto_extract_cases lower/fto_extract_cases.cpp)
 fto_set_cuda_architectures(fto_extract_cases)
 
-add_executable(fto_prepare_pdbs tools/fto_prepare_pdbs.cpp)
+add_executable(fto_prepare_pdbs native/tools/fto_prepare_pdbs.cpp)
 
-add_executable(fto_facilitator_worker tools/fto_facilitator_worker.cpp)
+add_executable(fto_facilitator_worker native/tools/fto_facilitator_worker.cpp)
 
-add_executable(fto_client_app tools/fto_client_app.cpp)
+add_executable(fto_client_app native/tools/fto_client_app.cpp)
 
 if (WIN32)
     target_link_libraries(fto_facilitator_worker PRIVATE ws2_32)

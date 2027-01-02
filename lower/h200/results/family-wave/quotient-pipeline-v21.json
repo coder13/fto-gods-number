@@ -1,0 +1,27 @@
+{
+  "seconds": {
+    "python": [
+      8.98026850000042,
+      9.559294874999978
+    ],
+    "native": [
+      9.745168415999615,
+      9.947499957999753
+    ]
+  },
+  "median_s": {
+    "python": 9.269781687500199,
+    "native": 9.846334186999684
+  },
+  "result": {
+    "pairs": 3,
+    "raw_positions": 24937,
+    "canonical_classes": 24937,
+    "prior_classes": 24937,
+    "overlap_prior": 24937,
+    "fresh_vs_v1": 0,
+    "canonical_sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1",
+    "scope": "Dual-model replay of grouped hits; novelty only against frozen repeated-edge-v1, not all history or global census."
+  },
+  "scope": "CPU replay and quotient on frozen pipeline hits against the three archived serial pairs only. Includes native compilation and process startup. Excludes generation and GPU scan."
+}

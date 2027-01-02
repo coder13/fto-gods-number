@@ -1,0 +1,3 @@
+ℹ [9/10] Built Fto.RepairTail (14s)
+info: Fto/RepairTail.lean:101:0: 'Fto.Sliced.RepairTail.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (10 jobs).

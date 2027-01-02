@@ -1,0 +1,6 @@
+Extended 100540 physical + native replay [(20, 2), (21, 2), (22, 15), (23, 50), (24, 208), (25, 788), (26, 2832), (27, 8784), (28, 24516), (29, 63343)]
+Remaining 56714 physical + native replay [(19, 1), (21, 1), (22, 5), (23, 16), (24, 97), (25, 384), (26, 1388), (27, 4391), (28, 13310), (29, 37121)]
+thin.tsv sha256 63560a4d1c2f025559bbf5b54208f29b14a4c8bf4314fbc33e285bab7e8e4bf4
+CensusPoints 110361 physical + native replay [(20, 10), (21, 12), (22, 77), (23, 218), (24, 773), (25, 2457), (26, 6077), (27, 13951), (28, 28488), (29, 58298)]
+points.tsv sha256 41cecf9044b785f5dad396c32afb67a7b2243ee871e94b1734cea607866472e3
+Distinct native starts across catalogues 267615

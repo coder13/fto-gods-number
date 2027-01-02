@@ -1,0 +1,34 @@
+{
+  "scope": "Arbitrary prefix to this fixed edge and named palette, then frozen palette-preserving edge-kernel loops. The depth-10 projection census gives prefix cost at least 11. Action count bounds the number of endpoints per seed; no global proof or ETA.",
+  "edge_rank": 235174426,
+  "projected_prefix_lower_bound": 11,
+  "residual_budget_upper_bound": 12,
+  "generators": 1201,
+  "distinct_actions": 712217,
+  "action_hist": {
+    "0": 1,
+    "4": 48,
+    "5": 48,
+    "6": 1104,
+    "8": 757,
+    "9": 993,
+    "10": 41777,
+    "11": 33676,
+    "12": 633813
+  },
+  "distinct_states_from_representative": 656357,
+  "state_hist": {
+    "0": 1,
+    "4": 48,
+    "5": 48,
+    "6": 1104,
+    "8": 757,
+    "9": 993,
+    "10": 40565,
+    "11": 31384,
+    "12": 581457
+  },
+  "bucket_population": 4257792000,
+  "minimum_seed_count_lower_bound": 5979,
+  "seconds": 5.870620707999478
+}

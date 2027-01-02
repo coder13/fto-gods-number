@@ -1,0 +1,87 @@
+{
+  "bodies": 11,
+  "prior_body_overlap": 0,
+  "fixed_body_rows": 126720,
+  "full_state_orbits": 126720,
+  "raw_framed_states": 72990720,
+  "details": [
+    {
+      "row": 40,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 63,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 65,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 110,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 132,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 138,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 388,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 402,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 403,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 413,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 476,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    }
+  ],
+  "scope": "Full-family Lean certificates; counts relative to pinned complete-body inventories only. Other partial coverage may overlap. Raw framed states include all body images in the project action."
+}

@@ -1,0 +1,92 @@
+{
+  "49": [
+    {
+      "row": 603,
+      "corner": 7051,
+      "panel_overlap": [
+        "fresh/targets.tsv"
+      ],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": true,
+      "length": 23
+    }
+  ],
+  "50": [
+    {
+      "row": 90,
+      "corner": 3467,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": false,
+      "length": 20
+    },
+    {
+      "row": 213,
+      "corner": 6885,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": false,
+      "length": 21
+    },
+    {
+      "row": 472,
+      "corner": 4126,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": false,
+      "length": 21
+    },
+    {
+      "row": 490,
+      "corner": 4050,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": true,
+      "length": 22
+    },
+    {
+      "row": 542,
+      "corner": 2542,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": false,
+      "length": 19
+    },
+    {
+      "row": 583,
+      "corner": 4541,
+      "panel_overlap": [],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": false,
+      "length": 20
+    }
+  ],
+  "51": [
+    {
+      "row": 214,
+      "corner": 594,
+      "panel_overlap": [
+        "fresh/targets.tsv"
+      ],
+      "body6576": false,
+      "frozen_index": false,
+      "frozen_bundle": false,
+      "frozen_global": true,
+      "length": 23
+    }
+  ]
+}

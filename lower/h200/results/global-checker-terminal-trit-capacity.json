@@ -1,0 +1,252 @@
+{
+  "source_sha256": {
+    "global-checker-guard-selected-slices.json": "2d5b65991afa493ae649a6c415125f12c57c249ff163b02851ef6a5a36bed0dd",
+    "revised-gate-bound.json": "c915cdd188e3185bce96efdccd471ddc72c3d8ae839364a61d13cc3594b5bf9f"
+  },
+  "budget": 21,
+  "prefix_minimum": 17,
+  "terminal_maximum": 4,
+  "scope": "Fixed frame, initial board, trit positions and at most five free trits including the final run. The final board is the selected center side. At least eight nonempty runs. Bound applies only to the hard region outside the short run and short head catalogues. No states certified.",
+  "rows": [
+    {
+      "side": 0,
+      "palette": "27282a272b282a272b2a2b28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27282b272a282b272a2b2a28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27282a272a2b27282b2b2a28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27282b272b2a27282a2a2b28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282a2b282a2b272a2b28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b2a282b2a272b2a28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27272728282a282b2b2b2a2a",
+      "monochrome_faces": 1,
+      "trit_stabilizer": 3,
+      "upper": 310516894250642304,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 2
+    },
+    {
+      "side": 0,
+      "palette": "27272728282b282a2a2a2b2b",
+      "monochrome_faces": 1,
+      "trit_stabilizer": 3,
+      "upper": 310516894250642304,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 2
+    },
+    {
+      "side": 0,
+      "palette": "2727282a282b2a2b272b282a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b282a2b2a272a282b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "272728282a2a272b2b2a2b28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "272728282b2b272a2a2b2a28",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27272827282a282b2a2a2b2b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "27272827282b282a2b2b2a2a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282a2a2b27282b282b2a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b2b2a27282a282a2b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282a282b2b27282b2a2a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b282a2a27282a2b2b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "272728272a2b2a2b2a28282b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "272728272b2a2b2a2b28282a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282a282b27282b2a2a2b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b282a27282a2b2b2a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282a2b282b272b282a2a",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    },
+    {
+      "side": 0,
+      "palette": "2727282b2a282a272a282b2b",
+      "monochrome_faces": 0,
+      "trit_stabilizer": 1,
+      "upper": 106078801865363072,
+      "maximizing_runs": 8,
+      "hard_minimum": 324832690475425998,
+      "necessary_templates": 4
+    }
+  ]
+}

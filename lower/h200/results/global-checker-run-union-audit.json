@@ -1,0 +1,18 @@
+{
+  "depth": 4,
+  "threshold": 1,
+  "unrestricted_runs": 2,
+  "rows": [
+    {
+      "score_limit": 3,
+      "distinct_labelled_endpoints": 20193,
+      "tuple_upper": 20657
+    },
+    {
+      "score_limit": 4,
+      "distinct_labelled_endpoints": 37665,
+      "tuple_upper": 45745
+    }
+  ],
+  "scope": "One fixed labelled start; exhaustive full-permutation words, no frame multiplier."
+}

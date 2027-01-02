@@ -1,0 +1,9 @@
+{
+  "started": "2027-01-02T05:01:32.365249",
+  "ended": "2027-01-02T05:45:02.454076",
+  "deadline": "2027-01-02T05:55:00",
+  "initial_free_percent": 71,
+  "exit_code": 0,
+  "reason": "completed",
+  "cpu_only": true
+}

@@ -1,0 +1,55 @@
+bound 29 depth 11 cap 256 policy Flexible
+right-A orbits 170016000 symmetry components 27 indexed slots 9979200
+H_A elements 933120 diameter 11 bad 32 corner components 2 bad-pair differences 145
+draws 1206466 all-file outside 1206466 ranks {(8, 9): 63584, (8, 10): 150096, (8, 11): 8692, (9, 9): 88314, (9, 10): 265804, (9, 11): 26004, (10, 10): 535350, (10, 11): 65694, (11, 11): 2928}
+ranks (8, 9) entrance 8 alternate solved 2309
+ranks (8, 9) entrance 8 first solved 56892
+ranks (8, 9) entrance 9 alternate solved 2439
+ranks (8, 9) entrance 9 first solved 1809
+ranks (8, 9) entrance 9 other side solved 85
+ranks (8, 9) entrance 10 alternate solved 44
+ranks (8, 9) entrance 10 first solved 6
+ranks (8, 10) entrance 8 alternate solved 1837
+ranks (8, 10) entrance 8 first solved 137756
+ranks (8, 10) entrance 9 alternate solved 8344
+ranks (8, 10) entrance 9 first solved 1984
+ranks (8, 10) entrance 10 alternate solved 137
+ranks (8, 10) entrance 10 first solved 23
+ranks (8, 10) entrance 10 other side solved 15
+ranks (8, 11) entrance 8 first solved 7946
+ranks (8, 11) entrance 9 alternate solved 552
+ranks (8, 11) entrance 9 first solved 192
+ranks (8, 11) entrance 10 alternate solved 1
+ranks (8, 11) entrance 11 alternate solved 1
+ranks (9, 9) entrance 9 alternate solved 28809
+ranks (9, 9) entrance 9 first solved 52614
+ranks (9, 9) entrance 9 other side solved 6213
+ranks (9, 9) entrance 10 alternate solved 578
+ranks (9, 9) entrance 10 first solved 86
+ranks (9, 9) entrance 10 other side solved 8
+ranks (9, 9) entrance 11 alternate solved 4
+ranks (9, 9) entrance 11 other side solved 2
+ranks (9, 10) entrance 9 alternate solved 92471
+ranks (9, 10) entrance 9 first solved 158994
+ranks (9, 10) entrance 10 alternate solved 9980
+ranks (9, 10) entrance 10 first solved 3281
+ranks (9, 10) entrance 10 other side solved 1076
+ranks (9, 10) entrance 11 alternate solved 2
+ranks (9, 11) entrance 9 alternate solved 8268
+ranks (9, 11) entrance 9 first solved 14902
+ranks (9, 11) entrance 10 alternate solved 2318
+ranks (9, 11) entrance 10 first solved 482
+ranks (9, 11) entrance 11 alternate solved 33
+ranks (9, 11) entrance 11 first solved 1
+ranks (10, 10) entrance 10 alternate solved 382289
+ranks (10, 10) entrance 10 first solved 144229
+ranks (10, 10) entrance 10 other side solved 8768
+ranks (10, 10) entrance 11 alternate solved 61
+ranks (10, 10) entrance 11 first solved 3
+ranks (10, 11) entrance 10 alternate solved 42688
+ranks (10, 11) entrance 10 first solved 18088
+ranks (10, 11) entrance 11 alternate solved 4585
+ranks (10, 11) entrance 11 first solved 333
+ranks (11, 11) entrance 11 alternate solved 2601
+ranks (11, 11) entrance 11 first solved 327
+tested 4733707 endpoints, solved 1206466/1206466 lengths {19: 3, 20: 1, 21: 34, 22: 168, 23: 792, 24: 3285, 25: 11470, 26: 36017, 27: 103116, 28: 284358, 29: 767222}

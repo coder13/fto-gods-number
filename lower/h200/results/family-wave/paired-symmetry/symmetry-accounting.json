@@ -1,0 +1,27 @@
+{
+  "original_A_representatives": 8,
+  "A_orbit_blocks": 192,
+  "B_orbit_blocks": 192,
+  "positions_per_block": 933120,
+  "old_B_full_symmetry_overlap_per_A_representative": [
+    4,
+    2,
+    2,
+    2,
+    6,
+    2,
+    2,
+    4
+  ],
+  "A_orbit_overlap_old": 576,
+  "A_vs_new_B_orbit": 0,
+  "new_positions_after_full_symmetry_closure": 358316928,
+  "scope": "Increment vs full symmetry closure of frozen packed B inventory only. Assumes the native A/B block partition and certificate criteria. No Lean A-certificate integration or global census credit is claimed.",
+  "inputs_sha256": {
+    "receipts.tsv": "64685cd343cb3ce233cafdfa4a3ae172b8878ff8c6e20dd6ddd89a68fa8b96ad",
+    "paired-overlap-final.json": "31a2444defc6b19f072c3da551ae2dc83b76dd4282366800d04721a83a243c26",
+    "paired-symmetry.json": "7a3f7d011fab394408ecae80e0b51c2d3ca207850cd99d83e2380f815cdde2e9",
+    "symmetry-hits.tsv": "4458992e756deb1282d1dbbebe06ad2cec0446877b948beebfdbc39144fe6beb",
+    "symmetry-new-hits.tsv": "1b67ecfdd8641f236b0ccd35f86fb18d030b8d3e919e56fb3b28214362ee371e"
+  }
+}

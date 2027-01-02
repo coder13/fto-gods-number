@@ -1,0 +1,75 @@
+{
+  "base": 8,
+  "total_rows": 21531553,
+  "projected_site_colour": 21526524,
+  "projected_colour_only": 21449222,
+  "layers": [
+    {
+      "min_depth": 0,
+      "rows": 1,
+      "groups": 1,
+      "extra": 0,
+      "max_multiplicity": 1
+    },
+    {
+      "min_depth": 1,
+      "rows": 1,
+      "groups": 1,
+      "extra": 0,
+      "max_multiplicity": 1
+    },
+    {
+      "min_depth": 2,
+      "rows": 6,
+      "groups": 6,
+      "extra": 0,
+      "max_multiplicity": 1
+    },
+    {
+      "min_depth": 3,
+      "rows": 56,
+      "groups": 56,
+      "extra": 0,
+      "max_multiplicity": 1
+    },
+    {
+      "min_depth": 4,
+      "rows": 739,
+      "groups": 726,
+      "extra": 13,
+      "max_multiplicity": 2
+    },
+    {
+      "min_depth": 5,
+      "rows": 9380,
+      "groups": 9341,
+      "extra": 39,
+      "max_multiplicity": 3
+    },
+    {
+      "min_depth": 6,
+      "rows": 120640,
+      "groups": 120271,
+      "extra": 369,
+      "max_multiplicity": 2
+    },
+    {
+      "min_depth": 7,
+      "rows": 1546643,
+      "groups": 1545765,
+      "extra": 878,
+      "max_multiplicity": 3
+    },
+    {
+      "min_depth": 8,
+      "rows": 19854087,
+      "groups": 19850357,
+      "extra": 3730,
+      "max_multiplicity": 3
+    }
+  ],
+  "wall_seconds": 24.82268362492323,
+  "model_sha256": "18fa93ed998d757e63d214f90a021164755b912419e594690845811365888983",
+  "source_sha256": "fa5babc21bb58045c7fa7fd1b43dca6196dc445eafcc4914fd5edc6834acea7f",
+  "scope": "Per edge bucket, project lifted rows to centre colours and labelled sites. Rows are assigned to the minimum depth of their projected group. Corner multiplicity must be retained for full coverage."
+}

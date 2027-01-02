@@ -1,0 +1,115 @@
+{
+  "source_sha256": "133557374535323d8e14b654a06ba1228048c7abc46f9e5a848590471bcdfa97",
+  "native_rechecked": false,
+  "subgroup_histogram": [
+    1,
+    8,
+    48,
+    288,
+    1728,
+    9896,
+    51808,
+    220111,
+    480467,
+    166276,
+    2457,
+    32
+  ],
+  "suffix_caps": [
+    "1",
+    "17",
+    "177",
+    "1521",
+    "11889",
+    "87449",
+    "608609",
+    "3974320",
+    "23824019",
+    "129278207",
+    "643859048",
+    "2894421000",
+    "21173245560",
+    "91549334264",
+    "354689273464",
+    "1166948196736",
+    "2997266094544",
+    "5431682968280",
+    "6718604591880",
+    "6958787072824",
+    "6965569714040",
+    "6965703142144",
+    "6965704400128",
+    "6965704408320"
+  ],
+  "cap_methods": [
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "native-coloured",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution",
+    "labelled-convolution"
+  ],
+  "prefix_counts": [
+    "1",
+    "8",
+    "108",
+    "1392",
+    "18000",
+    "232376",
+    "2999122",
+    "38710428",
+    "499648120",
+    "6449109880",
+    "83240629810",
+    "1074412098151",
+    "13867763575492"
+  ],
+  "automaton_states": 4407,
+  "population": "31408133379194880000000",
+  "bounds": [
+    {
+      "setup_limit": 8,
+      "upper": "1434152435123375069536",
+      "fraction": 0.045661816887003374
+    },
+    {
+      "setup_limit": 9,
+      "upper": "6009012630776783518176",
+      "fraction": 0.1913202723074662
+    },
+    {
+      "setup_limit": 10,
+      "upper": "21250261116419929137856",
+      "fraction": 0.6765846559508166
+    },
+    {
+      "setup_limit": 11,
+      "upper": "66747843489991819056976",
+      "fraction": 2.125177026094979
+    },
+    {
+      "setup_limit": 12,
+      "upper": "147026135721870079320976",
+      "fraction": 4.681148476631914
+    }
+  ],
+  "scope": "Native upper bounds for H* A? H* followed by <=d arbitrary turns, total length <=23, both checkerboards. No overlap subtracted. Not a coverage certificate or a formal proof."
+}

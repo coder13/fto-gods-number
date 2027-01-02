@@ -1,0 +1,673 @@
+{
+  "input_sha256": "a5d2a8afbde129e2b61484e939e780bd6c95933d24b06b26a6cb0fefe7edc560",
+  "total_blocks": 33659265024000000,
+  "size": 933120,
+  "single_anchor_capacity": 24097464286355147412624,
+  "fixed_finish": {
+    "evidence": {
+      "pairs": "0b93502b07113bfc5e214039c4811ec00c369536b292b7868de52846470d8daa",
+      "three": "aab0ab5a7da14d75afef775ba7c6e0ae2da44d87bef7db2efe9abd1a74201be6",
+      "three-check": "76f58a750262e914f4e59d6a3ed70f55929060899d9d53b31f609bb14aeefe5e"
+    },
+    "at_least_two": 33645623573232951,
+    "at_least_three": 32431079908228407,
+    "at_least_four": 31379254240329015,
+    "entries_at_least": 132167048413689765
+  },
+  "either_finish": {
+    "entries_at_least": 40097917498654204,
+    "base_per_entry": 764355,
+    "upper_layers_at_most": 759089649511046490570,
+    "deficit_at_previous": 175365
+  },
+  "radii": [
+    {
+      "radius": 11,
+      "budget": 12,
+      "at_least": 503268230311,
+      "outside_per_block": 0,
+      "normal_prefixes_at_most": 13641450767049,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 44788224
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 532124352
+        },
+        {
+          "cutoff": 76,
+          "deficit": 111381,
+          "blocks": 5316892668
+        },
+        {
+          "cutoff": 33,
+          "deficit": 96488,
+          "blocks": 23813667072
+        },
+        {
+          "cutoff": 10,
+          "deficit": 51837,
+          "blocks": 65938949352
+        },
+        {
+          "cutoff": 3,
+          "deficit": 22828,
+          "blocks": 150895068472
+        },
+        {
+          "cutoff": 1,
+          "deficit": 9591,
+          "blocks": 256725807051
+        }
+      ]
+    },
+    {
+      "radius": 10,
+      "budget": 13,
+      "at_least": 3032548172985,
+      "outside_per_block": 32,
+      "normal_prefixes_at_most": 176359447872201,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 533539584
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 6490918332
+        },
+        {
+          "cutoff": 75,
+          "deficit": 100125,
+          "blocks": 64443645000
+        },
+        {
+          "cutoff": 33,
+          "deficit": 96488,
+          "blocks": 298605693024
+        },
+        {
+          "cutoff": 10,
+          "deficit": 51837,
+          "blocks": 839759924697
+        },
+        {
+          "cutoff": 3,
+          "deficit": 22828,
+          "blocks": 1822668729468
+        }
+      ]
+    },
+    {
+      "radius": 9,
+      "budget": 14,
+      "at_least": 15070388087381,
+      "outside_per_block": 2489,
+      "normal_prefixes_at_most": 2280010783670985,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 6508343376
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 78749770536
+        },
+        {
+          "cutoff": 75,
+          "deficit": 100125,
+          "blocks": 808094939400
+        },
+        {
+          "cutoff": 33,
+          "deficit": 96488,
+          "blocks": 3806598955772
+        },
+        {
+          "cutoff": 10,
+          "deficit": 51837,
+          "blocks": 10369856797401
+        }
+      ]
+    },
+    {
+      "radius": 8,
+      "budget": 15,
+      "at_least": 58833873693897,
+      "outside_per_block": 168765,
+      "normal_prefixes_at_most": 29476442778518217,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 78962586048
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 987501981096
+        },
+        {
+          "cutoff": 75,
+          "deficit": 100125,
+          "blocks": 10305867775725
+        },
+        {
+          "cutoff": 31,
+          "deficit": 74228,
+          "blocks": 47454453499812
+        }
+      ]
+    },
+    {
+      "radius": 7,
+      "budget": 16,
+      "at_least": 142553814516482,
+      "outside_per_block": 649232,
+      "normal_prefixes_at_most": 381077442746270409,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 990170931744
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 12597132494897
+        },
+        {
+          "cutoff": 74,
+          "deficit": 89061,
+          "blocks": 128880457880865
+        }
+      ]
+    },
+    {
+      "radius": 6,
+      "budget": 17,
+      "at_least": 171597387299753,
+      "outside_per_block": 869343,
+      "normal_prefixes_at_most": 4926646626297463497,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 12631245627860
+        },
+        {
+          "cutoff": 81,
+          "deficit": 2489,
+          "blocks": 157889882770725
+        }
+      ]
+    },
+    {
+      "radius": 5,
+      "budget": 18,
+      "at_least": 172032814120260,
+      "outside_per_block": 921151,
+      "normal_prefixes_at_most": 63692688828524806857,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 32,
+          "blocks": 158324865301344
+        }
+      ]
+    },
+    {
+      "radius": 4,
+      "budget": 19,
+      "at_least": 172038479338404,
+      "outside_per_block": 931047,
+      "normal_prefixes_at_most": 823432025457867244233,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 158330530519488
+        }
+      ]
+    },
+    {
+      "radius": 3,
+      "budget": 20,
+      "at_least": 172038479338404,
+      "outside_per_block": 932775,
+      "normal_prefixes_at_most": 10645496571436704613065,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 158330530519488
+        }
+      ]
+    },
+    {
+      "radius": 2,
+      "budget": 21,
+      "at_least": 172038479338404,
+      "outside_per_block": 933063,
+      "normal_prefixes_at_most": 137627143162734862287561,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 158330530519488
+        }
+      ]
+    },
+    {
+      "radius": 1,
+      "budget": 22,
+      "at_least": 172038479338404,
+      "outside_per_block": 933111,
+      "normal_prefixes_at_most": 1779271676810058802807497,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 158330530519488
+        }
+      ]
+    },
+    {
+      "radius": 0,
+      "budget": 23,
+      "at_least": 172038479338404,
+      "outside_per_block": 933119,
+      "normal_prefixes_at_most": 23002785839673523981140681,
+      "levels": [
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 933120
+        },
+        {
+          "cutoff": 0,
+          "deficit": 0,
+          "blocks": 0
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 44789760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 533558016
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 6508570320
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 78965357760
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 990205692192
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 12631689917748
+        },
+        {
+          "cutoff": 81,
+          "deficit": 0,
+          "blocks": 158330530519488
+        }
+      ]
+    }
+  ]
+}

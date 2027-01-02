@@ -1,0 +1,21 @@
+{
+  "scope": "Necessary word-capacity condition for a uniform full center-pair fiber at depth 20; words can collide in full states.",
+  "total_center_orbits": 237227020,
+  "total_raw_center_pairs": 136604160000,
+  "fiber_population": 2759049216000,
+  "eligible_center_orbits": 10,
+  "eligible_raw_pairs": 3024,
+  "max_cumulative_words": 3417397324081,
+  "eligible_orbit_size_histogram": {
+    "12": 1,
+    "36": 1,
+    "96": 1,
+    "192": 3,
+    "576": 4
+  },
+  "weighted_cumulative_words": "275254286325469724575116",
+  "independent_total_matches": true,
+  "all_source_query_counts_byte_identical": 2456342,
+  "native_seconds": 2640.36,
+  "limitations": "Eligibility does not show that a fiber is solvable; no full-state proof or runtime estimate follows."
+}

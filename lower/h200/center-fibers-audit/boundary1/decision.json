@@ -1,0 +1,23 @@
+{
+  "status": "witness",
+  "shard": 2,
+  "result": {
+    "completed": 5212,
+    "declared_left": 2710539973,
+    "declared_right": 747967056,
+    "depth": 21,
+    "frame": 5,
+    "id": "boundary1",
+    "images": 48,
+    "join_seconds": 96.9384,
+    "left": 2710539973,
+    "peak_native_rss": 3223453696,
+    "right": 747967056,
+    "scramble": "57a4ad96d67ca73d628b6da03",
+    "solution": "46f17c8459ca8939d3a97",
+    "status": "witness",
+    "target": "0207050602040107060503000701030501040003000402061c1f1e23181b1a1d202122192929262524242629252b272a2a27282625242b28272b2a28",
+    "turns": 21
+  },
+  "scope": "boundary1 <=21"
+}

@@ -1,0 +1,38 @@
+{
+  "stage": 282,
+  "receipts": 3248640,
+  "improved": 600888,
+  "reductions": {
+    "0": 2647752,
+    "1": 156435,
+    "2": 379804,
+    "3": 49575,
+    "4": 12959,
+    "5": 1836,
+    "6": 262,
+    "7": 13,
+    "8": 4
+  },
+  "lengths": {
+    "6": 1,
+    "7": 1,
+    "8": 3,
+    "9": 13,
+    "10": 12,
+    "11": 12,
+    "12": 15,
+    "13": 17,
+    "14": 107,
+    "15": 419,
+    "16": 2177,
+    "17": 8280,
+    "18": 30256,
+    "19": 88876,
+    "20": 272242,
+    "21": 609489,
+    "22": 1269984,
+    "23": 966736
+  },
+  "seconds": 63.054,
+  "scope": "Exact labelled-site equality checked for each improved word. This is an alternate word bank on frozen certified source states, not new state coverage."
+}

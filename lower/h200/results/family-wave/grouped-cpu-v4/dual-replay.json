@@ -1,0 +1,12 @@
+{
+  "pairs": 48,
+  "raw_positions": 25595,
+  "canonical_classes": 25595,
+  "prior_classes": 502236,
+  "overlap_prior": 25595,
+  "fresh_vs_v1": 0,
+  "setup_s": 1.7291938749840483,
+  "total_s": 9.730335583910346,
+  "canonical_sha256": "ad1f1f9bf74674d4818a8bda7ac6f1f9ffce899e524baea2b127a2e066775829",
+  "scope": "Dual-model replay of grouped hits; novelty only against frozen repeated-edge-v1, not all history or global census."
+}

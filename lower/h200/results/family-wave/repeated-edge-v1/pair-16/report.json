@@ -1,0 +1,49 @@
+{
+  "pair": 16,
+  "edge": 127777,
+  "jobs": [
+    [
+      341135,
+      7,
+      62
+    ],
+    [
+      262063,
+      6,
+      52
+    ]
+  ],
+  "sides": [
+    1,
+    0
+  ],
+  "seed": 20261247,
+  "targets": 47185920,
+  "bank": [
+    5476,
+    7018
+  ],
+  "overlap": 0,
+  "union": 12494,
+  "bodies_touched": 2633,
+  "bodies_complete": 0,
+  "max_per_body": 431,
+  "mask_sha256": [
+    "5e0912cd85172b6d82744ee9f9c22a57db9ac673d5a730b2a8f0323f71df69b5",
+    "51067e3f2132cbcb3a2cc5f007ce6e098403016c154de2602f362b03e3e3938b"
+  ],
+  "source_sha256": [
+    "d9f8a91de3594d540ac86795e3d89e67f8d691e12b7c2b53c553d897a2c3aee8",
+    "4c355ff62feec5c01131a9dd7aa4f9e9864bf845a91683957bbe16de6ce4067f"
+  ],
+  "counts": {
+    "replayed": 19099,
+    "over_limit": 49
+  },
+  "seconds": {
+    "preparation": 0.056592958979308605,
+    "scan": 26.46578429103829,
+    "verify_and_export": 3.57554125005845,
+    "total": 30.097918792045675
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "baseline_lengths": {
+    "20": 3,
+    "21": 18,
+    "22": 63,
+    "23": 172
+  },
+  "baseline_seconds": {
+    "initial": 92.01,
+    "retry": 5.19,
+    "sum": 97.2
+  },
+  "baseline_timed_solve_and_replay_sum": 95.247,
+  "distinct_full_state_orbits": 256,
+  "overlap_frozen_complete_bodies": 0,
+  "overlap_frozen_global_universe": 0,
+  "overlap_frozen_index": 0,
+  "overlap_frozen_panels": 0,
+  "per_body": {
+    "2754": {
+      "baseline_solved": 64,
+      "staged_solved": 64,
+      "staged_timed_seconds": 38.246,
+      "targets": 64
+    },
+    "6067": {
+      "baseline_solved": 64,
+      "staged_solved": 64,
+      "staged_timed_seconds": 17.838,
+      "targets": 64
+    },
+    "6576": {
+      "baseline_solved": 64,
+      "staged_solved": 64,
+      "staged_timed_seconds": 15.195,
+      "targets": 64
+    },
+    "8115": {
+      "baseline_solved": 64,
+      "staged_solved": 64,
+      "staged_timed_seconds": 23.053,
+      "targets": 64
+    }
+  },
+  "scope": "256 targets, 64 corners in each of four preselected bodies; no complete body",
+  "staged_lengths": {
+    "20": 3,
+    "21": 18,
+    "22": 63,
+    "23": 172
+  },
+  "staged_seconds": {
+    "stage15": 11.81,
+    "stage250": 35.38,
+    "stage3": 74.79,
+    "stage50": 12.03,
+    "sum": 134.01000000000002
+  },
+  "staged_timed_solve_and_replay_sum": 94.332,
+  "targets": 256
+}

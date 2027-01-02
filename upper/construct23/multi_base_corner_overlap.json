@@ -1,0 +1,221 @@
+{
+  "states": 7200,
+  "masks": {
+    "0": 7176,
+    "2": 24
+  },
+  "frozen_overlap": 0,
+  "new_vs_three_and_frozen": 7176,
+  "baseline_budget": 21,
+  "extension_budget": 23,
+  "slices": [
+    {
+      "slice": 0,
+      "states": 203,
+      "masks": {
+        "0": 202,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 1,
+      "states": 894,
+      "masks": {
+        "0": 893,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 2,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 3,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 4,
+      "states": 203,
+      "masks": {
+        "0": 202,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 5,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 6,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 7,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 8,
+      "states": 1326,
+      "masks": {
+        "0": 1325,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 9,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 10,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 11,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 12,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 13,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 14,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 15,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 16,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 17,
+      "states": 1,
+      "masks": {
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 18,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 19,
+      "states": 395,
+      "masks": {
+        "0": 394,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 20,
+      "states": 203,
+      "masks": {
+        "0": 202,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 21,
+      "states": 203,
+      "masks": {
+        "0": 202,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 22,
+      "states": 894,
+      "masks": {
+        "0": 893,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    },
+    {
+      "slice": 23,
+      "states": 894,
+      "masks": {
+        "0": 893,
+        "2": 1
+      },
+      "frozen_overlap": 0
+    }
+  ],
+  "seconds": 3.122,
+  "scope": "24 frozen example endpoints with labelled-body-fixed corner words. Exact raw-state comparison against the three selected A-middle-B anchors per slice and frozen witness bank; no global novelty."
+}

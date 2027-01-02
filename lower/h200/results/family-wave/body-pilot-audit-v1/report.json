@@ -1,0 +1,41 @@
+{
+  "targets": 11520,
+  "new_worker_witnesses": 1956,
+  "reused": 64,
+  "verified_unique": 2020,
+  "overlap": {
+    "indexed": 0,
+    "complete_body": 0,
+    "global_universe": 0,
+    "any": 0
+  },
+  "fresh_against_frozen_inventories": 2020,
+  "lengths": {
+    "18": 2,
+    "19": 5,
+    "20": 27,
+    "21": 170,
+    "22": 562,
+    "23": 1254
+  },
+  "recorded_success_seconds": 533.776,
+  "successful_timing_rows": 1956,
+  "worker_failed_attempts": 17,
+  "new_worker_fresh_against_frozen": 1956,
+  "all_recorded_worker_seconds": 584.791,
+  "fresh_per_recorded_worker_second": 3.3447847179590653,
+  "replay_seconds": 1.1649893330177292,
+  "total_audit_seconds": 1.339442333090119,
+  "verified_sha256": "07ca914c54c0fa614c323cf247d46eb466b07c2f9102806fb8699d24eaedcbf8",
+  "input_sha256": {
+    "global-universe.json.gz": "f7ee729f6e2e3ad26c8180fe0f3e8e3a83a12f96f05f02f382f299e4cccfda84",
+    "local-bundle-manifest.json": "f899deb15e3f053972cb461463433e7e509c07f64ad93db9e6cd4a26870319c9",
+    "local-indexed.tsv.gz": "96d1284619199c13da11e57fee83e033877e5b94bee595e6c1d720b9bc660932",
+    "local-snapshot.json": "f6d43e64c07314a32e9c4e46de3997bc2005aa5e9be09f7b8213075da23dbaff",
+    "reused.tsv.gz": "e68f969fa892e1110f7c8c2a349fb24dc5098b88d6186daf8ba32da1081ea08a",
+    "run.log.gz": "61820e0ac09cd332e258aa339985e7b88654a9c32ad5ab0ea2cea0254e691272",
+    "targets.tsv.gz": "a97f63d568d314d8d6929f512734bd02224e5532c77e875dcc49a0cfe3a2b4c9",
+    "words.tsv.gz": "c4578a52f7c5a7b29a51a85e45f9021cdca7f36d4574ae2a211b379c44117139"
+  },
+  "scope": "Frozen materialized index, complete-body bundle and Global universe only. Global membership is not proof of prior coverage. Timing excludes worker startup, untimed successes. Other live inventories are not included."
+}

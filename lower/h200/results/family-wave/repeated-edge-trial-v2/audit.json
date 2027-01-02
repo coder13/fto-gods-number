@@ -1,0 +1,23 @@
+{
+  "scope": "Full-site raw union against scoped body6576 baseline; no symmetry closure",
+  "rows": [
+    {
+      "pair": 0,
+      "verified": 10261,
+      "raw_fresh": 10261
+    },
+    {
+      "pair": 1,
+      "verified": 5372,
+      "raw_fresh": 5372
+    },
+    {
+      "pair": 38,
+      "verified": 9304,
+      "raw_fresh": 9304
+    }
+  ],
+  "unique": 24937,
+  "fresh": 24937,
+  "sha256": "da0883e3c39adf3e7c3d169d3c9b2ea9f00cdb9194ba1b534f43255e4bbe03d1"
+}

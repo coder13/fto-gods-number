@@ -1,0 +1,122 @@
+shape 21 CPU and GPU histograms and repair partition matched
+distinct 11520 lengths [(15, 5), (16, 40), (17, 182), (18, 459), (19, 1032), (20, 2108), (21, 3306), (22, 4388)] geometric and native replay passed
+one base 0x2a272b27282b292424272a282a2b282625252526262429291b1e1f1a1c1d232019182221, all 11520 corners
+rank 7  covered lifts 99,603,086,064 of 2,532,652,685,748  range 3..46  one side 35,340,768,584,884,224,000 positions in 29 moves
+rank 8  covered lifts 945,403,887,780 of 20,120,551,262,640  range 3..59  one side 335,444,425,846,548,480,000 positions in 30 moves
+rank 9  covered lifts 4,479,524,127,900 of 41,081,950,515,708  range 3..69  one side 1,589,406,832,964,966,400,000 positions in 31 moves
+shape 1  either side 3,097,953,410,942,452,619,520  among both ranks >=9 1,573,321,555,478,491,257,600 of 8,546,949,121,628,460,337,920
+after shape 1 6,973,627,566,149,969,080,320 of the previous two-sided remainder
+rank 7  single label 59,886,544,728  max ratio 906801504/72
+rank 8  single label 291,618,435,708  max ratio 449491646892/5508  long allocation 202,155,423,028
+rank 9  single label 25,733,793,408  max ratio 563400143844/5508  long allocation 56,215,569,576
+rank 10  single label 576  max ratio 6617546556/5508  long allocation 4,836
+short tail 21 2,660,541,035,864  22 42,196,542,016  sampled CPU checks 151,474
+class 1  shapes 11/11  checks 151,474  misses 10,138,955,464  peak 36
+class 2  shapes 15/15  checks 480  misses 1,316,089,492,806  peak 503
+class 3  shapes 11/11  checks 352  misses 2,660,541,035,864  peak 909
+order (1, 2, 3) outside 5,528,774,685,363,589,024
+order (1, 3, 2) outside 6,028,885,140,532,966,429
+order (2, 1, 3) outside 33,715,321,912,467,826,460
+order (2, 3, 1) outside 40,867,747,615,417,407,701
+order (3, 1, 2) outside 12,880,606,082,146,559,242
+order (3, 2, 1) outside 41,285,633,492,918,573,215
+best without shape 1 entrance filter 5,704,503,327,179,050,589
+class 1  population 6,120,739,492,663,938,612,480  clip 1  excess 6,640,365,296  contribution 1,830,654,796,097,665,120
+class 1  population 748,313,560,904,434,917,120  clip 6  excess 802,471,032  contribution 546,768,609,547,959,005
+class 2  population 93,581,237,712,939,436,800  clip 303  excess 14,860,044,810  contribution 2,747,858,152,995,073,582
+class 2  population 9,837,554,496,071,639,040  clip 374  excess 611,800,731  contribution 331,173,427,215,418,428
+class 3  population 1,155,719,404,878,186,240  clip 698  excess 898,631,576  contribution 72,319,623,642,441,550
+class 3  population 967,677,488,640  clip 891  excess 400  contribution 75,865,031,336
+31 turns  outside at most 5,528,774,685,363,589,024  within at least 99.98239699%
+rank 7  single label 59,886,544,728  max ratio 906801504/72
+rank 8  single label 291,618,435,708  max ratio 449491646892/5508  long allocation 202,155,423,028
+rank 9  single label 25,733,793,408  max ratio 563400143844/5508  long allocation 56,215,569,576
+rank 10  single label 576  max ratio 6617546556/5508  long allocation 4,836
+short tail 21 2,660,541,035,864  22 42,196,542,016  sampled CPU checks 151,474
+class 1  shapes 11/11  checks 151,474  misses 10,138,955,464  peak 36
+class 2  shapes 15/15  checks 480  misses 1,316,089,492,806  peak 503
+class 3  shapes 11/11  checks 352  misses 2,660,541,035,864  peak 909
+short 20  misses 21,561,002,746,952 of 74,494,328,832,000  peak 4460  audited 704 bases
+short 19  misses 47,098,517,044,824 of 74,494,328,832,000  peak 8314  audited 704 bases
+rank 7  single label 59,886,544,728  max ratio 906801504/72
+rank 8  single label 291,618,435,708  max ratio 449491646892/5508  long allocation 202,155,423,028
+rank 9  single label 25,733,793,408  max ratio 563400143844/5508  long allocation 56,215,569,576
+rank 10  single label 576  max ratio 6617546556/5508  long allocation 4,836
+29 turns  per base at least 3,206 of 11,520
+30 turns  per base at least 7,060 of 11,520
+31 turns  per base at least 10,611 of 11,520
+outside29  clipped 88,306,357,722,426,950,400 at 4,003  excess 2,446,366,472
+outside29  capped 5,403,306,054,922,352,640 at 36
+outside29  capped 46,071,742,644,385,539,840 at 909
+outside29  capped 36,207,878,902,371,993,600 at 4,460
+outside29  capped 12,936,903,447,749,748,480 at 8,314
+outside29  outside at most 3,552,827,199,860,267,792,671 of 31,408,133,379,194,880,000,000  within at least 88.68819373%
+deep29  clipped 7,603,846,568,495,304,675,840 at 3,392  excess 735,437,586,072
+deep29  clipped 838,528,040,551,560,111,360 at 3,798  excess 33,920,698,360
+deep29  capped 104,574,512,581,548,629,760 at 8,314
+deep29  outside at most 2,741,376,853,410,042,028,634 of 8,546,949,121,628,460,337,920  within at least 67.92566780%
+deep30  clipped 7,603,846,568,495,304,675,840 at 405  excess 354,362,284,120
+deep30  clipped 838,528,040,551,560,111,360 at 599  excess 15,771,553,792
+deep30  capped 104,574,512,581,548,629,760 at 4,460
+deep30  outside at most 423,834,811,573,547,006,407 of 8,546,949,121,628,460,337,920  within at least 95.04109822%
+outside30  clipped 7,603,846,568,495,304,675,840 at 405  excess 354,362,284,120
+outside30  clipped 838,528,040,551,560,111,360 at 599  excess 15,771,553,792
+outside30  capped 104,574,512,581,548,629,760 at 4,460
+outside30  outside at most 466,988,929,916,200,152,625 of 31,408,133,379,194,880,000,000  within at least 98.51315923%
+distinct 2785 lengths [(24, 3), (25, 23), (26, 64), (27, 223), (28, 645), (29, 1827)] geometric and native replay passed
+budget 29 nine missing 5808 ten missing 11006 both missing 2379 either works 25355
+budget 30 nine missing 945 ten missing 2265 both missing 74 either works 27660
+budget 31 nine missing 396 ten missing 24 both missing 0 either works 27734
+fallback words 2785 sha256 37676a91ff2fead9dbfcd9da6dd667bf716a621cb678f50e4e89f2699fb63f5c
+Clipped31 matches the stored module
+ShortLimits matches the stored module
+Matched matches the stored module
+✔ [3/44] Built Fto.Data (170ms)
+✔ [5/44] Built Fto.Generators (155ms)
+✔ [7/44] Built Fto.Counting (328ms)
+✔ [9/44] Built Fto.Model (690ms)
+ℹ [11/44] Built Fto.TerminalLoad (496ms)
+info: Fto/TerminalLoad.lean:169:0: 'Fto.TerminalLoad.beyond29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:170:0: 'Fto.TerminalLoad.beyond30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:171:0: 'Fto.TerminalLoad.beyond31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:172:0: 'Fto.TerminalLoad.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:173:0: 'Fto.TerminalLoad.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/TerminalLoad.lean:174:0: 'Fto.TerminalLoad.split31' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [13/44] Built Fto.Replay (185ms)
+ℹ [15/44] Built Fto.LiftEntry (372ms)
+info: Fto/LiftEntry.lean:82:0: 'Fto.LiftEntry.exactEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/LiftEntry.lean:83:0: 'Fto.LiftEntry.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/44] Built Fto.CornerTail (517ms)
+info: Fto/CornerTail.lean:157:0: 'Fto.CornerTail.Bucket.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:158:0: 'Fto.CornerTail.Band.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/CornerTail.lean:159:0: 'Fto.CornerTail.Transport.cap' depends on axioms: [propext, Quot.sound]
+info: Fto/CornerTail.lean:160:0: 'Fto.CornerTail.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/44] Built Fto.Clipped31 (242ms)
+info: Fto/Clipped31.lean:33:0: 'Fto.CornerTail.outside31' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [21/44] Built Fto.Sliced (1.3s)
+✔ [23/44] Built Fto.Stretch (199ms)
+✔ [25/44] Built Fto.Orbit (2.0s)
+✔ [27/44] Built Fto.Fibre (628ms)
+ℹ [29/44] Built Fto.BaseLimit (336ms)
+info: Fto/BaseLimit.lean:89:0: 'Fto.BaseLimit.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:90:0: 'Fto.BaseLimit.AtMost.count' depends on axioms: [propext]
+info: Fto/BaseLimit.lean:91:0: 'Fto.BaseLimit.eitherSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/BaseLimit.lean:92:0: 'Fto.BaseLimit.long31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/44] Built Fto.ShortLimits (330ms)
+info: Fto/ShortLimits.lean:91:0: 'Fto.CornerTail.perBase29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:92:0: 'Fto.CornerTail.perBase30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:93:0: 'Fto.CornerTail.perBase31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:94:0: 'Fto.CornerTail.deep29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:95:0: 'Fto.CornerTail.deep30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:96:0: 'Fto.CornerTail.outside29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/ShortLimits.lean:97:0: 'Fto.CornerTail.outside30' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/44] Built Fto.Matched (3.7s)
+info: Fto/Matched.lean:115:0: 'Fto.Sliced.Matched.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [35/44] Built Fto.CornerRows (8.5s)
+✔ [37/44] Built Fto.Tile (196ms)
+✔ [39/44] Built Fto.CornerNetwork (18s)
+✔ [41/44] Built Fto.CornerTable (2.2s)
+ℹ [43/44] Built Fto.Peak (4.0s)
+info: Fto/Peak.lean:49:0: 'Fto.Fibre.Peak.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fto/Peak.lean:50:0: 'Fto.Fibre.Peak.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (44 jobs).

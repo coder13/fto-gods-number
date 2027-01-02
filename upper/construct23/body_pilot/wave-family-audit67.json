@@ -1,0 +1,94 @@
+{
+  "bodies": 12,
+  "prior_body_overlap": 0,
+  "fixed_body_rows": 138240,
+  "full_state_orbits": 138240,
+  "raw_framed_states": 79626240,
+  "details": [
+    {
+      "row": 38,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 86,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 108,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 215,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 271,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 280,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 281,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 333,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 342,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 351,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 455,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    },
+    {
+      "row": 456,
+      "body_images": 576,
+      "stabilizer": 1,
+      "full_state_orbits": 11520,
+      "raw_framed_states": 6635520
+    }
+  ],
+  "scope": "Full-family Lean certificates; counts relative to pinned complete-body inventories only. Other partial coverage may overlap. Raw framed states include all body images in the project action."
+}

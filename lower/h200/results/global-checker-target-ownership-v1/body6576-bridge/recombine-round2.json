@@ -1,0 +1,13 @@
+{
+  "source_count": 2262,
+  "raw_mid_bodies": 34340,
+  "canonical_mid_bodies": 27514,
+  "affordable_pairs": 5743704,
+  "new_targets": 0,
+  "unknown_body": 9258,
+  "witness_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "provenance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_sha256": "93b9b155f0c952c61a578831404565b1295d7e7e5826ea1e3f2c1ab7184f4447",
+  "seconds": 13.535451875068247,
+  "scope": "Positive recombination using all prefix transporters and one suffix transporter per body."
+}

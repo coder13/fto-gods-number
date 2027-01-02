@@ -1,0 +1,100 @@
+{
+  "certificates": [
+    {
+      "edge": "0001080904050b0a02030706",
+      "edge_trit_word_turns": 13,
+      "edge_trits": [
+        58,
+        25,
+        15,
+        4,
+        28,
+        54
+      ],
+      "goal": 0,
+      "start_board": 0
+    },
+    {
+      "edge": "0001080904060b050203070a",
+      "edge_trit_word_turns": 12,
+      "edge_trits": [
+        4,
+        25,
+        15,
+        4,
+        28,
+        54
+      ],
+      "goal": 0,
+      "start_board": 0
+    },
+    {
+      "edge": "0001080a0405090b02060307",
+      "edge_trit_word_turns": 15,
+      "edge_trits": [
+        69,
+        65,
+        21,
+        4,
+        21,
+        22
+      ],
+      "goal": 0,
+      "start_board": 0
+    },
+    {
+      "edge": "0002010307080b0405090a06",
+      "edge_trit_word_turns": 15,
+      "edge_trits": [
+        22,
+        5,
+        69,
+        1,
+        62,
+        37
+      ],
+      "goal": 0,
+      "start_board": 0
+    }
+  ],
+  "hard_edges_covered_by_symmetry": 864,
+  "scope": "Any balanced pair of center palettes and the specified edge; corners and move cost unrestricted.",
+  "sides": [
+    {
+      "core_color_orbits": 66,
+      "core_order": 11520,
+      "orbit_size_histogram": {
+        "640": 6,
+        "1440": 6,
+        "1920": 6,
+        "2880": 8,
+        "5760": 24,
+        "11520": 16
+      },
+      "saturated_orbits_by_certificate": [
+        66,
+        66,
+        66,
+        66
+      ]
+    },
+    {
+      "core_color_orbits": 66,
+      "core_order": 11520,
+      "orbit_size_histogram": {
+        "640": 6,
+        "1440": 6,
+        "1920": 6,
+        "2880": 8,
+        "5760": 24,
+        "11520": 16
+      },
+      "saturated_orbits_by_certificate": [
+        66,
+        66,
+        66,
+        66
+      ]
+    }
+  ]
+}

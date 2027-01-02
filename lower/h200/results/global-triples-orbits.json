@@ -1,0 +1,30 @@
+{
+  "all_families": 56800010473823856,
+  "nontrivial_edge_classes": 2054,
+  "layers": {
+    "3": {
+      "pass_families": 73,
+      "excluded_from_suffix": 56800010473823783
+    },
+    "7": {
+      "pass_families": 217506118747,
+      "excluded_from_suffix": 56799792967705109
+    },
+    "8": {
+      "pass_families": 9188965278054,
+      "excluded_from_suffix": 56790821508545802
+    },
+    "9": {
+      "pass_families": 518470613989497,
+      "excluded_from_suffix": 56281539859834359
+    },
+    "10": {
+      "pass_families": 35931306034805866,
+      "excluded_from_suffix": 20868704439017990
+    },
+    "11": {
+      "pass_families": 56799334317882205,
+      "excluded_from_suffix": 676155941651
+    }
+  }
+}

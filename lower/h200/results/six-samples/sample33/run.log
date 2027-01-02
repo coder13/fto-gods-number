@@ -1,0 +1,77 @@
+shell 1 rows 1 elapsed_s 0.609142
+shell 2 rows 6 elapsed_s 0.617173
+shell 3 rows 56 elapsed_s 0.625025
+shell 4 rows 726 elapsed_s 0.632612
+shell 5 rows 9341 elapsed_s 0.639735
+shell 6 rows 120275 elapsed_s 0.650016
+shell 7 rows 1545862 elapsed_s 0.668235
+shell 8 rows 19851275 elapsed_s 0.762187
+shell 9 rows 254942326 elapsed_s 1.70028
+positive sample only, available 413964 start 0 take 8192
+completed 128 elapsed_s 7.66298
+candidate 35 edge 295205 elapsed_s 9.01771
+completed 256 elapsed_s 11.1681
+completed 384 elapsed_s 14.2756
+completed 512 elapsed_s 16.3573
+completed 640 elapsed_s 18.334
+completed 768 elapsed_s 20.3034
+completed 896 elapsed_s 22.3705
+completed 1024 elapsed_s 24.0018
+completed 1152 elapsed_s 25.5305
+completed 1280 elapsed_s 27.0507
+completed 1408 elapsed_s 28.5619
+completed 1536 elapsed_s 29.9012
+completed 1664 elapsed_s 31.2396
+completed 1792 elapsed_s 32.5104
+completed 1920 elapsed_s 33.7706
+completed 2048 elapsed_s 34.9692
+completed 2176 elapsed_s 36.2926
+completed 2304 elapsed_s 37.4676
+completed 2432 elapsed_s 38.6001
+completed 2560 elapsed_s 39.9104
+completed 2688 elapsed_s 41.0898
+completed 2816 elapsed_s 42.3474
+completed 2944 elapsed_s 43.4637
+completed 3072 elapsed_s 44.5263
+completed 3200 elapsed_s 45.59
+completed 3328 elapsed_s 46.6022
+completed 3456 elapsed_s 47.6408
+completed 3584 elapsed_s 48.8987
+completed 3712 elapsed_s 50.2531
+completed 3840 elapsed_s 51.439
+completed 3968 elapsed_s 52.5737
+completed 4096 elapsed_s 53.6067
+completed 4224 elapsed_s 54.6513
+completed 4352 elapsed_s 55.6075
+completed 4480 elapsed_s 56.5495
+completed 4608 elapsed_s 57.514
+completed 4736 elapsed_s 58.493
+completed 4864 elapsed_s 59.4575
+completed 4992 elapsed_s 60.3738
+completed 5120 elapsed_s 61.255
+completed 5248 elapsed_s 62.1549
+completed 5376 elapsed_s 63.0159
+completed 5504 elapsed_s 63.8934
+completed 5632 elapsed_s 64.7822
+completed 5760 elapsed_s 65.6605
+completed 5888 elapsed_s 66.5068
+completed 6016 elapsed_s 67.3945
+completed 6144 elapsed_s 68.3121
+completed 6272 elapsed_s 69.3208
+completed 6400 elapsed_s 70.2597
+completed 6528 elapsed_s 71.2284
+completed 6656 elapsed_s 72.1319
+completed 6784 elapsed_s 73.0644
+completed 6912 elapsed_s 74.0932
+completed 7040 elapsed_s 74.9249
+completed 7168 elapsed_s 75.7768
+completed 7296 elapsed_s 76.5615
+completed 7424 elapsed_s 77.3756
+completed 7552 elapsed_s 78.1554
+completed 7680 elapsed_s 78.9444
+completed 7808 elapsed_s 79.7135
+completed 7936 elapsed_s 80.5998
+completed 8064 elapsed_s 81.3662
+completed 8192 elapsed_s 82.1301
+sample jobs 8192 builds 6890137466 probes 18773110724 qualified 674862877 elapsed_s 82.1303
+verified [(35, 23)]

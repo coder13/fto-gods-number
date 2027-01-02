@@ -1,0 +1,27 @@
+{
+  "states": 24463,
+  "slices": 24,
+  "length_histogram": {
+    "3": 1,
+    "4": 4,
+    "5": 14,
+    "6": 206,
+    "7": 2046,
+    "8": 5812,
+    "9": 2,
+    "10": 5,
+    "11": 122,
+    "12": 1351,
+    "13": 216,
+    "14": 2797,
+    "15": 109,
+    "16": 1484,
+    "17": 2722,
+    "18": 306,
+    "19": 4426,
+    "20": 1363,
+    "21": 1477
+  },
+  "uncompressed_sha256": "1f6577565ce286ee164ca210060df39307206b4764374b5a14f0029cfb71f028",
+  "scope": "Dual-model replay of individual full states only; no complete slice or global claim."
+}

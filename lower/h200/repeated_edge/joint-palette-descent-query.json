@@ -1,0 +1,54 @@
+{
+  "reference_sha256": "626e40be984273ad67c709c0b1772dd4e8cd30f2b414256579c3d1c49264819c",
+  "scope": "When both projected distances equal positive budget k, a solution within k requires a common first descending move. Disjoint masks reject only that projection case.",
+  "positions": 1474560,
+  "stride": 64,
+  "region_sha256": "e8bb24fcc3a5e9e75412311239afb5a1e33d1066ce2576121d5ceadcbd0fe16e",
+  "mask_sha256": "cdc2c59098c0865aa456917529b788b14819fbb46b8b9b0afb8716b3ef6e8268",
+  "bundle_sha256": "24766c1eae1ccc487f3c268ea85206cd43b90141b3b7e923b4374adecc947a8e",
+  "prepare_seconds": 0.1433111660007853,
+  "setup_seconds": 1.1033812499990745,
+  "query_seconds": 0.45855425000263494,
+  "result": {
+    "control_arcs": 16384,
+    "seconds": 0.233798,
+    "cpu_seconds": 0.23377,
+    "runs": [
+      {
+        "budget": 7,
+        "joint_pass": 18142,
+        "both_tight": 14067,
+        "disjoint_descents": 12239,
+        "common_move_pass": 3255
+      },
+      {
+        "budget": 8,
+        "joint_pass": 440012,
+        "both_tight": 276918,
+        "disjoint_descents": 204321,
+        "common_move_pass": 174062
+      },
+      {
+        "budget": 9,
+        "joint_pass": 1418520,
+        "both_tight": 279785,
+        "disjoint_descents": 64785,
+        "common_move_pass": 1318716
+      },
+      {
+        "budget": 10,
+        "joint_pass": 1474559,
+        "both_tight": 510,
+        "disjoint_descents": 1,
+        "common_move_pass": 1474558
+      },
+      {
+        "budget": 11,
+        "joint_pass": 1474560,
+        "both_tight": 0,
+        "disjoint_descents": 0,
+        "common_move_pass": 1474560
+      }
+    ]
+  }
+}

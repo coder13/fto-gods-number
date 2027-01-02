@@ -1,0 +1,757 @@
+{
+  "host": "Apple Silicon CPU",
+  "clock": "seconds from native executable startup until ball_end, separate elapsed per search",
+  "runs": {
+    "test-12": [
+      {
+        "setup": 1.46785
+      },
+      {
+        "ball_end": 10.3366
+      },
+      {
+        "bucket": 49778,
+        "left": 367181854,
+        "right": 97513640,
+        "pairs": 4616,
+        "unique": 3045,
+        "elapsed": 9.9206
+      },
+      {
+        "bucket": 149320,
+        "left": 740133298,
+        "right": 214614680,
+        "pairs": 10289,
+        "unique": 6588,
+        "elapsed": 21.2821
+      },
+      {
+        "bucket": 248862,
+        "left": 1108469900,
+        "right": 270884824,
+        "pairs": 12780,
+        "unique": 8334,
+        "elapsed": 27.4736
+      },
+      {
+        "bucket": 348404,
+        "left": 1471417109,
+        "right": 463201760,
+        "pairs": 21676,
+        "unique": 13299,
+        "elapsed": 35.4134
+      },
+      {
+        "width": 1,
+        "families": 56,
+        "left": 1471417109,
+        "right": 463201760,
+        "matched": 21676,
+        "hits": 13299,
+        "prepare": 0.0588284,
+        "right_build": 6.23358,
+        "join": 29.12,
+        "elapsed": 35.42
+      },
+      {
+        "bucket": 49778,
+        "left": 367181854,
+        "right": 1741315,
+        "pairs": 4616,
+        "unique": 3045,
+        "elapsed": 4.81529
+      },
+      {
+        "bucket": 149320,
+        "left": 740133298,
+        "right": 3832405,
+        "pairs": 10289,
+        "unique": 6588,
+        "elapsed": 11.838
+      },
+      {
+        "bucket": 248862,
+        "left": 1108469900,
+        "right": 4837229,
+        "pairs": 12780,
+        "unique": 8334,
+        "elapsed": 17.6303
+      },
+      {
+        "bucket": 348404,
+        "left": 1471417109,
+        "right": 8271460,
+        "pairs": 21676,
+        "unique": 13299,
+        "elapsed": 22.674
+      },
+      {
+        "width": 56,
+        "families": 56,
+        "left": 1471417109,
+        "right": 8271460,
+        "matched": 21676,
+        "hits": 13299,
+        "prepare": 0.0264992,
+        "right_build": 0.14523,
+        "join": 22.5005,
+        "elapsed": 22.6809
+      }
+    ],
+    "test-screen": [
+      {
+        "setup": 1.56863
+      },
+      {
+        "ball_end": 10.1854
+      },
+      {
+        "bucket": 49778,
+        "left": 28452490,
+        "right": 23289470,
+        "pairs": 4752,
+        "unique": 3069,
+        "elapsed": 1.93162
+      },
+      {
+        "bucket": 149320,
+        "left": 57258746,
+        "right": 50087820,
+        "pairs": 10180,
+        "unique": 6466,
+        "elapsed": 4.11052
+      },
+      {
+        "bucket": 248862,
+        "left": 85577312,
+        "right": 65521598,
+        "pairs": 13176,
+        "unique": 8502,
+        "elapsed": 5.29095
+      },
+      {
+        "bucket": 348404,
+        "left": 113186913,
+        "right": 102846828,
+        "pairs": 20634,
+        "unique": 12717,
+        "elapsed": 8.17569
+      },
+      {
+        "width": 56,
+        "families": 56,
+        "left": 113186913,
+        "right": 102846828,
+        "matched": 20634,
+        "hits": 12717,
+        "prepare": 0.0308392,
+        "right_build": 4.53634,
+        "join": 3.60774,
+        "elapsed": 8.18286
+      }
+    ],
+    "test-raw": [
+      {
+        "setup": 1.39243
+      },
+      {
+        "ball_end": 9.90908
+      },
+      {
+        "bucket": 49778,
+        "left": 28452490,
+        "right": 18289945,
+        "pairs": 3831,
+        "unique": 3069,
+        "elapsed": 3.62681
+      },
+      {
+        "bucket": 149320,
+        "left": 57258746,
+        "right": 39091629,
+        "pairs": 8146,
+        "unique": 6466,
+        "elapsed": 8.49458
+      },
+      {
+        "bucket": 248862,
+        "left": 85577312,
+        "right": 51946799,
+        "pairs": 10734,
+        "unique": 8502,
+        "elapsed": 11.2319
+      },
+      {
+        "bucket": 348404,
+        "left": 113186913,
+        "right": 78785619,
+        "pairs": 16230,
+        "unique": 12717,
+        "elapsed": 16.8028
+      },
+      {
+        "width": 56,
+        "families": 56,
+        "left": 113186913,
+        "right": 78785619,
+        "matched": 16230,
+        "hits": 12717,
+        "prepare": 0.0379193,
+        "right_build": 10.178,
+        "join": 6.58597,
+        "elapsed": 16.8103
+      }
+    ],
+    "large/wide13": [
+      {
+        "setup": 2.35932
+      },
+      {
+        "ball_end": 15.2224
+      },
+      {
+        "bucket": 248862,
+        "left": 288445439,
+        "right": 15433778,
+        "pairs": 32198,
+        "unique": 21151,
+        "elapsed": 13.1222
+      },
+      {
+        "width": 560,
+        "families": 560,
+        "left": 288445439,
+        "right": 15433778,
+        "matched": 32198,
+        "hits": 21151,
+        "prepare": 0.0644154,
+        "right_build": 1.07174,
+        "join": 11.9841,
+        "elapsed": 13.1346
+      }
+    ],
+    "large/second": [
+      {
+        "setup": 1.46723
+      },
+      {
+        "ball_end": 11.2962
+      },
+      {
+        "bucket": 99549,
+        "left": 291231855,
+        "right": 21878151,
+        "pairs": 45291,
+        "unique": 28353,
+        "elapsed": 13.0213
+      },
+      {
+        "width": 560,
+        "families": 560,
+        "left": 291231855,
+        "right": 21878151,
+        "matched": 45291,
+        "hits": 28353,
+        "prepare": 0.0737524,
+        "right_build": 1.94321,
+        "join": 11.0026,
+        "elapsed": 13.0364
+      }
+    ],
+    "compare/control-near": [
+      {
+        "setup": 1.36422
+      },
+      {
+        "ball_end": 11.1042
+      },
+      {
+        "bucket": 7,
+        "left": 48046765,
+        "right": 125964944,
+        "pairs": 86025186,
+        "unique": 460499,
+        "elapsed": 19.9397
+      },
+      {
+        "bucket": 49778,
+        "left": 50365212,
+        "right": 132103216,
+        "pairs": 86878727,
+        "unique": 460537,
+        "elapsed": 20.767
+      },
+      {
+        "bucket": 99549,
+        "left": 52519227,
+        "right": 137775008,
+        "pairs": 87643980,
+        "unique": 460556,
+        "elapsed": 21.4825
+      },
+      {
+        "bucket": 149320,
+        "left": 55269354,
+        "right": 145173112,
+        "pairs": 88666371,
+        "unique": 460619,
+        "elapsed": 22.6698
+      },
+      {
+        "bucket": 199091,
+        "left": 57944047,
+        "right": 152194224,
+        "pairs": 89676144,
+        "unique": 460665,
+        "elapsed": 23.5663
+      },
+      {
+        "bucket": 248862,
+        "left": 59148626,
+        "right": 154759024,
+        "pairs": 89961893,
+        "unique": 460666,
+        "elapsed": 23.835
+      },
+      {
+        "bucket": 298633,
+        "left": 60479669,
+        "right": 157909976,
+        "pairs": 90333314,
+        "unique": 460676,
+        "elapsed": 24.2675
+      },
+      {
+        "bucket": 348404,
+        "left": 65222968,
+        "right": 170614640,
+        "pairs": 92769707,
+        "unique": 461217,
+        "elapsed": 26.4605
+      },
+      {
+        "width": 1,
+        "families": 56,
+        "left": 65222968,
+        "right": 170614640,
+        "matched": 92769707,
+        "hits": 461217,
+        "prepare": 0.10931,
+        "right_build": 13.7516,
+        "join": 12.5964,
+        "elapsed": 26.7687
+      },
+      {
+        "bucket": 7,
+        "left": 48046765,
+        "right": 2249374,
+        "pairs": 86025186,
+        "unique": 460499,
+        "elapsed": 9.88248
+      },
+      {
+        "bucket": 49778,
+        "left": 50365212,
+        "right": 2358986,
+        "pairs": 86878727,
+        "unique": 460537,
+        "elapsed": 10.1207
+      },
+      {
+        "bucket": 99549,
+        "left": 52519227,
+        "right": 2460268,
+        "pairs": 87643980,
+        "unique": 460556,
+        "elapsed": 10.2861
+      },
+      {
+        "bucket": 149320,
+        "left": 55269354,
+        "right": 2592377,
+        "pairs": 88666371,
+        "unique": 460619,
+        "elapsed": 10.5029
+      },
+      {
+        "bucket": 199091,
+        "left": 57944047,
+        "right": 2717754,
+        "pairs": 89676144,
+        "unique": 460665,
+        "elapsed": 10.6636
+      },
+      {
+        "bucket": 248862,
+        "left": 59148626,
+        "right": 2763554,
+        "pairs": 89961893,
+        "unique": 460666,
+        "elapsed": 10.7288
+      },
+      {
+        "bucket": 298633,
+        "left": 60479669,
+        "right": 2819821,
+        "pairs": 90333314,
+        "unique": 460676,
+        "elapsed": 10.808
+      },
+      {
+        "bucket": 348404,
+        "left": 65222968,
+        "right": 3046690,
+        "pairs": 92769707,
+        "unique": 461217,
+        "elapsed": 11.151
+      },
+      {
+        "width": 56,
+        "families": 56,
+        "left": 65222968,
+        "right": 3046690,
+        "matched": 92769707,
+        "hits": 461217,
+        "prepare": 0.0507961,
+        "right_build": 0.438206,
+        "join": 10.6604,
+        "elapsed": 11.4408
+      }
+    ],
+    "compare/control-far": [
+      {
+        "setup": 1.04139
+      },
+      {
+        "ball_end": 10.2778
+      },
+      {
+        "bucket": 7,
+        "left": 2257045,
+        "right": 125964944,
+        "pairs": 51,
+        "unique": 45,
+        "elapsed": 10.1069
+      },
+      {
+        "bucket": 49778,
+        "left": 4512471,
+        "right": 132103216,
+        "pairs": 52,
+        "unique": 46,
+        "elapsed": 10.4516
+      },
+      {
+        "bucket": 99549,
+        "left": 7166637,
+        "right": 137775008,
+        "pairs": 54,
+        "unique": 48,
+        "elapsed": 10.7085
+      },
+      {
+        "bucket": 149320,
+        "left": 9511054,
+        "right": 145173112,
+        "pairs": 56,
+        "unique": 50,
+        "elapsed": 11.0523
+      },
+      {
+        "bucket": 199091,
+        "left": 11950455,
+        "right": 152194224,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 11.3552
+      },
+      {
+        "bucket": 248862,
+        "left": 14207754,
+        "right": 154759024,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 11.5003
+      },
+      {
+        "bucket": 298633,
+        "left": 16575411,
+        "right": 157909976,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 11.6673
+      },
+      {
+        "bucket": 348404,
+        "left": 18749444,
+        "right": 170614640,
+        "pairs": 65,
+        "unique": 57,
+        "elapsed": 12.1844
+      },
+      {
+        "width": 1,
+        "families": 56,
+        "left": 18749444,
+        "right": 170614640,
+        "matched": 65,
+        "hits": 57,
+        "prepare": 0.0387561,
+        "right_build": 11.3095,
+        "join": 0.835132,
+        "elapsed": 12.1852
+      },
+      {
+        "bucket": 7,
+        "left": 2257045,
+        "right": 2249374,
+        "pairs": 51,
+        "unique": 45,
+        "elapsed": 0.252746
+      },
+      {
+        "bucket": 49778,
+        "left": 4512471,
+        "right": 2358986,
+        "pairs": 52,
+        "unique": 46,
+        "elapsed": 0.294495
+      },
+      {
+        "bucket": 99549,
+        "left": 7166637,
+        "right": 2460268,
+        "pairs": 54,
+        "unique": 48,
+        "elapsed": 0.358998
+      },
+      {
+        "bucket": 149320,
+        "left": 9511054,
+        "right": 2592377,
+        "pairs": 56,
+        "unique": 50,
+        "elapsed": 0.413085
+      },
+      {
+        "bucket": 199091,
+        "left": 11950455,
+        "right": 2717754,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 0.462168
+      },
+      {
+        "bucket": 248862,
+        "left": 14207754,
+        "right": 2763554,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 0.507066
+      },
+      {
+        "bucket": 298633,
+        "left": 16575411,
+        "right": 2819821,
+        "pairs": 60,
+        "unique": 52,
+        "elapsed": 0.556193
+      },
+      {
+        "bucket": 348404,
+        "left": 18749444,
+        "right": 3046690,
+        "pairs": 65,
+        "unique": 57,
+        "elapsed": 0.60184
+      },
+      {
+        "width": 56,
+        "families": 56,
+        "left": 18749444,
+        "right": 3046690,
+        "matched": 65,
+        "hits": 57,
+        "prepare": 0.0178695,
+        "right_build": 0.206917,
+        "join": 0.376321,
+        "elapsed": 0.601921
+      }
+    ],
+    "compare/initial": [
+      {
+        "setup": 1.23027
+      },
+      {
+        "ball_end": 9.62313
+      },
+      {
+        "bucket": 4,
+        "left": 79744,
+        "right": 209125,
+        "pairs": 39383,
+        "unique": 1014,
+        "elapsed": 0.019839
+      },
+      {
+        "bucket": 5,
+        "left": 172206,
+        "right": 413670,
+        "pairs": 86887,
+        "unique": 1546,
+        "elapsed": 0.0384578
+      },
+      {
+        "bucket": 6,
+        "left": 329269,
+        "right": 741421,
+        "pairs": 176722,
+        "unique": 2224,
+        "elapsed": 0.0595733
+      },
+      {
+        "bucket": 7,
+        "left": 1254323,
+        "right": 2990795,
+        "pairs": 2431889,
+        "unique": 9333,
+        "elapsed": 0.383281
+      },
+      {
+        "bucket": 8,
+        "left": 1439713,
+        "right": 3252587,
+        "pairs": 2537447,
+        "unique": 9364,
+        "elapsed": 0.404286
+      },
+      {
+        "bucket": 9,
+        "left": 1556250,
+        "right": 3544752,
+        "pairs": 2601435,
+        "unique": 9370,
+        "elapsed": 0.421154
+      },
+      {
+        "bucket": 64,
+        "left": 8805639,
+        "right": 20792196,
+        "pairs": 8167436,
+        "unique": 10468,
+        "elapsed": 1.59526
+      },
+      {
+        "bucket": 96,
+        "left": 11816628,
+        "right": 26959250,
+        "pairs": 9994812,
+        "unique": 10543,
+        "elapsed": 1.95619
+      },
+      {
+        "width": 1,
+        "families": 1,
+        "left": 15429827,
+        "right": 34120586,
+        "matched": 12529922,
+        "hits": 10679,
+        "prepare": 0.00611328,
+        "right_build": 1.53486,
+        "join": 0.807881,
+        "elapsed": 2.35471
+      }
+    ],
+    "compare/audit-near": [
+      {
+        "setup": 1.22404
+      },
+      {
+        "checked": 6435,
+        "forward_end": 6.75404,
+        "audit_end": 6.75981
+      }
+    ],
+    "compare/audit-far": [
+      {
+        "setup": 1.08554
+      },
+      {
+        "checked": 12303,
+        "forward_end": 7.13204,
+        "audit_end": 7.14188
+      }
+    ]
+  },
+  "solution_hashes": {
+    "test-12": "ce57f76655a8c3c56e41bcfe3b7271865a532d124c618e1b98730ca20b483514",
+    "test-screen": "88d4587b83c29a498335708512fca7ab6f6c78cace2a5a3807d3c1698b25ac77",
+    "test-raw": "c1cba6dba3c2504c734a338556cff2536f219b90f6482e03a30e5d96cc8797b2",
+    "large/wide13": "2824817934c4fe7c6e4ce0fa76f2de38401166fadae2e8a4ae638daa542c2df1",
+    "large/second": "cda8bb2b5f27bcf25ae2e1c114940f718f8b84d151e91a70557265a2637f1579",
+    "compare/control-near": "a39be46b8e9a67113c8cc58f4ecf39e93dcb0927d3ad28f8bf2879444cc6f1cb",
+    "compare/control-far": "1b6066d9d7af04909aec6121a050cdb28ff33d0365d20bd4b212ce201ab79bae",
+    "compare/initial": "07c1b9aec015d2e322f1332d96318f4c4ad56409ad8380c52192f3d732762fb1"
+  },
+  "initial_states_sha256": "35510225c7afef4a3706d8c544ac26164c9889085c437e939f54e541a750086b",
+  "56": {
+    "first": {
+      "hits": 13299,
+      "missing": 631821,
+      "minimum": 11094,
+      "median": 11291.0,
+      "maximum": 11369,
+      "complete": 0
+    },
+    "second": {
+      "hits": 12717,
+      "missing": 632403,
+      "minimum": 11111,
+      "median": 11296.0,
+      "maximum": 11388,
+      "complete": 0
+    },
+    "intersection_of_misses": {
+      "hits": 24694,
+      "missing": 620426,
+      "minimum": 10736,
+      "median": 11083.5,
+      "maximum": 11234,
+      "complete": 0
+    },
+    "common": 1322,
+    "added": 11395
+  },
+  "560": {
+    "first": {
+      "hits": 21151,
+      "missing": 6430049,
+      "minimum": 11370,
+      "median": 11485.0,
+      "maximum": 11508,
+      "complete": 0
+    },
+    "second": {
+      "hits": 28353,
+      "missing": 6422847,
+      "minimum": 11365,
+      "median": 11472.0,
+      "maximum": 11502,
+      "complete": 0
+    },
+    "intersection_of_misses": {
+      "hits": 49407,
+      "missing": 6401793,
+      "minimum": 11324,
+      "median": 11435.0,
+      "maximum": 11475,
+      "complete": 0
+    },
+    "common": 97,
+    "added": 28256
+  },
+  "between_panels": {
+    "common": 2171,
+    "distinct": 71930
+  }
+}

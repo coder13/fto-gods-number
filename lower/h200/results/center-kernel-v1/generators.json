@@ -1,0 +1,20 @@
+{
+  "generator_sha256": "159fd0ef63d11bef099c1e548ea67bcd859cd38c450f9e027db8fed8afab9572",
+  "scrambles": [
+    "59bfb7b9d9",
+    "a426afc72e",
+    "92c641ce4a",
+    "eb6316fe79",
+    "7efa426ac2",
+    "c38901be46",
+    "95836be01d",
+    "02fa82c74a",
+    "8b6beb858d"
+  ],
+  "corner_site_group": 11520,
+  "corner_colour_images": 11520,
+  "schreier_closure_checks": 12295,
+  "generated_order": "57360633200640000",
+  "ambient_even_product_order": "57360633200640000",
+  "conclusion": "These nine 10-turn scrambles generate the entire A12 × A12 center-site kernel fixing all corner and edge sites. Arbitrary products have unbounded turn cost; this is no 23-turn diameter proof."
+}

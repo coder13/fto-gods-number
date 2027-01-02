@@ -1,0 +1,57 @@
+{
+  "budget": 23,
+  "histogram": [
+    1,
+    8,
+    48,
+    288,
+    1728,
+    9896,
+    51808,
+    220111,
+    480467,
+    166276,
+    2457,
+    32
+  ],
+  "positions": "31408133379194880000000",
+  "rows": [
+    {
+      "runs": 1,
+      "exact_tuple_bound": "1866238",
+      "at_most_bound": "1866239",
+      "fraction": 5.941897206906982e-17
+    },
+    {
+      "runs": 2,
+      "exact_tuple_bound": "1741422136322",
+      "at_most_bound": "1741424002561",
+      "fraction": 5.544500150762031e-11
+    },
+    {
+      "runs": 3,
+      "exact_tuple_bound": "815482506462980898",
+      "at_most_bound": "815484247886983459",
+      "fraction": 2.5964110571027117e-05
+    },
+    {
+      "runs": 4,
+      "exact_tuple_bound": "250457379424825893760",
+      "at_most_bound": "251272863672712877219",
+      "fraction": 0.00800024823631063
+    },
+    {
+      "runs": 5,
+      "exact_tuple_bound": "6531751331888571642624",
+      "at_most_bound": "6783024195561284519843",
+      "fraction": 0.2159639388202051
+    },
+    {
+      "runs": 6,
+      "exact_tuple_bound": "68814541079520793296896",
+      "at_most_bound": "75597565275082077816739",
+      "fraction": 2.406942315303551
+    }
+  ],
+  "scope": "Upper bounds by products of shortest nonempty checkerboard runs; ignores overlap."
+}

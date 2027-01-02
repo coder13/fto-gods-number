@@ -1,0 +1,104 @@
+Wed Dec 30 11:28:01 MST 2026
+weighted rows matched, stored 1974753878 masks through rank eight
+rank 1 projections 41280 elapsed 20.0114
+rank 2 projections 485568 elapsed 20.1184
+rank 3 projections 5218560 elapsed 20.231
+rank 4 projections 57048840 elapsed 20.3802
+rank 5 projections 619174704 elapsed 21.0726
+rank 6 projections 6614267016 elapsed 24.4225
+rank 7 projections 66027701124 elapsed 43.6277
+rank 7 distinct 80939 sizes 0 59886544728 5252283696 707182524 136436160 32625792 8775216 2612592 835776 266400 91296 31680 10656 3168 864 288 0 288 0 0 0 0 0 0 0 0 0
+rank 7 label 1 weight 288 forced 3118483392 available 3974225328
+rank 7 label 2 weight 288 forced 2623667640 available 3158870688
+rank 7 label 3 weight 288 forced 3314451216 available 4097629296
+rank 7 label 4 weight 288 forced 2462718696 available 3099393816
+rank 7 label 5 weight 96 forced 1049335008 available 1325469648
+rank 7 label 6 weight 288 forced 3221519880 available 4061726376
+rank 7 label 7 weight 288 forced 2487823656 available 3097810032
+rank 7 label 8 weight 96 forced 855761316 available 1029191292
+rank 7 label 9 weight 288 forced 3097809912 available 3950613360
+rank 7 label 10 weight 288 forced 3292781880 available 4090172136
+rank 7 label 11 weight 144 forced 1761448680 available 2066982792
+rank 7 label 12 weight 288 forced 3485075856 available 4148267268
+rank 7 label 13 weight 288 forced 3420985656 available 4141182504
+rank 7 label 14 weight 288 forced 3352856376 available 3980902620
+rank 7 label 15 weight 288 forced 3521989296 available 4193697324
+rank 7 label 16 weight 288 forced 3472583976 available 4177229736
+rank 7 label 17 weight 288 forced 2659031688 available 3165194496
+rank 7 label 18 weight 144 forced 1631887608 available 2045735424
+rank 7 label 19 weight 96 forced 1059657960 available 1348158048
+rank 7 label 20 weight 36 forced 434580444 available 523983324
+rank 7 label 21 weight 144 forced 1295616696 available 1581681528
+rank 7 label 22 weight 144 forced 1621386144 available 2042881464
+rank 7 label 23 weight 144 forced 1500731136 available 1873121952
+rank 7 label 24 weight 288 forced 3336672312 available 4001163048
+rank 7 label 25 weight 72 forced 900886800 available 1061736672
+rank 7 label 26 weight 72 forced 906801504 available 1065988176
+rank 7 short_first 31267317108 long_only 34760384016 excess 14769528726790656 witness 131989098
+rank 7 feasible 0 lower 137654767332 upper 5006772
+rank 7 max_mask 67108864 projections 906801504 weight 72 only_short 27962571924 only_long 34760384016 either 3304745184
+rank 8 projections 449491646892 elapsed 107.199
+rank 8 distinct 1524995 sizes 0 291618435708 104612172216 34834805736 11788514568 4157621376 1528309680 580737168 225167568 88581384 35072208 13825584 5307840 2018160 710208 256320 77472 25056 6912 1440 288 0 0 0 0 0 0
+rank 8 label 1 weight 288 forced 15009415836 available 37003560336
+rank 8 label 2 weight 288 forced 12707784240 available 29786559456
+rank 8 label 3 weight 288 forced 16043147040 available 38210934456
+rank 8 label 4 weight 288 forced 11773470408 available 29103589104
+rank 8 label 5 weight 96 forced 5035969584 available 12576812760
+rank 8 label 6 weight 288 forced 15118483560 available 37591263276
+rank 8 label 7 weight 288 forced 11886403800 available 29128991304
+rank 8 label 8 weight 96 forced 4056239136 available 9793978008
+rank 8 label 9 weight 288 forced 14734874868 available 36681718584
+rank 8 label 10 weight 288 forced 15632211216 available 38032295748
+rank 8 label 11 weight 144 forced 8786680752 available 19793227824
+rank 8 label 12 weight 288 forced 17482550304 available 39069872640
+rank 8 label 13 weight 288 forced 16745181876 available 38786295276
+rank 8 label 14 weight 288 forced 16571565312 available 37440185640
+rank 8 label 15 weight 288 forced 17555243376 available 39577830312
+rank 8 label 16 weight 288 forced 17425620264 available 39493953240
+rank 8 label 17 weight 288 forced 13407795000 available 30183385500
+rank 8 label 18 weight 144 forced 8183350968 available 19506442008
+rank 8 label 19 weight 96 forced 4964095584 available 12749407860
+rank 8 label 20 weight 36 forced 2021405688 available 4999941864
+rank 8 label 21 weight 144 forced 6244579224 available 15088000968
+rank 8 label 22 weight 144 forced 7737832896 available 19293870672
+rank 8 label 23 weight 144 forced 7228776864 available 17724850920
+rank 8 label 24 weight 288 forced 16407790344 available 37625268408
+rank 8 label 25 weight 72 forced 4416651984 available 10224031656
+rank 8 label 26 weight 72 forced 4441315584 available 10265030352
+rank 8 short_first 248401867440 long_only 201089779452 excess 6861175999856640 witness 131463168
+rank 8 feasible 1 lower 202155423028 upper 295860027146
+rank 8 max_mask 134217726 projections 449491646892 weight 5508 only_short 151406940684 only_long 201089779452 either 96994926756
+rank 9 projections 563400143844 elapsed 199.542
+rank 9 distinct 29006339 sizes 0 25733793408 52450000836 75138733764 85476153396 82667363268 70982483268 55709023656 40774094832 28195538976 18585573864 11737752120 7121843328 4146227232 2314891224 1232637984 623799648 296834112 131607072 53504496 19638144 6399648 1786752 392544 63648 6336 288
+rank 9 label 1 weight 288 forced 1324605552 available 157293516864
+rank 9 label 2 weight 288 forced 1127659584 available 132335029464
+rank 9 label 3 weight 288 forced 1439757168 available 162310369764
+rank 9 label 4 weight 288 forced 1005987456 available 128030289036
+rank 9 label 5 weight 96 forced 434527584 available 59582473908
+rank 9 label 6 weight 288 forced 1200019428 available 155538427056
+rank 9 label 7 weight 288 forced 982337796 available 127833050832
+rank 9 label 8 weight 96 forced 324957888 available 46777659300
+rank 9 label 9 weight 288 forced 1228481160 available 154361011380
+rank 9 label 10 weight 288 forced 1279027128 available 159178017828
+rank 9 label 11 weight 144 forced 806207376 available 93658374576
+rank 9 label 12 weight 288 forced 1734911556 available 169483637532
+rank 9 label 13 weight 288 forced 1513565904 available 165209427792
+rank 9 label 14 weight 288 forced 1550693784 available 162093885960
+rank 9 label 15 weight 288 forced 1649741016 available 170929569552
+rank 9 label 16 weight 288 forced 1644746592 available 171157946412
+rank 9 label 17 weight 288 forced 1294032324 available 137775430884
+rank 9 label 18 weight 144 forced 791282400 available 92436387420
+rank 9 label 19 weight 96 forced 391276920 available 59578272108
+rank 9 label 20 weight 36 forced 147907008 available 24077166696
+rank 9 label 21 weight 144 forced 520449792 available 71352206280
+rank 9 label 22 weight 144 forced 628821528 available 88088462292
+rank 9 label 23 weight 144 forced 595185048 available 82042281900
+rank 9 label 24 weight 288 forced 1409478384 available 160695014976
+rank 9 label 25 weight 72 forced 352455696 available 49717132020
+rank 9 label 26 weight 72 forced 355677336 available 49788864888
+rank 9 short_first 507184574268 long_only 56215569576 excess 0 witness 0
+rank 9 feasible 1 lower 56215569576 upper 535903130796
+rank 9 max_mask 134217726 projections 563400143844 weight 5508 only_short 27497013048 only_long 56215569576 either 479687561220
+./load4 ../ranks.bin 10  1694.58s user 4.79s system 842% cpu 3:21.74 total
+rc=0
+Wed Dec 30 11:31:28 MST 2026

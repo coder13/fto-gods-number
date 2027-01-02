@@ -1,0 +1,9 @@
+{
+  "keys": 516078,
+  "sha256": "835e13c2df8dbbba8c15f315eb7ea4dd83e0048be6d40f1fbf4d83926684cce8",
+  "sampled_keys": 64,
+  "dual_replays": 258,
+  "missing_price_checks": 2,
+  "seconds": 7.008,
+  "scope": "Ledger totals and sampled physical witnesses, including sampled price exclusions. Exhaustiveness depends on the producing search."
+}
